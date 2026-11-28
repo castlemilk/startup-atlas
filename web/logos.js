@@ -89,6 +89,7 @@ const logos = Object.freeze({
   "South Australian Office for Small and Family Business":"south-australian-office-for-small-and-family-business",
   "Government of India":"government-of-india.png",
   "Government e-Marketplace":"government-e-marketplace",
+  "Main Sequence":"main-sequence",
 });
 export function logoFor(name) {
   const slug=Object.hasOwn(logos,name)?logos[name]:null;
@@ -101,7 +102,7 @@ export const paddedCanvaMark=url=>url.endsWith('/65deeccca712cb796025a2bd_Canva.
 
 // White marks use dark tiles; wordmarks need more horizontal space.
 const darkTiles = new Set(['8VC','Accel','Bain Capital Ventures','Bessemer','CRV',"Airtree","Square Peg","Seedcamp","Investible","Rampersand","Arkeus","iBnkVault","Vixia","Temporal","MedTech Actuator","ENA Respiratory","Cicada Innovations","Skykraft","Henson Venture Partners","Q-CTRL","Carthona Capital","Government of India","Government e-Marketplace"]);
-const wideMarks = new Set(['Blackbird Ventures','Antler','Startmate','Flybridge',"Airtree","Square Peg","Artesian","Brandon Capital","Seedcamp","Investible","Boson Ventures","Rampersand","Synthesia","Brainwaves","Neuralindex","Deeligence","Ascenda","Boab AI","Temporal","Quantum Brilliance","Strongroom AI","Arkeus","FlowGo","iBnkVault","Thermal Dawn","Vixia","Superstat","CheckGen","Goterra","Evatto","Cicada Innovations","Skykraft","Kaszek","Q-CTRL","Barayamal","Carthona Capital","StartX","Futurpreneur","Loughborough University","On Deck","Northern Territory Government","Northern Territory government","Generation AI","Innovation Victoria","State Library Victoria","Startup SG","TechSpark and West of England Mayoral Combined Authority","National Research Council Canada","South Australian Government","South Australian Office for Small and Family Business","Government of India","Government e-Marketplace"]);
+const wideMarks = new Set(['Blackbird Ventures','Antler','Startmate','Flybridge',"Airtree","Square Peg","Artesian","Brandon Capital","Seedcamp","Investible","Boson Ventures","Rampersand","Synthesia","Brainwaves","Neuralindex","Deeligence","Ascenda","Boab AI","Temporal","Quantum Brilliance","Strongroom AI","Arkeus","FlowGo","iBnkVault","Thermal Dawn","Vixia","Superstat","CheckGen","Goterra","Evatto","Cicada Innovations","Skykraft","Kaszek","Q-CTRL","Barayamal","Carthona Capital","StartX","Futurpreneur","Loughborough University","On Deck","Northern Territory Government","Northern Territory government","Generation AI","Innovation Victoria","State Library Victoria","Startup SG","TechSpark and West of England Mayoral Combined Authority","National Research Council Canada","South Australian Government","South Australian Office for Small and Family Business","Government of India","Government e-Marketplace","Main Sequence"]);
 export function logoClassFor(name) {
   return [darkTiles.has(name)?'logo-on-dark':'',wideMarks.has(name)?'logo-wide':''].filter(Boolean).join(' ');
 }
