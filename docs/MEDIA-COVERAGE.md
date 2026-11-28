@@ -1,6 +1,6 @@
 # Media coverage report
 
-Generated 2026-11-28 from data revision 169e37c by `npm run report:media-coverage` (#85).
+Generated 2026-11-28 from data revision e899024 by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the published graph — not from live fetches.
 
@@ -14,11 +14,11 @@ resolves to an existing local file (no initials fallback).
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Startup logos | 55 | 53 (96%) | 53 (96%) | 53 (96%) | 52 (95%) | 53 (96%) |
 | Partner logos | 11 | 10 (91%) | 10 (91%) | 10 (91%) | 10 (91%) | 10 (91%) |
-| Provider logos | 92 | 79 (86%) | 79 (86%) | 79 (86%) | 79 (86%) | 78 (85%) |
+| Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 82 (89%) |
 | Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
 | Portraits (founders & partner people) | 146 | 104 (71%) | 98 (67%) | 98 (67%) | 98 (67%) | 98 (67%) |
 
-Public asset manifests on file: 237.
+Public asset manifests on file: 240.
 Rendered can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
@@ -48,21 +48,17 @@ kind's own records do not carry.
 
 ## Provider logos
 
-<details><summary>Not downloaded (13)</summary>
+<details><summary>Not downloaded (9)</summary>
 
 - AI Grant — no source-attributed image reference
 - Australian government — no source-attributed image reference
-- CSIRO / Australian government — no source-attributed image reference
 - Department for Promotion of Industry and Internal Trade — no source-attributed image reference
-- Government e-Marketplace — no source-attributed image reference
-- Government of India — no source-attributed image reference
 - Government of Western Australia — Department of Water and Environmental Regulation — no source-attributed image reference
 - Illume Ventures — no source-attributed image reference
 - Innovative Solutions Canada / Shared Services Canada — no source-attributed image reference
 - Pacific Economic Development Canada — no source-attributed image reference
 - Press Play Ventures — no source-attributed image reference
 - STATION F — no source-attributed image reference
-- South Australian Office for Small and Family Business — no source-attributed image reference
 
 </details>
 
