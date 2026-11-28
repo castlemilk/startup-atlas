@@ -157,6 +157,67 @@ class SamplerScoringTests(unittest.TestCase):
                 sampling.load_state(Path(tmp) / 'bad.json')
 
 
+class ConditionalRequestTests(unittest.TestCase):
+    """Issue #77: HTTP revalidation via stored ETag / Last-Modified."""
+
+    def test_conditional_headers_come_from_stored_validators(self):
+        self.assertEqual(sampling.conditional_headers({}), {})
+        self.assertEqual(sampling.conditional_headers(None), {})
+        self.assertEqual(
+            sampling.conditional_headers({'etag': '"abc"', 'last_modified': 'Wed, 01 Jan 2026 00:00:00 GMT'}),
+            {'If-None-Match': '"abc"', 'If-Modified-Since': 'Wed, 01 Jan 2026 00:00:00 GMT'})
+        self.assertEqual(sampling.conditional_headers({'etag': '  ', 'last_modified': ''}), {})
+
+    def test_validators_from_headers_is_case_insensitive(self):
+        self.assertEqual(
+            sampling.validators_from_headers({'ETag': '"x"', 'last-modified': 'Tue, 02 Jun 2026 00:00:00 GMT', 'Content-Type': 'text/html'}),
+            ('"x"', 'Tue, 02 Jun 2026 00:00:00 GMT'))
+        self.assertEqual(sampling.validators_from_headers({}), (None, None))
+        self.assertEqual(sampling.validators_from_headers({'ETag': ' '}), (None, None))
+
+    def test_record_outcome_stores_validators_and_304_is_a_zero_change_success(self):
+        state = {'version': 1, 'sources': {}}
+        record = sampling.record_outcome(
+            state, 'https://example.com/', ok=True, status=200, new_changed_rows=3,
+            etag='"v1"', last_modified='Wed, 01 Jan 2026 00:00:00 GMT', now=NOW)
+        self.assertEqual((record['etag'], record['last_modified']),
+                         ('"v1"', 'Wed, 01 Jan 2026 00:00:00 GMT'))
+        sampling.record_outcome(state, 'https://example.com/', ok=False, status=500, now=NOW)
+        record = sampling.record_outcome(
+            state, 'https://example.com/', ok=False, not_modified=True, now=NOW)
+        self.assertEqual(record['last_status'], 304)
+        self.assertEqual(record['consecutive_failures'], 0)
+        self.assertEqual(record['new_changed_rows_last_run'], 0)
+        self.assertEqual(record['etag'], '"v1"')  # validators survive a 304
+
+    def test_restart_resume_revalidates_without_duplicate_rows(self):
+        # Run 1 records validators; a restarted run 2 (state reloaded from
+        # disk) sends them, gets a 304 seed page, and records zero new
+        # rows instead of re-emitting the source's candidates.
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'state.json'
+            state = {'version': 1, 'sources': {}}
+            results = [{'name': 'Ok', 'url': 'https://ok.example/', 'pages': [
+                {'status': 'ok', 'http_status': 200, 'etag': '"v1"',
+                 'last_modified': 'Wed, 01 Jan 2026 00:00:00 GMT'}]}]
+            sampling.record_run_outcomes(state, results, [{'partner': 'Ok'}], now=NOW)
+            sampling.save_state(state, path)
+            resumed = sampling.load_state(path)
+            record = resumed['sources']['https://ok.example/']
+            self.assertEqual(sampling.conditional_headers(record),
+                             {'If-None-Match': '"v1"',
+                              'If-Modified-Since': 'Wed, 01 Jan 2026 00:00:00 GMT'})
+            results2 = [{'name': 'Ok', 'url': 'https://ok.example/', 'pages': [
+                {'status': 'ok', 'http_status': 304, 'not_modified': True}]}]
+            sampling.record_run_outcomes(resumed, results2, [], now=NOW)
+            record = resumed['sources']['https://ok.example/']
+            self.assertEqual(record['total_runs'], 2)
+            self.assertEqual(record['last_status'], 304)
+            self.assertEqual(record['new_changed_rows_last_run'], 0)
+            self.assertEqual(record['consecutive_failures'], 0)
+            self.assertEqual(record['etag'], '"v1"')
+
+
 class SkipUnchangedTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
