@@ -13,12 +13,12 @@ resolves to an existing local file (no initials fallback).
 | Entity kind | Total | Discovered | Published | Downloaded | Approved | Rendered |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Startup logos | 55 | 53 (96%) | 53 (96%) | 53 (96%) | 52 (95%) | 53 (96%) |
-| Partner logos | 11 | 10 (91%) | 10 (91%) | 10 (91%) | 10 (91%) | 10 (91%) |
+| Partner logos | 11 | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) |
 | Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 82 (89%) |
 | Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
 | Portraits (founders & partner people) | 146 | 104 (71%) | 98 (67%) | 98 (67%) | 98 (67%) | 98 (67%) |
 
-Public asset manifests on file: 240.
+Public asset manifests on file: 241.
 Rendered can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
@@ -40,11 +40,7 @@ kind's own records do not carry.
 
 ## Partner logos
 
-<details><summary>Not downloaded (1)</summary>
-
-- Main Sequence — no source-attributed image reference
-
-</details>
+Every entity has a downloaded local asset.
 
 ## Provider logos
 
