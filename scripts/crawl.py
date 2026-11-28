@@ -220,7 +220,11 @@ class Transport:
         self.stopped=set()
         self.opener=build_opener(NoRedirect())  # retains normal environment proxy settings
 
-    def request(self, url, allowed_host=None, accept='text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.1', delay=None, redirect_guard=None):
+    def request(self, url, allowed_host=None, accept='text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.1', delay=None, redirect_guard=None, validators=None):
+        """Fetch ``url``; ``validators`` optionally carries stored HTTP
+        validators ({'etag': ..., 'last_modified': ...}) which are sent as
+        If-None-Match / If-Modified-Since (issue #77). A 304 response is
+        returned as (304, headers, b'', url) with no body to parse."""
         url=normalize_request_url(url)
         original=urlsplit(url)
         allowed_host=allowed_host or original.hostname
@@ -247,7 +251,12 @@ class Transport:
                 raise CrawlError('host resolved to a non-public address')
             wait=(delay or self.delay)-(time.monotonic()-self.last.get(host,0))
             if wait>0: time.sleep(wait)
-            req=Request(url,headers={'User-Agent':AGENT,'Accept':accept})
+            request_headers={'User-Agent':AGENT,'Accept':accept}
+            if validators:
+                etag=validators.get('etag'); last_modified=validators.get('last_modified')
+                if isinstance(etag,str) and etag.strip(): request_headers['If-None-Match']=etag.strip()
+                if isinstance(last_modified,str) and last_modified.strip(): request_headers['If-Modified-Since']=last_modified.strip()
+            req=Request(url,headers=request_headers)
             self.last[host]=time.monotonic()
             try:
                 response=self.opener.open(req,timeout=self.timeout)
@@ -261,6 +270,8 @@ class Transport:
                 if status==429:
                     self.stopped.add(host)
                     raise CrawlError('rate limited (429); host paused for this run')
+                if status==304:
+                    return status,headers,b'',url
                 if status in (301,302,303,307,308):
                     location=response.headers.get('Location')
                     if not location: raise CrawlError('redirect has no Location header')
@@ -270,6 +281,7 @@ class Transport:
                         raise CrawlError('redirect leaves the approved HTTPS host')
                     if redirect_guard: redirect_guard(next_url)
                     url=next_url
+                    validators=None  # validators belong to the original URL only
                     continue
                 content=response.read(MAX_BYTES+1)
                 if len(content)>MAX_BYTES: raise CrawlError('response exceeds size limit')
@@ -1106,14 +1118,47 @@ def check_crawl_scope(url, scope, host):
         raise CrawlError('URL is outside the approved document scope')
 
 
-def scoped_request(transport, url, host, scope):
+def scoped_request(transport, url, host, scope, validators=None):
     """Check before transport and on every redirect; verify returned URL as well."""
-    if scope is None: return transport.request(url,host)
+    extra={'validators':validators} if validators else {}
+    if scope is None: return transport.request(url,host,**extra)
     guard=lambda target: check_crawl_scope(target,scope,host)
     guard(url)
-    result=transport.request(url,host,redirect_guard=guard)
+    result=transport.request(url,host,redirect_guard=guard,**extra)
     guard(result[3])
     return result
+
+
+def _stored_validators(source_state, url):
+    """Stored HTTP validators for a source seed URL, or None.
+
+    Reads the sampler state record keyed by the seed URL and converts it
+    via crawl_sampling.conditional_headers; returns the transport form
+    ({'etag': ..., 'last_modified': ...}) or None when no validator is
+    on record, so the fetch stays unconditional.
+    """
+    if not source_state: return None
+    record=(source_state.get('sources') or {}).get(url)
+    if not record: return None
+    sampler=_sampler()
+    if sampler is None: return None
+    headers=sampler.conditional_headers(record)
+    if not headers: return None
+    validators={}
+    if headers.get('If-None-Match'): validators['etag']=headers['If-None-Match']
+    if headers.get('If-Modified-Since'): validators['last_modified']=headers['If-Modified-Since']
+    return validators or None
+
+
+def _response_validators(headers):
+    """(etag, last_modified) from a response header dict, case-insensitive."""
+    etag=None; last_modified=None
+    for key,value in (headers or {}).items():
+        if not isinstance(value,str) or not value.strip(): continue
+        lowered=str(key).lower()
+        if lowered=='etag': etag=value.strip()
+        elif lowered=='last-modified': last_modified=value.strip()
+    return etag,last_modified
 
 
 def validate_seed_headers(headers):
@@ -1310,12 +1355,26 @@ def crawl_sites(catalogue,args,transport,source_state=None,progress=None):
             cache_key=(url,json.dumps(scope,sort_keys=True))
             if cache_key in seen: pages.append(seen[cache_key]); continue
             try:
-                status,headers,body,final=scoped_request(transport,url,urlsplit(item['url'] if scope else url).hostname,scope)
+                # Issue #77: revalidate only the source seed URL itself
+                # (its stored validators live on the source-state record
+                # keyed by that URL); followed links are unconditional.
+                validators=_stored_validators(source_state,url) if url==item['url'] else None
+                status,headers,body,final=scoped_request(transport,url,urlsplit(item['url'] if scope else url).hostname,scope,validators=validators)
                 content_type=headers.get('Content-Type','').lower()
-                if status!=200: raise CrawlError(f'HTTP {status}')
-                if content_type and 'html' not in content_type: raise CrawlError(f'not HTML: {content_type[:100]}')
-                page={'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok','http_status':status,**extract_page(body,final)}
-                if len(pages)==0 and follow: queue.extend(u for u in follow_links(page,final,follow) if u not in queue)
+                etag,last_modified=_response_validators(headers)
+                if status==304:
+                    # Unchanged since the stored validators: a successful
+                    # fetch with no body and no new rows. Keep the normal
+                    # page shape (empty extraction) so downstream coverage
+                    # and outcome recording treat it as ok, not a failure.
+                    page={'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok','http_status':status,'not_modified':True,**extract_page(b'',final)}
+                else:
+                    if status!=200: raise CrawlError(f'HTTP {status}')
+                    if content_type and 'html' not in content_type: raise CrawlError(f'not HTML: {content_type[:100]}')
+                    page={'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok','http_status':status,**extract_page(body,final)}
+                if etag: page['etag']=etag
+                if last_modified: page['last_modified']=last_modified
+                if len(pages)==0 and follow and not page.get('not_modified'): queue.extend(u for u in follow_links(page,final,follow) if u not in queue)
             except (CrawlError,ValueError) as exc: page={'url':url,'checked_at':utc_now(),'status':'skipped','reason':str(exc)}
             seen[cache_key]=page; pages.append(page)
         row={**item,'pages':pages}

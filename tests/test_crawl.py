@@ -563,6 +563,39 @@ class TransportTests(unittest.TestCase):
             with self.assertRaisesRegex(crawl.CrawlError,'redirect denied'): t.request('https://example.com/start',redirect_guard=deny)
             self.assertEqual(len(calls),1)
 
+    def test_conditional_request_sends_validators_and_returns_304(self):
+        class Response:
+            status=304
+            headers={'ETag':'"v2"'}
+            def __enter__(self): return self
+            def __exit__(self,*args): pass
+            def read(self,*args): raise AssertionError('a 304 has no body to read')
+        transport=crawl.Transport(); seen=[]
+        def open_capture(req,**kwargs):
+            seen.append(req); return Response()
+        with patch.object(crawl.socket,'getaddrinfo',return_value=[(0,0,0,'',('93.184.216.34',443))]), patch.object(crawl.time,'sleep'), patch.object(transport.opener,'open',side_effect=open_capture):
+            status,headers,body,final=transport.request('https://example.com/start',validators={'etag':'"v1"','last_modified':'Wed, 01 Jan 2026 00:00:00 GMT'})
+        self.assertEqual((status,body,final),(304,b'','https://example.com/start'))
+        self.assertEqual(seen[0].get_header('If-none-match'),'"v1"')
+        self.assertEqual(seen[0].get_header('If-modified-since'),'Wed, 01 Jan 2026 00:00:00 GMT')
+
+    def test_validators_are_not_forwarded_across_a_redirect(self):
+        class Response:
+            def __init__(self,status,headers,body=b''):
+                self.status=status; self.headers=headers; self._body=body
+            def __enter__(self): return self
+            def __exit__(self,*args): pass
+            def read(self,*args): return self._body
+        responses=[Response(302,{'Location':'/next'}),Response(200,{'Content-Type':'text/html'},b'ok')]
+        transport=crawl.Transport(); seen=[]
+        def open_capture(req,**kwargs):
+            seen.append(req); return responses.pop(0)
+        with patch.object(crawl.socket,'getaddrinfo',return_value=[(0,0,0,'',('93.184.216.34',443))]), patch.object(crawl.time,'sleep'), patch.object(transport.opener,'open',side_effect=open_capture):
+            status,headers,body,final=transport.request('https://example.com/start',validators={'etag':'"v1"'})
+        self.assertEqual(status,200)
+        self.assertEqual(seen[0].get_header('If-none-match'),'"v1"')
+        self.assertIsNone(seen[1].get_header('If-none-match'))
+
 class PortraitsReuseTests(unittest.TestCase):
     """F4: portraits consumes the company-profiles snapshot of the same
     run instead of re-crawling every company page a second time."""
@@ -1398,6 +1431,29 @@ class WorkflowTests(unittest.TestCase):
         result=crawl.crawl_sites(catalogue,args,Fake())['results'][0]['pages']
         self.assertEqual([p['status'] for p in result],['ok','ok','ok'])
         self.assertEqual(result[2]['url'],'https://example.com/blocked')
+    def test_sites_revalidates_seed_with_stored_validators(self):
+        # Issue #77: a stored ETag on the source-state record is sent for
+        # the seed URL only, and a 304 becomes an ok, not-modified page.
+        seen=[]
+        class Fake:
+            delay=1
+            def request(self,url,*args,**kwargs):
+                seen.append((url,kwargs.get('validators')))
+                if kwargs.get('validators'):
+                    return 304,{'ETag':'"v1"'},b'',url
+                return 200,{'Content-Type':'text/html','ETag':'"v1"'},b'<title>Program</title>',url
+        catalogue={'opportunities':[{'id':'one','name':'One','url':'https://example.com/start','extra':[]}], 'partnerLeads':[]}
+        args=types.SimpleNamespace(only=[],approved=None,limit=0,follow=2,partners_only=False)
+        fresh=crawl.crawl_sites(catalogue,args,Fake())['results'][0]['pages']
+        self.assertEqual(fresh[0]['etag'],'"v1"')
+        self.assertFalse(fresh[0].get('not_modified',False))
+        state={'version':1,'sources':{'https://example.com/start':{'etag':'"v1"','last_modified':None,'consecutive_failures':0}}}
+        seen.clear()
+        resumed=crawl.crawl_sites(catalogue,args,Fake(),source_state=state)['results'][0]['pages']
+        self.assertEqual(seen,[('https://example.com/start',{'etag':'"v1"'})])
+        self.assertEqual(resumed[0]['status'],'ok')
+        self.assertEqual(resumed[0]['http_status'],304)
+        self.assertTrue(resumed[0]['not_modified'])
     def test_program_discovery_keeps_candidates_unapproved(self):
         class Fake:
             delay=1
