@@ -1,6 +1,6 @@
 # Media coverage report
 
-Generated 2026-11-28 from data revision e899024 by `npm run report:media-coverage` (#85).
+Generated 2026-11-28 from data revision 6e5455e by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the published graph — not from live fetches.
 
