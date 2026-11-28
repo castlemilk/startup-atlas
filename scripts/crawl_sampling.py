@@ -15,7 +15,10 @@ Policy (design doc docs/KG-CONNECTIVE-TISSUE.md section 4):
   ``reset_source``). Failures are recorded per source with the HTTP status.
 
 The sampler orders and annotates; it drops nothing except the 3+-failure
-backoff. State lives in ``data/crawl-source-state.json`` and is seeded empty
+backoff. Per-source records also carry the HTTP validators (ETag /
+Last-Modified) of the last successful seed fetch, so the next run can
+revalidate with If-None-Match / If-Modified-Since and a 304 counts as a
+successful, zero-change outcome (issue #77). State lives in ``data/crawl-source-state.json`` and is seeded empty
 -- no history is invented. ``crawl.py`` records outcomes into it for every
 fetch mode, and the partner-research workflow copies the updated file into
 the crawl artifact so it can be landed back on main as a reviewed data
@@ -166,29 +169,80 @@ def _blank_record(source_id):
     return {'source_id': source_id, 'last_success_at': None, 'last_fetch_at': None,
             'consecutive_failures': 0, 'last_status': None,
             'last_failure_at': None, 'last_failure_status': None,
-            'new_changed_rows_last_run': 0, 'low_confidence_edges': 0, 'total_runs': 0}
+            'new_changed_rows_last_run': 0, 'low_confidence_edges': 0, 'total_runs': 0,
+            'etag': None, 'last_modified': None}
+
+
+def conditional_headers(record):
+    """HTTP conditional-request headers from a source record's validators.
+
+    Returns ``{'If-None-Match': ...}`` and/or ``{'If-Modified-Since': ...}``
+    for the validators stored by a previous successful fetch (issue #77:
+    HTTP revalidation instead of relying only on sampler scoring to skip
+    unchanged pages). An empty dict means no validators are on record, so
+    the caller must make an unconditional request.
+    """
+    record = record or {}
+    headers = {}
+    etag = record.get('etag')
+    if isinstance(etag, str) and etag.strip():
+        headers['If-None-Match'] = etag.strip()
+    last_modified = record.get('last_modified')
+    if isinstance(last_modified, str) and last_modified.strip():
+        headers['If-Modified-Since'] = last_modified.strip()
+    return headers
+
+
+def validators_from_headers(headers):
+    """Extract (etag, last_modified) from a response header mapping.
+
+    Header names are matched case-insensitively; missing or blank values
+    yield None so a caller never stores (or later sends) an empty
+    validator.
+    """
+    etag = None
+    last_modified = None
+    for key, value in (headers or {}).items():
+        if not isinstance(value, str) or not value.strip():
+            continue
+        lowered = str(key).lower()
+        if lowered == 'etag':
+            etag = value.strip()
+        elif lowered == 'last-modified':
+            last_modified = value.strip()
+    return etag, last_modified
 
 
 def record_outcome(state, source_id, *, ok, status=None, new_changed_rows=0,
-                   low_confidence_edges=None, now=None):
+                   low_confidence_edges=None, now=None, etag=None,
+                   last_modified=None, not_modified=False):
     """Record one source's run outcome into the state dict (in place).
 
     On success the failure streak resets and the fetch becomes the last
     success; on failure the streak grows and the HTTP status is kept
     (``last_failure_status``). ``new_changed_rows`` is how many new/changed
     candidate rows the source yielded on this run; ``low_confidence_edges``
-    replaces the stored count when given. Returns the updated record.
+    replaces the stored count when given. ``etag`` / ``last_modified``
+    store the response's HTTP validators for the next run's conditional
+    request when given. ``not_modified`` records a 304 revalidation: a
+    success (the stored copy is current) that by definition yielded no
+    new or changed rows. Returns the updated record.
     """
     sources = state.setdefault('sources', {})
     record = sources.setdefault(source_id, _blank_record(source_id))
     moment = (now or utc_now()).isoformat(timespec='seconds')
     record['last_fetch_at'] = moment
-    record['last_status'] = status
+    record['last_status'] = 304 if not_modified and status is None else status
     record['total_runs'] = _count(record, 'total_runs') + 1
-    if ok:
+    if ok or not_modified:
         record['last_success_at'] = moment
         record['consecutive_failures'] = 0
-        record['new_changed_rows_last_run'] = max(0, int(new_changed_rows or 0))
+        record['new_changed_rows_last_run'] = (
+            0 if not_modified else max(0, int(new_changed_rows or 0)))
+        if isinstance(etag, str) and etag.strip():
+            record['etag'] = etag.strip()
+        if isinstance(last_modified, str) and last_modified.strip():
+            record['last_modified'] = last_modified.strip()
     else:
         record['consecutive_failures'] = _count(record, 'consecutive_failures') + 1
         record['last_failure_at'] = moment
@@ -228,8 +282,18 @@ def record_run_outcomes(state, results, candidates, *, now=None):
                            for page in pages if page.get('status') != 'ok'), None)
         rows = sum(1 for candidate in candidates
                    if _candidate_source_name(candidate) == row.get('name'))
+        # HTTP revalidation (issue #77): the seed page is the first page;
+        # its validators and any 304 belong to the source record keyed by
+        # the seed URL. A 304 seed yielded no rows by definition, whatever
+        # later followed pages produced.
+        seed_page = pages[0] if pages else {}
+        not_modified = bool(seed_page.get('not_modified')
+                            or seed_page.get('http_status') == 304)
         record_outcome(state, row.get('url') or row.get('name') or 'unknown',
-                       ok=ok, status=status, new_changed_rows=rows, now=now)
+                       ok=ok, status=status, new_changed_rows=rows, now=now,
+                       etag=seed_page.get('etag'),
+                       last_modified=seed_page.get('last_modified'),
+                       not_modified=not_modified)
     return state
 
 
