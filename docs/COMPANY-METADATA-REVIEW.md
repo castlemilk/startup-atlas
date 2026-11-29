@@ -193,3 +193,7 @@ recipient words and amount qualifiers in the source excerpt. Use `published`
 when the release date includes a supported year. A later signed observation
 can be reviewed alongside the earlier plan. Both remain source observations
 and carry no payment date, disbursement total or private-round amount.
+
+### Historical investor-memo fields
+
+The [Antler memo on Unseen](https://www.startupdaily.net/partner-content/antler-australia/antler-investor-memo-series-unseen-is-making-sophisticated-data-intelligence-accessible-in-real-estate/) links the company header to Unseen’s official website and records its pre-seed backing in a separate field. A saved page excerpt can record the heading and field value separated by ` | ` (join adjacent HTML text runs without adding a space inside a word). The exact URL, reviewed company name, issuer host and field wording must match. This is review-only backing context, not a new round lead or an inferred close date, cheque size, instrument or lead-investor role. The memo’s prospective seed and its separate Arealytics fundraising reference do not qualify. This rule neither adds a fetch target nor starts a live crawl.

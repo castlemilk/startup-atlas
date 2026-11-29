@@ -518,6 +518,17 @@ UNIVERSITY_FUNDRAISING_CONTEXT = {
 }
 
 
+# A field from Antler's memo on Unseen. The original company header links to
+# unseen.id. Treat the saved field as backing context, not a second round
+# candidate or a source of financing terms.
+INVESTOR_MEMO_BACKING = {
+    'https://www.startupdaily.net/partner-content/antler-australia/'
+    'antler-investor-memo-series-unseen-is-making-sophisticated-data-intelligence-accessible-in-real-estate/': (
+        'unseen', 'unseen.id', 'Latest funding | Pre-Seed from Antler',
+    ),
+}
+
+
 def includes_name(passage, normalized_name):
     return bool(normalized_name) and f' {normalized_name} ' in f' {name_key(passage)} '
 
@@ -1183,6 +1194,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if (bucket == 'unmatched' and university and university[0] in names and university[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == university[2]):
                     bucket, signals = 'context', ['university_fundraising_context']
+                memo = INVESTOR_MEMO_BACKING.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and memo and memo[0] in names
+                        and (host or '').removeprefix('www.') == memo[1] and ' '.join(excerpt.split()) == memo[2]):
+                    bucket, signals = 'context', ['investor_memo_backing']
                 if (acquisition == 'page_excerpt' and bucket == 'unmatched'
                         and investor_portfolio_backing(excerpt, url, host, names, capture['retrieved_on'])):
                     bucket, signals = 'context', ['investor_portfolio_backing']
