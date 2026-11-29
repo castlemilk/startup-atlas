@@ -45,7 +45,7 @@ jobs:
           npm --prefix backend/hosted test
           npm --prefix backend/hosted run build
       - name: Install Parquet build dependency
-        run: python3 -m pip install pyarrow
+        run: python3 -m pip install pyarrow Pillow
       - name: Validate catalogue and filtering
         run: |
           npm run data:generate
