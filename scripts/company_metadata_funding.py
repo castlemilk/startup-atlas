@@ -1064,6 +1064,28 @@ def issuer_investor_update(excerpt, names):
     return bool(update['existing'] or re.search(r'[1-9]', update['raised_amount'] or ''))
 
 
+# One saved passage, one named portfolio company, one explicitly completed
+# later action. No cross-sentence pronoun resolution or inferred date/terms.
+INVESTOR_LATER_ROUND = re.compile(
+    rf"(?P<issuer>{ISSUER_NAME}) was our (?:first|second|third) ever investment as a fund, "
+    r"and [1-9][0-9]? months? later (?:they've|they’ve|they have|it has) raised "
+    r"(?:a|its) (?:substantial )?(?:pre[- ]seed|seed) round"
+    r"(?: to create an? [\w-]+(?: [\w-]+){0,20})?\.?",
+    re.I,
+)
+RETROSPECTIVE_QUALIFIER = re.compile(
+    r"\b(?:but|if|unless|would|could|subject to|never|not|instead|reportedly|allegedly|pending|denied|retracted|hypothetical)\b",
+    re.I,
+)
+
+
+def investor_later_round(excerpt, names):
+    wording = ' '.join(excerpt.split())
+    match = INVESTOR_LATER_ROUND.fullmatch(wording)
+    return (match is not None and name_key(match['issuer']) in names
+            and not RETROSPECTIVE_QUALIFIER.search(wording[match.end('issuer'):]))
+
+
 def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_articles=None):
     if not isinstance(captures, list) or len(captures) > 32:
         raise ValueError('Expected at most 32 saved captures per company')
@@ -1113,6 +1135,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and digest(' '.join(excerpt.split()).encode()) == archive[2]):
                     bucket, signals = 'early_round_lead', [
                         'round_mention', 'early_stage_mention', 'archived_issuer_retrospective',
+                    ]
+                if (acquisition == 'page_excerpt' and bucket == 'context'
+                        and signals == ['backing_context'] and investor_later_round(excerpt, names)):
+                    bucket, signals = 'early_round_lead', [
+                        'round_mention', 'early_stage_mention', 'investor_retrospective_later_round',
                     ]
                 if (issuer_excerpt and bucket == 'context' and 'backing_context' in signals
                         and issuer_investor_update(excerpt, names)):
