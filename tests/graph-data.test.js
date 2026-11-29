@@ -447,3 +447,17 @@ test('Rainstick keeps its SAFE separate from grant, investor disclosures and rep
   assert.match(facts.get('better-bite-backing'), /11 March 2025/);
   assert.match(facts.get('other-reported-investments'), /US\$755,000 in aggregate/);
 });
+
+test('Q-CTRL separates the Round 19 consortium grant from venture funding', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:q-ctrl';
+  const company = graph.entities.find(e => e.id === id);
+  const grant = company.profile_facts.find(f => f.key === 'crcp-round-19-portable-brain-imaging');
+  assert.match(grant.source, /^https:\/\/business\.gov\.au\/.*\/crc-projects-selection-round-outcomes$/);
+  assert.match(grant.value, /A\$3,000,000 project grant and A\$8,911,341 total project value/);
+  assert.match(grant.value, /1 October 2026 to 30 September 2028.*20 November 2026/);
+  assert.match(grant.value, /does not disclose Q-CTRL’s individual allocation or any payment date/);
+  assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id).map(r => r.id).sort(), [
+    'q-ctrl-2018-seed', 'q-ctrl-2019-series-a', 'q-ctrl-2021-series-b', 'q-ctrl-2026-series-c',
+  ]);
+});
