@@ -515,7 +515,7 @@ test('RossOps distinguishes a project prize, reported early fundraising, a fund 
   const wyllie = graph.entities.find(e => e.id === 'person:joshua-wyllie');
   assert.equal(wyllie.logo, 'https://castlemilk.github.io/startup-atlas/assets/portraits/joshua-wyllie.png', 'reviewed-pipeline portrait published after intake');
   const estier = graph.entities.find(e => e.id === 'person:loic-estier');
-  assert.ok(!estier.logo, 'no unlicensed headshot in the intake');
+  assert.equal(estier.logo, 'https://castlemilk.github.io/startup-atlas/assets/portraits/lo-c-estier.png', 'reviewed-pipeline portrait published after intake');
   assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
   assert.ok(!graph.edges.some(e => (e.to === id || e.from === id) && e.round_id));
 });
