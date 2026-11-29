@@ -595,8 +595,11 @@ CRCP_HEADERS = {
 }
 # Bind to already reviewed projects, not every recipient on the government page.
 CRCP_REVIEWED_PROJECTS = {
-    17: ('Perio-Detect: AI-Powered Support Tool for Periodontal Screening', 'Eyes Of AI Pty Ltd'),
-    19: ('AI-enabled quantum sensors for low-cost and portable magnetic brain imaging', 'Q-CTRL Pty Ltd'),
+    17: (('Perio-Detect: AI-Powered Support Tool for Periodontal Screening', 'Eyes Of AI Pty Ltd'),),
+    19: (
+        ('AI-enabled quantum sensors for low-cost and portable magnetic brain imaging', 'Q-CTRL Pty Ltd'),
+        ('Agentic AI for Hospital Workflow Automation: Admission to Discharge', 'Facere Australia Pty Ltd'),
+    ),
 }
 
 
@@ -694,7 +697,7 @@ class CrcpGrantTableParser(VisibleGrantTableParser):
         if self.stopped:
             return []
         output = []
-        for round_number, (title, legal_name) in CRCP_REVIEWED_PROJECTS.items():
+        for round_number, projects in CRCP_REVIEWED_PROJECTS.items():
             caption = f'Successful CRC Projects Round {round_number}'
             owners = [c for c in self.containers if caption in c['headings']]
             if len(owners) != 1 or owners[0]['headings'] != [caption] or len(owners[0]['tables']) != 1:
@@ -703,28 +706,29 @@ class CrcpGrantTableParser(VisibleGrantTableParser):
             expected_header = [('th', k) for k in CRCP_HEADERS[round_number]]
             if not 1 < len(rows) <= 300 or rows[0] != expected_header:
                 continue
-            matching = [row for row in rows[1:] if row and row[0] == ('td', title)]
-            if len(matching) != 1 or len(matching[0]) != len(expected_header):
-                continue
-            row = matching[0]
-            if any(cell is None or cell[0] != 'td' for cell in row):
-                continue
-            partners = [' '.join(v.split()) for v in row[1][1].splitlines() if v.strip()]
-            # The publisher specifies that the first listed partner is the lead.
-            if not partners or partners[0] != legal_name or len(partners) > 15:
-                continue
-            raw_amounts = [row[4][1].strip(), row[5][1].strip()]
-            if not all(re.fullmatch(r'\$[1-9][0-9]{0,2}(?:,[0-9]{3}){0,2}', v) for v in raw_amounts):
-                continue
-            grant, total = (int(v[1:].replace(',', '')) for v in raw_amounts)
-            period = ' '.join(row[3][1].split())
-            date_pattern = r'\d{1,2} [A-Za-z]{3,4} \d{4}'
-            if grant > total or not re.fullmatch(date_pattern + r' [–-] ' + date_pattern, period):
-                continue
-            output.append(dict(kind='public-grant-selection', programme_round=round_number,
-                               project_title=title, lead_partner=legal_name, other_project_partners=partners[1:],
-                               grant_amount=grant, total_project_value=total, currency='AUD',
-                               project_period_as_listed=period, source_url=CRCP_RESULTS, review_required=True))
+            for title, legal_name in projects:
+                matching = [row for row in rows[1:] if row and row[0] == ('td', title)]
+                if len(matching) != 1 or len(matching[0]) != len(expected_header):
+                    continue
+                row = matching[0]
+                if any(cell is None or cell[0] != 'td' for cell in row):
+                    continue
+                partners = [' '.join(v.split()) for v in row[1][1].splitlines() if v.strip()]
+                # The publisher specifies that the first listed partner is the lead.
+                if not partners or partners[0] != legal_name or len(partners) > 15:
+                    continue
+                raw_amounts = [row[4][1].strip(), row[5][1].strip()]
+                if not all(re.fullmatch(r'\$[1-9][0-9]{0,2}(?:,[0-9]{3}){0,2}', v) for v in raw_amounts):
+                    continue
+                grant, total = (int(v[1:].replace(',', '')) for v in raw_amounts)
+                period = ' '.join(row[3][1].split())
+                date_pattern = r'\d{1,2} [A-Za-z]{3,4} \d{4}'
+                if grant > total or not re.fullmatch(date_pattern + r' [–-] ' + date_pattern, period):
+                    continue
+                output.append(dict(kind='public-grant-selection', programme_round=round_number,
+                                   project_title=title, lead_partner=legal_name, other_project_partners=partners[1:],
+                                   grant_amount=grant, total_project_value=total, currency='AUD',
+                                   project_period_as_listed=period, source_url=CRCP_RESULTS, review_required=True))
         return output
 
 

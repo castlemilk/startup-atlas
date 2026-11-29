@@ -285,7 +285,11 @@ packet can include `grant_selection_candidates` for reviewed project and
 lead identities. The round caption, relevant column headers and lead
 partner must match the grantor’s table. This keeps the consortium grant
 separate from the total project value for Eyes of AI (Round 17) and Q-CTRL
-(Round 19), even when their table labels differ. The source’s project
+(Round 19), even when their table labels differ. Round 19 also retains the exact Facere
+Australia hospital workflow row independently of the Q-CTRL row. It
+keeps A$2,995,205 in consortium grant funding separate from the project
+value of A$6,931,771. Ambiguity in one project’s row does not discard
+another independently matched project. The source’s project
 period is not an announcement, close or payment date. These are
 review-only public support observations, not startup funding rounds or
 evidence of individual partner allocations. No new source is seeded or
