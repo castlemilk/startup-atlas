@@ -3021,6 +3021,42 @@
       }
     },
     {
+      "id": "person:amber-standley",
+      "canonical_id": "person:amber-standley",
+      "aliases": [],
+      "kind": "person",
+      "name": "Amber Standley",
+      "source": "https://terria.com/about",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Terria identifies Amber Standley as co-founder and chief experience officer.",
+        "sources": [
+          "https://terria.com/about"
+        ],
+        "verified_at": "2026-11-29"
+      }
+    },
+    {
+      "id": "person:ana-belgun",
+      "canonical_id": "person:ana-belgun",
+      "aliases": [],
+      "kind": "person",
+      "name": "Ana Belgun",
+      "source": "https://terria.com/about",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Terria identifies Ana Belgun as co-founder and chief executive officer.",
+        "sources": [
+          "https://terria.com/about"
+        ],
+        "verified_at": "2026-11-29"
+      }
+    },
+    {
       "id": "person:andrew-barnes",
       "canonical_id": "person:andrew-barnes",
       "aliases": [],
@@ -4243,6 +4279,24 @@
           "source": "https://au.linkedin.com/in/emmagrife"
         }
       ]
+    },
+    {
+      "id": "person:erin-bell",
+      "canonical_id": "person:erin-bell",
+      "aliases": [],
+      "kind": "person",
+      "name": "Erin Bell",
+      "source": "https://www.coconnectapp.com/About.dc.html",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Co Connect identifies Erin Bell as founder and managing director.",
+        "sources": [
+          "https://www.coconnectapp.com/About.dc.html"
+        ],
+        "verified_at": "2026-11-29"
+      }
     },
     {
       "id": "person:farid-kendoul",
@@ -9576,6 +9630,45 @@
       }
     },
     {
+      "id": "startup:co-connect-app",
+      "canonical_id": "startup:co-connect-app",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Co Connect App",
+      "summary": "Workforce communication and operations software for frontline and remote worksites.",
+      "website": "https://www.coconnectapp.com/",
+      "source": "https://www.coconnectapp.com/About.dc.html",
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "registered-entity",
+          "label": "Registered entity",
+          "value": "Camp Connect Pty Ltd (ABN 14 630 513 996) has an active ABN from 10 December 2018; Co Connect App is listed as a registered business name from 22 August 2022.",
+          "source": "https://abr.business.gov.au/ABN/View?abn=14630513996",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "founding-technical-partner",
+          "label": "Founding technical partner",
+          "value": "Co Connect identifies Nano Solutions as its founding technical partner and a part-owner. It does not state an ownership percentage, financing event or transaction terms.",
+          "source": "https://www.coconnectapp.com/article-google-startups-accelerator-2026.html",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "accelerator-location",
+          "label": "Accelerator roster location",
+          "value": "Google lists Co Connect App in Perth.",
+          "source": "https://startup.google.com/programs/accelerator/australia-new-zealand/",
+          "reviewed_at": "2026-11-29"
+        }
+      ],
+      "socials": [],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
       "id": "startup:crosscourtai",
       "canonical_id": "startup:crosscourtai",
       "aliases": [],
@@ -11284,6 +11377,46 @@
           "reviewed_at": "2026-11-26"
         }
       ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:terria",
+      "canonical_id": "startup:terria",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Terria",
+      "summary": "Develops software for combining spatial datasets into interactive maps and digital twins.",
+      "website": "https://terria.com/",
+      "source": "https://terria.com/about",
+      "founded_year": 2024,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "registered-entity",
+          "label": "Registered entity",
+          "value": "Terria Pty Ltd (ABN 85 678 401 084); the ABN has been active since 25 July 2024.",
+          "source": "https://abr.business.gov.au/ABN/View?abn=85678401084",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "csiro-origins",
+          "label": "CSIRO origins",
+          "value": "Terria became a standalone company in 2024. The earlier mapping project dates to 2014 and is distinct from the company.",
+          "source": "https://www.csiro.au/en/news/All/News/2024/December/Terria-bites-into-billion-dollar-geospatial-tech-market",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "accelerator-location",
+          "label": "Accelerator roster location",
+          "value": "Google lists Terria in Canberra.",
+          "source": "https://startup.google.com/programs/accelerator/australia-new-zealand/",
+          "reviewed_at": "2026-11-29"
+        }
+      ],
+      "socials": [],
       "listing": {
         "status": "unknown"
       }
@@ -14004,6 +14137,26 @@
     },
     {
       "from": "partner:main-sequence",
+      "to": "startup:terria",
+      "kind": "led_round",
+      "description": "Led Spin-out financing round",
+      "source": "https://www.mseq.vc/news-and-insights/our-investment-in-terria-powering-the-next-generation-of-maps-and-digital-twins",
+      "round_id": "terria-2024-spinout-financing",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
       "to": "startup:uluu",
       "kind": "led_round",
       "description": "Led Pre-seed round",
@@ -16525,6 +16678,64 @@
       "stale": false
     },
     {
+      "from": "person:amber-standley",
+      "to": "person:ana-belgun",
+      "kind": "co_founder",
+      "description": "Co-founder of Terria",
+      "source": "https://terria.com/about",
+      "startup_id": "startup:terria",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "person:amber-standley",
+      "to": "startup:terria",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://terria.com/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "person:ana-belgun",
+      "to": "startup:terria",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://terria.com/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "person:andrew-barnes",
       "to": "person:chris-eigeland",
       "kind": "co_founder",
@@ -18367,6 +18578,25 @@
       "source": "https://www.startmate.com/team",
       "first_seen": "2026-11-26",
       "last_verified": "2026-11-26",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "person:erin-bell",
+      "to": "startup:co-connect-app",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.coconnectapp.com/About.dc.html",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
       "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
@@ -26388,6 +26618,16 @@
       "lead_investor": "Startmate"
     },
     {
+      "startup_id": "startup:terria",
+      "id": "terria-2024-spinout-financing",
+      "stage": "Spin-out financing",
+      "stage_normalised": "Unknown",
+      "announced_on": "2024-12-11",
+      "source": "https://www.mseq.vc/news-and-insights/our-investment-in-terria-powering-the-next-generation-of-maps-and-digital-twins",
+      "lead_investor": "Main Sequence",
+      "note": "CSIRO announced the completed financing on 11 December 2024 (https://www.csiro.au/en/news/All/News/2024/December/Terria-bites-into-billion-dollar-geospatial-tech-market). CSIRO and lead investor Main Sequence call it seed; Terria calls the same financing pre-seed and links to that announcement (https://terria.com/company/investors). The amount and exact closing date are undisclosed. A subsequent raise described on Terria’s investor page is not a confirmed close."
+    },
+    {
       "startup_id": "startup:thermal-dawn",
       "id": "thermal-dawn-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -27036,6 +27276,20 @@
       "url": "https://www.startmate.com/writing/startmate-accelerator-investment-terms-101",
       "published_on": "",
       "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:co-connect-app",
+      "title": "Google selects Co Connect App for its 2026 Australia and New Zealand AI accelerator",
+      "url": "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/",
+      "published_on": "2026-08-31",
+      "kind": "accelerator cohort"
+    },
+    {
+      "startup_id": "startup:co-connect-app",
+      "title": "Co Connect confirms its selection for the Google AI accelerator",
+      "url": "https://www.coconnectapp.com/article-google-startups-accelerator-2026.html",
+      "published_on": "2026-08-31",
+      "kind": "company announcement"
     },
     {
       "startup_id": "startup:crosscourtai",
@@ -27875,6 +28129,27 @@
       "title": "Tendor — Accelerator",
       "url": "https://www.startmate.com/writing/startmate-accelerator-investment-terms-101",
       "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:terria",
+      "title": "Google selects Terria for its 2026 Australia and New Zealand AI accelerator",
+      "url": "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/",
+      "published_on": "2026-08-31",
+      "kind": "accelerator cohort"
+    },
+    {
+      "startup_id": "startup:terria",
+      "title": "CSIRO announces Terria spin-out and completed financing",
+      "url": "https://www.csiro.au/en/news/All/News/2024/December/Terria-bites-into-billion-dollar-geospatial-tech-market",
+      "published_on": "2024-12-11",
+      "kind": "spin-out announcement"
+    },
+    {
+      "startup_id": "startup:terria",
+      "title": "Terria — Spin-out financing",
+      "url": "https://www.mseq.vc/news-and-insights/our-investment-in-terria-powering-the-next-generation-of-maps-and-digital-twins",
+      "published_on": "2024-12-11",
       "kind": "funding source"
     },
     {
