@@ -1,14 +1,14 @@
 # Programme coverage by state and type
 
-Generated 2026-11-29 from revision 9af296e8 by `npm run report:programme-coverage` (scripts/programme-coverage-report.mjs). Do not edit by hand.
+Generated 2026-11-29 from revision 6cd61de by `npm run report:programme-coverage` (scripts/programme-coverage-report.mjs). Do not edit by hand.
 
 Coverage for #80 (CRAWL-03): the reviewed programme source inventory in `data/program-sources.json` with scan completeness from `data/crawl-source-state.json`, and accepted (published) opportunities from `data/catalogue.json` counted by type and country scope. Opportunities carry country scope only, so state coverage is read from the sources: an AU-scoped opportunity applies in every state, and a state counts as covered when a reviewed state-specific source exists for it. Candidate counts are recorded per crawl run, not per state, and are not estimated here.
 
 ## Summary
 
-Reviewed programme sources: 17 (17 in scan state, 13 succeeded at least once, 4 currently failing). Published opportunities: 124 across 8 types. AU-scoped opportunities: 44. Scope unknown: 41.
+Reviewed programme sources: 21 (17 in scan state, 13 succeeded at least once, 4 currently failing). Published opportunities: 124 across 8 types. AU-scoped opportunities: 44. Scope unknown: 41.
 
-Australian states/territories with a state-specific reviewed source: 4 of 8. Recorded gaps: New South Wales, South Australia, Tasmania, Australian Capital Territory.
+Australian states/territories with a state-specific reviewed source: 8 of 8. Recorded gaps: none.
 
 ## Australian states and territories
 
@@ -16,13 +16,13 @@ National sources (scope "Australia", applying in every state): 1. AU-scoped oppo
 
 | State / territory | State-specific sources | Succeeded | Status |
 | --- | ---: | ---: | --- |
-| New South Wales | 0 | 0 | GAP — no state-specific reviewed source |
+| New South Wales | 1 | 0 | Covered |
 | Victoria | 2 | 2 | Covered |
 | Queensland | 1 | 1 | Covered |
-| South Australia | 0 | 0 | GAP — no state-specific reviewed source |
+| South Australia | 1 | 0 | Covered |
 | Western Australia | 2 | 2 | Covered |
-| Tasmania | 0 | 0 | GAP — no state-specific reviewed source |
-| Australian Capital Territory | 0 | 0 | GAP — no state-specific reviewed source |
+| Tasmania | 1 | 0 | Covered |
+| Australian Capital Territory | 1 | 0 | Covered |
 | Northern Territory | 2 | 0 | Covered |
 
 ## New Zealand
@@ -70,9 +70,13 @@ An opportunity counts once per country code in its scope list, so multi-country 
 | Google for Startups Asia Pacific accelerators (`google-apac`) | Asia Pacific | — | 2026-11-29 | 0 |
 | Australian grants and programmes finder (`au-grants`) | Australia | — | 2026-11-29 | 0 |
 | Startmate programmes and offerings (`startmate-offerings`) | Australia and New Zealand | — | 2026-11-29 | 0 |
+| Energy Innovation Fund ACT (`act-energy-innovation-fund`) | Australia: Australian Capital Territory | Australian Capital Territory | — | 0 |
+| NSW Government grants and funding finder (`nsw-grants-finder`) | Australia: New South Wales | New South Wales | — | 0 |
 | Ignite Program NT (`ignite-nt`) | Australia: Northern Territory | Northern Territory | — | 5 |
 | Ignite Program Guidelines (18 June 2026) (`ignite-nt-guidelines`) | Australia: Northern Territory | Northern Territory | — | 5 |
 | Female Founders Co-Investment Fund QLD (`qld-female-founders`) | Australia: Queensland | Queensland | 2026-11-29 | 0 |
+| Seed-Start Grant Program SA (`sa-seed-start`) | Australia: South Australia | South Australia | — | 0 |
+| Accelerating Trade Grant Program TAS (`tas-accelerating-trade`) | Australia: Tasmania | Tasmania | — | 0 |
 | Innovation Victoria accelerator programmes (`victoria-accelerators`) | Australia: Victoria | Victoria | 2026-11-29 | 0 |
 | Innovation Victoria pre-accelerator programmes (`victoria-pre-accelerators`) | Australia: Victoria | Victoria | 2026-11-29 | 0 |
 | Carbon Innovation Grants Program — Round 3 (`wa-carbon-innovation-grants-r3`) | Australia: Western Australia | Western Australia | 2026-11-29 | 0 |
