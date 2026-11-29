@@ -1431,29 +1431,87 @@ class WorkflowTests(unittest.TestCase):
         result=crawl.crawl_sites(catalogue,args,Fake())['results'][0]['pages']
         self.assertEqual([p['status'] for p in result],['ok','ok','ok'])
         self.assertEqual(result[2]['url'],'https://example.com/blocked')
-    def test_sites_revalidates_seed_with_stored_validators(self):
-        # Issue #77: a stored ETag on the source-state record is sent for
-        # the seed URL only, and a 304 becomes an ok, not-modified page.
-        seen=[]
+    def test_site_and_logo_extraction_need_a_body_even_with_stored_validators(self):
+        # Run 51 captured this Startmate structured-logo URL. The HTML is
+        # reconstructed and the conditional 304 simulated, not a live response.
+        home='https://www.startmate.com/'
+        asset=('https://cdn.prod.website-files.com/67a04d9737a8868afb7c6687/'
+               '68bbd2ddd9282a20f3dbe452_Untitled%20(98%20x%2098%20px)%20(256%20x%20256%20px).png')
+        control='https://example.com/'
+        home_html=('<title>Startmate</title><script type="application/ld+json">'
+                   +json.dumps({'@type':'Organization','name':'Startmate','logo':asset})
+                   +'</script><a href="/accelerator">Accelerator programme</a>').encode()
         class Fake:
-            delay=1
-            def request(self,url,*args,**kwargs):
-                seen.append((url,kwargs.get('validators')))
-                if kwargs.get('validators'):
-                    return 304,{'ETag':'"v1"'},b'',url
-                return 200,{'Content-Type':'text/html','ETag':'"v1"'},b'<title>Program</title>',url
-        catalogue={'opportunities':[{'id':'one','name':'One','url':'https://example.com/start','extra':[]}], 'partnerLeads':[]}
-        args=types.SimpleNamespace(only=[],approved=None,limit=0,follow=2,partners_only=False)
-        fresh=crawl.crawl_sites(catalogue,args,Fake())['results'][0]['pages']
-        self.assertEqual(fresh[0]['etag'],'"v1"')
-        self.assertFalse(fresh[0].get('not_modified',False))
-        state={'version':1,'sources':{'https://example.com/start':{'etag':'"v1"','last_modified':None,'consecutive_failures':0}}}
-        seen.clear()
-        resumed=crawl.crawl_sites(catalogue,args,Fake(),source_state=state)['results'][0]['pages']
-        self.assertEqual(seen,[('https://example.com/start',{'etag':'"v1"'})])
-        self.assertEqual(resumed[0]['status'],'ok')
-        self.assertEqual(resumed[0]['http_status'],304)
-        self.assertTrue(resumed[0]['not_modified'])
+            def __init__(self): self.calls=[]
+            def request(self,url,host,**kwargs):
+                self.calls.append((url,host,kwargs.get('validators')))
+                if kwargs.get('validators'): return 304,{},b'',url
+                if url==home: return 200,{'Content-Type':'text/html','ETag':'"v1"'},home_html,url
+                if url==home+'accelerator': return 200,{},b'<title>Accelerator</title>',url
+                if url==control: return 200,{},b'<title>Control</title>',url
+                raise AssertionError(url)
+        catalogue={'opportunities':[{'id':'startmate','name':'Startmate','url':home},
+                                     {'id':'control','name':'Control','url':control}], 'partnerLeads':[]}
+        state={'version':1,'sources':{home:{'etag':'"v1"','last_modified':'Wed, 01 Jan 2025 00:00:00 GMT',
+                                            'consecutive_failures':0}}}
+        with tempfile.TemporaryDirectory() as tmp:
+            for mode in ('sites','logos'):
+                with self.subTest(mode=mode):
+                    transport=Fake()
+                    args=types.SimpleNamespace(mode=mode,only=[],approved=None,limit=0,
+                                               follow=1,partners_only=False,out=Path(tmp),logo_limit=3)
+                    result=crawl.crawl_sites(catalogue,args,transport,source_state=state)
+                    rows={row['name']:row for row in result['results']}
+                    self.assertEqual([(p['url'],p['status']) for p in rows['Startmate']['pages']],
+                                     [(home,'ok'),(home+'accelerator','ok')])
+                    self.assertEqual(rows['Startmate']['pages'][0]['etag'],'"v1"')
+                    self.assertEqual(rows['Control']['pages'][0]['title'],'Control')
+                    self.assertCountEqual(transport.calls,[(home,'www.startmate.com',None),
+                        (home+'accelerator','www.startmate.com',None),(control,'example.com',None)])
+                    if mode=='logos':
+                        rows['Startmate']['asset_hosts']=['cdn.prod.website-files.com']
+                        with patch.object(crawl,'fetch_image_bytes',return_value=(b'test-png','png',asset)) as fetch:
+                            captured=crawl.stage_partner_logos(result,args,transport)['candidates']
+                        self.assertEqual([(row['url'],row['kind'],row['status'],row['review_required'])
+                                          for row in captured],[(asset,'structured-logo','captured',True)])
+                        self.assertEqual(fetch.call_count,1)
+
+    def test_sites_does_not_count_an_unsolicited_304_as_extracted_or_retry_it(self):
+        from scripts import crawl_sampling
+        url='https://example.com/start'
+        catalogue={'opportunities':[{'id':'one','name':'One','url':url}], 'partnerLeads':[]}
+        args=types.SimpleNamespace(only=[],approved=None,limit=0,follow=1,partners_only=False)
+        transport=types.SimpleNamespace(request=unittest.mock.Mock(return_value=(304,{},b'',url)))
+        state={'version':1,'sources':{url:{'etag':'"v1"','consecutive_failures':0}}}
+        result=crawl.crawl_sites(catalogue,args,transport,source_state=state)
+        transport.request.assert_called_once_with(url,'example.com')
+        page=result['results'][0]['pages'][0]
+        self.assertEqual((page['status'],page['reason']),('skipped','HTTP 304 without a saved page body'))
+        self.assertNotIn('logo_candidates',page)
+        crawl_sampling.record_run_outcomes(state,result['results'],[])
+        self.assertEqual(state['sources'][url]['last_failure_status'],304)
+        self.assertEqual(state['sources'][url]['consecutive_failures'],1)
+
+    def test_site_extraction_preserves_host_pause_after_429(self):
+        class Response:
+            status=429
+            headers={}
+            def __enter__(self): return self
+            def __exit__(self,*args): pass
+            def read(self,*args): raise AssertionError('a 429 body must not be read')
+        url='https://example.com/start'
+        catalogue={'opportunities':[{'id':'one','name':'One','url':url,
+                                     'extra':['https://example.com/terms']}], 'partnerLeads':[]}
+        args=types.SimpleNamespace(only=[],approved=None,limit=0,follow=1,partners_only=False)
+        transport=crawl.Transport()
+        state={'version':1,'sources':{url:{'etag':'"v1"','consecutive_failures':0}}}
+        with patch.object(crawl.socket,'getaddrinfo',return_value=[(0,0,0,'',('93.184.216.34',443))]), patch.object(transport.opener,'open',return_value=Response()) as request:
+            pages=crawl.crawl_sites(catalogue,args,transport,source_state=state)['results'][0]['pages']
+        self.assertEqual(request.call_count,1)
+        self.assertIsNone(request.call_args.args[0].get_header('If-none-match'))
+        self.assertIn('rate limited (429)',pages[0]['reason'])
+        self.assertIn('host paused after rate limit',pages[1]['reason'])
+
     def test_program_discovery_keeps_candidates_unapproved(self):
         class Fake:
             delay=1
