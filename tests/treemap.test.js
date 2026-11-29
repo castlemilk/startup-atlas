@@ -322,13 +322,13 @@ test('founder index covers the published graph without inventing photos (#415)',
   assert.equal(index.size,59,'every startup has recorded founders');
   const entries=[...index.values()].flat();
   assert.equal(entries.length,136);
-  assert.deepEqual(index.get('startup:terria').map(founder=>[founder.initials,founder.photo]).sort(),[['AB',''],['AS','']]);
+  assert.deepEqual(index.get('startup:terria').map(founder=>[founder.initials,founder.photo]).sort(),[['AB','./assets/portraits/ana-belgun.png'],['AS','./assets/portraits/amber-standley.png']]);
   assert.deepEqual(index.get('startup:co-connect-app').map(founder=>[founder.initials,founder.photo]),[['EB','']]);
-  assert.deepEqual(index.get('startup:tiliter').map(founder=>[founder.initials,founder.photo]).sort(),[['CS',''],['MH',''],['MK','']]);
+  assert.deepEqual(index.get('startup:tiliter').map(founder=>[founder.initials,founder.photo]).sort(),[['CS',''],['MH',''],['MK','./assets/portraits/martin-karafilis.png']]);
   assert.deepEqual(index.get('startup:kimia').map(founder=>[founder.initials,founder.photo]).sort(),[['FM',''],['SA','']]);
-  assert.equal(entries.filter(founder=>founder.photo).length,94,'photo entries match the graph-held portraits');
-  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,92,'across 92 distinct people');
-  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,48,'across 48 companies');
+  assert.equal(entries.filter(founder=>founder.photo).length,97,'photo entries match the graph-held portraits');
+  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,95,'across 95 distinct people');
+  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,50,'across 50 companies');
   const canva=index.get('startup:canva');
   assert.deepEqual(canva.map(founder=>founder.initials),['CA','CO','MP']);
   assert.ok(canva.every(founder=>founder.photo.endsWith('.png')));
