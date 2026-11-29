@@ -8,7 +8,11 @@ financing"). Those spellings joined the controlled vocabulary in
 ``scripts/backfill_structured_fields.py``. "Secondary" joined on the
 same basis later that day (Wise's source-stated secondary rounds).
 "SAFE" joined on 2026-11-27 on the same basis (the NRFC's verbatim
-"SAFE note" description of Emesent's July 2026 round). This test keeps them from
+"SAFE note" description of Emesent's July 2026 round). "Spin-out"
+joined on 2026-11-29 on the same basis (Main Sequence's verbatim
+"Spin-out financing" description of Terria's December 2024 round),
+while Tiliter's "Capital raise" was recorded as a stage-less spelling
+on the same day: it states that capital was raised, not a stage. This test keeps them from
 silently regressing: every committed round's ``stage_normalised`` must
 equal what the normaliser derives from its raw ``stage``, and any raw
 spelling that still maps to Unknown must be one of the known
@@ -44,6 +48,7 @@ STAGE_LESS_SPELLINGS = {
     'Funding round',
     'Funding round (stage not stated)',
     'Funding round (stage undisclosed)',
+        'Capital raise',
 }
 
 
@@ -63,6 +68,8 @@ class NormaliserSpellingTests(unittest.TestCase):
             backfill.normalise_stage('Strategic growth financing'), 'Growth')
         self.assertEqual(backfill.normalise_stage('Secondary'), 'Secondary')
         self.assertEqual(backfill.normalise_stage('SAFE note'), 'SAFE')
+                self.assertEqual(
+                                backfill.normalise_stage('Spin-out financing'), 'Spin-out')
 
     def test_stage_less_spellings_stay_unknown(self):
         for spelling in STAGE_LESS_SPELLINGS:
