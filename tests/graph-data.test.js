@@ -625,3 +625,29 @@ test('Gheorg keeps grants and accelerator selection separate from the reported S
     assert.ok(startup.profile_facts.some(fact => fact.key === key && fact.source.startsWith('https://')));
   }
 });
+
+test('Facere AI distinguishes its registration, disclosed backing and consortium grant from dated rounds', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:facere-ai';
+  const startup = graph.entities.find(row => row.id === id);
+  assert.ok(startup, 'reviewed Facere AI profile must be indexed');
+  assert.equal(startup.website, 'https://facere.ai/');
+  assert.ok(!Object.hasOwn(startup, 'founded_year'));
+  assert.deepEqual(startup.aliases, ['Facere Australia']);
+  for (const query of ['Facere AI', 'Facere Australia']) {
+    assert.equal(searchSnapshot(graph, query)[0].id, id);
+  }
+  const facts = new Map(startup.profile_facts.map(row => [row.key, row]));
+  assert.match(facts.get('australian-registration').value, /85 670 264 687.*10 August 2023.*not a verified founding/);
+  assert.match(facts.get('reported-launch-team-size').value, /fewer than 10.*not current headcount/);
+  assert.match(facts.get('impa-backing-disclosure').value, /does not specify a round stage/);
+  assert.match(facts.get('crc-p-round-19-hospital-workflow').value, /A\$2,995,205 consortium grant and A\$6,931,771 total project value/);
+  const edges = graph.edges.filter(row => row.to === id);
+  assert.deepEqual(edges.filter(row => row.kind === 'founded').map(row => row.from), ['person:bin-rong']);
+  assert.ok(!edges.some(row => row.kind === 'participated_in'));
+  assert.ok(!graph.funding_rounds.some(row => row.startup_id === id));
+  const articles = graph.articles.filter(row => row.startup_id === id);
+  assert.equal(articles.length, 3);
+  assert.equal(articles.find(row => row.kind === 'investor announcement').published_on, '2025-08-27');
+  assert.ok(!articles.find(row => row.kind === 'public funding').published_on);
+});
