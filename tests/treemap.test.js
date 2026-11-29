@@ -318,9 +318,9 @@ test('founder index applies the context evidence rules and derives initials (#41
 test('founder index covers the published graph without inventing photos (#415)',async()=>{
   const published=JSON.parse(await readFile('data/graph.json','utf8'));
   const index=model.indexFounders(published);
-  assert.equal(index.size,54,'every startup but one has recorded founders');
+  assert.equal(index.size,55,'every startup has recorded founders');
   const entries=[...index.values()].flat();
-  assert.equal(entries.length,124);
+  assert.equal(entries.length,128);
   assert.equal(entries.filter(founder=>founder.photo).length,94,'photo entries match the graph-held portraits');
   assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,92,'across 92 distinct people');
   assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,48,'across 48 companies');
