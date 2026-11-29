@@ -7404,7 +7404,7 @@
       "name": "Remi AI",
       "description": "Artificial intelligence research firm building AI and reinforcement-learning platforms for enterprise, including supply-chain, price-optimisation and demand-forecasting tools.",
       "source": "https://abr.business.gov.au/ABN/View/26608216306",
-      "reviewed_at": "2026-11-25",
+      "reviewed_at": "2026-11-29",
       "funding_rounds": [
         {
           "id": "remi-ai-2021-boab-accelerator",
@@ -7421,7 +7421,7 @@
           "amount": 1440000,
           "currency": "AUD",
           "source": "https://techboard.com.au/funded-february-2022/",
-          "note": "Techboard's February 2022 funding roundup (published 8 March 2022, citing Business News Australia) reported: 'Artesian backed Remi AI closes a $1.44m seed round'. Single trade-press source; no second corroborating report was found. The report describes Artesian as the backer without stating a lead/participant split, so Artesian is recorded as a participant, not a lead.",
+          "note": "Techboard reported the A$1.44m seed and identified Artesian as a backer, not necessarily lead. SmartCompany independently reported on 10 February 2022 that the seed had closed and interviewed co-founder Eamonn Barrett. Exact announcement and close dates are unverified.",
           "stage_normalised": "Seed",
           "participants": [
             "Artesian"
@@ -7463,10 +7463,85 @@
           "value": "Melbourne, Australia",
           "source": "https://itbrief.com.au/story/remi-ai-completes-external-capital-raise-looks-to-accelerate-growth",
           "reviewed_at": "2026-11-25"
+        },
+        {
+          "key": "reported-sale",
+          "label": "Reported sale",
+          "value": "Allunga Advisory’s biography of co-founder Eamonn Barrett says Remi AI was sold to a strategic buyer. The buyer, date, price and transaction structure are not disclosed; current operating status remains unverified.",
+          "source": "https://allungaadvisory.com.au/leadership/",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "founding-year-source-conflict",
+          "label": "Founding year unresolved",
+          "value": "The historical Gust profile gives January 2019, while Prosple reports 2014. The business name and ABN dates document administrative events, not a confirmed founding year.",
+          "source": "https://gust.com/companies/remi-pty-ltd",
+          "reviewed_at": "2026-11-29"
         }
       ],
       "hq_city": "Melbourne",
-      "hq_country": "Australia"
+      "hq_country": "Australia",
+      "founders": [
+        {
+          "name": "Eamonn Barrett",
+          "source": "https://allungaadvisory.com.au/leadership/",
+          "blurb": {
+            "text": "Co-founder of the Australian supply-chain software company Remi AI. SmartCompany identified Barrett as a co-founder in a February 2022 interview.",
+            "sources": [
+              "https://allungaadvisory.com.au/leadership/",
+              "https://gust.com/companies/remi-pty-ltd",
+              "https://www.smartcompany.com.au/retail/retail-tech-startups-raising-millions/"
+            ],
+            "verified_at": "2026-11-29"
+          }
+        },
+        {
+          "name": "Alasdair Hamilton",
+          "source": "https://gust.com/companies/remi-pty-ltd",
+          "blurb": {
+            "text": "Co-founder of Remi AI. The historical company team profile lists Hamilton as chief executive at the time of that profile; no current role is established.",
+            "sources": [
+              "https://gust.com/companies/remi-pty-ltd",
+              "https://au.prosple.com/graduate-employers/remi-ai",
+              "https://www.basspr.com.au/press-release/remi-ai-and-boab-ai-artesian-vc-partner-to-accelerate-supply-chain-ai"
+            ],
+            "verified_at": "2026-11-29"
+          }
+        },
+        {
+          "name": "Calum Hamilton",
+          "source": "https://gust.com/companies/remi-pty-ltd",
+          "blurb": {
+            "text": "Co-founder of Remi AI. The historical company team profile lists Hamilton as chief operating officer; the June 2021 company release identifies him as a partner.",
+            "sources": [
+              "https://gust.com/companies/remi-pty-ltd",
+              "https://au.prosple.com/graduate-employers/remi-ai",
+              "https://www.basspr.com.au/press-release/remi-ai-and-boab-ai-artesian-vc-partner-to-accelerate-supply-chain-ai"
+            ],
+            "verified_at": "2026-11-29"
+          }
+        },
+        {
+          "name": "Shahrad Jamshidi",
+          "source": "https://ee.sonoma.edu/lectures/fall-2019/machine-learning",
+          "blurb": {
+            "text": "Co-founder of Remi AI, described as a data scientist at the Australian company in a 2019 Sonoma State University lecture biography.",
+            "sources": [
+              "https://ee.sonoma.edu/lectures/fall-2019/machine-learning",
+              "https://gust.com/companies/remi-pty-ltd"
+            ],
+            "verified_at": "2026-11-29"
+          }
+        }
+      ],
+      "articles": [
+        {
+          "title": "SmartCompany reports Remi AI’s A$1.44 million seed had closed",
+          "url": "https://www.smartcompany.com.au/retail/retail-tech-startups-raising-millions/",
+          "published_on": "2022-02-10",
+          "kind": "funding coverage"
+        }
+      ]
     },
     {
       "name": "Fluency",
