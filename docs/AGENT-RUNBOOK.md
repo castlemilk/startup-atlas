@@ -324,3 +324,14 @@ retains four exact official links as review-only leads when the media
 room is already in the packet. It is a reconstruction of public link
 observations, not evidence that the crawler discovers or fetches that
 page on its own.
+
+### WA feasibility award rows
+
+The exact WA FHRI Stage 1 notice can emit one review-only Gheorg grant
+observation from its visible published table. The programme paragraph,
+ordered column labels, responsible entity, innovation lead and activity
+must agree. The A$50,000 is the listed award, not the programme-wide cap,
+another recipient's award, the separate Future Minds grant, a Stage 2
+award, a payment or a priced round. The URL path, visible publication date
+and footer update date differ; the extractor does not emit any event or
+publication date. This adds no approved source or network request.
