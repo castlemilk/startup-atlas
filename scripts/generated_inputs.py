@@ -72,6 +72,7 @@ DATA_FILES = [
     'data/partner-profiles.json',
     'data/partners-reviewed.json',
     'data/startup-research.json',
+    'data/startup-identity-aliases.json',
     'data/opportunities-added.json',
     'data/identity.json',
     'data/treemap-evidence.json',
@@ -85,7 +86,7 @@ MANIFEST_GLOB = ('web/assets/manifests', '*.json')
 
 # Optional inputs: recorded when present; appearing or disappearing after
 # generation is a change verification must catch, like any other.
-OPTIONAL = {'data/identity.json', 'data/treemap-evidence.json'}
+OPTIONAL = {'data/identity.json', 'data/treemap-evidence.json', 'data/startup-identity-aliases.json'}
 
 
 def closure_paths(root):

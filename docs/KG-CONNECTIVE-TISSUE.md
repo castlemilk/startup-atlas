@@ -557,3 +557,5 @@ def load_script(name, filename):
   your final handoff and keep going with the authorised build/test work
   in this repo (Ben's own Startup Atlas checkout; this build is explicitly
   authorised). Do not silently stop.
+
+Reviewed startup aliases are editorial declarations in `data/startup-identity-aliases.json`. Each declaration binds to an existing canonical startup ID and exact website, and cites a current sourced profile fact. These names feed search through the generated registry; they do not create or merge entities and are not editable through the hosted startup profile schema.
