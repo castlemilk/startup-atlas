@@ -496,6 +496,16 @@ LEAD_ACTION = re.compile(r'\bled' + ROUND_MODIFIERS + r'$')
 BACKING = re.compile(r'\b(?:portfolio|back(?:ed|ing|ers?)|invest(?:ors?|ments?)|participat\w*|led by)\b', re.I)
 BUCKETS = ('early_round_lead', 'mixed_financing_lead', 'round_lead', 'context', 'unmatched')
 
+# Exact retrospective in Loam Bio's issuer release reproduced by CEFC.
+# This is a saved-evidence lead, not a seed authorization, alias or round.
+ARCHIVED_SEED_RETROSPECTIVES = {
+    'https://www.cefc.com.au/media/media-release/'
+    'using-microbes-to-accelerate-carbon-removal-loam-bio-raises-aud-40m-series-a/': (
+        'loam bio', 'www.loambio.com',
+        'a99d6054b05abdfba3d668e1c383b8c198602f637f91f4dba54d9adc393d4d68',
+    ),
+}
+
 
 def includes_name(passage, normalized_name):
     return bool(normalized_name) and f' {normalized_name} ' in f' {name_key(passage)} '
@@ -1098,6 +1108,12 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 bucket, signals = classify(excerpt, names, reviewed_round=reviewed_round, reviewed_article=reviewed_article,
                                            search_result=acquisition == 'search_result',
                                            issuer_source=website_host(url) == host)
+                archive = ARCHIVED_SEED_RETROSPECTIVES.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and archive and archive[0] in names and archive[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) == archive[2]):
+                    bucket, signals = 'early_round_lead', [
+                        'round_mention', 'early_stage_mention', 'archived_issuer_retrospective',
+                    ]
                 if (issuer_excerpt and bucket == 'context' and 'backing_context' in signals
                         and issuer_investor_update(excerpt, names)):
                     signals.append('existing_round_investor_update')

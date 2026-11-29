@@ -136,6 +136,14 @@ grant remains context. The report retains observations for claim review. Check t
 event scope, amounts, stage, dates and investor attribution. Use the existing
 source approval process before adding a suggested document to the crawl scope.
 
+Loam Bio's October 2021 issuer release, reproduced by CEFC, is an
+exact saved-excerpt exception for a historical seed lead. It requires the
+reviewed Loam identity/host, the exact archive URL and matching text digest.
+Search snippets, paraphrases, similarly named organisations and modified
+excerpts do not qualify. The result is review-only: it does not add an alias,
+authorize fetching that archive, or infer the seed's close date. Use the
+contemporaneous June 2020 CEFC announcement as separate evidence.
+
 Complete saved issuer excerpts that explicitly pair the new capital with the
 expanded series total can carry `round_extension_amounts` in review context.
 The roles are `new_capital` and `expanded_total` for the stated `series`.
