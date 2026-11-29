@@ -328,10 +328,10 @@ test('founder index covers the published graph without inventing photos (#415)',
   assert.deepEqual(index.get('startup:countercurrent').map(founder=>[founder.initials,founder.photo]),[['SK','./assets/portraits/shane-keating.png']]);
   assert.deepEqual(index.get('startup:blunge').map(founder=>[founder.initials,founder.photo]).sort(),[['MN',''],['PS','./assets/portraits/petro-salema.png'],['SD',''],['TC','']]);
   assert.deepEqual(index.get('startup:rainstick').map(founder=>[founder.initials,founder.photo]).sort(),[['DL','./assets/portraits/darryl-lyons.png'],['MB','./assets/portraits/mic-black.png']]);
-  assert.deepEqual(index.get('startup:rossops').map(founder=>[founder.initials,founder.photo]).sort(),[['JW',''],['LE','']]);
-  assert.equal(entries.filter(founder=>founder.photo).length,105,'photo entries match the graph-held portraits');
-  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,103,'across 99 distinct people');
-  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,54,'across 53 companies');
+  assert.deepEqual(index.get('startup:rossops').map(founder=>[founder.initials,founder.photo]).sort(),[['JW','./assets/portraits/joshua-wyllie.png'],['LE','']]);
+  assert.equal(entries.filter(founder=>founder.photo).length,106,'photo entries match the graph-held portraits');
+  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,104,'across 99 distinct people');
+  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,55,'across 53 companies');
   assert.deepEqual(index.get('startup:bower').map(founder=>[founder.initials,founder.photo]).sort(),[['DL','./assets/portraits/david-lyon.png'],['JB','./assets/portraits/james-boysons.png'],['MM','./assets/portraits/michelle-macrae.png'],['RJ','./assets/portraits/renaud-joannes-boyau.png']]);
   assert.deepEqual(index.get('startup:totex-energy').map(founder=>[founder.initials,founder.photo]).sort(),[['BR',''],['BR',''],['MB','']]);
   const canva=index.get('startup:canva');
