@@ -461,3 +461,30 @@ test('Q-CTRL separates the Round 19 consortium grant from venture funding', asyn
     'q-ctrl-2018-seed', 'q-ctrl-2019-series-a', 'q-ctrl-2021-series-b', 'q-ctrl-2026-series-c',
   ]);
 });
+
+test('Bower preserves one sourced pre-seed, four founders and separate registry and operating locations', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:bower';
+  const company = graph.entities.find(e => e.id === id);
+  assert.equal(company.founded_year, 2025);
+  const facts = new Map(company.profile_facts.map(f => [f.key, f.value]));
+  assert.match(facts.get('operating-location'), /Gold Coast-based.*Google lists Bower on the Gold Coast/);
+  assert.match(facts.get('legal-operator'), /Benenota Pty Ltd \(ABN 60 691 836 085\)/);
+  assert.match(facts.get('business-registration'), /15 October 2025.*NSW 2481/);
+  assert.match(facts.get('google-cohort'), /does not establish an investment, grant or receipt of credits/);
+  const founders = graph.edges.filter(e => e.to === id && e.kind === 'founded').map(e => e.from).sort();
+  assert.deepEqual(founders, ['person:david-lyon','person:james-boysons','person:michelle-macrae','person:renaud-joannes-boyau']);
+  for (const founder of founders) {
+    const person = graph.entities.find(e => e.id === founder);
+    assert.match(person.socials[0].url, /^https:\/\/bowerlabs\.ai\/founders\//);
+  }
+  const [round, ...extra] = graph.funding_rounds.filter(r => r.startup_id === id);
+  assert.equal(extra.length, 0);
+  assert.deepEqual([round.id, round.stage_normalised, round.amount, round.currency, round.announced_on, round.lead_investor], [
+    'bower-2026-pre-seed','Pre-Seed',2000000,'AUD','2026-08-13','TEN13',
+  ]);
+  assert.deepEqual(round.participants, ['Admiralty Capital Group','Edale Capital','Yu Liu','Dean Kelly','Harry Uffindell','Emma Ferrier']);
+  assert.match(round.note, /same financing on 19 August.*strategic advisor/);
+  assert.ok(!('closed_on' in round));
+  assert.ok(!graph.edges.some(e => e.round_id === round.id), 'unresolved investor names stay textual');
+});
