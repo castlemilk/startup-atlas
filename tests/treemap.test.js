@@ -318,13 +318,13 @@ test('founder index applies the context evidence rules and derives initials (#41
 test('founder index covers the published graph without inventing photos (#415)',async()=>{
   const published=JSON.parse(await readFile('data/graph.json','utf8'));
   const index=model.indexFounders(published);
-  // Pins moved 54 -> 55 and 124 -> 128 when PR #724 recorded Remi AI's four
-  // founders: Remi AI was the last startup with none. None of the four has a
-  // photo, so the photo pins below (94 entries / 92 people / 48 companies)
-  // are unchanged — the index still invents no portraits.
-  assert.equal(index.size,55,'every startup has recorded founders');
+  // Terria adds two founder entries, Co Connect App adds one. No new
+  // rights-reviewed portraits accompanied either company.
+  assert.equal(index.size,57,'every startup has recorded founders');
   const entries=[...index.values()].flat();
-  assert.equal(entries.length,128);
+  assert.equal(entries.length,131);
+  assert.deepEqual(index.get('startup:terria').map(founder=>[founder.initials,founder.photo]).sort(),[['AB',''],['AS','']]);
+  assert.deepEqual(index.get('startup:co-connect-app').map(founder=>[founder.initials,founder.photo]),[['EB','']]);
   assert.equal(entries.filter(founder=>founder.photo).length,94,'photo entries match the graph-held portraits');
   assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,92,'across 92 distinct people');
   assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,48,'across 48 companies');
