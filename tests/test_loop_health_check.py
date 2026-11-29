@@ -504,5 +504,30 @@ class CoverageCheckTests(unittest.TestCase):
         self.assertEqual(scope['uncovered_ids'], ['startup:s3'])
 
 
+class HttpFetchTests(unittest.TestCase):
+    def test_truncated_body_raises_fetch_error_not_traceback(self):
+        # Live 29 Nov 2026: the index manifest and query-console fetches
+        # died mid-body and http.client.IncompleteRead escaped http_fetch,
+        # crashing the whole check. Callers only handle FetchError.
+        import http.client
+
+        class TruncatedResponse:
+            status = 200
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def read(self):
+                raise http.client.IncompleteRead(b'partial', 10)
+
+        with patch.object(health.urllib.request, 'urlopen',
+                          return_value=TruncatedResponse()):
+            with self.assertRaises(health.FetchError):
+                health.http_fetch('https://example.com/latest.json')
+
+
 if __name__ == '__main__':
     unittest.main()

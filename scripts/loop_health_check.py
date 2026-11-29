@@ -84,6 +84,7 @@ clock/git access through injectable callables, so tests need no network.
 """
 import argparse
 import hashlib
+import http.client
 import json
 import subprocess
 import sys
@@ -151,6 +152,13 @@ def http_fetch(url):
             return exc.code, b''
     except urllib.error.URLError as exc:
         raise FetchError(f'{url}: {exc.reason}') from exc
+    except (http.client.HTTPException, OSError) as exc:
+        # A truncated body (http.client.IncompleteRead, an HTTPException)
+        # or a connection reset mid-read must degrade to the callers'
+        # FetchError handling, not crash the whole health check with a
+        # traceback (observed live 29 Nov 2026 on the index manifest and
+        # query-console fetches).
+        raise FetchError(f'{url}: {exc}') from exc
 
 
 def _parse_ts(value):
