@@ -1,6 +1,6 @@
 # Media coverage report
 
-Generated 2026-11-29 from data revision 00ef5f3 by `npm run report:media-coverage` (#85).
+Generated 2026-11-29 from data revision 270826f by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the published graph — not from live fetches.
 
@@ -12,24 +12,23 @@ points to an existing local file; browser rendering is not tested.
 
 | Entity kind | Total | Discovered | Published | Downloaded | Approved | Graph-resolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Startup logos | 63 | 53 (84%) | 53 (84%) | 53 (84%) | 52 (83%) | 53 (84%) |
+| Startup logos | 63 | 54 (86%) | 54 (86%) | 54 (86%) | 53 (84%) | 54 (86%) |
 | Partner logos | 11 | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) |
 | Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) |
 | Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
 | Portraits (founders & partner people) | 169 | 127 (75%) | 121 (72%) | 121 (72%) | 121 (72%) | 121 (72%) |
 
-Public asset manifests on file: 264.
+Public asset manifests on file: 265.
 Graph-resolved can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
 
 ## Startup logos
 
-<details><summary>Not downloaded (10)</summary>
+<details><summary>Not downloaded (9)</summary>
 
 - PsiQuantum — no source-attributed image reference
 - Remi AI — no source-attributed image reference
-- Terria — no source-attributed image reference
 - Co Connect App — no source-attributed image reference
 - Tiliter — no source-attributed image reference
 - Kimia — no source-attributed image reference
