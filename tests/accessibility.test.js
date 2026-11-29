@@ -10,7 +10,9 @@ import { JSDOM } from 'jsdom';
 // levels, images with alt attributes, controls with labels, buttons and
 // links with discernible names, no positive tabindex and no duplicate ids.
 // The design-* pages are design-lab specimens, not the app surface, and are
-// out of scope. Manual keyboard/screen-reader journeys remain open on #93.
+// out of scope. The keyboard journeys are automated separately in
+// scripts/test-keyboard-journeys-browser.mjs (Deep Atlas checks lane);
+// only the manual screen-reader journeys remain open on #93.
 
 const rootUrl = new URL('../', import.meta.url);
 const APP_PAGES = [
