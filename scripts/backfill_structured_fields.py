@@ -141,8 +141,8 @@ _STAGE_EXACT = {
     'growth financing': 'Growth', 'strategic growth': 'Growth',
     'strategic growth financing': 'Growth',
     'secondary': 'Secondary', 'secondary round': 'Secondary',
-    'safe': 'SAFE', 'safe note': 'SAFE', 'safe note round': 'SAFE', 
-      'spin-out': 'Spin-out', 'spin-out financing': 'Spin-out', 
+    'safe': 'SAFE', 'safe note': 'SAFE', 'safe note round': 'SAFE',
+      'spin-out': 'Spin-out', 'spin-out financing': 'Spin-out',
       'spinout': 'Spin-out', 'spinout financing': 'Spin-out',
 }
 
