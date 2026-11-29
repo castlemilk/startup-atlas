@@ -476,7 +476,10 @@ test('Bower preserves one sourced pre-seed, four founders and separate registry 
   assert.deepEqual(founders, ['person:david-lyon','person:james-boysons','person:michelle-macrae','person:renaud-joannes-boyau']);
   for (const founder of founders) {
     const person = graph.entities.find(e => e.id === founder);
-    assert.match(person.socials[0].url, /^https:\/\/bowerlabs\.ai\/founders\//);
+    assert.match(person.website, /^https:\/\/bowerlabs\.ai\/founders\//);
+    assert.ok(person.blurb.sources.includes(person.website));
+    assert.ok(person.socials.some(link => link.url.startsWith('https://www.linkedin.com/in/')));
+    assert.ok(person.socials.every(link => link.url !== person.website), 'official bio does not render twice');
   }
   const [round, ...extra] = graph.funding_rounds.filter(r => r.startup_id === id);
   assert.equal(extra.length, 0);

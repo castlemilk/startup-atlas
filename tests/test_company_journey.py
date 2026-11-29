@@ -297,6 +297,42 @@ class CompanyJourneyTests(unittest.TestCase):
         self.assertEqual(list(crawl.observed_founder_profile_leads(
             company, [{**clean, 'status': 'error'}])), [])
 
+    def test_saved_bower_media_links_use_reviewed_roster(self):
+        fixture = json.loads((ROOT / 'tests/fixtures/bower-founder-bios-media.json').read_text())
+        overlay = json.loads((ROOT / 'data/startup-research.json').read_text())
+        company, = [row for row in overlay['startups'] if row['name'] == 'Bower']
+        host = company['website'].rstrip('/')
+        source = fixture['source_url']
+        observed = fixture['observations']
+        expected = {row['name']: host + row['href'] for row in observed}
+        body = ''.join(f'<a href="{row["href"]}">{row["link_text"]}</a>' for row in observed)
+        body += '''
+          <a href="/founders/michelle">Michelle</a>
+          <a href="/founders/michelle?campaign=press">Read full bio</a>
+          <a href="/founders/unknown">Read full bio</a>
+          <a href="https://bower.example/founders/michelle">Read full bio</a>
+        '''
+        media = {'status': 'ok', 'final_url': source, 'checked_at': fixture['observed_at'],
+                 **crawl.extract_page(html(body=body), source)}
+        self.assertTrue(set(expected.values()).issubset(
+            {row['url'] for row in media['profile_links']}))
+        rows = list(crawl.observed_founder_profile_leads(company, [media]))
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual({row['name']: row['candidate_url'] for row in rows}, expected)
+        self.assertTrue(all(row['review_required'] and row['source_url'] == source
+                            and row['link_text'] == 'Read full bio' for row in rows))
+        self.assertTrue(all('role' not in row and 'headshot_candidate' not in row for row in rows))
+
+        michelle = expected['Michelle MacRae']
+        negatives = {**company, 'founders': company['founders'] +
+                     [{'name': 'Unrelated Person', 'profile_url': michelle}]}
+        reduced = {name: url for name, url in expected.items() if url != michelle}
+        self.assertEqual({row['name']: row['candidate_url'] for row in
+                          crawl.observed_founder_profile_leads(negatives, [media])}, reduced)
+        already_observed = {'status': 'ok', 'final_url': michelle}
+        self.assertEqual({row['name']: row['candidate_url'] for row in
+                          crawl.observed_founder_profile_leads(company, [media, already_observed])}, reduced)
+
     def test_only_direct_safe_socials_and_explicit_person_images_are_staged(self):
         path = '/team/ada'
         socials = ['https://www.linkedin.com/in/ada-example/','https://www.linkedin.com.evil.test/in/ada',
