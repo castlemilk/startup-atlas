@@ -3,6 +3,8 @@ import { ServiceError, REPOSITORY, digest, readJson } from './common.mjs';
 import { validateStartupRecord, mergeStartup, startupSlug } from './startup-record.mjs';
 import { describeStartupRecord, startupEditIdentity, applyStartupEdit, prepareStartupEdit } from './startup-edit.mjs';
 
+const MAX_CATALOGUE_FILE_BYTES = 2_000_000;
+const CONTENTS_INLINE_LIMIT_BYTES = 1024 * 1024;
 const normalize = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 const stable = value => Array.isArray(value) ? value.map(stable) : value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(key => [key, stable(value[key])])) : value;
 const same = (a, b) => JSON.stringify(stable(a)) === JSON.stringify(stable(b));
@@ -97,13 +99,13 @@ function validatePartnerRecord(name, record) {
 }
 export class GitHubCatalogue {
   constructor(token, { fetcher = globalThis.fetch.bind(globalThis) } = {}) { this.token = token; this.fetcher = fetcher; }
-  async api(suffix, { method = 'GET', body, optional = false } = {}) {
+  async api(suffix, { method = 'GET', body, optional = false, rawFileBytes } = {}) {
     // Repository and endpoint selection are server-owned, never an arbitrary proxy.
     const target = `https://api.github.com/repos/${REPOSITORY}${suffix}`;
     let response;
     try {
       response = await this.fetcher(target, {
-        method, headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${this.token}`, 'Content-Type': 'application/json', 'User-Agent': 'Startup-Atlas-MCP', 'X-GitHub-Api-Version': '2026-03-10' },
+        method, headers: { Accept: rawFileBytes === undefined ? 'application/vnd.github+json' : 'application/vnd.github.raw+json', Authorization: `Bearer ${this.token}`, 'Content-Type': 'application/json', 'User-Agent': 'Startup-Atlas-MCP', 'X-GitHub-Api-Version': '2026-03-10' },
         body: body ? JSON.stringify(body) : undefined, redirect: 'manual', signal: AbortSignal.timeout(15000),
       });
     } catch {
@@ -113,7 +115,7 @@ export class GitHubCatalogue {
     if (response.status === 401) throw new ServiceError('CONNECT_GITHUB', 'GitHub authorization was revoked or expired. Reconnect GitHub.', 401);
     if (!response.ok) throw new ServiceError(response.status === 422 ? 'GITHUB_CONFLICT' : 'GITHUB_ERROR', `GitHub returned HTTP ${response.status}; no write was automatically retried.`, response.status === 422 ? 409 : 502);
     try {
-      const value = await readJson(response, 3000000);
+      const value = await readJson(response, rawFileBytes ?? 3_000_000);
       if (method !== 'GET') {
         const valid = suffix === '/git/trees' || suffix === '/git/commits' ? typeof value?.sha === 'string' && value.sha.length > 0 :
           suffix === '/git/refs' ? value?.ref === body?.ref :
@@ -129,9 +131,16 @@ export class GitHubCatalogue {
   }
   async file(file, ref) {
     if (!['data/catalogue.json', 'data/opportunities-added.json', 'data/partner-leads.json', 'data/partners-reviewed.json', 'data/graph.json', 'data/startup-research.json'].includes(file)) throw new ServiceError('INVALID_PATH', 'Only catalogue data files are available.');
-    const value = await this.api(`/contents/${file}?ref=${encodeURIComponent(ref)}`);
-    if (value.type !== 'file' || value.encoding !== 'base64' || value.size > 2000000) throw new ServiceError('INVALID_DATA', 'Catalogue data is not a supported bounded JSON file.');
-    return JSON.parse(decode(value.content));
+    const endpoint = `/contents/${file}?ref=${encodeURIComponent(ref)}`;
+    const value = await this.api(endpoint);
+    if (value?.type === 'file' && Number.isSafeInteger(value.size) && value.size > 0 && value.size <= MAX_CATALOGUE_FILE_BYTES) {
+      if (value.encoding === 'base64' && typeof value.content === 'string') return JSON.parse(decode(value.content));
+      // The Contents API omits inline bytes above 1 MiB. Fetch raw JSON
+      // from the same pinned endpoint, never a returned download URL.
+      if (value.encoding === 'none' && value.content === '' && value.size > CONTENTS_INLINE_LIMIT_BYTES)
+        return this.api(endpoint, { rawFileBytes: value.size });
+    }
+    throw new ServiceError('INVALID_DATA', 'Catalogue data is not a supported bounded JSON file.');
   }
   async snapshot(ref) {
     const head = ref ?? (await this.api('/git/ref/heads/main')).object.sha;
