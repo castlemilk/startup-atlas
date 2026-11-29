@@ -425,3 +425,25 @@ test('Blunge distinguishes announced backing, conditional SAFE, judged prize and
   assert.match(facts.get('ilab-pitch-prize-2024'), /A\$5,000 judged prize/);
   assert.match(facts.get('nextgen-reported-follow-on'), /does not establish that NextGen invested again/);
 });
+
+test('Rainstick keeps its SAFE separate from grant, investor disclosures and reported aggregate', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:rainstick';
+  const rounds = graph.funding_rounds.filter(r => r.startup_id === id);
+  assert.deepEqual(rounds.map(r => [r.id, r.stage_normalised, r.announced_on, r.amount, r.currency, r.participants]), [
+    ['rainstick-2025-rio-tinto-safe', 'SAFE', '2025-04-23', 315000, 'USD', ['Rio Tinto Ventures']],
+  ]);
+  assert.match(rounds[0].note, /March 2025/);
+  assert.ok(!('closed_on' in rounds[0]) && !('lead_investor' in rounds[0]));
+  assert.deepEqual(graph.edges.filter(e => e.to === id && e.kind === 'founded').map(e => e.from).sort(), [
+    'person:darryl-lyons', 'person:mic-black',
+  ]);
+  assert.ok(graph.edges.some(e => e.from === id && e.to === 'partner:main-sequence' && e.kind === 'supports'));
+  assert.ok(!graph.edges.some(e => e.round_id === rounds[0].id), 'unresolved Rio investment identity stays textual');
+  const company = graph.entities.find(e => e.id === id);
+  const facts = new Map(company.profile_facts.map(f => [f.key, f.value]));
+  assert.match(facts.get('industry-growth-program'), /A\$250,000 excluding GST.*A\$275,000 including GST.*6 March 2025.*same award/);
+  assert.match(facts.get('early-main-sequence'), /April 2023/);
+  assert.match(facts.get('better-bite-backing'), /11 March 2025/);
+  assert.match(facts.get('other-reported-investments'), /US\$755,000 in aggregate/);
+});
