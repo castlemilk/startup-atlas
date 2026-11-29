@@ -554,3 +554,28 @@ test('Merchmix keeps the dated third founder attribution separate from current f
     ['2025-09-05', '2026-05-19', '2026-07-23', '2026-08-31']);
   assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
 });
+
+test('Eyes of AI keeps grant, consortium budget and accelerator selection separate',async()=>{
+  const graph=JSON.parse(await readFile(new URL('../data/graph.json',import.meta.url),'utf8'));
+  const id='startup:eyes-of-ai';
+  const startup=graph.entities.find(x=>x.id===id);
+  const facts=new Map(startup.profile_facts.map(x=>[x.key,x]));
+  assert.match(facts.get('sydney-operating-base').value,/Sydney-based/);
+  const grant=facts.get('crc-p-round-17-perio-detect');
+  assert.match(grant.source,/^https:\/\/business\.gov\.au\//);
+  assert.match(grant.value,/A\$2\.2 million in CRC-P grant funding toward A\$6\.715 million in total project value/);
+  assert.match(grant.value,/does not specify each partner’s allocation or disbursement/);
+  assert.match(facts.get('crc-p-issuer-amount-conflict').value,/issuer’s About page calls A\$6\.7 million a grant/);
+  assert.match(facts.get('google-cohort').value,/does not establish a financing round/);
+  assert.ok(!graph.funding_rounds.some(x=>x.startup_id===id));
+  const founded=graph.edges.filter(x=>x.to===id&&x.kind==='founded');
+  assert.deepEqual(founded.map(x=>x.from).sort(),['person:khoa-le','person:sen-le']);
+  for(const edge of founded){
+    const person=graph.entities.find(x=>x.id===edge.from);
+    assert.ok(person.blurb.sources.includes(edge.source));
+    assert.deepEqual(person.socials.map(x=>x.source),['https://eyesofai.com/about']);
+    assert.equal(person.logo,'');
+  }
+  assert.deepEqual(graph.articles.filter(x=>x.startup_id===id).map(x=>x.published_on).sort(),
+    ['2023-05-15','2025-05-06','2025-08-28','2026-08-31']);
+});
