@@ -278,6 +278,19 @@ no second queue.
    do not verify rebuild or publication freshness. Check the crawl run's
    Build review queue step and review artifact separately.
 
+### Press-index links are review leads
+
+When a successful company-profile fetch lands on the canonical
+[Merchmix press index](https://merchmix.co/press), the collector can retain
+publisher-labelled Retail Technology Innovation Hub pilot coverage and EIN
+original wire links from the coverage list as `newsroom-link` candidates.
+The candidate keeps the requested URL and final index URL separately. It
+does not request the linked article, inherit the index listing date, count
+as an observed article, or imply investment. This rule adds no seed, follow
+slot, destination permission or change to published company data. The
+adapter applies only to Merchmix's current press structure; other third-party
+coverage still needs normal source review.
+
 ### Reviewed founder profile links
 
 A company profile or portrait packet can include a review-only
