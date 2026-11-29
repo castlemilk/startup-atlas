@@ -136,6 +136,13 @@ grant remains context. The report retains observations for claim review. Check t
 event scope, amounts, stage, dates and investor attribution. Use the existing
 source approval process before adding a suggested document to the crawl scope.
 
+The University of Auckland's RossOps profile has an exact saved-excerpt
+exception for fundraising context only. A reviewer first verified the
+subject on that page. The collector requires the reviewed RossOps name
+and issuer host, exact source URL, and matching saved text digest.
+This does not infer the currency, stage, transaction count, close date or
+participants, and does not authorize crawling or general pronoun resolution.
+
 Loam Bio's October 2021 issuer release, reproduced by CEFC, is an
 exact saved-excerpt exception for a historical seed lead. It requires the
 reviewed Loam identity/host, the exact archive URL and matching text digest.

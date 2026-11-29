@@ -507,6 +507,17 @@ ARCHIVED_SEED_RETROSPECTIVES = {
 }
 
 
+# Manually reviewed university profiles can carry unnamed retrospective
+# sentences. Pin the exact source, entity, issuer host and saved wording;
+# do not resolve pronouns across pages or treat the text as round terms.
+UNIVERSITY_FUNDRAISING_CONTEXT = {
+    'https://www.auckland.ac.nz/en/news/2026/05/11/nip-member-profile-loic-estier-rossops.html': (
+        'rossops', 'rossops.com',
+        'be07f11c9fb0f85ef2dd7a45b73e23cb9514a40b36a27d7ad443acb0adbdedc1',
+    ),
+}
+
+
 def includes_name(passage, normalized_name):
     return bool(normalized_name) and f' {normalized_name} ' in f' {name_key(passage)} '
 
@@ -1168,6 +1179,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     bucket, signals = 'early_round_lead', [
                         'round_mention', 'early_stage_mention', 'archived_issuer_retrospective',
                     ]
+                university = UNIVERSITY_FUNDRAISING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and university and university[0] in names and university[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) == university[2]):
+                    bucket, signals = 'context', ['university_fundraising_context']
                 if (acquisition == 'page_excerpt' and bucket == 'unmatched'
                         and investor_portfolio_backing(excerpt, url, host, names, capture['retrieved_on'])):
                     bucket, signals = 'context', ['investor_portfolio_backing']
