@@ -328,10 +328,10 @@ test('founder index covers the published graph without inventing photos (#415)',
   assert.deepEqual(index.get('startup:countercurrent').map(founder=>[founder.initials,founder.photo]),[['SK','./assets/portraits/shane-keating.png']]);
   assert.deepEqual(index.get('startup:blunge').map(founder=>[founder.initials,founder.photo]).sort(),[['MN',''],['PS','./assets/portraits/petro-salema.png'],['SD',''],['TC','']]);
   assert.deepEqual(index.get('startup:rainstick').map(founder=>[founder.initials,founder.photo]).sort(),[['DL','./assets/portraits/darryl-lyons.png'],['MB','./assets/portraits/mic-black.png']]);
-  assert.equal(entries.filter(founder=>founder.photo).length,101,'photo entries match the graph-held portraits');
-  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,99,'across 99 distinct people');
-  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,53,'across 53 companies');
-  assert.deepEqual(index.get('startup:bower').map(founder=>[founder.initials,founder.photo]).sort(),[['DL',''],['JB',''],['MM',''],['RJ','']]);
+  assert.equal(entries.filter(founder=>founder.photo).length,105,'photo entries match the graph-held portraits');
+  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,103,'across 99 distinct people');
+  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,54,'across 53 companies');
+  assert.deepEqual(index.get('startup:bower').map(founder=>[founder.initials,founder.photo]).sort(),[['DL','./assets/portraits/david-lyon.png'],['JB','./assets/portraits/james-boysons.png'],['MM','./assets/portraits/michelle-macrae.png'],['RJ','./assets/portraits/renaud-joannes-boyau.png']]);
   const canva=index.get('startup:canva');
   assert.deepEqual(canva.map(founder=>founder.initials),['CA','CO','MP']);
   assert.ok(canva.every(founder=>founder.photo.endsWith('.png')));
