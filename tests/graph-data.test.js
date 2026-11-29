@@ -405,5 +405,7 @@ test('CounterCurrent keeps two stage descriptions of the same financing separate
   assert.deepEqual(graph.edges.filter(e => e.round_id === round.id).map(e => [e.from, e.kind]), [['partner:investible','participated_in']]);
   assert.ok(graph.edges.some(e => e.to === id && e.from === 'person:shane-keating' && e.kind === 'founded'));
   const company = graph.entities.find(e => e.id === id);
-  assert.match(company.profile_facts.find(f => f.key === 'reported-grant-total').value, /aggregate/);
+  const profile = company.profile_facts.find(f => f.key === 'reported-financing-profile');
+  assert.match(profile.value, /A\$1\.4 million pre-seed raised and A\$800,000 in non-dilutive funding/);
+  assert.match(profile.value, /not entered as a new round/);
 });
