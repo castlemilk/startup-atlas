@@ -318,9 +318,9 @@ test('founder index applies the context evidence rules and derives initials (#41
 test('founder index covers the published graph without inventing photos (#415)',async()=>{
   const published=JSON.parse(await readFile('data/graph.json','utf8'));
   const index=model.indexFounders(published);
-  assert.equal(index.size,68,'every startup has recorded founders');
+  assert.equal(index.size,69,'every startup has recorded founders');
   const entries=[...index.values()].flat();
-  assert.equal(entries.length,158);
+  assert.equal(entries.length,160);
   assert.deepEqual(index.get('startup:terria').map(founder=>[founder.initials,founder.photo]).sort(),[['AB','./assets/portraits/ana-belgun.png'],['AS','./assets/portraits/amber-standley.png']]);
   assert.deepEqual(index.get('startup:co-connect-app').map(founder=>[founder.initials,founder.photo]),[['EB','']]);
   assert.deepEqual(index.get('startup:tiliter').map(founder=>[founder.initials,founder.photo]).sort(),[['CS',''],['MH',''],['MK','./assets/portraits/martin-karafilis.png']]);
@@ -336,6 +336,7 @@ test('founder index covers the published graph without inventing photos (#415)',
   assert.deepEqual(index.get('startup:totex-energy').map(founder=>[founder.initials,founder.photo]).sort(),[['BR','./assets/portraits/berlin-raj.png'],['BR','./assets/portraits/bosco-raj.png'],['MB','./assets/portraits/mailys-baerg.png']]);
   assert.deepEqual(index.get('startup:merchmix').map(founder=>[founder.initials,founder.photo]).sort(),[['AB','./assets/portraits/aneesh-bond.png'],['NB','./assets/portraits/nicola-bond.png']]);
   assert.deepEqual(index.get('startup:eyes-of-ai').map(founder=>[founder.initials,founder.photo]).sort(),[['KL',''],['SL','']]);
+  assert.deepEqual(index.get('startup:gheorg').map(founder=>[founder.initials,founder.photo]).sort(),[['DL',''],['LM','']]);
   const canva=index.get('startup:canva');
   assert.deepEqual(canva.map(founder=>founder.initials),['CA','CO','MP']);
   assert.ok(canva.every(founder=>founder.photo.endsWith('.png')));

@@ -602,3 +602,26 @@ test('Unseen resolves Exomnia and keeps Antler pre-seed separate from later head
   assert.deepEqual(graph.articles.filter(row=>row.startup_id===id).map(row=>row.published_on).sort(),
     ['2023-08-03','2024-04-04','2026-08-31']);
 });
+
+test('Gheorg keeps grants and accelerator selection separate from the reported SAFE', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:gheorg';
+  const startup = graph.entities.find(item => item.id === id);
+  assert.ok(startup);
+  assert.deepEqual(searchSnapshot(graph, 'Gheorg').filter(item => item.kind === 'startup').map(item => item.id), [id]);
+  const companyEdges = graph.edges.filter(edge => edge.to === id);
+  assert.deepEqual(companyEdges.filter(edge => edge.kind === 'founded').map(edge => edge.from).sort(),
+    ['person:dana-l-klein', 'person:louise-metcalf']);
+  assert.equal(companyEdges.filter(edge => edge.kind === 'participated_in').length, 0);
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.equal(rounds.length, 1);
+  assert.equal(rounds[0].id, 'gheorg-scully-foundation-safe');
+  assert.equal(rounds[0].stage_normalised, 'SAFE');
+  assert.deepEqual(rounds[0].participants, ['Scully Foundation']);
+  for (const key of ['amount', 'currency', 'announced_on', 'closed_on', 'lead_investor']) {
+    assert.ok(!(key in rounds[0]), `no inferred SAFE terms: ${key}`);
+  }
+  for (const key of ['future-minds-grant', 'nsw-mvp-grant', 'wa-fhri-award', 'google-cohort', 'mayo-cohort']) {
+    assert.ok(startup.profile_facts.some(fact => fact.key === key && fact.source.startsWith('https://')));
+  }
+});
