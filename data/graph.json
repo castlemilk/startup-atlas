@@ -6472,6 +6472,24 @@
       }
     },
     {
+      "id": "person:shane-keating",
+      "canonical_id": "person:shane-keating",
+      "aliases": [],
+      "kind": "person",
+      "name": "Shane Keating",
+      "source": "https://countercurrent.ai/about",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "CounterCurrent identifies Shane Keating as founder and CEO and as an associate professor of physical oceanography at UNSW Sydney.",
+        "sources": [
+          "https://countercurrent.ai/about"
+        ],
+        "verified_at": "2026-11-29"
+      }
+    },
+    {
       "id": "person:shyeon-delnawaz",
       "canonical_id": "person:shyeon-delnawaz",
       "aliases": [],
@@ -9751,6 +9769,52 @@
           "key": "accelerator-location",
           "label": "Accelerator roster location",
           "value": "Google lists Co Connect App in Perth.",
+          "source": "https://startup.google.com/programs/accelerator/australia-new-zealand/",
+          "reviewed_at": "2026-11-29"
+        }
+      ],
+      "socials": [],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:countercurrent",
+      "canonical_id": "startup:countercurrent",
+      "aliases": [],
+      "kind": "startup",
+      "name": "CounterCurrent",
+      "summary": "UNSW spin-out developing ocean forecasts and vessel-specific route guidance from satellite data and onboard sensors.",
+      "website": "https://countercurrent.ai/",
+      "source": "https://countercurrent.ai/about",
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "registered-entity",
+          "label": "Registered entity",
+          "value": "The issuer identifies itself as CounterCurrent Pty Ltd in its October 2025 trial release (https://countercurrent.ai/news/2025-10-22-aurora/). ABN 30 685 348 234 has been active since 14 March 2025. This is the ABN date, not a founding or spin-out date.",
+          "source": "https://abr.business.gov.au/ABN/View?id=30685348234",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "commercialisation-support",
+          "label": "Early research and commercialisation support",
+          "value": "CounterCurrent describes support through TRaCE’s Enterprise Academic Program and Lab to Market Fund and the UNSW Founders Climate 10x Accelerator. The dated financing announcement does not specify separate disbursement amounts for those milestones.",
+          "source": "https://countercurrent.ai/news/2026-02-12-preseedround/",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "reported-grant-total",
+          "label": "Reported non-dilutive grant total",
+          "value": "UNSW reports more than A$1 million in non-dilutive grants to date. Its portfolio page does not state an effective date or a grant-by-grant breakdown; this is an aggregate, not one grant or a venture round.",
+          "source": "https://www.unsw.edu.au/research/partner-with-us/investment-portfolio/counter-current",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "accelerator-location",
+          "label": "Google accelerator cohort",
+          "value": "Google lists CounterCurrent in Sydney in its 2026 Australia and New Zealand cohort. Cohort membership does not establish cash funding or cloud credits.",
           "source": "https://startup.google.com/programs/accelerator/australia-new-zealand/",
           "reviewed_at": "2026-11-29"
         }
@@ -13664,6 +13728,26 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:investible",
+      "to": "startup:countercurrent",
+      "kind": "participated_in",
+      "description": "Participated in Pre-Seed round",
+      "source": "https://countercurrent.ai/news/2026-02-12-preseedround/",
+      "round_id": "countercurrent-2026-02-pre-seed",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -21558,6 +21642,25 @@
       "stale": false
     },
     {
+      "from": "person:shane-keating",
+      "to": "startup:countercurrent",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://countercurrent.ai/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "person:shyeon-delnawaz",
       "to": "person:thien-long-tran",
       "kind": "co_founder",
@@ -25700,6 +25803,20 @@
       "lead_investor": "Startmate"
     },
     {
+      "startup_id": "startup:countercurrent",
+      "id": "countercurrent-2026-02-pre-seed",
+      "stage": "Pre-Seed",
+      "stage_normalised": "Pre-Seed",
+      "announced_on": "2026-02-12",
+      "amount_text": "$1.2 million (currency unspecified by the issuer)",
+      "source": "https://countercurrent.ai/news/2026-02-12-preseedround/",
+      "participants": [
+        "Investible",
+        "TRaCE"
+      ],
+      "note": "CounterCurrent and Investible (https://www.investible.com/blog/investment-notes-countercurrent) call the same co-investment pre-seed; TRaCE (https://trace.org.au/countercurrent-secures-seed-investment-from-trace-and-investible-to-scale-ai-shipping-solution/) calls it seed. The issuer did not specify the currency, a lead or the exact close date. Investible identifies its Climate Tech Fund as the investing vehicle. This round does not include the earlier non-dilutive funding reported by UNSW."
+    },
+    {
       "startup_id": "startup:crosscourtai",
       "id": "crosscourtai-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -27730,6 +27847,41 @@
       "kind": "company announcement"
     },
     {
+      "startup_id": "startup:countercurrent",
+      "title": "CounterCurrent announces a Southern Ocean routing trial aboard Douglas Mawson",
+      "url": "https://countercurrent.ai/news/2025-10-22-aurora/",
+      "published_on": "2025-10-22",
+      "kind": "announced trial"
+    },
+    {
+      "startup_id": "startup:countercurrent",
+      "title": "CounterCurrent — Pre-Seed",
+      "url": "https://countercurrent.ai/news/2026-02-12-preseedround/",
+      "published_on": "2026-02-12",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:countercurrent",
+      "title": "Google lists CounterCurrent in its 2026 Australia and New Zealand accelerator cohort",
+      "url": "https://startup.google.com/programs/accelerator/australia-new-zealand/",
+      "published_on": "",
+      "kind": "accelerator cohort"
+    },
+    {
+      "startup_id": "startup:countercurrent",
+      "title": "TRaCE describes its CounterCurrent co-investment",
+      "url": "https://trace.org.au/countercurrent-secures-seed-investment-from-trace-and-investible-to-scale-ai-shipping-solution/",
+      "published_on": "2026-02-12",
+      "kind": "programme investor announcement"
+    },
+    {
+      "startup_id": "startup:countercurrent",
+      "title": "Investible describes its CounterCurrent pre-seed investment",
+      "url": "https://www.investible.com/blog/investment-notes-countercurrent",
+      "published_on": "2026-02-12",
+      "kind": "investor announcement"
+    },
+    {
       "startup_id": "startup:crosscourtai",
       "title": "Automating the Hardest Shots of Investing: In conversation with Sai Naicker, CrossCourtAI",
       "url": "https://www.startmate.com/writing/automating-the-hardest-shots-of-investing-in-conversation-with-sai-naicker-crosscourtai",
@@ -29054,6 +29206,7 @@
     "participant 'T. Rowe Price' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'TELUS Ventures' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'TIAA Ventures' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'TRaCE' for round countercurrent-2026-02-pre-seed (CounterCurrent) has no matching partner lead; participated_in edge skipped",
     "participant 'TSG Consumer Partners' for round revolut-2020-series-d (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
