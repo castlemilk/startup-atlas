@@ -361,6 +361,38 @@ class UnmergeRegenerationTests(unittest.TestCase):
             self.assertEqual(self._build(temp, unmerges=[record]), split)
 
 
+class StartupAliasDeclarationTests(unittest.TestCase):
+    def test_aliases_require_canonical_website_and_live_fact_source(self):
+        home = 'https://reviewed.example/'
+        source = 'https://registry.example/record/42'
+        facts = [{'key': 'prior-name', 'source': source}]
+        record = {'name': 'New Name', 'website': home, 'profile_facts': facts}
+        good = {'website': home, 'aliases': ['Former Name'], 'source': source}
+        with tempfile.TemporaryDirectory() as temp:
+            data = Path(temp)
+            for name, content in [
+                ('partner-leads.json', []), ('partners-reviewed.json', {}),
+                ('partner-profiles.json', {}), ('startup-research.json', {'startups': [record]}),
+            ]:
+                (data / name).write_text(json.dumps(content))
+            aliases = data / 'startup-identity-aliases.json'
+            aliases.write_text(json.dumps({'startup:new-name': good}))
+            result = er.build_registry(data_dir=data)
+            self.assertEqual(result['entities']['startup:new-name']['aliases'], ['Former Name'])
+            self.assertNotIn('startup:former-name', result['entities'])
+            self.assertEqual(result['merges'], [])
+            for sid, declaration in [
+                ('startup:unrelated', good), ('startup:new-name', None),
+                ('startup:new-name', {**good, 'source': 'https://registry.example/else'}),
+                ('startup:new-name', {**good, 'website': 'https://other.example/'}),
+                ('startup:new-name', {**good, 'aliases': ['Former Name', 'former name']}),
+            ]:
+                with self.subTest(sid=sid, declaration=declaration):
+                    aliases.write_text(json.dumps({sid: declaration}))
+                    with self.assertRaises(ValueError):
+                        er.build_registry(data_dir=data)
+
+
 class SeedTests(unittest.TestCase):
     def test_registry_seed_is_structurally_sound(self):
         registry = er.build_registry()

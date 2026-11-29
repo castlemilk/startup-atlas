@@ -579,3 +579,26 @@ test('Eyes of AI keeps grant, consortium budget and accelerator selection separa
   assert.deepEqual(graph.articles.filter(x=>x.startup_id===id).map(x=>x.published_on).sort(),
     ['2023-05-15','2025-05-06','2025-08-28','2026-08-31']);
 });
+
+test('Unseen resolves Exomnia and keeps Antler pre-seed separate from later headlines',async()=>{
+  const graph=JSON.parse(await readFile(new URL('../data/graph.json',import.meta.url),'utf8'));
+  const id='startup:unseen';
+  const startup=graph.entities.find(row=>row.id===id);
+  assert.deepEqual(startup.aliases,['Exomnia']);
+  assert.equal(searchSnapshot(graph,'Exomnia')[0].id,id);
+  assert.ok(!graph.entities.some(row=>row.id==='startup:exomnia'));
+  const fact=startup.profile_facts.find(row=>row.key==='exomnia-legal-history');
+  assert.match(fact.source,/29661111744$/);
+  assert.match(fact.value,/23 December 2023/);
+  const rounds=graph.funding_rounds.filter(row=>row.startup_id===id);
+  assert.equal(rounds.length,1);
+  const [preseed]=rounds;
+  assert.equal(preseed.stage,'Pre-seed');
+  assert.deepEqual(preseed.participants,['Antler']);
+  assert.ok(['announced_on','closed_on','amount','currency','lead_investor'].every(key=>!Object.hasOwn(preseed,key)));
+  const edges=graph.edges.filter(row=>row.to===id);
+  assert.deepEqual(edges.filter(row=>row.kind==='founded').map(row=>row.from),['person:joanna-marsh','person:william-cosby']);
+  assert.deepEqual(edges.filter(row=>row.kind==='participated_in').map(row=>row.from),['partner:antler']);
+  assert.deepEqual(graph.articles.filter(row=>row.startup_id===id).map(row=>row.published_on).sort(),
+    ['2023-08-03','2024-04-04','2026-08-31']);
+});

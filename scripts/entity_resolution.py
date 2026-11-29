@@ -730,6 +730,10 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
     reviewed = load('partners-reviewed.json')
     profiles = load('partner-profiles.json')
     research = load('startup-research.json')
+    alias_file = 'startup-identity-aliases.json'
+    startup_aliases = load(alias_file) if (data_dir / alias_file).exists() else {}
+    if not isinstance(startup_aliases, dict):
+        raise ValueError(f'{alias_file} must contain an object keyed by canonical startup ID')
 
     entities = {}
     registry = {'version': REGISTRY_VERSION,
@@ -762,8 +766,25 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
     for startup in research.get('startups', []):
         key, basis = identity_key_for(
             'startup', website=startup.get('website'))
+        sid = f'startup:{slug(startup["name"])}'
+        has_declaration = sid in startup_aliases
+        declaration = startup_aliases.pop(sid, None)
+        aliases = []
+        if has_declaration:
+            if not isinstance(declaration, dict) or set(declaration) != {'website', 'aliases', 'source'}:
+                raise ValueError(f'Invalid startup alias declaration for {sid}')
+            aliases = declaration['aliases']
+            provenance = declaration['source']
+            if (not key or declaration['website'] != startup.get('website')
+                    or not isinstance(provenance, str) or not provenance.startswith('https://')
+                    or provenance not in {f.get('source') for f in startup.get('profile_facts', [])
+                                          if not f.get('superseded_by')}
+                    or not isinstance(aliases, list) or not 1 <= len(aliases) <= 10
+                    or any(not isinstance(a, str) or not a.strip() or len(a) > 200 or a.strip() != a
+                           for a in aliases) or len({a.casefold() for a in aliases}) != len(aliases)):
+                raise ValueError(f'Unbound or invalid startup alias declaration for {sid}')
         _add_entity(entities, 'startup', startup['name'], key, basis,
-                    updated_at=now)
+                    aliases=aliases, updated_at=now)
         for founder in startup.get('founders', []):
             linkedin = _person_linkedin(founder)
             key, basis = identity_key_for(
@@ -817,6 +838,9 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
                     'provider', website=sponsor.get('website'))
                 _add_entity(entities, 'provider', sponsor['name'], key,
                             basis, updated_at=now)
+
+    if startup_aliases:
+        raise ValueError(f'Unknown startup alias declaration: {next(iter(startup_aliases))}')
 
     # Human decisions last: approved review-queue merges replay on
     # top of the seed, so they survive every regeneration.
