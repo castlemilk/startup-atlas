@@ -59,7 +59,7 @@ CONTROLLED_STAGES = (
     'Pre-Seed', 'Seed', 'Pre-Series A', 'Series A', 'Series B', 'Series C',
     'Series D', 'Series E', 'Series F', 'Series G', 'Series H', 'Bridge',
     'Grant', 'Debt', 'Crowdfunding', 'IPO', 'Acquisition', 'Accelerator',
-    'Growth', 'Secondary', 'SAFE', 'Unknown',
+    'Growth', 'Secondary', 'SAFE', 'Spin-out', 'Unknown',
 )
 
 CONTROLLED_STATUSES = (
@@ -141,7 +141,9 @@ _STAGE_EXACT = {
     'growth financing': 'Growth', 'strategic growth': 'Growth',
     'strategic growth financing': 'Growth',
     'secondary': 'Secondary', 'secondary round': 'Secondary',
-    'safe': 'SAFE', 'safe note': 'SAFE', 'safe note round': 'SAFE',
+    'safe': 'SAFE', 'safe note': 'SAFE', 'safe note round': 'SAFE', 
+      'spin-out': 'Spin-out', 'spin-out financing': 'Spin-out', 
+      'spinout': 'Spin-out', 'spinout financing': 'Spin-out',
 }
 
 
