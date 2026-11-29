@@ -600,8 +600,8 @@ CRCP_REVIEWED_PROJECTS = {
 }
 
 
-class CrcpGrantTableParser(HTMLParser):
-    """Keep header/row/project evidence scoped to one named grantor table."""
+class VisibleGrantTableParser(HTMLParser):
+    """Collect bounded text only from a grantor-specific visible table scope."""
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -627,18 +627,7 @@ class CrcpGrantTableParser(HTMLParser):
             return
         frame = dict(tag=tag, hidden=hidden, capture=None if hidden else p.get('capture'),
                      main=p.get('main') or tag == 'main')
-        if not hidden and tag == 'div':
-            if frame['main'] and 'table-container' in classes:
-                frame['container'] = {'headings': [], 'tables': []}
-            elif 'container' in p:
-                if 'table-caption' in classes:
-                    frame['caption'] = p['container']
-                if 'table-styled' in classes:
-                    frame['table_wrapper'] = p['container']
-        if not hidden and tag == 'h2' and 'caption' in p:
-            frame.update(caption_owner=p['caption'], capture=[])
-        if not hidden and tag == 'table' and 'table_wrapper' in p:
-            frame.update(table_owner=p['table_wrapper'], table_rows=[])
+        self.grant_scope(tag, a, classes, p, frame)
         if not hidden and tag in ('thead', 'tbody') and 'table_rows' in p:
             frame['section_rows'] = p['table_rows']
         if not hidden and tag == 'tr' and 'section_rows' in p:
@@ -684,6 +673,23 @@ class CrcpGrantTableParser(HTMLParser):
                     self.containers.append(f['container'])
             break
 
+class CrcpGrantTableParser(VisibleGrantTableParser):
+    def grant_scope(self, tag, attrs, classes, p, frame):
+        if frame['hidden']:
+            return
+        if tag == 'div':
+            if frame['main'] and 'table-container' in classes:
+                frame['container'] = {'headings': [], 'tables': []}
+            elif 'container' in p:
+                if 'table-caption' in classes:
+                    frame['caption'] = p['container']
+                if 'table-styled' in classes:
+                    frame['table_wrapper'] = p['container']
+        if tag == 'h2' and 'caption' in p:
+            frame.update(caption_owner=p['caption'], capture=[])
+        if tag == 'table' and 'table_wrapper' in p:
+            frame.update(table_owner=p['table_wrapper'], table_rows=[])
+
     def evidence(self):
         if self.stopped:
             return []
@@ -720,6 +726,80 @@ class CrcpGrantTableParser(HTMLParser):
                                grant_amount=grant, total_project_value=total, currency='AUD',
                                project_period_as_listed=period, source_url=CRCP_RESULTS, review_required=True))
         return output
+
+
+WA_FHRI_NOTICE = ('https://fhrifund.health.wa.gov.au/News-and-Events/2022/06/20/'
+                  'Investment-in-innovation-projects-to-improve-mental-health-in-children-and-young-people')
+WA_FHRI_PROGRAMME = 'Innovation Challenge 2021: Child and Youth Mental Health'
+WA_FHRI_STAGE = ('More than $547,000 has been awarded to 11 innovation projects across Australia '
+                 f'through Stage 1 of the {WA_FHRI_PROGRAMME} program.')
+WA_FHRI_HEADERS = ('Innovation Lead', 'Responsible Entity', 'Innovation Feasibility Activity Title', 'Funding Awarded')
+WA_FHRI_GHEORG = ('Louise Metcalf', 'Gheorg Pty Ltd',
+                  'An AI enhanced mental health care app, delivering a collaborative, '
+                  'measurement based, dynamic care system for children')
+
+
+class WaFhriGrantTableParser(VisibleGrantTableParser):
+    """Read only the WA notice's visible Stage 1 table and reviewed row."""
+
+    def __init__(self):
+        super().__init__()
+        self.regions = 0
+        self.conflicting_canonical = False
+
+    def handle_starttag(self, tag, attributes):
+        if tag == 'link' and self.frames and self.frames[-1]['tag'] == 'head':
+            attrs = {key: value or '' for key, value in attributes}
+            if 'canonical' in attrs.get('rel', '').casefold().split():
+                href = attrs.get('href')
+                try:
+                    matches_notice = bool(href) and urljoin(WA_FHRI_NOTICE, href) == WA_FHRI_NOTICE
+                except ValueError:
+                    matches_notice = False
+                if not matches_notice:
+                    self.conflicting_canonical = True
+        super().handle_starttag(tag, attributes)
+
+    def grant_scope(self, tag, attrs, classes, parent, frame):
+        if frame['hidden']:
+            return
+        if tag == 'div' and attrs.get('id') == 'divMainContent' and attrs.get('role') == 'main':
+            frame['wa_main'] = True
+        elif tag == 'div' and 'news-content' in classes and any(f.get('wa_main') for f in self.frames):
+            frame['wa_article'] = True
+        elif tag == 'span' and attrs.get('id') == 'newsContent' and parent.get('wa_article'):
+            self.regions += 1
+            frame['container'] = {'headings': [], 'tables': [], 'invalid': False}
+        elif tag == 'p' and 'container' in parent and not parent['container']['headings']:
+            frame.update(caption_owner=parent['container'], capture=[])
+        elif tag == 'table' and 'container' in parent:
+            owner = parent['container']
+            if owner['headings'] != [WA_FHRI_STAGE]:
+                owner['invalid'] = True
+            frame.update(table_owner=owner, table_rows=[])
+        elif tag == 'table' and any('table_rows' in f for f in self.frames):
+            for f in reversed(self.frames):
+                if 'table_owner' in f:
+                    f['table_owner']['invalid'] = True
+                    break
+
+    def evidence(self):
+        if self.stopped or self.conflicting_canonical or self.regions != 1 or len(self.containers) != 1:
+            return []
+        owner, = self.containers
+        if owner['invalid'] or len(owner['tables']) != 1:
+            return []
+        rows, = owner['tables']
+        rows = [[(cell[0], ' '.join(cell[1].split())) if cell else None for cell in row] for row in rows]
+        if not 1 < len(rows) <= 30 or rows[0] != [('td', h) for h in WA_FHRI_HEADERS]:
+            return []
+        matches = [r for r in rows[1:] if len(r) >= 2 and r[1] == ('td', WA_FHRI_GHEORG[1])]
+        if len(matches) != 1 or matches[0] != [('td', v) for v in (*WA_FHRI_GHEORG, '$50,000')]:
+            return []
+        lead, recipient, activity = WA_FHRI_GHEORG
+        return [dict(kind='public-grant-selection', programme=WA_FHRI_PROGRAMME, programme_stage=1,
+                     innovation_lead=lead, responsible_entity=recipient, activity_title=activity,
+                     grant_amount=50000, currency='AUD', source_url=WA_FHRI_NOTICE, review_required=True)]
 
 
 class PageParser(HTMLParser):
@@ -802,7 +882,12 @@ class PageParser(HTMLParser):
             key=(a.get('property') or a.get('name') or a.get('itemprop') or '').lower(); val=a.get('content','').strip()
             if key and val and key not in self.meta: self.meta[key]=val[:2000]
         if tag=='link' and a.get('href'):
-            rel=a.get('rel','').lower(); self.links.append({'rel':rel,'url':urljoin(self.base,a['href'])})
+            try:
+                linked_url = urljoin(self.base, a['href'])
+            except ValueError:
+                pass  # Malformed head links are not URLs or crawl observations.
+            else:
+                self.links.append({'rel': a.get('rel', '').lower(), 'url': linked_url})
         if tag in ('header','nav'): self._brand_regions.append(tag)
         if tag=='footer': self._footer_depth+=1
         if tag=='a':
@@ -1199,8 +1284,13 @@ def extract_page(body,url,*,company_name=None):
     html=body.decode('utf-8','replace')
     parser=PageParser(url, company_locations=company_name is not None); parser.feed(html)
     grant_selections=[]
-    if url == CRCP_RESULTS and parser.article_markup.canonical_hint() == CRCP_RESULTS:
+    grant_parser=None
+    canonical=parser.article_markup.canonical_hint()
+    if url == CRCP_RESULTS and canonical == CRCP_RESULTS:
         grant_parser=CrcpGrantTableParser()
+    elif url == WA_FHRI_NOTICE and canonical in (None, '', WA_FHRI_NOTICE):
+        grant_parser=WaFhriGrantTableParser()
+    if grant_parser is not None:
         grant_parser.feed(html)
         grant_parser.close()
         grant_selections=grant_parser.evidence()
