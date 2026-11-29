@@ -1,6 +1,6 @@
 # Media coverage report
 
-Generated 2026-11-29 from data revision 1e97b5d9 by `npm run report:media-coverage` (#85).
+Generated 2026-11-29 from data revision 55fc6695 by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the published graph — not from live fetches.
 
@@ -12,20 +12,20 @@ points to an existing local file; browser rendering is not tested.
 
 | Entity kind | Total | Discovered | Published | Downloaded | Approved | Graph-resolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Startup logos | 69 | 56 (81%) | 56 (81%) | 56 (81%) | 55 (80%) | 56 (81%) |
+| Startup logos | 70 | 56 (80%) | 56 (80%) | 56 (80%) | 55 (79%) | 56 (80%) |
 | Partner logos | 11 | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) |
 | Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) |
 | Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
-| Portraits (founders & partner people) | 182 | 135 (74%) | 129 (71%) | 129 (71%) | 129 (71%) | 129 (71%) |
+| Portraits (founders & partner people) | 183 | 136 (74%) | 130 (71%) | 130 (71%) | 130 (71%) | 130 (71%) |
 
-Public asset manifests on file: 275.
+Public asset manifests on file: 276.
 Graph-resolved can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
 
 ## Startup logos
 
-<details><summary>Not downloaded (13)</summary>
+<details><summary>Not downloaded (14)</summary>
 
 - PsiQuantum — no source-attributed image reference
 - Remi AI — no source-attributed image reference
@@ -40,6 +40,7 @@ kind's own records do not carry.
 - Eyes of AI — no source-attributed image reference
 - Unseen — no source-attributed image reference
 - Gheorg — no source-attributed image reference
+- Facere AI — no source-attributed image reference
 
 </details>
 
@@ -171,10 +172,10 @@ Every entity has a downloaded local asset.
 - Samuel Davis (Blunge) — no source-attributed image reference
 - Mina Na (Blunge) — no source-attributed image reference
 - Tobias Chien (Blunge) — no source-attributed image reference
-- Loïc Estier (RossOps) — no source-attributed image reference
 - Khoa Le (Eyes of AI) — no source-attributed image reference
 - Sen Le (Eyes of AI) — no source-attributed image reference
 - Joanna Marsh (Unseen) — no source-attributed image reference
 - William Cosby (Unseen) — no source-attributed image reference
+- Bin Rong (Facere AI) — no source-attributed image reference
 
 </details>
