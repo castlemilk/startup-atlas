@@ -68,8 +68,8 @@ class NormaliserSpellingTests(unittest.TestCase):
             backfill.normalise_stage('Strategic growth financing'), 'Growth')
         self.assertEqual(backfill.normalise_stage('Secondary'), 'Secondary')
         self.assertEqual(backfill.normalise_stage('SAFE note'), 'SAFE')
-                self.assertEqual(
-                                backfill.normalise_stage('Spin-out financing'), 'Spin-out')
+        self.assertEqual(
+            backfill.normalise_stage('Spin-out financing'), 'Spin-out')
 
     def test_stage_less_spellings_stay_unknown(self):
         for spelling in STAGE_LESS_SPELLINGS:
