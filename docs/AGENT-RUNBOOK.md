@@ -278,6 +278,19 @@ no second queue.
    do not verify rebuild or publication freshness. Check the crawl run's
    Build review queue step and review artifact separately.
 
+### CRC Projects grant selections
+
+On the canonical Commonwealth CRC Projects results page, a saved sites
+packet can include `grant_selection_candidates` for reviewed project and
+lead identities. The round caption, relevant column headers and lead
+partner must match the grantor’s table. This keeps the consortium grant
+separate from the total project value for Eyes of AI (Round 17) and Q-CTRL
+(Round 19), even when their table labels differ. The source’s project
+period is not an announcement, close or payment date. These are
+review-only public support observations, not startup funding rounds or
+evidence of individual partner allocations. No new source is seeded or
+fetched by this extractor.
+
 ### Press-index links are review leads
 
 When a successful company-profile fetch lands on the canonical

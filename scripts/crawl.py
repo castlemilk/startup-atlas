@@ -587,6 +587,141 @@ class MerchmixPressMarkup:
             break
 
 
+CRCP_RESULTS = ('https://business.gov.au/grants-and-programs/cooperative-research-centres-'
+                'projects-crcp-grants/crc-projects-selection-round-outcomes')
+CRCP_HEADERS = {
+    17: ('Title', 'Partners*', 'Description', 'Start/End Date', 'Total Grant Amount', 'Total Project Value'),
+    19: ('Title', 'Partners*', 'Project description', 'Start/End Date**', 'Total Grant Amount', 'Total Project Value'),
+}
+# Bind to already reviewed projects, not every recipient on the government page.
+CRCP_REVIEWED_PROJECTS = {
+    17: ('Perio-Detect: AI-Powered Support Tool for Periodontal Screening', 'Eyes Of AI Pty Ltd'),
+    19: ('AI-enabled quantum sensors for low-cost and portable magnetic brain imaging', 'Q-CTRL Pty Ltd'),
+}
+
+
+class CrcpGrantTableParser(HTMLParser):
+    """Keep header/row/project evidence scoped to one named grantor table."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.frames = []
+        self.containers = []
+        self.stopped = False
+
+    def handle_starttag(self, tag, attributes):
+        if self.stopped:
+            return
+        a = {key: value or '' for key, value in attributes}
+        p = self.frames[-1] if self.frames else {}
+        classes = a.get('class', '').split()
+        hidden = (p.get('hidden') or tag in CompanyLocationMarkup.excluded | {'header', 'footer', 'aside'}
+                  or 'hidden' in a or a.get('aria-hidden', '').lower() == 'true'
+                  or LOCATION_HIDDEN_STYLE.search(a.get('style', '')))
+        if tag in VOID_TAGS:
+            if tag == 'br' and not hidden and p.get('capture') is not None and len(p['capture']) < 100:
+                p['capture'].append('\n')
+            return
+        if len(self.frames) == 128:
+            self.stopped = True
+            return
+        frame = dict(tag=tag, hidden=hidden, capture=None if hidden else p.get('capture'),
+                     main=p.get('main') or tag == 'main')
+        if not hidden and tag == 'div':
+            if frame['main'] and 'table-container' in classes:
+                frame['container'] = {'headings': [], 'tables': []}
+            elif 'container' in p:
+                if 'table-caption' in classes:
+                    frame['caption'] = p['container']
+                if 'table-styled' in classes:
+                    frame['table_wrapper'] = p['container']
+        if not hidden and tag == 'h2' and 'caption' in p:
+            frame.update(caption_owner=p['caption'], capture=[])
+        if not hidden and tag == 'table' and 'table_wrapper' in p:
+            frame.update(table_owner=p['table_wrapper'], table_rows=[])
+        if not hidden and tag in ('thead', 'tbody') and 'table_rows' in p:
+            frame['section_rows'] = p['table_rows']
+        if not hidden and tag == 'tr' and 'section_rows' in p:
+            frame.update(row_owner=p['section_rows'], cells=[])
+        if tag in ('th', 'td') and 'cells' in p:
+            frame.update(cell_owner=p['cells'], capture=[],
+                         cell_valid=not hidden and not {'colspan', 'rowspan'} & a.keys())
+        self.frames.append(frame)
+
+    def handle_startendtag(self, tag, attributes):
+        self.handle_starttag(tag, attributes)
+        if tag not in VOID_TAGS:
+            self.handle_endtag(tag)
+
+    def handle_data(self, value):
+        if self.stopped or not self.frames:
+            return
+        text = self.frames[-1].get('capture')
+        if text is not None and len(text) < 100:
+            text.append(re.sub(r'[\r\n]', ' ', value[:512]))
+
+    def handle_endtag(self, tag):
+        if self.stopped:
+            return
+        for i in range(len(self.frames)-1, -1, -1):
+            f = self.frames[i]
+            if f['tag'] != tag:
+                continue
+            proper_close = i == len(self.frames)-1
+            del self.frames[i:]
+            if 'cell_owner' in f and len(f['cell_owner']) < 7:
+                f['cell_owner'].append((tag, ''.join(f['capture'])) if proper_close and f['cell_valid'] else None)
+            elif 'row_owner' in f and len(f['row_owner']) < 301:
+                f['row_owner'].append(f['cells'] if proper_close else [])
+            elif 'caption_owner' in f and len(f['caption_owner']['headings']) < 2:
+                f['caption_owner']['headings'].append(' '.join(''.join(f['capture']).split()) if proper_close else '')
+            elif 'table_owner' in f and len(f['table_owner']['tables']) < 2:
+                f['table_owner']['tables'].append(f['table_rows'] if proper_close else [])
+            elif 'container' in f and proper_close:
+                if len(self.containers) == 64:
+                    self.stopped = True
+                else:
+                    self.containers.append(f['container'])
+            break
+
+    def evidence(self):
+        if self.stopped:
+            return []
+        output = []
+        for round_number, (title, legal_name) in CRCP_REVIEWED_PROJECTS.items():
+            caption = f'Successful CRC Projects Round {round_number}'
+            owners = [c for c in self.containers if caption in c['headings']]
+            if len(owners) != 1 or owners[0]['headings'] != [caption] or len(owners[0]['tables']) != 1:
+                continue
+            rows = owners[0]['tables'][0]
+            expected_header = [('th', k) for k in CRCP_HEADERS[round_number]]
+            if not 1 < len(rows) <= 300 or rows[0] != expected_header:
+                continue
+            matching = [row for row in rows[1:] if row and row[0] == ('td', title)]
+            if len(matching) != 1 or len(matching[0]) != len(expected_header):
+                continue
+            row = matching[0]
+            if any(cell is None or cell[0] != 'td' for cell in row):
+                continue
+            partners = [' '.join(v.split()) for v in row[1][1].splitlines() if v.strip()]
+            # The publisher specifies that the first listed partner is the lead.
+            if not partners or partners[0] != legal_name or len(partners) > 15:
+                continue
+            raw_amounts = [row[4][1].strip(), row[5][1].strip()]
+            if not all(re.fullmatch(r'\$[1-9][0-9]{0,2}(?:,[0-9]{3}){0,2}', v) for v in raw_amounts):
+                continue
+            grant, total = (int(v[1:].replace(',', '')) for v in raw_amounts)
+            period = ' '.join(row[3][1].split())
+            date_pattern = r'\d{1,2} [A-Za-z]{3,4} \d{4}'
+            if grant > total or not re.fullmatch(date_pattern + r' [–-] ' + date_pattern, period):
+                continue
+            output.append(dict(kind='public-grant-selection', programme_round=round_number,
+                               project_title=title, lead_partner=legal_name, other_project_partners=partners[1:],
+                               grant_amount=grant, total_project_value=total, currency='AUD',
+                               project_period_as_listed=period, source_url=CRCP_RESULTS, review_required=True))
+        return output
+
+
 class PageParser(HTMLParser):
     def __init__(self,base,*,company_locations=False):
         super().__init__(convert_charrefs=True); self.base=base; self.meta={}; self.links=[]; self.headings=[]
@@ -1061,7 +1196,14 @@ def profile_social_links(links):
     return found
 
 def extract_page(body,url,*,company_name=None):
-    parser=PageParser(url, company_locations=company_name is not None); parser.feed(body.decode('utf-8','replace'))
+    html=body.decode('utf-8','replace')
+    parser=PageParser(url, company_locations=company_name is not None); parser.feed(html)
+    grant_selections=[]
+    if url == CRCP_RESULTS and parser.article_markup.canonical_hint() == CRCP_RESULTS:
+        grant_parser=CrcpGrantTableParser()
+        grant_parser.feed(html)
+        grant_parser.close()
+        grant_selections=grant_parser.evidence()
     metadata={key:value for key,value in parser.meta.items() if key in ('description','keywords','author','logo','og:logo','og:url','og:title','og:description','og:site_name','og:image','og:type','og:locale','twitter:site','twitter:title','twitter:description','twitter:image','article:published_time','article:modified_time')}
     links=[]; seen=set()
     for link in parser.links:
@@ -1131,6 +1273,7 @@ def extract_page(body,url,*,company_name=None):
             **({'location_mentions': locations} if locations else {}),
             **({'press_link_bindings': parser.press_markup.links}
                if parser.press_markup and not parser.press_markup.stopped and parser.press_markup.links else {}),
+            **({'grant_selection_candidates': grant_selections} if grant_selections else {}),
             'tables':parser.tables,'article_markup':parser.article_markup.evidence()}
 
 def follow_links(extracted,base,max_follow):
