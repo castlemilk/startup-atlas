@@ -1,6 +1,6 @@
 # Media coverage report
 
-Generated 2026-11-29 from data revision 270826f by `npm run report:media-coverage` (#85).
+Generated 2026-11-29 from data revision 76cbe8a by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the published graph — not from live fetches.
 
@@ -12,30 +12,31 @@ points to an existing local file; browser rendering is not tested.
 
 | Entity kind | Total | Discovered | Published | Downloaded | Approved | Graph-resolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Startup logos | 63 | 54 (86%) | 54 (86%) | 54 (86%) | 53 (84%) | 54 (86%) |
+| Startup logos | 65 | 55 (85%) | 55 (85%) | 55 (85%) | 54 (83%) | 55 (85%) |
 | Partner logos | 11 | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) |
 | Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) |
 | Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
-| Portraits (founders & partner people) | 169 | 127 (75%) | 121 (72%) | 121 (72%) | 121 (72%) | 121 (72%) |
+| Portraits (founders & partner people) | 174 | 127 (73%) | 121 (70%) | 121 (70%) | 121 (70%) | 121 (70%) |
 
-Public asset manifests on file: 265.
+Public asset manifests on file: 266.
 Graph-resolved can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
 
 ## Startup logos
 
-<details><summary>Not downloaded (9)</summary>
+<details><summary>Not downloaded (10)</summary>
 
 - PsiQuantum — no source-attributed image reference
 - Remi AI — no source-attributed image reference
 - Co Connect App — no source-attributed image reference
-- Tiliter — no source-attributed image reference
 - Kimia — no source-attributed image reference
 - CounterCurrent — no source-attributed image reference
 - Blunge — no source-attributed image reference
 - Rainstick — no source-attributed image reference
 - Bower — no source-attributed image reference
+- RossOps — no source-attributed image reference
+- Totex Energy — no source-attributed image reference
 
 </details>
 
@@ -117,7 +118,7 @@ Every entity has a downloaded local asset.
 
 ## Portraits (founders & partner people)
 
-<details><summary>Not downloaded (48)</summary>
+<details><summary>Not downloaded (53)</summary>
 
 - Bill Bartee (Main Sequence) — reference is remote-only, no local asset published
 - Phoebe Pincus (Startmate) — reference is remote-only, no local asset published
@@ -167,5 +168,10 @@ Every entity has a downloaded local asset.
 - Samuel Davis (Blunge) — no source-attributed image reference
 - Mina Na (Blunge) — no source-attributed image reference
 - Tobias Chien (Blunge) — no source-attributed image reference
+- Loïc Estier (RossOps) — no source-attributed image reference
+- Joshua Wyllie (RossOps) — no source-attributed image reference
+- Berlin Raj (Totex Energy) — no source-attributed image reference
+- Bosco Raj (Totex Energy) — no source-attributed image reference
+- Mailys Baerg (Totex Energy) — no source-attributed image reference
 
 </details>
