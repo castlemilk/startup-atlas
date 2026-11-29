@@ -1,34 +1,39 @@
 # Media coverage report
 
-Generated 2026-11-28 from data revision 6e5455e by `npm run report:media-coverage` (#85).
+Generated 2026-11-29 from data revision e41eae5 by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the published graph — not from live fetches.
 
 Stages, per entity: **discovered** = a source-attributed image reference exists;
 **published** = the reference points at a repository-local asset; **downloaded** =
 that asset file exists in `web/`; **approved** = a public manifest covers it with
-identity and rights both approved; **rendered** = graph artwork for the entity
-resolves to an existing local file (no initials fallback).
+identity and rights both approved; **graph-resolved** = the matching graph artwork
+points to an existing local file; browser rendering is not tested.
 
-| Entity kind | Total | Discovered | Published | Downloaded | Approved | Rendered |
+| Entity kind | Total | Discovered | Published | Downloaded | Approved | Graph-resolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Startup logos | 55 | 53 (96%) | 53 (96%) | 53 (96%) | 52 (95%) | 53 (96%) |
+| Startup logos | 60 | 53 (88%) | 53 (88%) | 53 (88%) | 52 (87%) | 53 (88%) |
 | Partner logos | 11 | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) |
-| Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 82 (89%) |
+| Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) |
 | Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
-| Portraits (founders & partner people) | 146 | 104 (71%) | 98 (67%) | 98 (67%) | 98 (67%) | 98 (67%) |
+| Portraits (founders & partner people) | 159 | 119 (75%) | 113 (71%) | 113 (71%) | 113 (71%) | 113 (71%) |
 
-Public asset manifests on file: 241.
-Rendered can exceed a kind's own discovered count where the graph carries an image
+Public asset manifests on file: 256.
+Graph-resolved can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
 
 ## Startup logos
 
-<details><summary>Not downloaded (2)</summary>
+<details><summary>Not downloaded (7)</summary>
 
 - PsiQuantum — no source-attributed image reference
 - Remi AI — no source-attributed image reference
+- Terria — no source-attributed image reference
+- Co Connect App — no source-attributed image reference
+- Tiliter — no source-attributed image reference
+- Kimia — no source-attributed image reference
+- CounterCurrent — no source-attributed image reference
 
 </details>
 
@@ -110,21 +115,9 @@ Every entity has a downloaded local asset.
 
 ## Portraits (founders & partner people)
 
-<details><summary>Not downloaded (48)</summary>
+<details><summary>Not downloaded (46)</summary>
 
-- Elicia McDonald (Airtree) — no source-attributed image reference
-- Craig Blair (Airtree) — no source-attributed image reference
-- James Cameron (Airtree) — no source-attributed image reference
-- Jackie Vullinghs (Airtree) — no source-attributed image reference
-- Niki Scevak (Blackbird Ventures) — no source-attributed image reference
-- Paul Bassat (Square Peg) — no source-attributed image reference
 - Bill Bartee (Main Sequence) — reference is remote-only, no local asset published
-- Elaine Stead (Main Sequence) — no source-attributed image reference
-- Paul Naphtali (Rampersand) — no source-attributed image reference
-- Creel Price (Investible) — no source-attributed image reference
-- Jeremy Colless (Artesian) — no source-attributed image reference
-- Matt Clunies-Ross (Artesian) — no source-attributed image reference
-- John McCartney (Artesian) — no source-attributed image reference
 - Phoebe Pincus (Startmate) — reference is remote-only, no local asset published
 - Ben Simai (Startmate) — reference is remote-only, no local asset published
 - Emma Grife (Startmate) — reference is remote-only, no local asset published
@@ -160,5 +153,15 @@ Every entity has a downloaded local asset.
 - Thien Long Tran (Puralink) — no source-attributed image reference
 - Quan Pham (PI.EXCHANGE) — no source-attributed image reference
 - Amar Shah (Wayve) — no source-attributed image reference
+- Eamonn Barrett (Remi AI) — no source-attributed image reference
+- Alasdair Hamilton (Remi AI) — no source-attributed image reference
+- Calum Hamilton (Remi AI) — no source-attributed image reference
+- Shahrad Jamshidi (Remi AI) — no source-attributed image reference
+- Erin Bell (Co Connect App) — no source-attributed image reference
+- Christopher Sampson (Tiliter) — no source-attributed image reference
+- Marcel Herz (Tiliter) — no source-attributed image reference
+- Farid Mirmohseni (Kimia) — no source-attributed image reference
+- Sajjad Azami (Kimia) — no source-attributed image reference
+- Shane Keating (CounterCurrent) — no source-attributed image reference
 
 </details>
