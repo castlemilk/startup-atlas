@@ -536,3 +536,21 @@ test('Totex keeps the A$50,000 grant, early Startmate backing and later Google c
   assert.ok(!graph.articles.some(a => a.startup_id === id && a.kind === 'grant announcement' && a.published_on));
   assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
 });
+
+test('Merchmix keeps the dated third founder attribution separate from current founder links', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:merchmix';
+  const company = graph.entities.find(e => e.id === id);
+  const facts = new Map(company.profile_facts.map(f => [f.key, f.value]));
+  assert.equal(company.founded_year, 2024);
+  assert.match(facts.get('founding-and-offices'), /August 2024 in Sydney/);
+  assert.match(facts.get('dated-founder-attribution'), /Gemma Mowser.*September 2025.*Nicola and Aneesh Bond only.*do not explain/);
+  assert.match(facts.get('uk-registration'), /16735681.*23 September 2025.*does not establish the Australian operating entity/);
+  assert.match(facts.get('self-reported-size'), /11–50 employees.*not a verified headcount/);
+  assert.match(facts.get('google-cohort'), /equity-free.*does not establish an investment/);
+  assert.deepEqual(graph.edges.filter(e => e.to === id && e.kind === 'founded').map(e => e.from).sort(),
+    ['person:aneesh-bond', 'person:nicola-bond']);
+  assert.deepEqual(graph.articles.filter(a => a.startup_id === id).map(a => a.published_on).sort(),
+    ['2025-09-05', '2026-05-19', '2026-07-23', '2026-08-31']);
+  assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
+});
