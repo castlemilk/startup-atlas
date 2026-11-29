@@ -318,6 +318,10 @@ test('founder index applies the context evidence rules and derives initials (#41
 test('founder index covers the published graph without inventing photos (#415)',async()=>{
   const published=JSON.parse(await readFile('data/graph.json','utf8'));
   const index=model.indexFounders(published);
+  // Pins moved 54 -> 55 and 124 -> 128 when PR #724 recorded Remi AI's four
+  // founders: Remi AI was the last startup with none. None of the four has a
+  // photo, so the photo pins below (94 entries / 92 people / 48 companies)
+  // are unchanged — the index still invents no portraits.
   assert.equal(index.size,55,'every startup has recorded founders');
   const entries=[...index.values()].flat();
   assert.equal(entries.length,128);
