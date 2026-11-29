@@ -409,3 +409,19 @@ test('CounterCurrent keeps two stage descriptions of the same financing separate
   assert.match(profile.value, /A\$1\.4 million pre-seed raised and A\$800,000 in non-dilutive funding/);
   assert.match(profile.value, /not entered as a new round/);
 });
+
+test('Blunge distinguishes announced backing, conditional SAFE, judged prize and undated follow-on', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:blunge';
+  const rounds = graph.funding_rounds.filter(r => r.startup_id === id);
+  assert.deepEqual(rounds.map(r => [r.id, r.stage_normalised, r.announced_on, r.participants]), [
+    ['blunge-2025-nextgen-investment', 'Unknown', '2025-06-25', ['NextGen Ventures']],
+  ]);
+  assert.ok(!('amount' in rounds[0]) && !('amount_text' in rounds[0]) && !('lead_investor' in rounds[0]));
+  assert.ok(!graph.edges.some(e => e.round_id === rounds[0].id), 'unresolved investor name stays unlinked');
+  const company = graph.entities.find(e => e.id === id);
+  const facts = new Map(company.profile_facts.map(f => [f.key, f.value]));
+  assert.match(facts.get('ilab-safe-2024'), /A\$15,000.*condition three tranches/);
+  assert.match(facts.get('ilab-pitch-prize-2024'), /A\$5,000 judged prize/);
+  assert.match(facts.get('nextgen-reported-follow-on'), /does not establish that NextGen invested again/);
+});
