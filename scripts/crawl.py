@@ -520,6 +520,73 @@ class CompanyLocationMarkup:
             previous = (parent, position, text) if tag in self.headings else None
 
 
+MERCHMIX_PRESS = 'https://merchmix.co/press'
+MERCHMIX_PRESS_LINKS = {
+    'EIN Presswire (original release)': (
+        'www.einpresswire.com', re.compile(r'/article/[0-9]{9}/merchmix-[a-z0-9-]+')),
+    'Retail Technology Innovation Hub, Innovation of the Week': (
+        'retailtechinnovationhub.com',
+        re.compile(r'/home/[0-9]{4}/[0-9]{1,2}/[0-9]{1,2}/'
+                   r'retail-technology-innovation-of-the-week-[a-z0-9-]*-merchmix-[a-z0-9-]+')),
+}
+
+
+class MerchmixPressMarkup:
+    """Source-specific visible anchor bindings, not a frontier or article parser."""
+
+    def __init__(self):
+        self.frames = []
+        self.links = {}
+        self.stopped = False
+
+    def start(self, tag, attrs):
+        if self.stopped or tag in VOID_TAGS:
+            return
+        if len(self.frames) == 128:
+            self.stopped = True
+            return
+        parent = self.frames[-1] if self.frames else {}
+        hidden = (parent.get('hidden') or tag in CompanyLocationMarkup.excluded | {'header', 'footer', 'aside'}
+                  or 'hidden' in attrs or attrs.get('aria-hidden', '').lower() == 'true'
+                  or LOCATION_HIDDEN_STYLE.search(attrs.get('style', '')))
+        main = parent.get('main') or tag == 'main'
+        coverage = parent.get('coverage') or (main and tag == 'section' and attrs.get('id') == 'coverage')
+        in_row = coverage and (parent.get('in_row') or tag == 'li')
+        frame = {'tag': tag, 'hidden': hidden, 'main': main, 'coverage': coverage, 'in_row': in_row}
+        if tag == 'a' and in_row and not hidden:
+            frame.update(href=attrs.get('href', ''), label='')
+        self.frames.append(frame)
+
+    def data(self, value):
+        if self.stopped or not self.frames or self.frames[-1]['hidden']:
+            return
+        for frame in reversed(self.frames):
+            if frame['tag'] == 'a':
+                if 'label' in frame:
+                    frame['label'] += value[:max(0, 161-len(frame['label']))]
+                break
+
+    def end(self, tag):
+        if self.stopped:
+            return
+        for i in range(len(self.frames)-1, -1, -1):
+            frame = self.frames[i]
+            if frame['tag'] != tag:
+                continue
+            del self.frames[i:]
+            if len(self.links) >= 12 or 'label' not in frame:
+                break
+            label = ' '.join(frame['label'].split())
+            rule = MERCHMIX_PRESS_LINKS.get(label)
+            url = frame['href']
+            if rule and evidence_url(url, MERCHMIX_PRESS) == url:
+                parts = urlsplit(url)
+                host, article_path = rule
+                if parts.netloc == host and article_path.fullmatch(parts.path):
+                    self.links[url] = label
+            break
+
+
 class PageParser(HTMLParser):
     def __init__(self,base,*,company_locations=False):
         super().__init__(convert_charrefs=True); self.base=base; self.meta={}; self.links=[]; self.headings=[]
@@ -530,6 +597,7 @@ class PageParser(HTMLParser):
         self._brand_regions=[]; self._anchor_homes=[]; self._footer_depth=0
         self.tables=[]; self._table_depth=0; self._table=None; self._row=None; self._cell=None
         self.article_markup=ArticleMarkup(base)
+        self.press_markup = MerchmixPressMarkup() if base == MERCHMIX_PRESS and company_locations else None
         self.location_markup = CompanyLocationMarkup() if company_locations else None
         self._startmate_portfolio = startmate_portfolio_page(urlsplit(base))
         self.startmate_card_names = {}
@@ -558,6 +626,8 @@ class PageParser(HTMLParser):
         tag=tag.lower()
         if self.location_markup is not None:
             self.location_markup.start(tag, {key: value or '' for key, value in attrs})
+        if self.press_markup is not None:
+            self.press_markup.start(tag, {key: value or '' for key, value in attrs})
         if self._usv_pending_stream:
             if tag == 'template' and dict(attrs).get('id') == 'B:0':
                 self._usv_stream_boundaries += 1
@@ -661,6 +731,8 @@ class PageParser(HTMLParser):
         tag=tag.lower()
         if self.location_markup is not None:
             self.location_markup.end(tag)
+        if self.press_markup is not None:
+            self.press_markup.end(tag)
         if self._inactive:
             if tag==self._inactive[-1]: self._inactive.pop()
             return
@@ -743,6 +815,8 @@ class PageParser(HTMLParser):
     def handle_data(self,data):
         if self.location_markup is not None:
             self.location_markup.data(data)
+        if self.press_markup is not None:
+            self.press_markup.data(data)
         if self._usv_pending_stream and data.strip(): self._usv_pending_stream = False
         if self._inactive: return
         if self._ld and sum(map(len,self._ldbuf))<50_000: self._ldbuf.append(data)
@@ -1055,6 +1129,8 @@ def extract_page(body,url,*,company_name=None):
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
+            **({'press_link_bindings': parser.press_markup.links}
+               if parser.press_markup and not parser.press_markup.stopped and parser.press_markup.links else {}),
             'tables':parser.tables,'article_markup':parser.article_markup.evidence()}
 
 def follow_links(extracted,base,max_follow):
@@ -1846,6 +1922,19 @@ def observed_founder_profile_leads(company, pages):
                    'review_required': True}
 
 
+def observed_press_links(company, page):
+    source = page.get('final_url')
+    if (company['name'] != 'Merchmix' or company.get('website') != 'https://merchmix.co/'
+            or source != MERCHMIX_PRESS
+            or page.get('article_markup', {}).get('canonical_hint') != source):
+        return
+    for target, label in page.get('press_link_bindings', {}).items():
+        yield {'company': company['name'], 'kind': 'newsroom-link',
+               'candidate_url': target, 'link_text': label, 'source_url': source,
+               'requested_url': page.get('url', source), 'checked_at': page['checked_at'],
+               'status': 'not_fetched', 'review_required': True}
+
+
 def crawl_company_profiles(startups, args, transport, progress=None):
     # A separate mode keeps startup names out of the partner identity importer.
     # The approved CSV is mandatory; only already researched companies qualify.
@@ -1862,6 +1951,7 @@ def crawl_company_profiles(startups, args, transport, progress=None):
     for row in result['results']:
         company=known[row['name']]
         articles=[]
+        press_targets=set()
         for page in row['pages']:
             if page.get('status')=='ok':
                 result['candidates'].append(company_profile_observation(company,page))
@@ -1869,6 +1959,11 @@ def crawl_company_profiles(startups, args, transport, progress=None):
                 if article:
                     articles.append(article)
                 else:
+                    for link in observed_press_links(company,page):
+                        target=link['candidate_url']
+                        if target not in press_targets:
+                            press_targets.add(target)
+                            result['candidates'].append(link)
                     result['candidates'].extend(professional_bio_observations(company,page,asset_hosts[row['name']]))
         result['candidates'].extend(stage_newsroom_articles(row['name'],articles))
         result['candidates'].extend(observed_founder_profile_leads(company, row['pages']))
