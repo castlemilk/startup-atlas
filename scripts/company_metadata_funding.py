@@ -1086,6 +1086,38 @@ def investor_later_round(excerpt, names):
             and not RETROSPECTIVE_QUALIFIER.search(wording[match.end('issuer'):]))
 
 
+# A saved field excerpt from a single investor's portfolio card. Match the
+# canonical company path, title and outbound issuer host before surfacing a
+# review cue; an investor's reported month is not a round or a close date.
+PORTFOLIO_MONTHS = (
+    'january', 'february', 'march', 'april', 'may', 'june',
+    'july', 'august', 'september', 'october', 'november', 'december',
+)
+PORTFOLIO_CARD = re.compile(
+    rf"(?P<company>{ISSUER_NAME}) \| Invested \| (?P<month>{'|'.join(PORTFOLIO_MONTHS)}) "
+    r"(?P<year>(?:19|20)[0-9]{2}) \| Website \| (?P<website>https://[a-z0-9.-]+/?)",
+    re.I,
+)
+
+
+def investor_portfolio_backing(excerpt, url, host, names, retrieved_on):
+    match = PORTFOLIO_CARD.fullmatch(' '.join(excerpt.split()))
+    if not match:
+        return False
+    page = urlsplit(url)
+    company = name_key(match['company'])
+    linked_host = website_host(match['website'])
+    path = f"/portfolio/{company.replace(' ', '-')}"
+    issuer = (host or '').removeprefix('www.')
+    if (page.netloc not in ('mseq.vc', 'www.mseq.vc') or page.query or page.fragment
+            or company not in names or page.path not in (path, path + '/')
+            or issuer in ('', 'mseq.vc') or not linked_host
+            or linked_host.removeprefix('www.') != issuer):
+        return False
+    month = PORTFOLIO_MONTHS.index(match['month'].casefold()) + 1
+    return f"{match['year']}-{month:02d}" <= retrieved_on[:7]
+
+
 def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_articles=None):
     if not isinstance(captures, list) or len(captures) > 32:
         raise ValueError('Expected at most 32 saved captures per company')
@@ -1136,6 +1168,9 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     bucket, signals = 'early_round_lead', [
                         'round_mention', 'early_stage_mention', 'archived_issuer_retrospective',
                     ]
+                if (acquisition == 'page_excerpt' and bucket == 'unmatched'
+                        and investor_portfolio_backing(excerpt, url, host, names, capture['retrieved_on'])):
+                    bucket, signals = 'context', ['investor_portfolio_backing']
                 if (acquisition == 'page_excerpt' and bucket == 'context'
                         and signals == ['backing_context'] and investor_later_round(excerpt, names)):
                     bucket, signals = 'early_round_lead', [
