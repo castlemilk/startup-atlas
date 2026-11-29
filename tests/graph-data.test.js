@@ -392,3 +392,20 @@ test('programme relationship edges carry freshness and confidence from their che
     assert.equal(edge.confidence, expectedConfidence);
   }
 });
+
+test('CounterCurrent keeps two stage descriptions of the same financing separate from aggregate grants', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:countercurrent';
+  const [round, ...rest] = graph.funding_rounds.filter(r => r.startup_id === id);
+  assert.equal(rest.length, 0);
+  assert.deepEqual([round.stage_normalised, round.announced_on, round.participants], ['Pre-Seed', '2026-02-12', ['Investible','TRaCE']]);
+  assert.match(round.note, /calls it seed/);
+  assert.match(round.amount_text, /currency unspecified/);
+  assert.ok(!('amount' in round) && !('currency' in round) && !('lead_investor' in round));
+  assert.deepEqual(graph.edges.filter(e => e.round_id === round.id).map(e => [e.from, e.kind]), [['partner:investible','participated_in']]);
+  assert.ok(graph.edges.some(e => e.to === id && e.from === 'person:shane-keating' && e.kind === 'founded'));
+  const company = graph.entities.find(e => e.id === id);
+  const profile = company.profile_facts.find(f => f.key === 'reported-financing-profile');
+  assert.match(profile.value, /A\$1\.4 million pre-seed raised and A\$800,000 in non-dilutive funding/);
+  assert.match(profile.value, /not entered as a new round/);
+});
