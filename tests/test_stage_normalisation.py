@@ -12,7 +12,11 @@ same basis later that day (Wise's source-stated secondary rounds).
 joined on 2026-11-29 on the same basis (Main Sequence's verbatim
 "Spin-out financing" description of Terria's December 2024 round),
 while Tiliter's "Capital raise" was recorded as a stage-less spelling
-on the same day: it states that capital was raised, not a stage. This test keeps them from
+on the same day: it states that capital was raised, not a stage.
+"Early investment" joined the stage-less spellings on 2026-11-29 on
+the same basis (Blunge's 2025 NextGen Ventures round, landed in
+PR #744: the round's own note records that no named stage was
+stated — "early" describes timing, not a stage). This test keeps them from
 silently regressing: every committed round's ``stage_normalised`` must
 equal what the normaliser derives from its raw ``stage``, and any raw
 spelling that still maps to Unknown must be one of the known
@@ -49,6 +53,7 @@ STAGE_LESS_SPELLINGS = {
     'Funding round (stage not stated)',
     'Funding round (stage undisclosed)',
         'Capital raise',
+    'Early investment',
 }
 
 
