@@ -491,3 +491,28 @@ test('Bower preserves one sourced pre-seed, four founders and separate registry 
   assert.ok(!('closed_on' in round));
   assert.ok(!graph.edges.some(e => e.round_id === round.id), 'unresolved investor names stay textual');
 });
+
+test('RossOps distinguishes a project prize, reported early fundraising, a fund portfolio and programme membership', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:rossops';
+  const company = graph.entities.find(e => e.id === id);
+  assert.equal(company.founded_year, 2024);
+  assert.equal(company.website, 'https://rossops.com/');
+  const facts = new Map(company.profile_facts.map(f => [f.key, f.value]));
+  assert.match(facts.get('legal-operator'), /ROSS IO Limited.*NZBN and incorporation date are not verified/);
+  assert.match(facts.get('founding-and-base'), /December 2024.*Auckland/);
+  assert.match(facts.get('velocity-2024-project-prize'), /placed second.*\$15,000 prize.*not the whole \$100,000/);
+  assert.match(facts.get('university-reported-early-raise'), /\$1 million.*did not specify the currency.*whether this was one round/);
+  assert.match(facts.get('phase-one-fund-i-portfolio'), /Fund I portfolio.*does not disclose.*participation/);
+  assert.match(facts.get('google-cohort'), /not evidence of a Google investment/);
+  assert.ok(graph.articles.some(a => a.startup_id === id && a.published_on === '2024-10-17' && a.kind === 'competition result'));
+  const founders = graph.edges.filter(e => e.to === id && e.kind === 'founded').map(e => e.from).sort();
+  assert.deepEqual(founders, ['person:joshua-wyllie', 'person:loic-estier']);
+  for (const founder of founders) {
+    const person = graph.entities.find(e => e.id === founder);
+    assert.equal(person.socials[0].source, 'https://rossops.com/about');
+    assert.ok(!person.logo, 'no unlicensed headshot in the intake');
+  }
+  assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
+  assert.ok(!graph.edges.some(e => (e.to === id || e.from === id) && e.round_id));
+});
