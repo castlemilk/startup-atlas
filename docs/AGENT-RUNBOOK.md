@@ -289,3 +289,12 @@ image observations are unchanged. This does not establish new people,
 roles, image identity, portrait usage permission or a download. Profile
 pages already fetched successfully, conflicting names for the same
 target, and query/fragment references don't create an unvisited lead.
+
+Record a reviewed official founder bio in the founder's `profile_url`
+and keep third-party socials separately. A link saved only in
+`socials` is not a reviewed roster target for this collector. The
+[Bower media-room replay](../tests/fixtures/bower-founder-bios-media.json)
+retains four exact official links as review-only leads when the media
+room is already in the packet. It is a reconstruction of public link
+observations, not evidence that the crawler discovers or fetches that
+page on its own.
