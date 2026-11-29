@@ -318,15 +318,16 @@ test('founder index applies the context evidence rules and derives initials (#41
 test('founder index covers the published graph without inventing photos (#415)',async()=>{
   const published=JSON.parse(await readFile('data/graph.json','utf8'));
   const index=model.indexFounders(published);
-  assert.equal(index.size,61,'every startup has recorded founders');
+  assert.equal(index.size,62,'every startup has recorded founders');
   const entries=[...index.values()].flat();
-  assert.equal(entries.length,141);
+  assert.equal(entries.length,143);
   assert.deepEqual(index.get('startup:terria').map(founder=>[founder.initials,founder.photo]).sort(),[['AB','./assets/portraits/ana-belgun.png'],['AS','./assets/portraits/amber-standley.png']]);
   assert.deepEqual(index.get('startup:co-connect-app').map(founder=>[founder.initials,founder.photo]),[['EB','']]);
   assert.deepEqual(index.get('startup:tiliter').map(founder=>[founder.initials,founder.photo]).sort(),[['CS',''],['MH',''],['MK','./assets/portraits/martin-karafilis.png']]);
   assert.deepEqual(index.get('startup:kimia').map(founder=>[founder.initials,founder.photo]).sort(),[['FM',''],['SA','']]);
   assert.deepEqual(index.get('startup:countercurrent').map(founder=>[founder.initials,founder.photo]),[['SK','']]);
   assert.deepEqual(index.get('startup:blunge').map(founder=>[founder.initials,founder.photo]).sort(),[['MN',''],['PS','./assets/portraits/petro-salema.png'],['SD',''],['TC','']]);
+  assert.deepEqual(index.get('startup:rainstick').map(founder=>[founder.initials,founder.photo]).sort(),[['DL',''],['MB','']]);
   assert.equal(entries.filter(founder=>founder.photo).length,98,'photo entries match the graph-held portraits');
   assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,96,'across 96 distinct people');
   assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,51,'across 51 companies');
