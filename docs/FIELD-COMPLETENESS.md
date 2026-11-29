@@ -1,39 +1,39 @@
 # Field completeness and freshness
 
-Generated 2026-11-27 from revision 171d28f by `npm run report:field-completeness` (scripts/field-completeness-report.mjs). Do not edit by hand.
+Generated 2026-11-29 from revision 52444b1 by `npm run report:field-completeness` (scripts/field-completeness-report.mjs). Do not edit by hand.
 
 Field-level completeness for #89 (OPS-01): per reviewed entity kind, the share of records carrying each field, counted against the records in the reviewed files (observed denominators). Freshness buckets each record's review stamp by age at the report date: fresh ≤ 7 days, recent 8–30 days, stale > 30 days.
 
 ## Startups (startup-research.json)
 
-Records: 55
+Records: 61
 
-Freshness: 55 fresh, 0 recent, 0 stale, 0 undated.
+Freshness: 61 fresh, 0 recent, 0 stale, 0 undated.
 
 | Field | Present | Total | % |
 | --- | ---: | ---: | ---: |
-| description | 55 | 55 | 100 |
-| website | 54 | 55 | 98.2 |
-| founded_year | 25 | 55 | 45.5 |
-| hq_city | 51 | 55 | 92.7 |
-| hq_country | 51 | 55 | 92.7 |
-| source | 55 | 55 | 100 |
-| founders (≥1) | 54 | 55 | 98.2 |
-| funding_rounds (≥1) | 53 | 55 | 96.4 |
-| profile_facts (≥1) | 55 | 55 | 100 |
-| articles (≥1) | 33 | 55 | 60 |
+| description | 61 | 61 | 100 |
+| website | 60 | 61 | 98.4 |
+| founded_year | 28 | 61 | 45.9 |
+| hq_city | 56 | 61 | 91.8 |
+| hq_country | 57 | 61 | 93.4 |
+| source | 61 | 61 | 100 |
+| founders (≥1) | 61 | 61 | 100 |
+| funding_rounds (≥1) | 58 | 61 | 95.1 |
+| profile_facts (≥1) | 61 | 61 | 100 |
+| articles (≥1) | 41 | 61 | 67.2 |
 
 ## Founders (across startups)
 
-Records: 123
+Records: 141
 
 | Field | Present | Total | % |
 | --- | ---: | ---: | ---: |
-| linkedin | 83 | 123 | 67.5 |
-| photo_url | 67 | 123 | 54.5 |
-| blurb | 123 | 123 | 100 |
-| socials (≥1) | 117 | 123 | 95.1 |
-| source | 123 | 123 | 100 |
+| linkedin | 98 | 141 | 69.5 |
+| photo_url | 98 | 141 | 69.5 |
+| blurb | 139 | 141 | 98.6 |
+| socials (≥1) | 124 | 141 | 87.9 |
+| source | 141 | 141 | 100 |
 
 ## Partners (partners-reviewed.json)
 
@@ -56,8 +56,8 @@ Records: 22
 | --- | ---: | ---: | ---: |
 | role | 22 | 22 | 100 |
 | source | 22 | 22 | 100 |
-| photo | 10 | 22 | 45.5 |
-| linkedin | 4 | 22 | 18.2 |
+| photo | 22 | 22 | 100 |
+| linkedin | 21 | 22 | 95.5 |
 
 ## Partner-profile companies (partner-profiles.json)
 
