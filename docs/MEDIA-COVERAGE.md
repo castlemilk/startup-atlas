@@ -1,6 +1,6 @@
 # Media coverage report
 
-Generated 2026-11-29 from data revision fb1240f by `npm run report:media-coverage` (#85).
+Generated 2026-11-29 from data revision 00ef5f3 by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the published graph — not from live fetches.
 
@@ -16,9 +16,9 @@ points to an existing local file; browser rendering is not tested.
 | Partner logos | 11 | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) |
 | Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) |
 | Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
-| Portraits (founders & partner people) | 169 | 127 (75%) | 121 (72%) | 121 (72%) | 120 (71%) | 121 (72%) |
+| Portraits (founders & partner people) | 169 | 127 (75%) | 121 (72%) | 121 (72%) | 121 (72%) | 121 (72%) |
 
-Public asset manifests on file: 263.
+Public asset manifests on file: 264.
 Graph-resolved can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
@@ -168,11 +168,5 @@ Every entity has a downloaded local asset.
 - Samuel Davis (Blunge) — no source-attributed image reference
 - Mina Na (Blunge) — no source-attributed image reference
 - Tobias Chien (Blunge) — no source-attributed image reference
-
-</details>
-
-<details><summary>Downloaded but not manifest-approved (1)</summary>
-
-- Shane Keating (CounterCurrent) — no public asset manifest
 
 </details>
