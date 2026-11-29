@@ -85,6 +85,8 @@ test('markdown renders the stage table and stall lists', () => {
   const md = renderMediaCoverageMarkdown(buildMediaCoverage(fixture()), { generatedAt: '2026-11-26', revision: 'abc123' });
   assert.match(md, /Startup logos \| 2 \| 1 \(50%\)/);
   assert.match(md, /Bare — no source-attributed image reference/);
+  assert.match(md, /Graph-resolved/);
+  assert.match(md, /browser rendering is not tested/);
   assert.match(md, /Public asset manifests on file: 2\./);
 });
 
@@ -106,5 +108,47 @@ test('real data: populations match the committed records', async () => {
     assert.ok(kind.stages.discovered <= kind.total);
     assert.ok(kind.stages.downloaded <= kind.stages.published);
     assert.ok(kind.stages.approved <= kind.stages.downloaded);
+  }
+});
+
+test('provider coverage resolves the programme operator, not names or logo paths', async (t) => {
+  const input = fixture();
+  const northern = './assets/logos/northern-territory-government.svg';
+  const futurpreneur = './assets/logos/futurpreneur.svg';
+  const existing = input.fileExists;
+  input.fileExists = (p) => existing(p) || [northern.slice(2), futurpreneur.slice(2)].includes(p);
+  const cases = [
+    // Recorded from catalogue + graph e41eae5; both spellings point to the same operator.
+    { id: 'ignite-program-nt', org: 'Northern Territory Government', want: 1 },
+    { id: 'ignite-nt', org: 'Northern Territory government', want: 1 },
+    { id: 'futurpreneur-black', org: 'Futurpreneur', want: 1 },
+    { id: 'wrong-kind', org: 'Same Name Partner', want: 0 },
+    { id: 'unrelated-company', org: 'Unrelated Provider', want: 0 },
+    { id: 'ambiguous', org: 'Ambiguous Provider', want: 0 },
+  ];
+  input.graph.entities.push(
+    { id: 'provider:northern-territory-government', kind: 'provider', name: 'Northern Territory government', logo: northern },
+    { id: 'provider:futurpreneur', kind: 'provider', name: 'Futurpreneur', logo: futurpreneur },
+    { id: 'partner:same-name', kind: 'partner', name: 'Same Name Partner', logo: northern },
+    { id: 'provider:unrelated', kind: 'provider', name: 'Unrelated Provider', logo: northern },
+    { id: 'provider:ambiguous', kind: 'provider', name: 'Ambiguous Provider', logo: northern },
+    ...cases.map(({ id }) => ({ id: 'programme:' + id, kind: 'programme', opportunity_id: id })),
+  );
+  input.graph.edges = [
+    ['provider:northern-territory-government', 'ignite-program-nt'],
+    ['provider:northern-territory-government', 'ignite-nt'],
+    ['provider:futurpreneur', 'futurpreneur-black'],
+    ['partner:same-name', 'wrong-kind'],
+    ['provider:ambiguous', 'ambiguous'],
+    ['provider:unrelated', 'ambiguous'],
+  ].map(([from, id]) => ({ from, to: 'programme:' + id, kind: 'offers' }));
+  for (const { id, org, want } of cases) {
+    await t.test(org, () => {
+      input.catalogue.opportunities = [{ id, org }];
+      input.logoMap.set(org, id === 'futurpreneur-black' ? futurpreneur : northern);
+      const stages = buildMediaCoverage(input).kinds.providers.stages;
+      assert.equal(stages.downloaded, 1);
+      assert.equal(stages.rendered, want);
+    });
   }
 });

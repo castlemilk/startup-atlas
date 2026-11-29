@@ -1,6 +1,6 @@
 // Published media coverage report for #85 (CRAWL-07): how far each entity
 // kind's logos and portraits have travelled through the image pipeline,
-// split by stage — discovered / published / downloaded / approved / rendered.
+// split by stage — discovered / published / downloaded / approved / graph-resolved.
 //
 // Stage definitions (per entity row):
 //   discovered — a source-attributed image reference exists (a record's
@@ -11,9 +11,9 @@
 //   downloaded — the referenced local asset file actually exists in web/.
 //   approved — a public asset manifest (web/assets/manifests/) covers that
 //     file with both identity and rights decisions approved.
-//   rendered — the published graph's artwork for the matching entity
-//     resolves to a local file that exists, so the explorer/treemap shows
-//     the image instead of an initials fallback.
+//   graph-resolved (rendered in the machine-readable output) — graph
+//     artwork for the matching entity resolves to an existing local file.
+//     This is not a browser-render check.
 //
 // The audit script (scripts/audit-image-coverage.mjs) answers "which rows
 // have any image reference"; this report answers "where does each kind
@@ -49,7 +49,6 @@ function manifestApproved(manifest) {
 const GRAPH_KINDS = {
   startups: ['startup'],
   partners: ['partner'],
-  providers: ['provider'],
   companies: null, // portfolio companies appear under several graph kinds
   portraits: ['person'],
 };
@@ -61,22 +60,48 @@ export function buildMediaCoverage({ profiles, research, catalogue, manifests, g
   const manifestTargets = new Set((manifests || []).map((m) => m.target).filter(Boolean));
 
   const graphByName = new Map();
+  const graphById = new Map();
   for (const entity of graph?.entities || []) {
+    graphById.set(entity.id, entity);
     const key = entity.name;
     if (!graphByName.has(key)) graphByName.set(key, []);
     graphByName.get(key).push(entity);
   }
-  const renderedFor = (kind, name) => {
+  // The published offer edge is the builder's operator identity link. Name
+  // casing or a shared artwork file is not proof of provider identity.
+  const operatorsByOpportunity = new Map();
+  for (const edge of graph?.edges || []) {
+    if (edge.kind !== 'offers' || graphById.get(edge.from)?.kind !== 'provider') continue;
+    const programme = graphById.get(edge.to);
+    if (programme?.kind !== 'programme' || !programme.opportunity_id) continue;
+    if (!operatorsByOpportunity.has(programme.opportunity_id)) {
+      operatorsByOpportunity.set(programme.opportunity_id, new Set());
+    }
+    operatorsByOpportunity.get(programme.opportunity_id).add(edge.from);
+  }
+  const hasLocalArtwork = (entity) => {
+    const local = localAssetPath(artworkUrl ? artworkUrl(entity) : entity.logo);
+    return !!local && fileExists(local);
+  };
+  const renderedFor = (kind, name, opportunities) => {
+    if (kind === 'providers') {
+      const operators = new Set();
+      for (const { id } of opportunities) {
+        const ids = operatorsByOpportunity.get(id);
+        // Don't guess if an offer has conflicting operators, or if the same
+        // catalogue label represents multiple graph entities.
+        if (ids?.size > 1) return false;
+        for (const operator of ids || []) operators.add(operator);
+      }
+      return operators.size === 1 && hasLocalArtwork(graphById.get(operators.values().next().value));
+    }
     const kinds = GRAPH_KINDS[kind];
     const candidates = (graphByName.get(name) || []).filter((e) => !kinds || kinds.includes(e.kind));
-    return candidates.some((entity) => {
-      const local = localAssetPath(artworkUrl ? artworkUrl(entity) : entity.logo);
-      return !!local && fileExists(local);
-    });
+    return candidates.some(hasLocalArtwork);
   };
 
   const rows = { startups: [], partners: [], providers: [], companies: [], portraits: [] };
-  const addRow = (kind, name, context, reference, discovered) => {
+  const addRow = (kind, name, context, reference, discovered, opportunities) => {
     const local = localAssetPath(reference);
     rows[kind].push({
       name, context: context || null, discovered: !!discovered,
@@ -84,7 +109,7 @@ export function buildMediaCoverage({ profiles, research, catalogue, manifests, g
       downloaded: !!local && fileExists(local),
       approved: !!local && approvedTargets.has('web/' + local),
       hasManifest: !!local && manifestTargets.has('web/' + local),
-      rendered: renderedFor(kind, name),
+      rendered: renderedFor(kind, name, opportunities),
       reference: reference || null,
       local,
     });
@@ -103,8 +128,15 @@ export function buildMediaCoverage({ profiles, research, catalogue, manifests, g
       addRow('portraits', p.name, partner, p.photo, p.photo && p.photo_source);
     }
   }
-  const orgs = [...new Set((catalogue?.opportunities || []).map((o) => o.org).filter(Boolean))].sort();
-  for (const org of orgs) addRow('providers', org, null, logoMap.get(org), logoMap.get(org));
+  const offersByOrg = new Map();
+  for (const offer of catalogue?.opportunities || []) {
+    if (!offer.org) continue;
+    if (!offersByOrg.has(offer.org)) offersByOrg.set(offer.org, []);
+    offersByOrg.get(offer.org).push(offer);
+  }
+  for (const org of [...offersByOrg.keys()].sort()) {
+    addRow('providers', org, null, logoMap.get(org), logoMap.get(org), offersByOrg.get(org));
+  }
   for (const s of research?.startups || []) {
     for (const f of s.founders || []) {
       if (!f || typeof f !== 'object') continue;
@@ -148,10 +180,10 @@ export function renderMediaCoverageMarkdown(report, { generatedAt, revision }) {
     'Stages, per entity: **discovered** = a source-attributed image reference exists;',
     '**published** = the reference points at a repository-local asset; **downloaded** =',
     'that asset file exists in `web/`; **approved** = a public manifest covers it with',
-    'identity and rights both approved; **rendered** = graph artwork for the entity',
-    'resolves to an existing local file (no initials fallback).',
+    'identity and rights both approved; **graph-resolved** = the matching graph artwork',
+    'points to an existing local file; browser rendering is not tested.',
     '',
-    '| Entity kind | Total | Discovered | Published | Downloaded | Approved | Rendered |',
+    '| Entity kind | Total | Discovered | Published | Downloaded | Approved | Graph-resolved |',
     '| --- | ---: | ---: | ---: | ---: | ---: | ---: |',
   ];
   for (const kind of Object.values(report.kinds)) {
@@ -159,7 +191,7 @@ export function renderMediaCoverageMarkdown(report, { generatedAt, revision }) {
     lines.push(`| ${kind.label} | ${kind.total} | ${s.discovered} (${pct(s.discovered, kind.total)}) | ${s.published} (${pct(s.published, kind.total)}) | ${s.downloaded} (${pct(s.downloaded, kind.total)}) | ${s.approved} (${pct(s.approved, kind.total)}) | ${s.rendered} (${pct(s.rendered, kind.total)}) |`);
   }
   lines.push('', `Public asset manifests on file: ${report.manifestCount}.`,
-    'Rendered can exceed a kind\'s own discovered count where the graph carries an image',
+    'Graph-resolved can exceed a kind\'s own discovered count where the graph carries an image',
     'reference from another record (for example a partner portfolio listing) that the',
     'kind\'s own records do not carry.', '');
   for (const kind of Object.values(report.kinds)) {
