@@ -1129,27 +1129,6 @@ def scoped_request(transport, url, host, scope, validators=None):
     return result
 
 
-def _stored_validators(source_state, url):
-    """Stored HTTP validators for a source seed URL, or None.
-
-    Reads the sampler state record keyed by the seed URL and converts it
-    via crawl_sampling.conditional_headers; returns the transport form
-    ({'etag': ..., 'last_modified': ...}) or None when no validator is
-    on record, so the fetch stays unconditional.
-    """
-    if not source_state: return None
-    record=(source_state.get('sources') or {}).get(url)
-    if not record: return None
-    sampler=_sampler()
-    if sampler is None: return None
-    headers=sampler.conditional_headers(record)
-    if not headers: return None
-    validators={}
-    if headers.get('If-None-Match'): validators['etag']=headers['If-None-Match']
-    if headers.get('If-Modified-Since'): validators['last_modified']=headers['If-Modified-Since']
-    return validators or None
-
-
 def _response_validators(headers):
     """(etag, last_modified) from a response header dict, case-insensitive."""
     etag=None; last_modified=None
@@ -1355,26 +1334,18 @@ def crawl_sites(catalogue,args,transport,source_state=None,progress=None):
             cache_key=(url,json.dumps(scope,sort_keys=True))
             if cache_key in seen: pages.append(seen[cache_key]); continue
             try:
-                # Issue #77: revalidate only the source seed URL itself
-                # (its stored validators live on the source-state record
-                # keyed by that URL); followed links are unconditional.
-                validators=_stored_validators(source_state,url) if url==item['url'] else None
-                status,headers,body,final=scoped_request(transport,url,urlsplit(item['url'] if scope else url).hostname,scope,validators=validators)
+                # Extraction needs a page body, including to discover follow
+                # links. Source-state stores validators, not the prior body.
+                status,headers,body,final=scoped_request(transport,url,urlsplit(item['url'] if scope else url).hostname,scope)
+                if status==304: raise CrawlError('HTTP 304 without a saved page body')
+                if status!=200: raise CrawlError(f'HTTP {status}')
                 content_type=headers.get('Content-Type','').lower()
+                if content_type and 'html' not in content_type: raise CrawlError(f'not HTML: {content_type[:100]}')
+                page={'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok','http_status':status,**extract_page(body,final)}
                 etag,last_modified=_response_validators(headers)
-                if status==304:
-                    # Unchanged since the stored validators: a successful
-                    # fetch with no body and no new rows. Keep the normal
-                    # page shape (empty extraction) so downstream coverage
-                    # and outcome recording treat it as ok, not a failure.
-                    page={'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok','http_status':status,'not_modified':True,**extract_page(b'',final)}
-                else:
-                    if status!=200: raise CrawlError(f'HTTP {status}')
-                    if content_type and 'html' not in content_type: raise CrawlError(f'not HTML: {content_type[:100]}')
-                    page={'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok','http_status':status,**extract_page(body,final)}
                 if etag: page['etag']=etag
                 if last_modified: page['last_modified']=last_modified
-                if len(pages)==0 and follow and not page.get('not_modified'): queue.extend(u for u in follow_links(page,final,follow) if u not in queue)
+                if len(pages)==0 and follow: queue.extend(u for u in follow_links(page,final,follow) if u not in queue)
             except (CrawlError,ValueError) as exc: page={'url':url,'checked_at':utc_now(),'status':'skipped','reason':str(exc)}
             seen[cache_key]=page; pages.append(page)
         row={**item,'pages':pages}

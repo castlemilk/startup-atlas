@@ -72,6 +72,12 @@ The workflow also produces `partner-update-candidates.json` from the approved-si
 
 The source implementation uses stable partner/startup proposal branches independent of the validation revision and JSON object key order. Retrying a matching proposal only returns a receipt after verifying its one-file diff, complete file content, single-parent history, ancestry and exact PR head. An existing branch without a confirmed PR, a missing branch with an existing PR, or any unverified change stops for manual inspection; it never completes an uncertain partial proposal. New proposals still require a fresh main revision. Confirm these capabilities are deployed before relying on them.
 
+### Site and logo extraction needs HTML
+
+The site collector fetches HTML without conditional headers even when the source-state record has an ETag or Last-Modified. That record stores validators, not a reusable page body. Skipping the body would lose follow links and logo candidates even when the source was unchanged. An unsolicited HTTP 304 is a skipped page, not a successful empty extraction; it is not retried. Existing sampling, limits, approved hosts and rate-limit stops still apply.
+
+In the offline Run 51 replay, a reconstructed Startmate homepage with the captured structured-logo URL and a simulated conditional 304 lost the accelerator follow page and the one logo candidate. With a body, both are recovered and the staged bytes match the saved capture (SHA-256 `d576344e8a4ce98e012652f96dbd10a7957c1729fd1952f02b3eebe644c484ed`). The [Run 51 artifact](https://github.com/castlemilk/startup-atlas/actions/runs/46189821927/artifacts/15280969580) is retained temporarily. This does not establish a live Startmate 304, review or publish a logo, or activate a new crawl.
+
 ### Programme discovery provenance
 
 `programs` emits unreviewed **source observations**, not a count of unique programmes. A repeated programme link on one source page is deduplicated, while observations from another registry source or final page keep their own `source_id`, `source_url`, `source_scope` and `checked_at`. The review CSV retains the same attribution and leaves approval blank. `source_scope` describes the directory, not applicant eligibility; a shared operator or domain does not establish that two programme names are the same offering.
