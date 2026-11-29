@@ -11746,6 +11746,26 @@
     },
     {
       "from": "partner:artesian",
+      "to": "startup:loam-bio",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.cefc.com.au/media/media-release/cefc-backs-biotech-start-up-to-lift-soil-organic-carbon-and-boost-farm-productivity/",
+      "round_id": "loam-bio-2020-seed",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:artesian",
       "to": "startup:pi-exchange",
       "kind": "participated_in",
       "description": "Participated in Pre-Series A round",
@@ -13659,6 +13679,26 @@
       "description": "Participated in Series B round",
       "source": "https://www.cefc.com.au/media/media-release/cefc-increases-investment-in-loam-bio-through-a-105-million-series-b-round/",
       "round_id": "loam-bio-2023-series-b",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:loam-bio",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.cefc.com.au/media/media-release/using-microbes-to-accelerate-carbon-removal-loam-bio-raises-aud-40m-series-a/",
+      "round_id": "loam-bio-2021-series-a",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -25317,14 +25357,41 @@
     },
     {
       "startup_id": "startup:loam-bio",
+      "id": "loam-bio-2020-seed",
+      "stage": "Seed",
+      "announced_on": "2020-06-25",
+      "amount": 10000000,
+      "currency": "AUD",
+      "source": "https://www.cefc.com.au/media/media-release/cefc-backs-biotech-start-up-to-lift-soil-organic-carbon-and-boost-farm-productivity/",
+      "note": "CEFC announced the raising as Soil Carbon Company on 25 June 2020 and named its own A$1.7m commitment as part of the A$10m total. The company’s October 2021 release calls it Seed and names Horizons Ventures as lead. The date is the CEFC announcement, not a verified close date. The investor list is partial.",
+      "stage_normalised": "Seed",
+      "participants": [
+        "CEFC",
+        "Grok Ventures",
+        "Artesian"
+      ],
+      "lead_investor": "Horizons Ventures"
+    },
+    {
+      "startup_id": "startup:loam-bio",
       "id": "loam-bio-2021-series-a",
       "stage": "Series A",
       "amount": 40000000,
       "currency": "AUD",
-      "source": "https://agfundernews.com/loam-bio-raises-75m-series-b-from-lowercarbon-acre-others-to-boost-soil-carbon",
-      "note": "A$40 million Series A in 2021, led by TIME Ventures; AgFunder reports the February 2023 Series B took total funding to A$150 million. Exact announcement day not stated in the inspected source.",
+      "source": "https://www.cefc.com.au/media/media-release/using-microbes-to-accelerate-carbon-removal-loam-bio-raises-aud-40m-series-a/",
+      "note": "Loam’s release reproduced by CEFC lists TIME Ventures as lead and names the other investors recorded here. The date is the public announcement, not a verified close date. CEFC’s reported A$5.8m investment at this point is cumulative, not the Series A cheque size.",
       "stage_normalised": "Series A",
-      "lead_investor": "TIME Ventures"
+      "lead_investor": "TIME Ventures",
+      "announced_on": "2021-10-28",
+      "participants": [
+        "Main Sequence",
+        "Horizons Ventures",
+        "CEFC",
+        "Acre Venture Partners",
+        "Grok Ventures",
+        "Lowercarbon Capital",
+        "Thistledown Capital"
+      ]
     },
     {
       "startup_id": "startup:loam-bio",
@@ -27037,10 +27104,10 @@
     },
     {
       "startup_id": "startup:loam-bio",
-      "title": "Loam Bio — Series A",
-      "url": "https://agfundernews.com/loam-bio-raises-75m-series-b-from-lowercarbon-acre-others-to-boost-soil-carbon",
-      "published_on": "",
-      "kind": "funding source"
+      "title": "CEFC announces participation in Soil Carbon Company’s A$10 million capital raise",
+      "url": "https://www.cefc.com.au/media/media-release/cefc-backs-biotech-start-up-to-lift-soil-organic-carbon-and-boost-farm-productivity/",
+      "published_on": "2020-06-25",
+      "kind": "funding announcement"
     },
     {
       "startup_id": "startup:loam-bio",
@@ -27048,6 +27115,13 @@
       "url": "https://www.cefc.com.au/media/media-release/cefc-increases-investment-in-loam-bio-through-a-105-million-series-b-round/",
       "published_on": "2023-02-14",
       "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:loam-bio",
+      "title": "Loam Bio announces A$40 million Series A led by TIME Ventures",
+      "url": "https://www.cefc.com.au/media/media-release/using-microbes-to-accelerate-carbon-removal-loam-bio-raises-aud-40m-series-a/",
+      "published_on": "2021-10-28",
+      "kind": "funding announcement"
     },
     {
       "startup_id": "startup:loam-bio",
@@ -27612,6 +27686,7 @@
     "lead_investor 'Gobi Partners' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lead Edge Capital' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lowercarbon Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; led_round edge skipped",
@@ -27653,6 +27728,7 @@
     "participant 'AMD' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'ANZi Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'ANZi Ventures' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Acre Venture Partners' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Activant' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Adage Capital Management' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -27680,6 +27756,8 @@
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'British Business Bank' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Bullhound Capital' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'CEFC' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'CEFC' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CEFC' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -27733,6 +27811,8 @@
     "participant 'Grok Ventures' for round goterra-2018-seed (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round goterra-2023-bridge (Goterra) has no matching partner lead; participated_in edge skipped",
+    "participant 'Grok Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Grok Ventures' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'HESTA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
@@ -27744,6 +27824,7 @@
     "participant 'Horizons Ventures' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
+    "participant 'Horizons Ventures' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round q-ctrl-2018-seed (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
@@ -27765,6 +27846,7 @@
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lowercarbon Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'MA Financial Growth Ventures Fund' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'MMC Ventures' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'MPower Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
@@ -27862,6 +27944,7 @@
     "participant 'Tencent' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Third Point Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Thistledown Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2024-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
