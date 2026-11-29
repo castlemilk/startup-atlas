@@ -516,3 +516,20 @@ test('RossOps distinguishes a project prize, reported early fundraising, a fund 
   assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
   assert.ok(!graph.edges.some(e => (e.to === id || e.from === id) && e.round_id));
 });
+
+test('Totex keeps the A$50,000 grant, early Startmate backing and later Google cohort separate', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:totex-energy';
+  const company = graph.entities.find(e => e.id === id);
+  const facts = new Map(company.profile_facts.map(f => [f.key, f]));
+  assert.match(facts.get('operating-base').value, /Boronia.*headquarters.*Dallas.*upcoming/);
+  assert.match(facts.get('emrs-2026-grant').value, /equity-free A\$50,000.*pool was A\$300,000.*does not state.*payment/);
+  assert.equal(new URL(facts.get('emrs-2026-grant').source).hostname, 'www.energy.vic.gov.au');
+  assert.match(facts.get('startmate-winter-2024').value, /August 2024.*not disclose.*cheque/);
+  assert.match(facts.get('google-cohort').value, /does not establish a financing round/);
+  assert.deepEqual(graph.edges.filter(e => e.to === id && e.kind === 'founded').map(e => e.from).sort(),
+    ['person:berlin-raj', 'person:bosco-raj', 'person:mailys-baerg']);
+  assert.ok(graph.edges.some(e => e.from === id && e.to === 'partner:startmate' && e.kind === 'listed_in_portfolio'));
+  assert.ok(!graph.articles.some(a => a.startup_id === id && a.kind === 'grant announcement' && a.published_on));
+  assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
+});
