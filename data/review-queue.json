@@ -5958,6 +5958,86 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:go1:pre-seed:1500000",
+      "kind": "fact",
+      "subject": "startup:go1",
+      "subject_key": "go1:pre-seed:1500000",
+      "candidates": [],
+      "evidence": [
+        "https://www.startupdaily.net/topic/funding/",
+        "https://www.startupdaily.net/topic/funding/healthtech-startup-vively-raises-1-5-million-in-pre-seed/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-11-29T21:11:11Z",
+      "run": "54",
+      "status": "approved",
+      "decided_by": "auto-gate",
+      "decided_at": "2026-11-29T21:11:11Z",
+      "decision_note": "Auto-approved by review gating: confidence 0.55 >= fact threshold 0.55; draft round is complete (stage, amount, date, source). Reversible from the admin panel (Auto-applied view).",
+      "evidence_fingerprint": "7ec5062a52e03b4e4dae96d02fe2a932c84c18aa7160b430de16b03d99a2a7cf",
+      "draft_round": {
+        "startup": "Go1",
+        "amount": 1500000.0,
+        "currency": null,
+        "stage": "Pre-Seed",
+        "date": "2022-12-22T01:41:35+00:00",
+        "source_url": "https://www.startupdaily.net/topic/funding/healthtech-startup-vively-raises-1-5-million-in-pre-seed/",
+        "lead_investor": "Archangel Ventures",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "merge:startup:lounge",
+      "kind": "merge",
+      "subject": "startup:lounge",
+      "subject_key": "lounge",
+      "candidates": [
+        {
+          "id": "startup:blunge",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/lounge"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-11-29T21:11:10Z",
+      "run": "54",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "a9272feceeaaadd9904c67e67bf4e15073c80f33352317a8369124ccaf98c5c7"
+    },
+    {
+      "id": "merge:startup:totex",
+      "kind": "merge",
+      "subject": "startup:totex",
+      "subject_key": "totex",
+      "candidates": [
+        {
+          "id": "startup:totex-energy",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/totex"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-11-29T21:11:10Z",
+      "run": "54",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "87a6013b3ed27278b37feac08a194ff576ee957dfd22d0cb12ce3c27e655360c"
     }
   ]
 }
