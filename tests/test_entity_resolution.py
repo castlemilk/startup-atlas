@@ -477,12 +477,15 @@ class SeedTests(unittest.TestCase):
         # review-queue merges (41 from the first validation pass, plus
         # the nine partner merges approved on 25 Nov 2026, plus the
         # two startup merges approved on 26 Nov 2026 — Andromeda and
-        # Gilmour Space 2);
+        # Gilmour Space 2 — plus the Totex startup merge approved on
+        # 29 Nov 2026);
         # rejected and pending proposals record no merge.
         replayed = [m for m in registry['merges']
                     if m['decided_by'] != 'seed:reviewed-data']
-        self.assertEqual(len(registry['merges']), 73)
-        self.assertEqual(len(replayed), 52)
+        self.assertEqual(len(registry['merges']), 74)
+        self.assertEqual(len(replayed), 53)
+        self.assertIn(('startup:totex', 'startup:totex-energy'),
+                      {(m['from'], m['to']) for m in replayed})
         self.assertIn('partner:airtree-ventures',
                       entities['partner:airtree']['merged_from'])
         self.assertEqual(

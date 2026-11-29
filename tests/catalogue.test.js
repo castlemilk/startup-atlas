@@ -18,6 +18,17 @@ test('catalogue retains distinct records with sources and honest geography',()=>
     assert.ok(item.facts && typeof item.facts === 'object' && !Array.isArray(item.facts),`${item.id} facts`);
   }
 });
+test('closed programmes remain explicitly historical, never still actionable',()=>{
+  const today=new Date().toISOString().slice(0,10);
+  for(const item of data.opportunities){
+    if(item.deadline && item.deadline<today){
+      assert.equal(item.status_controlled,'Closed',`${item.id} deadline ${item.deadline} has passed but status_controlled is ${item.status_controlled}`);
+    }
+  }
+  const raii=data.opportunities.find(x=>x.id==='canada-raii-bc');
+  assert.equal(raii.status_controlled,'Closed');
+  assert.match(raii.status,/closed 23 November 2026/i);
+});
 test('new programme metadata is searchable and geography stays explicit',()=>{
  assert.ok(filterOpportunities(data.opportunities,{...state,query:'excluded for new entrants'},new Set()).some(x=>x.id==='cloudflare-founders'));
  assert.ok(filterOpportunities(data.opportunities,{...state,country:'CA'},new Set()).some(x=>x.id==='canada-irap'));
@@ -137,7 +148,7 @@ test('India seed-fund application closure is distinguished from ongoing scheme a
 test('British Columbia AI funding records co-funding, repayability and project eligibility',()=>{
  const item=data.opportunities.find(x=>x.id==='canada-raii-bc');
  assert.deepEqual(item.scope,['CA']);
- assert.equal(item.checked,'2026-11-25');
+ assert.equal(item.checked,'2026-11-29');
  assert.match(item.status,/23 November 2026/);
  assert.match(item.eligibility,/British Columbia/);
  assert.match(item.eligibility,/at least 1 year/);
