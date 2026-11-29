@@ -3458,6 +3458,25 @@
       ]
     },
     {
+      "id": "person:bin-rong",
+      "canonical_id": "person:bin-rong",
+      "aliases": [],
+      "kind": "person",
+      "name": "Bin Rong",
+      "source": "https://impa.ventures/writing/impa-family-our-investment-in-facere",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Impa Ventures identifies Bin as the founder of Facere. Talking HealthTech identifies him by his full name, Bin Rong, and as CEO in its 2026 interview.",
+        "sources": [
+          "https://impa.ventures/writing/impa-family-our-investment-in-facere",
+          "https://podcasts.apple.com/hk/podcast/638-beyond-the-demo-how-facere-ai-is-building-ai/id1451558982?i=1000792065403"
+        ],
+        "verified_at": "2026-11-29"
+      }
+    },
+    {
       "id": "person:bodhi-hawken",
       "canonical_id": "person:bodhi-hawken",
       "aliases": [],
@@ -11084,6 +11103,68 @@
           "label": "Google accelerator cohort",
           "value": "Google named Eyes of AI in its 2026 Australia and New Zealand AI cohort. The programme is equity-free; selection does not establish a financing round, grant or company-specific receipt of credits.",
           "source": "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/",
+          "reviewed_at": "2026-11-29"
+        }
+      ],
+      "socials": [],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:facere-ai",
+      "canonical_id": "startup:facere-ai",
+      "aliases": [
+        "Facere Australia"
+      ],
+      "kind": "startup",
+      "name": "Facere AI",
+      "summary": "Builds administrative software for healthcare clinics, including inbound document routing, a phone receptionist and appointment booking.",
+      "website": "https://facere.ai/",
+      "source": "https://facere.ai/",
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "australian-operator",
+          "label": "Australian operating entity",
+          "value": "Facere’s privacy policy identifies Facere Australia Pty Ltd as its Australian operator, with ACN 670 264 687.",
+          "source": "https://facere.ai/legal/privacy-policy",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "australian-registration",
+          "label": "Australian registration",
+          "value": "ABN Lookup records Facere Australia Pty Ltd (ABN 85 670 264 687) as active from 10 August 2023, with main business location NSW 2000. It lists Facere Australia as a business name from 5 February 2026. These are registration dates, not a verified founding or product launch date.",
+          "source": "https://abr.business.gov.au/ABN/View?id=85670264687",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "sydney-operating-base",
+          "label": "Sydney operating base",
+          "value": "Facere AI lists its business address in Sydney, New South Wales.",
+          "source": "https://facere.ai/",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "impa-backing-disclosure",
+          "label": "Impa Ventures backing disclosure",
+          "value": "Impa Ventures disclosed an investment in Facere on 27 August 2025. The announcement does not specify a round stage, cheque size, close date, investment vehicle or other participants.",
+          "source": "https://impa.ventures/writing/impa-family-our-investment-in-facere",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "reported-launch-team-size",
+          "label": "Launch team size reported by Impa",
+          "value": "Impa Ventures’ August 2025 memo describes a team of fewer than 10 people at the launch of Facere’s first two products. This is a historical team-size description, not current headcount.",
+          "source": "https://impa.ventures/writing/impa-family-our-investment-in-facere",
+          "reviewed_at": "2026-11-29"
+        },
+        {
+          "key": "crc-p-round-19-hospital-workflow",
+          "label": "CRC-P Round 19 hospital workflow grant",
+          "value": "The Commonwealth lists Facere Australia Pty Ltd as lead partner with Advara Heartcare, Deakin University, RMIT and Wyvern Health. The project lists an A$2,995,205 consortium grant and A$6,931,771 total project value, with a project period of 1 October 2026 to 30 September 2029. The listing does not establish Facere’s share, disbursement or any equity financing.",
+          "source": "https://business.gov.au/Grants-and-Programs/Cooperative-Research-Centres-Projects-CRCP-Grants/CRC-Projects-selection-round-outcomes",
           "reviewed_at": "2026-11-29"
         }
       ],
@@ -18970,6 +19051,25 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "person:bin-rong",
+      "to": "startup:facere-ai",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://impa.ventures/writing/impa-family-our-investment-in-facere",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -30488,6 +30588,27 @@
       "url": "https://www.wh.com/en_australia/dental-newsroom/news-article/1745475380855",
       "published_on": "2025-05-06",
       "kind": "commercial collaboration"
+    },
+    {
+      "startup_id": "startup:facere-ai",
+      "title": "CRC Projects Round 19 lists the Facere-led hospital workflow project",
+      "url": "https://business.gov.au/Grants-and-Programs/Cooperative-Research-Centres-Projects-CRCP-Grants/CRC-Projects-selection-round-outcomes",
+      "published_on": "",
+      "kind": "public funding"
+    },
+    {
+      "startup_id": "startup:facere-ai",
+      "title": "Impa Ventures discloses its investment in Facere",
+      "url": "https://impa.ventures/writing/impa-family-our-investment-in-facere",
+      "published_on": "2025-08-27",
+      "kind": "investor announcement"
+    },
+    {
+      "startup_id": "startup:facere-ai",
+      "title": "Talking HealthTech interviews Facere AI on clinic administration",
+      "url": "https://podcasts.apple.com/hk/podcast/638-beyond-the-demo-how-facere-ai-is-building-ai/id1451558982?i=1000792065403",
+      "published_on": "",
+      "kind": "founder interview"
     },
     {
       "startup_id": "startup:floodmapp",
