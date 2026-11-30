@@ -730,3 +730,22 @@ test('Co Connect crawl binds the official icon and social accounts without infer
   assert.match(co.profile_facts.find(row => row.key === 'company-reported-founding-year').value, /2020.*2018/);
   assert.ok(!co.founded_year);
 });
+
+test('Blunge keeps the sourced year and four named LinkedIn links without resolving its HQ', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const company = graph.entities.find(row => row.id === 'startup:blunge');
+  assert.equal(company.founded_year, 2024);
+  assert.equal(company.socials[0].url, 'https://www.linkedin.com/company/blungeai/');
+  assert.match(company.profile_facts.find(row => row.key === 'accelerator-location').value, /headquarters is unresolved/);
+  const expected = {
+    'mina-na': 'https://au.linkedin.com/in/mina-na',
+    'tobias-chien': 'https://au.linkedin.com/in/tobias-chien-aa5b2029a',
+    'petro-salema': 'https://at.linkedin.com/in/petrosalema',
+    'samuel-davis': 'https://www.linkedin.com/in/samuel-davis-581153153'
+  };
+  for (const [slug, url] of Object.entries(expected)) {
+    const founder = graph.entities.find(row => row.id === 'person:' + slug);
+    assert.equal(founder.socials.find(row => row.label.startsWith('LinkedIn')).url.replace(/\/$/, ''), url);
+    assert.ok(graph.edges.some(row => row.from === founder.id && row.to === company.id && row.kind === 'founded'));
+  }
+});
