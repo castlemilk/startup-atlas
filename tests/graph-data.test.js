@@ -872,3 +872,12 @@ test('published programme relationships carry filterable verification (#83)', as
   assert.ok(view.edges.filter(edge => edge.kind === 'programme_relationship').every(edge => edge.verification === 'provider_confirmed'));
   assert.ok(!view.edges.includes(selfReported));
 });
+
+test('Vercel change detection records the newly listed Matrix partnership (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const edge = graph.edges.find(e => e.kind === 'programme_relationship' && e.from === 'provider:vercel' && e.to === 'partner:matrix');
+  assert.ok(edge, 'expected a Vercel → Matrix programme_relationship edge');
+  assert.equal(edge.verification, 'provider_confirmed');
+  assert.equal(edge.source, 'https://vercel.com/startups');
+  assert.equal(edge.last_verified, '2026-11-30');
+});
