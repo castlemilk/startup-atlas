@@ -416,6 +416,31 @@ def startmate_portfolio_card(parts):
             and not parts.query and not parts.fragment and STARTMATE_CARD_PATH.fullmatch(parts.path) is not None)
 
 
+# Startmate's demo-day page lists the current accelerator cohort as
+# Webflow cards (an h3 name and a one-line description, no per-company
+# link — the only anchor is a mailto intro request). The page itself is
+# therefore the candidate source, like the Airtree cards. The cohort is
+# named only by the section eyebrow ("Winter '26 cohort"); it is carried
+# as staged context in the curated relationship style, never published
+# as a relationship until review.
+STARTMATE_DEMODAY_CARD_LIMIT = 200
+STARTMATE_COHORT_EYEBROW = re.compile(r"(Summer|Winter)\s*['’](\d{2})\s+cohort", re.I)
+
+
+def startmate_demo_day_page(parts):
+    return (parts.scheme == 'https' and parts.netloc == STARTMATE_HOST
+            and parts.path in ('/demo-day', '/demo-day/')
+            and not parts.query and not parts.fragment)
+
+
+def startmate_cohort_relationship(label):
+    """'Winter '26 cohort' → 'Winter 2026 accelerator cohort', else ''."""
+    match = STARTMATE_COHORT_EYEBROW.fullmatch(' '.join(str(label).split()))
+    if not match:
+        return ''
+    return f'{match.group(1).capitalize()} 20{match.group(2)} accelerator cohort'
+
+
 # USV portfolio cards expose the company in logo alt text or a fallback
 # heading. Their flattened anchors usually contain only funding context.
 USV_HOST = 'www.usv.com'
@@ -894,6 +919,12 @@ class PageParser(HTMLParser):
         self._airtree_card = None
         self._airtree_stack = []
         self._airtree_capture = None
+        self._startmate_demo_day = startmate_demo_day_page(urlsplit(base))
+        self.startmate_demoday_cards = []
+        self.startmate_demoday_cohort = ''
+        self._demoday_card = None
+        self._demoday_stack = []
+        self._demoday_capture = None
 
     def handle_comment(self, data):
         self._usv_pending_stream = (self._usv_portfolio and self._usv_in_main and not self._inactive and not self._hidden
@@ -983,6 +1014,70 @@ class PageParser(HTMLParser):
             if len(self.airtree_cards) < AIRTREE_CARD_LIMIT:
                 self.airtree_cards.append(card)
 
+    # --- Startmate demo-day cohort cards (headings, never anchors) ---
+    def _demoday_start(self, tag, a):
+        if tag in VOID_TAGS:
+            return
+        classes = a.get('class', '').split()
+        if self._demoday_card is None:
+            if 'dd-card' in classes and 'hidden' not in a \
+                    and a.get('aria-hidden', '').lower() != 'true':
+                self._demoday_card = {'name': '', 'description': ''}
+                self._demoday_stack = [{'tag': tag}]
+                return
+            if self._demoday_capture is None and 'dd-eyebrow-blue' in classes:
+                self._demoday_capture = {'tag': tag, 'field': 'cohort', 'text': [], 'nested': 0}
+            return
+        self._demoday_stack.append({'tag': tag})
+        if self._demoday_capture is not None:
+            if tag == self._demoday_capture['tag']:
+                self._demoday_capture['nested'] += 1
+            return
+        if 'hidden' in a or a.get('aria-hidden', '').lower() == 'true':
+            return
+        field = None
+        if tag == 'h3' and 'dd-card-co' in classes:
+            field = 'name'
+        elif tag == 'p' and 'dd-card-what' in classes:
+            field = 'description'
+        if field is not None:
+            self._demoday_capture = {'tag': tag, 'field': field, 'text': [], 'nested': 0}
+
+    def _demoday_data(self, data):
+        if self._demoday_capture is not None and len(self._demoday_capture['text']) < 100:
+            self._demoday_capture['text'].append(data[:500])
+
+    def _demoday_end(self, tag):
+        capture = self._demoday_capture
+        if capture is not None and tag == capture['tag']:
+            if capture['nested']:
+                capture['nested'] -= 1
+            else:
+                value = ' '.join(' '.join(capture['text']).split())[:400]
+                if capture['field'] == 'cohort':
+                    # The eyebrow class labels every section; only a real
+                    # cohort label ("Winter '26 cohort") is kept, first wins.
+                    if value and not self.startmate_demoday_cohort \
+                            and startmate_cohort_relationship(value):
+                        self.startmate_demoday_cohort = value
+                elif self._demoday_card is not None and value \
+                        and not self._demoday_card[capture['field']]:
+                    self._demoday_card[capture['field']] = value
+                self._demoday_capture = None
+        if self._demoday_card is None:
+            return
+        for index in range(len(self._demoday_stack) - 1, -1, -1):
+            if self._demoday_stack[index]['tag'] == tag:
+                del self._demoday_stack[index:]
+                break
+        else:
+            return
+        if not self._demoday_stack:
+            card, self._demoday_card = self._demoday_card, None
+            self._demoday_capture = None
+            if len(self.startmate_demoday_cards) < STARTMATE_DEMODAY_CARD_LIMIT:
+                self.startmate_demoday_cards.append(card)
+
     def handle_starttag(self,tag,attrs):
         tag=tag.lower()
         if self.location_markup is not None:
@@ -1024,6 +1119,8 @@ class PageParser(HTMLParser):
                     add_usv_name(names, alt[:-5], 'portfolio-card-logo-alt')
         if self._airtree_portfolio:
             self._airtree_start(tag, a)
+        if self._startmate_demo_day:
+            self._demoday_start(tag, a)
         if (self._company_page and tag not in VOID_TAGS
                 and (self._founder_hidden or 'hidden' in a or a.get('aria-hidden', '').lower() == 'true')):
             self._founder_hidden.append(tag)
@@ -1111,6 +1208,8 @@ class PageParser(HTMLParser):
             return
         if self._airtree_portfolio:
             self._airtree_end(tag)
+        if self._startmate_demo_day:
+            self._demoday_end(tag)
         if tag in self._founder_hidden:
             index = len(self._founder_hidden) - 1 - self._founder_hidden[::-1].index(tag)
             del self._founder_hidden[index:]
@@ -1207,6 +1306,8 @@ class PageParser(HTMLParser):
         if self._hidden: return
         if self._airtree_portfolio:
             self._airtree_data(data)
+        if self._startmate_demo_day:
+            self._demoday_data(data)
         if self._table_depth==1 and self._cell is not None and len(self._cell['text'])<100:
             self._cell['text'].append(data[:500])
         for capture in self._captures:
@@ -1664,6 +1765,8 @@ def extract_page(body,url,*,company_name=None):
             **({'founder_card_links': parser.founder_cards}
                if 0 < len(parser.founder_cards) <= FOUNDER_CARD_LIMIT else {}),
             **({'airtree_cards': parser.airtree_cards} if parser.airtree_cards else {}),
+            **({'startmate_demoday_cards': parser.startmate_demoday_cards} if parser.startmate_demoday_cards else {}),
+            **({'startmate_demoday_cohort': parser.startmate_demoday_cohort} if parser.startmate_demoday_cohort else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             **({'press_link_bindings': parser.press_markup.links}
@@ -2078,6 +2181,20 @@ def profile_landing_links(page, base, max_follow, include_about=False):
             if fallback is None: fallback=candidate
         if fallback is not None: selected.append(fallback)
         if len(selected)>=max_follow: break
+    # Startmate's demo-day page is a companies source in its own right
+    # (the current cohort), never a substitute for the portfolio index:
+    # select it in addition when a fetched page links it and a follow
+    # slot remains.
+    if len(selected) < max_follow:
+        for link in page.get('profile_links', []):
+            parts = urlsplit(link.get('url', ''))
+            if not (parts.scheme == 'https' and parts.netloc == STARTMATE_HOST
+                    and parts.path in ('/demo-day', '/demo-day/')):
+                continue
+            clean = urlunsplit((parts.scheme, parts.netloc, parts.path, '', ''))
+            if clean != base and not any(x['url'] == clean for x in selected):
+                selected.append({'kind': 'companies', 'url': clean})
+            break
     return selected[:max_follow]
 
 def slug_derived_name(url):
@@ -2175,6 +2292,60 @@ def airtree_card_batch(partner, page):
     return rows, coverage
 
 
+def startmate_demoday_batch(partner, page):
+    """Build company leads from Startmate demo-day cohort cards.
+
+    Cards have no per-company URL (the only anchor is a mailto intro
+    request), so every candidate points at the demo-day page itself. The
+    cohort named by the page eyebrow is carried as the staged
+    relationship in the curated style ('Winter 2026 accelerator
+    cohort'); a pitching slot is staged evidence for review, not a
+    published relationship. Nameless cards and names with conflicting
+    card observations are counted unresolved, never guessed.
+    """
+    cards = page.get('startmate_demoday_cards', [])[:STARTMATE_DEMODAY_CARD_LIMIT]
+    source_url = page['final_url']
+    relationship = startmate_cohort_relationship(page.get('startmate_demoday_cohort', ''))
+    by_name = {}
+    unresolved = 0
+    for card in cards:
+        if not isinstance(card, dict):
+            unresolved += 1
+            continue
+        name = ' '.join(str(card.get('name', '')).split())
+        description = ' '.join(str(card.get('description', '')).split())
+        if (not (2 <= len(name) <= 100) or PROFILE_GENERIC.match(name)
+                or USV_INVESTMENT_LABEL.match(name)):
+            unresolved += 1
+            continue
+        key = name.casefold()
+        if key in by_name and by_name[key][0] != description:
+            by_name[key] = None  # Conflicting observations: do not guess.
+        elif key not in by_name:
+            by_name[key] = (description, name)
+    rows = []
+    for key, entry in by_name.items():
+        if entry is None:
+            unresolved += 1
+            continue
+        description, name = entry
+        if len(rows) >= PROFILE_LEAD_LIMIT:
+            continue
+        rows.append({'partner': partner, 'kind': 'companies', 'name': name,
+                     'candidate_url': source_url, 'source_url': source_url,
+                     'checked_at': page['checked_at'], 'context': description[:400],
+                     'name_evidence': 'demo-day-card-company-heading',
+                     **({'description': description} if description else {}),
+                     **({'cohort': relationship} if relationship else {}),
+                     'review_required': True})
+    eligible = sum(1 for entry in by_name.values() if entry is not None)
+    coverage = {'eligible_within_retained_links': eligible, 'returned': len(rows),
+                'omitted_by_lead_limit': eligible - len(rows),
+                'profile_links_at_limit': len(cards) >= STARTMATE_DEMODAY_CARD_LIMIT,
+                'unresolved_name_within_retained_links': unresolved}
+    return rows, coverage
+
+
 def profile_lead_batch(partner, page, kind):
     """Count eligible observations only within the bounded retained link set.
 
@@ -2194,6 +2365,8 @@ def profile_lead_batch(partner, page, kind):
     source = urlsplit(page['final_url'])
     if kind == 'companies' and airtree_portfolio_page(source):
         return airtree_card_batch(partner, page)
+    if kind == 'companies' and startmate_demo_day_page(source):
+        return startmate_demoday_batch(partner, page)
     startmate = kind == 'companies' and startmate_portfolio_page(source)
     usv = kind == 'companies' and usv_portfolio_path(source)
     unresolved_usv = set()
