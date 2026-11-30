@@ -7,7 +7,7 @@ Checks, in one stdlib-only run:
                 via the public GitHub API (repo is public; unauthenticated,
                 rate-limit / network failures degrade to WARN, never RED).
   b. index    — the live index pointer (latest.json): version, table count
-                (9 expected), total rows, and version age. The indexer only
+                (12 expected), total rows, and version age. The indexer only
                 republishes on change, so age is WARN past 24h and RED past
                 72h; a missing/unparseable pointer is RED immediately.
   c. lag      — corpus-vs-main lag by CONTENT HASH, not by revision: the
@@ -101,16 +101,13 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = 'castlemilk/startup-atlas'
 CRAWL_WORKFLOW = 'partner-research.yml'
 INDEX_BASE = 'https://storage.googleapis.com/single-station-515408-g9-atlas-index/'
-# The canonical live-index table set: the nine reviewed tables built by
-# scripts/build-query-parquet.py plus edges/relationships from
-# scripts/graph_edges_parquet.py (#359). tests/test_query_parquet.py pins
-# the same set against the builder's real output. A bare count went stale
-# when #359 landed (9 -> 11) and reported a false RED on every run, so
-# the check compares names and reports exactly what is missing/extra.
+# The deployed live-index contract includes the graph relationships and the
+# reviewed founder_socials export. Keep this independent of the pointer so
+# an equal-count table substitution cannot make an incomplete index pass.
 EXPECTED_TABLES = frozenset({
     'opportunities', 'partners', 'partner_leads', 'startups',
     'funding_rounds', 'articles', 'profile_facts', 'founders', 'socials',
-    'edges', 'relationships',
+    'edges', 'relationships', 'founder_socials',
 })
 INDEX_WARN_AGE_H = 24
 INDEX_RED_AGE_H = 72
