@@ -632,7 +632,13 @@ test('Facere AI distinguishes its registration, disclosed backing and consortium
   const startup = graph.entities.find(row => row.id === id);
   assert.ok(startup, 'reviewed Facere AI profile must be indexed');
   assert.equal(startup.website, 'https://facere.ai/');
-  assert.ok(!Object.hasOwn(startup, 'founded_year'));
+  assert.equal(startup.founded_year, 2023);
+  assert.equal(startup.socials[0].url, 'https://www.linkedin.com/company/facereaustralia');
+  assert.equal(startup.socials[0].source, startup.socials[0].url);
+  assert.equal(startup.logo, '');
+  const founder = graph.entities.find(row => row.id === 'person:bin-rong');
+  assert.equal(founder.logo, '');
+  assert.ok(founder.blurb.sources.includes('https://www.youtube.com/watch?v=WiKH1tsBc3c'));
   assert.deepEqual(startup.aliases, ['Facere Australia']);
   for (const query of ['Facere AI', 'Facere Australia']) {
     assert.equal(searchSnapshot(graph, query)[0].id, id);
@@ -642,6 +648,9 @@ test('Facere AI distinguishes its registration, disclosed backing and consortium
   assert.match(facts.get('reported-launch-team-size').value, /fewer than 10.*not current headcount/);
   assert.match(facts.get('impa-backing-disclosure').value, /does not specify a round stage/);
   assert.match(facts.get('crc-p-round-19-hospital-workflow').value, /A\$2,995,205 consortium grant and A\$6,931,771 total project value/);
+  assert.match(facts.get('company-stated-founding-year').value, /2023 \(company-reported\)/);
+  assert.equal(facts.get('logo-source-reference').source, 'https://bestpracticesoftware.com/partner-network/our-partners/facrere/');
+  assert.equal(facts.get('bin-rong-video-interview').source, 'https://www.youtube.com/watch?v=WiKH1tsBc3c');
   const edges = graph.edges.filter(row => row.to === id);
   assert.deepEqual(edges.filter(row => row.kind === 'founded').map(row => row.from), ['person:bin-rong']);
   assert.ok(!edges.some(row => row.kind === 'participated_in'));
