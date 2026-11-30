@@ -178,7 +178,8 @@ export async function applyStartupEdit(research,edit) {
   }
   const identity=await startupEditIdentity(edit);
   const nextRecordRevision=await recordRevision(edit.id,merged);
-  const nextResearch={...research,reviewed:typeof research.reviewed==='string' && research.reviewed>edit.patch.reviewed_at?research.reviewed:edit.patch.reviewed_at,startups:research.startups.map(item=>`startup:${startupSlug(item.name)}`===edit.id?merged:item)};
+  // A record review is not a review of the corpus or its fallback-dated edges.
+  const nextResearch={...research,startups:research.startups.map(item=>`startup:${startupSlug(item.name)}`===edit.id?merged:item)};
   return {...identity,previous,merged,research:nextResearch,recordRevision:currentRecordRevision,nextRecordRevision,changedPaths:changedPaths(previous,merged),warnings,schemaVersion:STARTUP_EDIT_VERSION};
 }
 

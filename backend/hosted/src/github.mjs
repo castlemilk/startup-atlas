@@ -24,7 +24,8 @@ function startupUpdate(research, record) {
   // Patch limits are not record limits: keyed upserts can grow an existing array.
   validateStartupRecord(merged);
   const startups = previous ? research.startups.map(item => item === previous ? merged : item) : [...research.startups, merged];
-  return { previous, merged, research: { ...research, reviewed: research.reviewed > record.reviewed_at ? research.reviewed : record.reviewed_at, startups } };
+  // The corpus review date is also a fallback for unrelated undated graph evidence.
+  return { previous, merged, research: { ...research, startups } };
 }
 function partnerUpdate(reviewed, name, record) {
   const updated = { ...(Object.hasOwn(reviewed, name) ? reviewed[name] : {}), ...record };
