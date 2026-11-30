@@ -84,15 +84,24 @@ export function searchSnapshot(graph,query,limit=100) {
   return rankSearchResults(matches,q).slice(0,limit);
 }
 
-export function neighborhood(graph,rootId,{depth=1,kinds=null,limit=24}={}) {
+// Verification classes carried on programme_relationship edges (#83, written
+// by scripts/add-provider-edges.mjs from web/relationships.js evidence).
+export const verificationLabel = value => ({provider_confirmed:'Provider-confirmed',self_reported:'Self-reported',unverified:'Unverified'}[value] || null);
+
+export function neighborhood(graph,rootId,{depth=1,kinds=null,limit=24,verification=null}={}) {
   const byId=new Map(graph.entities.map(item=>[item.id,item]));
   if(!byId.has(rootId)) throw new Error('Entity not found');
   const allowed=kinds ? new Set(kinds) : null;
+  // The verification filter narrows programme_relationship edges only; every
+  // other relationship kind is unaffected, so a provider-confirmed view still
+  // shows the surrounding founders, portfolios and programmes.
+  const edgeAllowed=edge=>!verification || edge.kind!=='programme_relationship' || edge.verification===verification;
   const seen=new Map([[rootId,0]]);let frontier=[rootId],truncated=false;
   const priority={person:0,partner:1,startup:2,programme:3,provider:4};
   for(let level=1;level<=Math.min(2,Math.max(1,depth));level++) {
     const candidates=new Map();
     for(const id of frontier) for(const edge of graph.edges) {
+      if(!edgeAllowed(edge)) continue;
       const other=edge.from===id?edge.to:edge.to===id?edge.from:null;
       if(other && byId.has(other) && !seen.has(other) && (!allowed || allowed.has(byId.get(other).kind))) {
         // On a constrained view, preserve a founder's other ventures before
@@ -107,5 +116,5 @@ export function neighborhood(graph,rootId,{depth=1,kinds=null,limit=24}={}) {
     for(const id of ordered) {if(seen.size>=limit){truncated=true;continue;}seen.set(id,level);frontier.push(id);}
   }
   return {nodes:[...seen].map(([id,level])=>({...byId.get(id),level})),
-    edges:graph.edges.filter(edge=>seen.has(edge.from)&&seen.has(edge.to)),truncated};
+    edges:graph.edges.filter(edge=>seen.has(edge.from)&&seen.has(edge.to)&&edgeAllowed(edge)),truncated};
 }
