@@ -2,7 +2,7 @@
 /**
  * Startup Atlas MCP over HTTP with Google OAuth.
  *
- * The same 18 tools as the stdio server (backend/mcp/server.mjs), exposed
+ * The same tools as the stdio server (backend/mcp/server.mjs), exposed
  * over Streamable HTTP at /mcp, behind OAuth 2.0 where Google is the
  * identity provider:
  *
@@ -59,7 +59,7 @@ import { fileURLToPath } from 'node:url';
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
 import { CatalogueStore } from './store.mjs';
-import { createServer, WRITE_TOOLS } from './server.mjs';
+import { CATALOGUE_TOOL_COUNT, createServer, WRITE_TOOLS } from './server.mjs';
 import { createAdmin } from './admin.mjs';
 import { ADMIN_TOOLS, createAdminServer } from './admin-mcp.mjs';
 import {
@@ -624,7 +624,7 @@ export function createHttpHandler(store, config, stores = createOAuthStores()) {
           adminServiceTokenLength: config.adminServiceToken.length,
           adminServiceTokenSha256: createHash('sha256').update(config.adminServiceToken, 'utf8').digest('hex').slice(0, 10),
         } : {};
-        sendJson(res, 200, { status: 'ok', server: 'startup-atlas', transport: 'streamable-http', tools: 18, writeEnabled: store.writeEnabled, auth: 'google-oauth', oauthEnabled, githubIssuesConfigured: Boolean(config.githubToken), adminEnabled: oauthEnabled, adminQueueWriteConfigured: Boolean(config.githubToken), adminMcpEnabled: true, adminTools: ADMIN_TOOLS.length, adminServiceAuthConfigured: Boolean(config.adminServiceToken), ...serviceTokenFingerprint });
+        sendJson(res, 200, { status: 'ok', server: 'startup-atlas', transport: 'streamable-http', tools: CATALOGUE_TOOL_COUNT, writeEnabled: store.writeEnabled, auth: 'google-oauth', oauthEnabled, githubIssuesConfigured: Boolean(config.githubToken), adminEnabled: oauthEnabled, adminQueueWriteConfigured: Boolean(config.githubToken), adminMcpEnabled: true, adminTools: ADMIN_TOOLS.length, adminServiceAuthConfigured: Boolean(config.adminServiceToken), ...serviceTokenFingerprint });
         return;
       }
       if (pathname === '/admin' || pathname.startsWith('/admin/')) { await admin.handle(req, res, url); return; }

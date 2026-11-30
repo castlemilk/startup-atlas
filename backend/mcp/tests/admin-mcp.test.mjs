@@ -246,7 +246,7 @@ test('the admin account gets exactly the admin tools, disjoint from /mcp', async
   assert.ok(tools.every(tool => tool.name.startsWith('atlas_admin_')));
 
   const health = await (await fetch(`${app.base}/health`)).json();
-  assert.equal(health.tools, 18);
+  assert.equal(health.tools, 19);
   assert.equal(health.adminMcpEnabled, true);
   assert.equal(health.adminTools, 13);
 });
@@ -394,10 +394,10 @@ test('batch: one invalid decision refuses the whole batch before anything is wri
   assert.equal(stored.entries.find(entry => entry.id === 'merge:partner:accel').status, 'pending');
 });
 
-test('/mcp regression: the catalogue surface still serves its 18 tools and no admin tools', async t => {
+test('/mcp regression: the catalogue surface still serves its 19 tools and no admin tools', async t => {
   const client = await connect(t, app.base, '/mcp', readerToken());
   const { tools } = await client.listTools();
-  assert.equal(tools.length, 18);
+  assert.equal(tools.length, 19);
   assert.ok(tools.every(tool => !tool.name.startsWith('atlas_admin_')));
 });
 

@@ -68,7 +68,7 @@ conflict/recovery cases and the separate hosted draft-PR workflow.
 
 - `atlas_create_issue`: file a GitHub issue in `castlemilk/startup-atlas` (or another `repo`) through the GitHub API. Create-only — it never edits, closes or deletes an issue. Requires `--write` and a configured `ATLAS_GITHUB_TOKEN`; without the token it reports `GITHUB_TOKEN_MISSING` and files nothing. With `dedup_key` it first returns any open issue carrying the `[kpi-backlog:KEY]` marker instead of filing a duplicate, and a failed create is never retried. Gating and error codes are documented in [MCP over HTTP](MCP-HTTP.md#github-issues-atlas_create_issue).
 
-The full per-tool reference for all 18 tools — parameters, return
+The per-tool reference — parameters, return
 shapes and runnable examples — is
 [MCP-TOOL-REFERENCE.md](MCP-TOOL-REFERENCE.md).
 
