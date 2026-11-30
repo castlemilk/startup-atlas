@@ -102,7 +102,7 @@ def healthy_responses(data_bodies=None):
     tables = {name: 10 for name in (
         'opportunities', 'partners', 'partner_leads', 'startups',
         'funding_rounds', 'articles', 'profile_facts', 'founders',
-        'socials', 'edges', 'relationships')}
+        'socials', 'edges', 'relationships', 'founder_socials')}
     latest = {
         'version': VERSION,
         'manifest': f'v1/{VERSION}/manifest.json',
@@ -226,6 +226,19 @@ class LoopHealthCheckTests(unittest.TestCase):
             index_details = [d for _, n, d in report.lines if n == 'index']
             self.assertTrue(any('edges' in d and 'relationships' in d
                                 for d in index_details), index_details)
+
+    def test_missing_founder_socials_is_red_even_with_same_table_count(self):
+        responses = healthy_responses()
+        key = INDEX + 'latest.json'
+        latest = json.loads(responses[key][1])
+        latest['tables']['unexpected'] = latest['tables'].pop('founder_socials')
+        responses[key] = (200, json.dumps(latest).encode())
+        with TemporaryDirectory() as tmp:
+            report = run(responses, make_data_dir(tmp))
+        self.assertEqual(levels(report, 'index'), [health.RED])
+        detail = next(d for _, name, d in report.lines if name == 'index')
+        self.assertIn('missing tables: founder_socials', detail)
+        self.assertIn('unexpected tables: unexpected', detail)
 
     def test_corpus_lag_is_warn_and_names_file(self):
         bodies = dict(REVIEWED_BODIES)
