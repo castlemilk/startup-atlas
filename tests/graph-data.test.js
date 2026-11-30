@@ -881,3 +881,15 @@ test('Vercel change detection records the newly listed Matrix partnership (#83)'
   assert.equal(edge.source, 'https://vercel.com/startups');
   assert.equal(edge.last_verified, '2026-11-30');
 });
+
+test('Vercel change detection records the Emergence Capital Partners listing under its reviewed emcap entity (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const entity = graph.entities.find(e => e.id === 'partner:emcap');
+  assert.ok(entity, 'expected the reviewed emcap partner entity');
+  assert.ok(entity.aliases.includes('Emergence Capital'));
+  const edge = graph.edges.find(e => e.kind === 'programme_relationship' && e.from === 'provider:vercel' && e.to === 'partner:emcap');
+  assert.ok(edge, 'expected a Vercel → emcap (Emergence Capital Partners) programme_relationship edge');
+  assert.equal(edge.verification, 'provider_confirmed');
+  assert.equal(edge.source, 'https://vercel.com/startups');
+  assert.equal(edge.last_verified, '2026-11-30');
+});
