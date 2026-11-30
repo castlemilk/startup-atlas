@@ -801,6 +801,77 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual(result['coverage']['unreviewed_candidates'],len(result['candidates']))
             self.assertTrue(profile['source_url'] and profile['checked_at'])
 
+    def test_company_logos_stage_from_the_same_homepage_only_when_enabled(self):
+        # Minimized Run 54 Alloovium evidence: two official marks, press
+        # coverage logos and icons. Use fixture bytes, never fetch the assets.
+        home = 'https://alloovium.com/'
+        structured = home + 'logo.png'
+        header = home + 'home/images/alloovium-orange-black.svg'
+        html = b'''<script type="application/ld+json">{"@type":"Organization","name":"Alloovium","url":"https://alloovium.com/","logo":"/logo.png"}</script>
+        <header><a href="/"><img class="logo" alt="Alloovium" src="/home/images/alloovium-orange-black.svg"></a></header>
+        <link rel="icon" href="/alloovium-icon.png">
+        <img alt="The Australian" class="logo" src="/home/images/The%20Australian%20Logo.svg">
+        <meta property="og:image" content="/social.png"><a href="/about">About</a>'''
+        calls = []
+        def request(url, allowed_host, **kwargs):
+            calls.append((url, allowed_host))
+            if url == home:
+                return 200, {'Content-Type': 'text/html'}, html, url
+            if url == home + 'about':
+                return 200, {'Content-Type': 'text/html'}, b'<meta name="logo" content="/other.png">', url
+            if url == structured:
+                return 200, {}, b'\x89PNG\r\n\x1a\nfixture', url
+            if url == header:
+                return 200, {}, b'<svg xmlns="http://www.w3.org/2000/svg"/>', url
+            self.fail(f'Unexpected request: {url}')
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            path = out / 'approved.csv'
+            path.write_text(f'partner,official_website,approved\nAlloovium,{home},yes\n')
+            args = types.SimpleNamespace(approved=path, partner=None, limit=0, follow=1,
+                                         out=out, logo_limit=2, stage_company_logos=True)
+            result = crawl.crawl_company_profiles([{'name': 'Alloovium', 'website': home}],
+                                                    args, types.SimpleNamespace(request=request))
+            self.assertEqual(calls, [(url, 'alloovium.com') for url in (home, home+'about', structured, header)])
+            self.assertEqual([p['status'] for p in result['results'][0]['pages']], ['ok', 'ok'])
+            rows = {r['kind']: r for r in result['company_logo_candidates']}
+            for kind, url in [('structured-logo', structured), ('page-logo-image', header)]:
+                row = next(r for r in result['company_logo_candidates'] if r['url'] == url)
+                self.assertEqual((row['company'], row['kind'], row['status']), ('Alloovium', kind, 'captured'))
+                self.assertTrue(row['review_required'])
+                self.assertEqual(Path(row['file']).suffix, '.bin')
+                self.assertTrue(Path(row['file']).is_file())
+            self.assertEqual(rows['site-icon']['status'], 'not_fetched')
+            self.assertEqual(rows['social-image']['status'], 'not_fetched')
+            self.assertEqual(result['coverage']['company_logos']['distinct_captured_files'], 2)
+            self.assertNotIn('partner', rows['structured-logo'])
+            outside = next(row for row in result['company_logo_candidates'] if 'Australian' in row['url'])
+            self.assertEqual(outside['reason'], 'Logo outside site branding requires separate review')
+
+    def test_company_logo_asset_hosts_and_document_scopes_still_gate_capture(self):
+        home = 'https://example.com/'
+        external = 'https://cdn.example.org/official.svg'
+        page = {
+            'status': 'ok', 'final_url': home,
+            'logo_candidates': [{'url': external, 'kind': 'structured-logo', 'same_host': False,
+                                 'source': home, 'review_required': True}],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            args = types.SimpleNamespace(out=Path(tmp), logo_limit=2)
+            request = unittest.mock.Mock(return_value=(200, {}, b'<svg/>', external))
+            transport = types.SimpleNamespace(request=request)
+            source = {'name': 'Example', 'pages': [page]}
+            def stage(**fields):
+                return crawl.stage_logo_candidates([{**source, **fields}], args,
+                                                   transport, subject='company')[0]
+            self.assertEqual(stage()['reason'], 'External asset host requires separate review')
+            self.assertEqual(stage(asset_hosts=['cdn.example.org'], crawl_scope={})['reason'],
+                             'Scoped document approval does not authorize asset downloads')
+            request.assert_not_called()
+            self.assertEqual(stage(asset_hosts=['cdn.example.org'])['status'], 'captured')
+            self.assertEqual(request.call_count, 1)
+            self.assertEqual(request.call_args.args, (external, 'cdn.example.org'))
+
     def test_company_about_links_and_accessible_icon_socials_are_discovered(self):
         page=crawl.extract_page(b'<a href="/about">About</a><a href="https://x.com/Example" aria-label="X (Twitter)"><svg></svg></a><a href="https://youtube.com/@Example" title="YouTube"></a>', 'https://example.com/')
         self.assertEqual(crawl.profile_landing_links(page,'https://example.com/',2),[])

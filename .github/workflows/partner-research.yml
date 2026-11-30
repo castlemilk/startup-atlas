@@ -103,7 +103,7 @@ jobs:
           ATLAS_CORPUS_INDEX_BUCKET: ${{ secrets.ATLAS_CORPUS_INDEX_BUCKET }}
           ATLAS_GCP_PROJECT: ${{ secrets.ATLAS_GCP_PROJECT }}
           ATLAS_GCP_ACCESS_TOKEN: ${{ steps.gcp-auth.outputs.access_token }}
-        run: python3 scripts/crawl.py company-profiles --approved data/company-profile-seeds.csv --follow 2
+        run: python3 scripts/crawl.py company-profiles --approved data/company-profile-seeds.csv --follow 2 --stage-company-logos
         continue-on-error: true
       - name: Stage founder and team portraits
         env:
