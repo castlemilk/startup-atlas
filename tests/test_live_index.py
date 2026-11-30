@@ -249,7 +249,7 @@ class LiveIndexTests(unittest.TestCase):
                 set(manifest['tables']),
                 {'opportunities', 'partners', 'partner_leads', 'startups',
                  'funding_rounds', 'articles', 'profile_facts', 'founders',
-                 'socials', 'edges', 'relationships'})
+                 'socials', 'edges', 'relationships', 'founder_socials'})
             self.assertEqual(
                 manifest['corpus']['reviewed_manifest_sha256'],
                 corpus.reviewed_manifest(
@@ -304,6 +304,28 @@ class LiveIndexTests(unittest.TestCase):
             self.assertEqual(manifest2['index_version'], version)
             # Nothing was written to the fresh out dir.
             self.assertFalse((fresh_out / 'latest.json').exists())
+
+    def test_current_corpus_rebuilds_once_to_add_founder_social_table(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / 'first'
+            version, manifest, _ = indexer.build_index(
+                ROOT / 'data', out, 'abc123', now=FIXED_NOW)
+            pointer = json.loads((out / 'latest.json').read_text(encoding='utf-8'))
+            # Previous production schema: identical reviewed digest, no founder table.
+            manifest['tables'].pop('founder_socials', None)
+            pointer['tables'].pop('founder_socials', None)
+            second_out = Path(tmp) / 'second'
+            later = datetime(2026, 11, 23, 11, 0, 0, tzinfo=timezone.utc)
+            new_version, new_manifest, changed = indexer.build_index(
+                ROOT / 'data', second_out, 'abc123', now=later,
+                remote_pointer=pointer, remote_manifest=manifest)
+            self.assertTrue(changed)
+            self.assertNotEqual(new_version, version)
+            self.assertGreater(new_manifest['tables']['founder_socials']['rows'], 0)
+            current = json.loads((second_out / 'latest.json').read_text(encoding='utf-8'))
+            self.assertFalse(indexer.build_index(
+                ROOT / 'data', Path(tmp) / 'third', 'abc123', now=later,
+                remote_pointer=current, remote_manifest=new_manifest)[2])
 
     def test_changed_corpus_builds_against_remote_pointer(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -437,7 +459,7 @@ class LiveIndexTests(unittest.TestCase):
                 uploaded = indexer.publish_index(out, version, manifest, config)
             finally:
                 indexer.client_for = real_client
-            self.assertEqual(len(uploaded), 13)  # 11 tables (9 reviewed + edges/relationships, #359) + manifest + pointer
+            self.assertEqual(len(uploaded), 14)  # 12 tables + manifest + pointer
             self.assertEqual(store.put_order[-1], 'latest.json')
             self.assertEqual(
                 json.loads(store.objects['latest.json'])['version'],

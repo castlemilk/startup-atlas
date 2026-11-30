@@ -49,8 +49,10 @@ class QueryParquetTests(unittest.TestCase):
                 'socials': sum(len(s.get('socials') or []) for s in startups),
                 'edges': len(graph['edges']),
                 'relationships': len(graph['edges']),
+                'founder_socials': manifest['tables']['founder_socials']['rows'],
             }
             self.assertEqual(set(manifest['tables']), set(expected_tables))
+            self.assertGreater(expected_tables['founder_socials'], 0)
             import pyarrow.parquet as pq
             for name, rows in expected_tables.items():
                 table = pq.read_table(out / f'{name}.parquet')
@@ -71,6 +73,45 @@ class QueryParquetTests(unittest.TestCase):
             self.assertEqual(
                 latest['tables'],
                 {name: info['rows'] for name, info in manifest['tables'].items()})
+
+    def test_live_corpus_founder_social_is_separate_from_company_and_profile_links(self):
+        generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
+        tables = generator.build_tables(ROOT / 'data')
+        rows = [row for row in tables['founder_socials'].to_pylist()
+                if row['startup_id'] == 'startup:go1']
+        self.assertEqual({row['founder_id'] for row in rows}, {
+            'person:andrew-barnes', 'person:chris-eigeland', 'person:chris-hood',
+            'person:vu-tran'})
+        self.assertEqual(len(rows), 4)
+        named = next(row for row in rows if row['founder_id'] == 'person:chris-eigeland')
+        self.assertEqual(named['url'], 'https://au.linkedin.com/in/chriseigeland')
+        self.assertEqual(named['source'], 'https://www.ycombinator.com/founders/chris-eigeland')
+        self.assertEqual(named['reviewed_at'], '2026-11-30')
+        self.assertTrue(all(row['platform'] == 'linkedin' for row in rows))
+        company = 'https://www.linkedin.com/company/go1/'
+        self.assertTrue(any(row['url'] == company for row in tables['socials'].to_pylist()))
+        self.assertFalse(any(row['url'] == company for row in rows))
+
+    def test_founder_social_never_joins_by_name_or_uses_company_or_unreviewed_links(self):
+        generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
+        record = {'url': 'https://uk.linkedin.com/in/sample', 'source': 'https://issuer.example/bio',
+                  'reviewed_at': '2026-11-29'}
+        alpha = {'id': 'startup:alpha', 'kind': 'startup', 'name': 'Alpha',
+                 'socials': [dict(record, url='https://www.linkedin.com/company/alpha')]}
+        founder = {'id': 'person:sample', 'kind': 'person', 'name': 'Same Name', 'socials': [
+            record, dict(record, url='https://www.linkedin.com/company/alpha'),
+            dict(record, url='https://www.linkedin.com.example/in/impersonator'),
+            dict(record, url='https://www.linkedin.com/in/unreviewed', reviewed_at=''),
+            dict(record, url='https://www.linkedin.com/in/unsourced', source='')]}
+        employee = {'id': 'person:staff', 'kind': 'person', 'name': 'Same Name',
+                    'socials': [dict(record, url='https://www.linkedin.com/in/staff')]}
+        edge = {'from': founder['id'], 'kind': 'founded', 'to': alpha['id']}
+        graph = {'entities': [alpha, founder, employee],
+                 'edges': [edge, edge, dict(edge, **{'from': employee['id'], 'kind': 'works_at'})]}
+        self.assertEqual(generator.founder_social_table(graph).to_pylist(), [{
+            'startup_id': alpha['id'], 'startup': alpha['name'],
+            'founder_id': founder['id'], 'founder': founder['name'],
+            'platform': 'linkedin', **record}])
 
     def test_generator_rejects_unexpected_value_types(self):
         generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
