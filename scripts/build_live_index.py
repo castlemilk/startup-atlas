@@ -72,26 +72,41 @@ def read_reviewed_files(data_dir):
     return {name: (data_dir / name).read_bytes() for name in REVIEWED_FILES}
 
 
+class ReviewedCorpusMissing(CorpusError):
+    """Only an absent reviewed manifest permits first-run bootstrap."""
+
+
 def download_reviewed_corpus(client, dest_dir):
-    """Download reviewed/ from the corpus bucket; returns {filename: bytes}."""
+    """Stage a complete manifest-verified corpus and return its files and manifest."""
     try:
         manifest = client.get_json(reviewed_manifest_key())
     except CorpusError as exc:
-        raise CorpusError(
+        if 'HTTP 404' not in str(exc):
+            raise
+        raise ReviewedCorpusMissing(
             'Reviewed corpus is not published yet (no '
             'corpus/v1/reviewed/manifest.json). Bootstrap with '
-            '--corpus-dir data on the first run.'
-        ) from exc
+            '--corpus-dir data on the first run.') from exc
+    except ValueError as exc:
+        raise CorpusError('Reviewed corpus manifest is not valid JSON.') from exc
+    if (not isinstance(manifest, dict) or manifest.get('version') != 1
+            or not isinstance(manifest.get('source_revision'), str)
+            or not isinstance(manifest.get('files'), dict)
+            or set(manifest['files']) != set(REVIEWED_FILES)):
+        raise CorpusError('Reviewed corpus manifest does not list the expected inputs.')
+
+    files = {name: client.get_object(reviewed_key(name)) for name in REVIEWED_FILES}
+    actual = reviewed_manifest(files)
+    if actual['files'] != manifest['files'] or actual['sha256'] != manifest.get('sha256'):
+        raise CorpusError('Reviewed corpus files do not match their manifest. Keep the current index and retry after corpus publication completes.')
+
     dest_dir = Path(dest_dir)
     dest_dir.mkdir(parents=True, exist_ok=True)
-    files = {}
-    for name in REVIEWED_FILES:
-        data = client.get_object(reviewed_key(name))
+    for name, data in files.items():
         (dest_dir / name).write_bytes(data)
-        files[name] = data
     (dest_dir / 'manifest.json').write_text(
         json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
-    return files
+    return files, manifest
 
 
 def read_local_pointer(out_dir):
@@ -180,14 +195,23 @@ def build_index(corpus_dir, out_dir, source_revision='', now=None, force=False,
         current_manifest = remote_manifest
     current_sha = (current_manifest or {}).get('corpus', {}).get(
         'reviewed_manifest_sha256')
-    if not force and current_sha == manifest['sha256'] and current_pointer:
+    expected_additions = {'founder_socials'} if 'graph.json' in files else set()
+    current_tables = set((current_manifest or {}).get('tables', {}))
+    pointer_tables = set((current_pointer or {}).get('tables', {}))
+    if (not force and current_sha == manifest['sha256'] and current_pointer
+            and expected_additions <= (current_tables & pointer_tables)):
         return current_pointer['version'], current_manifest, False
 
     builder = load_parquet_builder()
     version = make_index_version(now, manifest['sha256'])
+    if current_pointer and version == current_pointer['version']:
+        raise CorpusError('The new build would overwrite an existing index version. Retry after the clock advances.')
+    tables = builder.build_tables(Path(corpus_dir))
+    missing_tables = set((remote_manifest or {}).get('tables', {})) - set(tables)
+    if missing_tables:
+        raise CorpusError(f'Refusing to drop published index tables: {", ".join(sorted(missing_tables))}.')
     version_dir = out_dir / 'v1' / version
     version_dir.mkdir(parents=True, exist_ok=True)
-    tables = builder.build_tables(Path(corpus_dir))
     import pyarrow.parquet as pq
     manifest_tables = {}
     for name, table in tables.items():
@@ -361,9 +385,9 @@ def main(argv=None):
         tmp = tempfile.TemporaryDirectory()
         try:
             try:
-                download_reviewed_corpus(client, tmp.name)
-            except CorpusError as exc:
-                if args.bootstrap_from and 'not published yet' in str(exc):
+                _, reviewed = download_reviewed_corpus(client, tmp.name)
+            except ReviewedCorpusMissing as exc:
+                if args.bootstrap_from:
                     print(f'{exc} Bootstrapping from {args.bootstrap_from}.')
                     version, manifest, changed = build_index(
                         args.bootstrap_from, out_dir, source_revision,
@@ -389,7 +413,7 @@ def main(argv=None):
                     remote_manifest = read_remote_index_manifest(
                         index_client, remote_pointer)
                 version, manifest, changed = build_index(
-                    tmp.name, out_dir, source_revision, force=args.force,
+                    tmp.name, out_dir, reviewed['source_revision'], force=args.force,
                     remote_pointer=remote_pointer,
                     remote_manifest=remote_manifest)
         except CorpusError as exc:

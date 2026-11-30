@@ -14,6 +14,7 @@ import argparse
 import importlib.util
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -91,6 +92,48 @@ def _json_text(value):
     if value is None:
         return None
     return json.dumps(value, ensure_ascii=False, sort_keys=True)
+
+
+# Limit the first SQL export to already-reviewed individual LinkedIn entries.
+# Company pages, articles/portfolio links, and an uncorroborated bare handle
+# are not individual social records.
+_LINKEDIN_PROFILE = re.compile(
+    r'https://(?:(?:www|[a-z]{2})\.)?linkedin\.com/in/[a-z0-9%_-]+/?'
+    r'(?:\?[^#\s]*)?(?:#[^\s]*)?', re.I)
+_FOUNDER_SOCIAL_COLUMNS = (
+    'startup_id', 'startup', 'founder_id', 'founder', 'platform',
+    'url', 'source', 'reviewed_at',
+)
+
+
+def founder_social_table(graph):
+    entities = {entity['id']: entity for entity in graph['entities']}
+    rows = {}
+    for edge in graph['edges']:
+        if edge['kind'] != 'founded':
+            continue
+        founder = entities.get(edge['from'], {})
+        startup = entities.get(edge['to'], {})
+        if founder.get('kind') != 'person' or startup.get('kind') != 'startup':
+            continue
+        for social in founder.get('socials') or []:
+            url = social.get('url') or ''
+            source = social.get('source') or ''
+            reviewed_at = social.get('reviewed_at') or ''
+            if not (_LINKEDIN_PROFILE.fullmatch(url) and source.startswith('https://')
+                    and re.fullmatch(r'\d{4}-\d{2}-\d{2}', reviewed_at)):
+                continue
+            key = (startup['id'], founder['id'], url, source)
+            row = (startup['id'], startup['name'], founder['id'], founder['name'],
+                   'linkedin', url, source, reviewed_at)
+            if key not in rows or rows[key][-1] < reviewed_at:
+                rows[key] = row
+    ordered = [rows[key] for key in sorted(rows)]
+    return pa.Table.from_arrays(
+        [pa.array([row[i] for row in ordered], type=pa.string())
+         for i in range(len(_FOUNDER_SOCIAL_COLUMNS))],
+        names=_FOUNDER_SOCIAL_COLUMNS,
+    )
 
 
 def build_tables(data_dir):
@@ -331,7 +374,7 @@ def build_tables(data_dir):
     # PUBLIC_DATA_FILES: a data dir without it (an older corpus snapshot)
     # still builds the nine reviewed tables unchanged. The live-index
     # indexer reuses build_tables(), and its corpus now carries graph.json
-    # (atlas_corpus.REVIEWED_FILES), so both surfaces gain the tables.
+    # (atlas_corpus.REVIEWED_FILES), so both surfaces gain the tables and founder socials.
     graph_path = data_dir / 'graph.json'
     if graph_path.is_file():
         graph = json.loads(graph_path.read_text(encoding='utf-8'))
@@ -341,6 +384,7 @@ def build_tables(data_dir):
         edge_module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(edge_module)
         tables.update(edge_module.build_tables(graph))
+        tables['founder_socials'] = founder_social_table(graph)
     return tables
 
 
