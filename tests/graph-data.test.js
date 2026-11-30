@@ -786,3 +786,16 @@ test('OriginsNext identifies its own wordmark, not either alliance partner mark'
   const sameLogo = graph.entities.filter(row => row.logo === company.logo);
   assert.deepEqual(sameLogo.map(row => row.id), ['startup:originsnext']);
 });
+
+test('Remi AI preserves the historical mark and venturing date without reviving its domain', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const remi = graph.entities.find(row => row.id === 'startup:remi-ai');
+  assert.equal(remi.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/remi-ai.png');
+  assert.equal(remi.logo_source, 'https://medium.com/@RemiStudios');
+  assert.ok(!remi.website && !remi.founded_year);
+  assert.match(remi.profile_facts.find(row => row.key === 'historical-logo').value, /archived.*not a current brand/);
+  assert.match(remi.profile_facts.find(row => row.key === 'venture-origin').value, /2014.*October 2016.*not the later legal registration or SaaS launch/);
+  assert.ok(graph.articles.some(row => row.startup_id === remi.id && row.url === 'https://betalist.com/startups/remi' && row.published_on === '2016-10-03'));
+  const seeds = await readFile(new URL('../data/company-profile-seeds.csv', import.meta.url), 'utf8');
+  assert.doesNotMatch(seeds, /(?:\/\/|\.)remi\.ai\//i);
+});
