@@ -2586,7 +2586,54 @@ def attribute_news_candidate(entry,index,patterns,title,evidence):
     if len(in_evidence)==1: return in_evidence[0],'article-evidence'
     return None,'unattributed'
 
-def crawl_startup_news(registry,args,transport,progress=None,startups=None):
+def news_run_report(results,candidates,previous=None):
+    """Compare a news run with the previous snapshot (issue #82).
+
+    Classifies every source the run touched — and every source the
+    previous run touched that this run did not — so a run reports the
+    four states the acceptance criteria name: ``missing`` (in the
+    previous run, not attempted this run, e.g. filtered out by
+    --only/--limit), ``unreachable`` (attempted, no page fetched),
+    ``unchanged`` (fetched and its candidate URL set is identical to
+    the previous run) and ``newly_discovered`` (fetched and produced
+    at least one candidate URL the previous run did not). Candidate
+    URLs are compared per source by source_id. With no previous
+    snapshot every source with candidates counts as newly discovered
+    and ``previous_generated_at`` is None, so a first run never claims
+    a comparison it did not make.
+    """
+    def urls_by_source(rows):
+        grouped={}
+        for row in rows or []:
+            url=row.get('url')
+            if url: grouped.setdefault(row.get('source_id'),set()).add(url)
+        return grouped
+    current_urls=urls_by_source(candidates)
+    previous_urls=urls_by_source((previous or {}).get('candidates'))
+    id_by_name={}
+    for row in list(candidates or [])+list((previous or {}).get('candidates') or []):
+        if row.get('source_name') and row.get('source_id'):
+            id_by_name.setdefault(row['source_name'],row['source_id'])
+    previous_names={row.get('name') for row in (previous or {}).get('results',[])}
+    report={'previous_generated_at':(previous or {}).get('generated_at'),
+            'missing':[],'unreachable':[],'unchanged':[],'newly_discovered':[],
+            'new_candidate_urls':0}
+    attempted=set()
+    for row in results:
+        name=row.get('name'); attempted.add(name)
+        pages=row.get('pages',[])
+        ok=any(page.get('status')=='ok' for page in pages)
+        source_id=id_by_name.get(name)
+        fresh=current_urls.get(source_id,set())-previous_urls.get(source_id,set())
+        report['new_candidate_urls']+=len(fresh)
+        if pages and not ok: report['unreachable'].append(name)
+        elif fresh: report['newly_discovered'].append(name)
+        elif ok and current_urls.get(source_id,set())==previous_urls.get(source_id,set()):
+            report['unchanged'].append(name)
+    report['missing']=sorted(n for n in previous_names-attempted if n)
+    return report
+
+def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None):
     """Discover dated, source-attributed candidates; never publish extracted claims."""
     sources=registry['sources']
     if args.only: sources=[s for s in sources if s['id'] in set(args.only)]
@@ -2639,6 +2686,7 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None):
         if progress: progress.source_done(args.mode,entry['name'],failed=page['status']!='ok',candidates=len(candidates),error=page.get('reason'))
         print(f"[{len(results)}/{len(sources)}] {entry['name']}: {page['status']}; {len(selected)} articles",file=sys.stderr)
     return {'version':1,'mode':'news','generated_at':utc_now(),'results':results,'candidates':candidates,
+            'run_report':news_run_report(results,candidates,previous),
             'coverage':page_fetch_coverage(results,candidates),
             'warning':'Unreviewed article and amount candidates; verify the startup, transaction, currency, date and source before publication.'}
 
@@ -3785,7 +3833,15 @@ def main(argv=None):
         reporter=_progress.reporter_from_env() if (_progress and args.mode in _progress.WORKFLOW_MODES) else None
         if reporter is not None: reporter.begin_run(); reporter.mode_started(args.mode)
         try:
-            if args.mode=='news': data=crawl_startup_news(json.loads(STARTUP_NEWS_SOURCES.read_text(encoding='utf-8')),args,transport,progress=reporter,startups=json.loads((ROOT/'data/startup-research.json').read_text(encoding='utf-8'))['startups'])
+            if args.mode=='news':
+                # Issue #82: compare this run against the previous news
+                # snapshot in the out dir before it is overwritten below.
+                previous=None
+                previous_path=args.out/'latest-news.json'
+                if previous_path.exists():
+                    try: previous=json.loads(previous_path.read_text(encoding='utf-8'))
+                    except (OSError,ValueError): previous=None
+                data=crawl_startup_news(json.loads(STARTUP_NEWS_SOURCES.read_text(encoding='utf-8')),args,transport,progress=reporter,startups=json.loads((ROOT/'data/startup-research.json').read_text(encoding='utf-8'))['startups'],previous=previous)
             elif args.mode=='profiles': data=crawl_profiles(catalogue,args,transport,source_state=source_state,progress=reporter)
             elif args.mode=='company-profiles': data=crawl_company_profiles(json.loads((ROOT/'data/startup-research.json').read_text(encoding='utf-8'))['startups'],args,transport)
             elif args.mode=='portraits': data=crawl_portraits(args,transport,progress=reporter)
@@ -3823,6 +3879,14 @@ def main(argv=None):
     if args.stage_company_logos: print(f"Company homepage logos: {data['coverage']['company_logos']} (research only)")
     if args.mode=='portraits': print(f"Prepared {sum(1 for row in data['candidates'] if row.get('kind')=='portrait')} unreviewed portrait leads")
     if args.mode=='news': print(f"Prepared {len(data['candidates'])} unreviewed news leads")
+    if args.mode=='news' and data.get('run_report'):
+        report=data['run_report']
+        print(f"News run report (vs {report['previous_generated_at'] or 'no previous run'}): "
+              f"{report['new_candidate_urls']} new candidate URLs; "
+              f"newly discovered: {', '.join(report['newly_discovered']) or 'none'}; "
+              f"unchanged: {len(report['unchanged'])}; "
+              f"unreachable: {', '.join(report['unreachable']) or 'none'}; "
+              f"missing: {', '.join(report['missing']) or 'none'}")
     if args.mode=='discover':
         review=args.out/f'partner-review-{stamp()}.csv'; write_review_csv(review,data); print(f'Review candidates: {review}')
         coverage=data['metadata_coverage']
