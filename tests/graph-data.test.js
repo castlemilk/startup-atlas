@@ -2,7 +2,7 @@ import { startupSourceCoverage } from '../backend/hosted/src/coverage.mjs';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { entityDetails, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId } from '../web/graph-model.js';
+import { entityDetails, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
 import { partnerRelationships } from '../web/relationships.js';
 
 test('funding timeline keeps reviewed evidence and hides duplicate round links', () => {
@@ -828,4 +828,47 @@ test('Ascenda publishes only company social links attributed to its canonical ho
     assert.ok(person.logo);
     assert.ok(!(person.socials ?? []).some(social => urls.includes(social.url)));
   }
+});
+
+test('verification filter narrows programme relationships only (#83)', () => {
+  const graph = {
+    entities: [
+      { id: 'provider:cloud', kind: 'provider', name: 'Cloud' },
+      { id: 'partner:confirmed', kind: 'partner', name: 'Confirmed Capital' },
+      { id: 'partner:reported', kind: 'partner', name: 'Reported Capital' },
+      { id: 'person:founder', kind: 'person', name: 'Fay Founder' },
+      { id: 'startup:one', kind: 'startup', name: 'One' },
+    ],
+    edges: [
+      { from: 'provider:cloud', to: 'partner:confirmed', kind: 'programme_relationship', verification: 'provider_confirmed' },
+      { from: 'provider:cloud', to: 'partner:reported', kind: 'programme_relationship', verification: 'self_reported' },
+      { from: 'person:founder', to: 'provider:cloud', kind: 'founded' },
+    ],
+    funding_rounds: [], articles: [],
+  };
+  const all = neighborhood(graph, 'provider:cloud', { limit: Infinity });
+  assert.equal(all.edges.filter(edge => edge.kind === 'programme_relationship').length, 2);
+  const reported = neighborhood(graph, 'provider:cloud', { limit: Infinity, verification: 'self_reported' });
+  assert.deepEqual(reported.edges.filter(edge => edge.kind === 'programme_relationship').map(edge => edge.to), ['partner:reported']);
+  assert.ok(!reported.nodes.some(node => node.id === 'partner:confirmed'));
+  // Non-programme relationships are never hidden by the verification filter.
+  assert.ok(reported.edges.some(edge => edge.kind === 'founded'));
+  const confirmed = neighborhood(graph, 'provider:cloud', { limit: Infinity, verification: 'provider_confirmed' });
+  assert.deepEqual(confirmed.edges.filter(edge => edge.kind === 'programme_relationship').map(edge => edge.to), ['partner:confirmed']);
+  assert.equal(verificationLabel('provider_confirmed'), 'Provider-confirmed');
+  assert.equal(verificationLabel('self_reported'), 'Self-reported');
+  assert.equal(verificationLabel('unverified'), 'Unverified');
+  assert.equal(verificationLabel(undefined), null);
+});
+
+test('published programme relationships carry filterable verification (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const programme = graph.edges.filter(edge => edge.kind === 'programme_relationship');
+  assert.ok(programme.length > 0);
+  assert.ok(programme.every(edge => verificationLabel(edge.verification)));
+  const selfReported = programme.find(edge => edge.verification === 'self_reported');
+  assert.ok(selfReported, 'expected at least one self-reported programme relationship');
+  const view = neighborhood(graph, selfReported.from, { limit: Infinity, verification: 'provider_confirmed' });
+  assert.ok(view.edges.filter(edge => edge.kind === 'programme_relationship').every(edge => edge.verification === 'provider_confirmed'));
+  assert.ok(!view.edges.includes(selfReported));
 });

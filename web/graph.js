@@ -1,7 +1,7 @@
 import { escapeHtml as esc, sourceUrl } from './logic.js';
 import { graphArtwork, graphInitials, showGraphArtwork } from './graph-artwork.js';
 import { openGraph } from './graph-store.js';
-import { entityDetails, entityHref, kindName, neighborhood } from './graph-model.js';
+import { entityDetails, entityHref, kindName, neighborhood, verificationLabel } from './graph-model.js';
 import { createForceSimulation, layoutBounds, layoutNetwork } from './graph-layout.js';
 import { mountCompanyLoom, mountLoom } from './graph-loom.js';
 import { mountAtlasExplorer } from './graph-atlas.js';
@@ -18,6 +18,8 @@ const kinds=new Set(entityKinds);
 const compact=window.matchMedia?.('(max-width: 600px)');
 const mobileOverview=window.matchMedia?.(mobileFit.media);
 let store, rootId, selectedId, depth=1, zoom=1, listVisible=false, searchTimer, composing=false;
+const verificationValues=['provider_confirmed','self_reported'];
+let verification=null;
 let layout, bounds, simulation, frame=null, pan={x:0,y:0}, gesture=null, suppressClick=false;
 let loom, loomViewport, loomUnavailable=false, renderedCameraKey;
 let companyLoom, companySections=[];
@@ -116,7 +118,7 @@ function reportZoom(zoomPercent) {
   if (readout && readout.textContent!==percent) readout.textContent = percent;
 }
 function cameraKey(overview) {
-  return 'atlas:graph-camera:'+rootId+':'+depth+':'+entityKinds.filter(kind=>kinds.has(kind)).join(',')+':'+Boolean(compact?.matches)+(overview?':main-connections':'');
+  return 'atlas:graph-camera:'+rootId+':'+depth+':'+entityKinds.filter(kind=>kinds.has(kind)).join(',')+':'+(verification || 'all')+':'+Boolean(compact?.matches)+(overview?':main-connections':'');
 }
 function saveCamera() {
   if (!renderedCameraKey) return;
@@ -213,7 +215,7 @@ function renderMap({resetCamera=false}={}) {
   const previousViewport=loom?.savedViewport();
   stopSimulation();
   resetLoom();
-  const view=neighborhood(store.graph,rootId,{depth,kinds,limit:Infinity});
+  const view=neighborhood(store.graph,rootId,{depth,kinds,limit:Infinity,verification});
   const dense=view.nodes.length>25;
   const fitted=mobileOverview?.matches && !loomUnavailable ? mainConnections(view,rootId) : null;
   const useOverview=Boolean(fitted) && !fullMap;
@@ -396,7 +398,8 @@ function renderList(view) {
     const from=names.get(edge.from),to=names.get(edge.to);if(!from||!to)return '';
     const source=sourceUrl(edge.source);
     const nodeButton=entity=>'<button type="button" data-select="'+esc(entity.id)+'"'+(visibleCompanies.has(entity.id)?'':' data-context="true"')+'>'+esc(entity.name)+'</button>';
-    return '<li>'+nodeButton(from)+'<span>→ '+esc(relationshipText(edge))+' →</span>'+nodeButton(to)+(source?'<a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">Evidence ↗</a>':'')+'</li>';
+    const verificationNote=edge.kind==='programme_relationship' && verificationLabel(edge.verification) ? '<span> · '+esc(verificationLabel(edge.verification))+'</span>' : '';
+    return '<li>'+nodeButton(from)+'<span>→ '+esc(relationshipText(edge))+' →</span>'+nodeButton(to)+verificationNote+(source?'<a href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">Evidence ↗</a>':'')+'</li>';
   }).filter(Boolean);
   $('graph-list').innerHTML='<div class="network-list-heading"><h3 tabindex="-1">All matching connections</h3><a href="#graph-list-toggle">Back to map</a></div>'+(items.length?'<ul>'+items.join('')+'</ul>':'<p class="detail-empty">No connections match the selected types.</p>');
   $('graph-list').hidden=!listVisible;
@@ -425,6 +428,7 @@ function writeState(push=false, previous=rootId, followed=null) {
   scope={...scope,graphAnchor:rootId || '',selected:selectedId || ''};
   writeExploration(params,scope);
   if(depth===2)params.set('depth','2');else params.delete('depth');
+  if(verification)params.set('verification',verification);else params.delete('verification');
   if(kinds.size===entityKinds.length)params.delete('types');else params.set('types',entityKinds.filter(kind=>kinds.has(kind)).join(','));
   if(listVisible)params.set('list','1');else params.delete('list');
   const method=push?'pushState':'replaceState';
@@ -701,6 +705,11 @@ $('graph-depth').addEventListener('change',event=>{
   if (depth!==next) {saveCamera();depth=next;}
   if(store&&rootId){renderMap();renderDetail();writeState();}
 });
+$('graph-verification')?.addEventListener('change',event=>{
+  const next=verificationValues.includes(event.target.value) ? event.target.value : null;
+  if (verification!==next) {saveCamera();verification=next;}
+  if(store&&rootId){renderMap();renderDetail();writeState();}
+});
 $('graph-list-toggle').addEventListener('click',()=>{
   listVisible=!listVisible;
   syncListVisibility();
@@ -800,11 +809,13 @@ function restoreFromUrl() {
   companyGroup=params.get('group')==='country' ? 'country' : 'sector';
   $('graph-company-group').value=companyGroup;
   const nextDepth=params.get('depth')==='2'?2:1;
+  const nextVerification=verificationValues.includes(params.get('verification')) ? params.get('verification') : null;
   const nextKinds=params.has('types')?params.get('types').split(',').filter(kind=>entityKinds.includes(kind)):entityKinds;
-  const mapChanged=depth!==nextDepth || nextKinds.length!==kinds.size || nextKinds.some(kind=>!kinds.has(kind));
+  const mapChanged=depth!==nextDepth || verification!==nextVerification || nextKinds.length!==kinds.size || nextKinds.some(kind=>!kinds.has(kind));
   if (mapChanged || nextRoot!==rootId) saveCamera();
-  depth=nextDepth;kinds.clear();nextKinds.forEach(kind=>kinds.add(kind));
+  depth=nextDepth;verification=nextVerification;kinds.clear();nextKinds.forEach(kind=>kinds.add(kind));
   $('graph-depth').value=String(depth);
+  const verificationControl=$('graph-verification'); if (verificationControl) verificationControl.value=verification || 'all';
   for(const button of $('graph-filters').querySelectorAll('button[data-kind]'))button.setAttribute('aria-pressed',String(kinds.has(button.dataset.kind)));
   listVisible=params.get('list')==='1';syncListVisibility();
   $('graph-query').value=nextScope.query;
