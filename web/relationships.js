@@ -35,7 +35,15 @@ add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activa
 // AWS identifies these organisations as featured Activate Providers.
 add(['Accel','NVIDIA','Carta','Brex','Y Combinator'], {provider:'AWS',programme:'AWS Activate',relationship:'Featured Activate Provider',evidence:'provider_listing',source:'https://startups.aws.com/lp/aws-activate-provider',checked:'2026-11-12'});
 // The firm itself reports membership; Microsoft does not publish its network roster.
-add(['Henson Venture Partners'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.henson.vc/post/big-news-henson-venture-partners-joins-the-microsoft-for-startups-investor-network',checked:'2026-11-12'});
+// Change detection, 2026-11-30: re-reading the firm's announcement showed it
+// still live and still asserting acceptance into the Microsoft for Startups
+// Investor Network, so the self-report is re-stamped with the re-check date.
+// Microsoft's own benefits page (learn.microsoft.com/en-us/startups/
+// standard-benefits/unlock-more-benefits, re-read the same day) confirms the
+// Investor Network exists and that startups backed by a network partner may
+// unlock expanded benefits, but it names no network members — so this
+// relation stays self_reported, NOT provider_confirmed.
+add(['Henson Venture Partners'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.henson.vc/post/big-news-henson-venture-partners-joins-the-microsoft-for-startups-investor-network',checked:'2026-11-30'});
 // The funding award describes programme support, not a cloud-credit entitlement.
 add(['Boab AI','Boson Ventures','Cicada Innovations','CoLabs Australia','HEX','Illume Ventures','Jumpstart Studio','MedTech Actuator','RMIT DiscoveryHUB'], {provider:'LaunchVic',programme:'Victorian AI and deeptech pre-accelerators',relationship:'Funded programme recipient',evidence:'provider_listing',country:'Australia',source:'https://launchvic.org/announcements/victoria-backs-next-wave-of-ai-and-deeptech-founders/',checked:'2026-11-12'});
 // Names transcribed from three user-supplied screenshots. The owner identified the
