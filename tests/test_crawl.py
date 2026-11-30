@@ -85,6 +85,49 @@ class ExtractionTests(unittest.TestCase):
         self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(controls), source + '?copy=1'))
         self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(controls, source + 'other/'), source))
 
+    def test_google_anz_resolves_reviewed_mentana_name_without_merging_by_domain(self):
+        source = crawl.GOOGLE_ANZ_ROSTER
+        site = 'https://www.mentana.ai/'
+        mark = ('https://www.gstatic.com/marketing-cms/assets/images/1f/78/'
+                'b9cd74cd492698c56cc861a45bed/mentana-logo-text-horizontal-colour-20260207-quan-pham-1.webp'
+                '=n-w600-h300-fcrop64=1,0000013cffffffff-rw')
+        other = 'https://www.gstatic.com/marketing-cms/assets/images/00/22/other.webp'
+
+        def card(name, website, alt, asset=mark):
+            return (f'<a class="accelerator-alumni-card glue-card" data-category="accelerator" '
+                    f'data-action="alumni card" data-label="{name}" href="{website}">'
+                    f'<img alt="{alt}" src="{asset}"></a>')
+
+        def extract(cards):
+            html = (f'<html><head><link rel="canonical" href="{source}"></head><body><main>'
+                    '<div class="accelerator-alumnus gray-background load-more-section-gray cloud">'
+                    f'{cards}</div></main></body></html>')
+            return crawl.extract_page(html.encode(), source).get('issuer_logo_candidates', [])
+
+        mentana = card('Mentana', site, 'Mentana logo')
+        self.assertEqual(extract(mentana), [{
+            'company': 'PI.EXCHANGE', 'url': mark, 'company_website': site,
+            'issuer_card_name': 'Mentana', 'issuer_card_website': site,
+            'source_url': source, 'kind': 'issuer-cohort-logo', 'review_required': True,
+        }])
+        self.assertEqual(extract(card('Mentana', 'https://mentana.ai/', 'Mentana logo')), [])
+        self.assertEqual(extract(card('Other AI', site, 'Other AI logo')), [])
+        self.assertEqual(extract(card('Mentana', site, 'PI.EXCHANGE logo')), [])
+        canonical = card('PI.EXCHANGE', site, 'PI.EXCHANGE logo')
+        self.assertEqual([row['company'] for row in extract(canonical)], ['PI.EXCHANGE'])
+        self.assertEqual(extract(mentana + canonical), extract(mentana))
+        self.assertEqual(extract(canonical + mentana), extract(mentana))
+        self.assertEqual(extract(mentana + card('PI.EXCHANGE', site, 'PI.EXCHANGE logo', other)), [])
+        bower = card('Bower', 'https://bowerlabs.ai/', 'Bower labs logo', mark.split('=n-', 1)[0])
+        self.assertEqual(extract(mentana + bower), [])
+        with patch.object(crawl, '_load_tracked_startups',
+                          return_value=[{'name': 'PI.EXCHANGE', 'website': 'https://pi.exchange/'}]):
+            self.assertEqual(extract(mentana), [])
+        with patch.object(crawl, '_load_tracked_startups',
+                          return_value=[{'name': 'PI.EXCHANGE', 'website': site},
+                                        {'name': 'Mentana', 'website': 'https://other.example/'}]):
+            self.assertEqual(extract(mentana), [])
+
     def test_source_labels_and_context_skip_hidden_media(self):
         # Replayed pattern: a case-study card's visible headline was surrounded
         # by CSS in saved newsroom link labels. Do not remove visible prose.

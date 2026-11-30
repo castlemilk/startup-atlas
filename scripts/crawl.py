@@ -1411,6 +1411,15 @@ def google_anz_logo_candidates(html, startups):
     observations, asset_owners = {}, {}
     for card in parser.cards:
         company = recognized.get(card['name'].casefold(), [])
+        mentana_alias = (card['name'] == 'Mentana'
+                         and card['website'] == 'https://www.mentana.ai/')
+        if mentana_alias:
+            # The issuer terms and ABR link this trading name to the reviewed record.
+            # Refuse to guess if either name has a competing catalogue identity.
+            canonical = recognized.get('pi.exchange', [])
+            if company or canonical != [('PI.EXCHANGE', card['website'])]:
+                continue
+            company = canonical
         if len(company) != 1:
             continue
         name, website = company[0]
@@ -1426,11 +1435,13 @@ def google_anz_logo_candidates(html, startups):
             # The same input image with a different Google resize suffix is
             # still shared evidence, not two company-specific marks.
             asset_owners.setdefault(url.split('=n-', 1)[0], set()).add(name)
-            assets[url] = {
-                'company': name, 'url': url, 'company_website': website, 'issuer_card_website': card['website'],
-                'source_url': GOOGLE_ANZ_ROSTER, 'kind': 'issuer-cohort-logo',
-                'review_required': True,
-            }
+            if mentana_alias or not assets.get(url, {}).get('issuer_card_name'):
+                assets[url] = {
+                    'company': name, 'url': url, 'company_website': website, 'issuer_card_website': card['website'],
+                    'source_url': GOOGLE_ANZ_ROSTER, 'kind': 'issuer-cohort-logo',
+                    'review_required': True,
+                    **({'issuer_card_name': card['name']} if mentana_alias else {}),
+                }
     return [row for _, assets in sorted(observations.items())
             if len(assets) == 1 and None not in assets
             for url, row in assets.items() if len(asset_owners[url.split('=n-', 1)[0]]) == 1]
