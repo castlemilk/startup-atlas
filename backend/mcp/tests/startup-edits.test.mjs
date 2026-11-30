@@ -100,7 +100,10 @@ test('local startup writes change only the reviewed overlay and return its autho
   assert.equal(saved.record.logo, undefined);
   const after = await bytes(dir);
   assert.deepEqual(Object.keys(after).filter(file => after[file] !== before[file]), ['data/startup-research.json']);
-  assert.deepEqual(JSON.parse(after['data/startup-research.json']).startups[1], files['data/startup-research.json'].startups[1]);
+  const research = JSON.parse(after['data/startup-research.json']);
+  assert.equal(research.reviewed, files['data/startup-research.json'].reviewed);
+  assert.equal(research.startups[0].reviewed_at, '2026-01-02');
+  assert.deepEqual(research.startups[1], files['data/startup-research.json'].startups[1]);
   await assert.rejects(store.apply(edit, preview.revision, preview.validationToken), { code: 'STALE_REVISION' });
   assert.deepEqual(await bytes(dir), after);
   await cleanDataDirectory(dir);

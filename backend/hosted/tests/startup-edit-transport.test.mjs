@@ -56,6 +56,8 @@ test('a proposal returns verified exact-head readback and preserves all other re
   const tree = state.calls.find(call => call.path === '/git/trees').body.tree;
   assert.deepEqual(tree.map(file => file.path), [sourceFile]);
   const changed = JSON.parse(tree[0].content);
+  assert.equal(changed.reviewed, state.commits.get(base).documents[sourceFile].reviewed);
+  assert.equal(changed.startups[0].reviewed_at, edit.patch.reviewed_at);
   assert.deepEqual(changed.startups[1], state.commits.get(base).documents[sourceFile].startups[1]);
   const count = writes(), recovered = await client.getStartupEditProposal(edit);
   assert.equal(writes(), count);

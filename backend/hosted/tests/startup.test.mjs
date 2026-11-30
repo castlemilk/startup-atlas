@@ -41,6 +41,8 @@ test('startup proposal changes only the reviewed data file and rejects an unveri
   const tree=calls.find(x=>x.path==='/git/trees').body.tree;
   assert.deepEqual(tree.map(x=>x.path),['data/startup-research.json']);
   const research=JSON.parse(tree[0].content);
+  assert.equal(research.reviewed,'2025-01-01');
+  assert.equal(research.startups[0].reviewed_at,'2026-01-01');
   assert.deepEqual(research.startups[0].funding_rounds.map(x=>x.id),['example-seed','example-series-a']);
   assert.equal(calls.find(x=>x.path==='/pulls').body.draft,true);
   state.existing=true;const writes=calls.filter(x=>x.method==='POST').length;
