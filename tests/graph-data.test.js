@@ -577,7 +577,7 @@ test('Eyes of AI keeps grant, consortium budget and accelerator selection separa
     assert.equal(person.logo,'');
   }
   assert.deepEqual(graph.articles.filter(x=>x.startup_id===id).map(x=>x.published_on).sort(),
-    ['2023-05-15','2025-05-06','2025-08-28','2026-08-31']);
+    ['2023-05-15','2025-05-06','2025-08-28','2026-08-31','2026-09-17','2026-11-04']);
 });
 
 test('Unseen resolves Exomnia and keeps Antler pre-seed separate from later headlines',async()=>{
@@ -685,4 +685,16 @@ test('OriginsNext keeps its KPMG platform spin-out and AgriGuard public grant ou
   assert.equal(articles.length, 3);
   assert.equal(articles.find(row => row.kind === 'company announcement').published_on, '2025-04-08');
   assert.ok(!articles.find(row => row.kind === 'public funding').published_on);
+});
+
+test('Eyes of AI’s named prizes are indexed without inventing a funding round', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:eyes-of-ai';
+  const company = graph.entities.find(row => row.id === id);
+  assert.equal(company.socials.find(x => x.label === 'LinkedIn').url, 'https://au.linkedin.com/company/eyesofai');
+  const facts = new Map(company.profile_facts.map(row => [row.key, row]));
+  assert.match(facts.get('medtech-innovator-2026-prize').value, /US\$10,000.*competition prize/);
+  assert.match(facts.get('australian-technologies-competition-2026').value, /Oracle AI Tech.*did not disclose a cash award/);
+  assert.equal(graph.articles.filter(a => a.startup_id === id && a.kind === 'competition result').length, 2);
+  assert.ok(!graph.funding_rounds.some(row => row.startup_id === id));
 });
