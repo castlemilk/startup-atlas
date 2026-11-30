@@ -12409,50 +12409,6 @@
       "published_pr": null,
       "supersedes": null,
       "superseded_by": null
-    },
-    {
-      "version": 1,
-      "run_id": "crawl-20261130-company-profiles-03",
-      "mode": "company-profiles",
-      "scope": {
-        "source_ids": [
-          "Blunge"
-        ],
-        "seed_file": "data/company-profile-seeds.csv",
-        "seed_sha256": "e9e003d3b74503bcdc800b7e0901b58ecaaaded0f62785d19d05b41ce67d9aac"
-      },
-      "args": {
-        "limit": 1,
-        "follow": 2,
-        "delay": 2,
-        "stage_company_logos": true,
-        "logo_limit": 2
-      },
-      "catalogue_revision": "a1977bbefeccdce65b8cdd6905e6d31ce67880e1",
-      "source_revisions": {
-        "Blunge": "e9e003d3b74503bcdc800b7e0901b58ecaaaded0f62785d19d05b41ce67d9aac"
-      },
-      "claimed_by": "smilk",
-      "claimed_at": "2026-11-30T04:16:31Z",
-      "lease_expires_at": "2026-11-30T04:46:31Z",
-      "status": "claimed",
-      "started_at": "2026-11-30T04:16:31Z",
-      "finished_at": null,
-      "outcome": {
-        "sources_attempted": 0,
-        "sources_succeeded": 0,
-        "sources_failed": 0,
-        "candidates_discovered": 0,
-        "coverage_reference": null,
-        "notes": "Owner-requested local logo and image backfill. Exact approved professional source. Private snapshot and review-only staging; no additional asset host or publication."
-      },
-      "snapshot_sha256": null,
-      "artifact_url": null,
-      "run_url": null,
-      "review_status": "unreviewed",
-      "published_pr": null,
-      "supersedes": null,
-      "superseded_by": null
     }
   ],
   "version": 1

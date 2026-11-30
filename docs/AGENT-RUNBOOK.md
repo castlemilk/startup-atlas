@@ -351,3 +351,13 @@ another recipient's award, the separate Future Minds grant, a Stage 2
 award, a payment or a priced round. The URL path, visible publication date
 and footer update date differ; the extractor does not emit any event or
 publication date. This adds no approved source or network request.
+
+### Blunge media source hold
+
+Blunge's [published platform terms](https://www.blunge.ai/legal/terms) expressly
+rule out automated collection and do not grant a logo licence. Keep the
+homepage seed disabled for automated company-profile and image jobs. The
+company's existing published facts and attributed public profile links are
+unchanged. Do not run or retry the proposed homepage crawl. Evaluate authorised
+alternative media sources independently and do not substitute old portfolio
+images, demo graphics, or brand placeholders for a current verified mark.
