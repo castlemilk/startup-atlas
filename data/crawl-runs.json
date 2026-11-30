@@ -12353,7 +12353,51 @@
       "snapshot_sha256": "18d4861b388ff72d55f39eecd2743944cc9425982d0a8818ddbdf26925a6fd6f",
       "artifact_url": null,
       "run_url": null,
-      "review_status": "in_review",
+      "review_status": "published",
+      "published_pr": 801,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "version": 1,
+      "run_id": "crawl-20261130-company-profiles-02",
+      "mode": "company-profiles",
+      "scope": {
+        "source_ids": [
+          "Totex Energy"
+        ],
+        "seed_file": "data/company-profile-seeds.csv",
+        "seed_sha256": "e9e003d3b74503bcdc800b7e0901b58ecaaaded0f62785d19d05b41ce67d9aac"
+      },
+      "args": {
+        "limit": 1,
+        "follow": 2,
+        "delay": 2,
+        "stage_company_logos": true,
+        "logo_limit": 2
+      },
+      "catalogue_revision": "90acd89d1545c803d946df8f287f6f9efb97e49a",
+      "source_revisions": {
+        "Totex Energy": "e9e003d3b74503bcdc800b7e0901b58ecaaaded0f62785d19d05b41ce67d9aac"
+      },
+      "claimed_by": "smilk",
+      "claimed_at": "2026-11-30T03:33:34Z",
+      "lease_expires_at": "2026-11-30T04:03:34Z",
+      "status": "claimed",
+      "started_at": "2026-11-30T03:33:34Z",
+      "finished_at": null,
+      "outcome": {
+        "sources_attempted": 0,
+        "sources_succeeded": 0,
+        "sources_failed": 0,
+        "candidates_discovered": 0,
+        "coverage_reference": null,
+        "notes": "Owner-requested backfill on exact approved Totex homepage; local private snapshot, same-host related pages and assets only. No additional asset hosts or production writes."
+      },
+      "snapshot_sha256": null,
+      "artifact_url": null,
+      "run_url": null,
+      "review_status": "unreviewed",
       "published_pr": null,
       "supersedes": null,
       "superseded_by": null
