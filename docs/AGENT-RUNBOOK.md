@@ -361,3 +361,13 @@ company's existing published facts and attributed public profile links are
 unchanged. Do not run or retry the proposed homepage crawl. Evaluate authorised
 alternative media sources independently and do not substitute old portfolio
 images, demo graphics, or brand placeholders for a current verified mark.
+
+The [Google for Startups ANZ cohort](https://startup.google.com/programs/accelerator/australia-new-zealand/)
+offers a distinct permitted publisher source for individual Blunge, Totex
+Energy and Eyes of AI logo candidates. The same card must link the exact
+company homepage and label the image with the company name. In the reviewed
+capture the Google cards contained the three wordmarks, separately verified
+from the exact ingested bytes. The Startmate Totex portfolio image had alt text
+“TOTEX” but was a person, not a company logo. Totex's official contact page
+also exceeded the unchanged response cap. This manual review added no
+company-domain bypass, broader crawler allowlist or founder image.
