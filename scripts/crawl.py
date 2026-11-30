@@ -2915,6 +2915,60 @@ def dedupe_profile_candidates(rows, seen=None):
         seen.add(key); kept.append(row)
     return kept, dropped
 
+def profile_run_audit(results, candidates=None):
+    """Audited per-source run report for profile crawls (issue #78).
+
+    Reports every source page and keeps the record classes the
+    acceptance criteria name separate, per source: ``discovered``
+    (eligible profile leads within the retained observations),
+    ``already_known`` (rows dropped as duplicates of a row already
+    staged in this run), ``ambiguous`` (observations whose name could
+    not be resolved without guessing — unresolved card/link names),
+    ``accepted`` (candidates staged for review from this source; all
+    staged rows stay ``review_required``, so accepted means staged,
+    never published or verified) and ``failed`` (source pages that
+    could not be fetched). Leads omitted only by the lead limit are
+    reported as ``omitted_by_lead_limit``, never folded into another
+    class. Sources with no measured lead pages report discovered as
+    the staged-candidate count fallback is NOT applied: unmeasured
+    stays zero with ``pages_measured`` 0 so the gap is visible.
+    """
+    candidates = candidates or []
+    sources = []
+    for result in results:
+        pages = result.get('pages', [])
+        discovered = 0; ambiguous = 0; omitted = 0; measured = 0
+        for page in pages:
+            batch = page.get('profile_lead_coverage')
+            if batch is None: continue
+            measured += 1
+            discovered += batch.get('eligible_within_retained_links', 0)
+            ambiguous += batch.get('unresolved_name_within_retained_links', 0)
+            omitted += batch.get('omitted_by_lead_limit', 0)
+        name = result.get('name')
+        sources.append({
+            'source': name, 'source_url': result.get('url'),
+            'source_pages': len(pages),
+            'pages_ok': sum(1 for page in pages if page.get('status') == 'ok'),
+            'failed': sum(1 for page in pages if page.get('status') != 'ok'),
+            'pages_measured': measured,
+            'discovered': discovered,
+            'already_known': result.get('duplicates_dropped', 0),
+            'ambiguous': ambiguous,
+            'accepted': sum(1 for row in candidates
+                            if _candidate_source_name(row) == name),
+            'omitted_by_lead_limit': omitted,
+        })
+    totals = {key: sum(source[key] for source in sources)
+              for key in ('source_pages', 'pages_ok', 'failed', 'pages_measured',
+                          'discovered', 'already_known', 'ambiguous', 'accepted',
+                          'omitted_by_lead_limit')}
+    return {'sources': sources, 'totals': totals,
+            'note': ('Accepted counts candidates staged for review in this run, '
+                     'not published facts. Already-known counts duplicates dropped '
+                     'within this run, not matches against the reviewed graph.')}
+
+
 def profile_batch_coverage(results):
     """Summarize measured team or portfolio pages without treating unmeasured kinds as zero."""
     by_kind = {}
@@ -3012,6 +3066,7 @@ def crawl_profiles(catalogue,args,transport,company=False,source_state=None,prog
     coverage['profile_headshot_bindings'] = bindings
     coverage['profile_leads_by_kind'] = profile_batch_coverage(results)
     output={'version':1,'mode':'profiles','generated_at':utc_now(),'results':results,'candidates':candidates,
+            'run_audit':profile_run_audit(results,candidates),
             'coverage':coverage,
             'warning':'Links are unreviewed leads, not verified people, roles, investments or current relationships. Verify each against its source before publishing.'}
     if source_state is not None: output['sampling_skipped']=sampling_skipped
@@ -4040,6 +4095,12 @@ def main(argv=None):
         except Exception as exc:
             print(f'Warning: coverage ledger not written to {args.coverage_ledger}: {exc}',file=sys.stderr)
     if args.mode=='profiles': print(f"Prepared {len(data['candidates'])} unreviewed profile leads")
+    if args.mode=='profiles' and data.get('run_audit'):
+        audit=data['run_audit']['totals']
+        print(f"Profile run audit: {audit['source_pages']} source pages ({audit['failed']} failed); "
+              f"{audit['discovered']} discovered; {audit['already_known']} already known; "
+              f"{audit['ambiguous']} ambiguous; {audit['accepted']} accepted for review; "
+              f"{audit['omitted_by_lead_limit']} omitted by lead limit")
     if args.stage_company_logos: print(f"Company homepage logos: {data['coverage']['company_logos']} (research only)")
     if args.mode=='portraits': print(f"Prepared {sum(1 for row in data['candidates'] if row.get('kind')=='portrait')} unreviewed portrait leads")
     if args.mode=='news': print(f"Prepared {len(data['candidates'])} unreviewed news leads")
