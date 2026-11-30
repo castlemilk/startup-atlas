@@ -2,7 +2,8 @@
 // header is trusted, no write tools are exposed, and default wiring is closed.
 import { GitHubCatalogue } from '../hosted/src/github.mjs';
 import { getCoverageKpis, coverageKpiSchema, coverageKpiDescription } from '../hosted/src/coverage-kpis.mjs';
-import { REPOSITORY, ServiceError } from '../hosted/src/common.mjs';
+import { REPOSITORY, ServiceError, readJson } from '../hosted/src/common.mjs';
+import { atlasIndexBase, atlasIndexStatusDescription, getIndexPublication } from './index-publication.ts';
 import { EntryError } from '../../scripts/catalogue-entries.mjs';
 
 const graphUrl = 'https://castlemilk.github.io/startup-atlas/data/graph.json';
@@ -15,7 +16,8 @@ const tools = [
     inputSchema:schema({query:{type:'string',maxLength:200},limit:{type:'integer',minimum:1,maximum:100},cursor:{type:'string',maxLength:128}}),annotations:read},
   {name:'atlas_get_startup',description:'Read a startup and cited relationships from the published graph.',
     inputSchema:schema({id:{type:'string',pattern:'^startup:[a-z0-9]+(?:-[a-z0-9]+)*$',maxLength:200}},['id']),annotations:read},
-  {name:'atlas_get_coverage_kpis',description:coverageKpiDescription,inputSchema:coverageKpiSchema,annotations:read}
+  {name:'atlas_get_coverage_kpis',description:coverageKpiDescription,inputSchema:coverageKpiSchema,annotations:read},
+  {name:'atlas_get_index_publication',description:atlasIndexStatusDescription,inputSchema:schema({}),annotations:read}
 ] as const;
 type Options = {
   // Must be wired to the existing verified Google OAuth policy. Header-only
@@ -51,11 +53,18 @@ export function createReadHandler({authenticate,fetcher,githubReadToken,origin}:
   // These are the only upstream calls shared methods can make through the
   // pilot. No arbitrary origin/method switch and no authorization to Pages.
   const restrictedFetch = async (url: string | URL | Request, init: RequestInit = {}) => {
-    if (url!==mainUrl && url!==graphUrl || (init.method ?? 'GET')!=='GET') throw new Error('Unapproved pilot upstream');
+    const allowedIndexRead = typeof url==='string' && url.startsWith(atlasIndexBase) &&
+      /^(?:latest\.json|v1\/[0-9]{8}T[0-9]{6}Z-[a-f0-9]{8}\/manifest\.json)$/.test(url.slice(atlasIndexBase.length));
+    if ((url!==mainUrl && url!==graphUrl && !allowedIndexRead) || (init.method ?? 'GET')!=='GET') throw new Error('Unapproved pilot upstream');
     const headers=new Headers(init.headers);
     headers.delete('Authorization');
     if (url===mainUrl && githubReadToken) headers.set('Authorization','Bearer '+githubReadToken);
     return fetcher(url,{...init,headers,method:'GET',redirect:'manual'});
+  };
+  const getMainRevision = async () => {
+    const response = await restrictedFetch(mainUrl,{headers:{Accept:'application/json','Cache-Control':'no-cache'},signal:AbortSignal.timeout(5000)});
+    if (!response.ok) throw new Error('Repository revision unavailable');
+    return (await readJson(response,16384))?.object?.sha;
   };
   class PublishedCatalogue extends GitHubCatalogue {
     async graphSnapshot() {
@@ -102,6 +111,7 @@ export function createReadHandler({authenticate,fetcher,githubReadToken,origin}:
     try {
       const result=tool.name==='atlas_search_graph'?await catalogue.searchGraph(args.query,args.limit,args.cursor):
         tool.name==='atlas_get_startup'?await catalogue.getStartup(args.id):
+        tool.name==='atlas_get_index_publication'?await getIndexPublication(restrictedFetch,getMainRevision):
         await getCoverageKpis(await catalogue.graphSnapshot(),args);
       return reply({content:[{type:'text',text:JSON.stringify(result)}],
         ...(request.headers.get('MCP-Protocol-Version')==='2025-03-26'?{}:{structuredContent:result})});

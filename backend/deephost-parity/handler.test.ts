@@ -9,8 +9,12 @@ const graphBase={source_revision:head,entities:[
   {id:'startup:beta',name:'Beta',kind:'startup'},
 ],edges:[],funding_rounds:[],articles:[]};
 const main='https://api.github.com/repos/castlemilk/startup-atlas/git/ref/heads/main';
+const bucket='https://storage.googleapis.com/single-station-515408-g9-atlas-index/';
+const version='20261130T095435Z-1a717a06';
+const generated_at='2026-11-30T09:54:35.513049Z';
+const corpusDigest='1a717a06'+'a'.repeat(56);
 const graph='https://castlemilk.github.io/startup-atlas/data/graph.json';
-function harness(opts: {unavailable?: boolean; nextRev?: string; authUnavailable?: boolean}={}) {
+function harness(opts: {unavailable?: boolean; nextRev?: string; authUnavailable?: boolean; index?: 'unavailable'|'redirect'|'wrong_path'|'mismatch'}={}) {
   const calls: Array<{url:string;method?:string;token:string|null;redirect?:string}>=[];
   let data=graphBase;
   const serve=createReadHandler({origin,githubReadToken:'synthetic-repository-read',
@@ -21,6 +25,14 @@ function harness(opts: {unavailable?: boolean; nextRev?: string; authUnavailable
       calls.push({url:String(url),method:init?.method,token:new Headers(init?.headers).get('Authorization'),redirect:init?.redirect});
       if(url===main) return Response.json({object:{sha:opts.nextRev??head}});
       if(url===graph) return opts.unavailable?new Response(null,{status:503}):Response.json(data);
+      if (url===bucket+'latest.json') {
+        if(opts.index==='redirect') return new Response(null,{status:302,headers:{Location:'https://unapproved.example/'}});
+        if(opts.index==='unavailable') return new Response(null,{status:503});
+        return Response.json({version,manifest:opts.index==='wrong_path'?'https://unapproved.example/':`v1/${version}/manifest.json`,
+          generated_at,source_revision:head,tables:{startups:71}});
+      }
+      if (url===bucket+`v1/${version}/manifest.json`) return Response.json({version:1,index_version:version,
+        generated_at,source_revision:head,corpus:{reviewed_manifest_sha256:corpusDigest},tables:{startups:{rows:opts.index==='mismatch'?70:71}}});
       throw new Error('unexpected request');
     }});
   return {calls,serve,replace:()=>{data={...graphBase,source_revision:'b'.repeat(40)};}};
@@ -42,12 +54,12 @@ test('default entry cannot authenticate or read; caller identity headers are not
   assert.equal(result.status,401);
   assert.deepEqual(calls,[]);
 });
-test('public pilot catalogue lists exactly three reads; writes stop before upstream',async()=>{
+test('public pilot catalogue lists exactly four reads; writes stop before upstream',async()=>{
   const {serve,calls}=harness();
   const initialize=await (await serve(request(rpc('initialize',{protocolVersion:'2025-06-18'})))).json();
   assert.equal(initialize.result.protocolVersion,'2025-06-18');
   const output=await (await serve(request(rpc('tools/list')))).json();
-  assert.deepEqual(output.result.tools.map((t:{name:string})=>t.name),['atlas_search_graph','atlas_get_startup','atlas_get_coverage_kpis']);
+  assert.deepEqual(output.result.tools.map((t:{name:string})=>t.name),['atlas_search_graph','atlas_get_startup','atlas_get_coverage_kpis','atlas_get_index_publication']);
   assert.ok(output.result.tools.every((t:{annotations:{readOnlyHint:boolean}})=>t.annotations.readOnlyHint));
   for(const name of ['atlas_add_opportunity','atlas_propose_startup_edit','atlas_create_issue'])
     assert.equal(JSON.parse((await call(serve,name)).content[0].text).code,'UNAVAILABLE_TOOL');
@@ -94,4 +106,36 @@ test('auth failure is sanitized and origin, body cap, notifications reject side 
   assert.equal((await serve(request({x:'x'.repeat(16400)}))).status,413);
   assert.equal((await serve(request(rpc('tools/list'),{},origin+'/oauth/token'))).status,404);
   assert.deepEqual(calls,[]);
+});
+
+test('SQL index status verifies the immutable metadata with only bounded GETs and no bucket credential',async()=>{
+  const {serve,calls}=harness();
+  const result=(await call(serve,'atlas_get_index_publication')).structuredContent;
+  assert.deepEqual(result,{mainRevision:head,publicationStatus:'metadata_verified',revisionComparison:'matches_main',
+    index:{version,sourceRevision:head,generatedAt:generated_at,corpusDigest,rowCounts:{startups:71}}});
+  assert.deepEqual(calls.map(({url,method,token,redirect})=>[url,method,token,redirect]),[
+    [bucket+'latest.json','GET',null,'manual'],
+    [main,'GET','Bearer synthetic-repository-read','manual'],
+    [bucket+`v1/${version}/manifest.json`,'GET',null,'manual'],
+  ]);
+  const badArgs=await call(serve,'atlas_get_index_publication',{url:'https://unapproved.example/'});
+  assert.equal(JSON.parse(badArgs.content[0].text).code,'VALIDATION_ERROR');
+  assert.equal(calls.length,3);
+});
+test('index status separates mismatched revisions, unavailable sources, and inconsistent metadata',async()=>{
+  for (const [opts,publicationStatus,revisionComparison] of [
+    [{nextRev:'b'.repeat(40)},'metadata_verified','different_revision'],
+    [{nextRev:'not-a-sha'},'metadata_verified','unknown'],
+    [{index:'wrong_path'},'inconsistent_metadata','unknown'],
+    [{index:'mismatch'},'inconsistent_metadata','unknown'],
+    [{index:'unavailable'},'unavailable','unknown'],
+    [{index:'redirect'},'unavailable','unknown'],
+  ] as const) {
+    const {serve,calls}=harness(opts);
+    const result=(await call(serve,'atlas_get_index_publication')).structuredContent;
+    assert.equal(result.publicationStatus,publicationStatus);
+    assert.equal(result.revisionComparison,revisionComparison);
+    if(publicationStatus!=='metadata_verified') assert.equal(result.index,null);
+    if(['wrong_path','redirect','unavailable'].includes('index' in opts?opts.index:'')) assert.equal(calls.length,2);
+  }
 });

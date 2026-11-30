@@ -28,7 +28,7 @@ Before cutover: exact HTTPS release proof, actual MCP client OAuth discovery/PKC
 `handler.ts` implements the DeepHost Fetch signature as a factory with injected
 trust and upstream boundaries; its intentionally unconfigured default returns
 503. The shared Atlas hosted domain code is imported unchanged. The only exposed
-application tools are published graph search, startup read, and coverage KPIs.
+application tools are published graph search, startup read, coverage KPIs, and SQL index publication metadata.
 The candidate does not support OAuth endpoints, admin routes, writes, arbitrary
 upstreams or auth header forwarding. Do not register or switch an MCP client to it.
 
@@ -42,3 +42,27 @@ capability reported configured. Protected-resource metadata identifies the
 existing /mcp and same-origin authorization service with openid/email/profile.
 This supplements the historical receipt above; it does not prove signed-in
 tool calls, specific release attribution or successful GitHub mutation.
+
+## Crawl-to-index control plane rollout
+
+1. **Read first.** `atlas_get_index_publication` checks the public pointer against its
+   immutable manifest and reports the reviewed digest and row counts alongside
+   main. Graph reads remain separate; `different_revision` is not a stale
+   verdict because code-only releases may not change the reviewed corpus. This
+   does not attest to Parquet contents, last crawl success or freshness of sources.
+2. **Shadow orchestration.** Keep the current GitHub Actions and GCS path serving.
+   On an approved DeepHost runtime, accept an exact reviewed-corpus revision and
+   digest; record a replay-safe job receipt with a lease, bounded attempts, and
+   timings. One indexing job per digest; keep the last known-good index on failure.
+   Compare shadow output table schemas/row counts and a live query with the current
+   index before promotion. No public pointer or review queue mutations in shadow.
+3. **Move scheduling last.** A DeepHost control handler should enqueue/inspect work,
+   not run a crawl or Parquet build in an MCP request. Reuse the Python jobs and
+   existing object storage before deciding on new infrastructure. Start with one
+   approved host and source group, record per-source outcomes and coverage deltas,
+   and keep raw observations separate from reviewed publication. Enable one
+   scheduler/publisher only after duplicate-delivery, expiry, failure, and rollback
+   drills. Keep the existing review and draft-only write policy.
+
+This is the proposed migration sequence, not evidence that DeepHost's deployed
+runtime already supplies durable job leasing or authorized storage access.
