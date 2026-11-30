@@ -342,3 +342,18 @@ number cannot be produced by a command below, it is not a metric yet.
    (`scripts/kpi_backlog.py add`); the `kpi-backlog` workflow files
    the issue. When a fix merges and the indicator re-measures, mark
    the entry done (`scripts/kpi_backlog.py done <key>`).
+
+## Reviewed input provenance
+
+In hosted builds, the source revision comes from the reviewed corpus manifest,
+not from the indexer's checkout. A build verifies the exact reviewed file set,
+each file's size and SHA-256, and the aggregate digest before building or
+touching the public index pointer. A partially updated corpus fails closed;
+the next scheduled run can retry after publishing completes. Only a missing
+manifest (HTTP 404) permits the explicitly configured first-run bootstrap.
+Object-store failures and malformed manifests do not permit bootstrap.
+
+A code-only commit may advance repository main without publishing a new corpus;
+compare reviewed digests to establish equivalence, not Git revisions alone.
+The unchanged-corpus path uses the existing remote pointer and manifest and
+does not upload a new version.
