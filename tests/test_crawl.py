@@ -235,6 +235,50 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(crawl.extract_profile_media_leads(
             'Entrepreneur First',{k:v for k,v in page.items() if k!='profile_social_links'},'homepage'),[])
 
+    def test_company_homepage_social_item_icons_are_review_only(self):
+        # Reduced from Eucalyptus's public navbar: both anchors are empty
+        # and their platform is indicated by a separate class token.
+        source = 'https://www.eucalyptus.health/'
+        li = 'https://www.linkedin.com/company/eucalyptusvc/'
+        ig = 'https://www.instagram.com/eucalyptus.health/'
+        positive = (
+            f'<a href="{li}" class="social-item linkedin w-inline-block"></a>'
+            f'<a href="{ig}" class="social-item instagram w-inline-block"></a>'
+        )
+        unrelated = 'https://www.youtube.com/@Eucalyptus'
+        html = (
+            f'<link rel="preload" href="{li}"><nav>{positive}{positive}'
+            '<a class="social-item linkedin" href="https://www.linkedin.com/in/person/"></a>'
+            '<a class="social-item instagram" href="https://www.instagram.com/p/demo/"></a>'
+            '<a class="social-item linkedin" href="https://www.linkedin.com/company/hidden/" hidden></a>'
+            '<a class="social-item linkedin" href="https://www.linkedin.com/company/else/?q=1"></a>'
+            '<div aria-hidden="true"><a class="social-item linkedin" href="https://www.linkedin.com/company/inactive/"></a></div>'
+            '<a class="social-item instagram" href="https://www.instagram.com/accounts/"></a>'
+            '<a class="social-item linkedin" href="https://www.linkedin.com.evil.org/company/else/"></a>'
+            '<a class="social-item instagram" href="https://www.linkedin.com/company/mismatch/"></a>'
+            '<template><a class="social-item linkedin" href="https://www.linkedin.com/company/template/"></a></template>'
+            '</nav>'
+            '<main><a class="social-item linkedin" href="https://www.linkedin.com/company/client/"></a></main>'
+            f'<a href="{unrelated}" aria-label="YouTube"></a>'
+        ).encode()
+        for url, company, expected in (
+            (source, 'Eucalyptus', [unrelated, li, ig]),
+            (source + 'about', 'Eucalyptus', [unrelated]),
+            (source, None, [unrelated]),
+        ):
+            with self.subTest(url=url, company=company):
+                extracted = crawl.extract_page(html, url, company_name=company)
+                rows = crawl.extract_profile_media_leads('Eucalyptus', {
+                    **extracted, 'final_url': url, 'checked_at': '2026-11-30',
+                }, 'homepage')
+                self.assertEqual([r['candidate_url'] for r in rows], expected)
+                self.assertTrue(all(r['review_required'] and r['source_url'] == url for r in rows))
+                self.assertNotIn(ig, [r['url'] for r in extracted['links']])
+                self.assertNotIn('founder_card_links', extracted)
+                self.assertEqual(crawl.company_profile_observation({'name': 'Eucalyptus', 'website': source}, {
+                    **extracted, 'final_url': url, 'checked_at': '2026-11-30',
+                }).get('organization_social_claims', []), [])
+
     def test_team_image_reused_alt_is_review_evidence_not_identity(self):
         # FloodMapp /our-team reuses "Peter" beside several different named
         # staff cards. Preserve the label and URLs, without promoting either

@@ -899,6 +899,7 @@ class PageParser(HTMLParser):
         self._company_page = company_locations
         self._founder_hidden = []
         self._brand_regions=[]; self._anchor_homes=[]; self._footer_depth=0
+        self.company_social_icons=[]
         self.tables=[]; self._table_depth=0; self._table=None; self._row=None; self._cell=None
         self.article_markup=ArticleMarkup(base)
         self.press_markup = MerchmixPressMarkup() if base == MERCHMIX_PRESS and company_locations else None
@@ -1141,6 +1142,13 @@ class PageParser(HTMLParser):
         if tag=='a':
             target=urlsplit(urljoin(self.base,a.get('href','')))
             self._anchor_homes.append(bool(a.get('href')) and target.scheme=='https' and target.hostname==urlsplit(self.base).hostname and target.path in ('','/'))
+            if (self._company_page and not self._hidden and not self._founder_hidden
+                    and ('nav' in self._brand_regions or self._footer_depth)
+                    and len(self.company_social_icons) < PROFILE_SOCIAL_LINK_LIMIT):
+                origin = urlsplit(self.base)
+                if origin.scheme == 'https' and origin.path in ('', '/') and not (origin.query or origin.fragment):
+                    if icon := company_homepage_social_icon(a):
+                        self.company_social_icons.append(icon)
         if not self._hidden and tag=='img' and a.get('alt') and len(self.images)<200:
             raw=a.get('data-src') or a.get('data-lazy-src') or a.get('src')
             if raw:
@@ -1529,8 +1537,32 @@ def company_location_mentions(company_name, page):
 PROFILE_SOCIAL_HOSTS = ('linkedin.com','instagram.com','facebook.com','youtube.com','twitter.com','x.com')
 PROFILE_SOCIAL_LINK_LIMIT = 250
 
+def company_homepage_social_icon(attrs):
+    """Identify the limited social-item/platform class pattern as a review lead."""
+    classes = set(attrs.get('class', '').lower().split())
+    if 'social-item' not in classes or len(classes & {'linkedin', 'instagram'}) != 1:
+        return None
+    href = attrs.get('href', '')
+    if not href.startswith('https://') or re.search(r'[\x00-\x20\x7f%?#]', href):
+        return None
+    try:
+        target = urlsplit(href)
+    except ValueError:
+        return None
+    # Exact host and profile shape: no personal LinkedIn, resource or post
+    # URLs, and no redirects, queries, signed links, credentials or ports.
+    if ('linkedin' in classes and target.netloc.lower() in ('linkedin.com', 'www.linkedin.com')
+            and re.fullmatch(r'/company/[A-Za-z0-9-]+/?', target.path)):
+        return {'url': href, 'text': 'LinkedIn (social icon)'}
+    if ('instagram' in classes and target.netloc.lower() in ('instagram.com', 'www.instagram.com')
+            and re.fullmatch(r'/[A-Za-z0-9_][A-Za-z0-9._]{0,29}/?', target.path)
+            and target.path.strip('/').lower() not in ('about','accounts','direct','explore','p','reel','reels','stories')):
+        return {'url': href, 'text': 'Instagram (social icon)'}
+    return None
+
+
 def profile_social_links(links):
-    """Select labelled anchors, not resource hints, before URL deduplication."""
+    """Select labelled anchors or bounded icon observations, not resource hints."""
     found=[]; seen=set()
     for item in links:
         url=item.get('url',''); text=item.get('text','')
@@ -1759,7 +1791,7 @@ def extract_page(body,url,*,company_name=None):
                  if parser.location_markup is not None else [])
     return {'title':parser.title,'language':parser.lang,'metadata':metadata,'headings':parser.headings,
             'structured_data':parser.structured[:10],'links':links,'profile_links':profile_links,
-            'profile_social_links':profile_social_links(parser.links),'signals':snippets,'evidence':extract_evidence(parser.text,url),
+            'profile_social_links':profile_social_links(parser.links + parser.company_social_icons),'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
             **({'issuer_logo_candidates': issuer_logos} if issuer_logos else {}),
             **({'founder_card_links': parser.founder_cards}
