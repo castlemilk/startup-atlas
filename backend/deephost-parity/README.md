@@ -66,3 +66,20 @@ tool calls, specific release attribution or successful GitHub mutation.
 
 This is the proposed migration sequence, not evidence that DeepHost's deployed
 runtime already supplies durable job leasing or authorized storage access.
+
+The offline shadow gate captures the pointer generation **before** the build
+and rechecks the reviewed corpus revision and digest before attempting one
+conditional promotion. Tests model an older writer finishing after a newer
+writer, a 412 conflict, and an acknowledged-by-readback or unknown result
+after a lost response. Reconciliation never swaps in a fresh generation.
+[Cloud Storage generation preconditions](https://docs.cloud.google.com/storage/docs/request-preconditions)
+are the intended storage contract; the shadow tests do not contact GCS.
+
+A cutover requires one verified writer or every writer using the same
+generation precondition, and a real isolated destination drill. The reviewed
+manifest and index pointer are separate objects: rereading eligibility alone
+is not atomic with pointer replacement. Use one fenced promotion control
+path for reviewed-corpus eligibility and pointer advancement; prove that
+ordering in the isolated drill before trusting it in production. Rollback is
+a separate explicit operation against the current pointer generation and an
+independently verified older artifact, not a retry of superseded work.
