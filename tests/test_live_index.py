@@ -77,14 +77,68 @@ class ReviewedValuationInputTests(unittest.TestCase):
                 (data / name).write_bytes(json.dumps({'file': name}).encode())
             with patch.object(indexer, 'client_for', return_value=store):
                 manifest = indexer.publish_reviewed_corpus(data, None, 'abc123', FIXED_NOW)
-            downloaded = indexer.download_reviewed_corpus(store, Path(tmp) / 'download')
+            downloaded, retrieved = indexer.download_reviewed_corpus(store, Path(tmp) / 'download')
             evidence = (data / 'treemap-evidence.json').read_bytes()
             self.assertEqual(downloaded['treemap-evidence.json'], evidence)
+            self.assertEqual(retrieved, manifest)
             self.assertEqual(manifest['files']['treemap-evidence.json']['sha256'],
                              hashlib.sha256(evidence).hexdigest())
             self.assertEqual(store.put_order[-1], corpus.reviewed_manifest_key())
             self.assertNotIn('unreviewed.json', manifest['files'])
             self.assertNotIn(corpus.reviewed_key('unreviewed.json'), store.objects)
+
+    def _stored_corpus(self, store):
+        files = {name: b'{}' for name in corpus.REVIEWED_FILES}
+        manifest = corpus.reviewed_manifest(files, 'a' * 40, FIXED_NOW)
+        for name, body in files.items():
+            store.objects[corpus.reviewed_key(name)] = body
+        store.objects[corpus.reviewed_manifest_key()] = json.dumps(manifest).encode()
+        return manifest
+
+    def _index_from_store(self, store, tmp):
+        from unittest.mock import patch
+        config = corpus.CorpusConfig(
+            endpoint='https://example.invalid', bucket='corpus',
+            index_bucket='index', access_key='k', secret_key='s')
+        with patch.object(indexer, 'client_for', return_value=store), \
+                patch.object(indexer, 'load_parquet_builder'), \
+                patch.object(indexer, 'build_index', return_value=('current', {}, False)) as build, \
+                patch.object(corpus.CorpusConfig, 'from_env', return_value=config):
+            code = indexer.main([
+                '--corpus-store', '--publish', '--out', str(Path(tmp) / 'index'),
+                '--bootstrap-from', str(ROOT / 'data'), '--source-revision', 'b' * 40])
+        return code, build
+
+    def test_index_uses_verified_corpus_revision_not_runner_revision(self):
+        store = FakeStore()
+        self._stored_corpus(store)
+        with tempfile.TemporaryDirectory() as tmp:
+            code, build = self._index_from_store(store, tmp)
+        self.assertEqual(code, 0)
+        self.assertEqual(build.call_args.args[2], 'a' * 40)
+        self.assertEqual(store.put_order, [])
+
+    def test_partially_replaced_corpus_cannot_build_or_bootstrap(self):
+        store = FakeStore()
+        self._stored_corpus(store)
+        store.objects[corpus.reviewed_key('catalogue.json')] = b'{"partially_published": true}'
+        with tempfile.TemporaryDirectory() as tmp:
+            code, build = self._index_from_store(store, tmp)
+        self.assertEqual(code, 1)
+        build.assert_not_called()
+        self.assertEqual(store.put_order, [])
+
+    def test_unreadable_manifest_is_not_missing_and_cannot_bootstrap(self):
+        class ForbiddenManifestStore(FakeStore):
+            def get_json(self, key):
+                raise corpus.CorpusError('Object store returned HTTP 403')
+
+        store = ForbiddenManifestStore()
+        with tempfile.TemporaryDirectory() as tmp:
+            code, build = self._index_from_store(store, tmp)
+        self.assertEqual(code, 1)
+        build.assert_not_called()
+        self.assertEqual(store.put_order, [])
 
     def test_reviewed_input_paths_match_query_builder_and_publisher(self):
         import ast
@@ -401,8 +455,9 @@ class LiveIndexTests(unittest.TestCase):
             corpus.reviewed_key(name): data for name, data in files.items()})
         store = FakeStore(objects)
         with tempfile.TemporaryDirectory() as tmp:
-            fetched = indexer.download_reviewed_corpus(store, Path(tmp) / 'corpus')
+            fetched, retrieved = indexer.download_reviewed_corpus(store, Path(tmp) / 'corpus')
             self.assertEqual(set(fetched), set(files))
+            self.assertEqual(retrieved, manifest)
             self.assertEqual(fetched['catalogue.json'], files['catalogue.json'])
 
     def test_download_without_reviewed_manifest_fails_clearly(self):
