@@ -589,17 +589,24 @@ class MerchmixPressMarkup:
 
 CRCP_RESULTS = ('https://business.gov.au/grants-and-programs/cooperative-research-centres-'
                 'projects-crcp-grants/crc-projects-selection-round-outcomes')
+CRCP_LEGACY_ROLL_TO_ROLL = 'Roll-to-roll production of ultra-low cost perovskite cells'
+CRCP_LEGACY_PARTNERS = ('Greatcell Energy Limited', 'Queensland University of Technology', 'First Graphene Limited')
+CRCP_HALOCELL_PROJECT = 'Sovereign manufacturing of lead-free perovskite solar modules'
+CRCP_HALOCELL_NAMES = ('Halocell Energy Limited', 'Halocell Energy Ltd')
 CRCP_HEADERS = {
+    14: ('Title', 'Partners*', 'Description', 'Start/End Date', 'Total Grant Amount', 'Total Project Value'),
     17: ('Title', 'Partners*', 'Description', 'Start/End Date', 'Total Grant Amount', 'Total Project Value'),
     19: ('Title', 'Partners*', 'Project description', 'Start/End Date**', 'Total Grant Amount', 'Total Project Value'),
 }
 # Bind to already reviewed projects, not every recipient on the government page.
 CRCP_REVIEWED_PROJECTS = {
+    14: ((CRCP_LEGACY_ROLL_TO_ROLL, CRCP_LEGACY_PARTNERS[0]),),
     17: (('Perio-Detect: AI-Powered Support Tool for Periodontal Screening', 'Eyes Of AI Pty Ltd'),),
     19: (
         ('AI-enabled quantum sensors for low-cost and portable magnetic brain imaging', 'Q-CTRL Pty Ltd'),
         ('Agentic AI for Hospital Workflow Automation: Admission to Discharge', 'Facere Australia Pty Ltd'),
         ('AgriGuard: Agentic AI for Commodities Export Compliance', 'Originsnext Pty Ltd'),
+        (CRCP_HALOCELL_PROJECT, CRCP_HALOCELL_NAMES[0]),
     ),
 }
 
@@ -683,14 +690,18 @@ class CrcpGrantTableParser(VisibleGrantTableParser):
             return
         if tag == 'div':
             if frame['main'] and 'table-container' in classes:
-                frame['container'] = {'headings': [], 'tables': []}
+                frame['container'] = {'headings': [], 'legacy_heading': [], 'tables': []}
             elif 'container' in p:
                 if 'table-caption' in classes:
                     frame['caption'] = p['container']
                 if 'table-styled' in classes:
                     frame['table_wrapper'] = p['container']
+                    if 'table-collapse' in classes and attrs.get('data-testid') == 'table-collapse':
+                        frame['legacy_caption'] = p['container']
         if tag == 'h2' and 'caption' in p:
             frame.update(caption_owner=p['caption'], capture=[])
+        if tag == 'h2' and 'legacy_caption' in p:
+            frame.update(caption_owner={'headings': p['legacy_caption']['legacy_heading']}, capture=[])
         if tag == 'table' and 'table_wrapper' in p:
             frame.update(table_owner=p['table_wrapper'], table_rows=[])
 
@@ -700,15 +711,22 @@ class CrcpGrantTableParser(VisibleGrantTableParser):
         output = []
         for round_number, projects in CRCP_REVIEWED_PROJECTS.items():
             caption = f'Successful CRC Projects Round {round_number}'
-            owners = [c for c in self.containers if caption in c['headings']]
-            if len(owners) != 1 or owners[0]['headings'] != [caption] or len(owners[0]['tables']) != 1:
+            legacy = round_number == 14
+            caption_key = 'legacy_heading' if legacy else 'headings'
+            owners = [c for c in self.containers if caption in c[caption_key]]
+            if len(owners) != 1 or owners[0][caption_key] != [caption] or len(owners[0]['tables']) != 1:
                 continue
             rows = owners[0]['tables'][0]
             expected_header = [('th', k) for k in CRCP_HEADERS[round_number]]
-            if not 1 < len(rows) <= 300 or rows[0] != expected_header:
+            if not 1 < len(rows) <= 300:
+                continue
+            header = ([(cell[0], cell[1].strip()) if cell else None for cell in rows[0]]
+                      if legacy else rows[0])
+            if header != expected_header:
                 continue
             for title, legal_name in projects:
-                matching = [row for row in rows[1:] if row and row[0] == ('td', title)]
+                matching = [row for row in rows[1:] if row and row[0] and row[0][0] == 'td'
+                            and (row[0][1].strip() if legacy else row[0][1]) == title]
                 if len(matching) != 1 or len(matching[0]) != len(expected_header):
                     continue
                 row = matching[0]
@@ -716,7 +734,18 @@ class CrcpGrantTableParser(VisibleGrantTableParser):
                     continue
                 partners = [' '.join(v.split()) for v in row[1][1].splitlines() if v.strip()]
                 # The publisher specifies that the first listed partner is the lead.
-                if not partners or partners[0] != legal_name or len(partners) > 15:
+                if legacy:
+                    # This exact source cell omits a <br> after Greatcell Energy Limited.
+                    # The named QUT project partner corroborates the boundary independently.
+                    first, second, third = CRCP_LEGACY_PARTNERS
+                    if tuple(partners) == (f'{first} {second}', third):
+                        partners = list(CRCP_LEGACY_PARTNERS)
+                    if tuple(partners) != CRCP_LEGACY_PARTNERS:
+                        continue
+                lead_names = CRCP_HALOCELL_NAMES if title == CRCP_HALOCELL_PROJECT else (legal_name,)
+                if not partners or partners[0] not in lead_names or len(partners) > 15:
+                    continue
+                if title == CRCP_HALOCELL_PROJECT and any(name in lead_names for name in partners[1:]):
                     continue
                 raw_amounts = [row[4][1].strip(), row[5][1].strip()]
                 if not all(re.fullmatch(r'\$[1-9][0-9]{0,2}(?:,[0-9]{3}){0,2}', v) for v in raw_amounts):
@@ -727,7 +756,7 @@ class CrcpGrantTableParser(VisibleGrantTableParser):
                 if grant > total or not re.fullmatch(date_pattern + r' [–-] ' + date_pattern, period):
                     continue
                 output.append(dict(kind='public-grant-selection', programme_round=round_number,
-                                   project_title=title, lead_partner=legal_name, other_project_partners=partners[1:],
+                                   project_title=title, lead_partner=partners[0], other_project_partners=partners[1:],
                                    grant_amount=grant, total_project_value=total, currency='AUD',
                                    project_period_as_listed=period, source_url=CRCP_RESULTS, review_required=True))
         return output

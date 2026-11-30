@@ -297,6 +297,16 @@ review-only public support observations, not startup funding rounds or
 evidence of individual partner allocations. No new source is seeded or
 fetched by this extractor.
 
+The same source records two reviewed projects for the company now named
+Halocell Energy Limited: Round 14 under Greatcell Energy Limited
+(A$2,028,773 grant, A$5,264,049 total project value) and Round 19 under
+Halocell Energy Limited (A$2,928,698 grant, A$7,636,589 total). For the
+exact legacy row only, the missing line break before Queensland
+University of Technology is repaired using the independently confirmed
+partner list. Greatcell Solar Materials is a separate Round 19 partner,
+not a lead alias. Never interpret the resulting candidates as individual
+receipts, equity, or a financing-stage declaration.
+
 ### Press-index links are review leads
 
 When a successful company-profile fetch lands on the canonical
