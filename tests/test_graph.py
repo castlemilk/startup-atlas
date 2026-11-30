@@ -191,8 +191,8 @@ class GraphTests(unittest.TestCase):
                                    {'startups': [{'name': 'Example', 'funding_rounds': rounds}]})
         expected = [
             ('led_round', 'seed'), ('led_round', 'series-a'),
+            ('listed_in_portfolio', ''),
             ('participated_in', 'seed'), ('participated_in', 'series-a'),
-            ('supports', ''),
         ]
 
         def roles(edges):
