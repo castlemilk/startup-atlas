@@ -122,6 +122,7 @@ test('colour uses stable categories and ages only full, valid fact review dates'
   assert.ok(freshness.entries.some(entry => entry.fill===freshness.forCompany(companies[2]).fill));
 });
 test('money is explicitly currency-labelled and count has no money formatting',()=>{
+  assert.equal(formatValue(40e9,'valuation',null),'40B');
   assert.equal(formatValue(40e9,'valuation','USD'),'USD 40B');assert.equal(formatValue(1,'companies','USD'),'1 company');
 });
 test('current graph exposes honest coverage without multiplying valuations across rounds',async()=>{

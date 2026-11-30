@@ -270,7 +270,7 @@ export function makeView(graph, {metric = 'valuation', currency = 'USD', query =
 export function formatValue(value, metric, currency, compact = true) {
   if (metric === 'companies') return `${value} ${value === 1 ? 'company' : 'companies'}`;
   const number = new Intl.NumberFormat('en', {notation: compact ? 'compact' : 'standard', maximumFractionDigits: compact ? 2 : 20}).format(value);
-  return `${currency} ${number}`;
+  return currency ? `${currency} ${number}` : number;
 }
 // Squarified area layout. Padding lives inside each rectangle so weights retain
 // their proportions, including very small values. The list is an equivalent UI.

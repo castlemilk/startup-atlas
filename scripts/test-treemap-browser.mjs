@@ -321,6 +321,8 @@ try {
   assert.equal(await evaluate("['metric','currency','group'].every(name=>!document.querySelector('#treemap-'+name).disabled)"),true,'Loaded funding controls must be available');
   assert.equal(await evaluate("document.querySelector('#treemap-metric').value"),'funding');
   assert.match(await text('#treemap-board-context'),/event amount/);
+  assert.doesNotMatch(await text('#treemap-board-context'),/USD/);
+  assert.ok(await evaluate("document.querySelector('#treemap-currency-field').getClientRects().length"),'Currency selector stays visible when filters collapse');
   const defaultFunding=makeView(snapshot,{metric:'funding',currency:'USD'});
   assert.equal(await evaluate("document.querySelector('#treemap-chart').hidden"),true);
   assert.equal(await evaluate("document.querySelector('#treemap-cards').hidden"),false);
@@ -344,7 +346,7 @@ try {
     ['startup:alloovium','./assets/portraits/cielo-nicolosi.png'],
   ]);
   const expectedFundingCards = defaultFunding.rows.map((row,index)=>({
-    id:row.id, rank:String(index+1), amount:formatValue(row.value,'funding','USD'),
+    id:row.id, rank:String(index+1), amount:formatValue(row.value,'funding',null),
     mark:logoFor(row.entity.name) || reviewedFundingMarks.get(row.id) || null,
   }));
   const fundingCards=()=>evaluate(`Array.from(document.querySelectorAll('#treemap-cards [data-company]'), card=>({
@@ -438,8 +440,11 @@ try {
   await screenshot('companies-desktop.png');
   await change('treemap-metric','valuation');
   assert.equal(await evaluate("document.querySelector('#treemap-currency-field').getClientRects().length>0"),true,'Valuations must expose their currency field');
-  assert.match(await text('#treemap-summary'),new RegExp(formatValue(valuation.total,'valuation','USD').replaceAll('.', '\\.')));
+  assert.match(await text('#treemap-summary'),new RegExp(formatValue(valuation.total,'valuation',null).replaceAll('.', '\\.')));
   assert.equal(await evaluate("document.querySelectorAll('.treemap-tile').length"),valuation.rows.length);
+  assert.doesNotMatch(await text('#treemap-summary'),/USD/);
+  assert.equal(await text('.treemap-tile[data-company="startup:canva"] .treemap-value'),'40B');
+  assert.match(await evaluate("document.querySelector('.treemap-tile[data-company=\"startup:canva\"]').getAttribute('aria-label')"),/USD 40B/);
   await click('[data-company="startup:canva"]');
   assert.match(await text('#treemap-detail'),/USD 40B/);assert.match(await text('#treemap-detail'),/2021-09-15/);
   assert.match(await evaluate("document.querySelector('.treemap-profile').getAttribute('href')"),/startup%3Acanva/);
@@ -448,7 +453,12 @@ try {
   await click('[data-company="startup:psiquantum"]');
   assert.match(await text('#treemap-detail'),/USD 450M/);assert.match(await text('#treemap-detail'),/newer announcement/);
   await change('treemap-currency','AUD');
-  assert.match(await text('#treemap-summary'),/AUD/);assert.doesNotMatch(await text('#treemap-summary'),/USD/);
+  assert.equal(await evaluate("document.querySelector('#treemap-currency').value"),'AUD');
+  assert.equal(await evaluate("new URL(location.href).searchParams.get('currency')"),'AUD');
+  const audFunding=makeView(snapshot,{metric:'funding',currency:'AUD'});
+  assert.equal(await text('#treemap-summary span:first-child strong'),String(audFunding.rows.length));
+  assert.equal(await evaluate("document.querySelector('#treemap-summary span:last-child strong').textContent"),formatValue(audFunding.total,'funding',null));
+  assert.doesNotMatch(await text('#treemap-summary'),/USD|AUD/);
   await screenshot('funding-aud-desktop.png');
 
   // Cards use the existing financial read model and keep its source caveats.
@@ -465,7 +475,7 @@ try {
   const cardText=await evaluate("Array.from(document.querySelectorAll('#treemap-cards .treemap-card[data-company]'),card=>card.textContent)");
   funding.rows.forEach((row,index)=>{
     assert.ok(cardText[index].includes(row.entity.name),'Cards must display their company name');
-    assert.ok(cardText[index].includes(formatValue(row.value,'funding','USD')),'Cards must display the same monetary observation as the map');
+    assert.ok(cardText[index].includes(formatValue(row.value,'funding',null)),'Cards must display the same monetary observation as the map');
   });
   await click('#treemap-cards [data-company="startup:psiquantum"]');
   assert.match(await text('#treemap-detail'),/USD 450M/);
@@ -760,7 +770,7 @@ try {
 
   await change('treemap-metric','funding');
   await change('treemap-currency','AUD');
-  assert.match(await text('#treemap-summary'),/2 of 4 matching companies plotted.*AUD 100/);
+  assert.match(await text('#treemap-summary'),/2 of 4 matching companies plotted.*100/);
   assert.match(await text('#treemap-missing'),/AUD 0 recorded/);
   await click('#treemap-missing summary');
   await click('#treemap-missing [data-company="startup:scope-unknown"]');

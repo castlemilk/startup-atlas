@@ -103,7 +103,7 @@
 }
 .treemap-select-field :is(select,.atlas-select-trigger):disabled { color:var(--atlas-muted); }
 .treemap-controls :is(.treemap-select-field,.exploration-drill-field) ui-select-value { white-space:normal; overflow-wrap:anywhere; }
-#treemap-currency-field { flex:.55 1 72px; }
+#treemap-currency-field { flex:0 0 76px; }
 .treemap-density-setting { flex:none; }
 .treemap-density-switch:not(:defined), .treemap-density-setting:has(.treemap-density-switch:defined) .treemap-native-density { display:none; }
 .treemap-density-switch {

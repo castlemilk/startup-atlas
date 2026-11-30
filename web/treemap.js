@@ -39,7 +39,11 @@ let lastWidth = 0, lastHeight = 0, visibleCompanies = new Set(), queryCompanies 
 let previousQuery, searchMatches;
 let sheetSuspended = false;
 const money = value => formatValue(value, state.metric, state.currency);
-const figureAmount = (figure, compact = true) => `${figure.basis && figure.event?.approximate ? '≈ ' : ''}${formatValue(figure.value, figure.basis || state.metric, figure.currency || state.currency, compact)}`;
+const figureAmount = (figure, compact = true, includeCurrency = true) => `${figure.basis && figure.event?.approximate ? '≈ ' : ''}${formatValue(figure.value, figure.basis || state.metric, includeCurrency ? figure.currency || state.currency : null, compact)}`;
+// Overview figures share the visible currency selector. Keep currency in
+// standalone evidence and in the accessible names of cards and tiles.
+const chartAmount = figure => figureAmount(figure, true, false);
+const chartTotal = value => formatValue(value, state.metric, null);
 const figureBadge = basis => basis ? `<span class="treemap-figure-basis" data-figure-basis="${basis}"><i aria-hidden="true"></i><span>${valueBases[basis]}</span></span>` : '';
 const availableCurrencies = metric => currencies(graph,metric,marketCaps,companyValues);
 const countLabel = count => formatValue(count, 'companies');
@@ -238,7 +242,7 @@ function missingFigureLabel(figure, metric = state.metric) {
     funding:'Funding history not recorded',
     'market-cap':'No recorded public market cap',
   }[metric];
-  return 'No comparable figure in ' + state.currency;
+  return 'No comparable figure in the selected currency';
 }
 
 function figureSources(...links) {
@@ -399,7 +403,7 @@ function tileMarkup(tile, aggregate = false) {
       ${figureBadge(basis)}
       <span class="treemap-tile-identity">${aggregate || !state.logos ? '' : mark(entity)}<span class="treemap-tile-copy"><span class="treemap-tile-name">${esc(name)}</span>${meta ? `<span class="treemap-tile-meta">${esc(meta)}</span>` : ''}</span></span>
       ${aggregate ? '' : founderCircles(tileFounders(tile, foundersByCompany?.get(tile.id)))}
-      ${aggregate || state.metric !== 'companies' ? `<span class="treemap-value">${esc(figureAmount(tile))}</span>` : ''}
+      ${aggregate || state.metric !== 'companies' ? `<span class="treemap-value">${esc(chartAmount(tile))}</span>` : ''}
       ${ticker ? `<span class="treemap-tile-ticker">${esc(ticker)}</span>` : ''}
     </span>
   </button>`;
@@ -486,12 +490,12 @@ function drawCards() {
     const companyCount = !grouped && state.metric === 'companies';
     const dimensionsForCompany = dimensions.get(item.id);
     const place = companyPlaceLabel(dimensionsForCompany);
-    const value = companyCount ? '' : figureAmount(item);
+    const value = companyCount ? '' : chartAmount(item);
     const year = !grouped && validYear(item.entity.founded_year) ? `est. ${item.entity.founded_year}` : '';
     const metric = item.basis || state.metric;
     const date = grouped ? 'Explore decade ↗' : item.event ? datedFigure(item.event,metric) : 'View evidence ↗';
     const summary = grouped ? countLabel(item.count) : item.entity.summary || 'Company description not recorded.';
-    const label = [name,value,valueBases[item.basis],item.event ? date : grouped ? 'Explore this founding decade' : 'Inspect company',
+    const label = [name,companyCount ? '' : figureAmount(item),valueBases[item.basis],item.event ? date : grouped ? 'Explore this founding decade' : 'Inspect company',
       item.newerUnplotted ? newerFigure(metric) : ''].filter(Boolean).join(', ');
     let variant = companyCount ? ' count-company' : '';
     if (isRanked && index < 3) variant = index === 0 ? ' featured board-leader' : ' featured';
@@ -524,7 +528,7 @@ function drawRankedList() {
       <small>${row.event ? esc(datedFigure(row.event,row.basis || state.metric)) : state.group !== 'company' ? esc(row.groupName) : ''}</small>
       ${state.colour !== 'decade' ? colourMark(row.entity) : ''}
       <a data-atlas-profile-link href="${esc(entityHref(row.entity))}">Full profile ↗</a>
-    </div><div class="treemap-list-value"><strong>${esc(figureAmount(row))}</strong>
+    </div><div class="treemap-list-value"><strong>${esc(chartAmount(row))}</strong>
       ${row.event ? evidenceLink(row.event.source,(row.basis || state.metric) === 'market-cap'
         ? row.event.calculation ? 'Closing price source' : 'Market cap source' : row.basis ? 'Valuation source' : 'Announcement') : ''}
     </div></li>`).join('')}</ol>` : emptyResults();
@@ -549,7 +553,7 @@ function groupTitle(group) {
   const name = state.group === 'city' && group.city && state.drillCountry && group.country === state.drillCountry
     ? group.city === 'unknown' ? 'City not recorded' : group.city : group.name;
   const figure = state.metric === 'companies' ? countLabel(group.count) : group.children.length
-    ? `${money(group.value)} · ${countLabel(group.children.length)} plotted` : 'No comparable figures';
+    ? `${chartTotal(group.value)} · ${countLabel(group.children.length)} plotted` : 'No comparable figures';
   return `<span class="treemap-group-title"><strong>${esc(name)}</strong><small>${esc(figure)}</small></span>`;
 }
 function groupActionButton(group, action) {
@@ -622,7 +626,7 @@ function renderNoValueBand() {
 function renderMissing() {
   $('treemap-missing').hidden = !view.missing.length;
   const measure = {valuation:'Valuation', funding:'Funding amount', 'market-cap':'Market cap', [COMPANY_VALUE]:'Company value'}[state.metric];
-  $('treemap-missing-label').textContent = `${measure} unavailable for ${countLabel(view.missing.length)} in ${state.currency}`;
+  $('treemap-missing-label').textContent = `${measure} unavailable for ${countLabel(view.missing.length)} in the selected currency`;
   $('treemap-missing-list').innerHTML = view.missing.length
     ? `<ul>${view.missing.map(entity => `<li><button type="button" class="treemap-utility-button" data-company="${esc(entity.id)}" aria-controls="treemap-detail" aria-pressed="${state.selected === entity.id}">${esc(entity.name)}</button>
        <span>${esc(missingFigureLabel(view.missingFigures.get(entity.id)))}</span></li>`).join('')}</ul>`
@@ -652,9 +656,9 @@ function render() {
     : isCards
       ? 'Cards use an editorial layout; card area does not encode value or company count. Select a card to read its evidence.'
       : 'Select a company in the list to read its evidence. Financial figures are ranked by recorded value; company counts use alphabetical order.';
-  const latest = state.metric === COMPANY_VALUE ? `Market caps and private valuations · ${state.currency}`
-    : state.metric === 'market-cap' ? `Recorded ${state.currency} market cap for listed companies.`
-    : `Latest dated ${state.currency} ${state.metric === 'valuation' ? 'valuation' : 'event amount'} per company.`;
+  const latest = state.metric === COMPANY_VALUE ? 'Market caps and private valuations'
+    : state.metric === 'market-cap' ? 'Recorded market cap for listed companies.'
+    : `Latest dated ${state.metric === 'valuation' ? 'valuation' : 'event amount'} per company.`;
   $('treemap-subtitle').textContent = isCards ? '' : state.metric !== 'companies' ? latest : isMap
     ? 'Area · One unit per company' : 'Companies in alphabetical order.';
   $('treemap-board-context').textContent = state.metric !== 'companies' ? latest
@@ -667,7 +671,7 @@ function render() {
   $('treemap-board-summary').innerHTML = coverage;
   $('treemap-summary').innerHTML = state.metric === 'companies'
     ? hasPeriod ? `<span><strong>${esc(countLabel(view.filteredCount))}</strong> in this group · ${esc(countLabel(queryCompanies.length))} match your filters</span>` : ''
-    : coverage + (view.rows.length ? `<span><strong>${esc(money(view.total))}</strong> sum of displayed historical figures</span>` : '');
+    : coverage + (view.rows.length ? `<span><strong>${esc(chartTotal(view.total))}</strong> sum of displayed historical figures</span>` : '');
   const status = $('treemap-status');
   const valueUnavailable = state.metric === COMPANY_VALUE && !ownership.size;
   const statusMessage = state.metric === 'companies' ? 'Company count includes records without financial data.'
@@ -679,6 +683,7 @@ function render() {
     graphStore.mode === 'fallback' ? 'Showing the published JSON backup.' : '',
     evidenceAvailable ? '' : 'Technology and public market-cap evidence is unavailable.',
     statusMessage,
+    state.metric !== 'companies' && !valueUnavailable && availableCurrencies(state.metric).length ? `Selected currency: ${state.currency}.` : '',
   ].filter(Boolean).join(' ');
   status.classList.toggle('sr-only', graphStore.mode !== 'fallback' && evidenceAvailable && !valueUnavailable);
   showPresentation(state.presentation);
