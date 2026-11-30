@@ -97,6 +97,28 @@ index bucket's public base URL (trailing slash), e.g.
 `https://index.example.com/`. Removing it returns the page to the static
 build. CORS on the index bucket must allow `GET` from the Pages origin.
 
+### MCP readback
+
+Call `atlas_get_index_sync` over Node MCP (local stdio, or the same
+HTTP implementation when deployed) to compare the six reviewed files on
+that server with the public SQL index's manifest. It needs no GCS
+credential and performs no write, dispatch or crawl.
+
+- `matches_checkout`: every reviewed file's byte length and SHA-256
+  matches this published index version. The index source revision can
+  legitimately differ from main if only code or docs changed.
+- `differs_from_checkout`: check the named files and compare separately
+  with GitHub main. A server running an older image can differ from a
+  newer index; the result does not imply which copy is ahead.
+- `unknown`: the pointer, manifest or local reviewed inputs could not
+  verify the claim. Keep serving the last published version; do not
+  retry a write or dispatch based on this alone.
+
+The probe does not prove a Pages deployment, a Parquet query, or index
+health beyond input parity. For a release smoke test, also read one
+specific entity from Pages/the connected catalogue MCP and read its
+exact row from the published Parquet table.
+
 ## Rollback and failure modes
 
 - **Bad index version:** rewrite `latest.json` to an earlier
