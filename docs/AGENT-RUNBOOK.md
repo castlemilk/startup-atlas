@@ -170,6 +170,36 @@ The separate knowledge graph explorer builds a SQLite/FTS4 snapshot during `npm 
 
 Packets retain page descriptions, structured subjects (including source-claimed person roles/images/sameAs), logo candidates, labelled image candidates and outbound social links. These are observations, not verified profiles, headshots, employment or company-owned accounts. A team page can contain other organisations and people; never attach its images or socials to the company automatically. Image leads may report `label_distinct_image_paths` when the same caption is reused across multiple host/path pairs in the retained page evidence. This is a review warning, not a person match or an image-identity verdict; query variants and repeated copies of the same URL do not trigger it. An absent warning is not proof the caption is accurate. Image and social destinations are not fetched by default. The existing workflow enables `--stage-company-logos` on `company-profiles` to stage up to two homepage candidates per company under the existing transport limits, with site-brand evidence ranked ahead of icons. Read `company_logo_candidates` and `coverage.company_logos` in `latest-company-profiles.json` and the opaque bytes in `logo-files/` of the review artifact. No additional HTML fetches are needed. Social previews, generic in-body marks, unapproved hosts and scoped documents are held; nothing is published automatically. The `portraits` mode fetches portrait bytes for professional-bio headshot candidates under the same host rules (LinkedIn and other social hosts are never fetched; scoped rows never authorize an asset download). Coverage distinguishes failed pages from successful empty results. Inspect each source, subject and asset permission before a separate reviewed publication.
 
+### Reviewed company website moves
+
+A cross-host redirect is a review signal, not permission to follow it. When
+the landing identity is confirmed, update the company website in the reviewed
+overlay and its seed row together. The collector checks every approved pair
+before applying a company filter. Do not generalise `www` or cross-domain
+aliases, migrate unrelated asset hosts or rewrite historical citations.
+
+Public source review on 30 November 2026 confirmed apex-to-www moves for
+[Ascenda](https://ascenda.one/), [Guin](https://guin.ai/),
+[Lockii](https://lockii.app/), [Zabidou](https://zabidou.com/) and
+[iBnkVault](https://ibnk.xyz/). [Superstat's old homepage](https://superstat.com.au/)
+redirected to [its new site](https://www.superstatsport.com/), independently
+listed by [Blackbird](https://www.blackbird.vc/portfolio/superstat). The first
+four and Superstat keep their approved homepage role, with no new asset-host
+approvals. The iBnkVault profile keeps its reviewed website and homepage-linked
+company LinkedIn, but automated collection is held under
+[its terms, §6](https://www.ibnk.xyz/terms-of-use): its seed is disabled. The
+existing logo is unchanged; the public brand kit is not crawler or republication
+approval. Deeligence stayed unchanged because the old approved URL did not
+establish a redirect to its separate www homepage.
+
+The regression fixture represents the observed Ascenda redirect with local
+response doubles: the old seed never reaches metadata; the corrected seed
+starts on the exact new host and extracts metadata. This is not live crawl
+evidence. The transport rejects the same unexpected cross-host redirect before
+any destination request.
+
+### Issuer roster logo leads
+
 For a saved [Google ANZ accelerator roster](https://startup.google.com/programs/accelerator/australia-new-zealand/)
 HTML capture, replay the issuer-logo mapper from the repo root (no network):
 

@@ -11,6 +11,38 @@ spec=importlib.util.spec_from_file_location('atlas_crawl',Path(__file__).resolve
 crawl=importlib.util.module_from_spec(spec); spec.loader.exec_module(crawl)
 
 class ExtractionTests(unittest.TestCase):
+    def test_ascenda_canonical_seed_reaches_metadata_without_opening_redirect_guard(self):
+        # The 30 Nov issuer check saw this exact apex -> www move. The
+        # response bodies here are fixtures; DNS and HTTP are not accessed.
+        old, new = 'https://ascenda.one/', 'https://www.ascenda.one/'
+        calls = []
+        def open_page(req, timeout):
+            calls.append(req.full_url)
+            class Response:
+                status = 301 if req.full_url == old else 200
+                headers = ({'Location': new} if req.full_url == old
+                           else {'Content-Type': 'text/html'})
+                def __enter__(self): return self
+                def __exit__(self, *exc): return None
+                def read(self, limit):
+                    return b'<meta name="description" content="Issuer profile receipt">'
+            return Response()
+        args = types.SimpleNamespace(approved=crawl.ROOT / 'data/company-profile-seeds.csv',
+                                     partner='Ascenda', mode='company-profiles', limit=1, follow=0)
+        with patch.object(crawl.socket, 'getaddrinfo',
+                          return_value=[(None, None, None, None, ('8.8.8.8', 443))]):
+            transport = crawl.Transport()
+            transport.opener = types.SimpleNamespace(open=open_page)
+            with self.assertRaisesRegex(crawl.CrawlError, 'redirect leaves the approved HTTPS host'):
+                transport.request(old, 'ascenda.one')
+            self.assertEqual(calls, [old])
+            calls.clear()
+            packet = crawl.crawl_company_profiles(crawl._load_tracked_startups(), args, transport)
+        self.assertEqual(calls, [new])
+        self.assertEqual(packet['results'][0]['pages'][0]['status'], 'ok')
+        self.assertEqual([row['description'] for row in packet['candidates']
+                          if row['kind'] == 'company-profile'], ['Issuer profile receipt'])
+
     def test_google_anz_cohort_logo_evidence_from_same_card_only(self):
         # Minimized bounded publisher capture, 2026-11-30. The old generic
         # logo list kept these as unattributed image URLs.
