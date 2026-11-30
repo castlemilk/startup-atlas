@@ -36,6 +36,17 @@ The local stdio MCP can be driven directly over JSON-RPC (`node backend/mcp/serv
 
 Run `npm run crawl -- partners --follow 0` to discover directory leads and `npm run crawl -- logos --approved data/partner-logo-seeds.csv --partners-only --follow 0 --logo-limit 3` to stage candidates. Approved websites can omit a Wikidata ID for crawling; identity import still requires one. Allow additional CDN hosts only when independently identified on the official organisation page. Candidate order prioritises structured/metadata logos and header logos over favicons, so the limit fetches the real logo first. For headshots, run `npm run crawl -- portraits --approved data/company-profile-seeds.csv --follow 2`: it runs the company-profiles crawl and then fetches portrait bytes for professional-bio headshot candidates under the same host rules. Publication of any captured logo or portrait goes through the reviewed asset pipeline in `docs/MCP-ASSETS.md` (`atlas_assets.py` review gate → `scripts/publish_asset.py`); unreviewed captures never enter Git.
 
+### Company homepage social icons
+
+The Eucalyptus homepage has empty social anchors with explicit
+`social-item linkedin` and `social-item instagram` class tokens. Company
+homepage extraction recognizes these tags in navigation or a footer when the
+HTTPS destination has the corresponding company/profile shape. It returns
+review-only social leads, not organization claims or founder associations.
+Resource hints, hidden markup, personal LinkedIn paths and mismatched hosts
+do not earn a lead through this rule. The transport does not visit the
+social sites. A product account is not automatically a company account.
+
 ### Issuer founder social cards
 
 A company-profile crawl can now emit `founder-social-card` review leads when
