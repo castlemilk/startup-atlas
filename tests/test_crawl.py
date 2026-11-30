@@ -11,6 +11,48 @@ spec=importlib.util.spec_from_file_location('atlas_crawl',Path(__file__).resolve
 crawl=importlib.util.module_from_spec(spec); spec.loader.exec_module(crawl)
 
 class ExtractionTests(unittest.TestCase):
+    def test_google_anz_cohort_logo_evidence_from_same_card_only(self):
+        # Minimized bounded publisher capture, 2026-11-30. The old generic
+        # logo list kept these as unattributed image URLs.
+        source = 'https://startup.google.com/programs/accelerator/australia-new-zealand/'
+        cdn = 'https://www.gstatic.com/marketing-cms/assets/images/'
+        mark = cdn + '00/11/totex.webp'
+        other = cdn + '00/22/other.webp'
+        bower = cdn + '00/11/bower.webp'
+        def card(name, site, alt, asset, extra=''):
+            return (f'<a class="accelerator-alumni-card glue-card" data-category="accelerator" '
+                    f'data-action="alumni card" data-label="{name}" href="{site}">'
+                    f'<div {extra}><img alt="{alt}" src="{asset}"></div></a>')
+        totex = 'https://www.totexenergy.com/'
+        controls = (
+            card('Totex Energy', totex, 'Totex Energy logo', mark)
+            + card('Bower', 'https://bowerlabs.ai/', 'Bower labs logo', bower)
+            + card('Totex Energy', totex, 'TOTEX', other)  # Startmate portrait label
+            + card('Totex Energy', totex, 'Totex Energy logo', other, 'hidden')
+            + card('Totex Energy', totex, 'Bower logo', other)
+            + card('Totex Energy', 'https://totexenergy.com/', 'Totex Energy logo', other)
+            + card('Totex Energy', totex, 'Totex Energy logo', 'https://elsewhere.example/logo.webp')
+        )
+        def document(cards, canonical=source):
+            return (f'<html><head><link rel="canonical" href="{canonical}"></head><body><main>'
+                    '<div class="accelerator-alumnus gray-background load-more-section-gray cloud">'
+                    f'{cards}</div>'
+                    '<div class="accelerator-alumnus white-background load-more-section cloud">'
+                    + card('Totex Energy', totex, 'Totex Energy logo', other)
+                    + '</div></main></body></html>').encode()
+        rows = crawl.extract_page(document(controls), source)['issuer_logo_candidates']
+        self.assertEqual([(r['company'], r['url']) for r in rows],
+                         [('Bower', bower), ('Totex Energy', mark)])
+        self.assertTrue(all(r['review_required'] and r['source_url'] == source for r in rows))
+        conflict = crawl.extract_page(document(controls + card('Totex Energy', totex, 'Totex Energy logo', other)), source)
+        self.assertEqual([r['company'] for r in conflict['issuer_logo_candidates']], ['Bower'])
+        shared = (card('Bower', 'https://bowerlabs.ai/', 'Bower labs logo', mark)
+                  + card('Totex Energy', totex, 'Totex Energy logo',
+                         mark + '=n-w600-h298-fcrop64=1,00000000ffffffff-rw'))
+        self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(shared), source))
+        self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(controls), source + '?copy=1'))
+        self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(controls, source + 'other/'), source))
+
     def test_source_labels_and_context_skip_hidden_media(self):
         # Replayed pattern: a case-study card's visible headline was surrounded
         # by CSS in saved newsroom link labels. Do not remove visible prose.
