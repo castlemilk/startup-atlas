@@ -390,7 +390,20 @@ test('programme relationship edges carry freshness and confidence from their che
     assert.equal(edge.confidence_basis.source_types.length, 1);
     const expectedConfidence = edge.confidence_basis.source_types[0] === 'primary' ? 0.6 : 0.5;
     assert.equal(edge.confidence, expectedConfidence);
+    // #83: the reviewed evidence class is carried onto the edge as an
+    // explicit verification status — provider-published listings are
+    // confirmed, a partner's own publication stays self-reported, and an
+    // unclassified relation is never upgraded past 'unverified'.
+    const expectedVerification = relation.evidence === 'provider_listing' ? 'provider_confirmed' : relation.evidence === 'self_report' ? 'self_reported' : 'unverified';
+    assert.equal(edge.verification, expectedVerification, `${edge.from} -> ${edge.to} verification`);
   }
+  // The Microsoft investor-network edge is the one self-reported relation:
+  // Henson's own post asserts it and Microsoft publishes no roster.
+  const selfReported = actual.filter(edge => edge.verification === 'self_reported');
+  assert.equal(selfReported.length, 1);
+  assert.equal(selfReported[0].from, 'provider:microsoft');
+  assert.equal(selfReported[0].to, 'partner:henson-venture-partners');
+  assert.ok(actual.filter(edge => edge.verification === 'provider_confirmed').length >= 30);
 });
 
 test('CounterCurrent keeps two stage descriptions of the same financing separate from aggregate grants', async () => {
