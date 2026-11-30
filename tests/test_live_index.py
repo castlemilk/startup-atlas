@@ -327,6 +327,38 @@ class LiveIndexTests(unittest.TestCase):
                 ROOT / 'data', Path(tmp) / 'third', 'abc123', now=later,
                 remote_pointer=current, remote_manifest=new_manifest)[2])
 
+    def test_export_revision_change_rebuilds_legacy_index_once(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            first = Path(tmp) / 'first'
+            version, legacy, _ = indexer.build_index(ROOT / 'data', first, now=FIXED_NOW)
+            legacy.pop('export_revision', None)
+            self.assertIn('founder_socials', legacy['tables'])
+            pointer = indexer.read_local_pointer(first)
+            later = FIXED_NOW.replace(hour=FIXED_NOW.hour + 1)
+            second = Path(tmp) / 'second'
+            updated, manifest, changed = indexer.build_index(
+                ROOT / 'data', second, now=later,
+                remote_pointer=pointer, remote_manifest=legacy)
+            self.assertTrue(changed)
+            self.assertNotEqual(updated, version)
+            self.assertEqual(manifest['corpus'], legacy['corpus'])
+            self.assertEqual(manifest['export_revision'], indexer.EXPORT_REVISION)
+            self.assertFalse(indexer.build_index(
+                ROOT / 'data', Path(tmp) / 'fresh', now=later,
+                remote_pointer=indexer.read_local_pointer(second),
+                remote_manifest=manifest)[2])
+
+    def test_stale_export_worker_refuses_to_replace_newer_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            first = Path(tmp) / 'first'
+            _, manifest, _ = indexer.build_index(ROOT / 'data', first, now=FIXED_NOW)
+            manifest['export_revision'] = manifest.get('export_revision', 0) + 1
+            with self.assertRaisesRegex(corpus.CorpusError, 'newer export revision'):
+                indexer.build_index(
+                    ROOT / 'data', Path(tmp) / 'fresh', force=True,
+                    remote_pointer=indexer.read_local_pointer(first),
+                    remote_manifest=manifest)
+
     def test_changed_corpus_builds_against_remote_pointer(self):
         with tempfile.TemporaryDirectory() as tmp:
             first_out = Path(tmp) / 'first'
