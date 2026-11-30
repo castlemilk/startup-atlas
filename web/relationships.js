@@ -10,10 +10,15 @@ add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bai
 // all 15 partners recorded above still listed, plus two new wordmarks —
 // Matrix and Emergence Capital Partners. Matrix is already an Atlas partner,
 // so its listing is recorded here with the re-check date. Emergence Capital
-// Partners is not yet an Atlas partner entity, so no edge is published for it
-// yet. A third new wordmark ("GP") could not be attributed to a named firm
-// from the page alone and is not recorded.
+// Partners is the firm reviewed in the Atlas as "emcap" (emcap.com; aliases
+// "Emergence Capital" / "Emergence"; its LinkedIn is
+// emergence-capital-partners) — the earlier note that it was not yet an
+// Atlas partner entity was a name-resolution miss, and its listing is
+// recorded below with the same re-check date (wordmark still present on the
+// page when re-read later on 2026-11-30). A third new wordmark ("GP") could
+// not be attributed to a named firm from the page alone and is not recorded.
 add(['Matrix'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-11-30'});
+add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-11-30'});
 add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activate',relationship:'Listed Activate Provider',evidence:'provider_listing',source:'https://aws.amazon.com/startups/credits/',checked:'2026-11-12'});
 // AWS identifies these organisations as featured Activate Providers.
 add(['Accel','NVIDIA','Carta','Brex','Y Combinator'], {provider:'AWS',programme:'AWS Activate',relationship:'Featured Activate Provider',evidence:'provider_listing',source:'https://startups.aws.com/lp/aws-activate-provider',checked:'2026-11-12'});
