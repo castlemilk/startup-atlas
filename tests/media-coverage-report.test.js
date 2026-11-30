@@ -86,6 +86,9 @@ test('markdown renders the stage table and stall lists', () => {
   assert.match(md, /Startup logos \| 2 \| 1 \(50%\)/);
   assert.match(md, /Bare — no source-attributed image reference/);
   assert.match(md, /Graph-resolved/);
+  assert.match(md, /committed graph snapshot, not live fetches/);
+  assert.match(md, /Portraits count founder–company rows plus partner people/);
+  assert.match(md, /MCP coverage KPI counts distinct founders/);
   assert.match(md, /browser rendering is not tested/);
   assert.match(md, /Public asset manifests on file: 2\./);
 });
