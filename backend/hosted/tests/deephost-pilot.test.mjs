@@ -2,3 +2,4 @@
 import '../../deephost-parity/gate.test.ts';
 import '../../deephost-parity/handler.test.ts';
 import '../../deephost-parity/shadow-promotion.test.ts';
+import '../../deephost-parity/stage-preview.test.ts';

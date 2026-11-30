@@ -83,3 +83,23 @@ path for reviewed-corpus eligibility and pointer advancement; prove that
 ordering in the isolated drill before trusting it in production. Rollback is
 a separate explicit operation against the current pointer generation and an
 independently verified older artifact, not a retry of superseded work.
+
+### Stage the exact preview input
+
+From the repository root:
+
+```sh
+stage_root="$(mktemp -d)"
+node backend/deephost-parity/stage-preview.mjs "$stage_root/preview"
+deephost dev --dir "$stage_root/preview" --port 4317
+```
+
+The script copies only the runtime TypeScript and shared JavaScript modules
+plus the function entry and manifest. It refuses an existing directory;
+it copies no repository metadata, environment files, data, credentials,
+or synthetic auth adapter. It never calls DeepHost. Before auth wiring,
+a request to the staged artifact must return 503 even if it claims an
+identity in a header. This is deliberately not a deployable signed-in
+candidate; use the approved preview auth configuration and signed-in client
+acceptance before promotion. The existing Node and Sites endpoints are not
+part of this artifact.
