@@ -34,7 +34,8 @@ class CrcpGrantSelectionTest(unittest.TestCase):
         self.assertEqual({(r['programme_round'], r['lead_partner'], r['grant_amount'], r['total_project_value'])
                           for r in rows}, {(17, 'Eyes Of AI Pty Ltd', 2200000, 6715000),
                                           (19, 'Q-CTRL Pty Ltd', 3000000, 8911341),
-                                          (19, 'Facere Australia Pty Ltd', 2995205, 6931771)})
+                                          (19, 'Facere Australia Pty Ltd', 2995205, 6931771),
+                                          (19, 'Originsnext Pty Ltd', 2576882, 7211707)})
         eyes = next(r for r in rows if r['programme_round'] == 17)
         self.assertEqual(eyes['project_period_as_listed'], '1 Jul 2025 – 30 Apr 2028')
         self.assertEqual(eyes['other_project_partners'], ['Commonwealth Scientific and Industrial Research Organisation',
@@ -47,7 +48,7 @@ class CrcpGrantSelectionTest(unittest.TestCase):
     def test_drops_wrong_document_and_unbound_round(self):
         self.assertEqual(extract(url=URL.replace('business.gov.au', 'business.gov.au.example')), [])
         self.assertEqual(extract(HTML.replace(b'rel="canonical"', b'rel="alternate"')), [])
-        self.assertEqual([r['programme_round'] for r in extract(HTML.replace(b'Round 17', b'Round 16'))], [19, 19])
+        self.assertEqual([r['programme_round'] for r in extract(HTML.replace(b'Round 17', b'Round 16'))], [19, 19, 19])
         self.assertEqual(extract(HTML.replace(b'class="table-caption"', b'class="other"')), [])
 
     def test_fails_closed_on_row_cell_and_visibility_changes(self):
@@ -65,13 +66,13 @@ class CrcpGrantSelectionTest(unittest.TestCase):
             HTML.replace(b'<td>$2,200,000</td>', b'<td> <span aria-hidden="true">$2,200,000</span></td>'),
         ]:
             with self.subTest(body=body[:60]):
-                self.assertEqual([r['programme_round'] for r in extract(body)], [19, 19])
+                self.assertEqual([r['programme_round'] for r in extract(body)], [19, 19, 19])
 
     def test_duplicate_reviewed_row_is_ambiguous(self):
         start=HTML.rfind(b'<tr>', 0, HTML.index(b'Perio-Detect:'))
         end=HTML.index(b'</tr>',start)+len(b'</tr>')
         duplicated=HTML[:end]+HTML[start:end]+HTML[end:]
-        self.assertEqual([r['programme_round'] for r in extract(duplicated)], [19, 19])
+        self.assertEqual([r['programme_round'] for r in extract(duplicated)], [19, 19, 19])
 
     def test_second_reviewed_round_19_project_requires_its_own_exact_row(self):
         title = b'Agentic AI for Hospital Workflow Automation: Admission to Discharge'
@@ -84,7 +85,7 @@ class CrcpGrantSelectionTest(unittest.TestCase):
         self.assertEqual(fac['other_project_partners'], ['Advara Heartcare Pty Ltd', 'Deakin University',
                                                           'RMIT', 'Wyvern Health Limited'])
         controls = [r for r in result if r != fac]
-        self.assertEqual([r['lead_partner'] for r in controls], ['Eyes Of AI Pty Ltd', 'Q-CTRL Pty Ltd'])
+        self.assertEqual([r['lead_partner'] for r in controls], ['Eyes Of AI Pty Ltd', 'Q-CTRL Pty Ltd', 'Originsnext Pty Ltd'])
         for name, changed in (
             ('different title', row.replace(title, b'A different hospital project')),
             ('wrong first partner', row.replace(b'Facere Australia Pty Ltd<br>', b'Another Pty Ltd<br>Facere Australia Pty Ltd<br>')),
@@ -95,5 +96,32 @@ class CrcpGrantSelectionTest(unittest.TestCase):
             ('hidden grant', row.replace(b'<td>$2,995,205', b'<td hidden>$2,995,205')),
         ):
             with self.subTest(name=name):
+                self.assertNotEqual(changed, row)
+                self.assertEqual(extract(HTML[:start] + changed + HTML[end:]), controls)
+
+
+    def test_agriguard_requires_exact_project_and_visible_lead(self):
+        title = b'AgriGuard: Agentic AI for Commodities Export Compliance'
+        lead = b'Originsnext Pty Ltd'
+        start = HTML.rfind(b'<tr>', 0, HTML.index(title))
+        end = HTML.index(b'</tr>', start) + len(b'</tr>')
+        row = HTML[start:end]
+        result = extract()
+        grant, = [r for r in result if r['lead_partner'] == lead.decode()]
+        self.assertEqual(grant['other_project_partners'], ['CSIRO', 'FTI Consulting (Australia) Pty Ltd'])
+        self.assertEqual(grant['project_period_as_listed'], '01 Oct 2026 - 30 Sep 2029')
+        controls = [r for r in result if r != grant]
+        self.assertEqual([r['lead_partner'] for r in controls],
+                         ['Eyes Of AI Pty Ltd', 'Q-CTRL Pty Ltd', 'Facere Australia Pty Ltd'])
+        for label, changed in (
+            ('unbound title', row.replace(title, b'AgriGuard: Different project')),
+            ('wrong lead order', row.replace(lead, b'CSIRO<br>' + lead)),
+            ('duplicate title', row + row),
+            ('hidden amount', row.replace(b'<td>$2,576,882', b'<td hidden>$2,576,882')),
+            ('inverted values', row.replace(b'$2,576,882', b'AMOUNT')
+                                   .replace(b'$7,211,707', b'$2,576,882')
+                                   .replace(b'AMOUNT', b'$7,211,707')),
+        ):
+            with self.subTest(label=label):
                 self.assertNotEqual(changed, row)
                 self.assertEqual(extract(HTML[:start] + changed + HTML[end:]), controls)
