@@ -11,6 +11,123 @@ spec=importlib.util.spec_from_file_location('atlas_crawl',Path(__file__).resolve
 crawl=importlib.util.module_from_spec(spec); spec.loader.exec_module(crawl)
 
 class ExtractionTests(unittest.TestCase):
+    def test_ascenda_canonical_seed_reaches_metadata_without_opening_redirect_guard(self):
+        # The 30 Nov issuer check saw this exact apex -> www move. The
+        # response bodies here are fixtures; DNS and HTTP are not accessed.
+        old, new = 'https://ascenda.one/', 'https://www.ascenda.one/'
+        calls = []
+        def open_page(req, timeout):
+            calls.append(req.full_url)
+            class Response:
+                status = 301 if req.full_url == old else 200
+                headers = ({'Location': new} if req.full_url == old
+                           else {'Content-Type': 'text/html'})
+                def __enter__(self): return self
+                def __exit__(self, *exc): return None
+                def read(self, limit):
+                    return b'<meta name="description" content="Issuer profile receipt">'
+            return Response()
+        args = types.SimpleNamespace(approved=crawl.ROOT / 'data/company-profile-seeds.csv',
+                                     partner='Ascenda', mode='company-profiles', limit=1, follow=0)
+        with patch.object(crawl.socket, 'getaddrinfo',
+                          return_value=[(None, None, None, None, ('8.8.8.8', 443))]):
+            transport = crawl.Transport()
+            transport.opener = types.SimpleNamespace(open=open_page)
+            with self.assertRaisesRegex(crawl.CrawlError, 'redirect leaves the approved HTTPS host'):
+                transport.request(old, 'ascenda.one')
+            self.assertEqual(calls, [old])
+            calls.clear()
+            packet = crawl.crawl_company_profiles(crawl._load_tracked_startups(), args, transport)
+        self.assertEqual(calls, [new])
+        self.assertEqual(packet['results'][0]['pages'][0]['status'], 'ok')
+        self.assertEqual([row['description'] for row in packet['candidates']
+                          if row['kind'] == 'company-profile'], ['Issuer profile receipt'])
+
+    def test_google_anz_cohort_logo_evidence_from_same_card_only(self):
+        # Minimized bounded publisher capture, 2026-11-30. The old generic
+        # logo list kept these as unattributed image URLs.
+        source = 'https://startup.google.com/programs/accelerator/australia-new-zealand/'
+        cdn = 'https://www.gstatic.com/marketing-cms/assets/images/'
+        mark = cdn + '00/11/totex.webp'
+        other = cdn + '00/22/other.webp'
+        bower = cdn + '00/11/bower.webp'
+        def card(name, site, alt, asset, extra=''):
+            return (f'<a class="accelerator-alumni-card glue-card" data-category="accelerator" '
+                    f'data-action="alumni card" data-label="{name}" href="{site}">'
+                    f'<div {extra}><img alt="{alt}" src="{asset}"></div></a>')
+        totex = 'https://www.totexenergy.com/'
+        controls = (
+            card('Totex Energy', totex, 'Totex Energy logo', mark)
+            + card('Bower', 'https://bowerlabs.ai/', 'Bower labs logo', bower)
+            + card('Totex Energy', totex, 'TOTEX', other)  # Startmate portrait label
+            + card('Totex Energy', totex, 'Totex Energy logo', other, 'hidden')
+            + card('Totex Energy', totex, 'Bower logo', other)
+            + card('Totex Energy', 'https://totexenergy.com/', 'Totex Energy logo', other)
+            + card('Totex Energy', totex, 'Totex Energy logo', 'https://elsewhere.example/logo.webp')
+        )
+        def document(cards, canonical=source):
+            return (f'<html><head><link rel="canonical" href="{canonical}"></head><body><main>'
+                    '<div class="accelerator-alumnus gray-background load-more-section-gray cloud">'
+                    f'{cards}</div>'
+                    '<div class="accelerator-alumnus white-background load-more-section cloud">'
+                    + card('Totex Energy', totex, 'Totex Energy logo', other)
+                    + '</div></main></body></html>').encode()
+        rows = crawl.extract_page(document(controls), source)['issuer_logo_candidates']
+        self.assertEqual([(r['company'], r['url']) for r in rows],
+                         [('Bower', bower), ('Totex Energy', mark)])
+        self.assertTrue(all(r['review_required'] and r['source_url'] == source for r in rows))
+        conflict = crawl.extract_page(document(controls + card('Totex Energy', totex, 'Totex Energy logo', other)), source)
+        self.assertEqual([r['company'] for r in conflict['issuer_logo_candidates']], ['Bower'])
+        shared = (card('Bower', 'https://bowerlabs.ai/', 'Bower labs logo', mark)
+                  + card('Totex Energy', totex, 'Totex Energy logo',
+                         mark + '=n-w600-h298-fcrop64=1,00000000ffffffff-rw'))
+        self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(shared), source))
+        self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(controls), source + '?copy=1'))
+        self.assertNotIn('issuer_logo_candidates', crawl.extract_page(document(controls, source + 'other/'), source))
+
+    def test_google_anz_resolves_reviewed_mentana_name_without_merging_by_domain(self):
+        source = crawl.GOOGLE_ANZ_ROSTER
+        site = 'https://www.mentana.ai/'
+        mark = ('https://www.gstatic.com/marketing-cms/assets/images/1f/78/'
+                'b9cd74cd492698c56cc861a45bed/mentana-logo-text-horizontal-colour-20260207-quan-pham-1.webp'
+                '=n-w600-h300-fcrop64=1,0000013cffffffff-rw')
+        other = 'https://www.gstatic.com/marketing-cms/assets/images/00/22/other.webp'
+
+        def card(name, website, alt, asset=mark):
+            return (f'<a class="accelerator-alumni-card glue-card" data-category="accelerator" '
+                    f'data-action="alumni card" data-label="{name}" href="{website}">'
+                    f'<img alt="{alt}" src="{asset}"></a>')
+
+        def extract(cards):
+            html = (f'<html><head><link rel="canonical" href="{source}"></head><body><main>'
+                    '<div class="accelerator-alumnus gray-background load-more-section-gray cloud">'
+                    f'{cards}</div></main></body></html>')
+            return crawl.extract_page(html.encode(), source).get('issuer_logo_candidates', [])
+
+        mentana = card('Mentana', site, 'Mentana logo')
+        self.assertEqual(extract(mentana), [{
+            'company': 'PI.EXCHANGE', 'url': mark, 'company_website': site,
+            'issuer_card_name': 'Mentana', 'issuer_card_website': site,
+            'source_url': source, 'kind': 'issuer-cohort-logo', 'review_required': True,
+        }])
+        self.assertEqual(extract(card('Mentana', 'https://mentana.ai/', 'Mentana logo')), [])
+        self.assertEqual(extract(card('Other AI', site, 'Other AI logo')), [])
+        self.assertEqual(extract(card('Mentana', site, 'PI.EXCHANGE logo')), [])
+        canonical = card('PI.EXCHANGE', site, 'PI.EXCHANGE logo')
+        self.assertEqual([row['company'] for row in extract(canonical)], ['PI.EXCHANGE'])
+        self.assertEqual(extract(mentana + canonical), extract(mentana))
+        self.assertEqual(extract(canonical + mentana), extract(mentana))
+        self.assertEqual(extract(mentana + card('PI.EXCHANGE', site, 'PI.EXCHANGE logo', other)), [])
+        bower = card('Bower', 'https://bowerlabs.ai/', 'Bower labs logo', mark.split('=n-', 1)[0])
+        self.assertEqual(extract(mentana + bower), [])
+        with patch.object(crawl, '_load_tracked_startups',
+                          return_value=[{'name': 'PI.EXCHANGE', 'website': 'https://pi.exchange/'}]):
+            self.assertEqual(extract(mentana), [])
+        with patch.object(crawl, '_load_tracked_startups',
+                          return_value=[{'name': 'PI.EXCHANGE', 'website': site},
+                                        {'name': 'Mentana', 'website': 'https://other.example/'}]):
+            self.assertEqual(extract(mentana), [])
+
     def test_source_labels_and_context_skip_hidden_media(self):
         # Replayed pattern: a case-study card's visible headline was surrounded
         # by CSS in saved newsroom link labels. Do not remove visible prose.
@@ -848,6 +965,49 @@ class WorkflowTests(unittest.TestCase):
             outside = next(row for row in result['company_logo_candidates'] if 'Australian' in row['url'])
             self.assertEqual(outside['reason'], 'Logo outside site branding requires separate review')
 
+    def test_company_logo_capture_does_not_fetch_branded_product_art(self):
+        # Run 54: the Wise nav alt explicitly describes payment cards rather
+        # than a standalone logo. Preserve the observation without fetching it.
+        home = 'https://wise.com/'
+        mark = home + 'public-resources/assets/logos/wise-personal/logo.png'
+        promo = home + 'public-resources/assets/global-navigation/gn_personal_eda.webp'
+        lockup = home + 'brand/lockup.svg'
+        html = b'''<html><head>
+        <script type="application/ld+json">{"@type":"Organization","name":"Wise","url":"https://wise.com","logo":"/public-resources/assets/logos/wise-personal/logo.png"}</script>
+        </head><body><nav>
+        <img src="/public-resources/assets/global-navigation/gn_personal_eda.webp" alt="Wise payment cards in bright green featuring the Wise logo, a chip, and a contactless symbol.">
+        <a href="/"><img src="/brand/lockup.svg" alt="Wordmark with the Wise logo"></a>
+        </nav></body></html>'''
+        page = {'status': 'ok', 'final_url': home, **crawl.extract_page(html, home, company_name='Wise')}
+        calls = []
+        def request(url, host, **kwargs):
+            calls.append(url)
+            return 200, {}, b'<svg>' + url.encode() + b'</svg>', url
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = crawl.stage_logo_candidates([{'name': 'Wise', 'pages': [page]}],
+                types.SimpleNamespace(out=Path(tmp), logo_limit=2),
+                types.SimpleNamespace(request=request), subject='company')
+        self.assertEqual(calls, [mark, lockup])
+        by_url = {row['url']:row for row in rows}
+        self.assertEqual(by_url[promo]['status'], 'not_fetched')
+        self.assertEqual(by_url[promo]['reason'], 'Image label describes artwork containing a logo')
+        self.assertIn('payment cards', by_url[promo]['evidence']['alt'])
+        self.assertTrue(by_url[promo]['review_required'])
+        self.assertEqual(by_url[lockup]['status'], 'captured')
+
+    def test_company_logo_label_distinguishes_a_mark_from_a_scene(self):
+        # Independent Run 54 examples: a team photo and a sponsored stadium
+        # scene should not become logos even after a layout puts them in nav.
+        for alt, expected in (
+            ('Large group of smiling people wearing black ARKEUS polo shirts posing outside a building, holding a sign with the ARKEUS logo.', True),
+            ('A packed stadium crowd at a Rabbitohs game, with the Puralink logo on the big screen', True),
+            ('Puralink logo with transparent background', False),
+            ('Wise logo showing the new brand colours', False),
+            ('', False),
+        ):
+            with self.subTest(alt=alt):
+                self.assertEqual(crawl.logo_depicted_in_artwork({'alt': alt}), expected)
+
     def test_company_logo_asset_hosts_and_document_scopes_still_gate_capture(self):
         home = 'https://example.com/'
         external = 'https://cdn.example.org/official.svg'
@@ -878,6 +1038,18 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(crawl.profile_landing_links(page,'https://example.com/',2,include_about=True),[{'kind':'about','url':'https://example.com/about'}])
         page.update(final_url='https://example.com/',checked_at='2026-11-17')
         self.assertEqual([row['name'] for row in crawl.extract_profile_media_leads('Example',page,'homepage')],['X (Twitter)','YouTube'])
+
+    def test_flowgo_automated_hold_stops_before_transport(self):
+        from unittest.mock import Mock
+        request = Mock()
+        args = types.SimpleNamespace(
+            approved=crawl.ROOT / 'data/company-profile-seeds.csv',
+            mode='company-profiles', partner='FlowGo', limit=1, follow=0,
+        )
+        with self.assertRaisesRegex(crawl.CrawlError, 'No approved partner websites matched'):
+            crawl.crawl_company_profiles(crawl._load_tracked_startups(), args,
+                                         types.SimpleNamespace(request=request))
+        request.assert_not_called()
 
     def test_company_profile_rejects_unknown_identity_or_changed_host_before_fetch(self):
         with tempfile.TemporaryDirectory() as tmp:

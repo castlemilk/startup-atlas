@@ -12353,7 +12353,110 @@
       "snapshot_sha256": "18d4861b388ff72d55f39eecd2743944cc9425982d0a8818ddbdf26925a6fd6f",
       "artifact_url": null,
       "run_url": null,
-      "review_status": "in_review",
+      "review_status": "published",
+      "published_pr": 801,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "version": 1,
+      "run_id": "crawl-20261130-company-profiles-02",
+      "mode": "company-profiles",
+      "scope": {
+        "source_ids": [
+          "Totex Energy"
+        ],
+        "seed_file": "data/company-profile-seeds.csv",
+        "seed_sha256": "e9e003d3b74503bcdc800b7e0901b58ecaaaded0f62785d19d05b41ce67d9aac"
+      },
+      "args": {
+        "limit": 1,
+        "follow": 2,
+        "delay": 2,
+        "stage_company_logos": true,
+        "logo_limit": 2
+      },
+      "catalogue_revision": "90acd89d1545c803d946df8f287f6f9efb97e49a",
+      "source_revisions": {
+        "Totex Energy": "e9e003d3b74503bcdc800b7e0901b58ecaaaded0f62785d19d05b41ce67d9aac"
+      },
+      "claimed_by": "smilk",
+      "claimed_at": "2026-11-30T03:33:34Z",
+      "lease_expires_at": "2026-11-30T04:03:34Z",
+      "status": "failed",
+      "started_at": "2026-11-30T03:36:15Z",
+      "finished_at": "2026-11-30T03:36:15Z",
+      "outcome": {
+        "sources_attempted": 1,
+        "sources_succeeded": 0,
+        "sources_failed": 1,
+        "candidates_discovered": 0,
+        "coverage_reference": "research/crawl/latest-company-profiles.json",
+        "notes": "Official homepage exceeded the unchanged transport response size limit. No related page or logo fetched and no retry. Other public Totex articles and published company profile were reviewed separately; they are not results of this crawl.",
+        "sources": [
+          {
+            "source": "Totex Energy",
+            "status": "failed",
+            "pages_ok": 0,
+            "pages_attempted": 1
+          }
+        ]
+      },
+      "snapshot_sha256": "a9f7d268a8edca109e01b677dcf05c9daafe17b7ee454aa3e282a7f55bf59e5a",
+      "artifact_url": null,
+      "run_url": null,
+      "review_status": "reviewed",
+      "published_pr": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "version": 1,
+      "run_id": "crawl-20261130-company-profiles-03",
+      "mode": "company-profiles",
+      "scope": {
+        "source_ids": [
+          "Ascenda"
+        ],
+        "seed_file": "data/company-profile-seeds.csv",
+        "seed_sha256": "9c8502c658536afb268c3fc3c9bef36b98b6f80701aa5f690c844ba31eb9a50e"
+      },
+      "args": {
+        "limit": 1,
+        "follow": 1,
+        "delay": 2,
+        "stage_company_logos": false
+      },
+      "catalogue_revision": "2e6316ca674b7e5f18e0c693814253d587925ca9",
+      "source_revisions": {
+        "Ascenda": "9c8502c658536afb268c3fc3c9bef36b98b6f80701aa5f690c844ba31eb9a50e"
+      },
+      "claimed_by": "smilk",
+      "claimed_at": "2026-11-30T05:35:37Z",
+      "lease_expires_at": "2026-11-30T06:05:37Z",
+      "status": "completed",
+      "started_at": "2026-11-30T05:37:22Z",
+      "finished_at": "2026-11-30T05:37:27Z",
+      "outcome": {
+        "sources_attempted": 1,
+        "sources_succeeded": 1,
+        "sources_failed": 0,
+        "candidates_discovered": 9,
+        "coverage_reference": "research/crawl/latest-company-profiles.json",
+        "notes": "Saved Run 54 failed before extraction on the old apex. The canonical-host crawl fetched homepage and About (2/2), with two page observations of one company LinkedIn, one labelled Instagram link, and two known founder-image leads. No image or social destination fetched; only the two homepage-linked company social references were accepted.",
+        "sources": [
+          {
+            "source": "Ascenda",
+            "status": "ok",
+            "pages_ok": 2,
+            "pages_attempted": 2
+          }
+        ]
+      },
+      "snapshot_sha256": "cd40f2c50071ccefa0c9b1896d5ad77dd8a5c591ef272e8cfd450e767f0959a5",
+      "artifact_url": null,
+      "run_url": null,
+      "review_status": "reviewed",
       "published_pr": null,
       "supersedes": null,
       "superseded_by": null

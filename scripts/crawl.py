@@ -1314,12 +1314,147 @@ def profile_social_links(links):
         if len(found)>=PROFILE_SOCIAL_LINK_LIMIT: break
     return found
 
+GOOGLE_ANZ_ROSTER = 'https://startup.google.com/programs/accelerator/australia-new-zealand/'
+GOOGLE_ANZ_ASSET = re.compile(
+    r'https://www[.]gstatic[.]com/marketing-cms/assets/images/[A-Za-z0-9_./-]+[.]webp'
+    r'(?:=n-w[0-9]{1,5}-h[0-9]{1,5}-fcrop64=1,[0-9a-f]{16}-rw)?'
+)
+
+
+class GoogleAnzCohortLogos(HTMLParser):
+    """Read one issuer's current-roster card evidence. This parser performs no I/O."""
+
+    def __init__(self):
+        super().__init__()
+        self.frames = []
+        self.cards = []
+        self.stopped = False
+
+    def handle_starttag(self, tag, attributes):
+        if self.stopped:
+            return
+        a = {key: value or '' for key, value in attributes}
+        p = self.frames[-1] if self.frames else {}
+        classes = set(a.get('class', '').split())
+        hidden = (p.get('hidden') or len(a) != len(attributes) or 'hidden' in a
+                  or a.get('aria-hidden', '').lower() == 'true'
+                  or LOCATION_HIDDEN_STYLE.search(a.get('style', ''))
+                  or tag in CompanyLocationMarkup.excluded | {'header', 'footer', 'aside'})
+        main = not hidden and (p.get('main') or tag == 'main')
+        cohort = p.get('cohort', False)
+        if 'accelerator-alumnus' in classes:
+            cohort = main and {'gray-background', 'load-more-section-gray', 'cloud'} <= classes
+        card = p.get('card')
+        if tag == 'a':
+            if card is not None:
+                card['nested_anchor'] = True
+            card = None
+            if (main and cohort and {'accelerator-alumni-card', 'glue-card'} <= classes
+                    and a.get('data-category') == 'accelerator' and a.get('data-action') == 'alumni card'
+                    and 0 < len(a.get('data-label', '')) <= 100):
+                card = {'name': a['data-label'], 'website': a.get('href', ''), 'images': set()}
+        if tag == 'img' and not hidden and cohort and card is not None:
+            alt = evidence_text(a.get('alt', '')).casefold()
+            name = card['name'].casefold()
+            expected = {name + ' logo'}
+            if name == 'bower':
+                expected.add('bower labs logo')
+            elif name == 'blunge':
+                expected.add('blunge alumni logo')
+            image = a.get('src', '')
+            if (alt in expected and len(image) <= 450 and GOOGLE_ANZ_ASSET.fullmatch(image)
+                    and not {'', '.', '..'} & set(urlsplit(image).path.split('/')[1:])):
+                if len(card['images']) >= 8 and image not in card['images']:
+                    card['too_many_images'] = True
+                else:
+                    card['images'].add(image)
+        if tag not in VOID_TAGS:
+            if len(self.frames) >= 128:
+                self.stopped = True
+                return
+            self.frames.append(dict(tag=tag, hidden=hidden, main=main, cohort=cohort, card=card))
+
+    def handle_startendtag(self, tag, attributes):
+        self.handle_starttag(tag, attributes)
+        if tag not in VOID_TAGS:
+            self.handle_endtag(tag)
+
+    def handle_endtag(self, tag):
+        if self.stopped:
+            return
+        for i in range(len(self.frames)-1, -1, -1):
+            frame = self.frames[i]
+            if frame['tag'] != tag:
+                continue
+            del self.frames[i:]
+            card = frame['card']
+            if tag == 'a' and card is not None and not card.get('nested_anchor'):
+                if len(self.cards) == 50:
+                    self.stopped = True
+                else:
+                    self.cards.append(card)
+            break
+
+
+def google_anz_logo_candidates(html, startups):
+    parser = GoogleAnzCohortLogos()
+    parser.feed(html)
+    parser.close()
+    if parser.stopped:
+        return []
+    recognized = {}
+    for row in startups:
+        name = evidence_text(row.get('name'))
+        website = row.get('website')
+        if name and website:
+            recognized.setdefault(name.casefold(), []).append((name, website))
+    observations, asset_owners = {}, {}
+    for card in parser.cards:
+        company = recognized.get(card['name'].casefold(), [])
+        mentana_alias = (card['name'] == 'Mentana'
+                         and card['website'] == 'https://www.mentana.ai/')
+        if mentana_alias:
+            # The issuer terms and ABR link this trading name to the reviewed record.
+            # Refuse to guess if either name has a competing catalogue identity.
+            canonical = recognized.get('pi.exchange', [])
+            if company or canonical != [('PI.EXCHANGE', card['website'])]:
+                continue
+            company = canonical
+        if len(company) != 1:
+            continue
+        name, website = company[0]
+        accepted_hrefs = {website}
+        if name == 'Unseen' and website == 'https://unseen.id/':
+            accepted_hrefs.add('https://www.unseen.id/')  # reviewed redirect, not a general www alias
+        if card['website'] not in accepted_hrefs:
+            continue
+        assets = observations.setdefault(name, {})
+        if card.get('too_many_images'):
+            assets[None] = None
+        for url in card['images']:
+            # The same input image with a different Google resize suffix is
+            # still shared evidence, not two company-specific marks.
+            asset_owners.setdefault(url.split('=n-', 1)[0], set()).add(name)
+            if mentana_alias or not assets.get(url, {}).get('issuer_card_name'):
+                assets[url] = {
+                    'company': name, 'url': url, 'company_website': website, 'issuer_card_website': card['website'],
+                    'source_url': GOOGLE_ANZ_ROSTER, 'kind': 'issuer-cohort-logo',
+                    'review_required': True,
+                    **({'issuer_card_name': card['name']} if mentana_alias else {}),
+                }
+    return [row for _, assets in sorted(observations.items())
+            if len(assets) == 1 and None not in assets
+            for url, row in assets.items() if len(asset_owners[url.split('=n-', 1)[0]]) == 1]
+
+
 def extract_page(body,url,*,company_name=None):
     html=body.decode('utf-8','replace')
     parser=PageParser(url, company_locations=company_name is not None); parser.feed(html)
     grant_selections=[]
     grant_parser=None
     canonical=parser.article_markup.canonical_hint()
+    issuer_logos = (google_anz_logo_candidates(html, _load_tracked_startups())
+                    if url == canonical == GOOGLE_ANZ_ROSTER else [])
     if url == CRCP_RESULTS and canonical == CRCP_RESULTS:
         grant_parser=CrcpGrantTableParser()
     elif url == WA_FHRI_NOTICE and canonical in (None, '', WA_FHRI_NOTICE):
@@ -1393,6 +1528,7 @@ def extract_page(body,url,*,company_name=None):
             'structured_data':parser.structured[:10],'links':links,'profile_links':profile_links,
             'profile_social_links':profile_social_links(parser.links),'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
+            **({'issuer_logo_candidates': issuer_logos} if issuer_logos else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             **({'press_link_bindings': parser.press_markup.links}
@@ -1997,15 +2133,65 @@ def matches_organization(subject, company, source):
             and evidence_url(subject.get('url'),source)==official)
 
 
+def organization_social_claims(subjects, source):
+    """Map social profile URLs declared by an already-matched organization.
+
+    This is source attribution, not verification of the destination account.
+    Never follow the resulting links or attach them to a person.
+    """
+    claims, seen = [], set()
+    for subject in subjects:
+        links = subject.get('sameAs')
+        if isinstance(links, str):
+            links = [links]
+        if not isinstance(links, list):
+            continue
+        for raw in links[:40]:
+            if not isinstance(raw, str) or not raw.startswith('https://') or any(ch in raw for ch in '%?#'):
+                continue
+            url = evidence_url(raw, source)
+            if url is None:
+                continue
+            parts = urlsplit(url)
+            host, path = parts.hostname, parts.path.rstrip('/')
+            if (re.fullmatch(r'(?:(?:www|[a-z]{2})\.)?linkedin\.com', host)
+                    and re.fullmatch(r'/company/[A-Za-z0-9_-]+', path)):
+                platform, key = 'LinkedIn', path.casefold()
+            elif (host in ('facebook.com', 'www.facebook.com')
+                    and re.fullmatch(r'/[A-Za-z0-9][A-Za-z0-9.]{1,99}', path)
+                    and not path.casefold().endswith('.php')
+                    and path.casefold() not in ('/groups', '/share', '/watch', '/events', '/pages',
+                        '/login', '/help', '/reel', '/reels', '/marketplace', '/people', '/gaming',
+                        '/about', '/privacy', '/search', '/settings', '/notifications', '/feed')):
+                platform, key = 'Facebook', path.casefold()
+            elif (host in ('youtube.com', 'www.youtube.com')
+                    and re.fullmatch(r'/(?:@[A-Za-z0-9_.-]+|channel/[A-Za-z0-9_-]+)', path)):
+                platform, key = 'YouTube', path.casefold() if path.startswith('/@') else path
+            else:
+                continue
+            if (platform, key) in seen:
+                continue
+            seen.add((platform, key))
+            claims.append({'platform': platform, 'url': url, 'source_url': source,
+                           'field': 'Organization.sameAs'})
+            if len(claims) == 16:
+                return claims
+    return claims
+
+
 def company_profile_observation(company, page):
     """A page-scoped evidence packet, never a verified company/person record."""
     metadata=page.get('metadata',{})
     source=page['final_url']
     subjects=page.get('structured_data',[])
+    matched = [subject for subject in subjects
+               if structured_types(subject)&{'Organization','Corporation'}
+               and matches_organization(subject,company,source)]
     organizations=[{key:subject[key] for key in ('name','url','description','foundingDate','address','areaServed')
-                    if key in subject} for subject in subjects
-                   if structured_types(subject)&{'Organization','Corporation'}
-                   and matches_organization(subject,company,source)]
+                    if key in subject} for subject in matched]
+    socials = (organization_social_claims(matched, source)
+               if page.get('status') == 'ok' and
+               urlsplit(source).hostname == urlsplit(company['website']).hostname else [])
     headcount = company_headcount_mentions(company['name'], page)
     locations = company_location_mentions(company['name'], page)
     return {'company':company['name'],'kind':'company-profile','source_url':source,
@@ -2013,6 +2199,7 @@ def company_profile_observation(company, page):
             'title':page.get('title',''),
             'description':metadata.get('description') or metadata.get('og:description',''),
             'structured_subjects':subjects,'organization_claims':organizations,
+            **({'organization_social_claims': socials} if socials else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             'logo_candidates':page.get('logo_candidates',[])[:40],
@@ -2235,6 +2422,9 @@ def crawl_company_profiles(startups, args, transport, progress=None):
         result['candidates'].extend(stage_newsroom_articles(row['name'],articles))
         result['candidates'].extend(observed_founder_profile_leads(company, row['pages']))
     result['coverage']=page_fetch_coverage(result['results'],result['candidates'])
+    result['coverage']['organization_social_observations'] = sum(
+        len(row.get('organization_social_claims', [])) for row in result['candidates']
+        if row.get('kind') == 'company-profile')
     result['coverage']['profile_headshot_bindings']=sum(
         1 for row in result['candidates']
         if row.get('kind')=='people' and row.get('headshot_candidate'))
@@ -2617,6 +2807,18 @@ def logo_capture_coverage(results, candidates):
     return coverage
 
 
+def logo_depicted_in_artwork(evidence):
+    """Recognize labels that describe a scene or object containing the mark."""
+    before_logo = re.split(r'\blogo\b', evidence.get('alt', ''), maxsplit=1, flags=re.I)
+    if len(before_logo) != 2:
+        return False
+    return bool(re.search(
+        r'\b(?:artwork|booth|cards?|cover|crowd|landscape|people|photo|screen|sign|stadium|text)\b'
+        r'.*\b(?:with|featuring|features|showing|shows|displaying|displays|bearing)\b',
+        before_logo[0], re.I,
+    ))
+
+
 def stage_logo_candidates(results,args,transport,progress=None,*,subject='partner'):
     """Capture candidate bytes from the reviewed site or its explicitly approved asset hosts.
 
@@ -2640,6 +2842,9 @@ def stage_logo_candidates(results,args,transport,progress=None,*,subject='partne
                       and not any((item.get('evidence') or {}).get(key)
                                   for key in ('home_link', 'in_header_or_nav', 'in_footer'))):
                     row['reason']='Logo outside site branding requires separate review'
+                elif (subject=='company' and item['kind']=='page-logo-image'
+                      and logo_depicted_in_artwork(item.get('evidence') or {})):
+                    row['reason']='Image label describes artwork containing a logo'
                 elif not item['same_host'] and (urlsplit(item['url']).hostname or '').lower() not in entry.get('asset_hosts',[]): row['reason']='External asset host requires separate review'
                 elif accepted>=args.logo_limit: row['reason']='Per-site candidate limit reached'
                 elif attempts>=max_attempts: row['reason']='Per-site attempt limit reached'

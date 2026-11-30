@@ -14,6 +14,12 @@ const known={AWS:'Amazon Web Services'};
 // web/relationships.js — never invented: an absent/unparseable stamp leaves
 // first_seen/last_verified null and the edge stale, exactly as in the
 // Python model.
+// #83: carry the reviewed evidence class from web/relationships.js onto the
+// edge as an explicit verification status, so provider-confirmed listings are
+// distinguishable from partner self-reports in the published graph. A
+// relation with no recorded evidence class stays 'unverified' — never
+// upgraded by guessing from the source host alone.
+const verificationFor=relation=>relation.evidence==='provider_listing'?'provider_confirmed':relation.evidence==='self_report'?'self_reported':'unverified';
 const hostOf=url=>{if(!url) return ''; try{return new URL(url).hostname.toLowerCase().replace(/^www\./,'').replace(/\.$/,'');}catch{return '';}};
 const asDate=value=>{if(typeof value!=='string') return null; const m=value.trim().match(/^\d{4}-\d{2}-\d{2}/); if(!m) return null; const d=new Date(m[0]+'T00:00:00Z'); return Number.isNaN(d.getTime())?null:m[0];};
 const todayUTC=new Date().toISOString().slice(0,10);
@@ -41,7 +47,7 @@ for(const [partner,relationships] of Object.entries(partnerRelationships)) {
     if(!relation.source) continue;
     const providerName=known[relation.provider]||relation.provider, providerId='provider:'+slug(providerName);
     if(!ids.has(providerId)){const entity={id:providerId,kind:'provider',name:providerName}; graph.entities.push(entity); byId.set(providerId,entity); ids.add(providerId);}
-    graph.edges.push(enrich({from:providerId,to:partnerId,kind:'programme_relationship',description:relation.programme+' · '+relation.relationship,source:relation.source},relation.checked));
+    graph.edges.push(enrich({from:providerId,to:partnerId,kind:'programme_relationship',description:relation.programme+' · '+relation.relationship,source:relation.source,verification:verificationFor(relation)},relation.checked));
   }
 }
 const manifests=new URL('../web/assets/manifests/',import.meta.url);

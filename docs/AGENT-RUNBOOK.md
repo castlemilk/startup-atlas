@@ -170,6 +170,98 @@ The separate knowledge graph explorer builds a SQLite/FTS4 snapshot during `npm 
 
 Packets retain page descriptions, structured subjects (including source-claimed person roles/images/sameAs), logo candidates, labelled image candidates and outbound social links. These are observations, not verified profiles, headshots, employment or company-owned accounts. A team page can contain other organisations and people; never attach its images or socials to the company automatically. Image leads may report `label_distinct_image_paths` when the same caption is reused across multiple host/path pairs in the retained page evidence. This is a review warning, not a person match or an image-identity verdict; query variants and repeated copies of the same URL do not trigger it. An absent warning is not proof the caption is accurate. Image and social destinations are not fetched by default. The existing workflow enables `--stage-company-logos` on `company-profiles` to stage up to two homepage candidates per company under the existing transport limits, with site-brand evidence ranked ahead of icons. Read `company_logo_candidates` and `coverage.company_logos` in `latest-company-profiles.json` and the opaque bytes in `logo-files/` of the review artifact. No additional HTML fetches are needed. Social previews, generic in-body marks, unapproved hosts and scoped documents are held; nothing is published automatically. The `portraits` mode fetches portrait bytes for professional-bio headshot candidates under the same host rules (LinkedIn and other social hosts are never fetched; scoped rows never authorize an asset download). Coverage distinguishes failed pages from successful empty results. Inspect each source, subject and asset permission before a separate reviewed publication.
 
+### Reviewed company website moves
+
+A cross-host redirect is a review signal, not permission to follow it. When
+the landing identity is confirmed, update the company website in the reviewed
+overlay and its seed row together. The collector checks every approved pair
+before applying a company filter. Do not generalise `www` or cross-domain
+aliases, migrate unrelated asset hosts or rewrite historical citations.
+
+Public source review on 30 November 2026 confirmed apex-to-www moves for
+[Ascenda](https://ascenda.one/), [Guin](https://guin.ai/),
+[Lockii](https://lockii.app/), [Zabidou](https://zabidou.com/) and
+[iBnkVault](https://ibnk.xyz/). [Superstat's old homepage](https://superstat.com.au/)
+redirected to [its new site](https://www.superstatsport.com/), independently
+listed by [Blackbird](https://www.blackbird.vc/portfolio/superstat). The first
+four and Superstat keep their approved homepage role, with no new asset-host
+approvals. The iBnkVault profile keeps its reviewed website and homepage-linked
+company LinkedIn, but automated collection is held under
+[its terms, §6](https://www.ibnk.xyz/terms-of-use): its seed is disabled. The
+existing logo is unchanged; the public brand kit is not crawler or republication
+approval. Deeligence stayed unchanged because the old approved URL did not
+establish a redirect to its separate www homepage.
+
+The regression fixture represents the observed Ascenda redirect with local
+response doubles: the old seed never reaches metadata; the corrected seed
+starts on the exact new host and extracts metadata. This is not live crawl
+evidence. The transport rejects the same unexpected cross-host redirect before
+any destination request.
+
+### Branded artwork in company navigation
+
+With explicitly enabled company logo capture, placement in a header or nav is
+not enough when an image label describes an object or scene containing a logo.
+Leave these page-image leads `not_fetched` with the label and reason intact; a
+reviewer can still inspect the evidence. In the saved Run 54 Wise homepage,
+this skips an illustration of payment cards without losing the separately
+declared logo. The existing capture cap and asset host rules still apply.
+Default company-profile observation and partner logo capture are unchanged.
+
+### FlowGo automated collection hold
+
+[FlowGo's Terms of Service §8](https://flowgoai.com/pages/terms-of-service)
+requires authorisation for bots and scrapers. Keep the FlowGo official website
+seed disabled unless scope or permission is independently verified. This does
+not change its published profile, or prevent separately reviewing a permitted
+alternative publisher. Saved FlowGo social observations remain unpublished
+leads and do not justify a fresh automated fetch.
+
+### Issuer roster logo leads
+
+For a saved [Google ANZ accelerator roster](https://startup.google.com/programs/accelerator/australia-new-zealand/)
+HTML capture, replay the issuer-logo mapper from the repo root (no network):
+
+```sh
+python3 - /path/to/saved-roster.html <<'PYREPLAY'
+import hashlib, json, sys
+from scripts import crawl
+
+with open(sys.argv[1], "rb") as capture:
+    body = capture.read(crawl.MAX_BYTES + 1)
+if len(body) > crawl.MAX_BYTES:
+    raise SystemExit("Capture exceeds the crawler's byte budget")
+page = crawl.extract_page(body, crawl.GOOGLE_ANZ_ROSTER)
+print(json.dumps({"capture_sha256": hashlib.sha256(body).hexdigest(),
+                  "issuer_logo_candidates": page.get("issuer_logo_candidates", [])}, indent=2))
+PYREPLAY
+```
+
+The adapter puts candidates in a separate page field, never in the auto-capture
+queue. It requires the exact publisher document and canonical URL, the current
+cohort card rather than the older alumni section, an exact reviewed company
+name/website pair, plus a matching visible image label on that card and the
+observed Google image host/path. The reviewed Unseen redirect is the only website
+alias. The exact Mentana card at `https://www.mentana.ai/` maps to the existing
+PI.EXCHANGE record on the same reviewed website, retaining the issuer card name
+on that lead. The [issuer terms](https://www.mentana.ai/website-terms-of-use) and
+[ABR registration](https://abr.business.gov.au/ABN/View/87613811671) establish the
+trading name. In the retained roster capture this closed the exact-name-only
+gap (14 to 15 candidates). That does not change the published logo, company
+identity or coverage. Conflicting or shared logo URLs stay out of the output. Do not
+infer participation in a current or future intake, copy assets, or widen source
+or CDN permissions from this field. Existing crawl targets are unchanged.
+
+Offline replay of the 30 November capture (SHA-256
+`3e4375ccfa9bdd5de70dd72da88179566cbff4935cbdb633c6e0e093971bab86`)
+recovered 14 mapped review leads out of 15 current cards (Mentana was not in
+the pinned Atlas inventory). No alumni card was promoted. The prior extractor
+had zero company-mapped issuer-logo rows on the same bytes. Nearby positive
+controls were Bower and Co Connect App; a portrait with the actual Startmate
+label `TOTEX` was not accepted as a logo. No new crawl or asset publication
+was part of this replay.
+
+
 Company packets also stage newsroom and professional-bio candidates. A digest-verified company scope can name exact approved documents in priority order. The collector reads at most the lower of the scope's `max_follow` and the caller's `--follow` after the homepage and skips denied URLs. Review and approve those documents separately before collection. For unscoped company seeds, use `--follow 4` to include the same-host About and Contact or Locations links when present alongside the existing team and portfolio pages.
 
 ### Company location evidence
@@ -351,3 +443,52 @@ another recipient's award, the separate Future Minds grant, a Stage 2
 award, a payment or a priced round. The URL path, visible publication date
 and footer update date differ; the extractor does not emit any event or
 publication date. This adds no approved source or network request.
+
+### Blunge media source hold
+
+Blunge's [published platform terms](https://www.blunge.ai/legal/terms) expressly
+rule out automated collection and do not grant a logo licence. Keep the
+homepage seed disabled for automated company-profile and image jobs. The
+company's existing published facts and attributed public profile links are
+unchanged. Do not run or retry the proposed homepage crawl. Evaluate authorised
+alternative media sources independently and do not substitute old portfolio
+images, demo graphics, or brand placeholders for a current verified mark.
+
+The [Google for Startups ANZ cohort](https://startup.google.com/programs/accelerator/australia-new-zealand/)
+offers a distinct permitted publisher source for individual Blunge, Totex
+Energy and Eyes of AI logo candidates. The same card must link the exact
+company homepage and label the image with the company name. In the reviewed
+capture the Google cards contained the three wordmarks, separately verified
+from the exact ingested bytes. The Startmate Totex portfolio image had alt text
+“TOTEX” but was a person, not a company logo. Totex's official contact page
+also exceeded the unchanged response cap. This manual review added no
+company-domain bypass, broader crawler allowlist or founder image.
+
+Seven more reviewed missing marks from the same saved source: CounterCurrent,
+Gheorg, Kimia, Merchmix, Rainstick, RossOps and Unseen. All ten original bytes
+were fetched from only the exact labelled, company-matched card image URLs on
+the publisher's declared asset host. Do not generalise the URL binding by
+stripping subdomains; Unseen's `www` link was separately confirmed to redirect
+to the currently recorded public origin. Existing covered marks stay unchanged.
+
+### Company social metadata is evidence, not account verification
+
+In company-profile collection, successful pages on the exact reviewed
+official host can surface a matched Organization or Corporation's JSON-LD
+`sameAs` links as `organization_social_claims`. Match the reviewed
+organization name and website before mapping supported LinkedIn company,
+Facebook page and YouTube channel/handle shapes. Retain the source page
+and attribution field, deduplicate aliases within its observation, and
+keep ordinary labelled anchors and founder candidates separate. Do not
+follow, verify, promote or publish these URLs automatically. The
+`organization_social_observations` coverage count is a count of page-level
+claims, not unique or verified accounts.
+
+Replaying the two saved Co Connect App pages from
+`crawl-20261130-company-profiles-01` (snapshot SHA-256
+`18d4861b388ff72d55f39eecd2743944cc9425982d0a8818ddbdf26925a6fd6f`)
+recovers three company-declared URLs previously found only in raw metadata.
+Both prior page observations otherwise stay identical. Controls reject
+lookalike company names, off-site documents, person/publisher data and
+non-profile destinations. No additional requests or catalogue writes occur
+in this replay.

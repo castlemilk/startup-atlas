@@ -2,7 +2,7 @@ import { startupSourceCoverage } from '../backend/hosted/src/coverage.mjs';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { entityDetails, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId } from '../web/graph-model.js';
+import { entityDetails, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
 import { partnerRelationships } from '../web/relationships.js';
 
 test('funding timeline keeps reviewed evidence and hides duplicate round links', () => {
@@ -390,7 +390,20 @@ test('programme relationship edges carry freshness and confidence from their che
     assert.equal(edge.confidence_basis.source_types.length, 1);
     const expectedConfidence = edge.confidence_basis.source_types[0] === 'primary' ? 0.6 : 0.5;
     assert.equal(edge.confidence, expectedConfidence);
+    // #83: the reviewed evidence class is carried onto the edge as an
+    // explicit verification status — provider-published listings are
+    // confirmed, a partner's own publication stays self-reported, and an
+    // unclassified relation is never upgraded past 'unverified'.
+    const expectedVerification = relation.evidence === 'provider_listing' ? 'provider_confirmed' : relation.evidence === 'self_report' ? 'self_reported' : 'unverified';
+    assert.equal(edge.verification, expectedVerification, `${edge.from} -> ${edge.to} verification`);
   }
+  // The Microsoft investor-network edge is the one self-reported relation:
+  // Henson's own post asserts it and Microsoft publishes no roster.
+  const selfReported = actual.filter(edge => edge.verification === 'self_reported');
+  assert.equal(selfReported.length, 1);
+  assert.equal(selfReported[0].from, 'provider:microsoft');
+  assert.equal(selfReported[0].to, 'partner:henson-venture-partners');
+  assert.ok(actual.filter(edge => edge.verification === 'provider_confirmed').length >= 30);
 });
 
 test('CounterCurrent keeps two stage descriptions of the same financing separate from aggregate grants', async () => {
@@ -729,4 +742,142 @@ test('Co Connect crawl binds the official icon and social accounts without infer
   ]);
   assert.match(co.profile_facts.find(row => row.key === 'company-reported-founding-year').value, /2020.*2018/);
   assert.ok(!co.founded_year);
+});
+
+test('Blunge keeps the sourced year and four named LinkedIn links without resolving its HQ', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const company = graph.entities.find(row => row.id === 'startup:blunge');
+  assert.equal(company.founded_year, 2024);
+  assert.equal(company.socials[0].url, 'https://www.linkedin.com/company/blungeai/');
+  assert.match(company.profile_facts.find(row => row.key === 'accelerator-location').value, /headquarters is unresolved/);
+  const expected = {
+    'mina-na': 'https://au.linkedin.com/in/mina-na',
+    'tobias-chien': 'https://au.linkedin.com/in/tobias-chien-aa5b2029a',
+    'petro-salema': 'https://at.linkedin.com/in/petrosalema',
+    'samuel-davis': 'https://www.linkedin.com/in/samuel-davis-581153153'
+  };
+  for (const [slug, url] of Object.entries(expected)) {
+    const founder = graph.entities.find(row => row.id === 'person:' + slug);
+    assert.equal(founder.socials.find(row => row.label.startsWith('LinkedIn')).url.replace(/\/$/, ''), url);
+    assert.ok(graph.edges.some(row => row.from === founder.id && row.to === company.id && row.kind === 'founded'));
+  }
+});
+
+test('Totex publishes sourced company identity and competition news without a new financing event', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:totex-energy';
+  const company = graph.entities.find(row => row.id === id);
+  assert.equal(company.founded_year, 2023);
+  assert.equal(company.socials[0].url, 'https://www.linkedin.com/company/totex/');
+  assert.match(company.profile_facts.find(row => row.key === 'apac-energy-transition-challenge-2026').value, /No cash award or investment was disclosed/);
+  assert.deepEqual(graph.articles.filter(row => row.startup_id === id && row.kind === 'competition result').map(row => row.published_on), ['2026-07-08']);
+  assert.equal(graph.funding_rounds.filter(row => row.startup_id === id).length, 1);
+  assert.match(company.logo, /\/assets\/logos\/totex-energy\.png$/);
+});
+
+test('reviewed accelerator wordmarks are local and not attached to founders', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  for (const slug of ['blunge', 'totex-energy', 'eyes-of-ai', 'countercurrent', 'gheorg', 'kimia', 'merchmix', 'rainstick', 'rossops', 'unseen']) {
+    const row = graph.entities.find(entity => entity.id === 'startup:' + slug);
+    assert.equal(row.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/' + slug + '.png');
+    assert.equal(row.logo_source, 'https://startup.google.com/programs/accelerator/australia-new-zealand/');
+    const founders = graph.edges.filter(e => e.to === row.id && e.kind === 'founded').map(e => e.from);
+    assert.ok(founders.length);
+    for (const id of founders) assert.notEqual(graph.entities.find(e => e.id === id).logo, row.logo);
+  }
+  const erin = graph.entities.find(entity => entity.id === 'person:erin-bell');
+  assert.ok(!erin.logo);
+  assert.equal(erin.socials.find(row => row.url.endsWith('/erinbellperth/')).source,
+    'https://www.witwa.org.au/initiatives/role-model/erin-bell/');
+});
+
+test('OriginsNext identifies its own wordmark, not either alliance partner mark', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const company = graph.entities.find(row => row.id === 'startup:originsnext');
+  assert.equal(company.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/originsnext.svg');
+  assert.equal(company.logo_source, 'https://www.coffeenet.ai/alliance');
+  const sameLogo = graph.entities.filter(row => row.logo === company.logo);
+  assert.deepEqual(sameLogo.map(row => row.id), ['startup:originsnext']);
+});
+
+test('Remi AI preserves the historical mark and venturing date without reviving its domain', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const remi = graph.entities.find(row => row.id === 'startup:remi-ai');
+  assert.equal(remi.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/remi-ai.png');
+  assert.equal(remi.logo_source, 'https://medium.com/@RemiStudios');
+  assert.ok(!remi.website && !remi.founded_year);
+  assert.match(remi.profile_facts.find(row => row.key === 'historical-logo').value, /archived.*not a current brand/);
+  assert.match(remi.profile_facts.find(row => row.key === 'venture-origin').value, /2014.*October 2016.*not the later legal registration or SaaS launch/);
+  assert.ok(graph.articles.some(row => row.startup_id === remi.id && row.url === 'https://betalist.com/startups/remi' && row.published_on === '2016-10-03'));
+  const seeds = await readFile(new URL('../data/company-profile-seeds.csv', import.meta.url), 'utf8');
+  assert.doesNotMatch(seeds, /(?:\/\/|\.)remi\.ai\//i);
+});
+
+test('Ascenda publishes only company social links attributed to its canonical homepage', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const company = graph.entities.find(row => row.id === 'startup:ascenda');
+  assert.equal(company.website, 'https://www.ascenda.one/');
+  const urls = ['https://www.linkedin.com/company/ascenda-one', 'https://instagram.com/ascenda.one'];
+  for (const url of urls) {
+    assert.ok(company.socials.some(social => social.url === url && social.source === company.website));
+  }
+  const founders = graph.edges.filter(edge => edge.to === company.id && edge.kind === 'founded');
+  assert.equal(founders.length, 2);
+  for (const {from} of founders) {
+    const person = graph.entities.find(row => row.id === from);
+    assert.ok(person.logo);
+    assert.ok(!(person.socials ?? []).some(social => urls.includes(social.url)));
+  }
+});
+
+test('verification filter narrows programme relationships only (#83)', () => {
+  const graph = {
+    entities: [
+      { id: 'provider:cloud', kind: 'provider', name: 'Cloud' },
+      { id: 'partner:confirmed', kind: 'partner', name: 'Confirmed Capital' },
+      { id: 'partner:reported', kind: 'partner', name: 'Reported Capital' },
+      { id: 'person:founder', kind: 'person', name: 'Fay Founder' },
+      { id: 'startup:one', kind: 'startup', name: 'One' },
+    ],
+    edges: [
+      { from: 'provider:cloud', to: 'partner:confirmed', kind: 'programme_relationship', verification: 'provider_confirmed' },
+      { from: 'provider:cloud', to: 'partner:reported', kind: 'programme_relationship', verification: 'self_reported' },
+      { from: 'person:founder', to: 'provider:cloud', kind: 'founded' },
+    ],
+    funding_rounds: [], articles: [],
+  };
+  const all = neighborhood(graph, 'provider:cloud', { limit: Infinity });
+  assert.equal(all.edges.filter(edge => edge.kind === 'programme_relationship').length, 2);
+  const reported = neighborhood(graph, 'provider:cloud', { limit: Infinity, verification: 'self_reported' });
+  assert.deepEqual(reported.edges.filter(edge => edge.kind === 'programme_relationship').map(edge => edge.to), ['partner:reported']);
+  assert.ok(!reported.nodes.some(node => node.id === 'partner:confirmed'));
+  // Non-programme relationships are never hidden by the verification filter.
+  assert.ok(reported.edges.some(edge => edge.kind === 'founded'));
+  const confirmed = neighborhood(graph, 'provider:cloud', { limit: Infinity, verification: 'provider_confirmed' });
+  assert.deepEqual(confirmed.edges.filter(edge => edge.kind === 'programme_relationship').map(edge => edge.to), ['partner:confirmed']);
+  assert.equal(verificationLabel('provider_confirmed'), 'Provider-confirmed');
+  assert.equal(verificationLabel('self_reported'), 'Self-reported');
+  assert.equal(verificationLabel('unverified'), 'Unverified');
+  assert.equal(verificationLabel(undefined), null);
+});
+
+test('published programme relationships carry filterable verification (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const programme = graph.edges.filter(edge => edge.kind === 'programme_relationship');
+  assert.ok(programme.length > 0);
+  assert.ok(programme.every(edge => verificationLabel(edge.verification)));
+  const selfReported = programme.find(edge => edge.verification === 'self_reported');
+  assert.ok(selfReported, 'expected at least one self-reported programme relationship');
+  const view = neighborhood(graph, selfReported.from, { limit: Infinity, verification: 'provider_confirmed' });
+  assert.ok(view.edges.filter(edge => edge.kind === 'programme_relationship').every(edge => edge.verification === 'provider_confirmed'));
+  assert.ok(!view.edges.includes(selfReported));
+});
+
+test('Vercel change detection records the newly listed Matrix partnership (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const edge = graph.edges.find(e => e.kind === 'programme_relationship' && e.from === 'provider:vercel' && e.to === 'partner:matrix');
+  assert.ok(edge, 'expected a Vercel → Matrix programme_relationship edge');
+  assert.equal(edge.verification, 'provider_confirmed');
+  assert.equal(edge.source, 'https://vercel.com/startups');
+  assert.equal(edge.last_verified, '2026-11-30');
 });
