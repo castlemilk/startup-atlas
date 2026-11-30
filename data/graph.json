@@ -27739,6 +27739,26 @@
     },
     {
       "from": "provider:vercel",
+      "to": "partner:emcap",
+      "kind": "programme_relationship",
+      "description": "Vercel for Startups · Listed startup partner",
+      "source": "https://vercel.com/startups",
+      "verification": "provider_confirmed",
+      "first_seen": "2026-11-30",
+      "last_verified": "2026-11-30",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "provider:vercel",
       "to": "partner:founders-fund",
       "kind": "programme_relationship",
       "description": "Vercel for Startups · Listed startup partner",
