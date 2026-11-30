@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import {
   SITE_BASE, selectCohort, isCohortRecord, renderOpportunityPage,
   renderCohortIndex, withCohortUrls, opportunityPath, geographyLabel, escapeHtml,
+  COHORT_INDEX_URL, cohortEntryUrl,
 } from '../scripts/opportunity-pages.mjs';
 
 const catalogue = JSON.parse(await readFile(new URL('../data/catalogue.json', import.meta.url), 'utf8'));
@@ -84,6 +85,31 @@ test('cohort index links every page and keeps opportunities distinct from partne
   assert.ok(html.includes('not an application'), 'no award claim');
   assert.ok(html.includes('"@type":"ItemList"'), 'item list metadata');
   assert.ok(!/<script(?! type="application\/ld\+json")/.test(html), 'index loads no scripts');
+});
+
+test('homepage and interactive list expose a navigable anchor to the cohort index', async () => {
+  // The entry href must resolve under the Pages project base to the cohort
+  // index's own canonical, so the no-JS route lands on the prerendered index.
+  const indexHtml = renderCohortIndex(cohort, { updated: catalogue.updated });
+  assert.ok(indexHtml.includes(`<link rel="canonical" href="${COHORT_INDEX_URL}">`), 'index canonical');
+  for (const page of ['index.html', 'list.html']) {
+    const html = await readFile(new URL(`../web/${page}`, import.meta.url), 'utf8');
+    assert.equal(cohortEntryUrl(html), COHORT_INDEX_URL, `${page} links ./opportunities.html`);
+  }
+  // The resolved index links the whole cohort and every detail URL is in the sitemap.
+  const base = await readFile(new URL('../web/sitemap.xml', import.meta.url), 'utf8');
+  const merged = withCohortUrls(base, cohort);
+  for (const record of cohort) {
+    assert.ok(indexHtml.includes(`href="./${opportunityPath(record.id)}"`), `${record.id} linked from index`);
+    assert.ok(merged.includes(`<loc>${SITE_BASE}${opportunityPath(record.id)}</loc>`), `${record.id} in sitemap`);
+  }
+});
+
+test('cohort entry check rejects script strings and comments, not just missing links', () => {
+  assert.equal(cohortEntryUrl('<script>const u = "./opportunities.html";</script>'), null, 'script string is not an anchor');
+  assert.equal(cohortEntryUrl('<!-- <a href="./opportunities.html">x</a> -->'), null, 'commented anchor is not navigable');
+  assert.equal(cohortEntryUrl('<p>No link here.</p>'), null);
+  assert.equal(cohortEntryUrl('<a href="./opportunities.html">Credits</a>'), COHORT_INDEX_URL, 'plain anchor qualifies');
 });
 
 test('sitemap gains exactly the cohort URLs and keeps the curated base', async () => {

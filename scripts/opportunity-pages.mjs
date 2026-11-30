@@ -206,6 +206,27 @@ ${sections}
 `;
 }
 
+// The cohort index's published path and canonical URL. Entry pages link to
+// it with the relative href below so the route works under the GitHub Pages
+// project base without JavaScript.
+export const COHORT_INDEX_PATH = 'opportunities.html';
+export const COHORT_INDEX_URL = SITE_BASE + COHORT_INDEX_PATH;
+
+// Resolve a page's entry link to the cohort index (#130): strip scripts and
+// comments first, so a URL that only appears inside a script string or an
+// HTML comment does not count — only a real, navigable <a> anchor in the
+// static HTML qualifies. Returns the absolute URL the relative href resolves
+// to under the Pages project base, or null when no such anchor exists.
+export function cohortEntryUrl(html) {
+  const visible = String(html)
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi, '');
+  const anchor = visible.match(/<a\b[^>]*?\bhref\s*=\s*(["'])\.\/opportunities\.html\1/i);
+  if (!anchor) return null;
+  const resolved = new URL('./' + COHORT_INDEX_PATH, SITE_BASE).href;
+  return resolved === COHORT_INDEX_URL ? resolved : null;
+}
+
 // Append the cohort index and one URL per cohort page to the published
 // sitemap. The curated base entries in web/sitemap.xml are preserved
 // verbatim; only the closing tag moves.
