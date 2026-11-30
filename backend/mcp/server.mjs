@@ -10,6 +10,7 @@ import { CatalogueStore } from './store.mjs';
 import { PartnerStore } from './partners.mjs';
 import { StartupStore } from './startups.mjs';
 import { CrawlRegistry, CRAWL_MODES, CRAWL_STATUSES } from './crawls.mjs';
+import { getIndexSync } from './index-sync.mjs';
 import { CrawlStatus } from './crawl-status.mjs';
 import { GitHubIssuesClient, DEFAULT_GITHUB_REPO } from './github-issues.mjs';
 import { startupEditSchema, startupIdSchema } from '../hosted/src/startup-edit.mjs';
@@ -25,6 +26,7 @@ const amountNumber={anyOf:[{type:'number',minimum:0},{type:'object',additionalPr
 const partnerAmount={type:'object',additionalProperties:false,required:['original','currency','value','qualifier','assumption','usd','usd_display','rate','rate_date','rate_source','status'],properties:{original:{type:'string',minLength:1,maxLength:200},currency:{type:['string','null'],enum:['AUD','USD','EUR','GBP','JPY','SGD','CAD','NZD','HKD','CNY','INR',null]},value:{anyOf:[...amountNumber.anyOf,{type:'null'}]},qualifier:{type:['string','null'],enum:['approximate','minimum','maximum',null]},assumption:{type:['string','null'],maxLength:200},usd:{anyOf:[...amountNumber.anyOf,{type:'null'}]},usd_display:{type:['string','null'],maxLength:40},rate:{type:['number','null'],exclusiveMinimum:0},rate_date:{type:['string','null'],pattern:'^[0-9]{4}-[0-9]{2}-[0-9]{2}$'},rate_source:{type:['string','null'],enum:['frankfurter-live','fallback-table','no-rates',null]},status:{type:'string',enum:['converted','assumed','ambiguous','unconverted','unparsed']}}};
 const partnerRecord={type:'object',additionalProperties:false,required:['website','description','source','reviewed_at'],properties:{website:{type:'string',format:'uri'},description:{type:'string',minLength:8,maxLength:500},source:{type:'string',format:'uri'},reviewed_at:{type:'string',pattern:'^[0-9]{4}-[0-9]{2}-[0-9]{2}$'},amounts:{type:'array',maxItems:10,items:partnerAmount}}};
 const tools = [
+  { name:'atlas_get_index_sync', description:'Compare this MCP server checkout’s reviewed file bytes with the current public SQL index manifest. A match is content parity, not proof that Pages or GitHub main is at the same revision. A difference has no implied direction. Read-only; no publication or crawl.', inputSchema:schema({}), annotations:{...readonly,openWorldHint:true} },
   { name:'atlas_get_coverage_kpis', description:coverageKpiDescription + ' Uses the generated checkout graph, not production.', inputSchema:coverageKpiSchema, annotations:readonly },
   { name:'atlas_search_startup_records', description:'Search authoritative startup records in this local checkout. Returns local snapshot and record digests; does not fetch sources or read the published graph.', inputSchema:schema({query:{type:'string',maxLength:200},limit:{type:'integer',minimum:1,maximum:100}}), annotations:readonly },
   { name:'atlas_get_startup_record', description:'Read the complete editable source record by canonical startup ID from this local checkout. Its digest is an edit precondition, not a published revision.', inputSchema:{...schema({id:startupIdSchema}),required:['id']}, annotations:readonly },
@@ -77,6 +79,7 @@ export function createServer(store, options = {}) {
       for (const key of Object.keys(args)) if (!Object.hasOwn(tool.inputSchema.properties, key)) throw new EntryError('VALIDATION_ERROR', `Unexpected argument: ${key}`);
       let result;
       switch (params.name) {
+        case 'atlas_get_index_sync': result = await getIndexSync(store.root, options.indexSyncFetch); break;
         case 'atlas_get_coverage_kpis': {
           const file=path.join(store.root,'data/graph.json');
           const info=await lstat(file);
