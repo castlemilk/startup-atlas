@@ -2023,9 +2023,10 @@ def organization_social_claims(subjects, source):
                 platform, key = 'LinkedIn', path.casefold()
             elif (host in ('facebook.com', 'www.facebook.com')
                     and re.fullmatch(r'/[A-Za-z0-9][A-Za-z0-9.]{1,99}', path)
-                    and path.casefold() not in ('/groups', '/share', '/share.php', '/profile.php',
-                        '/watch', '/events', '/pages', '/login', '/help', '/reel', '/reels',
-                        '/marketplace', '/people', '/gaming', '/about', '/privacy')):
+                    and not path.casefold().endswith('.php')
+                    and path.casefold() not in ('/groups', '/share', '/watch', '/events', '/pages',
+                        '/login', '/help', '/reel', '/reels', '/marketplace', '/people', '/gaming',
+                        '/about', '/privacy', '/search', '/settings', '/notifications', '/feed')):
                 platform, key = 'Facebook', path.casefold()
             elif (host in ('youtube.com', 'www.youtube.com')
                     and re.fullmatch(r'/(?:@[A-Za-z0-9_.-]+|channel/[A-Za-z0-9_-]+)', path)):

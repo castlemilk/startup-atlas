@@ -74,6 +74,8 @@ class OrganizationSocialTests(unittest.TestCase):
             'https://www.facebook.com/groups',
             'https://www.facebook.com/profile.php',
             'https://www.facebook.com/share',
+            'https://www.facebook.com/l.php',
+            'https://www.facebook.com/search',
             'https://www.youtube.com/watch',
             'https://www.youtube.com/feed/subscriptions',
             'https://www.youtube.com/@example/shorts',
