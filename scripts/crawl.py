@@ -836,6 +836,15 @@ class WaFhriGrantTableParser(VisibleGrantTableParser):
                      grant_amount=50000, currency='AUD', source_url=WA_FHRI_NOTICE, review_required=True)]
 
 
+# Deliberately narrow issuer-card shape. Free-text mentions (including
+# "assistant to the founder") and anchor titles/ARIA alone are not cards.
+FOUNDER_CARD_LABEL = re.compile(
+    r'(?P<name>[^<>&,]{2,100}?)(?:, PhD)? '
+    r'(?:(?:CEO|CTO|COO|CPO|CSO) (?:&|and) )?(?:Co[- ]Founder|Founder)', re.I
+)
+FOUNDER_CARD_LIMIT = 80
+
+
 class PageParser(HTMLParser):
     def __init__(self,base,*,company_locations=False):
         super().__init__(convert_charrefs=True); self.base=base; self.meta={}; self.links=[]; self.headings=[]
@@ -843,6 +852,9 @@ class PageParser(HTMLParser):
         self._inactive=[]
         self._ld=False; self._ldbuf=[]; self.structured=[]; self.text=[]; self.logo_images=[]; self.images=[]
         self.paragraphs = []
+        self.founder_cards = []
+        self._company_page = company_locations
+        self._founder_hidden = []
         self._brand_regions=[]; self._anchor_homes=[]; self._footer_depth=0
         self.tables=[]; self._table_depth=0; self._table=None; self._row=None; self._cell=None
         self.article_markup=ArticleMarkup(base)
@@ -910,6 +922,9 @@ class PageParser(HTMLParser):
                 alt = ' '.join(a.get('alt', '').split())
                 if names is not None and alt.lower().endswith(' logo'):
                     add_usv_name(names, alt[:-5], 'portfolio-card-logo-alt')
+        if (self._company_page and tag not in VOID_TAGS
+                and (self._founder_hidden or 'hidden' in a or a.get('aria-hidden', '').lower() == 'true')):
+            self._founder_hidden.append(tag)
         if not self._hidden: self.article_markup.start(tag,a)
         if tag=='html': self.lang=a.get('lang','')[:40]
         if tag=='meta':
@@ -966,6 +981,8 @@ class PageParser(HTMLParser):
         if not self._hidden and tag in ('title','h1','h2','h3','h4','a','p'):
             self._captures.append({'tag':tag,'text':[],'href':a.get('href') if tag=='a' else None,'link_start':len(self.links),'label':(a.get('aria-label') or a.get('title') or '')[:160]})
             capture = self._captures[-1]
+            if tag == 'a' and self._company_page and not self._founder_hidden and a.get('href'):
+                capture['founder_label'] = []
             if tag == 'p':
                 capture['visible_text'] = []
             elif self._startmate_portfolio:
@@ -990,6 +1007,9 @@ class PageParser(HTMLParser):
         if self._inactive:
             if tag==self._inactive[-1]: self._inactive.pop()
             return
+        if tag in self._founder_hidden:
+            index = len(self._founder_hidden) - 1 - self._founder_hidden[::-1].index(tag)
+            del self._founder_hidden[index:]
         if tag == 'main': self._usv_in_main = False
         if tag == 'div' and self._usv_stream_div_depth:
             self._usv_stream_div_depth -= 1
@@ -1032,6 +1052,10 @@ class PageParser(HTMLParser):
                 names = anchor.get('usv_names')
                 if names is not None:
                     add_usv_name(names, ''.join(capture['usv_heading']), 'portfolio-card-heading')
+            if 'founder_label' in capture and len(self.founder_cards) <= FOUNDER_CARD_LIMIT:
+                founder_label = ' '.join(' '.join(capture['founder_label']).split())
+                if FOUNDER_CARD_LABEL.fullmatch(founder_label) and (ref := founder_card_profile(capture['href'])):
+                    self.founder_cards.append({'url': ref[0], 'text': founder_label})
             if tag=='a' and not value: value=capture.get('label','')
             if tag=='title' and not self.title: self.title=value
             elif tag in ('h1','h2','h3','h4') and value:
@@ -1081,6 +1105,8 @@ class PageParser(HTMLParser):
             self._cell['text'].append(data[:500])
         for capture in self._captures:
             capture['text'].append(data)
+            if 'founder_label' in capture and not self._founder_hidden:
+                capture['founder_label'].append(data)
             if 'usv_heading' in capture and not self._usv_invisible:
                 capture['usv_heading'].append(data)
             if capture['tag'] == 'p':
@@ -1529,6 +1555,8 @@ def extract_page(body,url,*,company_name=None):
             'profile_social_links':profile_social_links(parser.links),'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
             **({'issuer_logo_candidates': issuer_logos} if issuer_logos else {}),
+            **({'founder_card_links': parser.founder_cards}
+               if 0 < len(parser.founder_cards) <= FOUNDER_CARD_LIMIT else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             **({'press_link_bindings': parser.press_markup.links}
@@ -2345,6 +2373,55 @@ def professional_bio_observations(company, page, asset_hosts):
         yield row
 
 
+def founder_card_profile(raw):
+    # Absolute public professional profile URL, never a redirect, company page
+    # or tracking variant. Keep the observed URL; compare normalised slug only.
+    if not isinstance(raw, str) or not raw.startswith('https://') or any(ch in raw for ch in '%?#'):
+        return None
+    url = evidence_url(raw, raw)
+    if not url:
+        return None
+    parts = urlsplit(url)
+    if (re.fullmatch(r'(?:(?:www|[a-z]{2})\.)?linkedin\.com', parts.hostname)
+            and re.fullmatch(r'/in/[A-Za-z0-9-]+/?', parts.path)):
+        return url, parts.path.rstrip('/').casefold()
+    return None
+
+
+def observed_founder_social_cards(company, page):
+    """Use exact reviewed names and issuer-labelled links as review-only leads."""
+    source = page['final_url']
+    site = evidence_url(company.get('website'), source)
+    if (not site or urlsplit(source).hostname != urlsplit(site).hostname
+            or evidence_url(source, source) != source
+            or page.get('article_markup', {}).get('canonical_hint') != source):
+        return
+    cards = page.get('founder_card_links', ())
+    if len(cards) > FOUNDER_CARD_LIMIT:
+        return
+    by_name, owners = {}, {}
+    for card in cards:
+        profile = founder_card_profile(card['url'])
+        label = FOUNDER_CARD_LABEL.fullmatch(card['text'])
+        if not profile or not label:
+            continue
+        url, slug = profile
+        name = label['name'].casefold()
+        by_name.setdefault(name, {}).setdefault(slug, (url, card['text']))
+        owners.setdefault(slug, set()).add(name)
+    for founder in company.get('founders', []):
+        name = founder['name']
+        matches = by_name.get(name.casefold(), {})
+        if len(matches) != 1:
+            continue
+        slug, (url, label) = next(iter(matches.items()))
+        if len(owners[slug]) == 1:
+            yield {'company': company['name'], 'kind': 'founder-social-card',
+                   'name': name, 'candidate_url': url, 'source_url': source,
+                   'checked_at': page['checked_at'], 'platform': 'LinkedIn', 'link_text': label,
+                   'status': 'not_fetched', 'review_required': True}
+
+
 def observed_founder_profile_leads(company, pages):
     """Expose an observed reviewed profile link without following it."""
     home = company.get('website') or ''
@@ -2419,12 +2496,15 @@ def crawl_company_profiles(startups, args, transport, progress=None):
                             press_targets.add(target)
                             result['candidates'].append(link)
                     result['candidates'].extend(professional_bio_observations(company,page,asset_hosts[row['name']]))
+                result['candidates'].extend(observed_founder_social_cards(company, page))
         result['candidates'].extend(stage_newsroom_articles(row['name'],articles))
         result['candidates'].extend(observed_founder_profile_leads(company, row['pages']))
     result['coverage']=page_fetch_coverage(result['results'],result['candidates'])
     result['coverage']['organization_social_observations'] = sum(
         len(row.get('organization_social_claims', [])) for row in result['candidates']
         if row.get('kind') == 'company-profile')
+    result['coverage']['founder_social_card_observations'] = sum(
+        row.get('kind') == 'founder-social-card' for row in result['candidates'])
     result['coverage']['profile_headshot_bindings']=sum(
         1 for row in result['candidates']
         if row.get('kind')=='people' and row.get('headshot_candidate'))
