@@ -898,6 +898,19 @@ test('AWS Activate change detection re-verifies the credits-page listed provider
   assert.ok(featured.every(e => e.last_verified === '2026-11-12'), 'featured-provider edges must keep their unverified-since 2026-11-12 stamp');
 });
 
+test('Microsoft change detection re-verifies the Henson self-report without upgrading it (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const edge = graph.edges.find(e => e.kind === 'programme_relationship' && e.from === 'provider:microsoft' && e.to === 'partner:henson-venture-partners');
+  assert.ok(edge, 'expected a Microsoft → Henson Venture Partners programme_relationship edge');
+  // Re-read 2026-11-30: the firm's announcement is still live and still
+  // asserts acceptance into the Investor Network, so the stamp moves; but
+  // Microsoft publishes no network roster and its benefits page names no
+  // members, so the edge must stay self_reported, never provider_confirmed.
+  assert.equal(edge.verification, 'self_reported');
+  assert.equal(edge.source, 'https://www.henson.vc/post/big-news-henson-venture-partners-joins-the-microsoft-for-startups-investor-network');
+  assert.equal(edge.last_verified, '2026-11-30');
+});
+
 test('Vercel change detection records the Emergence Capital Partners listing under its reviewed emcap entity (#83)', async () => {
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
   const entity = graph.entities.find(e => e.id === 'partner:emcap');
