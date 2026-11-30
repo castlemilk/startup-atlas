@@ -130,3 +130,47 @@ The test uses a mock Google exchange and a generated RSA key, the same token
 verification as the existing Atlas server, and separate connections to one
 temporary SQLite store. It does not prove that Google's registered preview
 callback, the actual MCP client, or hosted storage is configured.
+
+### Operator auth smoke and release acceptance
+
+1. **Baseline the existing Node service.** From the production Atlas MCP
+   URL, verify the unauthenticated `401` challenge, protected-resource
+   metadata, and issuer metadata. To explicitly trigger production sign-in,
+   have an OAuth-capable MCP client start its normal flow using a fresh PKCE
+   verifier and its own exact callback. The current Node service supports
+   dynamic registration. Do not repeat a registration when rechecking
+   discovery and never log the registration secret, verifier, cookies, or
+   the full Google authorization URL.
+2. **Prepare a separate preview.** Confirm the exact authorized DeepHost
+   app, prior release if one exists, and preview hostname before uploading.
+   Use the allowlisted staged package. Bind Google credentials without
+   exporting them and register the exact preview Google callback separately
+   from the MCP client's callback. Wire and confirm the private shared
+   store before accepting traffic. No preview binding means 503 by design.
+3. **Use a pre-registered preview client.** Verify the `401` challenge
+   advertises that preview's `/mcp`. Fetch both discovery documents and use
+   the exact same `resource` and registered redirect URI at authorization
+   and token exchange. Follow the browser's Google redirect and have the
+   authorized tester complete sign-in. An HTTP 302 only proves the
+   authorization step began; it says nothing about successful Google
+   consent, callback, or token issuance.
+4. **Verify after sign-in.** Match the returned client state, exchange the
+   code once, then use the preview bearer token for `initialize`,
+   `tools/list`, and one actual read. Confirm four tools, no writes, expiry,
+   replay denial, and persisted login and access state after a worker restart.
+   Record the provider release and sanitized result. Keep the live Node and
+   Sites configurations untouched; do not promote on discovery alone.
+
+**Recorded 30 Nov 2026, 12:09 UTC:** existing DeepHost Node endpoint returned
+401 with protected-resource discovery, both metadata requests returned
+200, a one-off loopback test registered via the documented mechanism (201),
+and S256 authorization redirected to Google's HTTPS consent endpoint (302)
+with the exact production `/oauth/callback`. Stopped at the redirect: no
+Google sign-in completed and no MCP bearer token was obtained. This receipt
+does not cover the TypeScript candidate or verify Google's registered
+callback configuration.
+
+The TypeScript preview also ran under the actual local DeepHost worker with
+synthetic configuration: protected-resource discovery returned 200 and
+authorization produced the expected Google 302 and browser-state cookie.
+The redirect was not followed, and no test credentials are in the package.
