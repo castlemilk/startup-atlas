@@ -777,3 +777,12 @@ test('reviewed accelerator wordmarks are local and not attached to founders', as
   assert.equal(erin.socials.find(row => row.url.endsWith('/erinbellperth/')).source,
     'https://www.witwa.org.au/initiatives/role-model/erin-bell/');
 });
+
+test('OriginsNext identifies its own wordmark, not either alliance partner mark', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const company = graph.entities.find(row => row.id === 'startup:originsnext');
+  assert.equal(company.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/originsnext.svg');
+  assert.equal(company.logo_source, 'https://www.coffeenet.ai/alliance');
+  const sameLogo = graph.entities.filter(row => row.logo === company.logo);
+  assert.deepEqual(sameLogo.map(row => row.id), ['startup:originsnext']);
+});
