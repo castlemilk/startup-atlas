@@ -399,6 +399,50 @@ class CompanyMetadataReviewTests(unittest.TestCase):
                     self.run_review()
                 self.assertFalse(self.ledger.exists())
 
+    def test_founder_social_cards_remain_review_only_and_require_exact_retained_evidence(self):
+        profile = 'https://www.linkedin.com/in/fixture-founder/'
+        for case in ('valid', 'wrong-profile', 'wrong-label', 'no-canonical', 'staff',
+                     'no-roster', 'no-founded-edge', 'alternate-identity', 'no-readback', 'duplicate-page',
+                     'malformed-cards', 'conflicting-slug'):
+            with self.subTest(case=case):
+                roster = [] if case == 'no-roster' else [{'name': 'Fixture Founder'}]
+                self.write(self.overlay, {'startups': [{'name': COMPANY, 'website': SEED, 'founders': roster}]})
+                self.batch['plan_id'] = build_plan(self.overlay, self.approved, REVISION, limit=100)['plan_id']
+                self.ledger = self.root / f'social-{case}.sqlite'
+                canonical = '' if case == 'no-canonical' else f'<link rel="canonical" href="{SEED}">'
+                role = 'Advisor' if case == 'staff' else 'Co-Founder'
+                html = f'<head>{canonical}</head><a href="{profile}">Fixture Founder {role}</a>'
+                if case == 'conflicting-slug':
+                    html += f'<a href="{profile}">Other Person Founder</a>'
+                packet = self.profile_packet([
+                    self.profile_candidate('founder-social-card', name='Fixture Founder', platform='LinkedIn',
+                        candidate_url=profile if case != 'wrong-profile' else profile + 'other',
+                        link_text='Fixture Founder Co-Founder' if case != 'wrong-label' else 'Forged label',
+                        status='not_fetched')
+                ])
+                page = packet['results'][0]['pages'][0]
+                page.update(extract_page(html.encode(), SEED, company_name=COMPANY))
+                if case == 'malformed-cards':
+                    page['founder_card_links'] = [None]
+                if case == 'duplicate-page':
+                    packet['results'][0]['pages'].append({**page, 'url': SEED + 'about'})
+                readback = self.readback()
+                readback['related_entities'][0].pop('website')
+                if case == 'no-founded-edge':
+                    readback['relationships'][0]['kind'] = 'employment'
+                if case == 'alternate-identity':
+                    readback['related_entities'].append({**readback['related_entities'][0], 'id': 'person:duplicate'})
+                    readback['relationships'].append({**readback['relationships'][0], 'from': 'person:duplicate'})
+                self.batch['evidence'] = []
+                self.evidence('profile', 'company_profile_packet', packet)
+                if case != 'no-readback':
+                    self.evidence('live', 'published_readback', readback)
+                result = self.run_review()
+                state = next(row['fields'] for row in result['queue'] if row['name'] == COMPANY)
+                self.assertEqual(state['founder_socials'], 'candidate' if case == 'valid' else 'unsearched')
+                self.assertEqual(state['founder_roles'], 'unsearched')
+                self.assertEqual(state['founder_bios'], 'unsearched')
+
     def save_founder_role_bundle(self, label, subjects, claim, *, head='', known_founder=True, main_entity=None):
         bio = SEED + 'founder'
         html = ('<head>' + head + '</head><script type="application/ld+json">'

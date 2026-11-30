@@ -18,8 +18,9 @@ try:
     )
     from .company_metadata_socials import COMPANY_SOCIALS, company_social_review
     from .crawl import (
-        company_headcount_mentions, company_location_mentions, evidence_text, evidence_url, matches_organization,
-        newsroom_observation, professional_bio_observations, require_scoped_launcher, structured_types,
+        FOUNDER_CARD_LIMIT, company_headcount_mentions, company_location_mentions, evidence_text, evidence_url, matches_organization,
+        newsroom_observation, observed_founder_social_cards, professional_bio_observations,
+        require_scoped_launcher, structured_types,
     )
     from .plan_company_profiles import CrawlError, build_plan, digest, read_input, website_host
     from .replay_company_profiles import compile_replay, utc
@@ -32,8 +33,9 @@ except ImportError:
     )
     from company_metadata_socials import COMPANY_SOCIALS, company_social_review
     from crawl import (
-        company_headcount_mentions, company_location_mentions, evidence_text, evidence_url, matches_organization,
-        newsroom_observation, professional_bio_observations, require_scoped_launcher, structured_types,
+        FOUNDER_CARD_LIMIT, company_headcount_mentions, company_location_mentions, evidence_text, evidence_url, matches_organization,
+        newsroom_observation, observed_founder_social_cards, professional_bio_observations,
+        require_scoped_launcher, structured_types,
     )
     from plan_company_profiles import CrawlError, build_plan, digest, read_input, website_host
     from replay_company_profiles import compile_replay, utc
@@ -313,7 +315,18 @@ def saved_role_observations(record, page):
     return list(professional_bio_observations(record, {**page, 'structured_data': eligible}, ()))
 
 
-def profile_dimensions(packet, replay, company, founders, website):
+def saved_social_card_observations(company, page):
+    cards, markup = page.get('founder_card_links'), page.get('article_markup')
+    if (not isinstance(cards, list) or not 0 < len(cards) <= FOUNDER_CARD_LIMIT
+            or not isinstance(markup, dict)
+            or any(not isinstance(card, dict)
+                   or not isinstance(card.get('url'), str) or len(card['url']) > 2048
+                   or not isinstance(card.get('text'), str) or len(card['text']) > 512 for card in cards)):
+        return []
+    return list(observed_founder_social_cards(company, page))
+
+
+def profile_dimensions(packet, replay, company, founders, website, social_roster=()):
     if len(replay['observations']) != 1 or replay['observations'][0]['source_record_name'] != company:
         raise ValueError('Saved company-profile packet must be for one approved company')
     captures = [((row['final_url'], row['checked_at']), row) for row in packet['results'][0]['pages']
@@ -325,6 +338,7 @@ def profile_dimensions(packet, replay, company, founders, website):
         raise ValueError('Expected bounded saved profile candidates')
     dimensions = set()
     role_conflict = False
+    social_pages = {}
     for candidate in candidates:
         if (not isinstance(candidate, dict) or candidate.get('company') != company
                 or not isinstance(candidate.get('source_url'), str)
@@ -358,6 +372,12 @@ def profile_dimensions(packet, replay, company, founders, website):
                     dimensions.add('geography')
         elif kind == 'newsroom-article' and candidate.get('title'):
             dimensions.add('news')
+        elif kind == 'founder-social-card' and social_roster and captured[locator] == 1:
+            if locator not in social_pages:
+                record = {'name': company, 'website': website, 'founders': social_roster}
+                social_pages[locator] = saved_social_card_observations(record, pages[locator])
+            if candidate in social_pages[locator]:
+                dimensions.add('founder_socials')
         elif kind == 'professional-bio' and any(
             candidate.get('name') == name and candidate.get('candidate_url') == candidate['source_url'] == url
             for name, url in founders
@@ -474,7 +494,20 @@ def load_bundle(batch_path, plan, overlay, approved):
         founders = [(person['name'], person['website']) for person in public.get('related_entities', [])
                     if person.get('kind') == 'person' and person.get('id') in founder_ids
                     and person.get('name') and website_host(person.get('website'))]
-        observed, role_conflict = profile_dimensions(saved, replay, name, founders, official_sites.get(name))
+        # A card can substantiate a lead without a published personal website.
+        # It cannot introduce a founder or disambiguate duplicate roster names.
+        published_names = [person['name'] for person in public.get('related_entities', [])
+                           if person.get('kind') == 'person' and person.get('id') in founder_ids
+                           and isinstance(person.get('name'), str)]
+        roster = [row['name'] for row in companies.get(name, {}).get('founders', [])
+                  if isinstance(row, dict) and isinstance(row.get('name'), str)]
+        pinned_counts = Counter(person.casefold() for person in roster)
+        public_counts = Counter(person.casefold() for person in published_names)
+        known = set(published_names)
+        social_roster = [{'name': person} for person in roster if person in known
+                         and pinned_counts[person.casefold()] == public_counts[person.casefold()] == 1]
+        observed, role_conflict = profile_dimensions(
+            saved, replay, name, founders, official_sites.get(name), social_roster)
         for dimension in observed:
             candidates[name, dimension].add(key)
         if role_conflict:

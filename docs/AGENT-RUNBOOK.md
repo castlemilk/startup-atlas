@@ -46,6 +46,14 @@ for a profile are withheld. The recorded URL is evidence from the issuer,
 not an independently verified profile. No destination request, identity merge,
 or publication is performed. Older artifacts can lack these observations.
 
+The offline metadata review accepts such a lead for the founder_socials
+candidate cell only when the exact record can be rebuilt from a unique
+successful saved page and the name uniquely matches both the pinned startup
+roster and a published founder relationship. A separate founder bio URL is
+not required. The saved role label, profile URL, source, timestamp and
+unfetched status must match; mismatches do not earn candidate credit. This
+does not advance founder-role, bio, portrait or published-social coverage.
+
 ### Partner landing selection
 
 Within the same follow budget and eligible same-host links, direct root team
