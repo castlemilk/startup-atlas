@@ -2208,7 +2208,13 @@ def crawl_company_profiles(startups, args, transport, progress=None):
     result['coverage']['profile_headshot_bindings']=sum(
         1 for row in result['candidates']
         if row.get('kind')=='people' and row.get('headshot_candidate'))
-    result['warning']='Research-only page observations, not verified company profiles or headshots. Review each subject, role, social link and asset provenance before publication. No image or social destination is fetched by this mode.'
+    result['warning']='Research-only page observations, not verified company profiles or headshots. Review each subject, role, social link and asset provenance before publication. No image or social destination is fetched by default.'
+    if getattr(args, 'stage_company_logos', False):
+        logo_sources = [{**row, 'pages': row['pages'][:1], 'asset_hosts': asset_hosts[row['name']]}
+                        for row in result['results']]
+        staged = stage_logo_candidates(logo_sources, args, transport, subject='company')
+        result['company_logo_candidates'] = staged
+        result['coverage']['company_logos'] = logo_capture_coverage(logo_sources, staged)['logo_candidates']
     return result
 
 NEWS_FUNDING = re.compile(r'\b(fund(?:ing|ed|raise)?|rais(?:e|es|ed|ing)|invest(?:ment|or|s|ed)?|series|seed|acqui(?:res|red|sition)|launch(?:es|ed)?)\b',re.I)
@@ -2581,14 +2587,14 @@ def logo_capture_coverage(results, candidates):
     return coverage
 
 
-def stage_partner_logos(snapshot,args,transport,progress=None):
+def stage_logo_candidates(results,args,transport,progress=None,*,subject='partner'):
     """Capture candidate bytes from the reviewed site or its explicitly approved asset hosts.
 
     Files are opaque .bin research artefacts and are never served by the site.
     """
     rows=[]; folder=args.out/'logo-files'; folder.mkdir(parents=True,exist_ok=True)
-    if progress: progress.set_total(args.mode,len(snapshot['results']))
-    for entry in snapshot['results']:
+    if progress: progress.set_total(args.mode,len(results))
+    for entry in results:
         for page in entry.get('pages',[]):
             if page.get('status')!='ok': continue
             accepted=0; attempts=0; seen_digests=set()
@@ -2597,9 +2603,13 @@ def stage_partner_logos(snapshot,args,transport,progress=None):
             # Prefer higher-resolution alternatives before legacy favicons under the capture limit.
             candidates=sorted(page.get('logo_candidates',[]),key=logo_candidate_priority)
             for item in candidates:
-                row={'partner':entry['name'],'page':page['final_url'],**item,'status':'not_fetched'}
+                row={subject:entry['name'],'page':page['final_url'],**item,'status':'not_fetched'}
                 if entry.get('crawl_scope') is not None: row['reason']='Scoped document approval does not authorize asset downloads'
                 elif item['kind']=='social-image': row['reason']='Social images are not automatically treated as logos'
+                elif (subject=='company' and item['kind']=='page-logo-image'
+                      and not any((item.get('evidence') or {}).get(key)
+                                  for key in ('home_link', 'in_header_or_nav', 'in_footer'))):
+                    row['reason']='Logo outside site branding requires separate review'
                 elif not item['same_host'] and (urlsplit(item['url']).hostname or '').lower() not in entry.get('asset_hosts',[]): row['reason']='External asset host requires separate review'
                 elif accepted>=args.logo_limit: row['reason']='Per-site candidate limit reached'
                 elif attempts>=max_attempts: row['reason']='Per-site attempt limit reached'
@@ -2618,6 +2628,11 @@ def stage_partner_logos(snapshot,args,transport,progress=None):
                     except (CrawlError,ValueError,OSError) as exc: row.update(status='skipped',reason=str(exc))
                 rows.append(row)
         if progress: progress.source_done(args.mode,entry['name'],failed=not any(p.get('status')=='ok' for p in entry.get('pages',[])),candidates=len(rows),error=_first_page_error(entry.get('pages',[])))
+    return rows
+
+
+def stage_partner_logos(snapshot,args,transport,progress=None):
+    rows=stage_logo_candidates(snapshot['results'],args,transport,progress)
     return {'version':1,'mode':'logos','generated_at':utc_now(),'results':snapshot['results'],'candidates':rows,
             'coverage':logo_capture_coverage(snapshot['results'],rows),
             'warning':'Untrusted candidate files require identity, license and safety review before publishing. A favicon or social image may not be the partner logo.'}
@@ -2916,6 +2931,7 @@ def crawl_portraits(args, transport, progress=None):
         startups = json.loads((ROOT / 'data/startup-research.json').read_text(encoding='utf-8'))['startups']
         result = crawl_company_profiles(startups, args, transport, progress=progress)
     result['mode'] = 'portraits'
+    result.pop('company_logo_candidates', None)  # Remain in the company-profiles artifact.
     kept, excluded = filter_portrait_headshots(result['candidates'])
     result['candidates'] = kept
     scopes = {row['name']: row.get('crawl_scope') for row in result['results']}
@@ -3388,6 +3404,7 @@ def main(argv=None):
     p.add_argument('--approved',type=Path,help='Reviewed CSV: include rows with approved=yes as site seeds')
     p.add_argument('--partners-only',action='store_true',help='With --approved, crawl only approved partner websites')
     p.add_argument('--logo-limit',type=int,default=2,help='Maximum same-host image candidates to capture per page (0–5)')
+    p.add_argument('--stage-company-logos',action='store_true',help='Stage company homepage logo bytes in company-profiles (research only)')
     p.add_argument('--snapshot',type=Path,help='Optional sites snapshot to import website descriptions for approved partners')
     p.add_argument('--captures',type=Path,help='JSON file containing provided, attributable text excerpts')
     p.add_argument('--out',type=Path,default=ROOT/'research/crawl',help='Directory for generated snapshots')
@@ -3402,6 +3419,7 @@ def main(argv=None):
     if args.leads and args.mode!='discover': p.error('--leads is only valid with discover')
     if args.mode=='partners' and args.approved: p.error('partners uses curated directory seeds, not --approved')
     if args.partners_only and (args.mode not in ('sites','logos') or not args.approved): p.error('--partners-only requires sites or logos --approved PATH')
+    if args.stage_company_logos and args.mode!='company-profiles': p.error('--stage-company-logos requires company-profiles')
     if args.mode=='logos': args.partners_only=True
     catalogue=json.loads(CATALOGUE.read_text(encoding='utf-8')); args.out.mkdir(parents=True,exist_ok=True)
     if args.mode=='partner-candidates':
@@ -3487,6 +3505,7 @@ def main(argv=None):
         except Exception as exc:
             print(f'Warning: coverage ledger not written to {args.coverage_ledger}: {exc}',file=sys.stderr)
     if args.mode=='profiles': print(f"Prepared {len(data['candidates'])} unreviewed profile leads")
+    if args.stage_company_logos: print(f"Company homepage logos: {data['coverage']['company_logos']} (research only)")
     if args.mode=='portraits': print(f"Prepared {sum(1 for row in data['candidates'] if row.get('kind')=='portrait')} unreviewed portrait leads")
     if args.mode=='news': print(f"Prepared {len(data['candidates'])} unreviewed news leads")
     if args.mode=='discover':
