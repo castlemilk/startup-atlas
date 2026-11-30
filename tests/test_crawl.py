@@ -174,6 +174,38 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(partial['unreviewed_candidates'],1)
         self.assertEqual(crawl.page_fetch_coverage([],[])['fetch_status'],'not_attempted')
 
+    def test_news_run_report_classifies_all_four_source_states(self):
+        previous={'generated_at':'2026-11-29T00:00:00Z',
+                  'results':[{'name':'Alpha'},{'name':'Beta'},{'name':'Gamma'},{'name':'Dropped'}],
+                  'candidates':[
+                      {'source_id':'alpha','source_name':'Alpha','url':'https://alpha.example/old'},
+                      {'source_id':'beta','source_name':'Beta','url':'https://beta.example/same'},
+                      {'source_id':'gamma','source_name':'Gamma','url':'https://gamma.example/was-here'}]}
+        results=[{'name':'Alpha','pages':[{'status':'ok'}]},
+                 {'name':'Beta','pages':[{'status':'ok'}]},
+                 {'name':'Gamma','pages':[{'status':'skipped','reason':'DNS failure'}]}]
+        candidates=[
+            {'source_id':'alpha','source_name':'Alpha','url':'https://alpha.example/old'},
+            {'source_id':'alpha','source_name':'Alpha','url':'https://alpha.example/new'},
+            {'source_id':'beta','source_name':'Beta','url':'https://beta.example/same'}]
+        report=crawl.news_run_report(results,candidates,previous)
+        self.assertEqual(report['previous_generated_at'],'2026-11-29T00:00:00Z')
+        self.assertEqual(report['newly_discovered'],['Alpha'])
+        self.assertEqual(report['unchanged'],['Beta'])
+        self.assertEqual(report['unreachable'],['Gamma'])
+        self.assertEqual(report['missing'],['Dropped'])
+        self.assertEqual(report['new_candidate_urls'],1)
+
+    def test_news_run_report_first_run_claims_no_comparison(self):
+        results=[{'name':'Alpha','pages':[{'status':'ok'}]}]
+        candidates=[{'source_id':'alpha','source_name':'Alpha','url':'https://alpha.example/a'}]
+        report=crawl.news_run_report(results,candidates,None)
+        self.assertIsNone(report['previous_generated_at'])
+        self.assertEqual(report['newly_discovered'],['Alpha'])
+        self.assertEqual(report['unchanged'],[])
+        self.assertEqual(report['missing'],[])
+        self.assertEqual(report['new_candidate_urls'],1)
+
     def test_profile_media_candidates_preserve_sources_and_require_review(self):
         page={'final_url':'https://example.com/team','checked_at':'2026-11-13', **crawl.extract_page(b'<img alt="Ada Example" src="/ada.jpg"><a href="https://www.linkedin.com/in/ada">LinkedIn</a>', 'https://example.com/team')}
         candidates=crawl.extract_profile_media_leads('Example',page,'people')
