@@ -1997,15 +1997,65 @@ def matches_organization(subject, company, source):
             and evidence_url(subject.get('url'),source)==official)
 
 
+def organization_social_claims(subjects, source):
+    """Map social profile URLs declared by an already-matched organization.
+
+    This is source attribution, not verification of the destination account.
+    Never follow the resulting links or attach them to a person.
+    """
+    claims, seen = [], set()
+    for subject in subjects:
+        links = subject.get('sameAs')
+        if isinstance(links, str):
+            links = [links]
+        if not isinstance(links, list):
+            continue
+        for raw in links[:40]:
+            if not isinstance(raw, str) or not raw.startswith('https://') or any(ch in raw for ch in '%?#'):
+                continue
+            url = evidence_url(raw, source)
+            if url is None:
+                continue
+            parts = urlsplit(url)
+            host, path = parts.hostname, parts.path.rstrip('/')
+            if (re.fullmatch(r'(?:(?:www|[a-z]{2})\.)?linkedin\.com', host)
+                    and re.fullmatch(r'/company/[A-Za-z0-9_-]+', path)):
+                platform, key = 'LinkedIn', path.casefold()
+            elif (host in ('facebook.com', 'www.facebook.com')
+                    and re.fullmatch(r'/[A-Za-z0-9][A-Za-z0-9.]{1,99}', path)
+                    and not path.casefold().endswith('.php')
+                    and path.casefold() not in ('/groups', '/share', '/watch', '/events', '/pages',
+                        '/login', '/help', '/reel', '/reels', '/marketplace', '/people', '/gaming',
+                        '/about', '/privacy', '/search', '/settings', '/notifications', '/feed')):
+                platform, key = 'Facebook', path.casefold()
+            elif (host in ('youtube.com', 'www.youtube.com')
+                    and re.fullmatch(r'/(?:@[A-Za-z0-9_.-]+|channel/[A-Za-z0-9_-]+)', path)):
+                platform, key = 'YouTube', path.casefold() if path.startswith('/@') else path
+            else:
+                continue
+            if (platform, key) in seen:
+                continue
+            seen.add((platform, key))
+            claims.append({'platform': platform, 'url': url, 'source_url': source,
+                           'field': 'Organization.sameAs'})
+            if len(claims) == 16:
+                return claims
+    return claims
+
+
 def company_profile_observation(company, page):
     """A page-scoped evidence packet, never a verified company/person record."""
     metadata=page.get('metadata',{})
     source=page['final_url']
     subjects=page.get('structured_data',[])
+    matched = [subject for subject in subjects
+               if structured_types(subject)&{'Organization','Corporation'}
+               and matches_organization(subject,company,source)]
     organizations=[{key:subject[key] for key in ('name','url','description','foundingDate','address','areaServed')
-                    if key in subject} for subject in subjects
-                   if structured_types(subject)&{'Organization','Corporation'}
-                   and matches_organization(subject,company,source)]
+                    if key in subject} for subject in matched]
+    socials = (organization_social_claims(matched, source)
+               if page.get('status') == 'ok' and
+               urlsplit(source).hostname == urlsplit(company['website']).hostname else [])
     headcount = company_headcount_mentions(company['name'], page)
     locations = company_location_mentions(company['name'], page)
     return {'company':company['name'],'kind':'company-profile','source_url':source,
@@ -2013,6 +2063,7 @@ def company_profile_observation(company, page):
             'title':page.get('title',''),
             'description':metadata.get('description') or metadata.get('og:description',''),
             'structured_subjects':subjects,'organization_claims':organizations,
+            **({'organization_social_claims': socials} if socials else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             'logo_candidates':page.get('logo_candidates',[])[:40],
@@ -2235,6 +2286,9 @@ def crawl_company_profiles(startups, args, transport, progress=None):
         result['candidates'].extend(stage_newsroom_articles(row['name'],articles))
         result['candidates'].extend(observed_founder_profile_leads(company, row['pages']))
     result['coverage']=page_fetch_coverage(result['results'],result['candidates'])
+    result['coverage']['organization_social_observations'] = sum(
+        len(row.get('organization_social_claims', [])) for row in result['candidates']
+        if row.get('kind') == 'company-profile')
     result['coverage']['profile_headshot_bindings']=sum(
         1 for row in result['candidates']
         if row.get('kind')=='people' and row.get('headshot_candidate'))
