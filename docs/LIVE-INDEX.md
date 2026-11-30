@@ -113,3 +113,24 @@ build. CORS on the index bucket must allow `GET` from the Pages origin.
 GCS event notification (Eventarc) on `corpus/v1/reviewed/*` object-create →
 Cloud Run Job execution, for sub-minute freshness after reviewed writes.
 The 15-minute Cloud Scheduler poll stays as a safety net.
+
+### Query reviewed founder social links
+
+`founder_socials` is separate from `socials` (company links). The new table
+exports existing reviewed individual LinkedIn references from the published
+graph, keyed by `startup_id` and `founder_id` through explicit founder edges.
+It preserves the source and review date. A founder linked to two startups can
+appear twice; this is not a table of distinct people or verification of the
+LinkedIn destinations. Other platforms and general profile pages are not
+included in this first export.
+
+```sql
+SELECT founder, url, source, reviewed_at
+FROM founder_socials
+WHERE startup_id = 'startup:go1'
+ORDER BY founder;
+```
+
+An index without the new table rebuilds once, even when the reviewed input
+digest is unchanged. Later identical builds remain no-ops. The source revision
+continues to describe the reviewed data, not the code adding this export.
