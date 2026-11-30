@@ -208,6 +208,15 @@ this skips an illustration of payment cards without losing the separately
 declared logo. The existing capture cap and asset host rules still apply.
 Default company-profile observation and partner logo capture are unchanged.
 
+### FlowGo automated collection hold
+
+[FlowGo's Terms of Service §8](https://flowgoai.com/pages/terms-of-service)
+requires authorisation for bots and scrapers. Keep the FlowGo official website
+seed disabled unless scope or permission is independently verified. This does
+not change its published profile, or prevent separately reviewing a permitted
+alternative publisher. Saved FlowGo social observations remain unpublished
+leads and do not justify a fresh automated fetch.
+
 ### Issuer roster logo leads
 
 For a saved [Google ANZ accelerator roster](https://startup.google.com/programs/accelerator/australia-new-zealand/)

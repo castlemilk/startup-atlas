@@ -1039,6 +1039,18 @@ class WorkflowTests(unittest.TestCase):
         page.update(final_url='https://example.com/',checked_at='2026-11-17')
         self.assertEqual([row['name'] for row in crawl.extract_profile_media_leads('Example',page,'homepage')],['X (Twitter)','YouTube'])
 
+    def test_flowgo_automated_hold_stops_before_transport(self):
+        from unittest.mock import Mock
+        request = Mock()
+        args = types.SimpleNamespace(
+            approved=crawl.ROOT / 'data/company-profile-seeds.csv',
+            mode='company-profiles', partner='FlowGo', limit=1, follow=0,
+        )
+        with self.assertRaisesRegex(crawl.CrawlError, 'No approved partner websites matched'):
+            crawl.crawl_company_profiles(crawl._load_tracked_startups(), args,
+                                         types.SimpleNamespace(request=request))
+        request.assert_not_called()
+
     def test_company_profile_rejects_unknown_identity_or_changed_host_before_fetch(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/'approved.csv'
