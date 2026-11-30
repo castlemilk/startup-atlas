@@ -448,6 +448,24 @@ def add_usv_name(names, raw, evidence):
             names[name] = evidence
 
 
+# Airtree portfolio cards are clickable list items, not anchors: there is
+# no per-company URL to attach evidence to, so the /companies page itself
+# (including its "Load more" pagination variants) is the candidate source.
+# Card text carries the name, a one-sentence description and a combined
+# partnered stage+year string (kept un-split: a portfolio entry is not a
+# funding round); the list view adds founded year and category columns.
+AIRTREE_HOST = 'www.airtree.vc'
+AIRTREE_PAGE_QUERY = re.compile(r'[^=&]+_page=[1-9][0-9]*')
+AIRTREE_CARD_LIMIT = 500
+AIRTREE_YEAR = re.compile(r'(?:19|20)\d{2}')
+
+
+def airtree_portfolio_page(parts):
+    return (parts.scheme == 'https' and parts.netloc == AIRTREE_HOST
+            and parts.path in ('/companies', '/companies/') and not parts.fragment
+            and (not parts.query or AIRTREE_PAGE_QUERY.fullmatch(parts.query) is not None))
+
+
 class CompanyLocationMarkup:
     """Keep bounded visible text blocks and adjacent heading/value pairs."""
 
@@ -871,6 +889,11 @@ class PageParser(HTMLParser):
         self._usv_stream_segments = 0
         self._usv_stream_div_depth = 0
         self.usv_stream_card_names = {}
+        self._airtree_portfolio = airtree_portfolio_page(urlsplit(base))
+        self.airtree_cards = []
+        self._airtree_card = None
+        self._airtree_stack = []
+        self._airtree_capture = None
 
     def handle_comment(self, data):
         self._usv_pending_stream = (self._usv_portfolio and self._usv_in_main and not self._inactive and not self._hidden
@@ -882,6 +905,83 @@ class PageParser(HTMLParser):
             for name, evidence in self.usv_stream_card_names.get(url, {}).items():
                 add_usv_name(names, name, evidence)
         return names
+
+    # --- Airtree Webflow CMS cards (list items, never anchors) ---
+    def _airtree_start(self, tag, a):
+        if tag in VOID_TAGS:
+            return
+        classes = a.get('class', '').split()
+        if self._airtree_card is None:
+            if ('portfolio-item' in a or any(c.startswith('portfolio-cards') for c in classes)) \
+                    and 'hidden' not in a and a.get('aria-hidden', '').lower() != 'true':
+                self._airtree_card = {'name': '', 'description': '', 'partnered': '',
+                                      'category': '', 'list_labels': []}
+                self._airtree_stack = [{'tag': tag, 'view': None}]
+            return
+        view = None
+        if 'portfolio-gridview' in classes:
+            view = 'grid'
+        elif 'portfolio-listview' in classes:
+            view = 'list'
+        self._airtree_stack.append({'tag': tag, 'view': view})
+        if self._airtree_capture is not None:
+            if tag == self._airtree_capture['tag']:
+                self._airtree_capture['nested'] += 1
+            return
+        if 'hidden' in a or a.get('aria-hidden', '').lower() == 'true':
+            return
+        current_view = next((f['view'] for f in reversed(self._airtree_stack) if f['view']), None)
+        field = None
+        if a.get('fs-cmsfilter-field') == 'name':
+            field = 'name'
+        elif a.get('fs-cmsfilter-field') == 'sector':
+            field = 'category'
+        elif current_view == 'list' and 'text-labels-medium' in classes:
+            field = 'list_label'
+        elif 'text-labels-small' in classes and 'is-p' in classes:
+            field = 'description'
+        elif 'text-labels-small' in classes and 'ch40' in classes:
+            field = 'partnered'
+        if field is not None:
+            self._airtree_capture = {'tag': tag, 'field': field, 'text': [], 'nested': 0}
+
+    def _airtree_data(self, data):
+        if self._airtree_capture is not None and len(self._airtree_capture['text']) < 100:
+            self._airtree_capture['text'].append(data[:500])
+
+    def _airtree_end(self, tag):
+        if self._airtree_card is None:
+            return
+        capture = self._airtree_capture
+        if capture is not None and tag == capture['tag']:
+            if capture['nested']:
+                capture['nested'] -= 1
+            else:
+                value = ' '.join(' '.join(capture['text']).split())[:400]
+                if capture['field'] == 'list_label':
+                    if value:
+                        self._airtree_card['list_labels'].append(value)
+                elif value and not self._airtree_card[capture['field']]:
+                    self._airtree_card[capture['field']] = value
+                self._airtree_capture = None
+        for index in range(len(self._airtree_stack) - 1, -1, -1):
+            if self._airtree_stack[index]['tag'] == tag:
+                del self._airtree_stack[index:]
+                break
+        else:
+            return
+        if not self._airtree_stack:
+            card, self._airtree_card = self._airtree_card, None
+            self._airtree_capture = None
+            labels = card.pop('list_labels')
+            for label in labels:
+                if not card.get('founded') and AIRTREE_YEAR.fullmatch(label):
+                    card['founded'] = label
+                elif not card['partnered'] and not AIRTREE_YEAR.fullmatch(label):
+                    card['partnered'] = label
+            card.setdefault('founded', '')
+            if len(self.airtree_cards) < AIRTREE_CARD_LIMIT:
+                self.airtree_cards.append(card)
 
     def handle_starttag(self,tag,attrs):
         tag=tag.lower()
@@ -922,6 +1022,8 @@ class PageParser(HTMLParser):
                 alt = ' '.join(a.get('alt', '').split())
                 if names is not None and alt.lower().endswith(' logo'):
                     add_usv_name(names, alt[:-5], 'portfolio-card-logo-alt')
+        if self._airtree_portfolio:
+            self._airtree_start(tag, a)
         if (self._company_page and tag not in VOID_TAGS
                 and (self._founder_hidden or 'hidden' in a or a.get('aria-hidden', '').lower() == 'true')):
             self._founder_hidden.append(tag)
@@ -1007,6 +1109,8 @@ class PageParser(HTMLParser):
         if self._inactive:
             if tag==self._inactive[-1]: self._inactive.pop()
             return
+        if self._airtree_portfolio:
+            self._airtree_end(tag)
         if tag in self._founder_hidden:
             index = len(self._founder_hidden) - 1 - self._founder_hidden[::-1].index(tag)
             del self._founder_hidden[index:]
@@ -1101,6 +1205,8 @@ class PageParser(HTMLParser):
         # JSON-LD has its own bounded stream. Script and style text is not
         # visible evidence and must not become a title, link label or context.
         if self._hidden: return
+        if self._airtree_portfolio:
+            self._airtree_data(data)
         if self._table_depth==1 and self._cell is not None and len(self._cell['text'])<100:
             self._cell['text'].append(data[:500])
         for capture in self._captures:
@@ -1557,6 +1663,7 @@ def extract_page(body,url,*,company_name=None):
             **({'issuer_logo_candidates': issuer_logos} if issuer_logos else {}),
             **({'founder_card_links': parser.founder_cards}
                if 0 < len(parser.founder_cards) <= FOUNDER_CARD_LIMIT else {}),
+            **({'airtree_cards': parser.airtree_cards} if parser.airtree_cards else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             **({'press_link_bindings': parser.press_markup.links}
@@ -2013,6 +2120,61 @@ def _is_category_label_text(name,url):
     return any(text_words[i:i+len(slug_words)]==slug_words
                for i in range(len(text_words)-len(slug_words)+1))
 
+def airtree_card_batch(partner, page):
+    """Build company leads from Airtree card observations, not links.
+
+    Cards have no per-company URL, so every candidate points at the
+    portfolio page itself. The combined partnered stage+year string is
+    carried un-split as context; it is not treated as a funding round.
+    Nameless cards and names with conflicting card observations are
+    counted unresolved, never guessed.
+    """
+    cards = page.get('airtree_cards', [])[:AIRTREE_CARD_LIMIT]
+    source_url = page['final_url']
+    by_name = {}
+    unresolved = 0
+    for card in cards:
+        if not isinstance(card, dict):
+            unresolved += 1
+            continue
+        name = ' '.join(str(card.get('name', '')).split())
+        if (not (2 <= len(name) <= 100) or PROFILE_GENERIC.match(name)
+                or USV_INVESTMENT_LABEL.match(name)):
+            unresolved += 1
+            continue
+        signature = tuple(' '.join(str(card.get(field, '')).split())
+                          for field in ('description', 'partnered', 'category', 'founded'))
+        key = name.casefold()
+        if key in by_name and by_name[key][0] != signature:
+            by_name[key] = None  # Conflicting observations: do not guess.
+        elif key not in by_name:
+            by_name[key] = (signature, name)
+    rows = []
+    for key, entry in by_name.items():
+        if entry is None:
+            unresolved += 1
+            continue
+        (description, partnered, category, founded), name = entry
+        if len(rows) >= PROFILE_LEAD_LIMIT:
+            continue
+        rows.append({'partner': partner, 'kind': 'companies', 'name': name,
+                     'candidate_url': source_url, 'source_url': source_url,
+                     'checked_at': page['checked_at'], 'context': description[:400],
+                     'name_evidence': 'portfolio-card-company-name',
+                     'portfolio_card_text': partnered,
+                     **({'description': description} if description else {}),
+                     **({'partnered': partnered} if partnered else {}),
+                     **({'category': category} if category else {}),
+                     **({'founded': founded} if founded else {}),
+                     'review_required': True})
+    eligible = sum(1 for entry in by_name.values() if entry is not None)
+    coverage = {'eligible_within_retained_links': eligible, 'returned': len(rows),
+                'omitted_by_lead_limit': eligible - len(rows),
+                'profile_links_at_limit': len(cards) >= AIRTREE_CARD_LIMIT,
+                'unresolved_name_within_retained_links': unresolved}
+    return rows, coverage
+
+
 def profile_lead_batch(partner, page, kind):
     """Count eligible observations only within the bounded retained link set.
 
@@ -2030,6 +2192,8 @@ def profile_lead_batch(partner, page, kind):
     rows=[]; seen=set()
     links = page.get('profile_links', [])[:PROFILE_LINK_LIMIT]
     source = urlsplit(page['final_url'])
+    if kind == 'companies' and airtree_portfolio_page(source):
+        return airtree_card_batch(partner, page)
     startmate = kind == 'companies' and startmate_portfolio_page(source)
     usv = kind == 'companies' and usv_portfolio_path(source)
     unresolved_usv = set()
