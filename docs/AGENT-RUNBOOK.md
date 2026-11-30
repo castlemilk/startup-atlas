@@ -351,3 +351,30 @@ another recipient's award, the separate Future Minds grant, a Stage 2
 award, a payment or a priced round. The URL path, visible publication date
 and footer update date differ; the extractor does not emit any event or
 publication date. This adds no approved source or network request.
+
+### Blunge media source hold
+
+Blunge's [published platform terms](https://www.blunge.ai/legal/terms) expressly
+rule out automated collection and do not grant a logo licence. Keep the
+homepage seed disabled for automated company-profile and image jobs. The
+company's existing published facts and attributed public profile links are
+unchanged. Do not run or retry the proposed homepage crawl. Evaluate authorised
+alternative media sources independently and do not substitute old portfolio
+images, demo graphics, or brand placeholders for a current verified mark.
+
+The [Google for Startups ANZ cohort](https://startup.google.com/programs/accelerator/australia-new-zealand/)
+offers a distinct permitted publisher source for individual Blunge, Totex
+Energy and Eyes of AI logo candidates. The same card must link the exact
+company homepage and label the image with the company name. In the reviewed
+capture the Google cards contained the three wordmarks, separately verified
+from the exact ingested bytes. The Startmate Totex portfolio image had alt text
+“TOTEX” but was a person, not a company logo. Totex's official contact page
+also exceeded the unchanged response cap. This manual review added no
+company-domain bypass, broader crawler allowlist or founder image.
+
+Seven more reviewed missing marks from the same saved source: CounterCurrent,
+Gheorg, Kimia, Merchmix, Rainstick, RossOps and Unseen. All ten original bytes
+were fetched from only the exact labelled, company-matched card image URLs on
+the publisher's declared asset host. Do not generalise the URL binding by
+stripping subdomains; Unseen's `www` link was separately confirmed to redirect
+to the currently recorded public origin. Existing covered marks stay unchanged.

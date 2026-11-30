@@ -759,5 +759,21 @@ test('Totex publishes sourced company identity and competition news without a ne
   assert.match(company.profile_facts.find(row => row.key === 'apac-energy-transition-challenge-2026').value, /No cash award or investment was disclosed/);
   assert.deepEqual(graph.articles.filter(row => row.startup_id === id && row.kind === 'competition result').map(row => row.published_on), ['2026-07-08']);
   assert.equal(graph.funding_rounds.filter(row => row.startup_id === id).length, 1);
-  assert.ok(!company.logo);
+  assert.match(company.logo, /\/assets\/logos\/totex-energy\.png$/);
+});
+
+test('reviewed accelerator wordmarks are local and not attached to founders', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  for (const slug of ['blunge', 'totex-energy', 'eyes-of-ai', 'countercurrent', 'gheorg', 'kimia', 'merchmix', 'rainstick', 'rossops', 'unseen']) {
+    const row = graph.entities.find(entity => entity.id === 'startup:' + slug);
+    assert.equal(row.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/' + slug + '.png');
+    assert.equal(row.logo_source, 'https://startup.google.com/programs/accelerator/australia-new-zealand/');
+    const founders = graph.edges.filter(e => e.to === row.id && e.kind === 'founded').map(e => e.from);
+    assert.ok(founders.length);
+    for (const id of founders) assert.notEqual(graph.entities.find(e => e.id === id).logo, row.logo);
+  }
+  const erin = graph.entities.find(entity => entity.id === 'person:erin-bell');
+  assert.ok(!erin.logo);
+  assert.equal(erin.socials.find(row => row.url.endsWith('/erinbellperth/')).source,
+    'https://www.witwa.org.au/initiatives/role-model/erin-bell/');
 });
