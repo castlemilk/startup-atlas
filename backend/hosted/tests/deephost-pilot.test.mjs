@@ -1,0 +1,3 @@
+// Keep the unconfigured DeepHost Fetch pilot in the existing hosted check lane.
+import '../../deephost-parity/gate.test.ts';
+import '../../deephost-parity/handler.test.ts';
