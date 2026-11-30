@@ -407,7 +407,7 @@ function renderList(view) {
 function relationshipText(edge) {
   if (edge.kind==='offers') return 'offers';
   if (edge.kind==='founded') return 'founded';
-  if (edge.kind==='supports' && (!edge.description || edge.description==='Listed in portfolio')) return 'lists in portfolio';
+  if ((edge.kind==='supports' || edge.kind==='listed_in_portfolio') && (!edge.description || edge.description==='Listed in portfolio')) return 'lists in portfolio';
   return edge.description || (edge.kind==='team_member' ? 'team member at' : 'connected to');
 }
 function syncGraphPrevious() {

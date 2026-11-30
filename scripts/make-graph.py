@@ -311,8 +311,14 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
             if company.get('logo') and company.get('logo_source'):
                 nodes[startup_id]['logo'] = company['logo']
                 nodes[startup_id]['logo_source'] = company['logo_source']
-            emit({'from': partner_id, 'to': startup_id, 'kind': 'supports',
-                  'description': company.get('relationship', 'Listed in portfolio'),
+            # Portfolio listings use the dedicated listed_in_portfolio kind
+            # (issue #78); explicit cohort relationships keep the generic
+            # supports kind, since cohort membership is not a portfolio
+            # listing and their description already distinguishes them.
+            relationship = company.get('relationship', 'Listed in portfolio')
+            emit({'from': partner_id, 'to': startup_id,
+                  'kind': 'listed_in_portfolio' if relationship == 'Listed in portfolio' else 'supports',
+                  'description': relationship,
                   'source': company['source']},
                  company.get('reviewed_at') or partner_verified)
         for sponsor in profile.get('sponsors', []):

@@ -554,6 +554,18 @@ test('Totex keeps the A$50,000 grant, early Startmate backing and later Google c
   assert.ok(!grantArticles[0].published_on);
 });
 
+test('partner-profile portfolio listings use listed_in_portfolio; cohort edges keep supports (issue #78)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  assert.ok(graph.edges.some(e => e.from === 'partner:airtree' && e.to === 'startup:canva' && e.kind === 'listed_in_portfolio' && e.description === 'Listed in portfolio'));
+  assert.ok(graph.edges.some(e => e.from === 'partner:main-sequence' && e.to === 'startup:loam-bio' && e.kind === 'listed_in_portfolio'));
+  assert.ok(!graph.edges.some(e => e.kind === 'supports' && e.description === 'Listed in portfolio'),
+    'no generic supports edge carries the portfolio-listing description');
+  assert.ok(graph.edges.some(e => e.from === 'partner:startmate' && e.kind === 'supports' && /cohort/.test(e.description || '')),
+    'Startmate cohort edges keep the supports kind');
+  assert.ok(graph.edges.some(e => e.from === 'partner:boab-ai' && e.kind === 'supports' && /cohort/.test(e.description || '')),
+    'Boab AI cohort edges keep the supports kind');
+});
+
 test('Merchmix keeps the dated third founder attribution separate from current founder links', async () => {
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
   const id = 'startup:merchmix';
