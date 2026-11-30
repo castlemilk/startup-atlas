@@ -22,7 +22,7 @@ behaviour. This guide covers the first.
 | **Private Site MCP** | `backend/hosted/` (separate Cloudflare service) | Sites identity + GitHub App OAuth | Opens **draft PRs**; never edits `main` directly |
 
 The hosted and stdio servers share one codebase and one tool list
-(18 tools). The private Site is a different service with its own tool
+(19 tools in source). The private Site is a different service with its own tool
 names (`atlas_propose_startup_edit`, `atlas_get_connection`, …) — see
 [backend/hosted/README.md](../backend/hosted/README.md).
 
@@ -171,7 +171,7 @@ client (all of the above are), or register from a non-browser context.
 
 Grouped by purpose. Parameters are summarised here; the complete
 per-tool reference — every parameter, return shape and a runnable
-example for all 18 tools plus the 8 admin tools — is
+example for the local and admin tools — is
 [MCP-TOOL-REFERENCE.md](MCP-TOOL-REFERENCE.md). `tools/list` returns
 each tool's full JSON Schema, and the server rejects unexpected
 arguments, so introspect rather than guessing.

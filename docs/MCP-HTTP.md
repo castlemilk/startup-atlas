@@ -1,6 +1,6 @@
 # Startup Atlas MCP over HTTP (Google OAuth)
 
-The same 18 tools as the local stdio server, reachable over HTTP instead of
+The same 19 tools as the local stdio server, reachable over HTTP instead of
 a local process. Transport is the MCP **Streamable HTTP** transport at
 `/mcp`, and authentication is **OAuth 2.0 with Google as the identity
 provider**. This document is the operator's reference; if you just want to
@@ -444,7 +444,7 @@ npm --prefix backend/mcp test   # 103 tests: stdio protocol, HTTP/OAuth, admin +
 The HTTP tests run a mock Google (JWKS, authorize, token, tokeninfo)
 with a generated RSA key and exercise the real server over loopback:
 unauthenticated/forged/expired/unlisted identities are rejected, a
-verified ID token and a Google access token both open the 18 tools,
+verified ID token and a Google access token both open the 19 tools,
 read-only mode and the per-account write gate behave, and the full
 register → authorize → Google → callback → token → MCP flow issues a
 working access token (including PKCE mismatch, refresh and revoke).

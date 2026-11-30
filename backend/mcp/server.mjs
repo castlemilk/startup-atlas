@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { lstat, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
@@ -13,6 +15,8 @@ import { GitHubIssuesClient, DEFAULT_GITHUB_REPO } from './github-issues.mjs';
 import { startupEditSchema, startupIdSchema } from '../hosted/src/startup-edit.mjs';
 import { EntryError, opportunitySchema, provenanceSchema } from '../../scripts/catalogue-entries.mjs';
 
+import { coverageKpiDescription, coverageKpiSchema, getCoverageKpis } from '../hosted/src/coverage-kpis.mjs';
+
 const readonly = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const schema = properties => ({ type: 'object', properties, additionalProperties: false });
 const candidate = { entry: opportunitySchema, provenance: provenanceSchema };
@@ -21,6 +25,7 @@ const amountNumber={anyOf:[{type:'number',minimum:0},{type:'object',additionalPr
 const partnerAmount={type:'object',additionalProperties:false,required:['original','currency','value','qualifier','assumption','usd','usd_display','rate','rate_date','rate_source','status'],properties:{original:{type:'string',minLength:1,maxLength:200},currency:{type:['string','null'],enum:['AUD','USD','EUR','GBP','JPY','SGD','CAD','NZD','HKD','CNY','INR',null]},value:{anyOf:[...amountNumber.anyOf,{type:'null'}]},qualifier:{type:['string','null'],enum:['approximate','minimum','maximum',null]},assumption:{type:['string','null'],maxLength:200},usd:{anyOf:[...amountNumber.anyOf,{type:'null'}]},usd_display:{type:['string','null'],maxLength:40},rate:{type:['number','null'],exclusiveMinimum:0},rate_date:{type:['string','null'],pattern:'^[0-9]{4}-[0-9]{2}-[0-9]{2}$'},rate_source:{type:['string','null'],enum:['frankfurter-live','fallback-table','no-rates',null]},status:{type:'string',enum:['converted','assumed','ambiguous','unconverted','unparsed']}}};
 const partnerRecord={type:'object',additionalProperties:false,required:['website','description','source','reviewed_at'],properties:{website:{type:'string',format:'uri'},description:{type:'string',minLength:8,maxLength:500},source:{type:'string',format:'uri'},reviewed_at:{type:'string',pattern:'^[0-9]{4}-[0-9]{2}-[0-9]{2}$'},amounts:{type:'array',maxItems:10,items:partnerAmount}}};
 const tools = [
+  { name:'atlas_get_coverage_kpis', description:coverageKpiDescription + ' Uses the generated checkout graph, not production.', inputSchema:coverageKpiSchema, annotations:readonly },
   { name:'atlas_search_startup_records', description:'Search authoritative startup records in this local checkout. Returns local snapshot and record digests; does not fetch sources or read the published graph.', inputSchema:schema({query:{type:'string',maxLength:200},limit:{type:'integer',minimum:1,maximum:100}}), annotations:readonly },
   { name:'atlas_get_startup_record', description:'Read the complete editable source record by canonical startup ID from this local checkout. Its digest is an edit precondition, not a published revision.', inputSchema:{...schema({id:startupIdSchema}),required:['id']}, annotations:readonly },
   { name:'atlas_validate_startup_edit', description:'Preview a canonical-ID startup edit against its record digest and this local snapshot. Validates structure, merged limits and source inheritance, not source truth. Nothing is persisted.', inputSchema:{...schema({edit:startupEditSchema}),required:['edit']}, annotations:readonly },
@@ -41,6 +46,7 @@ const tools = [
   { name: 'atlas_create_issue', description: 'File a GitHub issue in the Startup Atlas repository (default castlemilk/startup-atlas) through the GitHub API, so the loop can populate issues itself. Requires --write and a configured ATLAS_GITHUB_TOKEN. Create-only: it never edits, closes or deletes an issue. With dedup_key it first searches for an open issue carrying the [kpi-backlog:KEY] marker and returns that issue instead of filing a duplicate. Never retries a create, so a failed call is never silently doubled.', inputSchema: { ...schema({ repo: { type: 'string', pattern: '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$', maxLength: 200 }, title: { type: 'string', minLength: 1, maxLength: 200 }, body: { type: 'string', minLength: 1, maxLength: 65536 }, labels: { type: 'array', maxItems: 10, items: { type: 'string', minLength: 1, maxLength: 50 } }, dedup_key: { type: 'string', pattern: '^[A-Z]+[0-9]+(-[a-z])?$' } }), required: ['title', 'body'] }, annotations: { ...readonly, readOnlyHint: false, idempotentHint: false } },
 ];
 
+export const CATALOGUE_TOOL_COUNT = tools.length;
 export const WRITE_TOOLS = ['atlas_apply_startup_edit', 'atlas_upsert_partner', 'atlas_add_opportunity', 'atlas_create_issue'];
 
 export function createServer(store, options = {}) {
@@ -71,6 +77,16 @@ export function createServer(store, options = {}) {
       for (const key of Object.keys(args)) if (!Object.hasOwn(tool.inputSchema.properties, key)) throw new EntryError('VALIDATION_ERROR', `Unexpected argument: ${key}`);
       let result;
       switch (params.name) {
+        case 'atlas_get_coverage_kpis': {
+          const file=path.join(store.root,'data/graph.json');
+          const info=await lstat(file);
+          if(!info.isFile()||info.isSymbolicLink()||info.size>5_000_000)throw new EntryError('INVALID_DATA','Expected a bounded regular generated graph file.');
+          const bytes=await readFile(file);
+          if(bytes.length>5_000_000)throw new EntryError('INVALID_DATA','Generated graph exceeds the size limit.');
+          const revision='sha256:'+createHash('sha256').update(bytes).digest('hex');
+          result=await getCoverageKpis({graph:JSON.parse(bytes),revision,snapshotType:'checkout'},args);
+          break;
+        }
         case 'atlas_search_startup_records': result = await startups.search(args.query ?? '',args.limit ?? 20); break;
         case 'atlas_get_startup_record': result = await startups.get(args.id); break;
         case 'atlas_validate_startup_edit': result = await startups.validate(args.edit); break;

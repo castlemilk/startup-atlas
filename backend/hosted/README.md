@@ -104,3 +104,16 @@ separate release checks.
 Open **Evidence coverage** from the connected private Site, or visit `/coverage`. It uses the existing Site identity and the caller's repository connection. The report compares the published graph revision with GitHub main and shows distinct profile, founder and funding source URLs per company. Search by company name or ID and filter by missing areas. The company name links to the public profile's Sources section.
 
 The [coverage module](src/coverage.mjs) defines which source URLs count and how they are grouped. Publication of this backend is independent of the public GitHub Pages build.
+
+Agents can call `atlas_get_coverage_kpis` without arguments for the whole
+snapshot and highest-gap startup rows, or use e.g.
+`{"gap":"companyLogo","limit":10}` and
+`{"gap":"founderPhoto","query":"Eyes of AI"}`. The KPIs use full-snapshot
+denominators even when targets are filtered. Missing fields mean unrecorded,
+not absent; photos and logos count references, not browser loads. Founder
+metrics count distinct people with sourced founder links; participant coverage
+requires the explicit participants list on a sourced funding event (not only a
+lead). Follow `nextCursor` with the same query and gap, and restart without a
+cursor if the snapshot changes. The hosted connection reports the published and
+main revisions separately. The local stdio tool reports a generated checkout
+graph content digest and is not a production read.

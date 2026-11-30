@@ -2,6 +2,7 @@ import { opportunitySchema, provenanceSchema, EntryError } from '../../../script
 import { GitHubOAuth } from './oauth.mjs';
 import { GitHubCatalogue } from './github.mjs';
 import { coverageDashboard, coverageStyles } from './coverage.mjs';
+import { coverageKpiDescription, coverageKpiSchema, getCoverageKpis } from './coverage-kpis.mjs';
 import { startupRecordSchema } from './startup-record.mjs';
 import { startupEditSchema, startupIdSchema } from './startup-edit.mjs';
 import { GitHubClientConfig, saveSetup, setupForm } from './setup.mjs';
@@ -14,6 +15,7 @@ const partnerName = { type: 'string', minLength: 1, maxLength: 200 };
 const partnerRecord = { type: 'object', additionalProperties: false, required: ['website','description','source','reviewed_at'], properties: { website: { type:'string', format:'uri' }, description: { type:'string', minLength:8, maxLength:500 }, source: { type:'string', format:'uri' }, reviewed_at: { type:'string', pattern:'^[0-9]{4}-[0-9]{2}-[0-9]{2}$' } } };
 const supportedVersions = ['2026-07-28', '2025-06-18', '2025-03-26'];
 export const tools = [
+  { name:'atlas_get_coverage_kpis', description:coverageKpiDescription, inputSchema:coverageKpiSchema, annotations:read },
   { name:'atlas_search_graph', description:'Search the published graph across startups, partners and providers. Follow nextCursor with the same query to page through a snapshot; restart if it changes. Reports the published and current repository revisions.', inputSchema:schema({query:{type:'string',maxLength:200},limit:{type:'integer',minimum:1,maximum:100},cursor:{type:'string',maxLength:128}}), annotations:read },
   { name:'atlas_get_startup', description:'Read a startup, its sourced connections, funding events and news from the published graph.', inputSchema:schema({id:{type:'string',pattern:'^startup:[a-z0-9]+(?:-[a-z0-9]+)*$'}},['id']), annotations:read },
   { name:'atlas_get_startup_record', description:'Read the complete authoritative startup source record by canonical ID, with repository revision and record digest. This is editable repository data, not the published graph.', inputSchema:schema({id:startupIdSchema},['id']), annotations:read },
@@ -153,6 +155,7 @@ export function createWorker({ fetcher = globalThis.fetch.bind(globalThis) } = {
         }
         else {
           const catalogue = new GitHubCatalogue(await (await connectedOAuth()).access(user), { fetcher });
+          if (name === 'atlas_get_coverage_kpis') result = await getCoverageKpis(await catalogue.graphSnapshot(),args);
           if (name === 'atlas_search_graph') result = await catalogue.searchGraph(args.query,args.limit,args.cursor);
           if (name === 'atlas_get_startup') result = await catalogue.getStartup(args.id);
           if (name === 'atlas_get_startup_record') result = await catalogue.getStartupRecord(args.id);
