@@ -764,7 +764,7 @@ test('Totex publishes sourced company identity and competition news without a ne
 
 test('reviewed accelerator wordmarks are local and not attached to founders', async () => {
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
-  for (const slug of ['blunge', 'totex-energy', 'eyes-of-ai']) {
+  for (const slug of ['blunge', 'totex-energy', 'eyes-of-ai', 'countercurrent', 'gheorg', 'kimia', 'merchmix', 'rainstick', 'rossops', 'unseen']) {
     const row = graph.entities.find(entity => entity.id === 'startup:' + slug);
     assert.equal(row.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/' + slug + '.png');
     assert.equal(row.logo_source, 'https://startup.google.com/programs/accelerator/australia-new-zealand/');

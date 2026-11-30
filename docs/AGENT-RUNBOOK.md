@@ -371,3 +371,10 @@ from the exact ingested bytes. The Startmate Totex portfolio image had alt text
 “TOTEX” but was a person, not a company logo. Totex's official contact page
 also exceeded the unchanged response cap. This manual review added no
 company-domain bypass, broader crawler allowlist or founder image.
+
+Seven more reviewed missing marks from the same saved source: CounterCurrent,
+Gheorg, Kimia, Merchmix, Rainstick, RossOps and Unseen. All ten original bytes
+were fetched from only the exact labelled, company-matched card image URLs on
+the publisher's declared asset host. Do not generalise the URL binding by
+stripping subdomains; Unseen's `www` link was separately confirmed to redirect
+to the currently recorded public origin. Existing covered marks stay unchanged.
