@@ -355,5 +355,11 @@ Object-store failures and malformed manifests do not permit bootstrap.
 
 A code-only commit may advance repository main without publishing a new corpus;
 compare reviewed digests to establish equivalence, not Git revisions alone.
+Bump `EXPORT_REVISION` in `scripts/build_live_index.py` when changing the SQL
+export's tables, columns or row semantics. An unchanged corpus still rebuilds
+once on a revision change (legacy manifests count as revision 0), then
+returns to no-op. A version-aware runner refuses to supersede a newer export;
+this does not fence legacy binaries or concurrent pointer writes.
+
 The unchanged-corpus path uses the existing remote pointer and manifest and
 does not upload a new version.

@@ -15,7 +15,7 @@ The staging directory mirrors the index bucket layout exactly, so serving
 it over HTTP reproduces what the browser fetches from the bucket.
 
 The version is content-addressed (UTC timestamp + short sha of the reviewed
-manifest), so rebuilding unchanged inputs is a no-op: the indexer exits 0
+manifest), so rebuilding unchanged inputs with the same export revision is a no-op: the indexer exits 0
 with "index up to date" and uploads nothing. ``--publish`` uploads the new
 version to the public index bucket, writing ``latest.json`` last so readers
 never see a half-published version.
@@ -52,6 +52,10 @@ from atlas_corpus import (  # noqa: E402
 from atlas_gcp import client_for, is_configured  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# Increment for intentional changes to the SQL tables, columns or row semantics
+# that must be published even if the reviewed input bytes have not changed.
+EXPORT_REVISION = 1
 
 
 def load_parquet_builder():
@@ -193,12 +197,22 @@ def build_index(corpus_dir, out_dir, source_revision='', now=None, force=False,
     current_manifest = read_local_index_manifest(out_dir, current_pointer)
     if current_manifest is None and remote_manifest is not None:
         current_manifest = remote_manifest
+    current_export = (current_manifest or {}).get('export_revision', 0)
+    # Guard both the selected manifest and the published manifest: a populated
+    # staging directory must not hide an already newer published export.
+    remote_export = (remote_manifest or {}).get('export_revision', 0)
+    if any(type(revision) is not int or revision < 0
+           for revision in (current_export, remote_export)):
+        raise CorpusError('Invalid export revision in an existing index manifest.')
+    if max(current_export, remote_export) > EXPORT_REVISION:
+        raise CorpusError('Refusing to replace an index with a newer export revision; update the indexer.')
     current_sha = (current_manifest or {}).get('corpus', {}).get(
         'reviewed_manifest_sha256')
     expected_additions = {'founder_socials'} if 'graph.json' in files else set()
     current_tables = set((current_manifest or {}).get('tables', {}))
     pointer_tables = set((current_pointer or {}).get('tables', {}))
     if (not force and current_sha == manifest['sha256'] and current_pointer
+            and current_export == EXPORT_REVISION
             and expected_additions <= (current_tables & pointer_tables)):
         return current_pointer['version'], current_manifest, False
 
@@ -229,6 +243,7 @@ def build_index(corpus_dir, out_dir, source_revision='', now=None, force=False,
     index_manifest = {
         'version': 1,
         'index_version': version,
+        'export_revision': EXPORT_REVISION,
         'generated_at': now.isoformat().replace('+00:00', 'Z'),
         'source_revision': source_revision,
         'previous_version': current_pointer.get('version') if current_pointer else None,
