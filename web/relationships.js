@@ -19,7 +19,19 @@ add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bai
 // not be attributed to a named firm from the page alone and is not recorded.
 add(['Matrix'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-11-30'});
 add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-11-30'});
-add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activate',relationship:'Listed Activate Provider',evidence:'provider_listing',source:'https://aws.amazon.com/startups/credits/',checked:'2026-11-12'});
+// Change detection, 2026-11-30: re-reading https://aws.amazon.com/startups/credits/
+// showed all three partners recorded below still named in the page text as
+// examples of the AWS Activate Provider network ("Andreessen Horowitz, Brex,
+// Carta, Greylock Partners, Sequoia, and Y Combinator"), so their listing is
+// re-stamped with the re-check date. Brex, Carta and Y Combinator are named on
+// the same page but already carry their own sourced AWS relations below, so
+// no duplicate relation is recorded for them here; NVIDIA appears on the
+// credits page only as a logo. The featured-provider landing page recorded
+// below (startups.aws.com/lp/aws-activate-provider) no longer names any
+// featured provider in its static text, so those five relations could NOT be
+// re-verified against their recorded source on 2026-11-30 and keep their
+// 2026-11-12 stamp.
+add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activate',relationship:'Listed Activate Provider',evidence:'provider_listing',source:'https://aws.amazon.com/startups/credits/',checked:'2026-11-30'});
 // AWS identifies these organisations as featured Activate Providers.
 add(['Accel','NVIDIA','Carta','Brex','Y Combinator'], {provider:'AWS',programme:'AWS Activate',relationship:'Featured Activate Provider',evidence:'provider_listing',source:'https://startups.aws.com/lp/aws-activate-provider',checked:'2026-11-12'});
 // The firm itself reports membership; Microsoft does not publish its network roster.
