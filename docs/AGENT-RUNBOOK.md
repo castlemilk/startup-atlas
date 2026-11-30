@@ -378,3 +378,25 @@ were fetched from only the exact labelled, company-matched card image URLs on
 the publisher's declared asset host. Do not generalise the URL binding by
 stripping subdomains; Unseen's `www` link was separately confirmed to redirect
 to the currently recorded public origin. Existing covered marks stay unchanged.
+
+### Company social metadata is evidence, not account verification
+
+In company-profile collection, successful pages on the exact reviewed
+official host can surface a matched Organization or Corporation's JSON-LD
+`sameAs` links as `organization_social_claims`. Match the reviewed
+organization name and website before mapping supported LinkedIn company,
+Facebook page and YouTube channel/handle shapes. Retain the source page
+and attribution field, deduplicate aliases within its observation, and
+keep ordinary labelled anchors and founder candidates separate. Do not
+follow, verify, promote or publish these URLs automatically. The
+`organization_social_observations` coverage count is a count of page-level
+claims, not unique or verified accounts.
+
+Replaying the two saved Co Connect App pages from
+`crawl-20261130-company-profiles-01` (snapshot SHA-256
+`18d4861b388ff72d55f39eecd2743944cc9425982d0a8818ddbdf26925a6fd6f`)
+recovers three company-declared URLs previously found only in raw metadata.
+Both prior page observations otherwise stay identical. Controls reject
+lookalike company names, off-site documents, person/publisher data and
+non-profile destinations. No additional requests or catalogue writes occur
+in this replay.
