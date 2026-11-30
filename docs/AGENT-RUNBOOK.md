@@ -222,8 +222,14 @@ The adapter puts candidates in a separate page field, never in the auto-capture
 queue. It requires the exact publisher document and canonical URL, the current
 cohort card rather than the older alumni section, an exact reviewed company
 name/website pair, plus a matching visible image label on that card and the
-observed Google image host/path. The individually reviewed Unseen redirect is
-the only website alias; conflicting or shared logo URLs stay out of the output. Do not
+observed Google image host/path. The reviewed Unseen redirect is the only website
+alias. The exact Mentana card at `https://www.mentana.ai/` maps to the existing
+PI.EXCHANGE record on the same reviewed website, retaining the issuer card name
+on that lead. The [issuer terms](https://www.mentana.ai/website-terms-of-use) and
+[ABR registration](https://abr.business.gov.au/ABN/View/87613811671) establish the
+trading name. In the retained roster capture this closed the exact-name-only
+gap (14 to 15 candidates). That does not change the published logo, company
+identity or coverage. Conflicting or shared logo URLs stay out of the output. Do not
 infer participation in a current or future intake, copy assets, or widen source
 or CDN permissions from this field. Existing crawl targets are unchanged.
 
