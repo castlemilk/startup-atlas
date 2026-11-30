@@ -125,3 +125,44 @@ class CrcpGrantSelectionTest(unittest.TestCase):
             with self.subTest(label=label):
                 self.assertNotEqual(changed, row)
                 self.assertEqual(extract(HTML[:start] + changed + HTML[end:]), controls)
+
+
+class CrcpHalocellSelectionTest(unittest.TestCase):
+    html = (Path(__file__).parent / 'fixtures' / 'crcp-halocell-selection.html').read_bytes()
+
+    def test_keeps_two_projects_and_their_source_legal_names_separate(self):
+        legacy, current = extract(self.html)
+        self.assertEqual(
+            [(r['programme_round'], r['lead_partner'], r['grant_amount'], r['total_project_value'],
+              r['other_project_partners'], r['project_period_as_listed']) for r in (legacy, current)],
+            [(14, 'Greatcell Energy Limited', 2028773, 5264049,
+              ['Queensland University of Technology', 'First Graphene Limited'], '1 Jul 2023 - 30 Jun 2026'),
+             (19, 'Halocell Energy Limited', 2928698, 7636589,
+              ['Greatcell Solar Materials Pty Ltd', 'Queensland University of Technology',
+               'The University of Queensland'], '01 Sep 2026 - 31 Aug 2029')],
+        )
+        self.assertTrue(all(r['review_required'] and 'recipient_amount' not in r for r in (legacy, current)))
+        self.assertEqual(extract(self.html.replace(b'Halocell Energy Limited', b'Halocell Energy Ltd')),
+                         [legacy, dict(current, lead_partner='Halocell Energy Ltd')])
+        self.assertEqual(extract(self.html.replace(b'Greatcell Energy Limited Queensland',
+                                                  b'Greatcell Energy Limited<br>Queensland')), [legacy, current])
+
+    def test_wrong_lead_and_alias_duplicate_do_not_hide_other_project(self):
+        legacy, current = extract(self.html)
+        title = b'Sovereign manufacturing of lead-free perovskite solar modules'
+        start = self.html.rfind(b'<tr>', 0, self.html.index(title))
+        end = self.html.index(b'</tr>', start) + len(b'</tr>')
+        row = self.html[start:end]
+        for changed in (
+            row.replace(b'Halocell Energy Limited<br>', b'Greatcell Solar Materials Pty Ltd<br>Halocell Energy Limited<br>'),
+            row.replace(b'Halocell Energy Limited', b'Dyesol Limited'),
+            row.replace(b'Halocell Energy Limited<br>', b'Halocell Energy Limited<br>Halocell Energy Ltd<br>'),
+            row + row.replace(b'Halocell Energy Limited', b'Halocell Energy Ltd'),
+        ):
+            with self.subTest(changed=changed):
+                self.assertNotEqual(row, changed)
+                self.assertEqual(extract(self.html[:start] + changed + self.html[end:]), [legacy])
+        for wrong in (b'Greatcell Solar Materials Pty Ltd', b'Greatcell Solar Limited', b'Dyesol Limited'):
+            self.assertEqual(extract(self.html.replace(b'Greatcell Energy Limited', wrong)), [current])
+        self.assertEqual(extract(self.html.replace(b'Queensland University of Technology<br>',
+                                                  b'An unrelated company<br>', 1)), [current])
