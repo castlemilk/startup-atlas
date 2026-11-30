@@ -599,6 +599,7 @@ CRCP_REVIEWED_PROJECTS = {
     19: (
         ('AI-enabled quantum sensors for low-cost and portable magnetic brain imaging', 'Q-CTRL Pty Ltd'),
         ('Agentic AI for Hospital Workflow Automation: Admission to Discharge', 'Facere Australia Pty Ltd'),
+        ('AgriGuard: Agentic AI for Commodities Export Compliance', 'Originsnext Pty Ltd'),
     ),
 }
 
