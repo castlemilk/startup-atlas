@@ -1,46 +1,37 @@
 # Media coverage report
 
-Generated 2026-11-29 from data revision 55fc6695 by `npm run report:media-coverage` (#85).
+Generated 2026-11-30 from data revision 29afc6d by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
-manifests in `web/assets/manifests/` and the published graph — not from live fetches.
+manifests in `web/assets/manifests/` and the committed graph snapshot, not live fetches.
 
-Stages, per entity: **discovered** = a source-attributed image reference exists;
+Stages, per source row: **discovered** = a source-attributed image reference exists;
 **published** = the reference points at a repository-local asset; **downloaded** =
 that asset file exists in `web/`; **approved** = a public manifest covers it with
 identity and rights both approved; **graph-resolved** = the matching graph artwork
 points to an existing local file; browser rendering is not tested.
 
+Portraits count founder–company rows plus partner people. A person linked to two
+startups can appear twice. The live MCP coverage KPI counts distinct founders and
+includes remote photo references; these report totals are not directly comparable.
+
 | Entity kind | Total | Discovered | Published | Downloaded | Approved | Graph-resolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Startup logos | 70 | 56 (80%) | 56 (80%) | 56 (80%) | 55 (79%) | 56 (80%) |
+| Startup logos | 71 | 70 (99%) | 70 (99%) | 70 (99%) | 69 (97%) | 70 (99%) |
 | Partner logos | 11 | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) | 11 (100%) |
 | Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) |
-| Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 44 (96%) |
-| Portraits (founders & partner people) | 183 | 136 (74%) | 130 (71%) | 130 (71%) | 130 (71%) | 130 (71%) |
+| Portfolio company logos | 46 | 14 (30%) | 3 (7%) | 3 (7%) | 3 (7%) | 45 (98%) |
+| Portraits (founders & partner people) | 187 | 140 (75%) | 134 (72%) | 134 (72%) | 134 (72%) | 134 (72%) |
 
-Public asset manifests on file: 276.
+Public asset manifests on file: 294.
 Graph-resolved can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
 
 ## Startup logos
 
-<details><summary>Not downloaded (14)</summary>
+<details><summary>Not downloaded (1)</summary>
 
 - PsiQuantum — no source-attributed image reference
-- Remi AI — no source-attributed image reference
-- Co Connect App — no source-attributed image reference
-- Kimia — no source-attributed image reference
-- CounterCurrent — no source-attributed image reference
-- Blunge — no source-attributed image reference
-- Rainstick — no source-attributed image reference
-- RossOps — no source-attributed image reference
-- Totex Energy — no source-attributed image reference
-- Merchmix — no source-attributed image reference
-- Eyes of AI — no source-attributed image reference
-- Unseen — no source-attributed image reference
-- Gheorg — no source-attributed image reference
-- Facere AI — no source-attributed image reference
 
 </details>
 
