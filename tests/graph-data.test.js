@@ -635,7 +635,8 @@ test('Facere AI distinguishes its registration, disclosed backing and consortium
   assert.equal(startup.founded_year, 2023);
   assert.equal(startup.socials[0].url, 'https://www.linkedin.com/company/facereaustralia');
   assert.equal(startup.socials[0].source, startup.socials[0].url);
-  assert.equal(startup.logo, '');
+  assert.equal(startup.logo, 'https://castlemilk.github.io/startup-atlas/assets/logos/facere-ai.svg');
+  assert.equal(startup.logo_source, 'https://facere.ai/');
   const founder = graph.entities.find(row => row.id === 'person:bin-rong');
   assert.equal(founder.logo, '');
   assert.ok(founder.blurb.sources.includes('https://www.youtube.com/watch?v=WiKH1tsBc3c'));
