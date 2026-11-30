@@ -698,3 +698,17 @@ test('Eyes of AI’s named prizes are indexed without inventing a funding round'
   assert.equal(graph.articles.filter(a => a.startup_id === id && a.kind === 'competition result').length, 2);
   assert.ok(!graph.funding_rounds.some(row => row.startup_id === id));
 });
+
+test('Co Connect keeps historical and current WA grant awards separate from equity', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:co-connect-app';
+  const company = graph.entities.find(row => row.id === id);
+  assert.ok(company);
+  assert.ok(!company.founded_year);
+  const awards = graph.funding_rounds.filter(row => row.startup_id === id);
+  assert.deepEqual(awards.map(row => row.amount), [14800, 45390]);
+  assert.ok(awards.every(row => row.currency === 'AUD' && row.stage_normalised === 'Grant'));
+  assert.ok(awards.every(row => !row.lead_investors?.length && !row.participants?.length));
+  assert.ok(!awards[0].announced_on);
+  assert.equal(awards[1].announced_on, '2026-08-11');
+});
