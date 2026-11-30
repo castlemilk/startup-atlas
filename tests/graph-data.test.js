@@ -651,3 +651,28 @@ test('Facere AI distinguishes its registration, disclosed backing and consortium
   assert.equal(articles.find(row => row.kind === 'investor announcement').published_on, '2025-08-27');
   assert.ok(!articles.find(row => row.kind === 'public funding').published_on);
 });
+
+test('OriginsNext keeps its KPMG platform spin-out and AgriGuard public grant out of financing', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:originsnext';
+  const startup = graph.entities.find(row => row.id === id);
+  assert.ok(startup, 'reviewed OriginsNext profile must be indexed');
+  assert.equal(startup.website, 'https://www.originsnext.com/');
+  assert.equal(startup.founded_year, 2024);
+  assert.equal(searchSnapshot(graph, 'OriginsNext')[0].id, id);
+  assert.ok(!graph.entities.some(row => row.id === 'startup:kpmg-origins' || row.id === 'startup:originsnext-holdings'));
+  const facts = new Map(startup.profile_facts.map(row => [row.key, row]));
+  assert.match(facts.get('australian-registration').value, /58 680 701 357.*12 September 2024/);
+  assert.match(facts.get('company-stated-founding-and-size').value, /11–50 employees.*not a verified current employee count/);
+  assert.match(facts.get('kpmg-origins-spin-out').value, /does not disclose any commercial terms/);
+  assert.match(facts.get('crc-p-round-19-agriguard').value, /A\$2,576,882 consortium grant and A\$7,211,707 total project value/);
+  const edges = graph.edges.filter(row => row.to === id);
+  assert.deepEqual(edges.filter(row => row.kind === 'founded').map(row => row.from).sort(),
+    ['person:kon-stormozhev', 'person:laszlo-peter', 'person:max-soyref', 'person:tristan-shannon']);
+  assert.ok(!edges.some(row => row.kind === 'participated_in'));
+  assert.ok(!graph.funding_rounds.some(row => row.startup_id === id));
+  const articles = graph.articles.filter(row => row.startup_id === id);
+  assert.equal(articles.length, 3);
+  assert.equal(articles.find(row => row.kind === 'company announcement').published_on, '2025-04-08');
+  assert.ok(!articles.find(row => row.kind === 'public funding').published_on);
+});
