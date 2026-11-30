@@ -7,6 +7,8 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const sources = [
   'backend/deephost-parity/handler.ts',
   'backend/deephost-parity/index-publication.ts',
+  'backend/deephost-parity/oauth.ts',
+  'backend/mcp/google-auth.mjs',
   ...['common', 'coverage', 'coverage-kpis', 'github', 'startup-edit', 'startup-record']
     .map(name => `backend/hosted/src/${name}.mjs`),
   'scripts/catalogue-entries.mjs',
@@ -24,7 +26,8 @@ export async function stagePreview(directory) {
     framework: 'typescript', entry: 'handler.ts', timeoutSeconds: 30
   }, null, 2) + '\n');
   await writeFile(join(out, 'handler.ts'),
-    "export { default } from './backend/deephost-parity/handler.ts';\n");
+    "export { default } from './backend/deephost-parity/handler.ts';\n" +
+    "export { createOAuthPreview } from './backend/deephost-parity/oauth.ts';\n");
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

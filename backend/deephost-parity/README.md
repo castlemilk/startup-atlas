@@ -103,3 +103,30 @@ identity in a header. This is deliberately not a deployable signed-in
 candidate; use the approved preview auth configuration and signed-in client
 acceptance before promotion. The existing Node and Sites endpoints are not
 part of this artifact.
+
+### Read-only OAuth preview binding
+
+`createOAuthPreview` in the staged entry wires MCP discovery, a pre-registered
+public client, S256 code flow, Google OIDC, and a short-lived opaque MCP read
+token. Google tokens are verified for the configured client and nonce, not
+accepted at MCP or forwarded upstream. The callback is bound to the initiating
+browser, OAuth codes are single-use, and the token is restricted to this
+preview's exact `/mcp` resource. No refresh, dynamic registration, admin or
+write tools are exposed. Repeat sign-in when the 15-minute token expires.
+
+For an approved preview, bind this factory in the function entry with its exact
+HTTPS origin, pre-registered MCP client ID and redirect URI, Google client
+credentials from the platform's secret bindings, the private email allowlist,
+and an approved private shared state adapter implementing `OAuthStore`.
+Register the exact preview origin plus `/oauth/callback` with the Google client.
+`take` must read and delete atomically, even across worker replicas. Persist
+only in an access-restricted shared store with TTL cleanup (5 minutes for
+login, 1 minute for code, 15 minutes for access); do not use a process Map or
+the public Atlas index bucket. The checked-in package still returns 503 by
+default until the binding is supplied. The SQLite adapter in the test is a
+local cross-worker fixture, not a hosted storage recommendation.
+
+The test uses a mock Google exchange and a generated RSA key, the same token
+verification as the existing Atlas server, and separate connections to one
+temporary SQLite store. It does not prove that Google's registered preview
+callback, the actual MCP client, or hosted storage is configured.
