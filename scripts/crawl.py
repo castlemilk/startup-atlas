@@ -1314,12 +1314,136 @@ def profile_social_links(links):
         if len(found)>=PROFILE_SOCIAL_LINK_LIMIT: break
     return found
 
+GOOGLE_ANZ_ROSTER = 'https://startup.google.com/programs/accelerator/australia-new-zealand/'
+GOOGLE_ANZ_ASSET = re.compile(
+    r'https://www[.]gstatic[.]com/marketing-cms/assets/images/[A-Za-z0-9_./-]+[.]webp'
+    r'(?:=n-w[0-9]{1,5}-h[0-9]{1,5}-fcrop64=1,[0-9a-f]{16}-rw)?'
+)
+
+
+class GoogleAnzCohortLogos(HTMLParser):
+    """Read one issuer's current-roster card evidence. This parser performs no I/O."""
+
+    def __init__(self):
+        super().__init__()
+        self.frames = []
+        self.cards = []
+        self.stopped = False
+
+    def handle_starttag(self, tag, attributes):
+        if self.stopped:
+            return
+        a = {key: value or '' for key, value in attributes}
+        p = self.frames[-1] if self.frames else {}
+        classes = set(a.get('class', '').split())
+        hidden = (p.get('hidden') or len(a) != len(attributes) or 'hidden' in a
+                  or a.get('aria-hidden', '').lower() == 'true'
+                  or LOCATION_HIDDEN_STYLE.search(a.get('style', ''))
+                  or tag in CompanyLocationMarkup.excluded | {'header', 'footer', 'aside'})
+        main = not hidden and (p.get('main') or tag == 'main')
+        cohort = p.get('cohort', False)
+        if 'accelerator-alumnus' in classes:
+            cohort = main and {'gray-background', 'load-more-section-gray', 'cloud'} <= classes
+        card = p.get('card')
+        if tag == 'a':
+            if card is not None:
+                card['nested_anchor'] = True
+            card = None
+            if (main and cohort and {'accelerator-alumni-card', 'glue-card'} <= classes
+                    and a.get('data-category') == 'accelerator' and a.get('data-action') == 'alumni card'
+                    and 0 < len(a.get('data-label', '')) <= 100):
+                card = {'name': a['data-label'], 'website': a.get('href', ''), 'images': set()}
+        if tag == 'img' and not hidden and cohort and card is not None:
+            alt = evidence_text(a.get('alt', '')).casefold()
+            name = card['name'].casefold()
+            expected = {name + ' logo'}
+            if name == 'bower':
+                expected.add('bower labs logo')
+            elif name == 'blunge':
+                expected.add('blunge alumni logo')
+            image = a.get('src', '')
+            if (alt in expected and len(image) <= 450 and GOOGLE_ANZ_ASSET.fullmatch(image)
+                    and not {'', '.', '..'} & set(urlsplit(image).path.split('/')[1:])):
+                if len(card['images']) >= 8 and image not in card['images']:
+                    card['too_many_images'] = True
+                else:
+                    card['images'].add(image)
+        if tag not in VOID_TAGS:
+            if len(self.frames) >= 128:
+                self.stopped = True
+                return
+            self.frames.append(dict(tag=tag, hidden=hidden, main=main, cohort=cohort, card=card))
+
+    def handle_startendtag(self, tag, attributes):
+        self.handle_starttag(tag, attributes)
+        if tag not in VOID_TAGS:
+            self.handle_endtag(tag)
+
+    def handle_endtag(self, tag):
+        if self.stopped:
+            return
+        for i in range(len(self.frames)-1, -1, -1):
+            frame = self.frames[i]
+            if frame['tag'] != tag:
+                continue
+            del self.frames[i:]
+            card = frame['card']
+            if tag == 'a' and card is not None and not card.get('nested_anchor'):
+                if len(self.cards) == 50:
+                    self.stopped = True
+                else:
+                    self.cards.append(card)
+            break
+
+
+def google_anz_logo_candidates(html, startups):
+    parser = GoogleAnzCohortLogos()
+    parser.feed(html)
+    parser.close()
+    if parser.stopped:
+        return []
+    recognized = {}
+    for row in startups:
+        name = evidence_text(row.get('name'))
+        website = row.get('website')
+        if name and website:
+            recognized.setdefault(name.casefold(), []).append((name, website))
+    observations, asset_owners = {}, {}
+    for card in parser.cards:
+        company = recognized.get(card['name'].casefold(), [])
+        if len(company) != 1:
+            continue
+        name, website = company[0]
+        accepted_hrefs = {website}
+        if name == 'Unseen' and website == 'https://unseen.id/':
+            accepted_hrefs.add('https://www.unseen.id/')  # reviewed redirect, not a general www alias
+        if card['website'] not in accepted_hrefs:
+            continue
+        assets = observations.setdefault(name, {})
+        if card.get('too_many_images'):
+            assets[None] = None
+        for url in card['images']:
+            # The same input image with a different Google resize suffix is
+            # still shared evidence, not two company-specific marks.
+            asset_owners.setdefault(url.split('=n-', 1)[0], set()).add(name)
+            assets[url] = {
+                'company': name, 'url': url, 'company_website': website, 'issuer_card_website': card['website'],
+                'source_url': GOOGLE_ANZ_ROSTER, 'kind': 'issuer-cohort-logo',
+                'review_required': True,
+            }
+    return [row for _, assets in sorted(observations.items())
+            if len(assets) == 1 and None not in assets
+            for url, row in assets.items() if len(asset_owners[url.split('=n-', 1)[0]]) == 1]
+
+
 def extract_page(body,url,*,company_name=None):
     html=body.decode('utf-8','replace')
     parser=PageParser(url, company_locations=company_name is not None); parser.feed(html)
     grant_selections=[]
     grant_parser=None
     canonical=parser.article_markup.canonical_hint()
+    issuer_logos = (google_anz_logo_candidates(html, _load_tracked_startups())
+                    if url == canonical == GOOGLE_ANZ_ROSTER else [])
     if url == CRCP_RESULTS and canonical == CRCP_RESULTS:
         grant_parser=CrcpGrantTableParser()
     elif url == WA_FHRI_NOTICE and canonical in (None, '', WA_FHRI_NOTICE):
@@ -1393,6 +1517,7 @@ def extract_page(body,url,*,company_name=None):
             'structured_data':parser.structured[:10],'links':links,'profile_links':profile_links,
             'profile_social_links':profile_social_links(parser.links),'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
+            **({'issuer_logo_candidates': issuer_logos} if issuer_logos else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             **({'press_link_bindings': parser.press_markup.links}

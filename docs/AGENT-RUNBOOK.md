@@ -170,6 +170,43 @@ The separate knowledge graph explorer builds a SQLite/FTS4 snapshot during `npm 
 
 Packets retain page descriptions, structured subjects (including source-claimed person roles/images/sameAs), logo candidates, labelled image candidates and outbound social links. These are observations, not verified profiles, headshots, employment or company-owned accounts. A team page can contain other organisations and people; never attach its images or socials to the company automatically. Image leads may report `label_distinct_image_paths` when the same caption is reused across multiple host/path pairs in the retained page evidence. This is a review warning, not a person match or an image-identity verdict; query variants and repeated copies of the same URL do not trigger it. An absent warning is not proof the caption is accurate. Image and social destinations are not fetched by default. The existing workflow enables `--stage-company-logos` on `company-profiles` to stage up to two homepage candidates per company under the existing transport limits, with site-brand evidence ranked ahead of icons. Read `company_logo_candidates` and `coverage.company_logos` in `latest-company-profiles.json` and the opaque bytes in `logo-files/` of the review artifact. No additional HTML fetches are needed. Social previews, generic in-body marks, unapproved hosts and scoped documents are held; nothing is published automatically. The `portraits` mode fetches portrait bytes for professional-bio headshot candidates under the same host rules (LinkedIn and other social hosts are never fetched; scoped rows never authorize an asset download). Coverage distinguishes failed pages from successful empty results. Inspect each source, subject and asset permission before a separate reviewed publication.
 
+For a saved [Google ANZ accelerator roster](https://startup.google.com/programs/accelerator/australia-new-zealand/)
+HTML capture, replay the issuer-logo mapper from the repo root (no network):
+
+```sh
+python3 - /path/to/saved-roster.html <<'PYREPLAY'
+import hashlib, json, sys
+from scripts import crawl
+
+with open(sys.argv[1], "rb") as capture:
+    body = capture.read(crawl.MAX_BYTES + 1)
+if len(body) > crawl.MAX_BYTES:
+    raise SystemExit("Capture exceeds the crawler's byte budget")
+page = crawl.extract_page(body, crawl.GOOGLE_ANZ_ROSTER)
+print(json.dumps({"capture_sha256": hashlib.sha256(body).hexdigest(),
+                  "issuer_logo_candidates": page.get("issuer_logo_candidates", [])}, indent=2))
+PYREPLAY
+```
+
+The adapter puts candidates in a separate page field, never in the auto-capture
+queue. It requires the exact publisher document and canonical URL, the current
+cohort card rather than the older alumni section, an exact reviewed company
+name/website pair, plus a matching visible image label on that card and the
+observed Google image host/path. The individually reviewed Unseen redirect is
+the only website alias; conflicting or shared logo URLs stay out of the output. Do not
+infer participation in a current or future intake, copy assets, or widen source
+or CDN permissions from this field. Existing crawl targets are unchanged.
+
+Offline replay of the 30 November capture (SHA-256
+`3e4375ccfa9bdd5de70dd72da88179566cbff4935cbdb633c6e0e093971bab86`)
+recovered 14 mapped review leads out of 15 current cards (Mentana was not in
+the pinned Atlas inventory). No alumni card was promoted. The prior extractor
+had zero company-mapped issuer-logo rows on the same bytes. Nearby positive
+controls were Bower and Co Connect App; a portrait with the actual Startmate
+label `TOTEX` was not accepted as a logo. No new crawl or asset publication
+was part of this replay.
+
+
 Company packets also stage newsroom and professional-bio candidates. A digest-verified company scope can name exact approved documents in priority order. The collector reads at most the lower of the scope's `max_follow` and the caller's `--follow` after the homepage and skips denied URLs. Review and approve those documents separately before collection. For unscoped company seeds, use `--follow 4` to include the same-host About and Contact or Locations links when present alongside the existing team and portfolio pages.
 
 ### Company location evidence
