@@ -12434,21 +12434,29 @@
       "claimed_by": "smilk",
       "claimed_at": "2026-11-30T05:35:37Z",
       "lease_expires_at": "2026-11-30T06:05:37Z",
-      "status": "claimed",
-      "started_at": "2026-11-30T05:35:37Z",
-      "finished_at": null,
+      "status": "completed",
+      "started_at": "2026-11-30T05:37:22Z",
+      "finished_at": "2026-11-30T05:37:27Z",
       "outcome": {
-        "sources_attempted": 0,
-        "sources_succeeded": 0,
+        "sources_attempted": 1,
+        "sources_succeeded": 1,
         "sources_failed": 0,
-        "candidates_discovered": 0,
-        "coverage_reference": null,
-        "notes": "Bounded local source validation after paired canonical host correction. One exact Ascenda homepage and at most one related same-host page; no assets or social destinations. Saved Run 54 failed on the old approved host."
+        "candidates_discovered": 9,
+        "coverage_reference": "research/crawl/latest-company-profiles.json",
+        "notes": "Saved Run 54 failed before extraction on the old apex. The canonical-host crawl fetched homepage and About (2/2), with two page observations of one company LinkedIn, one labelled Instagram link, and two known founder-image leads. No image or social destination fetched; only the two homepage-linked company social references were accepted.",
+        "sources": [
+          {
+            "source": "Ascenda",
+            "status": "ok",
+            "pages_ok": 2,
+            "pages_attempted": 2
+          }
+        ]
       },
-      "snapshot_sha256": null,
+      "snapshot_sha256": "cd40f2c50071ccefa0c9b1896d5ad77dd8a5c591ef272e8cfd450e767f0959a5",
       "artifact_url": null,
       "run_url": null,
-      "review_status": "unreviewed",
+      "review_status": "reviewed",
       "published_pr": null,
       "supersedes": null,
       "superseded_by": null

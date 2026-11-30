@@ -799,3 +799,20 @@ test('Remi AI preserves the historical mark and venturing date without reviving 
   const seeds = await readFile(new URL('../data/company-profile-seeds.csv', import.meta.url), 'utf8');
   assert.doesNotMatch(seeds, /(?:\/\/|\.)remi\.ai\//i);
 });
+
+test('Ascenda publishes only company social links attributed to its canonical homepage', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const company = graph.entities.find(row => row.id === 'startup:ascenda');
+  assert.equal(company.website, 'https://www.ascenda.one/');
+  const urls = ['https://www.linkedin.com/company/ascenda-one', 'https://instagram.com/ascenda.one'];
+  for (const url of urls) {
+    assert.ok(company.socials.some(social => social.url === url && social.source === company.website));
+  }
+  const founders = graph.edges.filter(edge => edge.to === company.id && edge.kind === 'founded');
+  assert.equal(founders.length, 2);
+  for (const {from} of founders) {
+    const person = graph.entities.find(row => row.id === from);
+    assert.ok(person.logo);
+    assert.ok(!(person.socials ?? []).some(social => urls.includes(social.url)));
+  }
+});
