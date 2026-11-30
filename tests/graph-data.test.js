@@ -533,8 +533,12 @@ test('Totex keeps the A$50,000 grant, early Startmate backing and later Google c
   assert.deepEqual(graph.edges.filter(e => e.to === id && e.kind === 'founded').map(e => e.from).sort(),
     ['person:berlin-raj', 'person:bosco-raj', 'person:mailys-baerg']);
   assert.ok(graph.edges.some(e => e.from === id && e.to === 'partner:startmate' && e.kind === 'listed_in_portfolio'));
-  assert.ok(!graph.articles.some(a => a.startup_id === id && a.kind === 'grant announcement' && a.published_on));
-  assert.deepEqual(graph.funding_rounds.filter(r => r.startup_id === id), []);
+  const grants = graph.funding_rounds.filter(r => r.startup_id === id);
+  assert.deepEqual(grants.map(({ amount, currency, stage_normalised }) => [amount, currency, stage_normalised]), [[50000, 'AUD', 'Grant']]);
+  assert.ok(!grants[0].announced_on && !grants[0].participants?.length);
+  const grantArticles = graph.articles.filter(row => row.startup_id === id && row.url === grants[0].source);
+  assert.equal(grantArticles.length, 1);
+  assert.ok(!grantArticles[0].published_on);
 });
 
 test('Merchmix keeps the dated third founder attribution separate from current founder links', async () => {
@@ -711,4 +715,18 @@ test('Co Connect keeps historical and current WA grant awards separate from equi
   assert.ok(awards.every(row => !row.lead_investors?.length && !row.participants?.length));
   assert.ok(!awards[0].announced_on);
   assert.equal(awards[1].announced_on, '2026-08-11');
+});
+
+test('Co Connect crawl binds the official icon and social accounts without inferring when the app launched', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const co = graph.entities.find(row => row.id === 'startup:co-connect-app');
+  assert.match(co.logo, /\/assets\/logos\/co-connect-app\.png$/);
+  assert.equal(co.logo_source, 'https://www.coconnectapp.com/');
+  assert.deepEqual(co.socials.map(row => row.url), [
+    'https://www.linkedin.com/company/coconnectapp',
+    'https://www.facebook.com/CoConnectAppAU',
+    'https://www.youtube.com/@coconnectapp'
+  ]);
+  assert.match(co.profile_facts.find(row => row.key === 'company-reported-founding-year').value, /2020.*2018/);
+  assert.ok(!co.founded_year);
 });

@@ -12331,21 +12331,29 @@
       "claimed_by": "smilk",
       "claimed_at": "2026-11-30T03:13:32Z",
       "lease_expires_at": "2026-11-30T03:43:32Z",
-      "status": "claimed",
-      "started_at": "2026-11-30T03:13:32Z",
-      "finished_at": null,
+      "status": "completed",
+      "started_at": "2026-11-30T03:14:34Z",
+      "finished_at": "2026-11-30T03:14:36Z",
       "outcome": {
-        "sources_attempted": 0,
-        "sources_succeeded": 0,
+        "sources_attempted": 1,
+        "sources_succeeded": 1,
         "sources_failed": 0,
-        "candidates_discovered": 0,
-        "coverage_reference": null,
-        "notes": "Owner requested bounded backfill. Exact official homepage; private local research/crawl/latest-company-profiles.json; no published asset or credentials."
+        "candidates_discovered": 20,
+        "coverage_reference": "research/crawl/latest-company-profiles.json",
+        "notes": "Bounded local crawl: official home and About both fetched; 6 logo observations, 2 captured, 1 exact structured mark reviewed, and 0 linked headshot bindings. Raw snapshot and unreviewed files retained privately.",
+        "sources": [
+          {
+            "source": "Co Connect App",
+            "status": "ok",
+            "pages_ok": 2,
+            "pages_attempted": 2
+          }
+        ]
       },
-      "snapshot_sha256": null,
+      "snapshot_sha256": "18d4861b388ff72d55f39eecd2743944cc9425982d0a8818ddbdf26925a6fd6f",
       "artifact_url": null,
       "run_url": null,
-      "review_status": "unreviewed",
+      "review_status": "in_review",
       "published_pr": null,
       "supersedes": null,
       "superseded_by": null

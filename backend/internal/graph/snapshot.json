@@ -10581,9 +10581,16 @@
       "summary": "Workforce communication and operations software for frontline and remote worksites.",
       "website": "https://www.coconnectapp.com/",
       "source": "https://www.coconnectapp.com/About.dc.html",
-      "logo": "",
-      "logo_source": "",
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/logos/co-connect-app.png",
+      "logo_source": "https://www.coconnectapp.com/",
       "profile_facts": [
+        {
+          "key": "company-reported-founding-year",
+          "label": "Company-reported founding year",
+          "value": "The company's homepage metadata lists 2020. The legal entity was active in 2018; the company date and legal registration date describe different evidence and neither establishes when the app launched.",
+          "source": "https://www.coconnectapp.com/",
+          "reviewed_at": "2026-11-30"
+        },
         {
           "key": "registered-entity",
           "label": "Registered entity",
@@ -10606,7 +10613,26 @@
           "reviewed_at": "2026-11-29"
         }
       ],
-      "socials": [],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Co Connect App)",
+          "url": "https://www.linkedin.com/company/coconnectapp",
+          "source": "https://www.coconnectapp.com/",
+          "reviewed_at": "2026-11-30"
+        },
+        {
+          "label": "Facebook (linked by Co Connect App)",
+          "url": "https://www.facebook.com/CoConnectAppAU",
+          "source": "https://www.coconnectapp.com/",
+          "reviewed_at": "2026-11-30"
+        },
+        {
+          "label": "YouTube (linked by Co Connect App)",
+          "url": "https://www.youtube.com/@coconnectapp",
+          "source": "https://www.coconnectapp.com/",
+          "reviewed_at": "2026-11-30"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -30018,6 +30044,16 @@
       "note": "Tiliter said Investec Emerging Companies led through IEC Australia Fund I, with Eleanor Venture and Cornell University participating. The issuer does not state the stage, currency or exact close date. Cornell also reported a 2019 Grow-NY competition award; disbursement and any overlap with its later participation are not established."
     },
     {
+      "startup_id": "startup:totex-energy",
+      "id": "totex-energy-2026-vic-energytech-market-ready-support-grant",
+      "stage": "Grant award (non-equity)",
+      "amount": 50000,
+      "currency": "AUD",
+      "source": "https://www.energy.vic.gov.au/about-energy/news/news-stories/energytech-sector-grants-power-victorian-innovation",
+      "note": "DEECA named Totex Energy among six recipients of individual equity-free EnergyTech Market Ready Support 2026 grants of A$50,000. This is the same award already described on the profile, not another payment, the full cohort budget or a Startmate financing event. Award and transfer dates were not stated.",
+      "stage_normalised": "Grant"
+    },
+    {
       "startup_id": "startup:uipath",
       "id": "uipath-2021-series-f",
       "stage": "Series F",
@@ -31927,10 +31963,10 @@
     },
     {
       "startup_id": "startup:totex-energy",
-      "title": "Victoria names Totex Energy as a grant recipient",
+      "title": "Totex Energy — Grant award (non-equity)",
       "url": "https://www.energy.vic.gov.au/about-energy/news/news-stories/energytech-sector-grants-power-victorian-innovation",
       "published_on": "",
-      "kind": "grant announcement"
+      "kind": "funding source"
     },
     {
       "startup_id": "startup:totex-energy",
