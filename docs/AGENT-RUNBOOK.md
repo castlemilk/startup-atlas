@@ -198,6 +198,16 @@ starts on the exact new host and extracts metadata. This is not live crawl
 evidence. The transport rejects the same unexpected cross-host redirect before
 any destination request.
 
+### Branded artwork in company navigation
+
+With explicitly enabled company logo capture, placement in a header or nav is
+not enough when an image label describes an object or scene containing a logo.
+Leave these page-image leads `not_fetched` with the label and reason intact; a
+reviewer can still inspect the evidence. In the saved Run 54 Wise homepage,
+this skips an illustration of payment cards without losing the separately
+declared logo. The existing capture cap and asset host rules still apply.
+Default company-profile observation and partner logo capture are unchanged.
+
 ### Issuer roster logo leads
 
 For a saved [Google ANZ accelerator roster](https://startup.google.com/programs/accelerator/australia-new-zealand/)

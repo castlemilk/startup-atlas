@@ -965,6 +965,49 @@ class WorkflowTests(unittest.TestCase):
             outside = next(row for row in result['company_logo_candidates'] if 'Australian' in row['url'])
             self.assertEqual(outside['reason'], 'Logo outside site branding requires separate review')
 
+    def test_company_logo_capture_does_not_fetch_branded_product_art(self):
+        # Run 54: the Wise nav alt explicitly describes payment cards rather
+        # than a standalone logo. Preserve the observation without fetching it.
+        home = 'https://wise.com/'
+        mark = home + 'public-resources/assets/logos/wise-personal/logo.png'
+        promo = home + 'public-resources/assets/global-navigation/gn_personal_eda.webp'
+        lockup = home + 'brand/lockup.svg'
+        html = b'''<html><head>
+        <script type="application/ld+json">{"@type":"Organization","name":"Wise","url":"https://wise.com","logo":"/public-resources/assets/logos/wise-personal/logo.png"}</script>
+        </head><body><nav>
+        <img src="/public-resources/assets/global-navigation/gn_personal_eda.webp" alt="Wise payment cards in bright green featuring the Wise logo, a chip, and a contactless symbol.">
+        <a href="/"><img src="/brand/lockup.svg" alt="Wordmark with the Wise logo"></a>
+        </nav></body></html>'''
+        page = {'status': 'ok', 'final_url': home, **crawl.extract_page(html, home, company_name='Wise')}
+        calls = []
+        def request(url, host, **kwargs):
+            calls.append(url)
+            return 200, {}, b'<svg>' + url.encode() + b'</svg>', url
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = crawl.stage_logo_candidates([{'name': 'Wise', 'pages': [page]}],
+                types.SimpleNamespace(out=Path(tmp), logo_limit=2),
+                types.SimpleNamespace(request=request), subject='company')
+        self.assertEqual(calls, [mark, lockup])
+        by_url = {row['url']:row for row in rows}
+        self.assertEqual(by_url[promo]['status'], 'not_fetched')
+        self.assertEqual(by_url[promo]['reason'], 'Image label describes artwork containing a logo')
+        self.assertIn('payment cards', by_url[promo]['evidence']['alt'])
+        self.assertTrue(by_url[promo]['review_required'])
+        self.assertEqual(by_url[lockup]['status'], 'captured')
+
+    def test_company_logo_label_distinguishes_a_mark_from_a_scene(self):
+        # Independent Run 54 examples: a team photo and a sponsored stadium
+        # scene should not become logos even after a layout puts them in nav.
+        for alt, expected in (
+            ('Large group of smiling people wearing black ARKEUS polo shirts posing outside a building, holding a sign with the ARKEUS logo.', True),
+            ('A packed stadium crowd at a Rabbitohs game, with the Puralink logo on the big screen', True),
+            ('Puralink logo with transparent background', False),
+            ('Wise logo showing the new brand colours', False),
+            ('', False),
+        ):
+            with self.subTest(alt=alt):
+                self.assertEqual(crawl.logo_depicted_in_artwork({'alt': alt}), expected)
+
     def test_company_logo_asset_hosts_and_document_scopes_still_gate_capture(self):
         home = 'https://example.com/'
         external = 'https://cdn.example.org/official.svg'

@@ -2807,6 +2807,18 @@ def logo_capture_coverage(results, candidates):
     return coverage
 
 
+def logo_depicted_in_artwork(evidence):
+    """Recognize labels that describe a scene or object containing the mark."""
+    before_logo = re.split(r'\blogo\b', evidence.get('alt', ''), maxsplit=1, flags=re.I)
+    if len(before_logo) != 2:
+        return False
+    return bool(re.search(
+        r'\b(?:artwork|booth|cards?|cover|crowd|landscape|people|photo|screen|sign|stadium|text)\b'
+        r'.*\b(?:with|featuring|features|showing|shows|displaying|displays|bearing)\b',
+        before_logo[0], re.I,
+    ))
+
+
 def stage_logo_candidates(results,args,transport,progress=None,*,subject='partner'):
     """Capture candidate bytes from the reviewed site or its explicitly approved asset hosts.
 
@@ -2830,6 +2842,9 @@ def stage_logo_candidates(results,args,transport,progress=None,*,subject='partne
                       and not any((item.get('evidence') or {}).get(key)
                                   for key in ('home_link', 'in_header_or_nav', 'in_footer'))):
                     row['reason']='Logo outside site branding requires separate review'
+                elif (subject=='company' and item['kind']=='page-logo-image'
+                      and logo_depicted_in_artwork(item.get('evidence') or {})):
+                    row['reason']='Image label describes artwork containing a logo'
                 elif not item['same_host'] and (urlsplit(item['url']).hostname or '').lower() not in entry.get('asset_hosts',[]): row['reason']='External asset host requires separate review'
                 elif accepted>=args.logo_limit: row['reason']='Per-site candidate limit reached'
                 elif attempts>=max_attempts: row['reason']='Per-site attempt limit reached'
