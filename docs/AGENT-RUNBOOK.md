@@ -36,6 +36,16 @@ The local stdio MCP can be driven directly over JSON-RPC (`node backend/mcp/serv
 
 Run `npm run crawl -- partners --follow 0` to discover directory leads and `npm run crawl -- logos --approved data/partner-logo-seeds.csv --partners-only --follow 0 --logo-limit 3` to stage candidates. Approved websites can omit a Wikidata ID for crawling; identity import still requires one. Allow additional CDN hosts only when independently identified on the official organisation page. Candidate order prioritises structured/metadata logos and header logos over favicons, so the limit fetches the real logo first. For headshots, run `npm run crawl -- portraits --approved data/company-profile-seeds.csv --follow 2`: it runs the company-profiles crawl and then fetches portrait bytes for professional-bio headshot candidates under the same host rules. Publication of any captured logo or portrait goes through the reviewed asset pipeline in `docs/MCP-ASSETS.md` (`atlas_assets.py` review gate → `scripts/publish_asset.py`); unreviewed captures never enter Git.
 
+### Issuer founder social cards
+
+A company-profile crawl can now emit `founder-social-card` review leads when
+an approved issuer page is self-canonical and links an exact existing founder
+name and explicit founder role to a LinkedIn profile. Duplicate responsive
+cards collapse; conflicting profile references for a name or conflicting names
+for a profile are withheld. The recorded URL is evidence from the issuer,
+not an independently verified profile. No destination request, identity merge,
+or publication is performed. Older artifacts can lack these observations.
+
 ### Partner landing selection
 
 Within the same follow budget and eligible same-host links, direct root team
