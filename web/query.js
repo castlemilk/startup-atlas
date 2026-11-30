@@ -66,7 +66,7 @@ const EXAMPLES = [
   },
   {
     label: 'Startups a partner supports',
-    sql: "SELECT source AS partner, COUNT(*) AS startups FROM edges WHERE kind = 'supports' GROUP BY source ORDER BY startups DESC LIMIT 10",
+    sql: "SELECT source AS partner, COUNT(*) AS startups FROM edges WHERE kind IN ('supports', 'listed_in_portfolio') GROUP BY source ORDER BY startups DESC LIMIT 10",
   },
 ];
 

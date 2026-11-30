@@ -37,7 +37,8 @@ function money(value, currency, amountText) {
 function relationshipLabel(entity, edge, other) {
   switch (edge.kind) {
     case 'founded': return entity.kind === 'person' ? 'Founded' : 'Founder';
-    case 'supports': return entity.kind === 'startup' ? 'Listed in portfolio' : 'Portfolio company';
+    case 'supports':
+    case 'listed_in_portfolio': return entity.kind === 'startup' ? 'Listed in portfolio' : 'Portfolio company';
     case 'team_member':
     case 'employment': return edge.description || 'Reported team role';
     case 'offers': return entity.kind === 'programme' ? 'Programme operator' : 'Programme';
