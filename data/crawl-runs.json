@@ -12383,21 +12383,29 @@
       "claimed_by": "smilk",
       "claimed_at": "2026-11-30T03:33:34Z",
       "lease_expires_at": "2026-11-30T04:03:34Z",
-      "status": "claimed",
-      "started_at": "2026-11-30T03:33:34Z",
-      "finished_at": null,
+      "status": "failed",
+      "started_at": "2026-11-30T03:36:15Z",
+      "finished_at": "2026-11-30T03:36:15Z",
       "outcome": {
-        "sources_attempted": 0,
+        "sources_attempted": 1,
         "sources_succeeded": 0,
-        "sources_failed": 0,
+        "sources_failed": 1,
         "candidates_discovered": 0,
-        "coverage_reference": null,
-        "notes": "Owner-requested backfill on exact approved Totex homepage; local private snapshot, same-host related pages and assets only. No additional asset hosts or production writes."
+        "coverage_reference": "research/crawl/latest-company-profiles.json",
+        "notes": "Official homepage exceeded the unchanged transport response size limit. No related page or logo fetched and no retry. Other public Totex articles and published company profile were reviewed separately; they are not results of this crawl.",
+        "sources": [
+          {
+            "source": "Totex Energy",
+            "status": "failed",
+            "pages_ok": 0,
+            "pages_attempted": 1
+          }
+        ]
       },
-      "snapshot_sha256": null,
+      "snapshot_sha256": "a9f7d268a8edca109e01b677dcf05c9daafe17b7ee454aa3e282a7f55bf59e5a",
       "artifact_url": null,
       "run_url": null,
-      "review_status": "unreviewed",
+      "review_status": "reviewed",
       "published_pr": null,
       "supersedes": null,
       "superseded_by": null

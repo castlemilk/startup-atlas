@@ -749,3 +749,15 @@ test('Blunge keeps the sourced year and four named LinkedIn links without resolv
     assert.ok(graph.edges.some(row => row.from === founder.id && row.to === company.id && row.kind === 'founded'));
   }
 });
+
+test('Totex publishes sourced company identity and competition news without a new financing event', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'startup:totex-energy';
+  const company = graph.entities.find(row => row.id === id);
+  assert.equal(company.founded_year, 2023);
+  assert.equal(company.socials[0].url, 'https://www.linkedin.com/company/totex/');
+  assert.match(company.profile_facts.find(row => row.key === 'apac-energy-transition-challenge-2026').value, /No cash award or investment was disclosed/);
+  assert.deepEqual(graph.articles.filter(row => row.startup_id === id && row.kind === 'competition result').map(row => row.published_on), ['2026-07-08']);
+  assert.equal(graph.funding_rounds.filter(row => row.startup_id === id).length, 1);
+  assert.ok(!company.logo);
+});
