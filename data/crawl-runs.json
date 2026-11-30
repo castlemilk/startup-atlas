@@ -12305,6 +12305,50 @@
       "superseded_by": null,
       "supersedes": null,
       "version": 1
+    },
+    {
+      "version": 1,
+      "run_id": "crawl-20261130-company-profiles-01",
+      "mode": "company-profiles",
+      "scope": {
+        "source_ids": [
+          "Co Connect App"
+        ],
+        "seed_file": "data/company-profile-seeds.csv",
+        "seed_sha256": "9ea8e28713ba604262b330fd1b1d48e81c74e7901fc9cbd83f0d86523c27e596"
+      },
+      "args": {
+        "limit": 1,
+        "follow": 2,
+        "delay": 2,
+        "stage_company_logos": true,
+        "logo_limit": 2
+      },
+      "catalogue_revision": "e83c10b3be98c17498ac94c559913aafe326b507",
+      "source_revisions": {
+        "Co Connect App": "9ea8e28713ba604262b330fd1b1d48e81c74e7901fc9cbd83f0d86523c27e596"
+      },
+      "claimed_by": "smilk",
+      "claimed_at": "2026-11-30T03:13:32Z",
+      "lease_expires_at": "2026-11-30T03:43:32Z",
+      "status": "claimed",
+      "started_at": "2026-11-30T03:13:32Z",
+      "finished_at": null,
+      "outcome": {
+        "sources_attempted": 0,
+        "sources_succeeded": 0,
+        "sources_failed": 0,
+        "candidates_discovered": 0,
+        "coverage_reference": null,
+        "notes": "Owner requested bounded backfill. Exact official homepage; private local research/crawl/latest-company-profiles.json; no published asset or credentials."
+      },
+      "snapshot_sha256": null,
+      "artifact_url": null,
+      "run_url": null,
+      "review_status": "unreviewed",
+      "published_pr": null,
+      "supersedes": null,
+      "superseded_by": null
     }
   ],
   "version": 1
