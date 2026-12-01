@@ -541,8 +541,10 @@ currencies or turn cumulative funding, valuation or a cap into a round.
 
 Run `node scripts/company-finance-coverage.mjs check data/graph.json BASE_SHA`
 on the regenerated graph. PR and Pages checks fail if a retained company
-loses its country facet entirely or stops being plottable in a previously
-supported currency. Denominator increases alone never fail that check.
+leaves its previous country facet, including a move to another country
+or to the distinct Multiple headquarters bucket, or stops being plottable
+in a previously supported currency. Denominator increases and a city
+correction within the same country alone never fail that check.
 Review a justified reclassification or removal explicitly with its evidence
 rather than retaining a false figure to satisfy the guard. Coverage checks
 reuse the UI predicates and need only Node and the local graph; no network,

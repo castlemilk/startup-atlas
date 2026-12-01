@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
+import {filterCompanies, indexCompanies} from '../web/atlas-exploration.js';
 import {gapScopes, inventory, regressions} from '../scripts/company-finance-coverage.mjs';
 
 const source = 'https://example.com/evidence';
@@ -43,4 +44,26 @@ test('reviewed Australian repairs retain country and distinct reported currencie
   const map = inventory(JSON.parse(readFileSync(new URL('../data/graph.json',import.meta.url))));
   assert.deepEqual(map.get('startup:advanced-navigation'),{country:'AU', currencies:['AUD','USD']});
   assert.deepEqual(map.get('startup:amber-electric'),{country:'AU', currencies:['AUD','EUR']});
+});
+
+
+test('retained companies leaving their exact country filter are flagged even with a new nonempty facet', () => {
+  const asGraph = entity => ({entities:[entity], funding_rounds:[]});
+  const au = asGraph(company('atlas-example',[fact('Sydney, Australia')]));
+  const visibleInAustralia = graph =>
+    filterCompanies(graph.entities, indexCompanies(graph), {countries:['AU']}).map(row=>row.id);
+  assert.deepEqual(visibleInAustralia(au), ['startup:atlas-example']);
+  for (const [location, label, code] of [
+    ['San Francisco, United States','Headquarters','US'],
+    ['Sydney, Australia and London, United Kingdom','Co-headquarters','multiple'],
+  ]) {
+    const next = asGraph(company('atlas-example',[fact(location,label)]));
+    assert.deepEqual(visibleInAustralia(next), []);
+    assert.deepEqual(regressions(inventory(au),inventory(next)),
+      [`startup:atlas-example: headquarters filter changed from AU to ${code}`]);
+  }
+  const same = asGraph(company('atlas-example',[fact('Melbourne, Australia')]));
+  assert.deepEqual(visibleInAustralia(same), visibleInAustralia(au));
+  assert.deepEqual(regressions(inventory(au), inventory(same)), []);
+  assert.deepEqual(regressions(inventory(asGraph(company('atlas-example'))), inventory(au)), []);
 });
