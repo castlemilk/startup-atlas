@@ -77,6 +77,21 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.advancednavigation.com/news'},
     {'id': 'diraq-news', 'name': 'Diraq',
      'url': 'https://www.diraq.com/newsdesk'},
+    # Fifth #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Arkeus's listing is titled "News | Arkeus" and
+    # carries its own releases and raise coverage, including its
+    # A$25 million Series A; Arlula's listing is titled "Arlula
+    # News & Updates" and carries its own announcement "Arlula
+    # Raises $3.4m to Reshape Earth Observation Data
+    # Infrastructure". Go1, JigSpace, Accelo, Amber Electric and
+    # Cortical Labs were checked and deliberately not added: none
+    # serves a newsroom listing at /news on its own domain (404,
+    # or releases distributed only via PR Newswire in Go1's case).
+    {'id': 'arkeus-news', 'name': 'Arkeus',
+     'url': 'https://arkeus.com/news'},
+    {'id': 'arlula-news', 'name': 'Arlula',
+     'url': 'https://arlula.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
