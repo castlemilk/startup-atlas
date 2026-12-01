@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated_at": "2026-12-01T20:45:31Z",
-  "source_revision": "d67f1b84",
+  "source_revision": "9d20e673",
   "entities": {
     "partner:17sigma": {
       "name": "17Sigma",
@@ -3967,6 +3967,15 @@
       "external_ids": {
         "linkedin": "linkedin.com/in/berlinrajm"
       }
+    },
+    "person:bernhard-seefeld": {
+      "name": "Bernhard Seefeld",
+      "kind": "person",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-01T20:45:31Z"
     },
     "person:beto-de-castro-moreira": {
       "name": "Beto de Castro Moreira",
@@ -8267,6 +8276,15 @@
         "linkedin": "linkedin.com/in/tom-mckenzie-dev"
       }
     },
+    "person:tony-espinoza": {
+      "name": "Tony Espinoza",
+      "kind": "person",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-01T20:45:31Z"
+    },
     "person:tristan-shannon": {
       "name": "Tristan Shannon",
       "kind": "person",
@@ -9928,10 +9946,13 @@
       "name": "Common Fabric",
       "kind": "startup",
       "aliases": [],
-      "identity_key": null,
-      "identity_basis": "name-only",
+      "identity_key": "commonfabric.com",
+      "identity_basis": "website-host",
       "merged_from": [],
-      "updated_at": "2026-12-01T20:45:31Z"
+      "updated_at": "2026-12-01T20:45:31Z",
+      "external_ids": {
+        "linkedin": "linkedin.com/company/commonfabric"
+      }
     },
     "startup:consensus": {
       "name": "Consensus",
