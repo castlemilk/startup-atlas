@@ -166,8 +166,23 @@ Owner: subagent B. Pure functions; no other file edits except its tests.
  "confidence": 0.65,
  "confidence_basis": {"sources": 1, "source_types": ["secondary"],
    "agreement": false, "inferred": false},
- "stale": false}
+ "stale": false,
+ "validity": {"valid_from": null, "valid_to": null,
+   "status": "unknown", "superseded_by": null}}
 ```
+
+### Validity (#71)
+
+Every edge also carries a `validity` object: `valid_from` / `valid_to`
+(ISO dates or `null`), `status` (`current`, `historical`, `disputed` or
+`unknown`) and `superseded_by` (the replacing relationship's description,
+or `null`). A reviewed relationship record may declare bounds, a status
+or a supersession; the builder validates the declaration (parseable
+dates, `valid_to` not before `valid_from`, known status) and derives an
+undeclared status — a past `valid_to` or a supersession reads
+`historical`, any other declaration reads `current`. Silence is the
+explicit `unknown`: an old self-reported claim never reads as a current
+entitlement merely because nothing superseded it in the data.
 
 ## 3. Extended schema + graph builder — `scripts/make-graph.py`, `scripts/backfill_structured_fields.py`
 

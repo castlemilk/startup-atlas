@@ -37,6 +37,10 @@ const enrich=(edge,verified)=>{
   edge.confidence=Math.round(confidence*100)/100;
   edge.confidence_basis={sources:1,source_types:[type],agreement:false,inferred:false};
   edge.stale=lastVerified===null||(Date.parse(todayUTC)-Date.parse(lastVerified))/86400000>90;
+  // #71 validity, mirroring scripts/make-graph.py: web/relationships.js
+  // declares no validity bounds for these relations, so the status is
+  // the explicit 'unknown' — never an implied 'current'.
+  edge.validity={valid_from:null,valid_to:null,status:'unknown',superseded_by:null};
   return edge;
 };
 for(const [partner,relationships] of Object.entries(partnerRelationships)) {

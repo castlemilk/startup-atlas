@@ -103,7 +103,9 @@ test('canonical source readers retain exact Unicode identity, record digest and 
   // generated graph document now carries version 2 plus per-edge
   // freshness/confidence fields, so its bytes — and only its bytes —
   // changed; the authoritative record digest above remains unchanged.
-  assert.equal(localRead.revision, '3384bfbd11d6f28317af203cce644012dc5dadd2cb5ce8967bcdf352d77e9180');
+  // Updated again for #71: every generated graph edge now also carries a
+  // validity object, changing the graph document's bytes the same way.
+  assert.equal(localRead.revision, 'a19216b22e6d423a9558f82bc44994f5a403603737cd07884489fc300ae94e04');
   assert.equal(hostedRead.revision, fixture.main_revision);
   assert.notEqual(localRead.revision, hostedRead.revision);
   assert.equal(`startup:${startupSlug(record.name)}`, id);
