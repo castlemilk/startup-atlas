@@ -348,6 +348,19 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   ]);
   assert.equal(brighte.lead_investor, 'Grok Ventures');
   assert.deepEqual(brighte.participants, ['Qualgro', 'Airtree Ventures', 'Skip Capital']);
+  assert.match(figures.get('amber-electric-2019-seed').note, /September 2019/);
+  assert.match(figures.get('amber-electric-2020-series-a').note, /2020 event/);
+  const amber = graph.funding_rounds.filter(r => r.startup_id === 'startup:amber-electric')
+    .map(r => [r.id, r.announced_on ?? r.event_on, r.amount, r.currency]);
+  assert.deepEqual(amber, [
+    ['amber-electric-2019-seed', undefined, 2.5e6, 'AUD'],
+    ['amber-electric-2020-series-a', undefined, undefined, undefined],
+    ['amber-electric-2021-series-b', '2021-05-25', 20e6, 'AUD'],
+    ['amber-electric-2024-series-c', '2024-01-31', 29e6, 'AUD'],
+    ['amber-electric-2025-international-investment', '2025-09-30', 10e6, 'AUD'],
+    ['amber-electric-2025-series-d', '2025-06-04', 45e6, 'AUD'],
+    ['amber-electric-2026-series-e', '2026-09-21', 49e6, 'EUR'],
+  ]);
   assert.deepEqual(history('startup:blinq'), [
     ['blinq-2022-seed', '2022-05-17', 5e6, 'AUD'],
     ['blinq-2025-series-a', '2025-05-06', 25e6, 'USD'],
