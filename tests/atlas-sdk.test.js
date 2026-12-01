@@ -293,7 +293,7 @@ test('treemap loading preserves every disabled native and SDK control until data
   share.addEventListener('click', () => { counts.share++; });
   for (const step of [
     { ref: 'Find a company', action: 'setValue', args: ['Canva'] },
-    { ref: 'Size by', action: 'setValue', args: ['Funding announcement'] },
+    { ref: 'Size by', action: 'setValue', args: ['Latest funding announcement'] },
     { ref: 'Presentation', action: 'setValue', args: ['List'] },
     { ref: 'Filters', action: 'press' },
     { ref: 'Reset exploration', action: 'press' },
@@ -314,7 +314,7 @@ test('treemap loading preserves every disabled native and SDK control until data
   assert.equal(document.querySelector('ui-select-item[value="market-cap"]').hasAttribute('disabled'), true);
   const result = await atlasUIAgent.act({ steps: [
     { ref: 'Find a company', action: 'setValue', args: ['Canva'] },
-    { ref: 'Size by', action: 'setValue', args: ['Funding announcement'] },
+    { ref: 'Size by', action: 'setValue', args: ['Latest funding announcement'] },
     { ref: 'Presentation', action: 'setValue', args: ['List'] },
     { ref: 'Reset exploration', action: 'press' },
     { ref: 'Share view', action: 'press' },
