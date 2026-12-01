@@ -330,10 +330,11 @@ test('founder index covers the published graph without inventing photos (#415)',
   assert.deepEqual(index.get('startup:blunge').map(founder=>[founder.initials,founder.photo]).sort(),[['MN',''],['PS','./assets/portraits/petro-salema.png'],['SD',''],['TC','']]);
   assert.deepEqual(index.get('startup:rainstick').map(founder=>[founder.initials,founder.photo]).sort(),[['DL','./assets/portraits/darryl-lyons.png'],['MB','./assets/portraits/mic-black.png']]);
   assert.deepEqual(index.get('startup:rossops').map(founder=>[founder.initials,founder.photo]).sort(),[['JW','./assets/portraits/joshua-wyllie.png'],['LE','./assets/portraits/lo-c-estier.png']]);
-  assert.equal(entries.filter(founder=>founder.photo).length,137,'photo entries match the graph-held portraits');
-  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,133,'across 133 distinct people');
-  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,67,'across 67 companies');
+  assert.equal(entries.filter(founder=>founder.photo).length,141,'photo entries match the graph-held portraits');
+  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,137,'across 137 distinct people');
+  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,68,'across 68 companies');
   assert.deepEqual(index.get('startup:baseten').map(founder=>[founder.initials,founder.photo]).sort(),[['AH','./assets/portraits/amir-haghighat.png'],['PG','./assets/portraits/pankaj-gupta.png'],['PH','./assets/portraits/phil-howes.png'],['TS','./assets/portraits/tuhin-srivastava.png']]);
+  assert.deepEqual(index.get('startup:bioticsai').map(founder=>[founder.initials,founder.photo]).sort(),[['CS','./assets/portraits/chaskin-saroff.png'],['HE','./assets/portraits/hisham-elgammal.png'],['RB','./assets/portraits/robhy-bustami.png'],['SK','./assets/portraits/salman-khan.png']]);
   assert.deepEqual(index.get('startup:partly').map(founder=>[founder.initials,founder.photo]).sort(),[['EJ',''],['LF','./assets/portraits/levi-fawcett.png'],['MS',''],['NT','./assets/portraits/nathan-taylor.png']]);
   assert.deepEqual(index.get('startup:akeneo').map(founder=>[founder.initials,founder.photo]).sort(),[['BJ','./assets/portraits/benoit-jacquemont.png'],['FD',''],['ND',''],['YK','']]);
   assert.deepEqual(index.get('startup:facere-ai').map(founder=>[founder.initials,founder.photo]),[['BR','']]);
