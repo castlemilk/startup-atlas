@@ -10,11 +10,17 @@ export function inventory(graph) {
   const rounds = new Map();
   for (const round of graph.funding_rounds ?? []) {
     if (!dimensions.has(round.startup_id) || !comparableEvent(round, 'funding')) continue;
-    if (!rounds.has(round.startup_id)) rounds.set(round.startup_id, new Set());
-    rounds.get(round.startup_id).add(round.currency);
+    if (!rounds.has(round.startup_id)) rounds.set(round.startup_id, new Map());
+    const companyRounds = rounds.get(round.startup_id);
+    if (!companyRounds.has(round.currency)) companyRounds.set(round.currency, new Set());
+    if (typeof round.id === 'string' && round.id.trim()) {
+      companyRounds.get(round.currency).add(round.id);
+    }
   }
-  return new Map([...dimensions].map(([id, {country}]) =>
-    [id, {country, currencies:[...(rounds.get(id) ?? [])].sort()}]));
+  return new Map([...dimensions].map(([id, {country}]) => {
+    const roundIds = rounds.get(id) ?? new Map();
+    return [id, {country, currencies:[...roundIds.keys()].sort(), roundIds}];
+  }));
 }
 
 export function gapScopes(companies) {
@@ -41,7 +47,16 @@ export function regressions(before, after) {
       lost.push(`${id}: headquarters filter changed from ${prior.country} to ${next.country}`);
     }
     for (const currency of prior.currencies) {
-      if (!next.currencies.includes(currency)) lost.push(`${id}: no longer has a plottable ${currency} funding event`);
+      if (!next.currencies.includes(currency)) {
+        lost.push(`${id}: no longer has a plottable ${currency} funding event`);
+        continue;
+      }
+      // An unrelated round in the same currency must not mask lost history.
+      for (const roundId of prior.roundIds.get(currency)) {
+        if (!next.roundIds.get(currency).has(roundId)) {
+          lost.push(`${id}: no longer has plottable ${currency} funding round ${roundId}`);
+        }
+      }
     }
   }
   return lost.sort();
