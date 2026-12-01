@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {filterCompanies, indexCompanies} from '../web/atlas-exploration.js';
 import {gapScopes, inventory, regressions} from '../scripts/company-finance-coverage.mjs';
+import {comparableEvent, fundingPlotGaps} from '../web/treemap-model.js';
 
 const source = 'https://example.com/evidence';
 const company = (id, profile_facts = []) => ({id:`startup:${id}`, kind:'startup', profile_facts});
@@ -27,6 +28,23 @@ test('exact UI predicates reject raw intake location, undated, invalid, unsource
   assert.deepEqual(gapScopes(rows).map(s=>[s.scope_id,s.uncovered_ids]),[
     ['startup-hq-filter',['startup:raw']], ['startup-plottable-funding',['startup:dual','startup:raw']],
   ]);
+});
+
+test('round diagnostics agree with the exact plot predicate without treating event_on as announcement', () => {
+  const valid = round('fixture','good');
+  const cases = [
+    [valid, []],
+    [{...valid, announced_on:'2025-02-30'}, ['announced_on']],
+    [{...valid, announced_on:'2025-05', event_on:'2025-05-19'}, ['announced_on']],
+    [{...valid, amount:'100'}, ['amount']],
+    [{...valid, currency:'aud', source:'http://example.com'}, ['currency','source']],
+    [{...valid, source:'', amount:0, currency:'', announced_on:null},
+      ['announced_on','amount','currency','source']],
+  ];
+  for (const [event, fields] of cases) {
+    assert.deepEqual(fundingPlotGaps(event), fields);
+    assert.equal(comparableEvent(event, 'funding'), fields.length === 0);
+  }
 });
 
 test('new gaps are queue work, not losses; retained profiles cannot silently lose HQ or a currency', () => {
