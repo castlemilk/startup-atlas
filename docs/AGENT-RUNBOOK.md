@@ -575,3 +575,14 @@ matched subjects suppress that person's observation. These are review leads,
 not verified roster changes. The reduced Common Fabric replay recovered three
 explicit names previously dropped; the company LinkedIn observation still
 passes and unrelated, redirected, malformed and over-limit inputs remain out.
+
+### Company logo review handoff
+
+The existing crawl's `review-queue-summary.md` artifact has a Company logos
+section. Its denominator is the input graph's startups, not only seeded sites.
+For missing sourced logos it distinguishes not included, unsuccessful homepage,
+no candidate, discovered without staging, not fetched, failed fetch and captured
+awaiting review. Use a listed capture's digest to locate the staged bytes in
+the same artifact. A successful capture does not authorize publication; use
+the existing identity, image and reuse review before applying the asset.
+No runnable crawl command or publication permission is added by this report.
