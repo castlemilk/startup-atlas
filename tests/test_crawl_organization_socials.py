@@ -43,6 +43,37 @@ class OrganizationSocialTests(unittest.TestCase):
         ])
         self.assertEqual(row['organization_claims'], [{'name': COMPANY['name'], 'url': HOME}])
 
+    def test_saved_jigspace_same_as_custom_channel_is_a_review_lead(self):
+        home = 'https://www.jig.com/'
+        linkedin = 'https://www.linkedin.com/company/jigspace'
+        channel = 'https://www.youtube.com/c/JigSpace'
+        subject = {'@type': 'Organization', 'name': 'JigSpace', 'url': home,
+                   'sameAs': [
+                       linkedin, channel, channel + '/', 'https://x.com/jigspace',
+                       'https://www.youtube.com/c/JigSpace/videos',
+                       'https://www.youtube.com/c/JigSpace?feature=share',
+                       'https://www.youtube.com/c/JigSpace#about',
+                       'https://www.youtube.com/c/%4aigSpace',
+                       'https://www.youtube.com/user/JigSpace',
+                       'https://www.youtube.com/playlist',
+                       'https://www.youtube.com/watch',
+                       'https://www.youtube.com:8443/c/JigSpace',
+                       'https://account@www.youtube.com/c/JigSpace',
+                       'https://youtube.com.example/c/JigSpace',
+                       'https://studio.youtube.com/c/JigSpace',
+                   ]}
+        company = {'name': 'JigSpace', 'website': home}
+        foreign = {**subject, 'name': 'Unrelated', 'url': 'https://elsewhere.example/',
+                   'sameAs': ['https://www.youtube.com/c/Unrelated']}
+        parsed = page([subject, foreign], home)
+        self.assertEqual(parsed['profile_social_links'], [])
+        row = crawl.company_profile_observation(company, parsed)
+        self.assertTrue(row['review_required'])
+        self.assertEqual(row['organization_social_claims'], [
+            {'platform': platform, 'url': url, 'source_url': home, 'field': 'Organization.sameAs'}
+            for platform, url in [('LinkedIn', linkedin), ('YouTube', channel)]
+        ])
+
     def test_exact_matching_first_party_subject_required(self):
         link = SOCIALS[0][1]
         sources = [
@@ -88,6 +119,8 @@ class OrganizationSocialTests(unittest.TestCase):
         self.assertEqual([r['url'] for r in row['organization_social_claims']], [valid[i] for i in (0, 2, 3)])
 
     def test_profile_command_records_observations_without_following_them(self):
+        custom_channel = 'https://www.youtube.com/c/CoConnectApp'
+
         class Transport:
             def __init__(self):
                 self.urls = []
@@ -96,7 +129,7 @@ class OrganizationSocialTests(unittest.TestCase):
                 self.urls.append(url)
                 if url != HOME:
                     raise AssertionError(f'Unexpected request to {url}')
-                body = f'<script type="application/ld+json">{json.dumps(org(SOCIALS[0][1]))}</script>'
+                body = f'<script type="application/ld+json">{json.dumps(org([SOCIALS[0][1], custom_channel]))}</script>'
                 return 200, {}, body.encode(), url
 
         with tempfile.TemporaryDirectory() as tmp:
@@ -107,6 +140,7 @@ class OrganizationSocialTests(unittest.TestCase):
             transport = Transport()
             result = crawl.crawl_company_profiles([COMPANY], args, transport)
         self.assertEqual(transport.urls, [HOME])
-        self.assertEqual(result['coverage']['organization_social_observations'], 1)
+        self.assertEqual(result['coverage']['organization_social_observations'], 2)
         only = next(row for row in result['candidates'] if row['kind'] == 'company-profile')
-        self.assertEqual(only['organization_social_claims'][0]['url'], SOCIALS[0][1])
+        self.assertEqual([row['url'] for row in only['organization_social_claims']],
+                         [SOCIALS[0][1], custom_channel])
