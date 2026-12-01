@@ -899,7 +899,20 @@ test('Vercel change detection records the newly listed Matrix partnership (#83)'
   assert.ok(edge, 'expected a Vercel → Matrix programme_relationship edge');
   assert.equal(edge.verification, 'provider_confirmed');
   assert.equal(edge.source, 'https://vercel.com/startups');
-  assert.equal(edge.last_verified, '2026-11-30');
+  assert.equal(edge.last_verified, '2026-12-01');
+});
+
+test('Vercel change detection re-verifies every listed partner on 2026-12-01 (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  // Re-read 2026-12-01: https://vercel.com/startups shows the same 18
+  // wordmarks as the 2026-11-30 read — the 17 recorded partners below plus
+  // the still-unattributed "GP" — so all 17 recorded Vercel edges carry the
+  // 2026-12-01 stamp and no edge exists for "GP".
+  const vercel = graph.edges.filter(e => e.kind === 'programme_relationship' && e.from === 'provider:vercel');
+  assert.equal(vercel.length, 17);
+  assert.ok(vercel.every(e => e.verification === 'provider_confirmed'));
+  assert.ok(vercel.every(e => e.source === 'https://vercel.com/startups'));
+  assert.ok(vercel.every(e => e.last_verified === '2026-12-01'), 'every Vercel edge must carry the 2026-12-01 re-check stamp');
 });
 
 test('AWS Activate change detection re-verifies the credits-page listed providers (#83)', async () => {
@@ -908,11 +921,12 @@ test('AWS Activate change detection re-verifies the credits-page listed provider
     const edge = graph.edges.find(e => e.kind === 'programme_relationship' && e.from === 'provider:amazon-web-services' && e.to === partnerId && e.source === 'https://aws.amazon.com/startups/credits/');
     assert.ok(edge, `expected an AWS Activate credits-page programme_relationship edge for ${partnerId}`);
     assert.equal(edge.verification, 'provider_confirmed');
-    assert.equal(edge.last_verified, '2026-11-30');
+    assert.equal(edge.last_verified, '2026-12-01');
   }
-  // The featured-provider relations could not be re-verified on 2026-11-30:
-  // their recorded source page no longer names them in static text, so they
-  // keep their original 2026-11-12 stamp rather than a borrowed one.
+  // The featured-provider relations could not be re-verified on 2026-11-30
+  // or on the 2026-12-01 re-read: their recorded source page still names no
+  // featured provider in static text, so they keep their original
+  // 2026-11-12 stamp rather than a borrowed one.
   const featured = graph.edges.filter(e => e.kind === 'programme_relationship' && e.from === 'provider:amazon-web-services' && e.source === 'https://startups.aws.com/lp/aws-activate-provider');
   assert.ok(featured.length >= 5, 'expected the featured Activate Provider edges to remain');
   assert.ok(featured.every(e => e.last_verified === '2026-11-12'), 'featured-provider edges must keep their unverified-since 2026-11-12 stamp');
@@ -967,5 +981,5 @@ test('Vercel change detection records the Emergence Capital Partners listing und
   assert.ok(edge, 'expected a Vercel → emcap (Emergence Capital Partners) programme_relationship edge');
   assert.equal(edge.verification, 'provider_confirmed');
   assert.equal(edge.source, 'https://vercel.com/startups');
-  assert.equal(edge.last_verified, '2026-11-30');
+  assert.equal(edge.last_verified, '2026-12-01');
 });
