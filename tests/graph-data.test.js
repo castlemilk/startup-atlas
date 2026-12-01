@@ -335,6 +335,20 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   assert.ok(!('amount' in figures.get('jigspace-2024-funding-round')));
   assert.deepEqual([figures.get('wayve-2024-series-c').amount, figures.get('wayve-2024-series-c').currency], [1050e6, 'USD']);
   assert.ok(!('amount' in figures.get('wayve-2026-series-d')));
+  const history = id => graph.funding_rounds.filter(r => r.startup_id === id)
+    .sort((a,b) => a.announced_on.localeCompare(b.announced_on))
+    .map(r => [r.id, r.announced_on, r.amount, r.currency]);
+  assert.deepEqual(history('startup:blinq'), [
+    ['blinq-2022-seed', '2022-05-17', 5e6, 'AUD'],
+    ['blinq-2025-series-a', '2025-05-06', 25e6, 'USD'],
+  ]);
+  assert.deepEqual(history('startup:cactos'), [
+    ['cactos-2022-equity-round', '2022-11-29', 2.5e6, 'EUR'],
+    ['cactos-2025-equity-round', '2025-01-31', undefined, undefined],
+    ['cactos-2026-expansion-round', '2026-06-25', 12.5e6, 'EUR'],
+  ]);
+  assert.equal(figures.get('cactos-2025-equity-round').amount_text, 'Over €7 million');
+
   const headline = graph.entities.find(entity => entity.id === 'startup:alloovium');
   assert.ok(headline && !headline.latest_value, 'A programme cap must not set the company headline');
   const alloovium = graph.funding_rounds.filter(round => round.startup_id === 'startup:alloovium');

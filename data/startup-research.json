@@ -12569,7 +12569,52 @@
         }
       ],
       "founded_year": 2018,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://www.oakleycapitalinvestments.com/2025-interim-report/p031-oakley-touring-venture-fund-16952.html",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "blinq-2022-seed",
+          "stage": "Seed",
+          "announced_on": "2022-05-17",
+          "amount_text": "A$5 million",
+          "source": "https://blinq.me/blog/fast-growing-startup-blinq-raises-5m-to-build-simple-shareable-identities-for-anyone-anywhere",
+          "note": "Blinq announced a joint investment from Blackbird and Square Peg. Square Peg calls it Seed (https://www.squarepeg.vc/blog/investment-notes-blinq-5m-seed). No separate legal close day was reported.",
+          "participants": [
+            "Blackbird Ventures",
+            "Square Peg Capital"
+          ],
+          "amount": 5000000,
+          "currency": "AUD",
+          "stage_normalised": "Seed"
+        },
+        {
+          "id": "blinq-2025-series-a",
+          "stage": "Series A",
+          "announced_on": "2025-05-06",
+          "amount_text": "US$25 million",
+          "source": "https://blinq.me/blog/blinq-raises-us-25m-series-a-to-reimagine-the-start-of-every-professional-relationship",
+          "note": "Use the explicit USD headline and announcement dateline, not a translated figure or a presumed close day.",
+          "participants": [
+            "Blackbird Ventures",
+            "Square Peg Capital",
+            "HubSpot Ventures"
+          ],
+          "amount": 25000000,
+          "currency": "USD",
+          "lead_investor": "Touring Capital",
+          "stage_normalised": "Series A"
+        }
+      ],
+      "hq_city": "Melbourne",
+      "hq_country": "Australia"
     },
     {
       "name": "Blixt",
@@ -12780,7 +12825,66 @@
         }
       ],
       "founded_year": 2021,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Helsinki, Finland",
+          "source": "https://cactos.com/about-us",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "cactos-2022-equity-round",
+          "stage": "Funding round (stage undisclosed)",
+          "announced_on": "2022-11-29",
+          "amount_text": "€2.5 million",
+          "source": "https://cactos.com/news/cactos-raised-2-point-5-million-in-funding-to-address-the-energy-transition",
+          "note": "The issuer press release is datelined 29 November 2022; the reposted webpage is labelled 9 February 2023. It also identifies unnamed company founders as participants. No round stage, specific founder cheques or separate close date were reported.",
+          "participants": [
+            "Superhero Capital"
+          ],
+          "amount": 2500000,
+          "currency": "EUR",
+          "stage_normalised": "Unknown"
+        },
+        {
+          "id": "cactos-2025-equity-round",
+          "stage": "Funding round (stage undisclosed)",
+          "announced_on": "2025-01-31",
+          "amount_text": "Over €7 million",
+          "source": "https://cactos.com/news/renowned-us-fund-invests-in-finland-for-the-first-time",
+          "note": "Reported lower bound, not an exact point estimate. Issuer names Union Square Ventures as a participant in Cactos Oy, not necessarily as lead. Separate from the asset-financing vehicle Cactos Fleet Finland.",
+          "participants": [
+            "Union Square Ventures"
+          ],
+          "stage_normalised": "Unknown"
+        },
+        {
+          "id": "cactos-2026-expansion-round",
+          "stage": "Funding round (stage undisclosed)",
+          "announced_on": "2026-06-25",
+          "amount_text": "€12.5 million",
+          "source": "https://tesi.fi/en/news-item/cactos-growth-funding/",
+          "note": "Tesi identifies Union Square Ventures as lead and names these participants. Issuer corroborates the amount and announcement (https://cactos.com/news/cactos-raises-eu12-5-million-to-expand-battery-storage-across-europe). No lettered stage or exact legal close day reported.",
+          "participants": [
+            "JTel Oy",
+            "Rando Ventures Oy",
+            "Tesi",
+            "Hyundai Motor Group",
+            "Silence VC",
+            "FJ Labs"
+          ],
+          "amount": 12500000,
+          "currency": "EUR",
+          "lead_investor": "Union Square Ventures",
+          "stage_normalised": "Unknown"
+        }
+      ],
+      "hq_city": "Helsinki",
+      "hq_country": "Finland"
     },
     {
       "name": "CAIS",

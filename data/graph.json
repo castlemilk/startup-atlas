@@ -13953,6 +13953,15 @@
       "website": "https://blinq.me",
       "source": "https://www.blackbird.vc/portfolio/blinq",
       "founded_year": 2018,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://www.oakleycapitalinvestments.com/2025-interim-report/p031-oakley-touring-venture-fund-16952.html",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -14363,7 +14372,15 @@
       "founded_year": 2021,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Helsinki, Finland",
+          "source": "https://cactos.com/about-us",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -19201,6 +19218,46 @@
     },
     {
       "from": "partner:blackbird-ventures",
+      "to": "startup:blinq",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://blinq.me/blog/blinq-raises-us-25m-series-a-to-reimagine-the-start-of-every-professional-relationship",
+      "round_id": "blinq-2025-series-a",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:blinq",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://blinq.me/blog/fast-growing-startup-blinq-raises-5m-to-build-simple-shareable-identities-for-anyone-anywhere",
+      "round_id": "blinq-2022-seed",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
       "to": "startup:build-club",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -22605,6 +22662,46 @@
       "source": "https://www.squarepeg.vc/portfolio/blinq",
       "first_seen": "2026-11-26",
       "last_verified": "2026-11-26",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:blinq",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://blinq.me/blog/blinq-raises-us-25m-series-a-to-reimagine-the-start-of-every-professional-relationship",
+      "round_id": "blinq-2025-series-a",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:blinq",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://blinq.me/blog/fast-growing-startup-blinq-raises-5m-to-build-simple-shareable-identities-for-anyone-anywhere",
+      "round_id": "blinq-2022-seed",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
       "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
@@ -41772,6 +41869,40 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:blinq",
+      "id": "blinq-2022-seed",
+      "stage": "Seed",
+      "announced_on": "2022-05-17",
+      "amount_text": "A$5 million",
+      "source": "https://blinq.me/blog/fast-growing-startup-blinq-raises-5m-to-build-simple-shareable-identities-for-anyone-anywhere",
+      "note": "Blinq announced a joint investment from Blackbird and Square Peg. Square Peg calls it Seed (https://www.squarepeg.vc/blog/investment-notes-blinq-5m-seed). No separate legal close day was reported.",
+      "participants": [
+        "Blackbird Ventures",
+        "Square Peg Capital"
+      ],
+      "amount": 5000000,
+      "currency": "AUD",
+      "stage_normalised": "Seed"
+    },
+    {
+      "startup_id": "startup:blinq",
+      "id": "blinq-2025-series-a",
+      "stage": "Series A",
+      "announced_on": "2025-05-06",
+      "amount_text": "US$25 million",
+      "source": "https://blinq.me/blog/blinq-raises-us-25m-series-a-to-reimagine-the-start-of-every-professional-relationship",
+      "note": "Use the explicit USD headline and announcement dateline, not a translated figure or a presumed close day.",
+      "participants": [
+        "Blackbird Ventures",
+        "Square Peg Capital",
+        "HubSpot Ventures"
+      ],
+      "amount": 25000000,
+      "currency": "USD",
+      "lead_investor": "Touring Capital",
+      "stage_normalised": "Series A"
+    },
+    {
       "startup_id": "startup:blunge",
       "id": "blunge-2025-nextgen-investment",
       "stage": "Early investment",
@@ -41830,6 +41961,55 @@
         "Rally Ventures",
         "Costanoa Ventures"
       ]
+    },
+    {
+      "startup_id": "startup:cactos",
+      "id": "cactos-2022-equity-round",
+      "stage": "Funding round (stage undisclosed)",
+      "announced_on": "2022-11-29",
+      "amount_text": "€2.5 million",
+      "source": "https://cactos.com/news/cactos-raised-2-point-5-million-in-funding-to-address-the-energy-transition",
+      "note": "The issuer press release is datelined 29 November 2022; the reposted webpage is labelled 9 February 2023. It also identifies unnamed company founders as participants. No round stage, specific founder cheques or separate close date were reported.",
+      "participants": [
+        "Superhero Capital"
+      ],
+      "amount": 2500000,
+      "currency": "EUR",
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:cactos",
+      "id": "cactos-2025-equity-round",
+      "stage": "Funding round (stage undisclosed)",
+      "announced_on": "2025-01-31",
+      "amount_text": "Over €7 million",
+      "source": "https://cactos.com/news/renowned-us-fund-invests-in-finland-for-the-first-time",
+      "note": "Reported lower bound, not an exact point estimate. Issuer names Union Square Ventures as a participant in Cactos Oy, not necessarily as lead. Separate from the asset-financing vehicle Cactos Fleet Finland.",
+      "participants": [
+        "Union Square Ventures"
+      ],
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:cactos",
+      "id": "cactos-2026-expansion-round",
+      "stage": "Funding round (stage undisclosed)",
+      "announced_on": "2026-06-25",
+      "amount_text": "€12.5 million",
+      "source": "https://tesi.fi/en/news-item/cactos-growth-funding/",
+      "note": "Tesi identifies Union Square Ventures as lead and names these participants. Issuer corroborates the amount and announcement (https://cactos.com/news/cactos-raises-eu12-5-million-to-expand-battery-storage-across-europe). No lettered stage or exact legal close day reported.",
+      "participants": [
+        "JTel Oy",
+        "Rando Ventures Oy",
+        "Tesi",
+        "Hyundai Motor Group",
+        "Silence VC",
+        "FJ Labs"
+      ],
+      "amount": 12500000,
+      "currency": "EUR",
+      "lead_investor": "Union Square Ventures",
+      "stage_normalised": "Unknown"
     },
     {
       "startup_id": "startup:canva",
@@ -43943,6 +44123,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:blinq",
+      "title": "Blinq — Series A",
+      "url": "https://blinq.me/blog/blinq-raises-us-25m-series-a-to-reimagine-the-start-of-every-professional-relationship",
+      "published_on": "2025-05-06",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:blinq",
+      "title": "Blinq — Seed",
+      "url": "https://blinq.me/blog/fast-growing-startup-blinq-raises-5m-to-build-simple-shareable-identities-for-anyone-anywhere",
+      "published_on": "2022-05-17",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:blunge",
       "title": "Blunge — Early investment",
       "url": "https://meliora.company/insights/meliora-fuels-startup-innovation",
@@ -44038,6 +44232,27 @@
       "title": "Bugcrowd — Strategic growth financing",
       "url": "https://www.bugcrowd.com/press-release/bugcrowd-secures-102-million-in-strategic-growth-funding-to-scale-ai-powered-crowdsourced-security-platform/",
       "published_on": "2024-02-12",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cactos",
+      "title": "Cactos — Funding round (stage undisclosed)",
+      "url": "https://cactos.com/news/cactos-raised-2-point-5-million-in-funding-to-address-the-energy-transition",
+      "published_on": "2022-11-29",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cactos",
+      "title": "Cactos — Funding round (stage undisclosed)",
+      "url": "https://cactos.com/news/renowned-us-fund-invests-in-finland-for-the-first-time",
+      "published_on": "2025-01-31",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cactos",
+      "title": "Cactos — Funding round (stage undisclosed)",
+      "url": "https://tesi.fi/en/news-item/cactos-growth-funding/",
+      "published_on": "2026-06-25",
       "kind": "funding source"
     },
     {
@@ -45589,6 +45804,8 @@
     "lead_investor 'Tencent Holdings' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tencent' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Touring Capital' for round blinq-2025-series-a (Blinq) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Union Square Ventures' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Union Square Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vitruvian Partners' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
@@ -45663,6 +45880,7 @@
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'FJ Labs' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Fairground' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2016-series-b (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2017-series-c (Culture Amp) has no matching partner lead; participated_in edge skipped",
@@ -45718,6 +45936,8 @@
     "participant 'Hostplus' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Hostplus' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'Huashan Capital One' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'HubSpot Ventures' for round blinq-2025-series-a (Blinq) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hyundai Motor Group' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
@@ -45725,6 +45945,7 @@
     "participant 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Innovation Victoria' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
+    "participant 'JTel Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -45782,6 +46003,7 @@
     "participant 'R+ VC' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'R3I Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
+    "participant 'Rando Ventures Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Rethink Impact' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Ribbit Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -45813,6 +46035,7 @@
     "participant 'Sequoia Capital Global Equities' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia China' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Sierra Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round airwallex-2020-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
@@ -45822,6 +46045,7 @@
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
+    "participant 'Superhero Capital' for round cactos-2022-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates, Inc.' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -45838,6 +46062,7 @@
     "participant 'Tencent' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tesi' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Third Point Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Thistledown Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
@@ -45852,6 +46077,7 @@
     "participant 'Uber' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Ultratech Capital Partners' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'UniSuper' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
+    "participant 'Union Square Ventures' for round cactos-2025-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'University of New South Wales' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
