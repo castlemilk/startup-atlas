@@ -1423,6 +1423,24 @@ def summarise_jsonld(value):
     out=[]
     if '@graph' in value: out.extend(summarise_jsonld(value['@graph']))
     selected={k:v for k,v in value.items() if k in keep}
+    types=selected.get('@type')
+    if isinstance(types,str): types=[types]
+    if isinstance(types,list) and any(t in ('Organization','Corporation') for t in types):
+        founders=value.get('founder')
+        if isinstance(founders,dict): founders=[founders]
+        if isinstance(founders,list) and 0<len(founders)<=16:
+            embedded=[]
+            for item in founders:
+                if not isinstance(item,dict) or item.get('@type')!='Person': continue
+                name=item.get('name')
+                role=item.get('jobTitle')
+                if not isinstance(name,str) or not 0<len(name.strip())<=120: continue
+                row={'name':name}
+                if isinstance(role,str) and 0<len(role.strip())<=160:
+                    row['jobTitle']=role
+                embedded.append(row)
+            if embedded and len(json.dumps({**selected,'founder':embedded},ensure_ascii=False))<=15_000:
+                selected['founder']=embedded
     if selected:
         # Bound untrusted embedded data without interpreting it as facts.
         encoded=json.dumps(selected,ensure_ascii=False)
@@ -2683,6 +2701,29 @@ def organization_social_claims(subjects, source):
     return claims
 
 
+def organization_founder_claims(matched, source):
+    """Review leads from an already matched issuer; never join people by name."""
+    by_name = {}
+    for subject in matched:
+        founders = subject.get('founder')
+        if not isinstance(founders,list) or len(founders)>16: continue
+        for item in founders:
+            if not isinstance(item,dict): continue
+            name = evidence_text(item.get('name'), 120)
+            role = evidence_text(item.get('jobTitle'), 160)
+            if not name or any(ch in name for ch in '<>@/'): continue
+            entries = by_name.setdefault(name.casefold(), {})
+            entries.setdefault(role.casefold(), (name, role))
+    claims = []
+    for entries in by_name.values():
+        nonempty = [value for key,value in entries.items() if key]
+        if len(nonempty) > 1: continue
+        name, role = nonempty[0] if nonempty else entries['']
+        claims.append({'name':name,'source_url':source,'field':'Organization.founder',
+                       'review_required':True, **({'job_title':role} if role else {})})
+    return claims[:16]
+
+
 def company_profile_observation(company, page):
     """A page-scoped evidence packet, never a verified company/person record."""
     metadata=page.get('metadata',{})
@@ -2696,6 +2737,10 @@ def company_profile_observation(company, page):
     socials = (organization_social_claims(matched, source)
                if page.get('status') == 'ok' and
                urlsplit(source).hostname == urlsplit(company['website']).hostname else [])
+    founders = (organization_founder_claims(matched, source)
+                if page.get('status') == 'ok'
+                and urlsplit(source).hostname == urlsplit(company['website']).hostname
+                and page.get('article_markup', {}).get('canonical_hint') == source else [])
     headcount = company_headcount_mentions(company['name'], page)
     locations = company_location_mentions(company['name'], page)
     return {'company':company['name'],'kind':'company-profile','source_url':source,
@@ -2704,6 +2749,7 @@ def company_profile_observation(company, page):
             'description':metadata.get('description') or metadata.get('og:description',''),
             'structured_subjects':subjects,'organization_claims':organizations,
             **({'organization_social_claims': socials} if socials else {}),
+            **({'organization_founder_claims': founders} if founders else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
             'logo_candidates':page.get('logo_candidates',[])[:40],
