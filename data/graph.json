@@ -288,6 +288,18 @@
       "logo_source": "https://www.artesianinvest.com/"
     },
     {
+      "id": "partner:arvo-venture-capital",
+      "canonical_id": "partner:arvo-venture-capital",
+      "aliases": [
+        "Arvo"
+      ],
+      "kind": "partner",
+      "name": "Arvo Venture Capital",
+      "summary": "Early-stage venture capital firm that reports being accepted into the Microsoft for Startups Investor Network.",
+      "website": "https://www.arvo.vc/",
+      "source": "https://www.arvo.vc/"
+    },
+    {
       "id": "partner:b-capital",
       "canonical_id": "partner:b-capital",
       "aliases": [],
@@ -1613,6 +1625,18 @@
       "logo_source": "https://latitud.com/"
     },
     {
+      "id": "partner:leap-investment",
+      "canonical_id": "partner:leap-investment",
+      "aliases": [
+        "LEAP"
+      ],
+      "kind": "partner",
+      "name": "LEAP Investment",
+      "summary": "Early-stage venture capital firm that reports joining the Microsoft for Startups Investor Network.",
+      "website": "https://leapinvestment.co/",
+      "source": "https://www.instagram.com/p/DYe0tj-DF90/"
+    },
+    {
       "id": "partner:lerer-hippeau",
       "canonical_id": "partner:lerer-hippeau",
       "aliases": [],
@@ -1771,6 +1795,19 @@
       "source": "https://matrix.vc/",
       "logo": "https://cdn.prod.website-files.com/663b79ad4731f5c7c99029dd/693a883f72be51f736aa82cc_matrix_partner_logo.svg",
       "logo_source": "https://matrix.vc/"
+    },
+    {
+      "id": "partner:maxis",
+      "canonical_id": "partner:maxis",
+      "aliases": [
+        "Maxis Girişim",
+        "Maxis Girişim Sermayesi Portföy Yönetimi A.Ş."
+      ],
+      "kind": "partner",
+      "name": "Maxis",
+      "summary": "Venture capital and private equity fund manager in the İşbank Group that reports joining the Microsoft for Startups Investor Network.",
+      "website": "https://www.maxisgs.com/",
+      "source": "https://www.maxisgs.com/en/news/we-are-pleased-to-announce-that-maxis-has-joined-the-microsoft-for-startups-investor-network"
     },
     {
       "id": "partner:medtech-actuator",
@@ -2489,6 +2526,18 @@
       "source": "https://svangel.com/",
       "logo": "https://svangel.com/favicon/favicon-32x32.png",
       "logo_source": "https://svangel.com/"
+    },
+    {
+      "id": "partner:tenity",
+      "canonical_id": "partner:tenity",
+      "aliases": [
+        "F10"
+      ],
+      "kind": "partner",
+      "name": "Tenity",
+      "summary": "Global innovation ecosystem and early-stage investor that reports joining the Microsoft for Startups Investor Network.",
+      "website": "https://www.tenity.com/",
+      "source": "https://www.tenity.com/tenity-collaborates-with-microsoft/"
     },
     {
       "id": "partner:the-embassy",
@@ -27034,6 +27083,26 @@
     },
     {
       "from": "provider:microsoft",
+      "to": "partner:arvo-venture-capital",
+      "kind": "programme_relationship",
+      "description": "Microsoft for Startups Investor Network · Self-reported investor network member",
+      "source": "https://www.arvo.vc/",
+      "verification": "self_reported",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "provider:microsoft",
       "to": "partner:henson-venture-partners",
       "kind": "programme_relationship",
       "description": "Microsoft for Startups Investor Network · Self-reported investor network member",
@@ -27041,6 +27110,66 @@
       "verification": "self_reported",
       "first_seen": "2026-11-30",
       "last_verified": "2026-11-30",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "provider:microsoft",
+      "to": "partner:leap-investment",
+      "kind": "programme_relationship",
+      "description": "Microsoft for Startups Investor Network · Self-reported investor network member",
+      "source": "https://www.instagram.com/p/DYe0tj-DF90/",
+      "verification": "self_reported",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "provider:microsoft",
+      "to": "partner:maxis",
+      "kind": "programme_relationship",
+      "description": "Microsoft for Startups Investor Network · Self-reported investor network member",
+      "source": "https://www.maxisgs.com/en/news/we-are-pleased-to-announce-that-maxis-has-joined-the-microsoft-for-startups-investor-network",
+      "verification": "self_reported",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "provider:microsoft",
+      "to": "partner:tenity",
+      "kind": "programme_relationship",
+      "description": "Microsoft for Startups Investor Network · Self-reported investor network member",
+      "source": "https://www.tenity.com/tenity-collaborates-with-microsoft/",
+      "verification": "self_reported",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01",
       "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,

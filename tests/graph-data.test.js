@@ -397,12 +397,20 @@ test('programme relationship edges carry freshness and confidence from their che
     const expectedVerification = relation.evidence === 'provider_listing' ? 'provider_confirmed' : relation.evidence === 'self_report' ? 'self_reported' : 'unverified';
     assert.equal(edge.verification, expectedVerification, `${edge.from} -> ${edge.to} verification`);
   }
-  // The Microsoft investor-network edge is the one self-reported relation:
-  // Henson's own post asserts it and Microsoft publishes no roster.
+  // The Microsoft investor-network edges are the only self-reported
+  // relations: each firm's own publication asserts membership and
+  // Microsoft publishes no roster. Henson landed first (2026-11-30);
+  // Tenity, Arvo Venture Capital, Maxis and LEAP Investment were verified
+  // against their own announcements on 2026-12-01 (#83).
   const selfReported = actual.filter(edge => edge.verification === 'self_reported');
-  assert.equal(selfReported.length, 1);
-  assert.equal(selfReported[0].from, 'provider:microsoft');
-  assert.equal(selfReported[0].to, 'partner:henson-venture-partners');
+  assert.deepEqual(selfReported.map(edge => edge.to).sort(), [
+    'partner:arvo-venture-capital',
+    'partner:henson-venture-partners',
+    'partner:leap-investment',
+    'partner:maxis',
+    'partner:tenity',
+  ]);
+  assert.ok(selfReported.every(edge => edge.from === 'provider:microsoft'));
   assert.ok(actual.filter(edge => edge.verification === 'provider_confirmed').length >= 30);
 });
 
@@ -921,6 +929,33 @@ test('Microsoft change detection re-verifies the Henson self-report without upgr
   assert.equal(edge.verification, 'self_reported');
   assert.equal(edge.source, 'https://www.henson.vc/post/big-news-henson-venture-partners-joins-the-microsoft-for-startups-investor-network');
   assert.equal(edge.last_verified, '2026-11-30');
+});
+
+test('Microsoft network ingestion records the four 2026-12-01 self-reported members (#83)', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  // Each firm was reviewed in on its own announcement, re-read live on
+  // 2026-12-01; Microsoft publishes no roster, so every edge stays
+  // self_reported with the firm's own publication as its source.
+  const expected = [
+    ['partner:tenity', 'Tenity', 'https://www.tenity.com/tenity-collaborates-with-microsoft/'],
+    ['partner:arvo-venture-capital', 'Arvo Venture Capital', 'https://www.arvo.vc/'],
+    ['partner:maxis', 'Maxis', 'https://www.maxisgs.com/en/news/we-are-pleased-to-announce-that-maxis-has-joined-the-microsoft-for-startups-investor-network'],
+    ['partner:leap-investment', 'LEAP Investment', 'https://www.instagram.com/p/DYe0tj-DF90/'],
+  ];
+  for (const [partnerId, name, source] of expected) {
+    const entity = graph.entities.find(e => e.id === partnerId);
+    assert.ok(entity, `expected the reviewed ${name} partner entity`);
+    const edge = graph.edges.find(e => e.kind === 'programme_relationship' && e.from === 'provider:microsoft' && e.to === partnerId);
+    assert.ok(edge, `expected a Microsoft → ${name} programme_relationship edge`);
+    assert.equal(edge.verification, 'self_reported');
+    assert.equal(edge.source, source);
+    assert.equal(edge.last_verified, '2026-12-01');
+  }
+  // Norrsken stays unrecorded: no Norrsken publication asserting Investor
+  // Network membership was found — only a Microsoft alliances page — so
+  // there is no partner entity and no Microsoft edge for it.
+  assert.ok(!graph.entities.some(e => e.id === 'partner:norrsken'), 'Norrsken must not be a partner entity on a Microsoft-page assertion alone');
+  assert.ok(!graph.edges.some(e => e.to === 'partner:norrsken'), 'no edge may point at an unrecorded Norrsken entity');
 });
 
 test('Vercel change detection records the Emergence Capital Partners listing under its reviewed emcap entity (#83)', async () => {
