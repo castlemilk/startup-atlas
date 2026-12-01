@@ -215,6 +215,8 @@ class ShippedDataTests(unittest.TestCase):
             self.assertEqual(record["stage"], "Accelerator", startup_name)
             self.assertEqual(record["amount"], 120000, startup_name)
             self.assertEqual(record["currency"], "AUD", startup_name)
+            self.assertEqual(record["announced_on"], "2026-02-17", startup_name)
+            self.assertIn("closing date is unknown", record["note"], startup_name)
             self.assertNotIn("valuation", record, startup_name)
             self.assertNotIn("valuation_currency", record, startup_name)
             self.assertEqual(record["lead_investor"], "Startmate", startup_name)
