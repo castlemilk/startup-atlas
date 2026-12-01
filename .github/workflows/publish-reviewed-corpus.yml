@@ -40,6 +40,19 @@ jobs:
       ATLAS_GCP_PROJECT: ${{ secrets.ATLAS_GCP_PROJECT }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Probe provisioned toolchain
+        id: toolchain
+        run: python3 scripts/toolchain.py probe >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.toolchain.outputs.node_ready != 'true'
+        with:
+          node-version-file: .nvmrc
+      # Compare the exact committed input being published, before auth or
+      # object-store writes. No npm install or graph build is needed.
+      - name: Check committed country and funding coverage
+        run: node scripts/company-finance-coverage.mjs check data/graph.json "$(git rev-parse HEAD^1)"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
