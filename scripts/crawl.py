@@ -2892,10 +2892,7 @@ def professional_bio_observations(company, page, asset_hosts):
         if isinstance(same_as,list):
             for value in same_as[:20]:
                 url=evidence_url(value,source)
-                if not url: continue
-                parts=urlsplit(url)
-                if (parts.hostname in ('linkedin.com','www.linkedin.com')
-                    and re.fullmatch(r'/in/[A-Za-z0-9-]+/?',parts.path) and url not in social_urls):
+                if url and linkedin_profile_slug(url) and url not in social_urls:
                     social_urls.append(url)
         image=person.get('image')
         if isinstance(image,dict): image=image.get('contentUrl') or image.get('url')
@@ -2914,19 +2911,24 @@ def professional_bio_observations(company, page, asset_hosts):
         yield row
 
 
+def linkedin_profile_slug(url):
+    # Use after the caller's URL checks. Locale hosts represent the same
+    # professional route; arbitrary subdomains and company pages do not.
+    parts = urlsplit(url)
+    if (re.fullmatch(r'(?:(?:www|[a-z]{2})\.)?linkedin\.com', parts.hostname)
+            and re.fullmatch(r'/in/[A-Za-z0-9-]+/?', parts.path)):
+        return parts.path.rstrip('/').casefold()
+    return None
+
+
 def founder_card_profile(raw):
     # Absolute public professional profile URL, never a redirect, company page
     # or tracking variant. Keep the observed URL; compare normalised slug only.
     if not isinstance(raw, str) or not raw.startswith('https://') or any(ch in raw for ch in '%?#'):
         return None
     url = evidence_url(raw, raw)
-    if not url:
-        return None
-    parts = urlsplit(url)
-    if (re.fullmatch(r'(?:(?:www|[a-z]{2})\.)?linkedin\.com', parts.hostname)
-            and re.fullmatch(r'/in/[A-Za-z0-9-]+/?', parts.path)):
-        return url, parts.path.rstrip('/').casefold()
-    return None
+    slug = linkedin_profile_slug(url) if url else None
+    return (url, slug) if slug else None
 
 
 def terria_author_profile(raw):
