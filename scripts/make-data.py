@@ -12,7 +12,7 @@ def add(id, name, org, kind, access, scope, value, summary, eligibility, limits,
                       url=url, status=status, checked='2026-11-11', extra=extra or [], facts=facts or {}))
 
 add('aws-founders','AWS Activate Founders','Amazon Web Services','Cloud credits','Direct',['UNKNOWN'],'US$1,000 to start','Cloud credits for eligible self-funded startups, including eligible Bedrock usage.','Self-funded; founded in the last ten years; working website; new to Activate.','Select startups may qualify for up to US$5,000. Country eligibility and award terms need checking.','https://aws.amazon.com/startups/credits/', 'Apply directly')
-add('aws-portfolio','AWS Activate Portfolio','Amazon Web Services','Cloud credits','Partner referral',['UNKNOWN'],'Up to US$200,000','Cloud credit for provider-backed startups; eligible Bedrock models are covered.','Pre-Series B; founded in the last ten years; an Activate Provider organisation ID is required.','Prior awards affect the available amount; invitation-only AI credits are separate. Check country, service and expiry terms.','https://aws.amazon.com/startups/credits/', 'Partner required')
+add('aws-portfolio','AWS Activate Portfolio','Amazon Web Services','Cloud credits','Partner referral',['UNKNOWN'],'Up to US$200,000','Cloud credit for provider-backed startups; eligible Bedrock models are covered.','Pre-Series B (most recent funding round within the last 12 months, if applicable); founded in the last ten years; an Activate Provider organisation ID is required.','Prior awards affect the available amount; invitation-only AI credits are separate. Check country, service and expiry terms.','https://aws.amazon.com/startups/credits/', 'Partner required')
 add('google-start','Google Cloud Start','Google Cloud','Cloud credits','Direct',['AU'],'Up to US$2,000','Entry-level Google Cloud credits for early-stage startups.','Working MVP, business model and plans to seek venture funding; subject to review.','The Start tier is distinct from funded Scale tiers. Credits cover eligible Google services, not third-party Marketplace models.','https://cloud.google.com/startup/faq', 'Apply directly', ['https://startup.google.com.au/cloud/'])
 add('google-scale','Google Cloud Scale AI','Google Cloud','Cloud credits','Direct',['AU'],'Up to US$350,000 over two years','Credit for qualifying venture-funded AI-first startups using Google Cloud.','Qualifying venture funding, company age and prior credit limits apply.','Year one covers eligible usage up to $250K; year two covers 20% of spend up to $100K. Third-party model credits are separate.','https://cloud.google.com/startup/ai', 'Eligibility review', ['https://cloud.google.com/startup/faq','https://startup.google.com.au/cloud/'])
 add('microsoft','Microsoft for Startups','Microsoft','Cloud credits','Direct',['UNKNOWN'],'US$200 initial credit','Azure credits and startup support with additional milestones.','Privately held, for-profit software product startup before Series C; country and business verification apply.','Higher amounts have workload, usage or investor conditions. Only eligible models sold and billed by Azure are covered; third-party-billed models can be excluded.','https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application', 'Eligibility review', ['https://learn.microsoft.com/en-us/startups/standard-benefits/unlock-more-benefits','https://learn.microsoft.com/en-us/startups/build/getting-started/foundry-model-sponsorship-coverage'])
@@ -225,6 +225,36 @@ RECHECKED_2026_11_26_C5B2 = {
 for _item in items:
     if _item['id'] in RECHECKED_2026_11_26_C5B2:
         _item['checked'] = '2026-11-26'
+
+# #83 term-change check, 2026-12-01 (atlas-backlog-burndown): the published
+# terms of the three cloud-provider programmes in #83's scope were re-read
+# on their official pages and compared with these entries; no term changes
+# were found, so the entries are stamped with the re-check date.
+# - AWS Activate (aws.amazon.com/startups/credits/ and the official
+#   step-by-step guide, aws.amazon.com/aws-startups/learn/applying-for-aws-
+#   activate-credits-a-step-by-step-guide/): Founders tier US$1,000, select
+#   startups up to US$5,000, self-funded / new to Activate / working website
+#   / founded in the past 10 years; Portfolio tier up to US$200,000 via an
+#   Activate Provider Org ID, pre-Series B, founded in the past 10 years —
+#   the guide adds that the most recent funding round must be within the
+#   last 12 months, if applicable, which the aws-portfolio eligibility
+#   above now records (it was missing before this check).
+# - Microsoft for Startups (learn.microsoft.com/en-us/startups/standard-
+#   benefits/unlock-more-benefits): Milestone 1 is US$200, rising by
+#   workload/usage milestones to US$150,000; the Investor Network section
+#   confirms the network exists and still names no members, so the Henson
+#   relation in web/relationships.js stays self_reported.
+# - Vercel for Startups (vercel.com/startups/credits): up to US$30,000
+#   Flexible Commitment Amount, the 6 August 2026 legacy/Flex Commit split,
+#   the 50% AI Gateway cap, payment method required, approved-partner
+#   affiliation, Series A or earlier and application within 12 months of
+#   the latest funding round — all unchanged.
+TERMS_RECHECKED_2026_12_01 = {
+    'aws-founders', 'aws-portfolio', 'microsoft', 'vercel',
+}
+for _item in items:
+    if _item['id'] in TERMS_RECHECKED_2026_12_01:
+        _item['checked'] = '2026-12-01'
 
 leads=json.loads(Path('data/partner-leads.json').read_text())
 related={'Airtree':'Airtree', 'Blackbird Ventures':'Blackbird', 'Square Peg':'Square Peg', 'Antler':'Antler', 'Startmate':'Startmate', 'Carthona':'Carthona', 'Side Stage Ventures':'Side Stage', 'Entrepreneur First':'Entrepreneur First', 'EWOR':'EWOR', 'Founders Inc':'Founders Inc', 'ODF':'On Deck', 'South Park Commons':'South Park Commons', 'Station F':'STATION F', 'StartX':'StartX', 'Vercel AI Accelerator':'Vercel AI Accelerator', 'Z Fellows':'Z Fellows', 'AI Grant':'AI Grant'}
