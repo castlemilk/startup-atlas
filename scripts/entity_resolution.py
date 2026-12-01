@@ -47,6 +47,19 @@ nothing. Replay is deterministic and idempotent: entries are applied
 in sorted order with the entry's own ``decided_at`` / ``decided_by``,
 never the wall clock.
 
+External identifiers (#68, DATA-02): an entity may carry
+``external_ids`` — identifiers asserted by a reviewed source file,
+keyed by scheme (today only ``linkedin``, the normalised
+``linkedin.com/in/<slug>`` or ``linkedin.com/company/<slug>`` URL).
+For a person the LinkedIn URL is also the identity key when present;
+for partners and startups the company-page URL is recorded as an
+external ID only — it never becomes an identity key and never drives
+a merge, because a company page is operated, not owned, evidence.
+The field is present only when a reviewed source asserts at least
+one identifier; nothing is invented. ``apply_merge`` absorbs the
+loser's external IDs the winner lacks and records them as
+``external_ids_added`` so ``apply_unmerge`` can reverse exactly.
+
 Unmerge replay (#68, DATA-02: a merge is reversible): recorded
 unmerges in ``data/identity-unmerges.json`` replay last (see
 :func:`replay_unmerges`), reversing a seeded or queue merge exactly —
@@ -163,6 +176,45 @@ def normalise_linkedin(value):
     if not match:
         return ''
     return 'linkedin.com/in/' + match.group(1)
+
+
+def normalise_linkedin_company(value):
+    """Normalise a LinkedIn company-page URL to
+    ``linkedin.com/company/<slug>``.
+
+    Same host rules as :func:`normalise_linkedin`. Returns ``''``
+    when the value is not a LinkedIn ``/company/`` URL.
+    """
+    if not value:
+        return ''
+    text = str(value).strip()
+    if '://' not in text:
+        text = 'https://' + text
+    try:
+        parsed = urlparse(text)
+    except ValueError:
+        return ''
+    host = (parsed.hostname or '').lower()
+    if host.startswith('www.'):
+        host = host[4:]
+    if host.endswith('.linkedin.com'):
+        host = 'linkedin.com'
+    if host != 'linkedin.com':
+        return ''
+    path = parsed.path.strip('/').lower()
+    match = re.match(r'company/([a-z0-9][a-z0-9\-]*)$', path)
+    if not match:
+        return ''
+    return 'linkedin.com/company/' + match.group(1)
+
+
+def linkedin_external_id(value):
+    """Return the LinkedIn external ID for a profile or company URL.
+
+    Accepts either a ``/in/`` profile URL or a ``/company/`` page URL
+    and returns its normalised form; ``''`` for anything else.
+    """
+    return normalise_linkedin(value) or normalise_linkedin_company(value)
 
 
 def identity_key_for(kind, website=None, linkedin_url=None):
@@ -354,6 +406,11 @@ def apply_merge(registry, from_id, to_id, basis, decided_by, decided_at=None):
         if alias not in winner.setdefault('aliases', []):
             winner['aliases'].append(alias)
             aliases_added.append(alias)
+    external_ids_added = {}
+    for scheme, value in loser.get('external_ids', {}).items():
+        if scheme not in winner.get('external_ids', {}):
+            winner.setdefault('external_ids', {})[scheme] = value
+            external_ids_added[scheme] = value
     if from_id not in winner.setdefault('merged_from', []):
         winner['merged_from'].append(from_id)
     winner['updated_at'] = decided_at
@@ -363,6 +420,8 @@ def apply_merge(registry, from_id, to_id, basis, decided_by, decided_at=None):
               'decided_by': decided_by, 'decided_at': decided_at}
     if aliases_added:
         record['aliases_added'] = aliases_added
+    if external_ids_added:
+        record['external_ids_added'] = external_ids_added
     merges.append(record)
     merges.sort(key=lambda m: (m['from'], m['to']))
     return registry
@@ -419,6 +478,17 @@ def apply_unmerge(registry, from_id, decided_by, decided_at=None,
     for alias in added:
         if alias in winner.get('aliases', []):
             winner['aliases'].remove(alias)
+    # External IDs reverse only from the merge record: entries the
+    # merge added (``external_ids_added``) leave the winner when the
+    # winner still carries exactly that value. Records written before
+    # the field existed carry nothing to reverse — the winner's own
+    # identifiers cannot be told apart from absorbed ones, the same
+    # caveat the legacy alias fallback documents.
+    for scheme, value in record.get('external_ids_added', {}).items():
+        if winner.get('external_ids', {}).get(scheme) == value:
+            del winner['external_ids'][scheme]
+    if winner.get('external_ids') == {}:
+        winner.pop('external_ids', None)
     if from_id in winner.get('merged_from', []):
         winner['merged_from'].remove(from_id)
     winner['updated_at'] = decided_at
@@ -454,7 +524,7 @@ def resolve_canonical_id(registry, entity_id):
 
 
 def _add_entity(entities, kind, name, identity_key, identity_basis,
-                aliases=None, updated_at=None):
+                aliases=None, updated_at=None, external_ids=None):
     entity_id = f'{kind}:{slug(name)}'
     if not slug(name):
         raise ValueError(f'Empty entity identity: {name!r}')
@@ -473,9 +543,15 @@ def _add_entity(entities, kind, name, identity_key, identity_basis,
         for alias in (aliases or []):
             if alias not in existing['aliases']:
                 existing['aliases'].append(alias)
+        # External IDs are first-recorded-wins: a later seed pass
+        # never overwrites an identifier a reviewed source already
+        # asserted for this entity.
+        for scheme, value in (external_ids or {}).items():
+            if value and scheme not in existing.get('external_ids', {}):
+                existing.setdefault('external_ids', {})[scheme] = value
         existing['updated_at'] = updated_at or existing['updated_at']
         return entity_id
-    entities[entity_id] = {
+    entity = {
         'name': name,
         'kind': kind,
         'aliases': list(aliases or []),
@@ -484,7 +560,33 @@ def _add_entity(entities, kind, name, identity_key, identity_basis,
         'merged_from': [],
         'updated_at': updated_at or _utcnow(),
     }
+    external = {scheme: value for scheme, value
+                in (external_ids or {}).items() if value}
+    if external:
+        entity['external_ids'] = external
+    entities[entity_id] = entity
     return entity_id
+
+
+def _reviewed_external_ids(record):
+    """External IDs asserted by a reviewed organisation record.
+
+    Today that is the record's reviewed ``linkedin`` field when it is
+    a LinkedIn company page. Returns ``{}`` when nothing is asserted.
+    """
+    key = normalise_linkedin_company(record.get('linkedin'))
+    return {'linkedin': key} if key else {}
+
+
+def _company_linkedin_from_socials(socials):
+    """Return the first LinkedIn company-page URL in a socials list,
+    normalised, or ``None`` when no entry is a company page."""
+    for social in socials or []:
+        url = social.get('url', '') if isinstance(social, dict) else ''
+        key = normalise_linkedin_company(url)
+        if key:
+            return key
+    return None
 
 
 def _linkedin_from_socials(socials):
@@ -710,7 +812,10 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
     entry with no website and no LinkedIn is seeded ``name-only`` and
     is never auto-merged. A person's LinkedIn URL is read from the
     row's recorded ``linkedin`` field, its ``socials``, or a LinkedIn
-    ``profile_url`` (see :func:`_person_linkedin`). Merges are
+    ``profile_url`` (see :func:`_person_linkedin`). Reviewed LinkedIn
+    URLs are also recorded as ``external_ids``: a person's profile
+    URL, a partner's reviewed ``linkedin`` company page, and a
+    startup's company page found in its ``socials``. Merges are
     recorded only for exact
     identity-key matches found in this reviewed data — a LinkedIn URL
     shared by a scoped profile person (``person:<slug>--<partner>``)
@@ -751,7 +856,8 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
         record = reviewed.get(name, {})
         key, basis = identity_key_for('partner', website=record.get('website'))
         _add_entity(entities, 'partner', name, key, basis,
-                    aliases=record.get('aliases'), updated_at=now)
+                    aliases=record.get('aliases'), updated_at=now,
+                    external_ids=_reviewed_external_ids(record))
     # Reviewed partners not in the leads list (none today, but the
     # seed must not silently drop a reviewed record).
     for name, record in reviewed.items():
@@ -759,7 +865,8 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
             key, basis = identity_key_for(
                 'partner', website=record.get('website'))
             _add_entity(entities, 'partner', name, key, basis,
-                        aliases=record.get('aliases'), updated_at=now)
+                        aliases=record.get('aliases'), updated_at=now,
+                        external_ids=_reviewed_external_ids(record))
 
     # Startups from research first: their websites give the host key,
     # so profile-company rows below enrich rather than duplicate them.
@@ -783,14 +890,20 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
                     or any(not isinstance(a, str) or not a.strip() or len(a) > 200 or a.strip() != a
                            for a in aliases) or len({a.casefold() for a in aliases}) != len(aliases)):
                 raise ValueError(f'Unbound or invalid startup alias declaration for {sid}')
+        company_linkedin = _company_linkedin_from_socials(
+            startup.get('socials'))
         _add_entity(entities, 'startup', startup['name'], key, basis,
-                    aliases=aliases, updated_at=now)
+                    aliases=aliases, updated_at=now,
+                    external_ids={'linkedin': company_linkedin}
+                    if company_linkedin else None)
         for founder in startup.get('founders', []):
             linkedin = _person_linkedin(founder)
             key, basis = identity_key_for(
                 'person', linkedin_url=linkedin)
             _add_entity(entities, 'person', founder['name'], key, basis,
-                        updated_at=now)
+                        updated_at=now,
+                        external_ids={'linkedin': key}
+                        if basis == 'linkedin-url' else None)
 
     # Partner profiles: people (scoped per partner unless a LinkedIn
     # URL reconciles them), portfolio companies, and sponsors.
@@ -805,7 +918,8 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
                 key, basis = identity_key_for('person', linkedin_url=linkedin)
                 # Canonical (unscoped) entry keyed on the LinkedIn URL.
                 _add_entity(entities, 'person', person['name'], key, basis,
-                            updated_at=now)
+                            updated_at=now,
+                            external_ids={'linkedin': key})
                 canonical_id = f'person:{slug(person["name"])}'
                 # Scoped entry, kept so old edges resolve, then merged
                 # into the canonical entry on the shared LinkedIn URL.
@@ -814,7 +928,8 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
                         'name': person['name'], 'kind': 'person',
                         'aliases': [], 'identity_key': key,
                         'identity_basis': basis, 'merged_from': [],
-                        'updated_at': now}
+                        'updated_at': now,
+                        'external_ids': {'linkedin': key}}
                 apply_merge(registry, scoped_id, canonical_id,
                             basis='linkedin-url',
                             decided_by='seed:reviewed-data',
@@ -902,10 +1017,13 @@ def main(argv=None):
         by_kind[entity['kind']] = by_kind.get(entity['kind'], 0) + 1
     name_only = sum(1 for e in registry['entities'].values()
                     if e['identity_basis'] == 'name-only')
+    with_external = sum(1 for e in registry['entities'].values()
+                        if e.get('external_ids'))
     print(f"Identity registry: {len(registry['entities'])} entities "
           f"({by_kind}), {len(registry['merges'])} merges, "
           f"{len(registry['unmerges'])} unmerges, "
-          f"{name_only} name-only")
+          f"{name_only} name-only, "
+          f"{with_external} with external IDs")
     print(f"Wrote {target}")
 
 
