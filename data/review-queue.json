@@ -2,6 +2,45 @@
   "version": 1,
   "entries": [
     {
+      "id": "fact:advanced-navigation:series-c:110000000",
+      "kind": "fact",
+      "subject": "startup:advanced-navigation",
+      "subject_key": "advanced-navigation:series-c:110000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.advancednavigation.com/news/",
+        "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "118cf09eecab74a45482713f3a95562517bba533be830a887a51e537e6a8243e",
+      "draft_round": {
+        "startup": "Advanced Navigation",
+        "amount": 110000000,
+        "currency": "USD",
+        "stage": "Series C",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+        "lead_investor": "Airtree",
+        "lead_investors": [
+          "Airtree",
+          "AirTree Ventures"
+        ],
+        "participants": [
+          "Quadrant Private Equity",
+          "National Reconstruction Fund Corporation",
+          "NRFC"
+        ],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
       "id": "fact:airwallex:pre-series-a:3000000",
       "kind": "fact",
       "subject": "startup:airwallex",
@@ -326,6 +365,34 @@
       }
     },
     {
+      "id": "fact:arkeus:series-a:25000000",
+      "kind": "fact",
+      "subject": "startup:arkeus",
+      "subject_key": "arkeus:series-a:25000000",
+      "candidates": [],
+      "evidence": [
+        "https://arkeus.com/news",
+        "https://arkeus.com/news/arkeus-featured-in-the-wall-street-journal-following-a-25-million-series-a-raise"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "5ba21c35650bf55a53752257e45b5b35376857f34ec6ed38808ff11e5c025b35",
+      "draft_round": {
+        "startup": "Arkeus",
+        "amount": 25000000,
+        "currency": "AUD",
+        "stage": "Series A",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://arkeus.com/news/arkeus-featured-in-the-wall-street-journal-following-a-25-million-series-a-raise"
+      }
+    },
+    {
       "id": "fact:canva:growth-round:60000000",
       "kind": "fact",
       "subject": "startup:canva",
@@ -622,6 +689,41 @@
         "source_url": "https://www.startupdaily.net/topic/funding/healthtech-startup-vively-raises-1-5-million-in-pre-seed/",
         "lead_investor": "Archangel Ventures",
         "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:q-ctrl:series-c:290000000",
+      "kind": "fact",
+      "subject": "startup:q-ctrl",
+      "subject_key": "q-ctrl:series-c:290000000",
+      "candidates": [],
+      "evidence": [
+        "https://q-ctrl.com/blog",
+        "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "1695db3528973984bf8d9daa977c06c9d98dbc8bf39671193101012b6734a983",
+      "draft_round": {
+        "startup": "Q-CTRL",
+        "amount": 290000000,
+        "currency": "USD",
+        "stage": "Series C",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai",
+        "lead_investor": "Salesforce Ventures",
+        "participants": [
+          "Bullhound Capital",
+          "Alpha Edison",
+          "Alumni Ventures"
+        ],
         "investors_source": "crawl-extracted (unverified)"
       }
     },
@@ -1487,6 +1589,30 @@
       "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
     },
     {
+      "id": "merge:partner:leap",
+      "kind": "merge",
+      "subject": "partner:leap",
+      "subject_key": "leap",
+      "candidates": [
+        {
+          "id": "partner:leap-investment",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://github.com/enterprise/startups/partners"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:12Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
+    },
+    {
       "id": "merge:partner:lightspeed-venture-partners",
       "kind": "merge",
       "subject": "partner:lightspeed-venture-partners",
@@ -1991,6 +2117,30 @@
       "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
     },
     {
+      "id": "merge:partner:tenity-singapore-pte-ltd",
+      "kind": "merge",
+      "subject": "partner:tenity-singapore-pte-ltd",
+      "subject_key": "tenity-singapore-pte-ltd",
+      "candidates": [
+        {
+          "id": "partner:tenity",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://github.com/enterprise/startups/partners"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:13Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
+    },
+    {
       "id": "merge:partner:uncork-capital",
       "kind": "merge",
       "subject": "partner:uncork-capital",
@@ -2159,6 +2309,56 @@
       "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
     },
     {
+      "id": "merge:startup:alloy-robotics",
+      "kind": "merge",
+      "subject": "startup:alloy-robotics",
+      "subject_key": "alloy-robotics",
+      "candidates": [
+        {
+          "id": "startup:alloy",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/alloy"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "f179252582e57728a32e882066bbe7dde808035da2edaef2b05315326f324a9c"
+    },
+    {
+      "id": "merge:startup:amber",
+      "kind": "merge",
+      "subject": "startup:amber",
+      "subject_key": "amber",
+      "candidates": [
+        {
+          "id": "startup:amber-electric",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/amber"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "a9d9e350d6cb5ed4a03d0eccd260306f01db82b7917db7f23d984cc599b61bac"
+    },
+    {
       "id": "merge:startup:andromeda",
       "kind": "merge",
       "subject": "startup:andromeda",
@@ -2184,6 +2384,104 @@
       "evidence_fingerprint": "00b954ca70758b0e588b142b5616f8ceca69913f6c5a3f26a040175239a655e0"
     },
     {
+      "id": "merge:startup:apollo-shield",
+      "kind": "merge",
+      "subject": "startup:apollo-shield",
+      "subject_key": "apollo-shield",
+      "candidates": [
+        {
+          "id": "startup:apolloshield",
+          "score": 0.82,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/apollo-shield"
+      ],
+      "confidence": 0.82,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "52018f9498456b46416957e214cf76bd5dc48717648a93c6044f39968a5fe524"
+    },
+    {
+      "id": "merge:startup:arinex",
+      "kind": "merge",
+      "subject": "startup:arinex",
+      "subject_key": "arinex",
+      "candidates": [
+        {
+          "id": "startup:arinex-live",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
+      "id": "merge:startup:ask-nicely",
+      "kind": "merge",
+      "subject": "startup:ask-nicely",
+      "subject_key": "ask-nicely",
+      "candidates": [
+        {
+          "id": "startup:asknicely",
+          "score": 0.81,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/ask-nicely"
+      ],
+      "confidence": 0.81,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9af714d6139c582a2573e20bf41fdf44b4d1522b9a7e8cfbe76ad7e8661e6977"
+    },
+    {
+      "id": "merge:startup:athena",
+      "kind": "merge",
+      "subject": "startup:athena",
+      "subject_key": "athena",
+      "candidates": [
+        {
+          "id": "startup:athena-home-loans",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
       "id": "merge:startup:bridge-the-gap-to-space-gilmour-space-australian-sovereign-rocket-and-satellite-company",
       "kind": "merge",
       "subject": "startup:bridge-the-gap-to-space-gilmour-space-australian-sovereign-rocket-and-satellite-company",
@@ -2207,6 +2505,105 @@
       "decided_at": "2026-11-23T10:45:38Z",
       "decision_note": "Same company: evidence page mseq.vc/portfolio/gilmour-space-2 is this company's portfolio listing; heading embeds 'Gilmour Space' and its own tagline.",
       "evidence_fingerprint": "1e6d11083ea85afb832abad900200dde4a53a8919f174399b8cef266f04ca042"
+    },
+    {
+      "id": "merge:startup:calreply-acquired",
+      "kind": "merge",
+      "subject": "startup:calreply-acquired",
+      "subject_key": "calreply-acquired",
+      "candidates": [
+        {
+          "id": "startup:calreply",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/calreply"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "cdc81a017cccfdef7ee106bf01d50e215fecbe33bde016d9466ec837b9016409"
+    },
+    {
+      "id": "merge:startup:caregp",
+      "kind": "merge",
+      "subject": "startup:caregp",
+      "subject_key": "caregp",
+      "candidates": [
+        {
+          "id": "startup:care-gp",
+          "score": 0.78,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/caregp"
+      ],
+      "confidence": 0.78,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6496ece315fe29bb5bded12f0b8500d0281d8da348abb3f2dde99ec5e42a3bf5"
+    },
+    {
+      "id": "merge:startup:chope-acquired",
+      "kind": "merge",
+      "subject": "startup:chope-acquired",
+      "subject_key": "chope-acquired",
+      "candidates": [
+        {
+          "id": "startup:chope",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/chope"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0fb0d8c7f50ba0f8ced963a99b53d09b326ae2b14fd9bd5b7bc39e9ec20f5ecb"
+    },
+    {
+      "id": "merge:startup:circular",
+      "kind": "merge",
+      "subject": "startup:circular",
+      "subject_key": "circular",
+      "candidates": [
+        {
+          "id": "startup:circular-sourcing",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
     },
     {
       "id": "merge:startup:decarbonise-the-planet-uluu-material-that-replaces-plasticbetter-for-the-planet-built-for-scale",
@@ -2434,6 +2831,30 @@
       "evidence_fingerprint": "b7b585ff68656a4e2c2e3088d055ca5ea8f6e5fc9991b705e1d1f96fd34634c6"
     },
     {
+      "id": "merge:startup:secure-code-warrior",
+      "kind": "merge",
+      "subject": "startup:secure-code-warrior",
+      "subject_key": "secure-code-warrior",
+      "candidates": [
+        {
+          "id": "startup:code",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-01T21:15:16Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
       "id": "merge:startup:totex",
       "kind": "merge",
       "subject": "startup:totex",
@@ -2482,6 +2903,76 @@
       "decided_at": "2026-11-26T21:38:42Z",
       "decision_note": "Checked Main Sequence evidence page (mseq.vc/portfolio/uluu): Uluu ferments PHA materials replacing fossil plastic, co-founders Julia Reisser and Michael Kingsbury - matches candidate slug describing Uluu decarbonising plastic replacement; same company, description-derived duplicate.",
       "evidence_fingerprint": "b48799655314e1d197a37bd0af5651253646cf466bdfa8ab3eada5c29513ec31"
+    },
+    {
+      "id": "social:stripe:john-collison:linkedin",
+      "kind": "social",
+      "subject": "person:john-collison",
+      "subject_key": "stripe:john-collison:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/",
+        "https://www.linkedin.com/in/johnbcollison/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6d4f212f11c3562b0588d1440f0e48ff6718a05aea0ca10ee4ee91ade971a0e6",
+      "social": {
+        "person_name": "John Collison",
+        "context": "Stripe",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/johnbcollison/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/johnbcollison/": "https://www.joinef.com/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "social:stripe:patrick-collison:linkedin",
+      "kind": "social",
+      "subject": "person:patrick-collison",
+      "subject_key": "stripe:patrick-collison:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/",
+        "https://www.linkedin.com/in/patrickcollison/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "96ae3735de0cb60bf80c4db1a09c2d5404162bfc84d61762f674efb46a17d799",
+      "social": {
+        "person_name": "Patrick Collison",
+        "context": "Stripe",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/patrickcollison/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/patrickcollison/": "https://www.joinef.com/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
     },
     {
       "id": "startup-lead:01health",
@@ -3341,10 +3832,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (Lyra Capital network listing). Corroborated independently: 83 Sciences is a YC Summer 2026 company (ycombinator.com listing, 83sciences.ai), AI materials-discovery startup founded by Ian Naccarella, Eric Riesel and Yankang Yang, $500K raised. Genuine startup. Approve.",
       "evidence_fingerprint": "0f0fa7945163923275d8c4bc0679a82485e5db3e7e1cf0d26deaace1f9781dc8",
       "mentions": {
         "partners": [
@@ -5258,10 +5749,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (General Catalyst portfolio page). Corroborated: PitchBook profile - Adonis founded 2022, healthcare revenue-cycle platform, $93.9M raised, $40M Series C Mar 2026; General Catalyst listed among its Series C investors. Genuine company matching the GC lead. Approve.",
       "evidence_fingerprint": "46397a2c262f9406cc3db570cc415b5199d6550e6cb4311b29d4d78ae481eea6",
       "mentions": {
         "partners": [
@@ -5574,10 +6065,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (Acrew Capital companies page). Corroborated: PitchBook - Aembit founded 2021, workload identity platform, ~$42M raised; Acrew Capital led its $25M Series A (Sep 2024, company announcement via Wilson Sonsini). Partner link matches the lead. Approve.",
       "evidence_fingerprint": "9112468da99fe1bda964c0cee09926bfa6bdb0ad94dd8aafd1acdcd3519b9ef0",
       "mentions": {
         "partners": [
@@ -5766,10 +6257,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (Lightspeed portfolio page). Corroborated: Aerohive Networks was a real cloud-networking company (NYSE: HIVE) acquired by Extreme Networks in Aug 2019 for ~$272M, per SEC 8-K filings and Extreme Networks' announcement. Genuine (exited) company. Approve.",
       "evidence_fingerprint": "1f84a3b3545b240dc753a7e2a81b905427e4dd5efa1a880772879d669a6a1207",
       "mentions": {
         "partners": [
@@ -5838,10 +6329,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (StartX companies page) and lead website aetherbiomedical.com. Corroborated: Aether Biomedical is a Poznan-based bionic prosthetics company founded 2018 (Wikipedia, CB Insights), maker of the Zeus hand, ~EUR15M raised. Genuine company. Approve.",
       "evidence_fingerprint": "e9ece2de2894932d649e1fd610eb764124658cd2f44985957f1335e249395f8a",
       "mentions": {
         "partners": [
@@ -5969,10 +6460,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (Lightspeed portfolio page). Corroborated: Affirmed Networks, founded 2010, raised $155M for virtualised mobile core and was acquired by Microsoft in Apr 2020 (Microsoft blog, VentureBeat). Genuine (exited) company. Approve.",
       "evidence_fingerprint": "1f84a3b3545b240dc753a7e2a81b905427e4dd5efa1a880772879d669a6a1207",
       "mentions": {
         "partners": [
@@ -6067,10 +6558,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (matrix.vc) and lead website afterpay.com. Corroborated: ASX announcement records Matrix's 2018 investment in Afterpay US (convertible notes) and multiple investor profiles list Afterpay in Matrix's portfolio. Genuine BNPL company, later acquired by Block. Approve.",
       "evidence_fingerprint": "abcffb509b7470b6028522075e01d1aeb2ebdd38d926b0804bef4b13194f0d69",
       "mentions": {
         "partners": [
@@ -6283,10 +6774,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (Sunflower Capital portfolio page) and lead website agentsync.io. Corroborated: PitchBook lists Sunflower Capital among AgentSync's 20 investors; company founded 2018, insurance compliance software, $161M raised. Partner link matches the lead. Approve.",
       "evidence_fingerprint": "da0a07950d97ee32aeca179cab59af9f7e0b999a88c76b4c9f2e1e801d0325b3",
       "mentions": {
         "partners": [
@@ -6356,10 +6847,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (NVIDIA NVentures page). Corroborated: PRNewswire/Reuters, Nov 2026 - Munich-based Agile Robots closed a $500M Series F at $8.5B valuation led by SoftBank with NVIDIA participating. Partner link matches the lead. Genuine company. Approve.",
       "evidence_fingerprint": "e2ca4f0cc3e14e5d8f709b733bc6d31f0b287af732117b905bc5ea927b232e5e",
       "mentions": {
         "partners": [
@@ -6477,10 +6968,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (StartX companies page) and lead website agriwebb.com. Corroborated: AgriWebb is a Sydney livestock-management company founded 2013, ~$54M raised (CEFC, TELUS Ventures among backers), and StartX is listed among its investors on parsers.vc. Genuine company. Approve.",
       "evidence_fingerprint": "e9ece2de2894932d649e1fd610eb764124658cd2f44985957f1335e249395f8a",
       "mentions": {
         "partners": [
@@ -6501,10 +6992,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (GV portfolio page). Corroborated: Agtonomy's 2021 launch release names GV in its $4M seed, parsers.vc lists GV as an investor (Jan 2022), and the company has raised ~$95.8M for ag vehicle autonomy. Partner link matches the lead. Approve.",
       "evidence_fingerprint": "04855c0d6b782ce2dc6437b577ddb65ab9f105dfeac9da204d9555230c7a327b",
       "mentions": {
         "partners": [
@@ -6845,10 +7336,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T21:38:47Z",
+      "decision_note": "Checked queue evidence (StartX companies page) and lead website aifi.com. Corroborated: AiFi is a Santa Clara autonomous-retail company founded 2016 by Steve Gu and Ying Zheng, $87.1M raised incl. $65M Series B (2022). Genuine company. Approve.",
       "evidence_fingerprint": "e9ece2de2894932d649e1fd610eb764124658cd2f44985957f1335e249395f8a",
       "mentions": {
         "partners": [
@@ -28014,6 +28505,30 @@
       }
     },
     {
+      "id": "startup-lead:buildkite",
+      "kind": "startup-lead",
+      "subject": "startup:buildkite",
+      "subject_key": "buildkite",
+      "candidates": [],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
+      "mentions": {
+        "partners": [
+          "Airtree"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:byron",
       "kind": "startup-lead",
       "subject": "startup:byron",
@@ -28139,6 +28654,30 @@
       }
     },
     {
+      "id": "startup-lead:calven",
+      "kind": "startup-lead",
+      "subject": "startup:calven",
+      "subject_key": "calven",
+      "candidates": [],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
+      "mentions": {
+        "partners": [
+          "Airtree"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:carbonaught",
       "kind": "startup-lead",
       "subject": "startup:carbonaught",
@@ -28212,6 +28751,30 @@
       "mentions": {
         "partners": [
           "Pear"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:cardly",
+      "kind": "startup-lead",
+      "subject": "startup:cardly",
+      "subject_key": "cardly",
+      "candidates": [],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
+      "mentions": {
+        "partners": [
+          "Airtree"
         ],
         "website": null
       }
@@ -28317,6 +28880,31 @@
       }
     },
     {
+      "id": "startup-lead:castlepoint-systems",
+      "kind": "startup-lead",
+      "subject": "startup:castlepoint-systems",
+      "subject_key": "castlepoint-systems",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/castlepoint-systems"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "c9475f2ab9228117df49b24d263b9b5b99230e4bdafef74e5103b6df6b9a31ed",
+      "mentions": {
+        "partners": [
+          "Main Sequence"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:catalym",
       "kind": "startup-lead",
       "subject": "startup:catalym",
@@ -28367,6 +28955,56 @@
       }
     },
     {
+      "id": "startup-lead:certa-therapeutics",
+      "kind": "startup-lead",
+      "subject": "startup:certa-therapeutics",
+      "subject_key": "certa-therapeutics",
+      "candidates": [],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/certa-therapeutics/"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4505db4534334bdd6cc7aa92924ff129049a1050379019774771b790f31e3fc4",
+      "mentions": {
+        "partners": [
+          "Brandon Capital"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:channable",
+      "kind": "startup-lead",
+      "subject": "startup:channable",
+      "subject_key": "channable",
+      "candidates": [],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/channable"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "df0acea6b0ffd12c887747e8fe79b1343465cc181aadbfe0a47781beee26c6d2",
+      "mentions": {
+        "partners": [
+          "Partech"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:checkmate",
       "kind": "startup-lead",
       "subject": "startup:checkmate",
@@ -28387,6 +29025,30 @@
       "mentions": {
         "partners": [
           "Blackbird Ventures"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:chemist2u",
+      "kind": "startup-lead",
+      "subject": "startup:chemist2u",
+      "subject_key": "chemist2u",
+      "candidates": [],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
+      "mentions": {
+        "partners": [
+          "Airtree"
         ],
         "website": null
       }
@@ -28492,6 +29154,80 @@
       }
     },
     {
+      "id": "startup-lead:cincera-therapeutics",
+      "kind": "startup-lead",
+      "subject": "startup:cincera-therapeutics",
+      "subject_key": "cincera-therapeutics",
+      "candidates": [],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/cincera-therapeutics/"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "62b3b332db0d901e7b5f8747f8759c6f58489c5322cf847544d2572c700f315f",
+      "mentions": {
+        "partners": [
+          "Brandon Capital"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:cintoo",
+      "kind": "startup-lead",
+      "subject": "startup:cintoo",
+      "subject_key": "cintoo",
+      "candidates": [],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/cintoo"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "ce766622f8de3ba8ba9928c5041c4ff736489a40df6b3639c4454377ad1486c8",
+      "mentions": {
+        "partners": [
+          "Partech"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:cipherstash",
+      "kind": "startup-lead",
+      "subject": "startup:cipherstash",
+      "subject_key": "cipherstash",
+      "candidates": [],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
+      "mentions": {
+        "partners": [
+          "Airtree"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:circular-sourcing",
       "kind": "startup-lead",
       "subject": "startup:circular-sourcing",
@@ -28567,6 +29303,31 @@
       }
     },
     {
+      "id": "startup-lead:cloudquery",
+      "kind": "startup-lead",
+      "subject": "startup:cloudquery",
+      "subject_key": "cloudquery",
+      "candidates": [],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/cloudquery"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "c3ea10e4b98aef62229b3530fc272ab9c463e2c42794d93750b08bf5667f1fac",
+      "mentions": {
+        "partners": [
+          "Partech"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:clove",
       "kind": "startup-lead",
       "subject": "startup:clove",
@@ -28612,6 +29373,31 @@
       "mentions": {
         "partners": [
           "Blackbird Ventures"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:co2-ai",
+      "kind": "startup-lead",
+      "subject": "startup:co2-ai",
+      "subject_key": "co2-ai",
+      "candidates": [],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/co2-ai"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0bd1f39dcef68543b5e2a0f1fd0bd1689a2a33514bc8293b2f682571137ee2cb",
+      "mentions": {
+        "partners": [
+          "Partech"
         ],
         "website": null
       }
@@ -28767,6 +29553,30 @@
       }
     },
     {
+      "id": "startup-lead:companies",
+      "kind": "startup-lead",
+      "subject": "startup:companies",
+      "subject_key": "companies",
+      "candidates": [],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
+      "mentions": {
+        "partners": [
+          "Airtree"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:consensus",
       "kind": "startup-lead",
       "subject": "startup:consensus",
@@ -28867,6 +29677,31 @@
       }
     },
     {
+      "id": "startup-lead:cortisonic",
+      "kind": "startup-lead",
+      "subject": "startup:cortisonic",
+      "subject_key": "cortisonic",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/cortisonic"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "594911c475f4b3f2bae274070d27ffb0b1caa10d10a07181dc397c794f05c7d5",
+      "mentions": {
+        "partners": [
+          "Main Sequence"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:cotiss",
       "kind": "startup-lead",
       "subject": "startup:cotiss",
@@ -28887,6 +29722,31 @@
       "mentions": {
         "partners": [
           "Blackbird Ventures"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:coviu",
+      "kind": "startup-lead",
+      "subject": "startup:coviu",
+      "subject_key": "coviu",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/coviu"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-01T21:15:17Z",
+      "run": "56",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "480ed66ce42c40e90892e58149d7fc26db3111f183d808086e49a0dc2387cc0f",
+      "mentions": {
+        "partners": [
+          "Main Sequence"
         ],
         "website": null
       }
@@ -29087,1160 +29947,6 @@
       "mentions": {
         "partners": [
           "Startmate"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:endua",
-      "kind": "startup-lead",
-      "subject": "startup:endua",
-      "subject_key": "endua",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/endua"
-      ],
-      "confidence": 0.45,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T13:39:02Z",
-      "decision_note": "Checked Main Sequence portfolio page: dedicated Endua page, CEO Paul Sernia, hydrogen PEM electrolyser / Powerbank storage built on CSIRO research. Real portfolio company.",
-      "evidence_fingerprint": "3f318464114fe8f456c7aa230059ec59622499686d1abcbce27c1e4f2f299a03",
-      "mentions": {
-        "partners": [
-          "Main Sequence"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:full-profile",
-      "kind": "startup-lead",
-      "subject": "startup:full-profile",
-      "subject_key": "full-profile",
-      "candidates": [],
-      "evidence": [
-        "https://partechpartners.com/companies",
-        "https://partechpartners.com/companies/ablefy",
-        "https://partechpartners.com/companies/advano",
-        "https://partechpartners.com/companies/agicap",
-        "https://partechpartners.com/companies/ai-coustics",
-        "https://partechpartners.com/companies/akeneo",
-        "https://partechpartners.com/companies/akridata",
-        "https://partechpartners.com/companies/alassio",
-        "https://partechpartners.com/companies/almentor",
-        "https://partechpartners.com/companies/alphin",
-        "https://partechpartners.com/companies/alpic",
-        "https://partechpartners.com/companies/amblea",
-        "https://partechpartners.com/companies/amboss",
-        "https://partechpartners.com/companies/ami-labs",
-        "https://partechpartners.com/companies/apollo-shield",
-        "https://partechpartners.com/companies/aumio",
-        "https://partechpartners.com/companies/aura",
-        "https://partechpartners.com/companies/ava",
-        "https://partechpartners.com/companies/beacon-power-services",
-        "https://partechpartners.com/companies/beam",
-        "https://partechpartners.com/companies/beam-checkout",
-        "https://partechpartners.com/companies/billogram",
-        "https://partechpartners.com/companies/bitrise",
-        "https://partechpartners.com/companies/blendid",
-        "https://partechpartners.com/companies/blink",
-        "https://partechpartners.com/companies/boosters",
-        "https://partechpartners.com/companies/breedr",
-        "https://partechpartners.com/companies/channable",
-        "https://partechpartners.com/companies/cintoo",
-        "https://partechpartners.com/companies/cloudquery",
-        "https://partechpartners.com/companies/co2-ai"
-      ],
-      "confidence": 0.45,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "rejected",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T17:39:37Z",
-      "decision_note": "Checked evidence: not a company. Subject 'full-profile' has no company page; its evidence is the Partech companies index plus ~30 unrelated company pages and mentions.website points at co2-ai. This is a crawler extraction artefact (UI link text taken as a lead), not a startup.",
-      "evidence_fingerprint": "aab0a68dfe00a39ad83d0f90891b0336b51f2df6eac65a9808d6dbbaa28c607d",
-      "mentions": {
-        "partners": [
-          "Partech"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:levur",
-      "kind": "startup-lead",
-      "subject": "startup:levur",
-      "subject_key": "levur",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/levur"
-      ],
-      "confidence": 0.45,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T13:39:07Z",
-      "decision_note": "Checked Main Sequence portfolio page: dedicated Levur page, co-founder/CEO Thomas Collier, microbial platform for designer oil production. Real portfolio company.",
-      "evidence_fingerprint": "34418f020b63a4409f628f66116f27ce4a105193442fddbad178f6c38e7045b1",
-      "mentions": {
-        "partners": [
-          "Main Sequence"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:lorikeet",
-      "kind": "startup-lead",
-      "subject": "startup:lorikeet",
-      "subject_key": "lorikeet",
-      "candidates": [],
-      "evidence": [
-        "https://www.blackbird.vc/portfolio",
-        "https://www.blackbird.vc/portfolio/lorikeet",
-        "https://www.squarepeg.vc/portfolio",
-        "https://www.squarepeg.vc/portfolio/lorikeet"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T10:16:53Z",
-      "decision_note": "Evidence opened: Blackbird portfolio page for Lorikeet confirms AI customer-support agents company, founders Jamie Hall and Steve Hind, invested 2024, Seed, and Blackbird led a US$9M round; Square Peg also lists Lorikeet. Two independent VC portfolios confirm the startup.",
-      "evidence_fingerprint": "d03ebbb3e9e0ea23504b7c1451fc686ee6ac5841ccb46036df282982b3dd5595",
-      "mentions": {
-        "partners": [
-          "Blackbird Ventures",
-          "Square Peg"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:mga-thermal",
-      "kind": "startup-lead",
-      "subject": "startup:mga-thermal",
-      "subject_key": "mga-thermal",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/mga-thermal"
-      ],
-      "confidence": 0.45,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T13:39:12Z",
-      "decision_note": "Checked Main Sequence portfolio page: dedicated MGA Thermal page, CEO Mark Croudace/CTO Alexander Post, thermal energy storage with 5MWh pilot. Real portfolio company.",
-      "evidence_fingerprint": "fa35b2521ca3cb8426df4bea7ea7f33a8b2a39cb2db2af36a53a8f18449d20a5",
-      "mentions": {
-        "partners": [
-          "Main Sequence"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:partly",
-      "kind": "startup-lead",
-      "subject": "startup:partly",
-      "subject_key": "partly",
-      "candidates": [],
-      "evidence": [
-        "https://www.blackbird.vc/portfolio",
-        "https://www.blackbird.vc/portfolio/partly",
-        "https://www.squarepeg.vc/portfolio",
-        "https://www.squarepeg.vc/portfolio/partly"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T10:16:58Z",
-      "decision_note": "Evidence opened: Square Peg portfolio page for Partly (partly.com) confirms global replacement-parts platform founded 2020, founders Levi Fawcett and Nathan Taylor, Series A; Blackbird also lists Partly. Two independent VC portfolios confirm the startup.",
-      "evidence_fingerprint": "456be99807c9791c1397a750502512d8c77879199b36efd837d2d805cf0a1f63",
-      "mentions": {
-        "partners": [
-          "Blackbird Ventures",
-          "Square Peg"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:rainstick",
-      "kind": "startup-lead",
-      "subject": "startup:rainstick",
-      "subject_key": "rainstick",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/rainstick",
-        "https://www.startmate.com/portfolio",
-        "https://www.startmate.com/portfolio-companies/rainstick"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-11-26T21:11:09Z",
-      "run": "49",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-26T21:38:42Z",
-      "decision_note": "Checked both evidence sources: Main Sequence portfolio page lists Rainstick founders Darryl Lyons and Mic Black, electrical seed treatment; Startmate W23 Agriculture page lists Rainstick, rainstick.com.au, lightning-mimic plant growth with same founders photo - dual independent partner sources confirm a real startup lead.",
-      "evidence_fingerprint": "d801e8c4f02f94df8c87205b6890d29822a366880d96f507850c050c21f72fb0",
-      "mentions": {
-        "partners": [
-          "Main Sequence",
-          "Startmate"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:relay",
-      "kind": "startup-lead",
-      "subject": "startup:relay",
-      "subject_key": "relay",
-      "candidates": [],
-      "evidence": [
-        "https://www.squarepeg.vc/portfolio",
-        "https://www.squarepeg.vc/portfolio/relay",
-        "https://www.usv.com/portfolio",
-        "https://www.usv.com/portfolio/company/relay"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T10:17:03Z",
-      "decision_note": "Evidence opened: Square Peg portfolio page for Relay confirms multichain payments company founded 2021, founder Peter Watts, Seed, first partnered 2022; USV portfolio listing also shows Relay, Seed 2022. Two independent VC portfolios confirm the startup.",
-      "evidence_fingerprint": "a3b83ee91e0ed330fc8f83e372409b592c7a5def892ce734c8e60196dcefc195",
-      "mentions": {
-        "partners": [
-          "Square Peg",
-          "USV"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:stripe",
-      "kind": "startup-lead",
-      "subject": "startup:stripe",
-      "subject_key": "stripe",
-      "candidates": [],
-      "evidence": [
-        "https://www.squarepeg.vc/portfolio",
-        "https://www.squarepeg.vc/portfolio/stripe",
-        "https://www.usv.com/portfolio",
-        "https://www.usv.com/portfolio/company/stripe"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T10:17:09Z",
-      "decision_note": "Evidence opened: Square Peg portfolio page for Stripe (stripe.com) confirms the payments company, founders Patrick and John Collison, founded 2010; USV portfolio listing also shows Stripe, Growth 2014. Two independent VC portfolios confirm the startup.",
-      "evidence_fingerprint": "f1bec2c016ab704f2d97f61400f7cb166bccd8f8ad152adecea79f62ef108650",
-      "mentions": {
-        "partners": [
-          "Square Peg",
-          "USV"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:sundrive",
-      "kind": "startup-lead",
-      "subject": "startup:sundrive",
-      "subject_key": "sundrive",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/sundrive"
-      ],
-      "confidence": 0.45,
-      "created_at": "2026-11-23T08:34:33Z",
-      "run": "44",
-      "status": "approved",
-      "decided_by": "agent-review",
-      "decided_at": "2026-11-24T13:39:17Z",
-      "decision_note": "Checked Main Sequence portfolio page: dedicated SunDrive page, CEO Natalie Malligan/CTO Vincent Allen, copper-based solar cell technology, Trina Solar partnership. Real portfolio company.",
-      "evidence_fingerprint": "fc5ed6704d65975edcbd5940fadabc3a0bf641c69dcd8b7f628a1d4acc1a0f64",
-      "mentions": {
-        "partners": [
-          "Main Sequence"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "fact:advanced-navigation:series-c:110000000",
-      "kind": "fact",
-      "subject": "startup:advanced-navigation",
-      "subject_key": "advanced-navigation:series-c:110000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.advancednavigation.com/news/",
-        "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "118cf09eecab74a45482713f3a95562517bba533be830a887a51e537e6a8243e",
-      "draft_round": {
-        "startup": "Advanced Navigation",
-        "amount": 110000000.0,
-        "currency": "USD",
-        "stage": "Series C",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
-        "lead_investor": "Airtree",
-        "lead_investors": [
-          "Airtree",
-          "AirTree Ventures"
-        ],
-        "participants": [
-          "Quadrant Private Equity",
-          "National Reconstruction Fund Corporation",
-          "NRFC"
-        ],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:arkeus:series-a:25000000",
-      "kind": "fact",
-      "subject": "startup:arkeus",
-      "subject_key": "arkeus:series-a:25000000",
-      "candidates": [],
-      "evidence": [
-        "https://arkeus.com/news",
-        "https://arkeus.com/news/arkeus-featured-in-the-wall-street-journal-following-a-25-million-series-a-raise"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "5ba21c35650bf55a53752257e45b5b35376857f34ec6ed38808ff11e5c025b35",
-      "draft_round": {
-        "startup": "Arkeus",
-        "amount": 25000000.0,
-        "currency": "AUD",
-        "stage": "Series A",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://arkeus.com/news/arkeus-featured-in-the-wall-street-journal-following-a-25-million-series-a-raise"
-      }
-    },
-    {
-      "id": "fact:q-ctrl:series-c:290000000",
-      "kind": "fact",
-      "subject": "startup:q-ctrl",
-      "subject_key": "q-ctrl:series-c:290000000",
-      "candidates": [],
-      "evidence": [
-        "https://q-ctrl.com/blog",
-        "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "1695db3528973984bf8d9daa977c06c9d98dbc8bf39671193101012b6734a983",
-      "draft_round": {
-        "startup": "Q-CTRL",
-        "amount": 290000000.0,
-        "currency": "USD",
-        "stage": "Series C",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai",
-        "lead_investor": "Salesforce Ventures",
-        "participants": [
-          "Bullhound Capital",
-          "Alpha Edison",
-          "Alumni Ventures"
-        ],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "merge:partner:leap",
-      "kind": "merge",
-      "subject": "partner:leap",
-      "subject_key": "leap",
-      "candidates": [
-        {
-          "id": "partner:leap-investment",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://github.com/enterprise/startups/partners"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:12Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
-    },
-    {
-      "id": "merge:partner:tenity-singapore-pte-ltd",
-      "kind": "merge",
-      "subject": "partner:tenity-singapore-pte-ltd",
-      "subject_key": "tenity-singapore-pte-ltd",
-      "candidates": [
-        {
-          "id": "partner:tenity",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://github.com/enterprise/startups/partners"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:13Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
-    },
-    {
-      "id": "merge:startup:alloy-robotics",
-      "kind": "merge",
-      "subject": "startup:alloy-robotics",
-      "subject_key": "alloy-robotics",
-      "candidates": [
-        {
-          "id": "startup:alloy",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.blackbird.vc/portfolio",
-        "https://www.blackbird.vc/portfolio/alloy"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "f179252582e57728a32e882066bbe7dde808035da2edaef2b05315326f324a9c"
-    },
-    {
-      "id": "merge:startup:amber",
-      "kind": "merge",
-      "subject": "startup:amber",
-      "subject_key": "amber",
-      "candidates": [
-        {
-          "id": "startup:amber-electric",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.squarepeg.vc/portfolio",
-        "https://www.squarepeg.vc/portfolio/amber"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "a9d9e350d6cb5ed4a03d0eccd260306f01db82b7917db7f23d984cc599b61bac"
-    },
-    {
-      "id": "merge:startup:apollo-shield",
-      "kind": "merge",
-      "subject": "startup:apollo-shield",
-      "subject_key": "apollo-shield",
-      "candidates": [
-        {
-          "id": "startup:apolloshield",
-          "score": 0.82,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://partechpartners.com/companies",
-        "https://partechpartners.com/companies/apollo-shield"
-      ],
-      "confidence": 0.82,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "52018f9498456b46416957e214cf76bd5dc48717648a93c6044f39968a5fe524"
-    },
-    {
-      "id": "merge:startup:arinex",
-      "kind": "merge",
-      "subject": "startup:arinex",
-      "subject_key": "arinex",
-      "candidates": [
-        {
-          "id": "startup:arinex-live",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
-    },
-    {
-      "id": "merge:startup:ask-nicely",
-      "kind": "merge",
-      "subject": "startup:ask-nicely",
-      "subject_key": "ask-nicely",
-      "candidates": [
-        {
-          "id": "startup:asknicely",
-          "score": 0.81,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.blackbird.vc/portfolio",
-        "https://www.blackbird.vc/portfolio/ask-nicely"
-      ],
-      "confidence": 0.81,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "9af714d6139c582a2573e20bf41fdf44b4d1522b9a7e8cfbe76ad7e8661e6977"
-    },
-    {
-      "id": "merge:startup:athena",
-      "kind": "merge",
-      "subject": "startup:athena",
-      "subject_key": "athena",
-      "candidates": [
-        {
-          "id": "startup:athena-home-loans",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
-    },
-    {
-      "id": "merge:startup:calreply-acquired",
-      "kind": "merge",
-      "subject": "startup:calreply-acquired",
-      "subject_key": "calreply-acquired",
-      "candidates": [
-        {
-          "id": "startup:calreply",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.squarepeg.vc/portfolio",
-        "https://www.squarepeg.vc/portfolio/calreply"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "cdc81a017cccfdef7ee106bf01d50e215fecbe33bde016d9466ec837b9016409"
-    },
-    {
-      "id": "merge:startup:caregp",
-      "kind": "merge",
-      "subject": "startup:caregp",
-      "subject_key": "caregp",
-      "candidates": [
-        {
-          "id": "startup:care-gp",
-          "score": 0.78,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.startmate.com/portfolio",
-        "https://www.startmate.com/portfolio-companies/caregp"
-      ],
-      "confidence": 0.78,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6496ece315fe29bb5bded12f0b8500d0281d8da348abb3f2dde99ec5e42a3bf5"
-    },
-    {
-      "id": "merge:startup:chope-acquired",
-      "kind": "merge",
-      "subject": "startup:chope-acquired",
-      "subject_key": "chope-acquired",
-      "candidates": [
-        {
-          "id": "startup:chope",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.squarepeg.vc/portfolio",
-        "https://www.squarepeg.vc/portfolio/chope"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "0fb0d8c7f50ba0f8ced963a99b53d09b326ae2b14fd9bd5b7bc39e9ec20f5ecb"
-    },
-    {
-      "id": "merge:startup:circular",
-      "kind": "merge",
-      "subject": "startup:circular",
-      "subject_key": "circular",
-      "candidates": [
-        {
-          "id": "startup:circular-sourcing",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
-    },
-    {
-      "id": "merge:startup:secure-code-warrior",
-      "kind": "merge",
-      "subject": "startup:secure-code-warrior",
-      "subject_key": "secure-code-warrior",
-      "candidates": [
-        {
-          "id": "startup:code",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-01T21:15:16Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
-    },
-    {
-      "id": "social:stripe:john-collison:linkedin",
-      "kind": "social",
-      "subject": "person:john-collison",
-      "subject_key": "stripe:john-collison:linkedin",
-      "candidates": [],
-      "evidence": [
-        "https://www.joinef.com/",
-        "https://www.linkedin.com/in/johnbcollison/"
-      ],
-      "confidence": 0.5,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6d4f212f11c3562b0588d1440f0e48ff6718a05aea0ca10ee4ee91ade971a0e6",
-      "social": {
-        "person_name": "John Collison",
-        "context": "Stripe",
-        "context_kind": "startup",
-        "platform": "linkedin",
-        "candidate_urls": [
-          "https://www.linkedin.com/in/johnbcollison/"
-        ],
-        "sources": {
-          "https://www.linkedin.com/in/johnbcollison/": "https://www.joinef.com/"
-        },
-        "via": [
-          "labelled-link"
-        ],
-        "conflict": null
-      }
-    },
-    {
-      "id": "social:stripe:patrick-collison:linkedin",
-      "kind": "social",
-      "subject": "person:patrick-collison",
-      "subject_key": "stripe:patrick-collison:linkedin",
-      "candidates": [],
-      "evidence": [
-        "https://www.joinef.com/",
-        "https://www.linkedin.com/in/patrickcollison/"
-      ],
-      "confidence": 0.5,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "96ae3735de0cb60bf80c4db1a09c2d5404162bfc84d61762f674efb46a17d799",
-      "social": {
-        "person_name": "Patrick Collison",
-        "context": "Stripe",
-        "context_kind": "startup",
-        "platform": "linkedin",
-        "candidate_urls": [
-          "https://www.linkedin.com/in/patrickcollison/"
-        ],
-        "sources": {
-          "https://www.linkedin.com/in/patrickcollison/": "https://www.joinef.com/"
-        },
-        "via": [
-          "labelled-link"
-        ],
-        "conflict": null
-      }
-    },
-    {
-      "id": "startup-lead:buildkite",
-      "kind": "startup-lead",
-      "subject": "startup:buildkite",
-      "subject_key": "buildkite",
-      "candidates": [],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
-      "mentions": {
-        "partners": [
-          "Airtree"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:calven",
-      "kind": "startup-lead",
-      "subject": "startup:calven",
-      "subject_key": "calven",
-      "candidates": [],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
-      "mentions": {
-        "partners": [
-          "Airtree"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:cardly",
-      "kind": "startup-lead",
-      "subject": "startup:cardly",
-      "subject_key": "cardly",
-      "candidates": [],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
-      "mentions": {
-        "partners": [
-          "Airtree"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:castlepoint-systems",
-      "kind": "startup-lead",
-      "subject": "startup:castlepoint-systems",
-      "subject_key": "castlepoint-systems",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/castlepoint-systems"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "c9475f2ab9228117df49b24d263b9b5b99230e4bdafef74e5103b6df6b9a31ed",
-      "mentions": {
-        "partners": [
-          "Main Sequence"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:certa-therapeutics",
-      "kind": "startup-lead",
-      "subject": "startup:certa-therapeutics",
-      "subject_key": "certa-therapeutics",
-      "candidates": [],
-      "evidence": [
-        "https://brandoncapital.vc/investment-portfolio/",
-        "https://brandoncapital.vc/portfolio/certa-therapeutics/"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "4505db4534334bdd6cc7aa92924ff129049a1050379019774771b790f31e3fc4",
-      "mentions": {
-        "partners": [
-          "Brandon Capital"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:channable",
-      "kind": "startup-lead",
-      "subject": "startup:channable",
-      "subject_key": "channable",
-      "candidates": [],
-      "evidence": [
-        "https://partechpartners.com/companies",
-        "https://partechpartners.com/companies/channable"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "df0acea6b0ffd12c887747e8fe79b1343465cc181aadbfe0a47781beee26c6d2",
-      "mentions": {
-        "partners": [
-          "Partech"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:chemist2u",
-      "kind": "startup-lead",
-      "subject": "startup:chemist2u",
-      "subject_key": "chemist2u",
-      "candidates": [],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
-      "mentions": {
-        "partners": [
-          "Airtree"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:cincera-therapeutics",
-      "kind": "startup-lead",
-      "subject": "startup:cincera-therapeutics",
-      "subject_key": "cincera-therapeutics",
-      "candidates": [],
-      "evidence": [
-        "https://brandoncapital.vc/investment-portfolio/",
-        "https://brandoncapital.vc/portfolio/cincera-therapeutics/"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "62b3b332db0d901e7b5f8747f8759c6f58489c5322cf847544d2572c700f315f",
-      "mentions": {
-        "partners": [
-          "Brandon Capital"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:cintoo",
-      "kind": "startup-lead",
-      "subject": "startup:cintoo",
-      "subject_key": "cintoo",
-      "candidates": [],
-      "evidence": [
-        "https://partechpartners.com/companies",
-        "https://partechpartners.com/companies/cintoo"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "ce766622f8de3ba8ba9928c5041c4ff736489a40df6b3639c4454377ad1486c8",
-      "mentions": {
-        "partners": [
-          "Partech"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:cipherstash",
-      "kind": "startup-lead",
-      "subject": "startup:cipherstash",
-      "subject_key": "cipherstash",
-      "candidates": [],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
-      "mentions": {
-        "partners": [
-          "Airtree"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:cloudquery",
-      "kind": "startup-lead",
-      "subject": "startup:cloudquery",
-      "subject_key": "cloudquery",
-      "candidates": [],
-      "evidence": [
-        "https://partechpartners.com/companies",
-        "https://partechpartners.com/companies/cloudquery"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "c3ea10e4b98aef62229b3530fc272ab9c463e2c42794d93750b08bf5667f1fac",
-      "mentions": {
-        "partners": [
-          "Partech"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:co2-ai",
-      "kind": "startup-lead",
-      "subject": "startup:co2-ai",
-      "subject_key": "co2-ai",
-      "candidates": [],
-      "evidence": [
-        "https://partechpartners.com/companies",
-        "https://partechpartners.com/companies/co2-ai"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "0bd1f39dcef68543b5e2a0f1fd0bd1689a2a33514bc8293b2f682571137ee2cb",
-      "mentions": {
-        "partners": [
-          "Partech"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:companies",
-      "kind": "startup-lead",
-      "subject": "startup:companies",
-      "subject_key": "companies",
-      "candidates": [],
-      "evidence": [
-        "https://www.airtree.vc/companies"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217",
-      "mentions": {
-        "partners": [
-          "Airtree"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:cortisonic",
-      "kind": "startup-lead",
-      "subject": "startup:cortisonic",
-      "subject_key": "cortisonic",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/cortisonic"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "594911c475f4b3f2bae274070d27ffb0b1caa10d10a07181dc397c794f05c7d5",
-      "mentions": {
-        "partners": [
-          "Main Sequence"
-        ],
-        "website": null
-      }
-    },
-    {
-      "id": "startup-lead:coviu",
-      "kind": "startup-lead",
-      "subject": "startup:coviu",
-      "subject_key": "coviu",
-      "candidates": [],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/coviu"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-01T21:15:17Z",
-      "run": "56",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "480ed66ce42c40e90892e58149d7fc26db3111f183d808086e49a0dc2387cc0f",
-      "mentions": {
-        "partners": [
-          "Main Sequence"
         ],
         "website": null
       }
@@ -31235,6 +30941,31 @@
       "mentions": {
         "partners": [
           "Airtree"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:endua",
+      "kind": "startup-lead",
+      "subject": "startup:endua",
+      "subject_key": "endua",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/endua"
+      ],
+      "confidence": 0.45,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T13:39:02Z",
+      "decision_note": "Checked Main Sequence portfolio page: dedicated Endua page, CEO Paul Sernia, hydrogen PEM electrolyser / Powerbank storage built on CSIRO research. Real portfolio company.",
+      "evidence_fingerprint": "3f318464114fe8f456c7aa230059ec59622499686d1abcbce27c1e4f2f299a03",
+      "mentions": {
+        "partners": [
+          "Main Sequence"
         ],
         "website": null
       }
@@ -32330,6 +32061,60 @@
       }
     },
     {
+      "id": "startup-lead:full-profile",
+      "kind": "startup-lead",
+      "subject": "startup:full-profile",
+      "subject_key": "full-profile",
+      "candidates": [],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/ablefy",
+        "https://partechpartners.com/companies/advano",
+        "https://partechpartners.com/companies/agicap",
+        "https://partechpartners.com/companies/ai-coustics",
+        "https://partechpartners.com/companies/akeneo",
+        "https://partechpartners.com/companies/akridata",
+        "https://partechpartners.com/companies/alassio",
+        "https://partechpartners.com/companies/almentor",
+        "https://partechpartners.com/companies/alphin",
+        "https://partechpartners.com/companies/alpic",
+        "https://partechpartners.com/companies/amblea",
+        "https://partechpartners.com/companies/amboss",
+        "https://partechpartners.com/companies/ami-labs",
+        "https://partechpartners.com/companies/apollo-shield",
+        "https://partechpartners.com/companies/aumio",
+        "https://partechpartners.com/companies/aura",
+        "https://partechpartners.com/companies/ava",
+        "https://partechpartners.com/companies/beacon-power-services",
+        "https://partechpartners.com/companies/beam",
+        "https://partechpartners.com/companies/beam-checkout",
+        "https://partechpartners.com/companies/billogram",
+        "https://partechpartners.com/companies/bitrise",
+        "https://partechpartners.com/companies/blendid",
+        "https://partechpartners.com/companies/blink",
+        "https://partechpartners.com/companies/boosters",
+        "https://partechpartners.com/companies/breedr",
+        "https://partechpartners.com/companies/channable",
+        "https://partechpartners.com/companies/cintoo",
+        "https://partechpartners.com/companies/cloudquery",
+        "https://partechpartners.com/companies/co2-ai"
+      ],
+      "confidence": 0.45,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T17:39:37Z",
+      "decision_note": "Checked evidence: not a company. Subject 'full-profile' has no company page; its evidence is the Partech companies index plus ~30 unrelated company pages and mentions.website points at co2-ai. This is a crawler extraction artefact (UI link text taken as a lead), not a startup.",
+      "evidence_fingerprint": "aab0a68dfe00a39ad83d0f90891b0336b51f2df6eac65a9808d6dbbaa28c607d",
+      "mentions": {
+        "partners": [
+          "Partech"
+        ],
+        "website": null
+      }
+    },
+    {
       "id": "startup-lead:future-secure-ai",
       "kind": "startup-lead",
       "subject": "startup:future-secure-ai",
@@ -32350,6 +32135,221 @@
       "mentions": {
         "partners": [
           "Square Peg"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:levur",
+      "kind": "startup-lead",
+      "subject": "startup:levur",
+      "subject_key": "levur",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/levur"
+      ],
+      "confidence": 0.45,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T13:39:07Z",
+      "decision_note": "Checked Main Sequence portfolio page: dedicated Levur page, co-founder/CEO Thomas Collier, microbial platform for designer oil production. Real portfolio company.",
+      "evidence_fingerprint": "34418f020b63a4409f628f66116f27ce4a105193442fddbad178f6c38e7045b1",
+      "mentions": {
+        "partners": [
+          "Main Sequence"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:lorikeet",
+      "kind": "startup-lead",
+      "subject": "startup:lorikeet",
+      "subject_key": "lorikeet",
+      "candidates": [],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/lorikeet",
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/lorikeet"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T10:16:53Z",
+      "decision_note": "Evidence opened: Blackbird portfolio page for Lorikeet confirms AI customer-support agents company, founders Jamie Hall and Steve Hind, invested 2024, Seed, and Blackbird led a US$9M round; Square Peg also lists Lorikeet. Two independent VC portfolios confirm the startup.",
+      "evidence_fingerprint": "d03ebbb3e9e0ea23504b7c1451fc686ee6ac5841ccb46036df282982b3dd5595",
+      "mentions": {
+        "partners": [
+          "Blackbird Ventures",
+          "Square Peg"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:mga-thermal",
+      "kind": "startup-lead",
+      "subject": "startup:mga-thermal",
+      "subject_key": "mga-thermal",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/mga-thermal"
+      ],
+      "confidence": 0.45,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T13:39:12Z",
+      "decision_note": "Checked Main Sequence portfolio page: dedicated MGA Thermal page, CEO Mark Croudace/CTO Alexander Post, thermal energy storage with 5MWh pilot. Real portfolio company.",
+      "evidence_fingerprint": "fa35b2521ca3cb8426df4bea7ea7f33a8b2a39cb2db2af36a53a8f18449d20a5",
+      "mentions": {
+        "partners": [
+          "Main Sequence"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:partly",
+      "kind": "startup-lead",
+      "subject": "startup:partly",
+      "subject_key": "partly",
+      "candidates": [],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/partly",
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/partly"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T10:16:58Z",
+      "decision_note": "Evidence opened: Square Peg portfolio page for Partly (partly.com) confirms global replacement-parts platform founded 2020, founders Levi Fawcett and Nathan Taylor, Series A; Blackbird also lists Partly. Two independent VC portfolios confirm the startup.",
+      "evidence_fingerprint": "456be99807c9791c1397a750502512d8c77879199b36efd837d2d805cf0a1f63",
+      "mentions": {
+        "partners": [
+          "Blackbird Ventures",
+          "Square Peg"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:rainstick",
+      "kind": "startup-lead",
+      "subject": "startup:rainstick",
+      "subject_key": "rainstick",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/rainstick",
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/rainstick"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-11-26T21:11:09Z",
+      "run": "49",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-26T21:38:42Z",
+      "decision_note": "Checked both evidence sources: Main Sequence portfolio page lists Rainstick founders Darryl Lyons and Mic Black, electrical seed treatment; Startmate W23 Agriculture page lists Rainstick, rainstick.com.au, lightning-mimic plant growth with same founders photo - dual independent partner sources confirm a real startup lead.",
+      "evidence_fingerprint": "d801e8c4f02f94df8c87205b6890d29822a366880d96f507850c050c21f72fb0",
+      "mentions": {
+        "partners": [
+          "Main Sequence",
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:relay",
+      "kind": "startup-lead",
+      "subject": "startup:relay",
+      "subject_key": "relay",
+      "candidates": [],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/relay",
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/relay"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T10:17:03Z",
+      "decision_note": "Evidence opened: Square Peg portfolio page for Relay confirms multichain payments company founded 2021, founder Peter Watts, Seed, first partnered 2022; USV portfolio listing also shows Relay, Seed 2022. Two independent VC portfolios confirm the startup.",
+      "evidence_fingerprint": "a3b83ee91e0ed330fc8f83e372409b592c7a5def892ce734c8e60196dcefc195",
+      "mentions": {
+        "partners": [
+          "Square Peg",
+          "USV"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:stripe",
+      "kind": "startup-lead",
+      "subject": "startup:stripe",
+      "subject_key": "stripe",
+      "candidates": [],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/stripe",
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/stripe"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T10:17:09Z",
+      "decision_note": "Evidence opened: Square Peg portfolio page for Stripe (stripe.com) confirms the payments company, founders Patrick and John Collison, founded 2010; USV portfolio listing also shows Stripe, Growth 2014. Two independent VC portfolios confirm the startup.",
+      "evidence_fingerprint": "f1bec2c016ab704f2d97f61400f7cb166bccd8f8ad152adecea79f62ef108650",
+      "mentions": {
+        "partners": [
+          "Square Peg",
+          "USV"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:sundrive",
+      "kind": "startup-lead",
+      "subject": "startup:sundrive",
+      "subject_key": "sundrive",
+      "candidates": [],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/sundrive"
+      ],
+      "confidence": 0.45,
+      "created_at": "2026-11-23T08:34:33Z",
+      "run": "44",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-11-24T13:39:17Z",
+      "decision_note": "Checked Main Sequence portfolio page: dedicated SunDrive page, CEO Natalie Malligan/CTO Vincent Allen, copper-based solar cell technology, Trina Solar partnership. Real portfolio company.",
+      "evidence_fingerprint": "fc5ed6704d65975edcbd5940fadabc3a0bf641c69dcd8b7f628a1d4acc1a0f64",
+      "mentions": {
+        "partners": [
+          "Main Sequence"
         ],
         "website": null
       }
