@@ -319,9 +319,9 @@ test('founder index applies the context evidence rules and derives initials (#41
 test('founder index covers the published graph without inventing photos (#415)',async()=>{
   const published=JSON.parse(await readFile('data/graph.json','utf8'));
   const index=model.indexFounders(published);
-  assert.equal(index.size,188,'every startup with recorded founders is indexed (ablefy, Alassio, Amblea, Aravax, Axelia Oncology, Bellish, Biographer and Boosters have no founders recorded)');
+  assert.equal(index.size,212,'every startup with recorded founders is indexed (ablefy, Alassio, Amblea, Aravax, Axelia Oncology, Bellish, Biographer and Boosters have no founders recorded)');
   const entries=[...index.values()].flat();
-  assert.equal(entries.length,421);
+  assert.equal(entries.length,472);
   assert.deepEqual(index.get('startup:terria').map(founder=>[founder.initials,founder.photo]).sort(),[['AB','./assets/portraits/ana-belgun.png'],['AS','./assets/portraits/amber-standley.png']]);
   assert.deepEqual(index.get('startup:co-connect-app').map(founder=>[founder.initials,founder.photo]),[['EB','']]);
   assert.deepEqual(index.get('startup:tiliter').map(founder=>[founder.initials,founder.photo]).sort(),[['CS',''],['MH',''],['MK','./assets/portraits/martin-karafilis.png']]);
