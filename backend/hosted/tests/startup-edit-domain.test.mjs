@@ -329,3 +329,28 @@ test('explicit existing founder upserts reject a conflicting graph person spelli
   const companyOnly=await prepareStartupEdit(current,await editFor(research,{description:'Independent company correction'}));
   assert.equal(companyOnly.merged.description,'Independent company correction');
 });
+
+test('event dates require real non-future dates at declared precision; announcements still require a day', async () => {
+  const research = fixture();
+  const round = {id: 'example-seed', stage: 'Seed', source: 'https://example.com/seed'};
+  const event_on_source = 'https://example.com/history';
+  for (const value of ['2020', '2020-02', '2020-02-29']) {
+    const preview = await applyStartupEdit(research, await editFor(research, {funding_rounds: [{...round, event_on: value, event_on_source}]}));
+    assert.equal(preview.merged.funding_rounds[0].event_on, value);
+    assert.equal(preview.merged.funding_rounds[0].announced_on, '2025-01-02');
+    assert.equal(validateStartupRecord(preview.merged), preview.merged);
+  }
+  for (const value of ['0000', '2020-00', '2020-13', '2019-02-29', '2020-02-30', '2020-2', '2999', null]) {
+    await assert.rejects(applyStartupEdit(research, await editFor(research, {funding_rounds: [{...round, event_on: value, event_on_source}]})),
+      expectError('VALIDATION_ERROR', '/patch/funding_rounds/0/event_on'));
+    assert.throws(() => validateStartupRecord(mergeStartup(research.startups[0], {funding_rounds: [{...round, event_on: value, event_on_source}]})), EntryError);
+  }
+  await assert.rejects(applyStartupEdit(research, await editFor(research, {funding_rounds: [{...round, announced_on: '2020-02'}]})),
+    expectError('VALIDATION_ERROR', '/patch/funding_rounds/0/announced_on'));
+  await assert.rejects(applyStartupEdit(research, await editFor(research, {funding_rounds: [{...round, event_on: '2020'}]})),
+    expectError('VALIDATION_ERROR', '/patch/funding_rounds/0/event_on_source'));
+  const legacy = fixture();
+  Object.assign(legacy.startups[0].funding_rounds[0], {event_on: '2020-02-30', event_on_source});
+  await assert.rejects(applyStartupEdit(legacy, await editFor(legacy)),
+    expectError('VALIDATION_ERROR', '/merged/funding_rounds/0/event_on'));
+});

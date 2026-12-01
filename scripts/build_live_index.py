@@ -55,7 +55,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # Increment for intentional changes to the SQL tables, columns or row semantics
 # that must be published even if the reviewed input bytes have not changed.
-EXPORT_REVISION = 1
+EXPORT_REVISION = 2
 
 
 def load_parquet_builder():

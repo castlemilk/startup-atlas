@@ -249,6 +249,8 @@ def build_tables(data_dir):
                     'valuation_currency': _str(round_.get('valuation_currency')),
                     'note': _str(round_.get('note')),
                     'source': _str(round_.get('source')),
+                    'event_on': _str(round_.get('event_on')),
+                    'event_on_source': _str(round_.get('event_on_source')),
                 }
             )
         for article in startup.get('articles') or []:
@@ -328,6 +330,7 @@ def build_tables(data_dir):
             ('announced_on', string), ('amount', int64), ('currency', string),
             ('amount_text', string), ('valuation', int64),
             ('valuation_currency', string), ('note', string), ('source', string),
+            ('event_on', string), ('event_on_source', string),
         ]),
         'articles': pa.schema([
             ('startup', string), ('title', string), ('url', string),

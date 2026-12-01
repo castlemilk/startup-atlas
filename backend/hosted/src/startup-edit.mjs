@@ -1,5 +1,5 @@
 import { EntryError, publicHttps, validDate } from '../../../scripts/catalogue-entries.mjs';
-import { startupRecordSchema, startupSlug, validateStartupRecord, mergeStartup } from './startup-record.mjs';
+import { startupRecordSchema, startupSlug, validateStartupRecord, mergeStartup, checkEventDate, EVENT_DATE_PATTERN } from './startup-record.mjs';
 
 export const STARTUP_EDIT_VERSION = 'startup-edit-v1';
 export const startupIdSchema = {type:'string',pattern:'^startup:[a-z0-9]+(?:-[a-z0-9]+)*$',maxLength:200};
@@ -34,7 +34,7 @@ function checkSchema(value,spec,path) {
     for(const key of Object.keys(value))if(!own(spec.properties,key))invalid(`${path}/${key} is not supported. Renames and removals require a separate reviewed migration.`,`${path}/${pointer(key)}`);
     for(const key of spec.required||[])if(!own(value,key))invalid(`${path}/${key} is required.`,`${path}/${pointer(key)}`);
     for(const [key,item] of Object.entries(value))checkSchema(item,spec.properties[key],`${path}/${pointer(key)}`);
-    for(const [left,right] of [['logo','logo_source'],['photo_url','photo_source'],['amount','currency'],['valuation','valuation_currency']]) {
+    for(const [left,right] of [['logo','logo_source'],['photo_url','photo_source'],['amount','currency'],['valuation','valuation_currency'],['event_on','event_on_source']]) {
       if(own(spec.properties,left) && own(value,left)!==own(value,right))invalid(`${left} and ${right} must be supplied together.`,`${path}/${own(value,left)?right:left}`,{pairedWith:`${path}/${own(value,left)?left:right}`});
     }
     return;
@@ -57,6 +57,7 @@ function checkSchema(value,spec,path) {
     if(typeof value!=='string' || value!==value.trim() || /[\u0000-\u001f\u007f]/.test(value) || (spec.minLength!==undefined && value.length<spec.minLength) || (spec.maxLength!==undefined && value.length>spec.maxLength) || (spec.pattern && !new RegExp(spec.pattern).test(value)))invalid(`${path} must match its string contract.`,path);
     try {
       if(spec.format==='uri')publicHttps(value,path);
+      if(spec.pattern===EVENT_DATE_PATTERN)checkEventDate(value,path);
       if(spec.pattern==='^\\d{4}-\\d{2}-\\d{2}$') {
         validDate(value,path);
         if(value>new Date().toISOString().slice(0,10))invalid(`${path} cannot be in the future.`,path);

@@ -331,7 +331,11 @@ class LiveIndexTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             first = Path(tmp) / 'first'
             version, legacy, _ = indexer.build_index(ROOT / 'data', first, now=FIXED_NOW)
-            legacy.pop('export_revision', None)
+            legacy['export_revision'] = indexer.EXPORT_REVISION - 1
+            old_columns = legacy['tables']['funding_rounds']['columns']
+            self.assertIn('event_on', old_columns)
+            old_columns.remove('event_on')
+            old_columns.remove('event_on_source')
             self.assertIn('founder_socials', legacy['tables'])
             pointer = indexer.read_local_pointer(first)
             later = FIXED_NOW.replace(hour=FIXED_NOW.hour + 1)
@@ -343,6 +347,8 @@ class LiveIndexTests(unittest.TestCase):
             self.assertNotEqual(updated, version)
             self.assertEqual(manifest['corpus'], legacy['corpus'])
             self.assertEqual(manifest['export_revision'], indexer.EXPORT_REVISION)
+            self.assertEqual(manifest['tables']['funding_rounds']['columns'][-2:],
+                             ['event_on', 'event_on_source'])
             self.assertFalse(indexer.build_index(
                 ROOT / 'data', Path(tmp) / 'fresh', now=later,
                 remote_pointer=indexer.read_local_pointer(second),

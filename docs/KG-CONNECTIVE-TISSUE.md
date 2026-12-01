@@ -201,9 +201,15 @@ contract: deterministic ordering, unique round IDs, no self-relations.
 ### Funding edges (KG-5)
 
 - Round schema gains `lead_investor` (string or null) and `participants`
-  (list, default `[]`) and `event_on` (date or null, when known). These
-  are additive fields on `startup-research.json` rounds; no existing
-  round is rewritten.
+  (list, default `[]`). Record an explicitly sourced event date as
+  `event_on` (YYYY, YYYY-MM or YYYY-MM-DD) with `event_on_source`; omit
+  both fields if unknown. This is separate from the exact `announced_on`
+  date. Never pad a year or month with an invented day, use retrieval time,
+  infer a closing date, or promote partial evidence to the funding chart.
+  Both optional event fields are preserved in the graph and appended to
+  the funding-round Parquet export; existing columns keep their meanings.
+  Check the hosted MCP's schema separately before using these fields in
+  production edits.
 - `make-graph.py` emits `led_round` (funder → startup, with `round_id`
   and the round source) when `lead_investor` is set, and
   `participated_in` for each participant. The funder node is resolved
