@@ -35,6 +35,18 @@ or renamed, so old readers ignore the new fields):
   point by which both founding facts were verified.
 - Records carrying ``superseded_by`` (``profile_facts`` / ``funding_rounds``)
   are excluded from the live graph; they stay in the reviewed files, marked.
+- Every edge carries a ``validity`` object (#71): ``valid_from`` /
+  ``valid_to`` (ISO dates or ``null``), ``status`` (one of ``current``,
+  ``historical``, ``disputed``, ``unknown``) and ``superseded_by`` (the
+  replacing relationship's description, or ``null``). A reviewed
+  relationship record (startup or partner ``relationships`` entries) may
+  declare any of these; the builder validates them (parseable dates,
+  ``valid_to`` not before ``valid_from``, known status) and derives an
+  undeclared status — a past ``valid_to`` or a supersession reads
+  ``historical``, any other declaration reads ``current``. Edges whose
+  source declares nothing get the explicit ``unknown`` status with null
+  bounds: no current-ness is ever implied by silence, so an old
+  self-reported claim cannot read as a current entitlement.
 - Startup entities gain a derived ``latest_value`` figure and a ``listing``
   status when ``data/treemap-evidence.json`` is supplied (see
   ``scripts/latest_value.py``): the figure is computed from the evidence
@@ -170,6 +182,45 @@ def _is_stale(last_verified, today):
     if _edge_scoring is not None and hasattr(_edge_scoring, 'freshness'):
         return bool(_edge_scoring.freshness(last_verified, today)['stale'])
     return _stale_fallback(last_verified, today)
+
+
+VALIDITY_STATUSES = ('current', 'historical', 'disputed', 'unknown')
+
+
+def _edge_validity(record, today):
+    """Normalise a source record's optional validity declaration (#71).
+
+    Returns the edge's ``validity`` object. Malformed declarations fail
+    the build — a relationship with an unparseable bound or an unknown
+    status must be fixed in the reviewed source, never silently dropped
+    or guessed at.
+    """
+    valid_from = record.get('valid_from')
+    valid_to = record.get('valid_to')
+    for label, value in (('valid_from', valid_from), ('valid_to', valid_to)):
+        if value is not None and _as_date(value) is None:
+            raise ValueError(f'Invalid {label} date on relationship: {value!r}')
+    valid_from = _as_date(valid_from)
+    valid_to = _as_date(valid_to)
+    if valid_from and valid_to and valid_to < valid_from:
+        raise ValueError('Relationship valid_to precedes valid_from')
+    status = record.get('status')
+    if status is not None and status not in VALIDITY_STATUSES:
+        raise ValueError(f'Unknown relationship status: {status!r}')
+    superseded_by = record.get('superseded_by')
+    if superseded_by is not None and not str(superseded_by).strip():
+        raise ValueError('Relationship superseded_by must not be empty')
+    if status is None:
+        if superseded_by or (valid_to and valid_to < today):
+            status = 'historical'
+        elif valid_from or valid_to:
+            status = 'current'
+        else:
+            status = 'unknown'
+    return {'valid_from': valid_from.isoformat() if valid_from else None,
+            'valid_to': valid_to.isoformat() if valid_to else None,
+            'status': status,
+            'superseded_by': superseded_by}
 
 
 def _identity_maps(identity):
@@ -432,7 +483,8 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
             if target not in nodes or target == startup_id:
                 raise ValueError(f'Unknown or self relationship target: {relation["target_id"]}')
             emit({'from': startup_id, 'to': target, 'kind': relation['kind'],
-                  'description': relation['description'], 'source': relation['source']},
+                  'description': relation['description'], 'source': relation['source'],
+                  'validity': _edge_validity(relation, today)},
                  relation.get('reviewed_at') or research_reviewed)
     # Partner relationships (reviewed records, §3): typed links such as
     # member_of_network from a partner to a network entity. Emitted in
@@ -453,7 +505,8 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
                     f'Unknown or self relationship target: {relation["target"]}')
             emit({'from': partner_id, 'to': target, 'kind': relation['type'],
                   'description': relation.get('note', ''),
-                  'source': relation['source']},
+                  'source': relation['source'],
+                  'validity': _edge_validity(relation, today)},
                  relation.get('reviewed_at') or record.get('reviewed_at'))
     round_ids = [round['id'] for round in rounds]
     if len(round_ids) != len(set(round_ids)):
@@ -495,6 +548,8 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
         edge['confidence'] = _score(sources)
         edge['confidence_basis'] = basis
         edge['stale'] = _is_stale(last_verified, today)
+        if 'validity' not in edge:
+            edge['validity'] = _edge_validity({}, today)
         enriched.append(edge)
     # An article explicitly supplied by a reviewer can enrich the auto-created funding link.
     unique_articles = {(article['startup_id'], article['url']): article for article in articles}
