@@ -321,6 +321,15 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   assert.deepEqual([...graphRounds.keys()], [], 'graph carries funding rounds with no research record');
   // The case Ben flagged: Alloovium's two accelerator rounds publish with
   // their sourced amounts and organisers named.
+  const cohort = graph.funding_rounds.filter(round => round.id.endsWith('-2026-startmate-accelerator'));
+  assert.equal(cohort.length, 19);
+  for (const round of cohort) {
+    assert.equal(round.amount, 120000, round.id);
+    assert.equal(round.currency, 'AUD', round.id);
+    assert.ok(!('valuation' in round) && !('valuation_currency' in round), round.id);
+  }
+  const headline = graph.entities.find(entity => entity.id === 'startup:alloovium');
+  assert.ok(headline && !headline.latest_value, 'A programme cap must not set the company headline');
   const alloovium = graph.funding_rounds.filter(round => round.startup_id === 'startup:alloovium');
   assert.deepEqual(alloovium.map(round => [round.id, round.amount, round.currency, round.announced_on, round.lead_investor]), [
     ['alloovium-2026-startmate-accelerator', 120000, 'AUD', '2026-02-17', 'Startmate'],

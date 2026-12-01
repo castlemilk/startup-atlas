@@ -29,8 +29,8 @@ Each membership is resolved through
 
 * ``published`` deal -> a round is created in the startup's record,
   mirroring the shape of Alloovium's hand-recorded rounds (#529):
-  stage "Accelerator", amount/currency from the deal, valuation from
-  the deal's valuation cap where it has one, ``lead_investor`` the
+  stage "Accelerator", amount/currency from the deal, no valuation
+  inferred from programme terms, ``lead_investor`` the
   partner's name, ``source`` the deal's source URL, and a note that
   names the cohort listing and the standard deal it was converted
   from. ``announced_on`` is set only when a cohort date is actually
@@ -174,12 +174,8 @@ def build_round(membership, entry, partner_name):
         f"{format_amount(deal['amount'], deal['currency'])} per accepted "
         f"company, {deal['instrument']}."
     )
-    if deal.get("valuation_cap") is not None:
-        note += (
-            f" Valuation cap "
-            f"{format_amount(deal['valuation_cap'], deal['valuation_cap_currency'])}."
-        )
     note += (
+        " Company-specific valuation is not established by the programme terms."
         " Cohort participation was previously recorded only as a graph "
         "edge, never as a transaction."
     )
@@ -190,9 +186,6 @@ def build_round(membership, entry, partner_name):
         "amount": deal["amount"],
         "currency": deal["currency"],
     }
-    if deal.get("valuation_cap") is not None:
-        record["valuation"] = deal["valuation_cap"]
-        record["valuation_currency"] = deal["valuation_cap_currency"]
     record["source"] = entry["source"]
     record["note"] = note
     record["stage_normalised"] = normalise_stage("Accelerator")

@@ -35,7 +35,8 @@ test('Alloovium accelerator rounds carry only their sourced terms (#529)',async(
  const startmate=byId['alloovium-2026-startmate-accelerator'];
  assert.ok(startmate);assert.equal(startmate.stage,'Accelerator');assert.equal(startmate.announced_on,'2026-02-17');
  assert.equal(startmate.amount,120000);assert.equal(startmate.currency,'AUD');
- assert.equal(startmate.valuation,1500000);assert.equal(startmate.valuation_currency,'AUD');
+ assert.ok(!Object.hasOwn(startmate,'valuation')&&!Object.hasOwn(startmate,'valuation_currency'));
+ assert.match(startmate.note,/conditional SAFE cap does not establish/);
  assert.equal(startmate.lead_investor,'Startmate');assert.match(startmate.source,/^https:\/\//);
  const yc=byId['alloovium-2026-y-combinator-accelerator'];
  assert.ok(yc);assert.equal(yc.stage,'Accelerator');assert.equal(yc.announced_on,'2026-06-05');
