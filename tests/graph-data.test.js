@@ -338,6 +338,10 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   const history = id => graph.funding_rounds.filter(r => r.startup_id === id)
     .sort((a,b) => a.announced_on.localeCompare(b.announced_on))
     .map(r => [r.id, r.announced_on, r.amount, r.currency]);
+  assert.deepEqual(history('startup:askable'), [
+    ['askable-2024-series-a', '2024-12-11', 22e6, 'AUD'],
+  ]);
+  assert.equal(figures.get('askable-2024-series-a').lead_investor, 'Airtree Ventures');
   assert.deepEqual(history('startup:blinq'), [
     ['blinq-2022-seed', '2022-05-17', 5e6, 'AUD'],
     ['blinq-2025-series-a', '2025-05-06', 25e6, 'USD'],
