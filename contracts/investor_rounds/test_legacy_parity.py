@@ -115,6 +115,15 @@ class LegacyFundingParityTests(unittest.TestCase):
                 "inferred": False,
             },
             "stale": True,
+            # #71: every edge also carries validity. The fixture declares
+            # no bounds, so the status is the explicit 'unknown' with null
+            # bounds — never an implied 'current'.
+            "validity": {
+                "valid_from": None,
+                "valid_to": None,
+                "status": "unknown",
+                "superseded_by": None,
+            },
         }])
         self.assertNotIn("investors", graph)
         self.assertNotIn("participations", graph)
