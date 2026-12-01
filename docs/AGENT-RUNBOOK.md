@@ -230,6 +230,21 @@ starts on the exact new host and extracts metadata. This is not live crawl
 evidence. The transport rejects the same unexpected cross-host redirect before
 any destination request.
 
+### Reviewed homepage additions
+
+On 1 December 2026, the company-profile frontier added the exact HTTPS
+homepages for [Amber Electric](https://www.amber.com.au/) and
+[Advanced Navigation](https://www.advancednavigation.com/). Both already had
+reviewed company profiles but were absent from the crawler allowlist.
+[Square Peg's Amber portfolio entry](https://www.squarepeg.vc/portfolio/amber)
+and [Main Sequence's Advanced Navigation entry](https://www.mseq.vc/portfolio/advanced-navigation)
+independently link the same respective issuer hosts. The issuer's
+[Amber About page](https://www.amber.com.au/about-us) and
+[Advanced Navigation press kit](https://www.advancednavigation.com/press-kit/)
+are identity evidence and sources for subsequent review, not asset approvals.
+No asset hosts were added. This changes eligibility for future company-profile
+and portrait collection only; it does not fetch or publish any image.
+
 ### Branded artwork in company navigation
 
 With explicitly enabled company logo capture, placement in a header or nav is
