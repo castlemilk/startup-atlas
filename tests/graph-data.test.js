@@ -342,6 +342,12 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
     ['askable-2024-series-a', '2024-12-11', 22e6, 'AUD'],
   ]);
   assert.equal(figures.get('askable-2024-series-a').lead_investor, 'Airtree Ventures');
+  const brighte = figures.get('brighte-2020-series-c');
+  assert.deepEqual(history('startup:brighte'), [
+    ['brighte-2020-series-c', '2020-12-17', 100e6, 'AUD'],
+  ]);
+  assert.equal(brighte.lead_investor, 'Grok Ventures');
+  assert.deepEqual(brighte.participants, ['Qualgro', 'Airtree Ventures', 'Skip Capital']);
   assert.deepEqual(history('startup:blinq'), [
     ['blinq-2022-seed', '2022-05-17', 5e6, 'AUD'],
     ['blinq-2025-series-a', '2025-05-06', 25e6, 'USD'],
