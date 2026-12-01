@@ -1095,3 +1095,34 @@ test('Vercel change detection records the Emergence Capital Partners listing und
   assert.equal(edge.source, 'https://vercel.com/startups');
   assert.equal(edge.last_verified, '2026-12-01');
 });
+
+test('Common Fabric keeps company channels separate from the three founder links', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const byId = new Map(graph.entities.map(row => [row.id, row]));
+  const startup = byId.get('startup:common-fabric');
+  assert.deepEqual(startup.socials.map(row => row.url), [
+    'https://www.linkedin.com/company/commonfabric', 'https://github.com/commonfabric',
+    'https://bsky.app/profile/commonfabric.com', 'https://x.com/common_fabric'
+  ]);
+  const founders = graph.edges.filter(row => row.to === startup.id && row.kind === 'founded');
+  assert.deepEqual(founders.map(row => byId.get(row.from).socials.map(social => social.url)).flat().sort(), [
+    'https://www.linkedin.com/in/alex-komoroske-6597336/',
+    'https://www.linkedin.com/in/seefeld',
+    'https://www.linkedin.com/in/tonyespinoza/'
+  ]);
+  assert.ok(founders.every(row => !byId.get(row.from).logo), 'issuer photos with unresolved reuse are not published');
+});
+
+test('Michelle Zatlyn has the exact reviewed portrait and licensing provenance', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const person = graph.entities.find(row => row.id === 'person:michelle-zatlyn');
+  const manifest = JSON.parse(await readFile(new URL('../web/assets/manifests/8285611b477378a1e4fc1ecbf3fa8bf3a5372ef1ed4a12fa26bac2d210c8dc43.json', import.meta.url)));
+  const { createHash } = await import('node:crypto');
+  const bytes = await readFile(new URL('../' + manifest.target, import.meta.url));
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), manifest.blob.sha256);
+  assert.ok(person.logo.endsWith('/assets/portraits/michelle-zatlyn.png'));
+  assert.equal(person.logo_source, manifest.source_page);
+  assert.equal(person.id, manifest.subject_id);
+  assert.equal(manifest.provenance.rights.basis, 'licence');
+  assert.match(manifest.attribution, /Eóin Noonan.*https:\/\/creativecommons\.org\/licenses\/by\/2\.0\//);
+});

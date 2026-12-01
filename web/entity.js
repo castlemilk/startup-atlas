@@ -318,7 +318,16 @@ async function renderProfile() {
   };
   const summary = entity.summary || '';
   const summaryProof = evidence.add({ label: !summary && focusedDossier ? 'Profile identity' : 'Profile description', value: summary || entity.name, sources: [citation(entity.source)] });
-  evidence.add({ label: 'Profile image', value: entity.name, sources: [citation(entity.logo_source)] });
+  const imageSources = [citation(entity.logo_source)];
+  // Point at both the source credit and license for this on-site derivative.
+  // Bind to the published asset and source, so a later replacement cannot inherit the credit.
+  if (entity.id === 'person:michelle-zatlyn'
+      && entity.logo?.endsWith('/assets/portraits/michelle-zatlyn.png')
+      && entity.logo_source === 'https://commons.wikimedia.org/wiki/File:Michelle_Zatlyn_-_Collision_2019_-_Toronto_-_ENX_9646_(47894937341)_(cropped).jpg') {
+    imageSources[0].title = 'Eóin Noonan / Collision / Sportsfile · Commons crop by Rosiestep · resized and converted by Startup Atlas';
+    imageSources.push(citation('https://creativecommons.org/licenses/by/2.0/', { title: 'CC BY 2.0' }));
+  }
+  evidence.add({ label: 'Profile image', value: entity.name, sources: imageSources });
   const facts = (Array.isArray(entity.profile_facts) ? entity.profile_facts : []).filter(fact => fact.label && fact.value);
   const foundingYear = Number.isInteger(entity.founded_year) && entity.founded_year > 0 ? String(entity.founded_year) : '';
   if (foundingYear && !facts.some(fact => /^(?:founding year|founded)$/i.test(fact.label))) facts.unshift({ label: 'Founding year', value: foundingYear, source: entity.source });

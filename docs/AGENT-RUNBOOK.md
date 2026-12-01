@@ -562,3 +562,27 @@ Review a justified reclassification or removal explicitly with its evidence
 rather than retaining a false figure to satisfy the guard. Coverage checks
 reuse the UI predicates and need only Node and the local graph; no network,
 extra crawl, dependency install or separate CI job is required.
+
+### Issuer JSON-LD founder roster
+
+A successful, self-canonical issuer page can add source-scoped
+`organization_founder_claims` to its company-profile observation when a typed
+Organization or Corporation exactly matches the reviewed company and website.
+The crawler retains only bounded inline Person names and explicitly supplied
+job titles from its `founder` field; it does not resolve references, fetch
+profiles or match people by name. Conflicting titles for the same name in
+matched subjects suppress that person's observation. These are review leads,
+not verified roster changes. The reduced Common Fabric replay recovered three
+explicit names previously dropped; the company LinkedIn observation still
+passes and unrelated, redirected, malformed and over-limit inputs remain out.
+
+### Company logo review handoff
+
+The existing crawl's `review-queue-summary.md` artifact has a Company logos
+section. Its denominator is the input graph's startups, not only seeded sites.
+For missing sourced logos it distinguishes not included, unsuccessful homepage,
+no candidate, discovered without staging, not fetched, failed fetch and captured
+awaiting review. Use a listed capture's digest to locate the staged bytes in
+the same artifact. A successful capture does not authorize publication; use
+the existing identity, image and reuse review before applying the asset.
+No runnable crawl command or publication permission is added by this report.
