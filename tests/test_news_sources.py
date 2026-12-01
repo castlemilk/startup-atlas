@@ -125,6 +125,20 @@ ADDED_NEWSROOMS = [
     {'id': 'sundrive-news', 'name': 'SunDrive',
      'url': 'https://www.sundrivesolar.com/news'},
     {'id': 'uluu-news', 'name': 'ULUU', 'url': 'https://www.uluu.com.au/press'},
+    # Eighth #82 expansion, verified live on 2026-12-01 (UTC) on the
+        # companies' own domains (matching data/startup-research.json
+        # websites): ULUU's listing is titled "Press" and carries its
+        # own releases including "Uluu attracts $16m to scale
+        # world-first plastic alternative" (its Series A announcement);
+        # Skykraft's listing is titled "News | Skykraft" and carries
+        # its own releases including its FAA director appointment
+        # release; Andromeda Robotics' listing is titled "News about
+        # Abi and our industry | Andromeda" (heading "News & Insights")
+        # and carries its own announcements and funding coverage.
+        {'id': 'skykraft-news', 'name': 'Skykraft',
+              'url': 'https://www.skykraft.com.au/news'},
+        {'id': 'andromeda-robotics-news', 'name': 'Andromeda Robotics',
+              'url': 'https://andromedarobotics.ai/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
