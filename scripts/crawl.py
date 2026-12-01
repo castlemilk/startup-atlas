@@ -1460,7 +1460,7 @@ def extract_amount_mentions(parts,url,context_country=None,rate_bundle=None):
     than guessed. Rates are fetched at most once per process (live
     Frankfurter, else the committed fallback table) and never fail the crawl.
     """
-    pattern=re.compile(r'(?<!\w)(?:US\$|A\$|AU\$|S\$|USD\s*|AUD\s*|SGD\s*|[$£€])\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|[kKmMbB]))?')
+    pattern=re.compile(r'(?<!\w)(?:USD\$|US\$|AU\$|A\$|NZ\$|CA\$|C\$|HK\$|SG\$|S\$|(?:USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD)\s*|[$£€])\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|[kmb]\b))?(?:\s+(?:USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD)\b)?', re.I)
     found=[]; seen=set()
     for raw in parts:
         line=clean_capture_line(raw)
@@ -1471,10 +1471,15 @@ def extract_amount_mentions(parts,url,context_country=None,rate_bundle=None):
             end=match.end()
             start=max(0,min(match.start(),end+48-240)) if end>240 else 0
             context=line[start:start+240]
-            key=(match.group(0),context)
+            token=match.group(0)
+            # An explicit trailing code on a bare-dollar amount is source
+            # evidence ("$10 million AUD"), unlike the company's location.
+            suffix=re.fullmatch(r'\$\s*(.+?)\s+(USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD)',token,re.I)
+            parse_text=f'{suffix[2].upper()} {suffix[1]}' if suffix else token
+            key=(token,context)
             if key not in seen:
                 seen.add(key); found.append({'mention':match.group(0),'context':context,'source':url,
-                    'normalised':(_currency.normalise_mention(match.group(0),context_country=context_country,rate_bundle=rate_bundle)
+                    'normalised':(_currency.normalise_mention(parse_text,context_country=context_country,rate_bundle=rate_bundle)
                                  if _currency is not None else None)})
             if len(found)>=30: return found
     return found
@@ -2776,6 +2781,25 @@ def reported_article_day(value):
         return None
 
 
+def news_publication_hint(article):
+    """Surface bound publication evidence, including disagreement, for review."""
+    markup = article.get('article_markup') or {}
+    source = article.get('final_url')
+    source_key = evidence_url(source, source) if source else None
+    documents = {source_key, markup.get('canonical_hint')} - {None}
+    hints = [hint['value'] for hint in markup.get('date_evidence', [])]
+    for subject in article.get('structured_data', []):
+        if (source_key and structured_types(subject) & ARTICLE_TYPES
+                and structured_article_binding(subject, source, documents) is True):
+            hints.append(evidence_text(subject.get('datePublished'), 100))
+    dates = {day for hint in hints if (day := reported_article_day(hint))}
+    if len(dates) > 1:
+        return '', 'conflict'
+    if markup.get('truncated'):
+        return '', 'incomplete'
+    return (next(iter(dates)), 'reported') if dates else ('', 'missing')
+
+
 def stage_newsroom_articles(company, observations):
     by_url={item['source_key']:item for item in observations}
     groups={}
@@ -3163,11 +3187,13 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 startup,basis=attribute_news_candidate(
                     entry,startup_index,name_patterns,title,
                     article.get('evidence',{}))
+                published_hint, date_state = news_publication_hint(article)
                 candidates.append({'startup':startup,'attribution':basis,
                     'source_id':entry['id'],'source_name':entry['name'],
                     'title':title,
                     'url':article.get('final_url'), 'discovered_from':page['final_url'],
-                    'checked_at':article['checked_at'], 'published_hint':article.get('metadata',{}).get('article:published_time',''),
+                    'checked_at':article['checked_at'], 'published_hint':published_hint,
+                    'publication_date_state':date_state,
                     'amount_mentions':article.get('amount_mentions',[]), 'evidence':article.get('evidence',{}),
                     'review_required':True})
         results.append({'name':entry['name'],'url':entry['url'],'pages':pages})

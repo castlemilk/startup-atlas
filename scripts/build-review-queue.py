@@ -1066,6 +1066,24 @@ def _extract_draft_investors(item, investors):
     return leads, participants
 
 
+def _reported_publication_day(item):
+    """Accept a real date, never the fetch time or conflicted markup."""
+    if item.get("publication_date_state") not in (None, "reported"):
+        return None
+    hint = item.get("published_hint")
+    if not isinstance(hint, str):
+        return None
+    match = re.fullmatch(r"(\d{4}-\d{2}-\d{2})(?:T.+)?", hint.strip())
+    if match:
+        try:
+            if len(hint.strip()) > 10:
+                datetime.fromisoformat(hint.strip().replace("Z", "+00:00"))
+            return calendar_date.fromisoformat(match.group(1)).isoformat()
+        except ValueError:
+            pass
+    return None
+
+
 def _draft_round(item, investors=None):
     """Draft funding round from a news item, or None when not a round.
 
@@ -1084,10 +1102,10 @@ def _draft_round(item, investors=None):
         text = mention.get("mention") or ""
         normalised = mention.get("normalised") or {}
         value = normalised.get("value")
-        if value is None or text not in title:
+        if type(value) not in (int, float) or not (0 < value < float("inf")) or not text or text not in title:
             continue
         before = title.lower().split(text.lower(), 1)[0]
-        if "valuation" in before[-30:]:
+        if "valuation" in before[-30:] or _value_event_for_mention(title, text):
             continue
         amount = {"value": value, "currency": normalised.get("currency"),
                   "mention": text}
@@ -1101,16 +1119,14 @@ def _draft_round(item, investors=None):
             if stage.lower().startswith("series") else stage.title()
         stage = {"Pre-Seed": "Pre-Seed", "Seed": "Seed",
                  "Bridge": "Bridge"}.get(stage, stage)
-    date = (item.get("published_hint") or "").strip() or None
-    if not date:
-        checked = item.get("checked_at") or ""
-        date = checked[:10] if checked else None
+    date = _reported_publication_day(item)
     draft = {
         "startup": item.get("startup") or "",
         "amount": amount["value"],
         "currency": amount["currency"],
         "stage": stage,
         "date": date,
+        "date_basis": "article-publication" if date else None,
         "source_url": item.get("url") or "",
     }
     if investors:
@@ -1294,14 +1310,7 @@ def _draft_value(item, mention, event, approximate):
             exchange = {"NASDAQ": "Nasdaq"}.get(
                 ticker_match.group(1), ticker_match.group(1))
             ticker = ticker_match.group(2)
-    hint = (item.get("published_hint") or "").strip()
-    published = re.match(r"^(\d{4}-\d{2}-\d{2})(?:$|T| )", hint)
-    date = None
-    if published:
-        try:
-            date = calendar_date.fromisoformat(published.group(1)).isoformat()
-        except ValueError:
-            pass  # Crawl time is not evidence of when a valuation occurred.
+    date = _reported_publication_day(item)
     return {
         "startup": item.get("startup") or "",
         "amount": normalised.get("value"),

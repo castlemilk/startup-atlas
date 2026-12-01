@@ -33,6 +33,7 @@ import argparse
 import json
 import os
 import sys
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -174,7 +175,7 @@ def partner_scopes(partners):
 
 
 def build_report(graph, *, generated_at, catalogue_revision=None,
-                 research=None, partners=None):
+                 research=None, partners=None, finance_scopes=()):
     """Structured gap report for one graph snapshot.
 
     ``research`` (startup-research.json) and ``partners``
@@ -183,7 +184,7 @@ def build_report(graph, *, generated_at, catalogue_revision=None,
     passes the committed files by default, so the workflow's existing
     invocation emits them with no workflow change.
     """
-    scopes = gap_scopes(graph)
+    scopes = gap_scopes(graph) + list(finance_scopes)
     if research is not None:
         scopes.extend(founder_scopes(research))
     if partners is not None:
@@ -278,10 +279,18 @@ def main(argv=None):
         except (OSError, ValueError):
             return None
 
+    try:
+        finance_scopes = json.loads(subprocess.check_output([
+            'node', str(ROOT / 'scripts/company-finance-coverage.mjs'),
+            'gaps', str(args.graph)], text=True))
+    except (OSError, ValueError, subprocess.CalledProcessError) as exc:
+        print(f'Error: could not measure headquarters and plottable funding: {exc}', file=sys.stderr)
+        return 2
     report = build_report(graph, generated_at=generated_at,
                           catalogue_revision=args.catalogue_revision,
                           research=_optional_json(args.research),
-                          partners=_optional_json(args.partners))
+                          partners=_optional_json(args.partners),
+                          finance_scopes=finance_scopes)
     text = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
     if args.out is not None:
         _write(args.out, text)

@@ -11,6 +11,22 @@ spec=importlib.util.spec_from_file_location('atlas_crawl',Path(__file__).resolve
 crawl=importlib.util.module_from_spec(spec); spec.loader.exec_module(crawl)
 
 class ExtractionTests(unittest.TestCase):
+    def test_news_publication_uses_bound_assertions_not_fetch_time(self):
+        url = 'https://issuer.example/news/round'
+        article = {'final_url': url, 'checked_at': '2026-11-30T00:00:00Z',
+                   'article_markup': {'date_evidence': [{'value': '2026-03-17'}]}}
+        self.assertEqual(crawl.news_publication_hint(article), ('2026-03-17', 'reported'))
+        article['structured_data'] = [{'@type': 'NewsArticle', 'url': url,
+                                       'datePublished': '2026-03-18T09:00:00+11:00'}]
+        self.assertEqual(crawl.news_publication_hint(article), ('', 'conflict'))
+        article['structured_data'][0]['url'] = 'https://issuer.example/news/other'
+        self.assertEqual(crawl.news_publication_hint(article), ('2026-03-17', 'reported'))
+        article['article_markup'] = {}
+        self.assertEqual(crawl.news_publication_hint(article), ('', 'missing'))
+        article['article_markup'] = {'truncated': True}
+        self.assertEqual(crawl.news_publication_hint(article), ('', 'incomplete'))
+
+
     def test_ascenda_canonical_seed_reaches_metadata_without_opening_redirect_guard(self):
         # The 30 Nov issuer check saw this exact apex -> www move. The
         # response bodies here are fixtures; DNS and HTTP are not accessed.

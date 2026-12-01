@@ -1,0 +1,61 @@
+// Use the same predicates as the treemap; no separate approximation in CI.
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { indexCompanies } from '../web/atlas-exploration.js';
+import { comparableEvent } from '../web/treemap-model.js';
+
+export function inventory(graph) {
+  const dimensions = indexCompanies(graph);
+  const rounds = new Map();
+  for (const round of graph.funding_rounds ?? []) {
+    if (!dimensions.has(round.startup_id) || !comparableEvent(round, 'funding')) continue;
+    if (!rounds.has(round.startup_id)) rounds.set(round.startup_id, new Set());
+    rounds.get(round.startup_id).add(round.currency);
+  }
+  return new Map([...dimensions].map(([id, {country}]) =>
+    [id, {country, currencies:[...(rounds.get(id) ?? [])].sort()}]));
+}
+
+export function gapScopes(companies) {
+  return [
+    ['startup-hq-filter', row => Boolean(row.country)],
+    ['startup-plottable-funding', row => Boolean(row.currencies.length)],
+  ].map(([scope_id, covered]) => {
+    const uncovered_ids = [...companies].filter(([,row]) => !covered(row)).map(([id])=>id).sort();
+    const eligible_total = companies.size;
+    const verification_ratio = eligible_total ? 1-uncovered_ids.length/eligible_total : 1;
+    return {scope_id, entity_kind:'startup', eligible_total, uncovered_ids, verification_ratio,
+      completion:uncovered_ids.length ? 'partial' : 'complete',
+      counts:{covered:eligible_total-uncovered_ids.length, uncovered:uncovered_ids.length}};
+  }).filter(scope=>scope.eligible_total);
+}
+
+export function regressions(before, after) {
+  const lost = [];
+  for (const [id, prior] of before) {
+    const next = after.get(id);
+    if (!next) continue; // Entity removals/merges have their own identity review.
+    if (prior.country && !next.country) lost.push(`${id}: no longer selectable by headquarters`);
+    for (const currency of prior.currencies) {
+      if (!next.currencies.includes(currency)) lost.push(`${id}: no longer has a plottable ${currency} funding event`);
+    }
+  }
+  return lost.sort();
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const [mode, input, baseline] = process.argv.slice(2);
+  if (!input || !['gaps','check'].includes(mode) || (mode==='check' && !/^[a-f0-9]{40}$/.test(baseline || ''))) {
+    throw new Error('Usage: company-finance-coverage.mjs gaps GRAPH | check GRAPH BASE_COMMIT_SHA');
+  }
+  const current = inventory(JSON.parse(readFileSync(input,'utf8')));
+  if (mode==='gaps') console.log(JSON.stringify(gapScopes(current)));
+  else {
+    const priorGraph = execFileSync('git',['show',`${baseline}:data/graph.json`],{encoding:'utf8',maxBuffer:64*1024*1024});
+    const lost = regressions(inventory(JSON.parse(priorGraph)),current);
+    for (const issue of lost) console.error(issue);
+    for (const scope of gapScopes(current)) console.log(`${scope.scope_id}: ${scope.counts.covered}/${scope.eligible_total}`);
+    if (lost.length) process.exitCode = 1;
+  }
+}

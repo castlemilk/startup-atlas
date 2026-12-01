@@ -523,3 +523,27 @@ Both prior page observations otherwise stay identical. Controls reject
 lookalike company names, off-site documents, person/publisher data and
 non-profile destinations. No additional requests or catalogue writes occur
 in this replay.
+
+
+### Company country and funding coverage review
+
+The crawl gap artifact now records exact startup IDs under
+`startup-hq-filter` and `startup-plottable-funding`, alongside the existing
+`startup-funding` (any recorded round) scope. Feed the JSON into the existing
+crawl work-queue planner; an uncovered company is a research task, not a
+claim of no funding. New profiles may land without those facts, but reviewers
+must prioritize their named gaps and attach issuer, investor or filing
+evidence to the existing canonical record. Raw crawl-derived funding/value
+drafts stay pending until reviewed. A reported article publication day is
+not a close date, a fetch time is never event evidence, and a bare dollar
+sign is not proof of currency. Do not duplicate an event reported in two
+currencies or turn cumulative funding, valuation or a cap into a round.
+
+Run `node scripts/company-finance-coverage.mjs check data/graph.json BASE_SHA`
+on the regenerated graph. PR and Pages checks fail if a retained company
+loses its country facet entirely or stops being plottable in a previously
+supported currency. Denominator increases alone never fail that check.
+Review a justified reclassification or removal explicitly with its evidence
+rather than retaining a false figure to satisfy the guard. Coverage checks
+reuse the UI predicates and need only Node and the local graph; no network,
+extra crawl, dependency install or separate CI job is required.
