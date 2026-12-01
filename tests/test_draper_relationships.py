@@ -162,7 +162,7 @@ class DraperRealDataTests(unittest.TestCase):
                          {(entity_id, DVN) for entity_id in DRAPERS})
         for edge in edges:
             self.assertTrue(edge['source'].startswith('https://'))
-            self.assertEqual(edge['last_verified'], '2026-11-24')
+            self.assertEqual(edge['last_verified'], '2026-11-30')
 
     def test_queue_proposals_rejected(self):
         queue = data('review-queue.json')
