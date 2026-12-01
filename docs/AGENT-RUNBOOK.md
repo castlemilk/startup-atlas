@@ -541,6 +541,15 @@ not a close date, a fetch time is never event evidence, and a bare dollar
 sign is not proof of currency. Do not duplicate an event reported in two
 currencies or turn cumulative funding, valuation or a cap into a round.
 
+The separate `round-plottable-funding` scope files known round IDs even
+when another round already makes the company plottable. Its
+`uncovered_rounds` records include the canonical startup ID and the exact
+fields that fail the treemap predicate. The existing queue shards those same
+round IDs. For instance, Amber Electric's 2019 Seed is missing an exact
+announcement day, even though its dated 2021 round passes. A reported
+month, undisclosed amount, conflicted currency or inaccessible source should
+stay unresolved with evidence rather than being filled just to clear the queue.
+
 Run `node scripts/company-finance-coverage.mjs check data/graph.json BASE_SHA`
 on the regenerated graph. PR and Pages checks fail if a retained company
 leaves its previous country facet, including a move to another country

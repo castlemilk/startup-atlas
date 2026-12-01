@@ -228,7 +228,12 @@ def render_summary(report):
         lines.append('')
         if scope['uncovered_ids']:
             for entity_id in scope['uncovered_ids']:
-                lines.append(f'- {entity_id}')
+                round_detail = scope.get('uncovered_rounds', {}).get(entity_id)
+                if round_detail:
+                    fields = ', '.join(round_detail['fields'])
+                    lines.append(f"- {entity_id} ({round_detail['startup_id']}): {fields}")
+                else:
+                    lines.append(f'- {entity_id}')
         else:
             lines.append('No gaps.')
         lines.append('')

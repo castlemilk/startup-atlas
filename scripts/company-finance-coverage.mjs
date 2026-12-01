@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { indexCompanies } from '../web/atlas-exploration.js';
-import { comparableEvent } from '../web/treemap-model.js';
+import { comparableEvent, fundingPlotGaps } from '../web/treemap-model.js';
 
 export function inventory(graph) {
   const dimensions = indexCompanies(graph);
@@ -37,6 +37,25 @@ export function gapScopes(companies) {
   }).filter(scope=>scope.eligible_total);
 }
 
+export function roundGapScope(graph, companies) {
+  const rounds = (graph.funding_rounds ?? []).filter(round =>
+    companies.has(round.startup_id) && typeof round.id === 'string' && round.id.trim());
+  if (!rounds.length) return [];
+  const uncovered_rounds = Object.fromEntries(rounds
+    .filter(round => !comparableEvent(round, 'funding'))
+    .sort((a, b) => a.id.localeCompare(b.id))
+    .map(round => [round.id, {startup_id: round.startup_id, fields: fundingPlotGaps(round)}]));
+  const uncovered_ids = Object.keys(uncovered_rounds).sort();
+  const eligible_total = rounds.length;
+  const uncovered = uncovered_ids.length;
+  const covered = eligible_total - uncovered;
+  return [{
+    scope_id:'round-plottable-funding', entity_kind:'funding_round', eligible_total,
+    uncovered_ids, uncovered_rounds, verification_ratio:covered/eligible_total,
+    completion:uncovered ? 'partial' : 'complete', counts:{covered, uncovered},
+  }];
+}
+
 export function regressions(before, after) {
   const lost = [];
   for (const [id, prior] of before) {
@@ -67,8 +86,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   if (!input || !['gaps','check'].includes(mode) || (mode==='check' && !/^[a-f0-9]{40}$/.test(baseline || ''))) {
     throw new Error('Usage: company-finance-coverage.mjs gaps GRAPH | check GRAPH BASE_COMMIT_SHA');
   }
-  const current = inventory(JSON.parse(readFileSync(input,'utf8')));
-  if (mode==='gaps') console.log(JSON.stringify(gapScopes(current)));
+  const graph = JSON.parse(readFileSync(input,'utf8'));
+  const current = inventory(graph);
+  if (mode==='gaps') console.log(JSON.stringify([...gapScopes(current), ...roundGapScope(graph, current)]));
   else {
     const priorGraph = execFileSync('git',['show',`${baseline}:data/graph.json`],{encoding:'utf8',maxBuffer:64*1024*1024});
     const lost = regressions(inventory(JSON.parse(priorGraph)),current);

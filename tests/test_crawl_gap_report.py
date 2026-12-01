@@ -141,12 +141,39 @@ class GapReportTests(unittest.TestCase):
             written = json.loads(out_path.read_text(encoding='utf-8'))
             self.assertEqual(written['generated_at'], GENERATED)
             self.assertEqual(written['catalogue_revision'], 'a' * 40)
-            self.assertEqual(written['totals']['uncovered'], 13)
+            self.assertEqual(written['totals']['uncovered'], 15)
+            round_scope = scope(written, 'round-plottable-funding')
+            self.assertEqual(round_scope['uncovered_ids'],
+                             ['round:funded-1', 'round:leaderless'])
+            self.assertEqual(round_scope['uncovered_rounds']['round:funded-1'],
+                             {'startup_id': 'startup:funded',
+                              'fields': ['announced_on', 'amount', 'currency', 'source']})
             finance = {s['scope_id']: s['uncovered_ids'] for s in written['scopes']}
             self.assertEqual(len(finance['startup-hq-filter']), 3)
             self.assertEqual(len(finance['startup-plottable-funding']), 3)
-            self.assertIn('**13 gaps**',
+            self.assertIn('**15 gaps**',
                           summary_path.read_text(encoding='utf-8'))
+
+    def test_round_gap_survives_company_coverage_and_enters_existing_queue(self):
+        import crawl_work_queue
+        graph = json.loads((ROOT / 'data/graph.json').read_text(encoding='utf-8'))
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / 'round-gaps.json'
+            self.assertEqual(gap_report.main(['--out', str(output), '--generated-at', GENERATED]), 0)
+            report = json.loads(output.read_text(encoding='utf-8'))
+        self.assertNotIn('startup:amber-electric',
+                         scope(report, 'startup-plottable-funding')['uncovered_ids'])
+        rounds = scope(report, 'round-plottable-funding')
+        self.assertIn('amber-electric-2019-seed', rounds['uncovered_ids'])
+        self.assertEqual(rounds['uncovered_rounds']['amber-electric-2019-seed'],
+                         {'startup_id': 'startup:amber-electric', 'fields': ['announced_on']})
+        self.assertNotIn('amber-electric-2021-series-b', rounds['uncovered_ids'])
+        self.assertEqual(rounds['eligible_total'], len(graph['funding_rounds']))
+        units = crawl_work_queue.build_units('round-audit-review', gap_report=report,
+                                             shard_size=20)
+        round_ids = [entity for unit in units if unit['scope_id'] == 'round-plottable-funding'
+                     for entity in unit['entity_ids']]
+        self.assertEqual(sorted(round_ids), rounds['uncovered_ids'])
 
     def test_main_rejects_an_unreadable_graph(self):
         with tempfile.TemporaryDirectory() as directory:
