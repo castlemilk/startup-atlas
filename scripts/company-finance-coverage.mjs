@@ -37,6 +37,9 @@ export function regressions(before, after) {
     const next = after.get(id);
     if (!next) continue; // Entity removals/merges have their own identity review.
     if (prior.country && !next.country) lost.push(`${id}: no longer selectable by headquarters`);
+    else if (prior.country && prior.country !== next.country) {
+      lost.push(`${id}: headquarters filter changed from ${prior.country} to ${next.country}`);
+    }
     for (const currency of prior.currencies) {
       if (!next.currencies.includes(currency)) lost.push(`${id}: no longer has a plottable ${currency} funding event`);
     }
