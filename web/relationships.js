@@ -44,6 +44,21 @@ add(['Accel','NVIDIA','Carta','Brex','Y Combinator'], {provider:'AWS',programme:
 // unlock expanded benefits, but it names no network members — so this
 // relation stays self_reported, NOT provider_confirmed.
 add(['Henson Venture Partners'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.henson.vc/post/big-news-henson-venture-partners-joins-the-microsoft-for-startups-investor-network',checked:'2026-11-30'});
+// Microsoft network ingestion, 2026-12-01: four more firms' own publications
+// assert Investor Network membership, verified live on 2026-12-01 — Tenity's
+// newsroom article (19 Aug 2025), Arvo Venture Capital's homepage announcement
+// (17 Dec 2025), Maxis's newsroom article (21 Sep 2025; the İşbank Group fund
+// manager at maxisgs.com, not the Malaysian telco) and LEAP Investment's
+// Instagram announcement (18 May 2026; the Ankara firm at leapinvestment.co,
+// not the Saudi tech event). Each was reviewed in as a partner on the strength
+// of its own announcement, so all four relations stay self_report — Microsoft
+// publishes no roster. Norrsken is deliberately NOT recorded: no Norrsken
+// publication asserting membership was found, only a Microsoft social-
+// entrepreneurship alliances page, which is not the firm's own self-report.
+add(['Tenity'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.tenity.com/tenity-collaborates-with-microsoft/',checked:'2026-12-01'});
+add(['Arvo Venture Capital'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.arvo.vc/',checked:'2026-12-01'});
+add(['Maxis'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.maxisgs.com/en/news/we-are-pleased-to-announce-that-maxis-has-joined-the-microsoft-for-startups-investor-network',checked:'2026-12-01'});
+add(['LEAP Investment'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.instagram.com/p/DYe0tj-DF90/',checked:'2026-12-01'});
 // The funding award describes programme support, not a cloud-credit entitlement.
 add(['Boab AI','Boson Ventures','Cicada Innovations','CoLabs Australia','HEX','Illume Ventures','Jumpstart Studio','MedTech Actuator','RMIT DiscoveryHUB'], {provider:'LaunchVic',programme:'Victorian AI and deeptech pre-accelerators',relationship:'Funded programme recipient',evidence:'provider_listing',country:'Australia',source:'https://launchvic.org/announcements/victoria-backs-next-wave-of-ai-and-deeptech-founders/',checked:'2026-11-12'});
 // Names transcribed from three user-supplied screenshots. The owner identified the
