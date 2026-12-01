@@ -29,6 +29,17 @@ NEWSROOMS = [
     {'id': 'bugcrowd-news', 'name': 'Bugcrowd', 'url': 'https://www.bugcrowd.com/about/press-releases/'},
     {'id': 'morse-micro-news', 'name': 'Morse Micro', 'url': 'https://www.morsemicro.com/news'},
 ]
+ADDED_NEWSROOMS = [
+    # #82 registry expansion, verified live on the companies' own
+    # domains (matching data/startup-research.json websites) on
+    # 2026-12-01: Culture Amp's page is titled "News, insights and
+    # updates — The latest in product and company news", and Q-CTRL's
+    # "News and Updates" page carries its 12 Nov 2026 Series C press
+    # release — the round the GDELT evaluation on #82 missed.
+    {'id': 'culture-amp-news', 'name': 'Culture Amp',
+     'url': 'https://www.cultureamp.com/company/newsroom'},
+    {'id': 'q-ctrl-news', 'name': 'Q-CTRL', 'url': 'https://q-ctrl.com/blog'},
+]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
      'url': 'https://www.startupdaily.net/topic/funding/'},
@@ -69,7 +80,14 @@ class RegistryShapeTests(unittest.TestCase):
             with self.subTest(id=entry['id']):
                 self.assertEqual(by_id[entry['id']], entry)
         self.assertEqual(len(REGISTRY['sources']),
-                         len(NEWSROOMS) + len(TRADE_PRESS))
+                         len(NEWSROOMS) + len(ADDED_NEWSROOMS)
+                         + len(TRADE_PRESS))
+
+    def test_added_company_newsrooms_are_in_the_frontier(self):
+        by_id = {entry['id']: entry for entry in REGISTRY['sources']}
+        for entry in ADDED_NEWSROOMS:
+            with self.subTest(id=entry['id']):
+                self.assertEqual(by_id[entry['id']], entry)
 
 
 class FrontierTransport:
