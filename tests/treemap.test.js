@@ -356,3 +356,18 @@ test('tile founders render only on tiles large enough for the extra row (#415)',
   assert.deepEqual(model.tileFounders({width:400,height:400},undefined),[]);
   assert.deepEqual(model.tileFounders(null,founders),[]);
 });
+
+test('Australia includes Culture Amp in company count and sourced USD company value',async()=>{
+  const g=JSON.parse(await readFile(new URL('../data/graph.json',import.meta.url),'utf8'));
+  const e=model.indexTreemapEvidence(g,JSON.parse(await readFile(new URL('../data/treemap-evidence.json',import.meta.url),'utf8')));
+  const dimensions=indexCompanies(g);
+  const companies=g.entities.filter(x=>dimensions.get(x.id)?.country==='AU');
+  assert.equal(dimensions.get('startup:culture-amp').city,'Melbourne');
+  const value=makeView(g,{metric:model.COMPANY_VALUE,currency:'USD',companies,dimensions,companyValues:model.indexCompanyValues(g,e)});
+  assert.equal(value.rows.find(x=>x.id==='startup:culture-amp')?.value,1500e6);
+  assert.ok(makeView(g,{metric:'companies',companies,dimensions}).rows.length>value.rows.length);
+  const funding=makeView(g,{metric:'funding',currency:'AUD',companies,dimensions});
+  const explanation=funding.missingFigures.get('startup:culture-amp');
+  assert.equal(explanation.reason,'different-currency');
+  assert.equal(explanation.currency,'USD');
+});

@@ -328,7 +328,7 @@ try {
   assert.equal(await evaluate("document.querySelector('#treemap-cards').hidden"),false);
   assert.equal(await evaluate("new URL(location.href).searchParams.get('view')"),'cards');
   assert.deepEqual(await cardIds(),defaultFunding.rows.map(row=>row.id));
-  assert.equal(await text('#treemap-board-title'),'Funding announcements');
+  assert.equal(await text('#treemap-board-title'),'Latest funding announcements');
   assert.match(await text('#treemap-board-summary'),new RegExp(`^${defaultFunding.rows.length} of ${defaultFunding.filteredCount} matching companies shown$`));
   assert.equal(await evaluate("document.querySelector('#treemap-board-heading').getBoundingClientRect().bottom<document.querySelector('#treemap-controls').getBoundingClientRect().top"),true,'The ranking header must precede the toolbar');
   assert.equal(await evaluate("document.querySelector('#treemap-filter-fields').hidden&&document.querySelector('#treemap-filter-toggle').getAttribute('aria-expanded')==='false'"),true,'The default board starts with collapsed filters');

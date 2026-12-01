@@ -117,6 +117,14 @@ function observation(events, metric, currency) {
   if (metric === marketCap) return {reason:sourced.length ? 'not-comparable' : 'unknown'};
   const zero = eligible.find(round => amountOf(round, metric) === 0);
   if (zero) return {reason:'recorded-zero', event:zero, value:0};
+  if (metric === 'funding') {
+    const undated = sourced.find(round => currencyOf(round, metric) === currency
+      && positive(amountOf(round, metric)) && !dated(dateOf(round, metric)));
+    if (undated) return {reason:'funding-date-unavailable',event:undated};
+    const other = currency && sourced.find(round => currencyOf(round, metric) !== currency
+      && comparableEvent(round, metric));
+    if (other) return {reason:'different-currency',currency:other.currency,event:other};
+  }
   const undisclosed = sourced.find(round => {
     const text = metric === 'valuation' ? round.valuation_text : round.amount_text;
     return amountOf(round, metric) == null && typeof text === 'string' && /^(?:(?:round )?amount |valuation )?(?:undisclosed|not disclosed)\.?$/i.test(text.trim());
