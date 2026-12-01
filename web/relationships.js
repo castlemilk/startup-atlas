@@ -5,7 +5,7 @@ const data={};
 function add(names, relationship) {
   for (const name of names) (data[name] ??= []).push(Object.freeze(relationship));
 }
-add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bain Capital Ventures','8VC','Menlo Ventures','Lux Capital','Thrive Capital','USV','Paradigm','CRV','Madrona','Kaszek'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-11-12'});
+add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bain Capital Ventures','8VC','Menlo Ventures','Lux Capital','Thrive Capital','USV','Paradigm','CRV','Madrona','Kaszek'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-01'});
 // Change detection, 2026-11-30: re-reading https://vercel.com/startups showed
 // all 15 partners recorded above still listed, plus two new wordmarks —
 // Matrix and Emergence Capital Partners. Matrix is already an Atlas partner,
@@ -17,8 +17,16 @@ add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bai
 // recorded below with the same re-check date (wordmark still present on the
 // page when re-read later on 2026-11-30). A third new wordmark ("GP") could
 // not be attributed to a named firm from the page alone and is not recorded.
-add(['Matrix'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-11-30'});
-add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-11-30'});
+add(['Matrix'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-01'});
+add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-01'});
+// Change detection, 2026-12-01: re-reading https://vercel.com/startups showed
+// the same 18 wordmarks as the 2026-11-30 read — the 15 partners in the first
+// group above, Matrix, Emergence Capital Partners and the still-unattributed
+// "GP" — with no additions and no removals, so every Vercel relation recorded
+// from that page is re-stamped with the 2026-12-01 re-check date (the first
+// group's stamp had stayed at its original 2026-11-12 recording date through
+// the 2026-11-30 re-check; it now moves too). "GP" remains unattributed from
+// the page alone and is still not recorded.
 // Change detection, 2026-11-30: re-reading https://aws.amazon.com/startups/credits/
 // showed all three partners recorded below still named in the page text as
 // examples of the AWS Activate Provider network ("Andreessen Horowitz, Brex,
@@ -31,7 +39,15 @@ add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'
 // featured provider in its static text, so those five relations could NOT be
 // re-verified against their recorded source on 2026-11-30 and keep their
 // 2026-11-12 stamp.
-add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activate',relationship:'Listed Activate Provider',evidence:'provider_listing',source:'https://aws.amazon.com/startups/credits/',checked:'2026-11-30'});
+add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activate',relationship:'Listed Activate Provider',evidence:'provider_listing',source:'https://aws.amazon.com/startups/credits/',checked:'2026-12-01'});
+// Change detection, 2026-12-01: re-reading https://aws.amazon.com/startups/credits/
+// showed the same Activate Provider example text ("Andreessen Horowitz, Brex,
+// Carta, Greylock Partners, Sequoia, and Y Combinator"), so the three
+// relations recorded from that page are re-stamped 2026-12-01. The
+// featured-provider landing page below was re-read the same day and still
+// names no featured provider in its static text, so those five relations
+// again could NOT be re-verified against their recorded source and keep
+// their 2026-11-12 stamp.
 // AWS identifies these organisations as featured Activate Providers.
 add(['Accel','NVIDIA','Carta','Brex','Y Combinator'], {provider:'AWS',programme:'AWS Activate',relationship:'Featured Activate Provider',evidence:'provider_listing',source:'https://startups.aws.com/lp/aws-activate-provider',checked:'2026-11-12'});
 // The firm itself reports membership; Microsoft does not publish its network roster.
