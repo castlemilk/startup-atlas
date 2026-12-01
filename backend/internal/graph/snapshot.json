@@ -24225,6 +24225,32 @@
     },
     {
       "from": "partner:main-sequence",
+      "to": "startup:amber-electric",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors",
+      "round_id": "amber-electric-2020-series-a",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:main-sequence",
       "to": "startup:andromeda-robotics",
       "kind": "participated_in",
       "description": "Participated in Series A round",
@@ -27218,11 +27244,89 @@
     {
       "from": "partner:square-peg",
       "to": "startup:amber-electric",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors",
+      "round_id": "amber-electric-2020-series-a",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:amber-electric",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-amber",
+      "round_id": "amber-electric-2019-seed",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:amber-electric",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.squarepeg.vc/portfolio/amber",
       "first_seen": "2026-11-26",
       "last_verified": "2026-11-26",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:amber-electric",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.amber.com.au/blog/amber-raises-45m-to-accelerate-global-expansion-of-smart-energy-tech",
+      "round_id": "amber-electric-2025-series-d",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
       "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
@@ -57204,6 +57308,67 @@
     },
     {
       "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2019-seed",
+      "stage": "Seed",
+      "amount_text": "A$2.5 million",
+      "amount": 2500000,
+      "currency": "AUD",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-amber",
+      "note": "Lead investor confirms the round and AUD. Amber’s company history dates it to September 2019 (https://www.amber.com.au/about-us); no exact first issuer announcement or close day was verified. The issuer names the supporting investors (https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors).",
+      "lead_investor": "Square Peg",
+      "participants": [
+        "Giant Leap",
+        "Black Sheep Capital"
+      ],
+      "stage_normalised": "Seed"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2020-series-a",
+      "stage": "Series A",
+      "amount_text": "$10 million (currency not explicit)",
+      "source": "https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors",
+      "note": "Amber names Main Sequence and Square Peg as co-leads of this 2020 event. Its company timeline gives September while a media-centre item gives December. The exact month, announcement day and currency are not normalized.",
+      "lead_investors": [
+        "Main Sequence",
+        "Square Peg"
+      ],
+      "stage_normalised": "Series A"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2021-series-b",
+      "stage": "Series B",
+      "announced_on": "2021-05-25",
+      "amount_text": "A$20 million",
+      "amount": 20000000,
+      "currency": "AUD",
+      "source": "https://www.amber.com.au/blog/we-have-partnered-with-commbank",
+      "note": "Issuer announcement reports CommBank’s investment; its company history identifies the A$20 million event as Series B (https://www.amber.com.au/about-us). Square Peg’s year review explicitly reports AUD (https://www.squarepeg.vc/blog/2021-wrapped-a-record-breaking-year-for-fundraising-and-growth). This is the initial announced financing, not a later extension or the bank’s aggregate investment across multiple companies.",
+      "participants": [
+        "Commonwealth Bank of Australia"
+      ],
+      "stage_normalised": "Series B"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2024-series-c",
+      "stage": "Series C",
+      "announced_on": "2024-01-31",
+      "amount_text": "A$29 million",
+      "amount": 29000000,
+      "currency": "AUD",
+      "source": "https://www.nzx.com/announcements/425560",
+      "note": "Gentrack’s exchange release supplies the date, round total, and its separate A$12 million participation, not a second round. Contemporary coverage explicitly describes the whole round in AUD (https://www.reseller.co.nz/article/1308784/gentrack-invests-12m-in-australian-energy-innovator-amber-electric.html). Existing shareholders are not assumed to have participated.",
+      "lead_investor": "Gentrack",
+      "participants": [
+        "Breakthrough Victoria",
+        "Rubio Impact Ventures"
+      ],
+      "stage_normalised": "Series C"
+    },
+    {
+      "startup_id": "startup:amber-electric",
       "id": "amber-electric-2025-international-investment",
       "stage": "Funding round (stage undisclosed)",
       "announced_on": "2025-09-30",
@@ -57217,6 +57382,25 @@
         "Virescent Ventures"
       ],
       "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2025-series-d",
+      "stage": "Series D",
+      "announced_on": "2025-06-04",
+      "amount_text": "A$45 million",
+      "amount": 45000000,
+      "currency": "AUD",
+      "source": "https://www.amber.com.au/blog/amber-raises-45m-to-accelerate-global-expansion-of-smart-energy-tech",
+      "note": "Amber identifies the June round and participants. The FY25 Venture Capital Opportunities Fund annual report confirms the Series D and AUD (https://www.venturecapitalopportunitiesfund.com.au/sites/default/files/venture_capital_opportunities_fund_2025_annual_report_-_website_0.pdf#page=5). The fund’s A$10 million contribution is not counted again or confused with Amber’s separate September announcement.",
+      "lead_investor": "ETF Partners",
+      "participants": [
+        "Square Peg",
+        "Gentrack",
+        "Rubio Impact Ventures",
+        "Breakthrough Victoria"
+      ],
+      "stage_normalised": "Series D"
     },
     {
       "startup_id": "startup:amber-electric",
@@ -59517,6 +59701,20 @@
     },
     {
       "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Series A",
+      "url": "https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Series D",
+      "url": "https://www.amber.com.au/blog/amber-raises-45m-to-accelerate-global-expansion-of-smart-energy-tech",
+      "published_on": "2025-06-04",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:amber-electric",
       "title": "Amber Electric — Funding round (stage undisclosed)",
       "url": "https://www.amber.com.au/blog/amber-secures-further-international-investment-as-major-uk-utility-backs-australian-technology",
       "published_on": "2025-09-30",
@@ -59524,9 +59722,30 @@
     },
     {
       "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Series B",
+      "url": "https://www.amber.com.au/blog/we-have-partnered-with-commbank",
+      "published_on": "2021-05-25",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:amber-electric",
       "title": "Amber Electric — Series E",
       "url": "https://www.morganstanley.com/content/msdotcom/en/press-releases/msim-1gt-leads-series-e-funding-for-amber-electric.html",
       "published_on": "2026-09-21",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Series C",
+      "url": "https://www.nzx.com/announcements/425560",
+      "published_on": "2024-01-31",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Seed",
+      "url": "https://www.squarepeg.vc/blog/investment-notes-amber",
+      "published_on": "",
       "kind": "funding source"
     },
     {
@@ -61281,10 +61500,12 @@
     "lead_investor 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round revolut-2018-series-c (Revolut) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'ETF Partners' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Eclipse' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Felicis Ventures' for round culture-amp-2015-series-a (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Galileo Ventures' for round andromeda-2023-12-pre-seed (Andromeda Robotics) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Gentrack' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Glade Brook Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Gobi Partners' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; led_round edge skipped",
@@ -61362,8 +61583,11 @@
     "participant 'Aura Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Black Sheep Capital' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackRock' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
+    "participant 'Breakthrough Victoria' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Breakthrough Victoria' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'British Business Bank' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -61376,6 +61600,7 @@
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
+    "participant 'Commonwealth Bank of Australia' for round amber-electric-2021-series-b (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Cornell University' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Counterpoint Global' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -61418,6 +61643,8 @@
     "participant 'Future Fund' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'G Squared' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gates Foundation' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
+    "participant 'Gentrack' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Giant Leap' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round goterra-2018-seed (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Glitch Capital' for round cuttable-2026-series-a (Cuttable) has no matching partner lead; participated_in edge skipped",
@@ -61536,6 +61763,8 @@
     "participant 'Rio Tinto Ventures' for round rainstick-2025-rio-tinto-safe (Rainstick) has no matching partner lead; participated_in edge skipped",
     "participant 'Robinhood Ventures' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Roger Allen AM' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
+    "participant 'Rubio Impact Ventures' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Rubio Impact Ventures' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'S Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",

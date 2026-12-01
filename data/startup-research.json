@@ -11718,6 +11718,81 @@
       ],
       "funding_rounds": [
         {
+          "id": "amber-electric-2019-seed",
+          "stage": "Seed",
+          "amount_text": "A$2.5 million",
+          "amount": 2500000,
+          "currency": "AUD",
+          "source": "https://www.squarepeg.vc/blog/investment-notes-amber",
+          "note": "Lead investor confirms the round and AUD. Amber’s company history dates it to September 2019 (https://www.amber.com.au/about-us); no exact first issuer announcement or close day was verified. The issuer names the supporting investors (https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors).",
+          "lead_investor": "Square Peg",
+          "participants": [
+            "Giant Leap",
+            "Black Sheep Capital"
+          ],
+          "stage_normalised": "Seed"
+        },
+        {
+          "id": "amber-electric-2020-series-a",
+          "stage": "Series A",
+          "amount_text": "$10 million (currency not explicit)",
+          "source": "https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors",
+          "note": "Amber names Main Sequence and Square Peg as co-leads of this 2020 event. Its company timeline gives September while a media-centre item gives December. The exact month, announcement day and currency are not normalized.",
+          "lead_investors": [
+            "Main Sequence",
+            "Square Peg"
+          ],
+          "stage_normalised": "Series A"
+        },
+        {
+          "id": "amber-electric-2021-series-b",
+          "stage": "Series B",
+          "announced_on": "2021-05-25",
+          "amount_text": "A$20 million",
+          "amount": 20000000,
+          "currency": "AUD",
+          "source": "https://www.amber.com.au/blog/we-have-partnered-with-commbank",
+          "note": "Issuer announcement reports CommBank’s investment; its company history identifies the A$20 million event as Series B (https://www.amber.com.au/about-us). Square Peg’s year review explicitly reports AUD (https://www.squarepeg.vc/blog/2021-wrapped-a-record-breaking-year-for-fundraising-and-growth). This is the initial announced financing, not a later extension or the bank’s aggregate investment across multiple companies.",
+          "participants": [
+            "Commonwealth Bank of Australia"
+          ],
+          "stage_normalised": "Series B"
+        },
+        {
+          "id": "amber-electric-2024-series-c",
+          "stage": "Series C",
+          "announced_on": "2024-01-31",
+          "amount_text": "A$29 million",
+          "amount": 29000000,
+          "currency": "AUD",
+          "source": "https://www.nzx.com/announcements/425560",
+          "note": "Gentrack’s exchange release supplies the date, round total, and its separate A$12 million participation, not a second round. Contemporary coverage explicitly describes the whole round in AUD (https://www.reseller.co.nz/article/1308784/gentrack-invests-12m-in-australian-energy-innovator-amber-electric.html). Existing shareholders are not assumed to have participated.",
+          "lead_investor": "Gentrack",
+          "participants": [
+            "Breakthrough Victoria",
+            "Rubio Impact Ventures"
+          ],
+          "stage_normalised": "Series C"
+        },
+        {
+          "id": "amber-electric-2025-series-d",
+          "stage": "Series D",
+          "announced_on": "2025-06-04",
+          "amount_text": "A$45 million",
+          "amount": 45000000,
+          "currency": "AUD",
+          "source": "https://www.amber.com.au/blog/amber-raises-45m-to-accelerate-global-expansion-of-smart-energy-tech",
+          "note": "Amber identifies the June round and participants. The FY25 Venture Capital Opportunities Fund annual report confirms the Series D and AUD (https://www.venturecapitalopportunitiesfund.com.au/sites/default/files/venture_capital_opportunities_fund_2025_annual_report_-_website_0.pdf#page=5). The fund’s A$10 million contribution is not counted again or confused with Amber’s separate September announcement.",
+          "lead_investor": "ETF Partners",
+          "participants": [
+            "Square Peg",
+            "Gentrack",
+            "Rubio Impact Ventures",
+            "Breakthrough Victoria"
+          ],
+          "stage_normalised": "Series D"
+        },
+        {
           "id": "amber-electric-2025-international-investment",
           "stage": "Funding round (stage undisclosed)",
           "announced_on": "2025-09-30",
