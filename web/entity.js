@@ -2,7 +2,7 @@ import { escapeHtml as esc, sourceUrl } from './logic.js';
 import { logoClassFor } from './logos.js';
 import { graphArtwork } from './graph-artwork.js';
 import { openGraph } from './graph-store.js';
-import { entityDetails, entityHref, fundingTimelineArticles, kindName } from './graph-model.js';
+import { entityDetails, entityHref, fundingParticipantRows, fundingTimelineArticles, kindName } from './graph-model.js';
 import { icon, renderEvidenceHeading } from './atlas-ui.js';
 import { companyLocationFacts, countryName, indexCompanies } from './atlas-exploration.js';
 import { createProfileEvidence, profileSource, profileTime, recordedProfileDate } from './profile-evidence.js';
@@ -162,8 +162,7 @@ function fundingDate(round) {
 }
 
 function fundingParticipants(round, named, evidence, citation) {
-  if (!Array.isArray(round.participants) || !round.participants.length) return '<p>Participants have not been recorded for this event.</p>';
-  const rows = round.participants.map(participant => {
+  const rows = fundingParticipantRows(round).map(participant => {
     const entity = named.get(participant.entity_id);
     const name = entity?.name || participant.name;
     if (!name) return '';

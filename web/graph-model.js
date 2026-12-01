@@ -19,6 +19,27 @@ export function entityDetails(graph,id) {
     articles:graph.articles.filter(item=>item.startup_id===id)};
 }
 
+// The reviewed Atlas corpus uses name strings plus separate lead fields.
+// Keep explicit typed records and their provenance when present, but do not
+// turn an unlinked name into a guessed graph identity.
+export function fundingParticipantRows(round) {
+  const participants = Array.isArray(round.participants) ? round.participants : [];
+  const rows = participants.filter(row => row && typeof row === 'object'
+    && ((typeof row.name === 'string' && row.name.trim()) || (typeof row.entity_id === 'string' && row.entity_id.trim())));
+  const key = name => typeof name === 'string' ? name.trim().toLowerCase() : '';
+  const named = new Set(rows.map(row => key(row.name)).filter(Boolean));
+  const add = (value, role) => {
+    const nameKey = key(value);
+    if (!nameKey || named.has(nameKey)) return;
+    named.add(nameKey);
+    rows.push({ name: value.trim(), role });
+  };
+  add(round.lead_investor, 'lead');
+  if (Array.isArray(round.lead_investors)) round.lead_investors.forEach(name => add(name, 'lead'));
+  participants.forEach(name => add(name, 'participant'));
+  return rows;
+}
+
 export function fundingTimelineArticles(articles, rounds) {
   const roundSources = new Set(rounds.map(round => sourceUrl(round.source)).filter(Boolean));
   return articles.filter(article => {

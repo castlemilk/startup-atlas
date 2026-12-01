@@ -2,8 +2,28 @@ import { startupSourceCoverage } from '../backend/hosted/src/coverage.mjs';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { entityDetails, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
+import { entityDetails, fundingParticipantRows, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
 import { partnerRelationships } from '../web/relationships.js';
+
+test('round profile keeps reviewed names even without a graph identity', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const round = entityDetails(graph, 'startup:advanced-navigation').rounds.find(r => r.id === 'advanced-navigation-2019-series-a');
+  assert.deepEqual(fundingParticipantRows(round), [
+    {name: 'Main Sequence', role: 'lead'},
+    {name: 'Brick & Mortar Ventures', role: 'participant'},
+    {name: 'In-Q-Tel', role: 'participant'},
+  ]);
+});
+
+test('round profile supports co-leads and preserves explicit record evidence without invented links', () => {
+  const typed = {name: 'Lead Fund', entity_id: 'partner:lead-fund', role: 'lead', source: 'https://example.com/filing'};
+  assert.deepEqual(fundingParticipantRows({
+    lead_investor: 'Lead Fund',
+    lead_investors: [' lead fund ', 'Co-Lead', ''],
+    participants: [typed, 'LEAD FUND', ' Other Fund ', '', null, {not_a_name: true}],
+  }), [typed, {name: 'Co-Lead', role: 'lead'}, {name: 'Other Fund', role: 'participant'}]);
+  assert.deepEqual(fundingParticipantRows({participants: [null, ' ']}), []);
+});
 
 test('funding timeline keeps reviewed evidence and hides duplicate round links', () => {
   const source = 'https://example.com/closed-offer';
