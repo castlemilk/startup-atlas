@@ -507,7 +507,8 @@ In company-profile collection, successful pages on the exact reviewed
 official host can surface a matched Organization or Corporation's JSON-LD
 `sameAs` links as `organization_social_claims`. Match the reviewed
 organization name and website before mapping supported LinkedIn company,
-Facebook page and YouTube channel/handle shapes. Retain the source page
+Facebook page and YouTube channel/handle shapes, including legacy YouTube
+custom-channel paths (`/c/<name>`). Retain the source page
 and attribution field, deduplicate aliases within its observation, and
 keep ordinary labelled anchors and founder candidates separate. Do not
 follow, verify, promote or publish these URLs automatically. The

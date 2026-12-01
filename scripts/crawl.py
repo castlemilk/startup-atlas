@@ -2664,7 +2664,7 @@ def organization_social_claims(subjects, source):
                         '/about', '/privacy', '/search', '/settings', '/notifications', '/feed')):
                 platform, key = 'Facebook', path.casefold()
             elif (host in ('youtube.com', 'www.youtube.com')
-                    and re.fullmatch(r'/(?:@[A-Za-z0-9_.-]+|channel/[A-Za-z0-9_-]+)', path)):
+                    and re.fullmatch(r'/(?:@[A-Za-z0-9_.-]+|channel/[A-Za-z0-9_-]+|c/[A-Za-z0-9_.-]+)', path)):
                 platform, key = 'YouTube', path.casefold() if path.startswith('/@') else path
             else:
                 continue
