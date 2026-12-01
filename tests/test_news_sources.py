@@ -39,6 +39,14 @@ ADDED_NEWSROOMS = [
     {'id': 'culture-amp-news', 'name': 'Culture Amp',
      'url': 'https://www.cultureamp.com/company/newsroom'},
     {'id': 'q-ctrl-news', 'name': 'Q-CTRL', 'url': 'https://q-ctrl.com/blog'},
+    # Second #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Emesent's page is titled "News" and FloodMapp's
+    # "News | Floodmapp" page lists its press coverage and releases.
+    {'id': 'emesent-news', 'name': 'Emesent',
+     'url': 'https://www.emesent.com/news'},
+    {'id': 'floodmapp-news', 'name': 'FloodMapp',
+     'url': 'https://www.floodmapp.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
