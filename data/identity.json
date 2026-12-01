@@ -8882,11 +8882,25 @@
     "startup:alloy": {
       "name": "Alloy",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Alloy Robotics"
+      ],
       "identity_key": "usealloy.ai",
       "identity_basis": "website-host",
+      "merged_from": [
+        "startup:alloy-robotics"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
+    },
+    "startup:alloy-robotics": {
+      "name": "Alloy Robotics",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:alloy"
     },
     "startup:almentor": {
       "name": "Almentor",
@@ -8951,14 +8965,28 @@
       "merged_from": [],
       "updated_at": "2026-12-01T22:34:53Z"
     },
+    "startup:amber": {
+      "name": "Amber",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:amber-electric"
+    },
     "startup:amber-electric": {
       "name": "Amber Electric",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Amber"
+      ],
       "identity_key": "amber.com.au",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "merged_from": [
+        "startup:amber"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
     },
     "startup:ambience-healthcare": {
       "name": "Ambience Healthcare",
@@ -9076,14 +9104,28 @@
       "merged_from": [],
       "updated_at": "2026-12-01T22:34:53Z"
     },
+    "startup:apollo-shield": {
+      "name": "Apollo Shield",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:apolloshield"
+    },
     "startup:apolloshield": {
       "name": "ApolloShield",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Apollo Shield"
+      ],
       "identity_key": "apolloshield.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "merged_from": [
+        "startup:apollo-shield"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
     },
     "startup:appear-here": {
       "name": "Appear Here",
@@ -9172,6 +9214,16 @@
         "linkedin": "linkedin.com/company/ascenda-one"
       }
     },
+    "startup:ask-nicely": {
+      "name": "Ask Nicely",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:asknicely"
+    },
     "startup:askable": {
       "name": "Askable",
       "kind": "startup",
@@ -9184,11 +9236,15 @@
     "startup:asknicely": {
       "name": "AskNicely",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Ask Nicely"
+      ],
       "identity_key": "asknicely.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "merged_from": [
+        "startup:ask-nicely"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
     },
     "startup:astrix-astronautics": {
       "name": "Astrix Astronautics",
@@ -9217,14 +9273,28 @@
       "merged_from": [],
       "updated_at": "2026-12-01T22:34:53Z"
     },
+    "startup:athena": {
+      "name": "Athena",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:athena-home-loans"
+    },
     "startup:athena-home-loans": {
       "name": "Athena Home Loans",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Athena"
+      ],
       "identity_key": "athena.com.au",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "merged_from": [
+        "startup:athena"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
     },
     "startup:atopile": {
       "name": "atopile",
@@ -9674,11 +9744,25 @@
     "startup:calreply": {
       "name": "CalReply",
       "kind": "startup",
+      "aliases": [
+        "Calreply Acquired"
+      ],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [
+        "startup:calreply-acquired"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
+    },
+    "startup:calreply-acquired": {
+      "name": "Calreply Acquired",
+      "kind": "startup",
       "aliases": [],
       "identity_key": null,
       "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:calreply"
     },
     "startup:canva": {
       "name": "Canva",
@@ -9722,11 +9806,25 @@
     "startup:care-gp": {
       "name": "Care GP",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Caregp"
+      ],
       "identity_key": "caregp.com.au",
       "identity_basis": "website-host",
+      "merged_from": [
+        "startup:caregp"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
+    },
+    "startup:caregp": {
+      "name": "Caregp",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:care-gp"
     },
     "startup:carepatron": {
       "name": "Carepatron",
@@ -9828,11 +9926,25 @@
     "startup:chope": {
       "name": "Chope",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Chope Acquired"
+      ],
       "identity_key": "chope.co",
       "identity_basis": "website-host",
+      "merged_from": [
+        "startup:chope-acquired"
+      ],
+      "updated_at": "2026-12-01T23:39:25Z"
+    },
+    "startup:chope-acquired": {
+      "name": "Chope Acquired",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-01T22:34:53Z"
+      "updated_at": "2026-12-01T23:39:25Z",
+      "merged_into": "startup:chope"
     },
     "startup:chronicle": {
       "name": "Chronicle",
@@ -11416,6 +11528,26 @@
       "decided_at": "2026-12-01T22:34:53Z"
     },
     {
+      "from": "startup:alloy-robotics",
+      "to": "startup:alloy",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Alloy Robotics"
+      ]
+    },
+    {
+      "from": "startup:amber",
+      "to": "startup:amber-electric",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Amber"
+      ]
+    },
+    {
       "from": "startup:andromeda",
       "to": "startup:andromeda-robotics",
       "basis": "name-similarity",
@@ -11426,6 +11558,36 @@
       ]
     },
     {
+      "from": "startup:apollo-shield",
+      "to": "startup:apolloshield",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Apollo Shield"
+      ]
+    },
+    {
+      "from": "startup:ask-nicely",
+      "to": "startup:asknicely",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Ask Nicely"
+      ]
+    },
+    {
+      "from": "startup:athena",
+      "to": "startup:athena-home-loans",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Athena"
+      ]
+    },
+    {
       "from": "startup:bridge-the-gap-to-space-gilmour-space-australian-sovereign-rocket-and-satellite-company",
       "to": "startup:gilmour-space",
       "basis": "name-similarity",
@@ -11433,6 +11595,36 @@
       "decided_at": "2026-11-23T10:45:38Z",
       "aliases_added": [
         "Bridge The Gap To Space Gilmour Space Australian Sovereign Rocket And Satellite Company"
+      ]
+    },
+    {
+      "from": "startup:calreply-acquired",
+      "to": "startup:calreply",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Calreply Acquired"
+      ]
+    },
+    {
+      "from": "startup:caregp",
+      "to": "startup:care-gp",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Caregp"
+      ]
+    },
+    {
+      "from": "startup:chope-acquired",
+      "to": "startup:chope",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-01T23:39:25Z",
+      "aliases_added": [
+        "Chope Acquired"
       ]
     },
     {
