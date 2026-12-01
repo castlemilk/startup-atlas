@@ -3084,9 +3084,17 @@
       "kind": "person",
       "name": "Alex Komoroske",
       "source": "https://www.oreilly.com/radar/resonant-computing-and-common-fabric/",
-      "website": "",
+      "website": "https://komoroske.com/",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by the founder)",
+          "url": "https://www.linkedin.com/in/alex-komoroske-6597336/",
+          "source": "https://komoroske.com/",
+          "reviewed_at": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "person:alex-wyatt",
@@ -3946,6 +3954,25 @@
         ],
         "verified_at": "2026-11-29"
       }
+    },
+    {
+      "id": "person:bernhard-seefeld",
+      "canonical_id": "person:bernhard-seefeld",
+      "aliases": [],
+      "kind": "person",
+      "name": "Bernhard Seefeld",
+      "source": "https://commonfabric.com/",
+      "website": "https://www.wildbuilt.world/",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (listed on company profile)",
+          "url": "https://www.linkedin.com/in/seefeld",
+          "source": "https://www.linkedin.com/company/commonfabric",
+          "reviewed_at": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "person:beto-de-castro-moreira",
@@ -8638,8 +8665,8 @@
       "name": "Michelle Zatlyn",
       "source": "https://www.usv.com/portfolio/company/cloudflare",
       "website": "",
-      "logo": "",
-      "logo_source": ""
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/michelle-zatlyn.png",
+      "logo_source": "https://commons.wikimedia.org/wiki/File:Michelle_Zatlyn_-_Collision_2019_-_Toronto_-_ENX_9646_(47894937341)_(cropped).jpg"
     },
     {
       "id": "person:mick-wettenhall",
@@ -10929,6 +10956,25 @@
         ],
         "verified_at": "2026-11-26"
       }
+    },
+    {
+      "id": "person:tony-espinoza",
+      "canonical_id": "person:tony-espinoza",
+      "aliases": [],
+      "kind": "person",
+      "name": "Tony Espinoza",
+      "source": "https://commonfabric.com/",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (listed by Common Fabric)",
+          "url": "https://www.linkedin.com/in/tonyespinoza/",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "person:tristan-shannon",
@@ -16254,7 +16300,34 @@
       "kind": "startup",
       "name": "Common Fabric",
       "summary": "Social computing lab building a new medium for software that revolves around people, not apps; a public benefit corporation.",
+      "website": "https://commonfabric.com/",
       "source": "https://www.usv.com/portfolio/company/commonfabric",
+      "socials": [
+        {
+          "label": "LinkedIn (listed by Common Fabric)",
+          "url": "https://www.linkedin.com/company/commonfabric",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "label": "GitHub (listed by Common Fabric)",
+          "url": "https://github.com/commonfabric",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "label": "Bluesky (listed by Common Fabric)",
+          "url": "https://bsky.app/profile/commonfabric.com",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "label": "X (listed by Common Fabric)",
+          "url": "https://x.com/common_fabric",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -30970,6 +31043,58 @@
     },
     {
       "from": "person:alex-komoroske",
+      "to": "person:bernhard-seefeld",
+      "kind": "co_founder",
+      "description": "Co-founder of Common Fabric",
+      "source": "https://www.usv.com/portfolio/company/commonfabric",
+      "startup_id": "startup:common-fabric",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alex-komoroske",
+      "to": "person:tony-espinoza",
+      "kind": "co_founder",
+      "description": "Co-founder of Common Fabric",
+      "source": "https://www.usv.com/portfolio/company/commonfabric",
+      "startup_id": "startup:common-fabric",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alex-komoroske",
       "to": "startup:common-fabric",
       "kind": "founded",
       "description": "Founder",
@@ -33869,6 +33994,57 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bernhard-seefeld",
+      "to": "person:tony-espinoza",
+      "kind": "co_founder",
+      "description": "Co-founder of Common Fabric",
+      "source": "https://commonfabric.com/",
+      "startup_id": "startup:common-fabric",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bernhard-seefeld",
+      "to": "startup:common-fabric",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://commonfabric.com/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -51847,6 +52023,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:tony-espinoza",
+      "to": "startup:common-fabric",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://commonfabric.com/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
