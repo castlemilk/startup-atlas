@@ -279,6 +279,47 @@ class ExtractionTests(unittest.TestCase):
                     **extracted, 'final_url': url, 'checked_at': '2026-11-30',
                 }).get('organization_social_claims', []), [])
 
+    def test_terria_visible_author_card_stages_only_the_scoped_http_profile(self):
+        # Reduced 30 November capture: ba1eb1bd6d1fcf4c5ba99eca20f44b8b817661753252327572adc24589f3cbea.
+        source = crawl.TERRIA_AUTHOR_ARTICLE
+        raw = 'http://www.linkedin.com/in/ana-belgun-05967253'
+        https = 'https://' + raw.removeprefix('http://')
+        official = 'https://www.linkedin.com/company/terria/'
+        canonical = f'<head><link rel="canonical" href="{source}"></head>'
+        card = ('<div class="blog-item-author-profile-wrapper" data-content-field="author">'
+                '<a href="/insights?author=reviewed"><span class="author-name">Ana Belgun</span></a>'
+                '<div class="author-bio"><p><strong>Co-Founder/CEO</strong></p></div>'
+                f'<a href="{raw}" class="author-website">{raw}</a></div>')
+        baseline = f'<footer><a href="{official}">LinkedIn</a></footer>'
+        company = {'name': 'Terria', 'website': 'https://terria.com/', 'founders': [{'name': 'Ana Belgun'}]}
+        for case, visible, origin, markup, record in (
+            ('valid', card, source, canonical, company),
+            ('template', f'<template>{card}</template>', source, canonical, company),
+            ('hidden', f'<div hidden>{card}</div>', source, canonical, company),
+            ('hidden role', card.replace('<strong>', '<strong aria-hidden="true">'), source, canonical, company),
+            ('split cards', card.replace('Co-Founder/CEO', 'Advisor') + card.replace('Ana Belgun', 'Another Person'), source, canonical, company),
+            ('outside card', card.replace('<a href="' + raw, '</div><a href="' + raw), source, canonical, company),
+            ('staff', card.replace('Co-Founder/CEO', 'Advisor'), source, canonical, company),
+            ('redirect', card.replace(raw, raw + '?redirect=other'), source, canonical, company),
+            ('userinfo', card.replace('www.linkedin.com', 'lookalike@www.linkedin.com'), source, canonical, company),
+            ('lookalike', card.replace('www.linkedin.com', 'www.linkedin.com.example.org'), source, canonical, company),
+            ('link text mismatch', card.replace(raw + '</a>', 'different</a>'), source, canonical, company),
+            ('wrong canonical', card, source, canonical.replace(source, 'https://terria.com/insights/another'), company),
+            ('another article', card, source + '-copy', canonical.replace(source, source + '-copy'), company),
+            ('no reviewed roster', card, source, canonical, dict(company, founders=[])),
+            ('not company mode', card, source, canonical, dict(company, name=None)),
+        ):
+            with self.subTest(case=case):
+                data = crawl.extract_page((markup + '<body>' + visible + baseline + '</body>').encode(),
+                                          origin, company_name=record['name'])
+                page = dict(data, final_url=origin, checked_at='2026-11-30')
+                rows = list(crawl.observed_founder_social_cards(record, page))
+                observed = [(r['name'], r['candidate_url'], r['observed_url'], r['status'], r['review_required'])
+                            for r in rows]
+                self.assertEqual(observed, [('Ana Belgun', https, raw, 'not_fetched', True)] if case == 'valid' else [])
+                self.assertEqual([r['url'] for r in data['profile_social_links']], [official])
+                self.assertNotIn(https, [r['url'] for r in data['links']])
+
     def test_company_home_review_queue_collapses_only_bare_linkedin_slash_duplicates(self):
         source = 'https://www.skykraft.com.au/'
         plain = 'https://www.linkedin.com/company/skykraft-pty-ltd'

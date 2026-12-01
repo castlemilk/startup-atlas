@@ -888,6 +888,85 @@ FOUNDER_CARD_LABEL = re.compile(
 FOUNDER_CARD_LIMIT = 80
 
 
+TERRIA_AUTHOR_ARTICLE = 'https://terria.com/insights/blog-post-from-code-to-collaboration'
+
+
+class TerriaAuthorMarkup:
+    """Bind the name, founder role and link from one visible publisher byline."""
+
+    def __init__(self):
+        self.frames = []
+        self.cards = []
+        self.invalid = False
+
+    def start(self, tag, attrs):
+        if self.invalid or tag in VOID_TAGS:
+            return
+        if len(self.frames) >= 128:
+            self.invalid = True
+            return
+        parent = self.frames[-1] if self.frames else {}
+        hidden = (parent.get('hidden') or tag in CompanyLocationMarkup.excluded | {'header', 'footer', 'aside'}
+                  or 'hidden' in attrs or attrs.get('aria-hidden', '').lower() == 'true'
+                  or LOCATION_HIDDEN_STYLE.search(attrs.get('style', '')))
+        card = parent.get('card')
+        classes = attrs.get('class', '').split()
+        owner = (tag == 'div' and 'blog-item-author-profile-wrapper' in classes
+                 and attrs.get('data-content-field') == 'author')
+        if owner and not hidden:
+            if card is not None or len(self.cards) >= 2:
+                self.invalid = True
+                return
+            card = {'name': [], 'role': [], 'link': []}
+        frame = {'tag': tag, 'hidden': hidden, 'card': card, 'owner': owner and not hidden}
+        frame['bio'] = parent.get('bio') or ('author-bio' in classes and tag == 'div')
+        field = ('name' if tag == 'span' and 'author-name' in classes
+                 else 'role' if tag == 'strong' and parent.get('bio')
+                 else 'link' if tag == 'a' and 'author-website' in classes else None)
+        if card is not None and not hidden and field:
+            frame.update(field=field, content='', href=attrs.get('href', ''))
+        self.frames.append(frame)
+
+    def data(self, value):
+        if self.invalid or not self.frames or self.frames[-1]['hidden']:
+            return
+        for frame in reversed(self.frames):
+            if 'field' in frame:
+                frame['content'] += value[:max(0, 241-len(frame['content']))]
+                break
+
+    def end(self, tag):
+        if self.invalid:
+            return
+        for i in range(len(self.frames)-1, -1, -1):
+            frame = self.frames[i]
+            if frame['tag'] != tag:
+                continue
+            del self.frames[i:]
+            if 'field' in frame:
+                values = frame['card'][frame['field']]
+                if len(values) >= 2:
+                    self.invalid = True
+                    return
+                value = ' '.join(frame['content'].split())
+                values.append((value, frame['href']) if frame['field'] == 'link' else value)
+            if frame['owner']:
+                self.cards.append(frame['card'])
+            break
+
+    def observation(self):
+        if self.invalid or self.frames or len(self.cards) != 1:
+            return None
+        card = self.cards[0]
+        if (card['name'] != ['Ana Belgun'] or card['role'] != ['Co-Founder/CEO']
+                or len(card['link']) != 1 or card['link'][0][0] != card['link'][0][1]):
+            return None
+        raw = card['link'][0][1]
+        if terria_author_profile(raw):
+            return {'url': raw, 'text': 'Ana Belgun Co-Founder', 'binding': 'terria-author-byline'}
+        return None
+
+
 class PageParser(HTMLParser):
     def __init__(self,base,*,company_locations=False):
         super().__init__(convert_charrefs=True); self.base=base; self.meta={}; self.links=[]; self.headings=[]
@@ -902,6 +981,7 @@ class PageParser(HTMLParser):
         self.company_social_icons=[]
         self.tables=[]; self._table_depth=0; self._table=None; self._row=None; self._cell=None
         self.article_markup=ArticleMarkup(base)
+        self.terria_author = TerriaAuthorMarkup() if base == TERRIA_AUTHOR_ARTICLE and company_locations else None
         self.press_markup = MerchmixPressMarkup() if base == MERCHMIX_PRESS and company_locations else None
         self.location_markup = CompanyLocationMarkup() if company_locations else None
         self._startmate_portfolio = startmate_portfolio_page(urlsplit(base))
@@ -1085,6 +1165,8 @@ class PageParser(HTMLParser):
             self.location_markup.start(tag, {key: value or '' for key, value in attrs})
         if self.press_markup is not None:
             self.press_markup.start(tag, {key: value or '' for key, value in attrs})
+        if self.terria_author is not None:
+            self.terria_author.start(tag, {key: value or '' for key, value in attrs})
         if self._usv_pending_stream:
             if tag == 'template' and dict(attrs).get('id') == 'B:0':
                 self._usv_stream_boundaries += 1
@@ -1211,6 +1293,8 @@ class PageParser(HTMLParser):
             self.location_markup.end(tag)
         if self.press_markup is not None:
             self.press_markup.end(tag)
+        if self.terria_author is not None:
+            self.terria_author.end(tag)
         if self._inactive:
             if tag==self._inactive[-1]: self._inactive.pop()
             return
@@ -1306,6 +1390,8 @@ class PageParser(HTMLParser):
             self.location_markup.data(data)
         if self.press_markup is not None:
             self.press_markup.data(data)
+        if self.terria_author is not None:
+            self.terria_author.data(data)
         if self._usv_pending_stream and data.strip(): self._usv_pending_stream = False
         if self._inactive: return
         if self._ld and sum(map(len,self._ldbuf))<50_000: self._ldbuf.append(data)
@@ -1725,6 +1811,10 @@ def extract_page(body,url,*,company_name=None):
     grant_selections=[]
     grant_parser=None
     canonical=parser.article_markup.canonical_hint()
+    if company_name == 'Terria' and parser.terria_author is not None and canonical == url:
+        author = parser.terria_author.observation()
+        if author:
+            parser.founder_cards.append(author)
     issuer_logos = (google_anz_logo_candidates(html, _load_tracked_startups())
                     if url == canonical == GOOGLE_ANZ_ROSTER else [])
     if url == CRCP_RESULTS and canonical == CRCP_RESULTS:
@@ -2769,6 +2859,15 @@ def founder_card_profile(raw):
     return None
 
 
+def terria_author_profile(raw):
+    # A known publisher uses an HTTP URL in the visible byline. Preserve it in
+    # receipts; only offer the exact HTTPS counterpart for human review.
+    if not isinstance(raw, str) or not re.fullmatch(
+            r'http://www[.]linkedin[.]com/in/[A-Za-z0-9-]+/?', raw):
+        return None
+    return founder_card_profile('https://' + raw.removeprefix('http://'))
+
+
 def observed_founder_social_cards(company, page):
     """Use exact reviewed names and issuer-labelled links as review-only leads."""
     source = page['final_url']
@@ -2782,25 +2881,33 @@ def observed_founder_social_cards(company, page):
         return
     by_name, owners = {}, {}
     for card in cards:
-        profile = founder_card_profile(card['url'])
+        byline = card.get('binding') == 'terria-author-byline'
+        if byline:
+            if (company['name'] != 'Terria' or site != 'https://terria.com/'
+                    or source != TERRIA_AUTHOR_ARTICLE or card['text'] != 'Ana Belgun Co-Founder'):
+                continue
+            profile = terria_author_profile(card['url'])
+        else:
+            profile = founder_card_profile(card['url'])
         label = FOUNDER_CARD_LABEL.fullmatch(card['text'])
         if not profile or not label:
             continue
         url, slug = profile
         name = label['name'].casefold()
-        by_name.setdefault(name, {}).setdefault(slug, (url, card['text']))
+        by_name.setdefault(name, {}).setdefault(slug, (url, card['text'], card['url'] if byline else None))
         owners.setdefault(slug, set()).add(name)
     for founder in company.get('founders', []):
         name = founder['name']
         matches = by_name.get(name.casefold(), {})
         if len(matches) != 1:
             continue
-        slug, (url, label) = next(iter(matches.items()))
+        slug, (url, label, raw) = next(iter(matches.items()))
         if len(owners[slug]) == 1:
             yield {'company': company['name'], 'kind': 'founder-social-card',
                    'name': name, 'candidate_url': url, 'source_url': source,
                    'checked_at': page['checked_at'], 'platform': 'LinkedIn', 'link_text': label,
-                   'status': 'not_fetched', 'review_required': True}
+                   'status': 'not_fetched', 'review_required': True,
+                   **({'observed_url': raw, 'binding': 'terria-author-byline'} if raw else {})}
 
 
 def observed_founder_profile_leads(company, pages):
