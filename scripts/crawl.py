@@ -1536,6 +1536,7 @@ def company_location_mentions(company_name, page):
 
 PROFILE_SOCIAL_HOSTS = ('linkedin.com','instagram.com','facebook.com','youtube.com','twitter.com','x.com')
 PROFILE_SOCIAL_LINK_LIMIT = 250
+BARE_LINKEDIN_COMPANY_PROFILE = re.compile(r'https://(?:www[.])?linkedin[.]com/company/[A-Za-z0-9-]+/?')
 
 def company_homepage_social_icon(attrs):
     """Identify the limited social-item/platform class pattern as a review lead."""
@@ -1561,12 +1562,12 @@ def company_homepage_social_icon(attrs):
     return None
 
 
-def profile_social_links(links):
+def profile_social_links(links, *, company_homepage=False):
     """Select labelled anchors or bounded icon observations, not resource hints."""
     found=[]; seen=set()
     for item in links:
         url=item.get('url',''); text=item.get('text','')
-        if item.get('rel') or not text.strip() or url in seen: continue
+        if item.get('rel') or not text.strip(): continue
         try:
             parts=urlsplit(url)
             host=(parts.hostname or '').lower()
@@ -1574,7 +1575,13 @@ def profile_social_links(links):
             continue
         if (parts.scheme!='https' or parts.username or parts.password
                 or not any(host==h or host.endswith('.'+h) for h in PROFILE_SOCIAL_HOSTS)): continue
-        seen.add(url)
+        # For company-homepage review only, collapse the observed optional
+        # slash on bare LinkedIn company paths. Never rewrite retained evidence
+        # or combine different hosts, path case, subpages or query parameters.
+        key = (url.rstrip('/') if company_homepage and BARE_LINKEDIN_COMPANY_PROFILE.fullmatch(url)
+               else url)
+        if key in seen: continue
+        seen.add(key)
         found.append({'url':url,'text':text})
         if len(found)>=PROFILE_SOCIAL_LINK_LIMIT: break
     return found
@@ -1789,9 +1796,14 @@ def extract_page(body,url,*,company_name=None):
     headcount = extract_headcount_mentions(parser.paragraphs or parser.text, url)
     locations = (extract_location_mentions(parser.location_markup.excerpts(), url, company_name)
                  if parser.location_markup is not None else [])
+    origin = urlsplit(url)
+    company_homepage = (company_name is not None and origin.scheme == 'https'
+                        and origin.path in ('', '/') and not (origin.query or origin.fragment))
     return {'title':parser.title,'language':parser.lang,'metadata':metadata,'headings':parser.headings,
             'structured_data':parser.structured[:10],'links':links,'profile_links':profile_links,
-            'profile_social_links':profile_social_links(parser.links + parser.company_social_icons),'signals':snippets,'evidence':extract_evidence(parser.text,url),
+            'profile_social_links':profile_social_links(parser.links + parser.company_social_icons,
+                                                        company_homepage=company_homepage),
+            'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
             **({'issuer_logo_candidates': issuer_logos} if issuer_logos else {}),
             **({'founder_card_links': parser.founder_cards}

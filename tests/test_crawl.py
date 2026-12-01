@@ -279,6 +279,35 @@ class ExtractionTests(unittest.TestCase):
                     **extracted, 'final_url': url, 'checked_at': '2026-11-30',
                 }).get('organization_social_claims', []), [])
 
+    def test_company_home_review_queue_collapses_only_bare_linkedin_slash_duplicates(self):
+        source = 'https://www.skykraft.com.au/'
+        plain = 'https://www.linkedin.com/company/skykraft-pty-ltd'
+        tracked = plain + '/?trk=source'
+        other = [
+            tracked, plain + '?trk=source',
+            plain.replace('www.', 'au.') + '/',
+            plain.replace('skykraft-', 'Skykraft-') + '/',
+            plain + '/posts', plain + '/posts/',
+            'https://www.linkedin.com/in/example', 'https://www.linkedin.com/in/example/',
+            'https://www.youtube.com/@skykraft', 'https://www.youtube.com/@skykraft/',
+        ]
+        links = [plain, plain + '/', *other]
+        body = ('<body>' + ''.join(f'<a href="{url}">Profile {i}</a>'
+                                 for i, url in enumerate(links)) + '</body>').encode()
+        def extract(source, company=None):
+            return crawl.extract_page(body, source, company_name=company)
+        company = extract(source, 'Skykraft')
+        self.assertEqual([r['url'] for r in company['profile_social_links']], [plain, *other])
+        self.assertEqual(company['profile_social_links'][0]['text'], 'Profile 0')
+        reverse = crawl.extract_page(
+            f'<a href="{plain}/">First</a><a href="{plain}">Second</a>'.encode(),
+            source, company_name='Skykraft')
+        self.assertEqual(reverse['profile_social_links'], [{'url': plain + '/', 'text': 'First'}])
+        self.assertEqual([r['url'] for r in company['links']], links, 'raw evidence is unchanged')
+        self.assertEqual([r['url'] for r in extract(source)['profile_social_links']], links)
+        self.assertEqual([r['url'] for r in extract(source + 'about', 'Skykraft')['profile_social_links']], links)
+        self.assertEqual([r['url'] for r in extract(source + '?preview=1', 'Skykraft')['profile_social_links']], links)
+
     def test_team_image_reused_alt_is_review_evidence_not_identity(self):
         # FloodMapp /our-team reuses "Peter" beside several different named
         # staff cards. Preserve the label and URLs, without promoting either
