@@ -377,12 +377,14 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   const wayveD = figures.get('wayve-2026-series-d');
   assert.deepEqual([wayveD.announced_on, wayveD.amount, wayveD.currency], ['2026-02-25', 1200e6, 'USD']);
   assert.deepEqual(wayveD.lead_investors, ['Eclipse', 'Balderton', 'SoftBank Vision Fund 2']);
+  assert.equal(wayveD.source, 'https://wayve.ai/press/series-d/');
   assert.match(wayveD.note, /milestone-based Uber capital/);
   const extension = figures.get('wayve-2026-series-d-extension-20260415');
   assert.deepEqual([extension.announced_on, extension.amount, extension.currency], ['2026-04-15', undefined, undefined]);
   const revolutE = figures.get('revolut-2021-series-e');
   assert.deepEqual([revolutE.announced_on, revolutE.amount, revolutE.currency], ['2021-07-15', 800e6, 'USD']);
   assert.deepEqual(revolutE.lead_investors, ['SoftBank Vision Fund 2', 'Tiger Global Management']);
+  assert.equal(revolutE.source, 'https://www.revolut.com/en-US/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/');
   assert.ok(!revolutE.participants.includes('Seedcamp'));
   const history = id => graph.funding_rounds.filter(r => r.startup_id === id)
     .sort((a,b) => a.announced_on.localeCompare(b.announced_on))
