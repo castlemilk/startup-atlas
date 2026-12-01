@@ -23847,6 +23847,32 @@
       }
     },
     {
+      "from": "partner:investible",
+      "to": "startup:quantum-brilliance",
+      "kind": "participated_in",
+      "description": "Participated in Pre-Series A round",
+      "source": "https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a",
+      "round_id": "quantum-brilliance-2023-funding",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "partner:ivp",
       "to": "startup:uipath",
       "kind": "participated_in",
@@ -24935,6 +24961,32 @@
       "description": "Participated in Seed round",
       "source": "https://www.businesswire.com/news/home/20210825005293/en/Quantum-Brilliance-Raises-%249.7-Million-Seed-Funding-to-Advance-Diamond-Quantum-Accelerator-Development-and-Deployment",
       "round_id": "quantum-brilliance-2021-seed",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:quantum-brilliance",
+      "kind": "participated_in",
+      "description": "Participated in Pre-Series A round",
+      "source": "https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a",
+      "round_id": "quantum-brilliance-2023-funding",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -26417,6 +26469,32 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:rampersand",
+      "to": "startup:quantum-brilliance",
+      "kind": "participated_in",
+      "description": "Participated in Pre-Series A round",
+      "source": "https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a",
+      "round_id": "quantum-brilliance-2023-funding",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -58902,13 +58980,24 @@
     {
       "startup_id": "startup:quantum-brilliance",
       "id": "quantum-brilliance-2023-funding",
-      "stage": "Funding round (stage not stated)",
+      "stage": "Pre-Series A",
+      "announced_on": "2023-02-15",
+      "amount_text": "US$18 million",
       "amount": 18000000,
       "currency": "USD",
-      "source": "https://venturebeat.com/programming-development/quantum-brilliance-snags-18m-funding-on-synthetic-diamond-road-to-quantum-chips",
+      "source": "https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a",
       "lead_investor": "Breakthrough Victoria",
-      "note": "US$18 million round reported by VentureBeat in February 2023; stage and exact announcement day not stated in the report.",
-      "stage_normalised": "Unknown"
+      "participants": [
+        "Investible",
+        "Main Sequence",
+        "Ultratech Capital Partners",
+        "MA Financial",
+        "Jelix Ventures",
+        "Rampersand",
+        "CM Equity"
+      ],
+      "note": "Investible publicly announced its participation on 15 February 2023, naming the stage, full round total and lead. Breakthrough Victoria also announced its own contribution that day; it is part of this round. The issuer's 1 March update is the same financing, not a second round or proof of the exact closing day.",
+      "stage_normalised": "Pre-Series A"
     },
     {
       "startup_id": "startup:quantum-brilliance",
@@ -61074,16 +61163,16 @@
     },
     {
       "startup_id": "startup:quantum-brilliance",
-      "title": "Quantum Brilliance — Funding round (stage not stated)",
-      "url": "https://venturebeat.com/programming-development/quantum-brilliance-snags-18m-funding-on-synthetic-diamond-road-to-quantum-chips",
-      "published_on": "",
+      "title": "Quantum Brilliance — Seed",
+      "url": "https://www.businesswire.com/news/home/20210825005293/en/Quantum-Brilliance-Raises-%249.7-Million-Seed-Funding-to-Advance-Diamond-Quantum-Accelerator-Development-and-Deployment",
+      "published_on": "2021-08-25",
       "kind": "funding source"
     },
     {
       "startup_id": "startup:quantum-brilliance",
-      "title": "Quantum Brilliance — Seed",
-      "url": "https://www.businesswire.com/news/home/20210825005293/en/Quantum-Brilliance-Raises-%249.7-Million-Seed-Funding-to-Advance-Diamond-Quantum-Accelerator-Development-and-Deployment",
-      "published_on": "2021-08-25",
+      "title": "Quantum Brilliance — Pre-Series A",
+      "url": "https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a",
+      "published_on": "2023-02-15",
       "kind": "funding source"
     },
     {
@@ -61709,6 +61798,7 @@
     "participant 'CEFC' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CEFC' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CEFC' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'CM Equity' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -61811,12 +61901,14 @@
     "participant 'Jelix Ventures' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Jelix Ventures' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'MA Financial Growth Ventures Fund' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'MA Financial' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'MMC Ventures' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'MPower Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -61942,6 +62034,7 @@
     "participant 'Type One Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Uber' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Ultratech Capital Partners' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ultratech Capital Partners' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'UniSuper' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'Union Square Ventures' for round cactos-2025-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",

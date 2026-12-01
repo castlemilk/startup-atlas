@@ -5,6 +5,26 @@ import assert from 'node:assert/strict';
 import { entityDetails, fundingParticipantRows, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
 import { partnerRelationships } from '../web/relationships.js';
 
+test('Quantum Brilliance retains one participant-announced 2023 pre-Series A between Seed and Series A', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const {rounds} = entityDetails(graph, 'startup:quantum-brilliance');
+  assert.deepEqual(rounds.map(r => [r.id, r.stage, r.announced_on, r.amount, r.currency]), [
+    ['quantum-brilliance-2021-seed', 'Seed', '2021-08-25', 9.7e6, 'USD'],
+    ['quantum-brilliance-2023-funding', 'Pre-Series A', '2023-02-15', 18e6, 'USD'],
+    ['quantum-brilliance-2025-series-a', 'Series A', '2025-01-15', 20e6, 'USD'],
+    ['quantum-brilliance-2026-nrfc-follow-on', 'Funding round (stage not stated)', '2026-10-23', 10e6, 'AUD'],
+  ]);
+  const round = rounds[1];
+  assert.equal(round.source, 'https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a');
+  assert.equal(round.stage_normalised, 'Pre-Series A');
+  assert.equal(round.event_on, undefined);
+  assert.equal(round.lead_investor, 'Breakthrough Victoria');
+  assert.deepEqual(round.participants, [
+    'Investible', 'Main Sequence', 'Ultratech Capital Partners', 'MA Financial',
+    'Jelix Ventures', 'Rampersand', 'CM Equity',
+  ]);
+});
+
 test('round profile keeps reviewed names even without a graph identity', async () => {
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
   const round = entityDetails(graph, 'startup:advanced-navigation').rounds.find(r => r.id === 'advanced-navigation-2019-series-a');
