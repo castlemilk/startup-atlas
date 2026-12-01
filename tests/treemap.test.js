@@ -330,9 +330,9 @@ test('founder index covers the published graph without inventing photos (#415)',
   assert.deepEqual(index.get('startup:blunge').map(founder=>[founder.initials,founder.photo]).sort(),[['MN',''],['PS','./assets/portraits/petro-salema.png'],['SD',''],['TC','']]);
   assert.deepEqual(index.get('startup:rainstick').map(founder=>[founder.initials,founder.photo]).sort(),[['DL','./assets/portraits/darryl-lyons.png'],['MB','./assets/portraits/mic-black.png']]);
   assert.deepEqual(index.get('startup:rossops').map(founder=>[founder.initials,founder.photo]).sort(),[['JW','./assets/portraits/joshua-wyllie.png'],['LE','./assets/portraits/lo-c-estier.png']]);
-  assert.equal(entries.filter(founder=>founder.photo).length,122,'photo entries match the graph-held portraits');
-  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,118,'across 118 distinct people');
-  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,62,'across 62 companies');
+  assert.equal(entries.filter(founder=>founder.photo).length,126,'photo entries match the graph-held portraits');
+  assert.equal(new Set(entries.filter(founder=>founder.photo).map(founder=>founder.id)).size,122,'across 122 distinct people');
+  assert.equal([...index.values()].filter(founders=>founders.some(founder=>founder.photo)).length,63,'across 63 companies');
   assert.deepEqual(index.get('startup:facere-ai').map(founder=>[founder.initials,founder.photo]),[['BR','']]);
   assert.deepEqual(index.get('startup:originsnext').map(founder=>[founder.initials,founder.photo]).sort(),[['KS','./assets/portraits/kon-stormozhev.png'],['LP','./assets/portraits/laszlo-peter.png'],['MS','./assets/portraits/max-soyref.png'],['TS','./assets/portraits/tristan-shannon.png']]);
   assert.deepEqual(index.get('startup:bower').map(founder=>[founder.initials,founder.photo]).sort(),[['DL','./assets/portraits/david-lyon.png'],['JB','./assets/portraits/james-boysons.png'],['MM','./assets/portraits/michelle-macrae.png'],['RJ','./assets/portraits/renaud-joannes-boyau.png']]);
