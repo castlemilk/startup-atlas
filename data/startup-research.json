@@ -4731,13 +4731,15 @@
           "id": "revolut-2021-series-e",
           "stage": "Series E",
           "announced_on": "2021-07-15",
-          "amount_text": "$800 million; dollar currency not explicit in inspected source",
-          "source": "https://www.balderton.com/news/revolut-valued-at-33bn-after-raising-800m/",
+          "amount_text": "US$800 million",
+          "amount": 800000000,
+          "currency": "USD",
+          "source": "https://www.revolut.com/en-US/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/",
           "lead_investors": [
             "SoftBank Vision Fund 2",
             "Tiger Global Management"
           ],
-          "note": "Balderton reports the round and $33bn valuation. Currency is not normalized. Balderton's earlier investment does not establish its participation in this round. Two named leads only; no exhaustive list. Named participants: SoftBank Vision Fund 2 (lead), Tiger Global Management (lead). Identities remain unresolved.",
+          "note": "Revolut’s 15 July issuer announcement names SoftBank Vision Fund 2 and Tiger Global Management. Existing investor Seedcamp explicitly identifies the amount in US dollars: https://seedcamp.com/company/revolut/. Neither Seedcamp’s retrospective nor Balderton’s earlier investment establishes participation in this round.",
           "stage_normalised": "Series E",
           "participants": [
             "SoftBank Vision Fund 2",
@@ -6865,9 +6867,11 @@
           "id": "wayve-2026-series-d",
           "stage": "Series D",
           "announced_on": "2026-02-25",
-          "amount_text": "$1.2 billion",
+          "amount_text": "US$1.2 billion",
+          "amount": 1200000000,
+          "currency": "USD",
           "source": "https://wayve.ai/press/series-d/",
-          "note": "Wayve reported a closed round led by Eclipse, Balderton and SoftBank Vision Fund 2. Named participants include Ontario Teachers’ Pension Plan, Baillie Gifford, British Business Bank, Icehouse Ventures, Schroders Capital, Microsoft, NVIDIA, Uber, Mercedes-Benz, Nissan and Stellantis. The separate $1.5 billion headline includes milestone-based Uber capital. The company’s release uses a dollar sign without a currency code.",
+          "note": "Wayve reported a closed round led by Eclipse, Balderton and SoftBank Vision Fund 2. Named participants include Ontario Teachers’ Pension Plan, Baillie Gifford, British Business Bank, Icehouse Ventures, Schroders Capital, Microsoft, NVIDIA, Uber, Mercedes-Benz, Nissan and Stellantis. The separate $1.5 billion headline includes milestone-based Uber capital. Wayve’s transaction counsel explicitly confirms the US-dollar denomination: https://www.lw.com/en/news/latham-advises-wayve-as-the-uk-self-driving-firm-deploy-its-global-autonomy-platform",
           "stage_normalised": "Series D",
           "lead_investors": [
             "Eclipse",
