@@ -19425,9 +19425,9 @@
         {
           "key": "headquarters",
           "label": "Headquarters",
-          "value": "Australia",
-          "source": "https://www.linkedin.com/company/uluu/",
-          "reviewed_at": "2026-11-26"
+          "value": "Perth, Australia",
+          "source": "https://www.prnewswire.com/news-releases/seaweed-startup-uluu-attracts-16m-to-scale-world-first-plastic-alternative-302598634.html",
+          "reviewed_at": "2026-12-01"
         },
         {
           "key": "operating-base",
@@ -59532,9 +59532,9 @@
       "startup_id": "startup:uluu",
       "id": "uluu-series-a-official-announcement",
       "stage": "Series A",
-      "amount_text": "$16 million (currency unspecified in inspected source)",
+      "amount_text": "A$16 million",
       "source": "https://www.uluu.com.au/press/series-a",
-      "note": "The official page names Burda Principal Investments as lead, with Main Sequence, Novel Investments, Startmate, Fairground and Trinity Ventures. Currency and announcement date were not explicit in inspected content and remain unknown. Participant identities are unresolved.",
+      "note": "The issuer press archive dates its announcement to 30 October 2025 in Perth (https://www.uluu.com.au/press). Uluu’s contemporaneous wire release explicitly reports AU$16 million (https://www.prnewswire.com/news-releases/seaweed-startup-uluu-attracts-16m-to-scale-world-first-plastic-alternative-302598634.html); its 29 October 12:33 EDT timestamp is already 30 October in Perth. Burda’s June 2026 retrospective labels the same round USD (https://www.burda.com/en/news/dld-stage-wef-technology-pioneer/); retain the issuer’s contemporaneous denomination and do not add a second round. Legal close day is unverified.",
       "stage_normalised": "Series A",
       "lead_investor": "Burda Principal Investments",
       "participants": [
@@ -59543,7 +59543,10 @@
         "Startmate",
         "Fairground",
         "Trinity Ventures"
-      ]
+      ],
+      "announced_on": "2025-10-30",
+      "amount": 16000000,
+      "currency": "AUD"
     },
     {
       "startup_id": "startup:unseen",
@@ -61597,6 +61600,13 @@
     },
     {
       "startup_id": "startup:uluu",
+      "title": "ULUU’s Series A release · Australian-dollar denomination",
+      "url": "https://www.prnewswire.com/news-releases/seaweed-startup-uluu-attracts-16m-to-scale-world-first-plastic-alternative-302598634.html",
+      "published_on": "",
+      "kind": "issuer press release"
+    },
+    {
+      "startup_id": "startup:uluu",
       "title": "The Eights on investing in Uluu at pre-seed",
       "url": "https://www.the8s.com.au/our-commitment",
       "published_on": "",
@@ -61606,7 +61616,7 @@
       "startup_id": "startup:uluu",
       "title": "ULUU — Series A",
       "url": "https://www.uluu.com.au/press/series-a",
-      "published_on": "",
+      "published_on": "2025-10-30",
       "kind": "funding source"
     },
     {
