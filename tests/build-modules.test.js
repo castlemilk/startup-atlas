@@ -143,3 +143,19 @@ test('every web module referenced by a shipped page is in the Pages build', asyn
   assert.deepEqual([...new Set(missing)].sort(), [],
     'web files referenced by shipped pages but absent from scripts/build.mjs copy lists / bundle outputs / recursive copies');
 });
+
+test('derive reviewed fields before emitting either graph snapshot', async () => {
+  const pkg = JSON.parse(await readFile(new URL('package.json', rootUrl), 'utf8'));
+  const actual = pkg.scripts['data:generate'].split(/\s*&&\s*/);
+  // New rounds do not already have stage_normalised, and fresh HQ facts
+  // are inputs to backfill, not a reason to make agents regenerate twice.
+  const relevant = [
+    'python3 scripts/convert_cohort_rounds.py',
+    'python3 scripts/make-data.py',
+    'python3 scripts/backfill_structured_fields.py',
+    'python3 scripts/make-graph.py',
+    'node scripts/add-provider-edges.mjs',
+    'python3 scripts/generated_inputs.py stamp',
+  ];
+  assert.deepEqual(actual.filter(command => relevant.includes(command)), relevant);
+});
