@@ -299,5 +299,65 @@ class AttributionTests(unittest.TestCase):
         self.assertEqual(candidate['source_name'], 'Canva')
 
 
+class RecordedDedupeTests(unittest.TestCase):
+    """Issue #82: a candidate whose URL is already recorded in
+    startup-research.json (as an article or as a funding round's
+    source) is flagged already_recorded, so review never duplicates
+    an existing round. The candidate still queues for review."""
+
+    def run_news(self, articles, startups):
+        args = types.SimpleNamespace(only=[], limit=0, follow=4)
+        return crawl.crawl_startup_news(
+            TRADE_REGISTRY, args, ArticleTransport(articles),
+            startups=startups)
+
+    def test_candidate_matching_a_recorded_article_is_flagged(self):
+        startups = [{'name': 'Alloovium', 'website': 'https://alloovium.com/',
+                     'articles': [{'title': 'Alloovium raises seed',
+                                   # No www, trailing slash: the recorded
+                                   # spelling differs from the fetched URL.
+                                   'url': 'https://startupdaily.net/article/alloovium-raises/'}],
+                     'funding_rounds': []}]
+        out = self.run_news({
+            'alloovium-raises': (
+                'Alloovium raises $500,000 seed round',
+                'Alloovium will use the funds to grow its team.')}, startups)
+        candidate = out['candidates'][0]
+        self.assertTrue(candidate['already_recorded'])
+        self.assertEqual(candidate['already_recorded_as'], 'article')
+        self.assertEqual(candidate['already_recorded_for'], 'Alloovium')
+        self.assertTrue(candidate['review_required'])
+        self.assertEqual(out['already_recorded_candidates'], 1)
+
+    def test_candidate_matching_a_round_source_is_flagged(self):
+        startups = [{'name': 'Alloovium', 'website': 'https://alloovium.com/',
+                     'articles': [],
+                     'funding_rounds': [{'id': 'alloovium-seed',
+                                         'source': 'https://www.startupdaily.net/article/alloovium-raises#announcement'}]}]
+        out = self.run_news({
+            'alloovium-raises': (
+                'Alloovium raises $500,000 seed round',
+                'Alloovium will use the funds to grow its team.')}, startups)
+        candidate = out['candidates'][0]
+        self.assertTrue(candidate['already_recorded'])
+        self.assertEqual(candidate['already_recorded_as'],
+                         'funding-round-source')
+        self.assertEqual(candidate['already_recorded_for'], 'Alloovium')
+
+    def test_new_candidate_is_not_flagged(self):
+        startups = [{'name': 'Alloovium', 'website': 'https://alloovium.com/',
+                     'articles': [{'title': 'Older story',
+                                   'url': 'https://www.startupdaily.net/article/alloovium-launch'}],
+                     'funding_rounds': []}]
+        out = self.run_news({
+            'alloovium-raises': (
+                'Alloovium raises $500,000 seed round',
+                'Alloovium will use the funds to grow its team.')}, startups)
+        candidate = out['candidates'][0]
+        self.assertFalse(candidate['already_recorded'])
+        self.assertNotIn('already_recorded_as', candidate)
+        self.assertEqual(out['already_recorded_candidates'], 0)
+
+
 if __name__ == '__main__':
     unittest.main()

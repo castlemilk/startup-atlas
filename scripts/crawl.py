@@ -3145,6 +3145,42 @@ def news_run_report(results,candidates,previous=None):
     report['missing']=sorted(n for n in previous_names-attempted if n)
     return report
 
+def _canonical_recorded_url(url):
+    """Canonical form for matching a candidate URL against recorded URLs.
+
+    Recorded article/round URLs and freshly fetched final URLs spell the
+    same page differently (www prefix, trailing slash, fragment, scheme
+    or host case), so matching is done on a normalised form: lowercase
+    scheme/host, no www prefix, no fragment, no trailing slash.
+    """
+    parts=urlsplit(url or '')
+    host=(parts.hostname or '').lower()
+    if host.startswith('www.'): host=host[4:]
+    path=parts.path or '/'
+    if len(path)>1: path=path.rstrip('/')
+    return urlunsplit(((parts.scheme or 'https').lower(),host,path,parts.query,''))
+
+def _recorded_news_urls(startups):
+    """Map canonical URL -> {'startup': name, 'recorded_as': kind} for
+    every URL already recorded in startup-research.json: each startup's
+    `articles` entries and each funding round's `source`. A news
+    candidate whose URL is in this map is already in the Atlas, so
+    reviewing it again would duplicate an existing article or round
+    (issue #82 acceptance: no duplicating an existing round)."""
+    recorded={}
+    for row in startups or []:
+        name=(row.get('name') or '').strip()
+        if not name: continue
+        for article in row.get('articles') or []:
+            url=(article or {}).get('url')
+            if url: recorded.setdefault(_canonical_recorded_url(url),
+                                        {'startup':name,'recorded_as':'article'})
+        for round_ in row.get('funding_rounds') or []:
+            url=(round_ or {}).get('source')
+            if url: recorded.setdefault(_canonical_recorded_url(url),
+                                        {'startup':name,'recorded_as':'funding-round-source'})
+    return recorded
+
 def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None):
     """Discover dated, source-attributed candidates; never publish extracted claims."""
     sources=registry['sources']
@@ -3154,6 +3190,7 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
     if startups is None: startups=_load_tracked_startups()
     startup_index=_tracked_startup_index(startups)
     name_patterns=_startup_name_patterns(startup_index)
+    recorded_urls=_recorded_news_urls(startups)
     if progress: progress.set_total(args.mode,len(sources))
     results=[]; candidates=[]
     def fetch(url,host):
@@ -3188,18 +3225,26 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                     entry,startup_index,name_patterns,title,
                     article.get('evidence',{}))
                 published_hint, date_state = news_publication_hint(article)
-                candidates.append({'startup':startup,'attribution':basis,
+                recorded=recorded_urls.get(
+                    _canonical_recorded_url(article.get('final_url')))
+                candidate={'startup':startup,'attribution':basis,
                     'source_id':entry['id'],'source_name':entry['name'],
                     'title':title,
                     'url':article.get('final_url'), 'discovered_from':page['final_url'],
                     'checked_at':article['checked_at'], 'published_hint':published_hint,
                     'publication_date_state':date_state,
                     'amount_mentions':article.get('amount_mentions',[]), 'evidence':article.get('evidence',{}),
-                    'review_required':True})
+                    'review_required':True,
+                    'already_recorded':recorded is not None}
+                if recorded is not None:
+                    candidate['already_recorded_as']=recorded['recorded_as']
+                    candidate['already_recorded_for']=recorded['startup']
+                candidates.append(candidate)
         results.append({'name':entry['name'],'url':entry['url'],'pages':pages})
         if progress: progress.source_done(args.mode,entry['name'],failed=page['status']!='ok',candidates=len(candidates),error=page.get('reason'))
         print(f"[{len(results)}/{len(sources)}] {entry['name']}: {page['status']}; {len(selected)} articles",file=sys.stderr)
     return {'version':1,'mode':'news','generated_at':utc_now(),'results':results,'candidates':candidates,
+            'already_recorded_candidates':sum(1 for c in candidates if c.get('already_recorded')),
             'run_report':news_run_report(results,candidates,previous),
             'coverage':page_fetch_coverage(results,candidates),
             'warning':'Unreviewed article and amount candidates; verify the startup, transaction, currency, date and source before publication.'}
