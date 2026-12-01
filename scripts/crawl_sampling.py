@@ -35,7 +35,8 @@ import re
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_STATE_PATH = ROOT / 'data/crawl-source-state.json'
+STATE_RELATIVE_PATH = Path('data/crawl-source-state.json')
+DEFAULT_STATE_PATH = ROOT / STATE_RELATIVE_PATH
 
 STALENESS_CAP_DAYS = 30
 CHANGE_POINTS_PER_ROW = 5

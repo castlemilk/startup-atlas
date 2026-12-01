@@ -1,6 +1,5 @@
 import csv
 import importlib.util
-from functools import partial
 import json
 from pathlib import Path
 import tempfile
@@ -960,9 +959,7 @@ class WorkflowTests(unittest.TestCase):
             seeds = root / 'approved.csv'
             seeds.write_text(f'partner,official_website,approved\nExample,{home},yes\n')
             with patch.object(crawl, 'ROOT', root), patch.object(crawl, 'CATALOGUE', catalogue), \
-                    patch.object(crawl, 'Transport', FixtureTransport), \
-                    patch.object(sampler, 'load_state', side_effect=partial(sampler.load_state, path=state_path)), \
-                    patch.object(sampler, 'save_state', side_effect=partial(sampler.save_state, path=state_path)):
+                    patch.object(crawl, 'Transport', FixtureTransport):
                 self.assertEqual(crawl.main([
                     'company-profiles', '--approved', str(seeds), '--out', str(root / 'packets'),
                     '--follow', '1',
