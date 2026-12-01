@@ -18,6 +18,12 @@ function assertCanonical(page, url) {
   assert.deepEqual(Array.from(tags, tag => tag.getAttribute('href')), [url]);
 }
 
+async function sitemapUrls(file) {
+  const xml = await readFile(file, 'utf8');
+  const sitemap = new JSDOM(xml, { contentType: 'application/xml' }).window.document;
+  return new Set(Array.from(sitemap.querySelectorAll('urlset > url > loc'), loc => loc.textContent.trim()));
+}
+
 test('published entry pages link to the canonical cohort index without scripts', async () => {
   const index = await readPage(COHORT_INDEX_PATH);
   assertCanonical(index, COHORT_INDEX_URL);
@@ -35,6 +41,14 @@ test('published entry pages link to the canonical cohort index without scripts',
   }
 });
 
+test('the generated sitemap preserves the curated site URLs', async () => {
+  const curated = await sitemapUrls(new URL('../../web/sitemap.xml', import.meta.url));
+  const published = await sitemapUrls(new URL('sitemap.xml', dist));
+  for (const url of curated) {
+    assert.ok(published.has(url), `sitemap is missing curated URL ${url}`);
+  }
+});
+
 test('each reviewed opportunity has a linked HTML file and sitemap URL in the Pages build', async () => {
   const catalogue = JSON.parse(await readFile(new URL('data/catalogue.json', dist), 'utf8'));
   const cohort = selectCohort(catalogue.opportunities);
@@ -42,9 +56,7 @@ test('each reviewed opportunity has a linked HTML file and sitemap URL in the Pa
 
   const index = await readPage(COHORT_INDEX_PATH);
   const links = new Set(Array.from(index.querySelectorAll('body a[href]'), link => link.href));
-  const xml = await readFile(new URL('sitemap.xml', dist), 'utf8');
-  const sitemap = new JSDOM(xml, { contentType: 'application/xml' }).window.document;
-  const listed = new Set(Array.from(sitemap.querySelectorAll('urlset > url > loc'), loc => loc.textContent.trim()));
+  const listed = await sitemapUrls(new URL('sitemap.xml', dist));
   assert.ok(listed.has(COHORT_INDEX_URL), 'sitemap is missing the cohort index');
 
   for (const record of cohort) {
