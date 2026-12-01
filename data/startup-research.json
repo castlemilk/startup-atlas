@@ -11116,7 +11116,53 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "founded_year": 2012,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "advanced-navigation-2022-series-b",
+          "stage": "Series B",
+          "announced_on": "2022-11-17",
+          "amount_text": "A$108 million",
+          "amount": 108000000,
+          "currency": "AUD",
+          "source": "https://www.advancednavigation.com/news/series-b-raise/",
+          "note": "The company and KKR announced definitive agreements for this round on 17 November 2022. The US$68 million in the same announcement is an equivalent figure, not an additional round. Exact close date was not stated.",
+          "participants": [
+            "Alpha Intelligence Capital",
+            "Main Sequence",
+            "Malcolm Turnbull",
+            "In-Q-Tel",
+            "Our Innovation Fund"
+          ],
+          "lead_investor": "KKR",
+          "stage_normalised": "Series B"
+        },
+        {
+          "id": "advanced-navigation-2026-series-c",
+          "stage": "Series C",
+          "announced_on": "2026-03-18",
+          "amount_text": "US$110 million",
+          "amount": 110000000,
+          "currency": "USD",
+          "source": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+          "note": "The company announcement is datelined 18 March 2026; its webpage displays 17 March. Only investors explicitly identified for this financing are included. Exact close date was not stated.",
+          "participants": [
+            "Quadrant Private Equity",
+            "National Reconstruction Fund Corporation"
+          ],
+          "lead_investor": "Airtree Ventures",
+          "stage_normalised": "Series C"
+        }
+      ]
     },
     {
       "name": "AdvanCell",
@@ -11568,7 +11614,50 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "founded_year": 2017,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://breakthroughvictoria.com/stories/investment-update-amber-electric/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "amber-electric-2025-international-investment",
+          "stage": "Funding round (stage undisclosed)",
+          "announced_on": "2025-09-30",
+          "amount_text": "A$10 million",
+          "amount": 10000000,
+          "currency": "AUD",
+          "source": "https://www.amber.com.au/blog/amber-secures-further-international-investment-as-major-uk-utility-backs-australian-technology",
+          "note": "Amber announced equal investments from E.ON Next UK and Virescent Ventures. No lead investor or lettered stage was identified.",
+          "participants": [
+            "E.ON Next UK",
+            "Virescent Ventures"
+          ],
+          "stage_normalised": "Unknown"
+        },
+        {
+          "id": "amber-electric-2026-series-e",
+          "stage": "Series E",
+          "announced_on": "2026-09-21",
+          "amount_text": "€49 million",
+          "amount": 49000000,
+          "currency": "EUR",
+          "source": "https://www.morganstanley.com/content/msdotcom/en/press-releases/msim-1gt-leads-series-e-funding-for-amber-electric.html",
+          "note": "Lead investor Morgan Stanley 1GT reported the amount in euros. Amber reports the same financing as $78.5 million without a currency code (https://www.amber.com.au/blog/amber-raises-78-5m-to-supercharge-its-international-leadership-in-battery-automation). The issuer names the participating existing investors below.",
+          "participants": [
+            "ETF Partners",
+            "Innovation Victoria",
+            "E.ON"
+          ],
+          "lead_investor": "Morgan Stanley 1GT",
+          "stage_normalised": "Series E"
+        }
+      ]
     },
     {
       "name": "Ambience Healthcare",

@@ -167,6 +167,17 @@ class RatesTests(unittest.TestCase):
 
 
 class CrawlWiringTests(unittest.TestCase):
+    def test_crawl_retains_explicit_trailing_currency_without_inference(self):
+        crawl = _load_crawl()
+        url = "https://example.com/press"
+        rows = crawl.extract_amount_mentions(
+            ["Amber raises $10 million AUD", "Other report: $78.5 million",
+             "Investor announces €49 million Series E"], url, rate_bundle=PINNED)
+        self.assertEqual([row["mention"] for row in rows],
+                         ["$10 million AUD", "$78.5 million", "€49 million"])
+        self.assertEqual([row["normalised"].get("currency") for row in rows],
+                         ["AUD", None, "EUR"])
+
     def test_amount_mentions_carry_a_normalised_record(self):
         crawl = _load_crawl()
         mentions = crawl.extract_amount_mentions(

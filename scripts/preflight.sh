@@ -65,7 +65,7 @@ EOF
 
   if any_staged '^data/.*\.json$'; then
     note "pre-commit: catalogue / graph integrity (staged data change)"
-    run node --test tests/catalogue.test.js tests/graph-data.test.js
+    run node --test tests/catalogue.test.js tests/graph-data.test.js tests/company-finance-coverage.test.js
     run python3 -m unittest discover -s tests -p 'test_graph.py'
   fi
   if any_staged '^(data/review-queue\.json|data/review-gating\.json|scripts/review_gating\.py|scripts/build-review-queue\.py)$'; then
@@ -130,6 +130,12 @@ check_range() {
   if lane data || lane web; then
     note "regenerate catalogue/graph and report committed-output drift"
     npm run data:generate >/dev/null || fail=1
+    local finance_base
+    case "$range" in
+      *...*) finance_base="$(git merge-base "${range%%...*}" "${range##*...}")" ;;
+      *) finance_base="$(git rev-parse "${range%%..*}")" ;;
+    esac
+    run node scripts/company-finance-coverage.mjs check data/graph.json "$finance_base"
     if [ -n "$(git status --porcelain -- data/)" ]; then
       # Block: generation is reproducible again since #443 (data:generate
       # now includes backfill_structured_fields.py, so regeneration no
@@ -144,7 +150,7 @@ check_range() {
     fi
   fi
   if lane data; then
-    run node --test tests/catalogue.test.js tests/graph-data.test.js
+    run node --test tests/catalogue.test.js tests/graph-data.test.js tests/company-finance-coverage.test.js
     # A reviewed founder link can add a match key to the generated registry.
     # Run the same identity/provenance checks as Pages PR validation.
     run python3 -m unittest discover -s tests -p 'test_entity_resolution.py'
@@ -170,6 +176,7 @@ check_range() {
     run python3 -m unittest discover -s tests -p 'test_collection_coverage.py'
     run python3 -m unittest discover -s tests -p 'test_scoped_implementation.py'
     run python3 -m unittest discover -s tests -p 'test_early_investments.py'
+    run python3 -m unittest discover -s tests -p 'test_currency.py'
   fi
   if lane queue; then
     run python3 -m unittest tests.test_review_queue tests.test_review_gating tests.test_valuation_queue

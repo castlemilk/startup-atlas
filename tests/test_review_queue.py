@@ -703,6 +703,22 @@ class NewsDraftTests(FixtureCase):
                 {"text": evidence_text,
                  "source": "https://example.com/news/airwallex-series-f"}]}}
 
+    def test_funding_publication_provenance_never_uses_fetch_or_conflict(self):
+        for hint, state in (("", "missing"), ("2025-02-30", "reported"),
+                            ("2026-11-21", "conflict"), ("2026-11-21Tjunk", "reported")):
+            draft = self._series_f_candidate("")
+            draft.update(published_hint=hint, publication_date_state=state)
+            emitted = queue_mod._draft_round(draft)
+            self.assertIsNone(emitted["date"])
+            self.assertIsNone(emitted["date_basis"])
+        emitted = queue_mod._draft_round(self._series_f_candidate(""))
+        self.assertEqual(emitted["date_basis"], "article-publication")
+
+    def test_round_draft_skips_valuation_only_headline(self):
+        draft = self._series_f_candidate("")
+        draft["title"] = "Airwallex Series F funding follows $200 million valuation"
+        self.assertIsNone(queue_mod._draft_round(draft))
+
     def test_unattributed_news_item_produces_no_draft(self):
         # The crawl leaves startup empty when no tracked startup can be
         # named; a round without a company is not a fact.
