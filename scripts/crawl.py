@@ -3224,10 +3224,10 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 startup,basis=attribute_news_candidate(
                     entry,startup_index,name_patterns,title,
                     article.get('evidence',{}))
+                published_hint, date_state = news_publication_hint(article)
                 recorded=recorded_urls.get(
                     _canonical_recorded_url(article.get('final_url')))
-                published_hint, date_state = news_publication_hint(article)
-                 candidate={'startup':startup,'attribution':basis,
+                candidate={'startup':startup,'attribution':basis,
                     'source_id':entry['id'],'source_name':entry['name'],
                     'title':title,
                     'url':article.get('final_url'), 'discovered_from':page['final_url'],
