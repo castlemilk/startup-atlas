@@ -12075,6 +12075,15 @@
       "website": "https://www.advancednavigation.com/",
       "source": "https://www.mseq.vc/portfolio/advanced-navigation",
       "founded_year": 2012,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -12502,6 +12511,15 @@
       "website": "https://www.amber.com.au/",
       "source": "https://www.squarepeg.vc/portfolio/amber",
       "founded_year": 2017,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://breakthroughvictoria.com/stories/investment-update-amber-electric/",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -17183,6 +17201,26 @@
     },
     {
       "from": "partner:airtree",
+      "to": "startup:advanced-navigation",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+      "round_id": "advanced-navigation-2026-series-c",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
       "to": "startup:airwallex",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -19827,6 +19865,26 @@
       "source": "https://www.mseq.vc/portfolio/advanced-navigation",
       "first_seen": "2026-11-26",
       "last_verified": "2026-11-26",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:advanced-navigation",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.advancednavigation.com/news/series-b-raise/",
+      "round_id": "advanced-navigation-2022-series-b",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
       "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
@@ -38856,6 +38914,43 @@
   ],
   "funding_rounds": [
     {
+      "startup_id": "startup:advanced-navigation",
+      "id": "advanced-navigation-2022-series-b",
+      "stage": "Series B",
+      "announced_on": "2022-11-17",
+      "amount_text": "A$108 million",
+      "amount": 108000000,
+      "currency": "AUD",
+      "source": "https://www.advancednavigation.com/news/series-b-raise/",
+      "note": "The company and KKR announced definitive agreements for this round on 17 November 2022. The US$68 million in the same announcement is an equivalent figure, not an additional round. Exact close date was not stated.",
+      "participants": [
+        "Alpha Intelligence Capital",
+        "Main Sequence",
+        "Malcolm Turnbull",
+        "In-Q-Tel",
+        "Our Innovation Fund"
+      ],
+      "lead_investor": "KKR",
+      "stage_normalised": "Series B"
+    },
+    {
+      "startup_id": "startup:advanced-navigation",
+      "id": "advanced-navigation-2026-series-c",
+      "stage": "Series C",
+      "announced_on": "2026-03-18",
+      "amount_text": "US$110 million",
+      "amount": 110000000,
+      "currency": "USD",
+      "source": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+      "note": "The company announcement is datelined 18 March 2026; its webpage displays 17 March. Only investors explicitly identified for this financing are included. Exact close date was not stated.",
+      "participants": [
+        "Quadrant Private Equity",
+        "National Reconstruction Fund Corporation"
+      ],
+      "lead_investor": "Airtree Ventures",
+      "stage_normalised": "Series C"
+    },
+    {
       "startup_id": "startup:airwallex",
       "id": "airwallex-2016-pre-series-a",
       "stage": "Pre-Series A",
@@ -39144,6 +39239,40 @@
       "note": "Y Combinator's standard investment for its Summer 2026 (S26) batch. Startup Daily's June 2026 'Cheque in' roundup reported: 'Brisbane construction software startup Alloovium has secured $700,000 (US$500,000) in funding, after being selected for the famed Silicon Valley accelerator Y Combinator', citing The Australian; Fundup dates the announcement 5 June 2026. PitchBook records the deal as Accelerator/Incubator, US$500K, dated 1 July 2026, with Y Combinator as investor. The A$700,000 figure in Australian reports is the same US$500,000 investment expressed in Australian dollars.",
       "stage_normalised": "Accelerator",
       "lead_investor": "Y Combinator"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2025-international-investment",
+      "stage": "Funding round (stage undisclosed)",
+      "announced_on": "2025-09-30",
+      "amount_text": "A$10 million",
+      "amount": 10000000,
+      "currency": "AUD",
+      "source": "https://www.amber.com.au/blog/amber-secures-further-international-investment-as-major-uk-utility-backs-australian-technology",
+      "note": "Amber announced equal investments from E.ON Next UK and Virescent Ventures. No lead investor or lettered stage was identified.",
+      "participants": [
+        "E.ON Next UK",
+        "Virescent Ventures"
+      ],
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2026-series-e",
+      "stage": "Series E",
+      "announced_on": "2026-09-21",
+      "amount_text": "€49 million",
+      "amount": 49000000,
+      "currency": "EUR",
+      "source": "https://www.morganstanley.com/content/msdotcom/en/press-releases/msim-1gt-leads-series-e-funding-for-amber-electric.html",
+      "note": "Lead investor Morgan Stanley 1GT reported the amount in euros. Amber reports the same financing as $78.5 million without a currency code (https://www.amber.com.au/blog/amber-raises-78-5m-to-supercharge-its-international-leadership-in-battery-automation). The issuer names the participating existing investors below.",
+      "participants": [
+        "ETF Partners",
+        "Innovation Victoria",
+        "E.ON"
+      ],
+      "lead_investor": "Morgan Stanley 1GT",
+      "stage_normalised": "Series E"
     },
     {
       "startup_id": "startup:andromeda-robotics",
@@ -41164,6 +41293,20 @@
   ],
   "articles": [
     {
+      "startup_id": "startup:advanced-navigation",
+      "title": "Advanced Navigation — Series C",
+      "url": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
+      "published_on": "2026-03-18",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:advanced-navigation",
+      "title": "Advanced Navigation — Series B",
+      "url": "https://www.advancednavigation.com/news/series-b-raise/",
+      "published_on": "2022-11-17",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:airwallex",
       "title": "Airwallex — Series D",
       "url": "https://www.airwallex.com/global/newsroom/airwallex-closes-usd160m-in-record-fundraising-round-to-date",
@@ -41295,6 +41438,20 @@
       "url": "https://www.ycombinator.com/launches/RK0-alloovium-automating-compliance-for-major-construction-projects",
       "published_on": "",
       "kind": "company announcement"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Funding round (stage undisclosed)",
+      "url": "https://www.amber.com.au/blog/amber-secures-further-international-investment-as-major-uk-utility-backs-australian-technology",
+      "published_on": "2025-09-30",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Series E",
+      "url": "https://www.morganstanley.com/content/msdotcom/en/press-releases/msim-1gt-leads-series-e-funding-for-amber-electric.html",
+      "published_on": "2026-09-21",
+      "kind": "funding source"
     },
     {
       "startup_id": "startup:andromeda-robotics",
@@ -43010,10 +43167,12 @@
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'KKR' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lead Edge Capital' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lowercarbon Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Main Sequence Ventures' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'MegaChips' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Morgan Stanley 1GT' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'NEA' for round synthesia-2025-series-d (Synthesia) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round diraq-2026-nrfc-equity (Diraq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round emesent-2026-venture-debt (Emesent) has no matching partner lead; led_round edge skipped",
@@ -43065,6 +43224,7 @@
     "participant 'Alkeon Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Allectus Capital' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Alpha Edison' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alpha Intelligence Capital' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Altimeter Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Archangel Ventures' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
@@ -43103,7 +43263,10 @@
     "participant 'Dragoneer Investments' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Durable Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'E.ON Next UK' for round amber-electric-2025-international-investment (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'E.ON' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'EDGE Group' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'ETF Partners' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Edale Capital' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Venture' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
@@ -43165,9 +43328,11 @@
     "participant 'Hostplus' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'Huashan Capital One' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'In-Q-Tel' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Innovation Victoria' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -43183,6 +43348,7 @@
     "participant 'Macquarie Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Main Sequence Ventures' for round q-ctrl-2018-seed (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Main Sequence Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'Malcolm Turnbull' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Mastercard' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercedes-Benz' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercurian' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -43196,6 +43362,7 @@
     "participant 'NGS' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'NRFC' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'NZVC' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
+    "participant 'National Reconstruction Fund Corporation' for round advanced-navigation-2026-series-c (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'New Enterprise Associates' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
@@ -43208,6 +43375,7 @@
     "participant 'OneVentures' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Ontario Teachers’ Pension Plan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Orion Resource Partners' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
+    "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Playground Global' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -43218,6 +43386,7 @@
     "participant 'QIC Ventures' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Qatar Investment Authority' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Quadrant Private Equity' for round advanced-navigation-2026-series-c (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Qualcomm Ventures' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'R+ VC' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'R3I Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -43298,6 +43467,7 @@
     "participant 'Venrex' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Vetamer Capital' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Virescent Ventures' for round amber-electric-2025-international-investment (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Visa Ventures' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Visible Ventures' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Vision Creator' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",

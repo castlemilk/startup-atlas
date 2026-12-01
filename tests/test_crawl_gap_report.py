@@ -141,8 +141,11 @@ class GapReportTests(unittest.TestCase):
             written = json.loads(out_path.read_text(encoding='utf-8'))
             self.assertEqual(written['generated_at'], GENERATED)
             self.assertEqual(written['catalogue_revision'], 'a' * 40)
-            self.assertEqual(written['totals']['uncovered'], 7)
-            self.assertIn('**7 gaps**',
+            self.assertEqual(written['totals']['uncovered'], 13)
+            finance = {s['scope_id']: s['uncovered_ids'] for s in written['scopes']}
+            self.assertEqual(len(finance['startup-hq-filter']), 3)
+            self.assertEqual(len(finance['startup-plottable-funding']), 3)
+            self.assertIn('**13 gaps**',
                           summary_path.read_text(encoding='utf-8'))
 
     def test_main_rejects_an_unreadable_graph(self):

@@ -47,6 +47,7 @@ jobs:
           atlas_pr_base=$(git rev-parse --verify HEAD^1)
           git diff --check "$atlas_pr_base" HEAD
           python3 scripts/check_ci_paths.py "$atlas_pr_base" >> "$GITHUB_OUTPUT"
+          echo "base=$atlas_pr_base" >> "$GITHUB_OUTPUT"
       - name: Check CI routing
         if: steps.changes.outputs.ci == 'true'
         run: |
@@ -69,10 +70,15 @@ jobs:
       - name: Generate catalogue and graph for selected checks
         if: steps.changes.outputs.data == 'true' || steps.changes.outputs.web == 'true'
         run: npm run data:generate
+      - name: Check country and funding coverage against PR base
+        if: steps.changes.outputs.data == 'true' || steps.changes.outputs.web == 'true'
+        env:
+          ATLAS_PR_BASE: ${{ steps.changes.outputs.base }}
+        run: node scripts/company-finance-coverage.mjs check data/graph.json "$ATLAS_PR_BASE"
       - name: Validate changed data and provenance
         if: steps.changes.outputs.data == 'true'
         run: |
-          node --test tests/catalogue.test.js tests/graph-data.test.js
+          node --test tests/catalogue.test.js tests/graph-data.test.js tests/company-finance-coverage.test.js
           python3 -m unittest discover -s tests -p 'test_entity_resolution.py'
           python3 -m unittest discover -s tests -p 'test_accelerator_deals.py'
           python3 -m unittest discover -s tests -p 'test_convert_cohort_rounds.py'
@@ -97,6 +103,7 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_collection_coverage.py'
           python3 -m unittest discover -s tests -p 'test_scoped_implementation.py'
           python3 -m unittest discover -s tests -p 'test_early_investments.py'
+          python3 -m unittest discover -s tests -p 'test_currency.py'
       - name: Validate review queue and valuation evidence
         if: steps.changes.outputs.queue == 'true'
         run: python3 -m unittest tests.test_review_queue tests.test_review_gating tests.test_valuation_queue tests.test_entity_resolution
@@ -152,7 +159,9 @@ jobs:
         run: python3 -m unittest tests.test_entity_resolution.SeedTests.test_seeded_registry_file_loads_and_matches_builder
       - name: Build the Pages snapshot
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        run: npm run build
+        run: |
+          npm run build
+          node scripts/company-finance-coverage.mjs check data/graph.json "$(git rev-parse HEAD^1)"
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
