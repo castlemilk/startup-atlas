@@ -3032,6 +3032,8 @@ def crawl_company_profiles(startups, args, transport, progress=None):
 NEWS_FUNDING = re.compile(r'\b(fund(?:ing|ed|raise)?|rais(?:e|es|ed|ing)|invest(?:ment|or|s|ed)?|series|seed|acqui(?:res|red|sition)|launch(?:es|ed)?)\b',re.I)
 NEWS_PRIORITY = re.compile(r'\b(fund(?:ing|ed|raise)?|rais(?:e|es|ed|ing)|series|seed)\b',re.I)
 
+NEWS_SERIES = re.compile(r'\bseries\s+[a-z](?:\d+)?\b', re.I)
+
 def _tracked_startup_index(startups):
     """Map casefolded tracked-startup name -> (canonical name, website host).
 
@@ -3214,7 +3216,10 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 if clean==entry['url'] or clean in seen_links: continue
                 seen_links.add(clean)
                 text=label+' '+parts.path.replace('-',' ')
-                score=(4 if NEWS_PRIORITY.search(text) else 0)+(2 if entry['name'].casefold() in label.casefold() else 0)
+                # A stage in the slug can be the only signal (ULUU's
+                # headline says "attracts"). Break funding ties ahead of
+                # generic awards without adding requests or classifying facts.
+                score=(4 if NEWS_PRIORITY.search(text) else 0)+(2 if entry['name'].casefold() in label.casefold() else 0)+(1 if NEWS_SERIES.search(text) else 0)
                 ranked.append((score,position,{'url':clean,'title':label[:200]}))
             selected=[item for _,_,item in sorted(ranked,key=lambda row:(-row[0],row[1]))[:args.follow]]
             for target in selected:

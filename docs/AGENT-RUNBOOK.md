@@ -294,6 +294,8 @@ label `TOTEX` was not accepted as a logo. No new crawl or asset publication
 was part of this replay.
 
 
+For the separate funding news crawl, explicit Series-stage text (including an article URL slug) breaks ties ahead of generic funding items within the existing follow budget. Replay the ULUU press-archive example in `tests/test_news_sources.py`: the collector should retain both the financing link and the next eligible general funding link, without following off-host links or minting an announcement date. A source already attached to a round is not proof that the round is complete: review missing fields and amend its stable round ID, not a duplicate. Use dated issuer/investor evidence to distinguish the announcement from an update, a retrospective or a closing date.
+
 Company packets also stage newsroom and professional-bio candidates. A digest-verified company scope can name exact approved documents in priority order. The collector reads at most the lower of the scope's `max_follow` and the caller's `--follow` after the homepage and skips denied URLs. Review and approve those documents separately before collection. For unscoped company seeds, use `--follow 4` to include the same-host About and Contact or Locations links when present alongside the existing team and portfolio pages.
 
 ### Company location evidence

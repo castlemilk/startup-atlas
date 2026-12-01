@@ -124,6 +124,7 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.baraja.com/en/blog'},
     {'id': 'sundrive-news', 'name': 'SunDrive',
      'url': 'https://www.sundrivesolar.com/news'},
+    {'id': 'uluu-news', 'name': 'ULUU', 'url': 'https://www.uluu.com.au/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
@@ -404,6 +405,48 @@ class RecordedDedupeTests(unittest.TestCase):
         self.assertFalse(candidate['already_recorded'])
         self.assertNotIn('already_recorded_as', candidate)
         self.assertEqual(out['already_recorded_candidates'], 0)
+
+
+
+class UluuNewswireReplayTests(unittest.TestCase):
+    def test_exact_series_link_keeps_a_slot_under_normal_two_article_budget(self):
+        # Reduced replay of the issuer's press archive (2026-12-01).
+        # The older Series A label says "attracts"; the stage is in its href.
+        home = 'https://www.uluu.com.au/press'
+        listing = b"""<html><main>
+          <a href="/press/good-citizens">Uluu and Good Citizens launch sunglasses</a>
+          <a href="/press/industry-growth">Uluu awarded $2.1 million in Australian Government funding</a>
+          <a href="/press/carbon-innovation">Uluu awarded $1.5 million in grant funding</a>
+          <a href="/press/series-a">Uluu attracts $16m to scale world-first plastic alternative</a>
+          <a href="/press/series-awards">Uluu funding awards series</a>
+          <a href="https://news.example.com/series-a">Uluu Series A elsewhere</a>
+        </main></html>"""
+        existing = home + '/series-a'
+        calls = []
+        class Offline:
+            def request(self, url, allowed_host=None, **kwargs):
+                calls.append(url)
+                if url == home:
+                    return 200, {'Content-Type': 'text/html'}, listing, url
+                if url == existing:
+                    # This test deliberately does not invent an announcement
+                    # date in markup; the date needs review against the archive.
+                    return 200, {'Content-Type': 'text/html'}, b'<title>Uluu Series A</title><p>Uluu raised $16 million in Series A funding.</p>', url
+                return 200, {'Content-Type': 'text/html'}, b'<title>Uluu awarded government funding</title>', url
+
+        result = crawl.crawl_startup_news(
+            {'sources': [{'id': 'uluu-news', 'name': 'ULUU', 'url': home}]},
+            types.SimpleNamespace(only=[], limit=0, follow=2), Offline(),
+            startups=[{'name': 'ULUU', 'website': 'https://www.uluu.com.au/',
+                       'funding_rounds': [{'id': 'uluu-series-a-official-announcement', 'source': existing}]}])
+        self.assertEqual(calls, [home, existing, home + '/industry-growth'])
+        first, second = result['candidates']
+        self.assertEqual(first['startup'], 'ULUU')
+        self.assertEqual(first['attribution'], 'source-newsroom')
+        self.assertTrue(first['already_recorded'])
+        self.assertTrue(first['review_required'])
+        self.assertEqual(first['publication_date_state'], 'missing')
+        self.assertEqual(second['url'], home + '/industry-growth')
 
 
 if __name__ == '__main__':
