@@ -145,6 +145,9 @@ check_range() {
   fi
   if lane data; then
     run node --test tests/catalogue.test.js tests/graph-data.test.js
+    # A reviewed founder link can add a match key to the generated registry.
+    # Run the same identity/provenance checks as Pages PR validation.
+    run python3 -m unittest discover -s tests -p 'test_entity_resolution.py'
     run python3 -m unittest discover -s tests -p 'test_graph.py'
     run_parquet_tests
     run python3 -m unittest tests.test_live_index.ReviewedValuationInputTests
