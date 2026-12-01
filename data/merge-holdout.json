@@ -1411,6 +1411,28 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:lounge",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:lounge",
+    "kind": "startup",
+    "name": "lounge",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:blunge",
+    "kind": "startup",
+    "name": "Blunge",
+    "identity_key": "blunge.ai",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.71,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-11-29T21:37:18Z"
+  },
+  {
    "queue_id": "merge:startup:morse",
    "label": "distinct",
    "subject": {
@@ -1453,6 +1475,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "dogbox-review-loop",
    "decided_at": "2026-11-23T10:45:38Z"
+  },
+  {
+   "queue_id": "merge:startup:totex",
+   "label": "same",
+   "subject": {
+    "id": "startup:totex",
+    "kind": "startup",
+    "name": "Totex",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:totex-energy",
+    "kind": "startup",
+    "name": "Totex Energy",
+    "identity_key": "totexenergy.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-11-29T21:37:23Z"
   },
   {
    "queue_id": "merge:startup:uluu",
