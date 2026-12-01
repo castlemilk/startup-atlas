@@ -328,6 +328,11 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
     assert.equal(round.currency, 'AUD', round.id);
     assert.ok(!('valuation' in round) && !('valuation_currency' in round), round.id);
   }
+  assert.ok(cohort.every(round => round.announced_on === '2026-02-17'));
+  const figures = new Map(graph.funding_rounds.map(round => [round.id, round]));
+  assert.deepEqual([figures.get('uipath-2021-series-f').amount, figures.get('uipath-2021-series-f').currency], [750e6, 'USD']);
+  assert.deepEqual([figures.get('jigspace-2021-series-a').amount, figures.get('jigspace-2021-series-a').currency], [6e6, 'AUD']);
+  assert.ok(!('amount' in figures.get('jigspace-2024-funding-round')));
   const headline = graph.entities.find(entity => entity.id === 'startup:alloovium');
   assert.ok(headline && !headline.latest_value, 'A programme cap must not set the company headline');
   const alloovium = graph.funding_rounds.filter(round => round.startup_id === 'startup:alloovium');

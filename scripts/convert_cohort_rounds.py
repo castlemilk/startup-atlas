@@ -33,9 +33,8 @@ Each membership is resolved through
   inferred from programme terms, ``lead_investor`` the
   partner's name, ``source`` the deal's source URL, and a note that
   names the cohort listing and the standard deal it was converted
-  from. ``announced_on`` is set only when a cohort date is actually
-  carried by the record — none of the current membership records
-  carries one, so the field stays absent rather than invented.
+  from. ``announced_on`` is set only for a reviewed, exactly scoped public
+  funding report. A cohort roster alone is not a financing date.
 * ``unknown`` deal (Boab AI, Antler Australia, Melbourne Accelerator
   Program) -> no round, ever: the membership is listed in the report
   as an explicit unknown-deal skip, so the gap stays visible until a
@@ -83,6 +82,13 @@ REVIEWED = ROOT / "data" / "partners-reviewed.json"
 _COHORT_RE = re.compile(r"cohort|batch", re.IGNORECASE)
 _MENTION_RE = re.compile(r"cohort|batch|alum", re.IGNORECASE)
 _YEAR_RE = re.compile(r"(?:19|20)\d{2}")
+# Reviewed financing-publication evidence, keyed by exact issuer cohort.
+# The roster names the companies; it does not assert a closing date.
+_FUNDING_REPORTS = {
+    ("partner:startmate", "Summer 2026 accelerator cohort",
+     "https://www.startmate.com/writing/meet-our-summer26-accelerator-cohort"):
+        ("2026-02-17", "https://www.startupdaily.net/topic/funding/here-are-19-startups-sharing-in-2-28-million-as-part-of-the-summer-26-startmate-accelerator/"),
+}
 _CURRENCY_SYMBOLS = {"AUD": "A$", "USD": "US$", "NZD": "NZ$", "GBP": "£", "EUR": "€"}
 
 
@@ -186,6 +192,13 @@ def build_round(membership, entry, partner_name):
         "amount": deal["amount"],
         "currency": deal["currency"],
     }
+    report = _FUNDING_REPORTS.get((
+        membership["entity_id"], membership["label"], membership["source"],
+    ))
+    if report:
+        day, url = report
+        record["announced_on"] = day
+        note += f" Cohort financing was publicly reported on {day} ({url}); the closing date is unknown."
     record["source"] = entry["source"]
     record["note"] = note
     record["stage_normalised"] = normalise_stage("Accelerator")
