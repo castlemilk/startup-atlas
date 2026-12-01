@@ -108,6 +108,22 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.agridigital.io/news'},
     {'id': 'august-robotics-news', 'name': 'August Robotics',
      'url': 'https://augustrobotics.com/news'},
+    # Seventh #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Baraja's official blog ("Inner Circle") lists its
+    # press releases, including the Veoneer investment release
+    # (3 Jan 2023) and the TIER IV MOU release (5 Jan 2023);
+    # SunDrive's "News Page | Latest News" carries entries to
+    # 9 Nov 2026, including ARENA A$25.3M funding coverage
+    # (Nov 2025) and its own releases. Athena Home Loans and
+    # Abridge were checked and deliberately not added: Athena's
+    # articles sit under /learn/ with no single newsroom listing,
+    # and Abridge's press filter was the weaker candidate this
+    # round.
+    {'id': 'baraja-news', 'name': 'Baraja',
+     'url': 'https://www.baraja.com/en/blog'},
+    {'id': 'sundrive-news', 'name': 'SunDrive',
+     'url': 'https://www.sundrivesolar.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
