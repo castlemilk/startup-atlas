@@ -92,6 +92,22 @@ ADDED_NEWSROOMS = [
      'url': 'https://arkeus.com/news'},
     {'id': 'arlula-news', 'name': 'Arlula',
      'url': 'https://arlula.com/news'},
+    # Sixth #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): AgriDigital's listing is titled "News" ("Recent
+    # News & Media Releases", with /news/media-releases and
+    # /news/in-the-news sections), and August Robotics' listing is
+    # titled "August Robotics | News" and carries its own releases
+    # including "August Robotics raises $30M Series B to accelerate
+    # autonomous construction robotics". AskNicely and Archistar
+    # were checked and deliberately not added: neither serves a
+    # newsroom listing on its own domain (AskNicely's /blog
+    # redirects to a customer-experience resource hub; Archistar
+    # serves only a /blog publication).
+    {'id': 'agridigital-news', 'name': 'AgriDigital',
+     'url': 'https://www.agridigital.io/news'},
+    {'id': 'august-robotics-news', 'name': 'August Robotics',
+     'url': 'https://augustrobotics.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
