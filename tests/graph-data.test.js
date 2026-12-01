@@ -338,6 +338,14 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   const history = id => graph.funding_rounds.filter(r => r.startup_id === id)
     .sort((a,b) => a.announced_on.localeCompare(b.announced_on))
     .map(r => [r.id, r.announced_on, r.amount, r.currency]);
+  assert.deepEqual(history('startup:advanced-navigation'), [
+    ['advanced-navigation-2019-series-a', '2019-11-26', 20e6, 'AUD'],
+    ['advanced-navigation-2022-series-b', '2022-11-17', 108e6, 'AUD'],
+    ['advanced-navigation-2026-series-c', '2026-03-18', 110e6, 'USD'],
+  ]);
+  const advancedA = figures.get('advanced-navigation-2019-series-a');
+  assert.equal(advancedA.lead_investor, 'Main Sequence');
+  assert.deepEqual(advancedA.participants, ['Brick & Mortar Ventures', 'In-Q-Tel']);
   assert.deepEqual(history('startup:askable'), [
     ['askable-2024-series-a', '2024-12-11', 22e6, 'AUD'],
   ]);
