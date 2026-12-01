@@ -1077,11 +1077,13 @@ class SocialProducerTests(unittest.TestCase):
         write_json(self.artifact / "latest-portraits.json", {
             "candidates": [self._bio_row(
                 "Melanie Perkins", "Canva",
-                ["https://www.linkedin.com/in/melanieperkins"])]})
+                ["https://au.linkedin.com/in/melanieperkins"])]})
         entries = self.produce()
         self.assertEqual(len(entries), 1)
         self.assertEqual(entries[0]["id"],
                          "social:canva:melanie-perkins:linkedin")
+        self.assertEqual(entries[0]["social"]["candidate_urls"],
+                         ["https://au.linkedin.com/in/melanieperkins"])
 
     def test_recorded_linkedin_respelled_is_not_requeued(self):
         # Locale subdomain + trailing slash: the identity key is the
