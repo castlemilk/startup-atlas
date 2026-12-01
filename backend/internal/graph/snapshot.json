@@ -13753,6 +13753,13 @@
           "value": "Sydney, Australia",
           "source": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
           "reviewed_at": "2026-12-01"
+        },
+        {
+          "key": "series-a-currency",
+          "label": "2019 Series A currency evidence",
+          "value": "Contemporaneous reporting specifies Australian dollars and gives a US-dollar equivalent for the same announced round.",
+          "source": "https://www.unmannedsystemstechnology.com/2019/11/advanced-navigation-to-undergo-global-expansion-and-accelerate-rd/",
+          "reviewed_at": "2026-12-01"
         }
       ],
       "listing": {
@@ -24128,6 +24135,32 @@
       "description": "Participated in Funding round round",
       "source": "https://www.go1.com/blog/go1-secures-fresh-support-after-year-of-record-growth",
       "round_id": "go1-2022-06-funding",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:advanced-navigation",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.advancednavigation.com/news/advanced-navigation-raises-20-million-to-transform-robotics-and-autonomous-vehicles/",
+      "round_id": "advanced-navigation-2019-series-a",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.6,
@@ -56981,6 +57014,23 @@
   "funding_rounds": [
     {
       "startup_id": "startup:advanced-navigation",
+      "id": "advanced-navigation-2019-series-a",
+      "stage": "Series A",
+      "announced_on": "2019-11-26",
+      "amount_text": "A$20 million",
+      "amount": 20000000,
+      "currency": "AUD",
+      "source": "https://www.advancednavigation.com/news/advanced-navigation-raises-20-million-to-transform-robotics-and-autonomous-vehicles/",
+      "note": "The issuer's 26 November release names the round, lead and participants but uses an unqualified dollar sign. Unmanned Systems Technology's 27 November 2019 reporting identifies A$20 million and the approximate US$13 million equivalent for the same event. Our Innovation Fund was identified as an earlier investor, not a participant in this announcement. Exact close date was not stated.",
+      "participants": [
+        "Brick & Mortar Ventures",
+        "In-Q-Tel"
+      ],
+      "lead_investor": "Main Sequence",
+      "stage_normalised": "Series A"
+    },
+    {
+      "startup_id": "startup:advanced-navigation",
       "id": "advanced-navigation-2022-series-b",
       "stage": "Series B",
       "announced_on": "2022-11-17",
@@ -59554,6 +59604,13 @@
   "articles": [
     {
       "startup_id": "startup:advanced-navigation",
+      "title": "Advanced Navigation — Series A",
+      "url": "https://www.advancednavigation.com/news/advanced-navigation-raises-20-million-to-transform-robotics-and-autonomous-vehicles/",
+      "published_on": "2019-11-26",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:advanced-navigation",
       "title": "Advanced Navigation — Series C",
       "url": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
       "published_on": "2026-03-18",
@@ -61589,6 +61646,7 @@
     "participant 'Breakthrough Victoria' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Brick & Mortar Ventures' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'British Business Bank' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Bullhound Capital' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
@@ -61686,6 +61744,7 @@
     "participant 'HubSpot Ventures' for round blinq-2025-series-a (Blinq) has no matching partner lead; participated_in edge skipped",
     "participant 'Hyundai Motor Group' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'In-Q-Tel' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
