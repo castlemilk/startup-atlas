@@ -132,8 +132,9 @@ class SyntheticConversionTests(unittest.TestCase):
         self.assertEqual(record["stage"], "Accelerator")
         self.assertEqual(record["amount"], 50000)
         self.assertEqual(record["currency"], "USD")
-        self.assertEqual(record["valuation"], 500000)
-        self.assertEqual(record["valuation_currency"], "USD")
+        self.assertNotIn("valuation", record)
+        self.assertNotIn("valuation_currency", record)
+        self.assertNotIn("$500,000", record["note"])
         self.assertEqual(record["source"], "https://acme.example/deal")
         self.assertEqual(record["lead_investor"], "Acme")
         self.assertEqual(record["stage_normalised"], "Accelerator")
@@ -156,6 +157,16 @@ class SyntheticConversionTests(unittest.TestCase):
             [("Mystery Co", "Mystery Programme")],
         )
         self.assertEqual(startup(research, "Mystery Co")["funding_rounds"], [])
+
+    def test_existing_individually_sourced_valuation_is_left_alone(self):
+        research, profiles, reviewed, table = synthetic_inputs()
+        record = {"id": "cohort-co-2027-acme-accelerator", "stage": "Accelerator",
+                  "amount": 50000, "currency": "USD", "valuation": 750000,
+                  "valuation_currency": "USD", "lead_investor": "Acme",
+                  "source": "https://cohort.example/own-priced-round"}
+        startup(research, "Cohort Co")["funding_rounds"] = [copy.deepcopy(record)]
+        convert_mod.convert(research, profiles, reviewed, table)
+        self.assertEqual(startup(research, "Cohort Co")["funding_rounds"], [record])
 
     def test_conversion_is_idempotent(self):
         research, profiles, reviewed, table = synthetic_inputs()
@@ -204,8 +215,8 @@ class ShippedDataTests(unittest.TestCase):
             self.assertEqual(record["stage"], "Accelerator", startup_name)
             self.assertEqual(record["amount"], 120000, startup_name)
             self.assertEqual(record["currency"], "AUD", startup_name)
-            self.assertEqual(record["valuation"], 1500000, startup_name)
-            self.assertEqual(record["valuation_currency"], "AUD", startup_name)
+            self.assertNotIn("valuation", record, startup_name)
+            self.assertNotIn("valuation_currency", record, startup_name)
             self.assertEqual(record["lead_investor"], "Startmate", startup_name)
             self.assertEqual(
                 record["source"],
