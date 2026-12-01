@@ -186,7 +186,11 @@ function recordRound(round, evidence, citation) {
     ['Announcement date', recordedProfileDate(round.announced_on)?.label || 'Not recorded'],
     ['Currency', round.currency || 'Not specified']
   ];
-  const claim = evidence.add({ label: `${title} · reported amount`, value: amount, fields, sources: [citation(round.source)], note: round.note });
+  const sources = [citation(round.source)];
+  if (round.event_on_source && round.event_on_source !== round.source) {
+    sources.push(citation(round.event_on_source, { title: 'Event date source' }));
+  }
+  const claim = evidence.add({ label: `${title} · reported amount`, value: amount, fields, sources, note: round.note });
   return { round, title, date, dateLabel, claim, amount, fields };
 }
 
