@@ -944,9 +944,13 @@ class WorkflowTests(unittest.TestCase):
                 calls.append((url, allowed_host))
                 return 200, {'Content-Type': 'text/html'}, pages[url], url
 
+        sampler = crawl._sampler()
+        tracked_state = sampler.DEFAULT_STATE_PATH
+        original_state = tracked_state.read_bytes()
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             (root / 'data').mkdir()
+            state_path = root / 'data/crawl-source-state.json'
             catalogue = root / 'data/catalogue.json'
             catalogue.write_text('{}')
             overlay = root / 'data/startup-research.json'
@@ -962,7 +966,12 @@ class WorkflowTests(unittest.TestCase):
                 ]), 0)
             packet = json.loads((root / 'packets/latest-company-profiles.json').read_text())
             self.assertEqual(overlay.read_text(), researched)
+            sampled = json.loads(state_path.read_text())['sources']
+            self.assertEqual(set(sampled), {home})
+            self.assertEqual(sampled[home]['total_runs'], 1)
+            self.assertEqual(sampled[home]['last_status'], 200)
 
+        self.assertEqual(tracked_state.read_bytes(), original_state)
         self.assertEqual(calls, [(home, 'example.com'), (contact, 'example.com')])
         profiles = [row for row in packet['candidates'] if row['kind'] == 'company-profile']
         for page, candidate in zip(packet['results'][0]['pages'], profiles, strict=True):

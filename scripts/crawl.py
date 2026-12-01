@@ -4255,14 +4255,17 @@ def main(argv=None):
         data=process_text_captures(json.loads(args.captures.read_text(encoding='utf-8')))
     else:
         transport=Transport(args.delay)
-        sampler=_sampler(); source_state=None
+        sampler=_sampler(); source_state=None; state_path=None
         # Issue #538: record per-source outcomes for every fetch mode, not
         # only sites/logos/profiles, so data/crawl-source-state.json holds
         # real state for the whole crawl. 'discover' is excluded: its
         # results are Wikidata lookups with no fetched pages, so recording
         # them would fabricate fetch failures.
         if sampler is not None and args.mode in ('sites','logos','profiles','partners','programs','news','company-profiles','portraits'):
-            source_state=sampler.load_state()
+            # Bind both operations to this run's catalogue root, not to
+            # the sampler module's import-time checkout.
+            state_path=ROOT / sampler.STATE_RELATIVE_PATH
+            source_state=sampler.load_state(state_path)
         # Live crawl progress (design 24 Nov 2026): only for the seven
         # workflow modes and only when ATLAS_CRAWL_PROGRESS=1; the reporter
         # never raises, so a reporting failure cannot affect the crawl.
@@ -4292,7 +4295,7 @@ def main(argv=None):
         if reporter is not None: reporter.mode_finished(args.mode,data)
         if sampler is not None and source_state is not None:
             sampler.record_run_outcomes(source_state,data['results'],data.get('candidates',[]))
-            sampler.save_state(source_state)
+            sampler.save_state(source_state, state_path)
     if globals().get('__implementation__'): data['implementation']=__implementation__
     path=args.out/f'{args.mode}-{stamp()}.json'; write_json(path,data); write_json(args.out/f'latest-{args.mode}.json',data)
     # Issue #89: opt-in per-run coverage ledger, for exactly the fetch

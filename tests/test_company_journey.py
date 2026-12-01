@@ -378,6 +378,8 @@ class CompanyJourneyTests(unittest.TestCase):
                     raise AssertionError(f'Unapproved fixture request {url}')
                 return 200, {'Content-Type':'text/html'}, bodies[url], url
 
+        tracked_state = ROOT / 'data/crawl-source-state.json'
+        original_state = tracked_state.read_bytes()
         with tempfile.TemporaryDirectory() as temp:
             fixture = Path(temp)
             approved = fixture/'approved.csv'
@@ -399,6 +401,10 @@ class CompanyJourneyTests(unittest.TestCase):
                         patch.object(collector, 'utc_now', return_value=REVIEWED_AT):
                     collector.main(['company-profiles', '--approved', str(approved), '--follow', '5',
                                     '--limit', '1', '--out', str(out)])
+                sampled = json.loads((fixture / 'data/crawl-source-state.json').read_text())['sources']
+                self.assertEqual(set(sampled), {HOME})
+                self.assertEqual(sampled[HOME]['total_runs'], 1)
+                self.assertEqual(sampled[HOME]['last_status'], 200)
                 saved = out/'latest-company-profiles.json'
                 packet = saved.read_bytes()
                 dated, = out.glob('company-profiles-*.json')
@@ -413,6 +419,7 @@ class CompanyJourneyTests(unittest.TestCase):
             self.assertEqual(len(replay['observations'][0]['pages']), 3)
             self.assertNotIn('candidates', replay)
             self.assertEqual(saved.read_bytes(), packet)
+        self.assertEqual(tracked_state.read_bytes(), original_state)
         self.assertEqual(requests, [HOME,news_url,bio_url])
         articles = [row for row in report['candidates'] if row['kind']=='newsroom-article']
         people = [row for row in report['candidates'] if row['kind']=='professional-bio']
