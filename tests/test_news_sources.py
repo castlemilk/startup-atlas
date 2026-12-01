@@ -47,6 +47,19 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.emesent.com/news'},
     {'id': 'floodmapp-news', 'name': 'FloodMapp',
      'url': 'https://www.floodmapp.com/news'},
+    # Third #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): PsiQuantum's page is titled "News — PsiQuantum"
+    # ("PsiQuantum in the news — the latest news and updates from
+    # PsiQuantum"), and Cauldron's "Cauldron | News" page carries
+    # its own press releases, including its $13.25M Series A2
+    # announcement. Gilmour Space and Quantum Brilliance were
+    # checked and deliberately not added: both are on source-use
+    # holds in #213.
+    {'id': 'psiquantum-news', 'name': 'PsiQuantum',
+     'url': 'https://www.psiquantum.com/news'},
+    {'id': 'cauldron-news', 'name': 'Cauldron',
+     'url': 'https://www.cauldronferm.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
