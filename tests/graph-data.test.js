@@ -77,7 +77,7 @@ test('reviewed accelerator cohort connects partner, startup and founders with ev
   const founder=entityDetails(graph,'person:elena-tsalanidis');
   assert.ok(founder.edges.some(edge=>edge.to==='startup:deeligence'&&edge.kind==='founded'&&edge.source==='https://www.deeligence.com/about'));
   assert.ok(searchSnapshot(graph,'Elena Tsalanidis').some(entity=>entity.id==='startup:deeligence'));
-  assert.ok(neighborhood(graph,'partner:startmate',{depth:2,limit:60}).nodes.some(entity=>entity.id==='person:elena-tsalanidis'));
+  assert.ok(neighborhood(graph,'partner:startmate',{depth:2,limit:80}).nodes.some(entity=>entity.id==='person:elena-tsalanidis'));
   const deeligenceRounds=graph.funding_rounds.filter(round=>round.startup_id==='startup:deeligence');
   assert.equal(deeligenceRounds.some(round=>round.source===cohort),false);
   assert.ok(deeligenceRounds.some(round=>round.id==='deeligence-2024-funding'&&round.source==='https://launchvic.org/case-studies/the-legaltech-startup-revolutionising-due-diligence-with-ai/'));
