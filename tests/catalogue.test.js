@@ -57,6 +57,16 @@ test('Vercel offer distinguishes current billing from legacy credit terms',()=>{
  assert.match(item.limits,/standard rates apply/i);
  assert.match(item.limits,/Earlier grants/);
 });
+test('Provider programme terms re-checked 2026-12-01 carry the dated stamp (#83)',()=>{
+ for(const id of ['aws-founders','aws-portfolio','microsoft','vercel']){
+  assert.equal(data.opportunities.find(x=>x.id===id).checked,'2026-12-01',id);
+ }
+ const portfolio=data.opportunities.find(x=>x.id==='aws-portfolio');
+ assert.equal(portfolio.value,'Up to US$200,000');
+ assert.match(portfolio.eligibility,/within the last 12 months/);
+ const founders=data.opportunities.find(x=>x.id==='aws-founders');
+ assert.equal(founders.value,'US$1,000 to start');
+});
 test('Temporal direct and AWS partner offers remain distinct',()=>{
  const direct=data.opportunities.find(x=>x.id==='temporal-startups');
  const partner=data.opportunities.find(x=>x.id==='temporal-aws');
