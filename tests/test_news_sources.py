@@ -60,6 +60,23 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.psiquantum.com/news'},
     {'id': 'cauldron-news', 'name': 'Cauldron',
      'url': 'https://www.cauldronferm.com/news'},
+    # Fourth #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Advanced Navigation's listing is titled "News"
+    # ("News | Advanced Navigation", paginated at /news/page/2/)
+    # and carries its own releases including its US$110M Series C
+    # announcement (17 Mar 2026, led by Airtree); Diraq's listing
+    # is titled "Latest news about Diraq's silicon spin qubits"
+    # and carries its own releases including its USD $15M
+    # Series A-2 announcement. Loam Bio and Eucalyptus were
+    # checked and deliberately not added: neither publishes a
+    # single newsroom listing on its own domain (Loam splits
+    # posts across /resources/ and /blog/; Eucalyptus publishes
+    # only /blog/ and /research/ articles).
+    {'id': 'advanced-navigation-news', 'name': 'Advanced Navigation',
+     'url': 'https://www.advancednavigation.com/news'},
+    {'id': 'diraq-news', 'name': 'Diraq',
+     'url': 'https://www.diraq.com/newsdesk'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
