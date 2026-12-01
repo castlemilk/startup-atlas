@@ -24,7 +24,7 @@ const defaults = {
   presentation:'map', metric:COMPANY_VALUE, currency:'USD', group:'technology', colour:'technology',
   period:'all', logos:true,
 };
-const titles = {valuation:'Recorded valuations', funding:'Funding announcements', 'market-cap':'Public market cap', companies:'Company count', [COMPANY_VALUE]:'Company value'};
+const titles = {valuation:'Recorded valuations', funding:'Latest funding announcements', 'market-cap':'Public market cap', companies:'Company count', [COMPANY_VALUE]:'Company value'};
 const figureNames = {valuation:'Recorded valuation', funding:'Funding announcement', 'market-cap':'Public market cap'};
 const valueBases = {'market-cap':'Market cap', valuation:'Private valuation'};
 const ownershipNames = {public:'Publicly listed', private:'Privately held', subsidiary:'Subsidiary'};
@@ -235,6 +235,8 @@ function missingFigureLabel(figure, metric = state.metric) {
     if (figure.reason === 'different-currency') return `Latest ${valueBases[figure.basis].toLowerCase()} is in ${figure.currency}`;
     return figure.basis === 'market-cap' ? 'No sourced market cap' : 'No comparable private valuation';
   }
+  if (figure.reason === 'different-currency') return `Recorded funding is in ${figure.currency}`;
+  if (figure.reason === 'funding-date-unavailable') return 'Amount recorded; announcement date unavailable';
   if (figure.reason === 'recorded-zero') return formatValue(0,metric,state.currency) + ' recorded';
   if (figure.reason === 'undisclosed') return metric === 'valuation' ? 'Valuation undisclosed' : 'Amount undisclosed';
   if (figure.reason === 'unknown') return {
@@ -658,7 +660,8 @@ function render() {
       : 'Select a company in the list to read its evidence. Financial figures are ranked by recorded value; company counts use alphabetical order.';
   const latest = state.metric === COMPANY_VALUE ? 'Market caps and private valuations'
     : state.metric === 'market-cap' ? 'Recorded market cap for listed companies.'
-    : `Latest dated ${state.metric === 'valuation' ? 'valuation' : 'event amount'} per company.`;
+    : state.metric === 'funding' ? 'Latest dated announcement per company in the selected currency, not total funding.'
+    : 'Latest dated valuation per company.';
   $('treemap-subtitle').textContent = isCards ? '' : state.metric !== 'companies' ? latest : isMap
     ? 'Area · One unit per company' : 'Companies in alphabetical order.';
   $('treemap-board-context').textContent = state.metric !== 'companies' ? latest
@@ -669,6 +672,11 @@ function render() {
     : 'All ecosystems';
   const coverage = `<span><strong>${view.rows.length}</strong> of ${view.filteredCount} matching companies ${isMap ? 'plotted' : 'shown'}</span>`;
   $('treemap-board-summary').innerHTML = coverage;
+  const showAll = state.metric !== 'companies' && view.missing.length > 0 && hasCompanyScope(state);
+  $('treemap-coverage-action').hidden = !showAll;
+  if (showAll) $('treemap-coverage-note').textContent =
+    `${view.rows.length} of ${view.filteredCount} matching companies have a comparable figure for this view.`;
+
   $('treemap-summary').innerHTML = state.metric === 'companies'
     ? hasPeriod ? `<span><strong>${esc(countLabel(view.filteredCount))}</strong> in this group · ${esc(countLabel(queryCompanies.length))} match your filters</span>` : ''
     : coverage + (view.rows.length ? `<span><strong>${esc(chartTotal(view.total))}</strong> sum of displayed historical figures</span>` : '');
@@ -728,6 +736,10 @@ function animateTilePositions(surface, before) {
     if (visibleArrivals.length) timeline.fromTo(visibleArrivals, {opacity:.68}, {opacity:1,stagger:{amount:.08}}, 0);
   });
 }
+$('treemap-show-all-companies').addEventListener('click', () => {
+  change({metric:'companies'});
+  $('treemap-page-title').focus({preventScroll:true});
+});
 function change(next, replace = false) {
   if (!state || Object.keys(next).every(key => next[key] === state[key])) return;
   const surface = state.presentation === 'cards' ? $('treemap-cards') : state.presentation === 'map' ? chart : null;

@@ -851,3 +851,12 @@
 .treemap-value-history dl > div { display:flex; justify-content:space-between; gap:12px; }
 .treemap-value-history dt { color:var(--atlas-muted, #6b6252); }
 .treemap-value-history dd { margin:0; text-align:right; }
+
+.treemap-coverage-action:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem .75rem;
+  margin-block: .25rem .75rem;
+  font-size: .875rem;
+}
