@@ -42,8 +42,9 @@ test('new gaps are queue work, not losses; retained profiles cannot silently los
 
 test('reviewed Australian repairs retain country and distinct reported currencies', () => {
   const map = inventory(JSON.parse(readFileSync(new URL('../data/graph.json',import.meta.url))));
-  assert.deepEqual(map.get('startup:advanced-navigation'),{country:'AU', currencies:['AUD','USD']});
-  assert.deepEqual(map.get('startup:amber-electric'),{country:'AU', currencies:['AUD','EUR']});
+  const coverage = ({country, currencies}) => ({country, currencies});
+  assert.deepEqual(coverage(map.get('startup:advanced-navigation')),{country:'AU', currencies:['AUD','USD']});
+  assert.deepEqual(coverage(map.get('startup:amber-electric')),{country:'AU', currencies:['AUD','EUR']});
 });
 
 
@@ -66,4 +67,27 @@ test('retained companies leaving their exact country filter are flagged even wit
   assert.deepEqual(visibleInAustralia(same), visibleInAustralia(au));
   assert.deepEqual(regressions(inventory(au), inventory(same)), []);
   assert.deepEqual(regressions(inventory(asGraph(company('atlas-example'))), inventory(au)), []);
+});
+
+test('Airwallex Series D cannot silently disappear while its other USD rounds remain', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const isTarget = r => r.startup_id === 'startup:airwallex' && r.id === 'airwallex-2020-series-d';
+  const target = graph.funding_rounds.find(isTarget);
+  assert.equal(target.currency, 'USD');
+  const before = inventory(graph);
+  const remove = {...graph, funding_rounds: graph.funding_rounds.filter(r => !isTarget(r))};
+  assert.ok(inventory(remove).get('startup:airwallex').currencies.includes('USD'));
+  const expected = [
+    'startup:airwallex: no longer has plottable USD funding round airwallex-2020-series-d',
+  ];
+  assert.deepEqual(regressions(before, inventory(remove)), expected);
+  const undated = {...graph, funding_rounds: graph.funding_rounds.map(
+    r => isTarget(r) ? {...r, announced_on: null} : r,
+  )};
+  assert.deepEqual(regressions(before, inventory(undated)), expected);
+  const add = {...graph, funding_rounds: [
+    ...graph.funding_rounds.map(r => isTarget(r) ? {...r, note: 'More reviewed context'} : r),
+    {...target, id: 'nearby-new-usd-round'},
+  ]};
+  assert.deepEqual(regressions(before, inventory(add)), []);
 });
