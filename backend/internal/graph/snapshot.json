@@ -24050,6 +24050,58 @@
       "from": "partner:investible",
       "to": "startup:jigspace",
       "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://rampersand.vc/portfolio/jigspace",
+      "round_id": "jigspace-2024-funding-round",
+      "validity": {
+        "valid_from": "2024-07-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:investible",
+      "to": "startup:jigspace",
+      "kind": "participated_in",
+      "description": "Participated in Bridge round (per Rampersand) round",
+      "source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
+      "round_id": "jigspace-2023-bridge",
+      "validity": {
+        "valid_from": "2023-04-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:investible",
+      "to": "startup:jigspace",
+      "kind": "participated_in",
       "description": "Participated in Series A round",
       "source": "https://www.jig.com/blog/announcing-our-aud-6-million-series-a-funding",
       "round_id": "jigspace-2021-series-a",
@@ -26764,11 +26816,37 @@
       "from": "partner:rampersand",
       "to": "startup:jigspace",
       "kind": "participated_in",
-      "description": "Participated in Funding round (stage not stated) round",
-      "source": "https://breakthroughvictoria.com/media-releases/media-release-jigspace/",
+      "description": "Participated in Series B round",
+      "source": "https://rampersand.vc/portfolio/jigspace",
       "round_id": "jigspace-2024-funding-round",
       "validity": {
         "valid_from": "2024-07-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:rampersand",
+      "to": "startup:jigspace",
+      "kind": "participated_in",
+      "description": "Participated in Bridge round (per Rampersand) round",
+      "source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
+      "round_id": "jigspace-2023-bridge",
+      "validity": {
+        "valid_from": "2023-04-06",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -59179,19 +59257,39 @@
     },
     {
       "startup_id": "startup:jigspace",
+      "id": "jigspace-2023-bridge",
+      "stage": "Bridge round (per Rampersand)",
+      "stage_normalised": "Bridge",
+      "announced_on": "2023-04-06",
+      "amount": 5200000,
+      "currency": "AUD",
+      "source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
+      "participants": [
+        "Investible",
+        "Club Investible",
+        "Rampersand",
+        "Vulpes Investment Management"
+      ],
+      "note": "Rampersand’s 6 April investment note (https://rampersand.substack.com/p/rampersand-investment-notes-jigspace) confirms its follow-on and links contemporary coverage naming the $5.2 million raise. Investible’s 14 April release supplies the explicit Australian-dollar total and participant list. Rampersand’s current portfolio (https://rampersand.vc/portfolio/jigspace) calls the round a bridge. No lead or legal close day was established. Separate from the founder-announced 2021 Series A."
+    },
+    {
+      "startup_id": "startup:jigspace",
       "id": "jigspace-2024-funding-round",
-      "stage": "Funding round (stage not stated)",
+      "stage": "Series B",
       "announced_on": "2024-07-12",
-      "amount_text": "$13 million total; lead contribution explicitly AUD4.4 million",
-      "source": "https://breakthroughvictoria.com/media-releases/media-release-jigspace/",
-      "note": "Total round currency is contextually Australian dollars but not explicitly coded in the inspected text, so it is not normalized. AUD4.4m is the lead cheque, not the total. Stage absent; future job targets are not headcount. Named participants: Breakthrough Victoria (lead), Aura Ventures (participant), Anorak Ventures (participant), Rampersand (participant), Investible (participant), Vulpes (participant), Hugh Bickerstaff (participant). Identities remain unresolved.",
-      "stage_normalised": "Unknown",
+      "amount_text": "A$13 million total (Rampersand); A$4.4 million lead cheque (original lead release)",
+      "source": "https://rampersand.vc/portfolio/jigspace",
+      "note": "Participant Rampersand explicitly reports A$13 million and labels the July 2024 raise Series B. The 12 July date and separate A$4.4 million lead cheque come from the previously reviewed Breakthrough Victoria announcement (https://breakthroughvictoria.com/media-releases/media-release-jigspace/, now redirects). Investible’s 15 July release (https://www.investible.com/blog/jigspace-funding-apple-vision-pro) independently confirms Breakthrough Victoria led and Investible participated. The original Atlas evidence also names Vulpes and Hugh Bickerstaff; these additional participants are retained as historical context, not newly resolved graph identities. The legal closing date was not established.",
+      "stage_normalised": "Series B",
       "lead_investor": "Breakthrough Victoria",
       "participants": [
         "Aura Ventures",
         "Anorak Ventures",
-        "Rampersand"
-      ]
+        "Rampersand",
+        "Investible"
+      ],
+      "amount": 13000000,
+      "currency": "AUD"
     },
     {
       "startup_id": "startup:kimia",
@@ -61455,9 +61553,16 @@
     },
     {
       "startup_id": "startup:jigspace",
-      "title": "JigSpace — Funding round (stage not stated)",
-      "url": "https://breakthroughvictoria.com/media-releases/media-release-jigspace/",
+      "title": "JigSpace — Series B",
+      "url": "https://rampersand.vc/portfolio/jigspace",
       "published_on": "2024-07-12",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:jigspace",
+      "title": "JigSpace — Bridge round (per Rampersand)",
+      "url": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
+      "published_on": "2023-04-06",
       "kind": "funding source"
     },
     {
@@ -62446,6 +62551,7 @@
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
+    "participant 'Club Investible' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Commonwealth Bank of Australia' for round amber-electric-2021-series-b (Amber Electric) has no matching partner lead; participated_in edge skipped",
@@ -62713,6 +62819,7 @@
     "participant 'Visa Ventures' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Visible Ventures' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Vision Creator' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
+    "participant 'Vulpes Investment Management' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'W23' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital Group' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
