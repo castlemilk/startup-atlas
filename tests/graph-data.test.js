@@ -224,6 +224,24 @@ test('reviewed Salesforce Ventures resolves only the explicitly sourced funding 
   assert.equal(related.some(edge => edge.round_id === 'airwallex-2021-series-e1'), false);
 });
 
+test('Airwallex Series H preserves the issuer roster without guessing participant identities', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
+  const id = 'airwallex-2026-series-h';
+  const event = graph.funding_rounds.find(r => r.id === id);
+  assert.deepEqual([event.startup_id, event.announced_on, event.amount, event.currency, event.lead_investor],
+    ['startup:airwallex', '2026-06-25', 320000000, 'USD', 'Addition']);
+  assert.deepEqual(event.participants, [
+    'Baillie Gifford', 'Hummingbird', 'QED Investors',
+    'Accounts advised by T. Rowe Price Associates, Inc.', 'Hedosophia', 'Haun Ventures',
+    'Washington University in St. Louis', 'Amex Ventures',
+  ]);
+  const linked = graph.edges.filter(e => e.round_id === id);
+  assert.ok(linked.some(e => e.from === 'partner:baillie-gifford' && e.to === event.startup_id
+    && e.kind === 'participated_in' && e.source === event.source));
+  assert.ok(!linked.some(e => e.from === 'partner:baillie-gifford' && e.kind === 'led_round'));
+  assert.ok(!linked.some(e => e.from === 'partner:t-rowe-price' && e.kind === 'participated_in'));
+});
+
 test('Airwallex Series C keeps the announced round separate from cumulative funding and valuation bounds', async () => {
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
   const rounds = graph.funding_rounds.filter(r => r.startup_id === 'startup:airwallex');
