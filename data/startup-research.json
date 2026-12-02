@@ -5444,37 +5444,18 @@
       "funding_rounds": [
         {
           "id": "jigspace-2024-funding-round",
-          "stage": "Series B",
+          "stage": "Funding round (stage not stated)",
           "announced_on": "2024-07-12",
-          "amount_text": "A$13 million total (Rampersand); A$4.4 million lead cheque (original lead release)",
-          "source": "https://rampersand.vc/portfolio/jigspace",
-          "note": "Participant Rampersand explicitly reports A$13 million and labels the July 2024 raise Series B. The 12 July date and separate A$4.4 million lead cheque come from the previously reviewed Breakthrough Victoria announcement (https://breakthroughvictoria.com/media-releases/media-release-jigspace/, now redirects). Investible’s 15 July release (https://www.investible.com/blog/jigspace-funding-apple-vision-pro) independently confirms Breakthrough Victoria led and Investible participated. The original Atlas evidence also names Vulpes and Hugh Bickerstaff; these additional participants are retained as historical context, not newly resolved graph identities. The legal closing date was not established.",
-          "stage_normalised": "Series B",
+          "amount_text": "$13 million total; lead contribution explicitly AUD4.4 million",
+          "source": "https://breakthroughvictoria.com/media-releases/media-release-jigspace/",
+          "note": "Total round currency is contextually Australian dollars but not explicitly coded in the inspected text, so it is not normalized. AUD4.4m is the lead cheque, not the total. Stage absent; future job targets are not headcount. Named participants: Breakthrough Victoria (lead), Aura Ventures (participant), Anorak Ventures (participant), Rampersand (participant), Investible (participant), Vulpes (participant), Hugh Bickerstaff (participant). Identities remain unresolved.",
+          "stage_normalised": "Unknown",
           "lead_investor": "Breakthrough Victoria",
           "participants": [
             "Aura Ventures",
             "Anorak Ventures",
-            "Rampersand",
-            "Investible"
-          ],
-          "amount": 13000000,
-          "currency": "AUD"
-        },
-        {
-          "id": "jigspace-2023-bridge",
-          "stage": "Bridge round (per Rampersand)",
-          "stage_normalised": "Bridge",
-          "announced_on": "2023-04-06",
-          "amount": 5200000,
-          "currency": "AUD",
-          "source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
-          "participants": [
-            "Investible",
-            "Club Investible",
-            "Rampersand",
-            "Vulpes Investment Management"
-          ],
-          "note": "Rampersand’s 6 April investment note (https://rampersand.substack.com/p/rampersand-investment-notes-jigspace) confirms its follow-on and links contemporary coverage naming the $5.2 million raise. Investible’s 14 April release supplies the explicit Australian-dollar total and participant list. Rampersand’s current portfolio (https://rampersand.vc/portfolio/jigspace) calls the round a bridge. No lead or legal close day was established. Separate from the founder-announced 2021 Series A."
+            "Rampersand"
+          ]
         },
         {
           "id": "jigspace-2021-series-a",
@@ -12539,7 +12520,16 @@
         },
         {
           "name": "Misha Wakerman",
-          "source": "https://www.atticus.tech/nz/instructions-for-llm-ai"
+          "source": "https://www.atticus.tech/nz/instructions-for-llm-ai",
+          "linkedin": "https://www.linkedin.com/in/misha-wakerman/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from Blackbird's Atticus investment notes)",
+              "url": "https://www.linkedin.com/in/misha-wakerman/",
+              "source": "https://www.blackbird.vc/blog/investment-notes-atticus",
+              "reviewed_at": "2026-12-02"
+            }
+          ]
         },
         {
           "name": "Mitchell Brunton",
@@ -12599,11 +12589,15 @@
       "founders": [
         {
           "name": "Warren Myers",
-          "source": "https://www.aurasos.com/en-us/about"
+          "source": "https://www.aurasos.com/en-us/about",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/warren-myers.png",
+          "photo_source": "https://www.aurasos.com/en-us/about"
         },
         {
           "name": "Ryan Green",
-          "source": "https://www.aurasos.com/en-us/about"
+          "source": "https://www.aurasos.com/en-us/about",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/ryan-green.png",
+          "photo_source": "https://www.aurasos.com/en-us/about"
         },
         {
           "name": "Adam Pantanowitz",
