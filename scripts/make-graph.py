@@ -39,7 +39,8 @@ or renamed, so old readers ignore the new fields):
   ``valid_to`` (ISO dates or ``null``), ``status`` (one of ``current``,
   ``historical``, ``disputed``, ``unknown``) and ``superseded_by`` (the
   replacing relationship's description, or ``null``). A reviewed
-  relationship record (startup or partner ``relationships`` entries) may
+  relationship record (startup or partner ``relationships`` entries, or a
+  partner-profile ``companies`` entry) may
   declare any of these; the builder validates them (parseable dates,
   ``valid_to`` not before ``valid_from``, known status) and derives an
   undeclared status — a past ``valid_to`` or a supersession reads
@@ -387,10 +388,17 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
             # supports kind, since cohort membership is not a portfolio
             # listing and their description already distinguishes them.
             relationship = company.get('relationship', 'Listed in portfolio')
+            # A company entry may declare validity (#71) like a relationship
+            # record; it rides under a private key so the enrichment pass
+            # below can place ``validity`` where undeclared edges carry it.
+            declared = {field: company[field] for field in
+                        ('valid_from', 'valid_to', 'status', 'superseded_by')
+                        if field in company}
             emit({'from': partner_id, 'to': startup_id,
                   'kind': 'listed_in_portfolio' if relationship == 'Listed in portfolio' else 'supports',
                   'description': relationship,
-                  'source': company['source']},
+                  'source': company['source'],
+                  **({'_declared_validity': declared} if declared else {})},
                  company.get('reviewed_at') or partner_verified)
         for sponsor in profile.get('sponsors', []):
             sponsor_id = add('provider', sponsor['name'])
@@ -570,8 +578,9 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
         edge['confidence'] = _score(sources)
         edge['confidence_basis'] = basis
         edge['stale'] = _is_stale(last_verified, today)
+        declared_validity = edge.pop('_declared_validity', None)
         if 'validity' not in edge:
-            edge['validity'] = _edge_validity({}, today)
+            edge['validity'] = _edge_validity(declared_validity or {}, today)
         enriched.append(edge)
     # An article explicitly supplied by a reviewer can enrich the auto-created funding link.
     unique_articles = {(article['startup_id'], article['url']): article for article in articles}
