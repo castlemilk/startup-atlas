@@ -4384,10 +4384,14 @@
           "stage": "Series A",
           "amount": 6000000,
           "currency": "USD",
-          "source": "https://en.wikipedia.org/wiki/TransferWise",
-          "note": "Raised in May 2013, led by Peter Thiel's Valar Ventures. Month precision only in the cited coverage, so no announced_on day is recorded.",
+          "source": "https://www.finextra.com/pressarticle/49781/transferwise-secures-6-million-in-funding",
+          "note": "Finextra published the unedited company funding announcement on 14 May (the contemporaneous TechCrunch timestamp of 13 May 16:04 PDT falls on 14 May UK time). The announcement names Valar Ventures as lead and SV Angel with other existing investors as participants. Names in the historical shareholder list are not automatically added to this round. No exact legal closing day or allocation verified.",
           "stage_normalised": "Series A",
-          "lead_investor": "Valar Ventures"
+          "lead_investor": "Valar Ventures",
+          "announced_on": "2013-05-14",
+          "participants": [
+            "SV Angel"
+          ]
         },
         {
           "id": "wise-2014-series-b",
@@ -4453,14 +4457,21 @@
           "currency": "USD",
           "valuation": 3500000000,
           "valuation_currency": "USD",
-          "source": "https://en.wikipedia.org/wiki/TransferWise",
+          "source": "https://leadedge.com/news/transferwise-is-now-europes-most-valuable-fintech-start-up-with-a-35-billion-valuation/",
           "lead_investors": [
             "Lead Edge Capital",
             "Lone Pine Capital",
             "Vitruvian Partners"
           ],
-          "note": "Secondary investment round in May 2019 at a US$3.5 billion valuation. This was a secondary round — existing shares changing hands, not new primary capital raised by the company. The cited coverage names no lead investor or participating firms for this round. Month precision only in the cited coverage, so no announced_on day is recorded.",
-          "stage_normalised": "Secondary"
+          "note": "Lead Edge’s repost of a contemporaneous co-founder interview confirms the US$292 million share sale at a US$3.5 billion implied valuation, and names all three lead buyers plus the listed participants. The company’s FY2019 report places the transaction in May. No new primary capital entered TransferWise; no exact legal closing date or allocation is asserted.",
+          "stage_normalised": "Secondary",
+          "event_on": "2019-05",
+          "event_on_source": "https://www.moneytoday.ch/fileadmin/documents/moneytoday.ch/PDF/Money/TransferWise-Ltd-Group-annual-report-2019.pdf#page=7",
+          "participants": [
+            "Andreessen Horowitz",
+            "Baillie Gifford",
+            "Funds managed by BlackRock"
+          ]
         },
         {
           "id": "wise-2020-secondary",
@@ -4469,19 +4480,21 @@
           "currency": "USD",
           "valuation": 5000000000,
           "valuation_currency": "USD",
-          "source": "https://en.wikipedia.org/wiki/TransferWise",
-          "note": "Secondary round in July 2020 at a US$5 billion valuation, led by new investor D1 Capital Partners; existing shareholder Lone Pine Capital participated, Vulcan Capital joined, and Baillie Gifford, Fidelity Investments and LocalGlobe were added as shareholders. This was a secondary round — existing shares changing hands, not new primary capital raised by the company. Month precision only in the cited coverage, so no announced_on day is recorded.",
+          "source": "https://ffnews.com/news/transferwise-valuation-jumps-to-5bn-in-319m-secondary-share-sale",
+          "note": "The contemporaneously republished TransferWise statement names Lone Pine Capital and D1 Capital Partners as co-leads, Vulcan Capital as a new buyer, and Baillie Gifford, Fidelity Investments and LocalGlobe as increasing existing holdings. A participating fund’s annual report places completion in July; its market filing corroborates the US$319 million amount and US$5 billion implied valuation (https://www.lse.co.uk/rns/MERI/portfolio-update-naxtbbss0h051oj.html). No primary capital, individual allocations or verified legal closing day.",
           "stage_normalised": "Secondary",
           "lead_investors": [
+            "Lone Pine Capital",
             "D1 Capital Partners"
           ],
           "participants": [
-            "Lone Pine Capital",
             "Vulcan Capital",
             "Baillie Gifford",
             "Fidelity Investments",
             "LocalGlobe"
-          ]
+          ],
+          "event_on": "2020-07",
+          "event_on_source": "https://www.investegate.info/announcement/rns/chrysalis-investments-limited-npv--chry/annual-financial-report/6231121"
         }
       ],
       "logo": "https://castlemilk.github.io/startup-atlas/assets/logos/wise.svg",
