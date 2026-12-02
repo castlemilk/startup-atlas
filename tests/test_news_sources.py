@@ -27,7 +27,11 @@ NEWSROOMS = [
     {'id': 'canva-news', 'name': 'Canva', 'url': 'https://www.canva.com/newsroom/news/'},
     {'id': 'airwallex-news', 'name': 'Airwallex', 'url': 'https://www.airwallex.com/global/newsroom'},
     {'id': 'bugcrowd-news', 'name': 'Bugcrowd', 'url': 'https://www.bugcrowd.com/about/press-releases/'},
-    {'id': 'morse-micro-news', 'name': 'Morse Micro', 'url': 'https://www.morsemicro.com/news'},
+    # Morse Micro was one of the original four newsrooms but was
+    # removed on 2026-12-01 (UTC): its website terms explicitly
+    # prohibit robots/page-scraping, so it sits on a source-use hold
+    # in #213 and must not be an active crawl source. The hold is
+    # pinned by SourceUseHoldTests below.
 ]
 ADDED_NEWSROOMS = [
     # #82 registry expansion, verified live on the companies' own
@@ -188,6 +192,39 @@ class RegistryShapeTests(unittest.TestCase):
         for entry in ADDED_NEWSROOMS:
             with self.subTest(id=entry['id']):
                 self.assertEqual(by_id[entry['id']], entry)
+
+
+# Companies on source-use holds in #213 (bounded review, 2026-11-18):
+# Morse Micro's terms explicitly prohibit automated acquisition,
+# Gilmour Space requires prior written permission for copying, and
+# Quantum Brilliance's rights review is inconclusive. None may be an
+# active crawl source — neither a news-frontier entry nor an approved
+# company-profile seed — until applicable permission evidence exists.
+SOURCE_USE_HOLDS = [
+    ('Morse Micro', 'morsemicro.com'),
+    ('Gilmour Space', 'gspace.com'),
+    ('Quantum Brilliance', 'quantumbrilliance.com'),
+]
+
+
+class SourceUseHoldTests(unittest.TestCase):
+    def test_held_companies_have_no_news_frontier_source(self):
+        for name, host in SOURCE_USE_HOLDS:
+            with self.subTest(company=name):
+                for entry in REGISTRY['sources']:
+                    self.assertNotEqual(
+                        urlsplit(entry['url']).hostname.removeprefix('www.'),
+                        host)
+
+    def test_held_companies_are_not_approved_profile_seeds(self):
+        import csv
+        with open(ROOT / 'data/company-profile-seeds.csv',
+                  newline='') as handle:
+            seeds = {row['partner']: row['approved']
+                     for row in csv.DictReader(handle)}
+        for name, _host in SOURCE_USE_HOLDS:
+            with self.subTest(company=name):
+                self.assertEqual(seeds.get(name), 'no')
 
 
 class FrontierTransport:
