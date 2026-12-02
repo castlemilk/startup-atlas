@@ -22842,6 +22842,58 @@
     },
     {
       "from": "partner:brandon-capital",
+      "to": "startup:advancell",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.advancell.com.au/news/advancell-closes-us-315-million-oversubscribed-series-d-financing-to-advance-targeted-alpha-therapies-and-expand-clinical-and-commercial-manufacturing-infrastructure/",
+      "round_id": "advancell-2026-series-d",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:brandon-capital",
+      "to": "startup:advancell",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.advancell.com.au/news/advancell-successfully-completes-an-oversubscribed-us112m-series-c-financing/",
+      "round_id": "advancell-2025-series-c",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:brandon-capital",
       "to": "startup:aravax",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -57583,6 +57635,68 @@
       "stage_normalised": "Series C"
     },
     {
+      "startup_id": "startup:advancell",
+      "id": "advancell-2025-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2025-02-03",
+      "amount": 112000000,
+      "currency": "USD",
+      "source": "https://www.advancell.com.au/news/advancell-successfully-completes-an-oversubscribed-us112m-series-c-financing/",
+      "lead_investors": [
+        "SV Health Investors",
+        "Sanofi Ventures",
+        "Abingworth",
+        "SymBiosis"
+      ],
+      "participants": [
+        "SV Health Investors",
+        "Sanofi Ventures",
+        "Abingworth",
+        "SymBiosis",
+        "Morningside",
+        "Tenmile",
+        "Brandon Capital"
+      ],
+      "note": "Issuer and participant Brandon Capital report the same US$112 million round on 3 February 2025. The issuer also displays a later page date; the original release dateline is used. The separate legal closing day was not given. Unnamed investors are not resolved."
+    },
+    {
+      "startup_id": "startup:advancell",
+      "id": "advancell-2026-series-d",
+      "stage": "Series D",
+      "stage_normalised": "Series D",
+      "announced_on": "2026-07-15",
+      "amount": 315000000,
+      "currency": "USD",
+      "source": "https://www.advancell.com.au/news/advancell-closes-us-315-million-oversubscribed-series-d-financing-to-advance-targeted-alpha-therapies-and-expand-clinical-and-commercial-manufacturing-infrastructure/",
+      "lead_investor": "Ally Bridge Group",
+      "lead_investors": [
+        "Alpha Wave"
+      ],
+      "participants": [
+        "Ally Bridge Group",
+        "Alpha Wave",
+        "Bain Capital Life Sciences",
+        "Fidelity Management & Research Company",
+        "Funds and accounts advised by T. Rowe Price Associates, Inc.",
+        "Eventide Asset Management",
+        "Velosity Capital",
+        "Morningside",
+        "Eli Lilly and Company",
+        "SV Health Investors",
+        "Sanofi Ventures",
+        "Abingworth",
+        "SymBiosis",
+        "Tenmile",
+        "Brandon Capital",
+        "Piper Heartland",
+        "Catalio Capital Management",
+        "Proto Axiom",
+        "Time BioVentures"
+      ],
+      "note": "The issuer describes Ally Bridge Group as lead and Alpha Wave as co-lead. Brandon Capital confirms its participation. The release says the round had closed by announcement; there is no separately confirmed legal close day. The unnamed sovereign wealth fund and other unnamed shareholders are not resolved."
+    },
+    {
       "startup_id": "startup:airwallex",
       "id": "airwallex-2016-pre-series-a",
       "stage": "Pre-Series A",
@@ -58697,9 +58811,10 @@
       "stage": "Grant award (non-equity)",
       "amount": 950000,
       "currency": "AUD",
-      "source": "https://enarespiratory.com/about/",
-      "note": "Company reports a CUREator grant in 2024. Exact award and disbursement dates were not stated. Kept separate from equity rounds.",
-      "stage_normalised": "Grant"
+      "source": "https://brandoncapital.vc/2024/05/07/funding-australias-future-economy-cureator-deploys-7-21-million-to-propel-local-life-sciences-potential/",
+      "note": "CUREator by Brandon BioCatalyst announced the individual A$950,000 award on 7 May 2024. A$7.21 million is the wider cohort total. Contract and disbursement dates are not established. Separate from equity.",
+      "stage_normalised": "Grant",
+      "announced_on": "2024-05-07"
     },
     {
       "startup_id": "startup:ena-respiratory",
@@ -58730,9 +58845,10 @@
       "stage": "Grant award (non-equity)",
       "amount": 2980000,
       "currency": "AUD",
-      "source": "https://enarespiratory.com/about/",
-      "note": "Company reports Biointelect Venturer funding in 2026. Its news index announces funding on 1 September 2026; disbursement date is unknown. Kept separate from equity rounds.",
-      "stage_normalised": "Grant"
+      "source": "https://enarespiratory.com/ena-respiratory-awarded-biointelect-venturer-funding-to-support-new-study-in-asthma-patients-of-inna-051-nasal-spray-designed-to-protect-against-symptomatic-viral-respiratory-infections/",
+      "note": "The issuer announced its individual A$2.98 million Biointelect Venturer grant on 1 September 2026. Contract and disbursement dates are not established. Separate from equity.",
+      "stage_normalised": "Grant",
+      "announced_on": "2026-09-01"
     },
     {
       "startup_id": "startup:endua",
@@ -60208,6 +60324,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:advancell",
+      "title": "AdvanCell — Series D",
+      "url": "https://www.advancell.com.au/news/advancell-closes-us-315-million-oversubscribed-series-d-financing-to-advance-targeted-alpha-therapies-and-expand-clinical-and-commercial-manufacturing-infrastructure/",
+      "published_on": "2026-07-15",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:advancell",
+      "title": "AdvanCell — Series C",
+      "url": "https://www.advancell.com.au/news/advancell-successfully-completes-an-oversubscribed-us112m-series-c-financing/",
+      "published_on": "2025-02-03",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:airwallex",
       "title": "Airwallex — Series D",
       "url": "https://www.airwallex.com/global/newsroom/airwallex-closes-usd160m-in-record-fundraising-round-to-date",
@@ -60952,8 +61082,8 @@
     {
       "startup_id": "startup:ena-respiratory",
       "title": "ENA Respiratory — Grant award (non-equity)",
-      "url": "https://enarespiratory.com/about/",
-      "published_on": "",
+      "url": "https://brandoncapital.vc/2024/05/07/funding-australias-future-economy-cureator-deploys-7-21-million-to-propel-local-life-sciences-potential/",
+      "published_on": "2024-05-07",
       "kind": "funding source"
     },
     {
@@ -60961,6 +61091,13 @@
       "title": "ENA Respiratory — Series B",
       "url": "https://enarespiratory.com/ena-respiratory-attracts-us22-4m-au34m-to-fund-phase-ii-development-of-inna-051-nasal-spray-designed-to-protect-against-symptomatic-viral-respiratory-infections/",
       "published_on": "2025-10-22",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:ena-respiratory",
+      "title": "ENA Respiratory — Grant award (non-equity)",
+      "url": "https://enarespiratory.com/ena-respiratory-awarded-biointelect-venturer-funding-to-support-new-study-in-asthma-patients-of-inna-051-nasal-spray-designed-to-protect-against-symptomatic-viral-respiratory-infections/",
+      "published_on": "2026-09-01",
       "kind": "funding source"
     },
     {
@@ -62150,11 +62287,14 @@
   "warnings": [
     "lead_investor \"QxBranch founders' investment consortium\" for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ANZi Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Abingworth' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Airbus Ventures' for round q-ctrl-2021-series-b (Q-CTRL) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Alkeon Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Allectus Capital' for round diraq-initial-series-a (Diraq) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Ally Bridge Group' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Archangel Ventures' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
@@ -62199,6 +62339,8 @@
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2019-series-e (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia China' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; led_round edge skipped",
@@ -62206,6 +62348,7 @@
     "lead_investor 'SoftBank Vision Fund 2' for round go1-2021-series-d (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round revolut-2020-series-d (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TDM Growth Partners' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; led_round edge skipped",
@@ -62229,6 +62372,8 @@
     "participant 'AMD' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'ANZi Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'ANZi Ventures' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Abingworth' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Abingworth' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Activant' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -62243,8 +62388,10 @@
     "participant 'Alium Capital Management' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Alkeon Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Allectus Capital' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ally Bridge Group' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Alpha Edison' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Alpha Intelligence Capital' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Altimeter Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Archangel Ventures' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
@@ -62252,6 +62399,7 @@
     "participant 'Athletic Ventures' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Aura Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Black Sheep Capital' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
@@ -62270,6 +62418,7 @@
     "participant 'CM Equity' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Catalio Capital Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -62298,9 +62447,11 @@
     "participant 'Edale Capital' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Venture' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
+    "participant 'Eli Lilly and Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'Eventide Asset Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'FJ Labs' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Fairground' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2016-series-b (Culture Amp) has no matching partner lead; participated_in edge skipped",
@@ -62308,6 +62459,7 @@
     "participant 'Felicis Ventures' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
+    "participant 'Fidelity Management & Research Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'Flu Lab' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
@@ -62316,6 +62468,7 @@
     "participant 'Franklin Templeton' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds SA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
+    "participant 'Funds and accounts advised by T. Rowe Price Associates, Inc.' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Future Fund' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'G Squared' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gates Foundation' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
@@ -62394,6 +62547,8 @@
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Mistletoe, Inc.' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
+    "participant 'Morningside' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Morningside' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Mundi Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
@@ -62418,11 +62573,13 @@
     "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
+    "participant 'Piper Heartland' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Playground Global' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Possible Ventures' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Previously Unavailable' for round cuttable-2025-seed-extension (Cuttable) has no matching partner lead; participated_in edge skipped",
+    "participant 'Proto Axiom' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC Ventures' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Qatar Investment Authority' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -62450,10 +62607,14 @@
     "participant 'SOSV' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'SPARX Asset Management' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'SV Health Investors' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Salus Ventures' for round arkeus-2023-seed (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Salus Ventures' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Salus Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Salus Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sanofi Ventures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Schroders Capital' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Scully Foundation' for round gheorg-scully-foundation-safe (Gheorg) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia Capital China' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -62478,6 +62639,8 @@
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Superhero Capital' for round cactos-2022-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'SymBiosis' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates, Inc.' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -62494,6 +62657,8 @@
     "participant 'Tencent' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tenmile' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tenmile' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Tesi' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'The Melt' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
@@ -62503,6 +62668,7 @@
     "participant 'Tiger Global Management' for round revolut-2024-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
+    "participant 'Time BioVentures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Trampoline' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Transition Level Investments' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Trinity Ventures' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; participated_in edge skipped",
@@ -62515,6 +62681,7 @@
     "participant 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'University of New South Wales' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
+    "participant 'Velosity Capital' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Vetamer Capital' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",

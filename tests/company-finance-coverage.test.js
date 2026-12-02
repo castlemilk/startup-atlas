@@ -3,7 +3,7 @@ import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {filterCompanies, indexCompanies} from '../web/atlas-exploration.js';
 import {gapScopes, inventory, regressions} from '../scripts/company-finance-coverage.mjs';
-import {comparableEvent, fundingPlotGaps} from '../web/treemap-model.js';
+import {comparableEvent, companyFigure, fundingPlotGaps} from '../web/treemap-model.js';
 
 const source = 'https://example.com/evidence';
 const company = (id, profile_facts = []) => ({id:`startup:${id}`, kind:'startup', profile_facts});
@@ -139,4 +139,32 @@ test('issuer headquarters place Rainstick and Totex in Australia without inventi
   assert.deepEqual(ready.get(ids[1]).currencies, []);
   const totex = graph.entities.find(entity => entity.id === ids[1]);
   assert.match(totex.profile_facts.find(f => f.label === 'Operating headquarters').value, /Dallas/);
+});
+
+test('ENA grants plot as grants, while AdvanCell has distinct Series C and D events', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const enaId = 'startup:ena-respiratory', advId = 'startup:advancell';
+  const rounds = id => graph.funding_rounds.filter(round => round.startup_id === id);
+  const record = (id, suffix) => rounds(id).find(round => round.id.endsWith(suffix));
+  for (const [suffix, day, amount, stage] of [
+    ['2024-cureator-grant', '2024-05-07', 950000, 'Grant'],
+    ['2026-biointelect-grant', '2026-09-01', 2980000, 'Grant'],
+    ['2025-series-b', '2025-10-22', 34000000, 'Series B'],
+  ]) {
+    const round = record(enaId, suffix);
+    assert.deepEqual([round.announced_on, round.amount, round.currency, round.stage_normalised],
+      [day, amount, 'AUD', stage]);
+    assert.ok(comparableEvent(round, 'funding'));
+  }
+  const filtered = filterCompanies(graph.entities, indexCompanies(graph), {countries:['AU']});
+  const ena = filtered.find(entity => entity.id === enaId);
+  const tile = companyFigure(graph, ena, 'funding', 'AUD');
+  assert.equal(tile.event.id, 'ena-respiratory-2026-biointelect-grant');
+  assert.equal(tile.event.stage_normalised, 'Grant');
+  assert.deepEqual(rounds(advId).map(({announced_on, amount, currency}) => [announced_on, amount, currency]).sort(),
+    [['2025-02-03', 112000000, 'USD'], ['2026-07-15', 315000000, 'USD']]);
+  assert.deepEqual(record(advId, 'series-c').lead_investors,
+    ['SV Health Investors', 'Sanofi Ventures', 'Abingworth', 'SymBiosis']);
+  assert.equal(record(advId, 'series-d').lead_investor, 'Ally Bridge Group');
+  assert.deepEqual(record(advId, 'series-d').lead_investors, ['Alpha Wave']);
 });
