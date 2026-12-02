@@ -44,6 +44,7 @@ import subprocess
 import urllib.error
 import urllib.parse
 import urllib.request
+import uuid
 from pathlib import Path
 
 from atlas_corpus import CorpusError, S3Client  # noqa: F401  (re-exported for callers)
@@ -211,12 +212,12 @@ class GCSClient:
         return self._cached_token
 
     def _request(self, method, key, body=b'', content_type=None,
-                 bucket=None, media=False):
+                 bucket=None, media=False, upload_type='media'):
         bucket = bucket or self.bucket
         encoded = urllib.parse.quote(key, safe='')
         if method == 'POST':
             url = (f'{self._upload_base}/b/{bucket}/o'
-                   f'?uploadType=media&name={encoded}')
+                   f'?uploadType={upload_type}&name={encoded}')
         elif media:
             url = (f'{self._api_base}/storage/v1/b/{bucket}/o/{encoded}'
                    f'?alt=media')
@@ -271,6 +272,23 @@ class GCSClient:
         return self.put_object(
             key, json.dumps(obj, indent=2) + '\n', 'application/json'
         )
+
+    def put_json_with_cache_control(self, key, obj, cache_control):
+        """Upload JSON and its caching metadata as a single object generation."""
+        data = (json.dumps(obj, indent=2) + '\n').encode('utf-8')
+        metadata = json.dumps({
+            'name': key, 'contentType': 'application/json',
+            'cacheControl': cache_control,
+        }).encode('utf-8')
+        boundary = f'atlas-{uuid.uuid4().hex}'
+        delim = f'--{boundary}'.encode('ascii')
+        body = (delim + b'\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n'
+                + metadata + b'\r\n' + delim
+                + b'\r\nContent-Type: application/json\r\n\r\n' + data
+                + b'\r\n' + delim + b'--\r\n')
+        self._request('POST', key, body, f'multipart/related; boundary={boundary}',
+                      upload_type='multipart')
+        return {'key': key, 'sha256': _sha256_hex(data), 'bytes': len(data)}
 
     def get_object(self, key):
         status, body = self._request('GET', key, media=True)

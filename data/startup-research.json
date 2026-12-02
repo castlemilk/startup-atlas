@@ -4238,9 +4238,11 @@
           "stage": "Equity crowdfunding",
           "amount": 2250000,
           "currency": "AUD",
-          "note": "Australian intermediary OnMarket reports the December 2025 offer closed fully funded with 938 investors. The intermediary is not identified as an investor. Day and investor identities are not verified.",
+          "note": "Australian intermediary OnMarket reports the A$2.25 million equity crowdfunding offer closed fully funded in December 2025, with 938 investors. The date has month precision only and describes the offer close, not a public funding announcement. The intermediary is not identified as an investor; individual investors are not verified.",
           "source": "https://www.onmarket.com.au/for-companies/past-transactions/",
-          "stage_normalised": "Crowdfunding"
+          "stage_normalised": "Crowdfunding",
+          "event_on": "2025-12",
+          "event_on_source": "https://www.onmarket.com.au/for-companies/past-transactions/"
         }
       ],
       "articles": [

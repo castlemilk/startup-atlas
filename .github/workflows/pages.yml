@@ -93,6 +93,14 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_graph.py'
           python3 -m unittest discover -s tests -p 'test_query_parquet.py'
           python3 -m unittest tests.test_live_index.ReviewedValuationInputTests
+      - name: Check atomic live-index pointer publication
+        if: steps.changes.outputs.data == 'true'
+        env:
+          ATLAS_PR_BASE: ${{ steps.changes.outputs.base }}
+        run: |
+          if git diff --name-only "$ATLAS_PR_BASE" HEAD | grep -E '^(scripts/(atlas_gcp|build_live_index)|tests/test_(atlas_gcp|live_index))\.py$' >/dev/null; then
+            python3 -m unittest tests.test_atlas_gcp
+          fi
       - name: Install site dependencies for web checks
         # The web tests import root devDependencies (accessibility.test.js
         # imports jsdom), but the full install step below only runs on main

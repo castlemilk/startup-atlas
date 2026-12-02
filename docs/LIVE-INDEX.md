@@ -75,9 +75,11 @@ live-index --publish`:
   corpus with those files).
 - Rebuilds only when the reviewed manifest sha256 changed; otherwise exits
   0 with "index up to date".
-- Writes `v1/<version>/` (9 Parquet tables + manifest) and swaps
-  `latest.json` last. Versions are immutable and content-addressed
-  (`<UTC>-<short sha>`); rollback is rewriting the pointer.
+- Writes the immutable Parquet tables and manifest under `v1/<version>/`, then swaps
+  `latest.json` last. On GCS the pointer bytes and `Cache-Control: no-cache`
+  metadata are uploaded together. A later metadata patch is too late if a
+  public reader already received the default one-hour cache policy. Versions
+  are content-addressed (`<UTC>-<short sha>`); rollback is rewriting the pointer.
 
 Local use: `python3 scripts/build_live_index.py --corpus-dir data --out
 live-index` (no credentials needed; add `--publish` with env set to upload).

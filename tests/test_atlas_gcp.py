@@ -13,6 +13,7 @@ import tempfile
 import threading
 import unittest
 import urllib.parse
+from email.parser import BytesParser
 from pathlib import Path
 
 STAGING = Path(__file__).resolve().parents[1]
@@ -72,7 +73,20 @@ class GcsStubHandler(http.server.BaseHTTPRequestHandler):
             return
         if self._maybe_fail_once():
             return
-        type(self).store[self._key_from_path()] = body
+        key = self._key_from_path()
+        if 'uploadType=multipart' in self.path:
+            parts = BytesParser().parsebytes(
+                ('Content-Type: ' + self.headers['Content-Type'] + '\r\n\r\n').encode() + body)
+            meta_part, media_part = parts.get_payload()
+            meta = json.loads(meta_part.get_payload(decode=True))
+            assert meta['name'] == key
+            assert media_part.get_content_type() == meta['contentType']
+            assert meta['cacheControl']
+            type(self).metadata[key] = meta
+            body = media_part.get_payload(decode=True)
+        else:
+            type(self).metadata.pop(key, None)
+        type(self).store[key] = body
         self.send_response(200)
         self.send_header('Content-Type', 'application/json')
         payload = json.dumps({'name': self._key_from_path()}).encode()
@@ -275,6 +289,7 @@ class GCSClientTests(unittest.TestCase):
 
     def setUp(self):
         GcsStubHandler.store.clear()
+        GcsStubHandler.metadata.clear()
         GcsStubHandler.requests.clear()
         GcsStubHandler.fail_once_with.clear()
         config = gcp.GCSConfig(
@@ -305,6 +320,20 @@ class GCSClientTests(unittest.TestCase):
     def test_put_json_and_get_json(self):
         self.client.put_json('latest.json', {'version': 'v1'})
         self.assertEqual(self.client.get_json('latest.json'), {'version': 'v1'})
+
+    def test_mutable_json_generation_includes_cache_control_in_first_write(self):
+        pointer = {'version': 'fresh'}
+        receipt = self.client.put_json_with_cache_control(
+            'latest.json', pointer, 'no-cache')
+        expected = (json.dumps(pointer, indent=2) + '\n').encode()
+        self.assertEqual(receipt['bytes'], len(expected))
+        self.assertEqual(GcsStubHandler.store['latest.json'], expected)
+        self.assertEqual(GcsStubHandler.metadata['latest.json'], {
+            'name': 'latest.json', 'contentType': 'application/json',
+            'cacheControl': 'no-cache',
+        })
+        self.assertEqual([r['method'] for r in GcsStubHandler.requests], ['POST'])
+        self.assertIn('uploadType=multipart', GcsStubHandler.requests[0]['path'])
 
     def test_set_cache_control_patches_metadata(self):
         result = self.client.set_cache_control('latest.json', 'no-cache')

@@ -157,6 +157,9 @@ check_range() {
     run python3 -m unittest discover -s tests -p 'test_graph.py'
     run_parquet_tests
     run python3 -m unittest tests.test_live_index.ReviewedValuationInputTests
+    if echo "$paths" | grep -Eq '^(scripts/(atlas_gcp|build_live_index)|tests/test_(atlas_gcp|live_index))\.py$'; then
+      run python3 -m unittest tests.test_atlas_gcp tests.test_live_index
+    fi
     if echo "$paths" | grep -Eq '^data/(review-queue|review-gating)\.json$'; then
       run python3 -m unittest tests.test_review_gating tests.test_review_queue
     fi
