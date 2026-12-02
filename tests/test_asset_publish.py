@@ -297,21 +297,37 @@ class PublishTests(unittest.TestCase):
         records.write_text(json.dumps({"startups": [{"name": "Example Co", "founders": [
             {"name": "Kristo Käärmann", "source": "https://example.com/team"},
             {"name": "Jeremy O’Brien", "source": "https://example.com/team"}]}]}))
-        for name, subject, data in (("Kristo Käärmann", "person:kristo-k-rmann", None),
-                                    ("Jeremy O’Brien", "person:jeremy-o-brien", png(3, 3))):
+        for name, subject, data in (("Kristo Käärmann", "person:kristo-kaarmann", None),
+                                    ("Jeremy O’Brien", "person:jeremy-obrien", png(3, 3))):
             receipt = self.stage(data=data, source=provenance(
                 subject_id=subject, role="portrait", source_kind="labelled-portrait"))
             status, result = self.run_publish(receipt, name, subject, "portrait")
             self.assertEqual(status, 0, result)
         founders = json.loads(records.read_text())["startups"][0]["founders"]
         self.assertEqual(founders[0]["photo_url"],
-                         publish.SITE_ORIGIN + "/assets/portraits/kristo-k-rmann.png")
+                         publish.SITE_ORIGIN + "/assets/portraits/kristo-kaarmann.png")
         self.assertEqual(founders[1]["photo_url"],
-                         publish.SITE_ORIGIN + "/assets/portraits/jeremy-o-brien.png")
+                         publish.SITE_ORIGIN + "/assets/portraits/jeremy-obrien.png")
         self.assertTrue((self.repo / "web" / "assets" / "portraits" /
-                         "kristo-k-rmann.png").exists())
+                         "kristo-kaarmann.png").exists())
         self.assertTrue((self.repo / "web" / "assets" / "portraits" /
-                         "jeremy-o-brien.png").exists())
+                         "jeremy-obrien.png").exists())
+
+    def test_slugify_transliterates_diacritics_to_canonical_person_slugs(self):
+        # The canonical person:<slug> ids come from scripts/make-graph.py's
+        # NFKD slug; publish_asset.slugify must derive the same slug or the
+        # canonical-subject check refuses every diacritic name.
+        for name, slug in (("Frédéric Barthelet", "frederic-barthelet"),
+                           ("Frédéric de Gombert", "frederic-de-gombert"),
+                           ("Loïc Estier", "loic-estier"),
+                           ("Kristo Käärmann", "kristo-kaarmann"),
+                           ("Sébastien Beyet", "sebastien-beyet"),
+                           ("Timothée Peter", "timothee-peter"),
+                           ("Jeremy O’Brien", "jeremy-obrien"),
+                           ("Sam Sample", "sam-sample")):
+            self.assertEqual(publish.slugify(name), slug, name)
+        with self.assertRaises(publish.PublishError):
+            publish.slugify("中文")
 
     def test_founder_selection_updates_only_the_named_reviewed_startup(self):
         path = self.repo / "data" / "startup-research.json"

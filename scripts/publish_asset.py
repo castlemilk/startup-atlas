@@ -34,6 +34,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,7 +66,16 @@ def fail(message):
 
 
 def slugify(name):
-    slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    # Transliterate before slugging, exactly as the canonical slug in
+    # scripts/make-graph.py (and entity_resolution.py) does: NFKD
+    # decomposition with the non-ASCII marks dropped turns "Frédéric" into
+    # "frederic", so a founder portrait's file slug equals its canonical
+    # person:<slug> id. Without this step each accented letter became a
+    # separator ("fr-d-ric-barthelet") and the canonical-subject check in
+    # publish() refused every diacritic name.
+    folded = unicodedata.normalize("NFKD", name).encode(
+        "ascii", "ignore").decode("ascii")
+    slug = re.sub(r"[^a-z0-9]+", "-", folded.lower()).strip("-")
     if not SLUG.fullmatch(slug):
         fail(f"Cannot derive a safe file slug from name {name!r}.")
     return slug
