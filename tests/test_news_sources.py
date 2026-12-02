@@ -162,6 +162,24 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.endua.com/news'},
     {'id': 'mga-thermal-news', 'name': 'MGA Thermal',
      'url': 'https://mgathermal.com/newsroom/all'},
+    # Tenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): AdvanCell's listing is titled "AdvanCell | Cancer
+    # Research & Treatment News" and carries its own releases,
+    # including "AdvanCell Closes US $315 Million Oversubscribed
+    # Series D Financing" (15 Jul 2026); ENA Respiratory's listing
+    # is titled "News – ENA Respiratory" (heading "Press Releases")
+    # and carries its own releases, including its AUD $2,980,000
+    # Biointelect Venturer funding announcement (1 Sep 2026).
+    # Abyss Solutions, Terria, StrongRoom AI and 90 Seconds were
+    # checked and deliberately not added: Abyss's /news redirects
+    # to its homepage, Terria's /news is an "Insights" blog,
+    # StrongRoom AI's /news is a mixed blog with no entries after
+    # Feb 2025, and 90 Seconds' /news redirects to its blog.
+    {'id': 'advancell-news', 'name': 'AdvanCell',
+     'url': 'https://www.advancell.com.au/news'},
+    {'id': 'ena-respiratory-news', 'name': 'ENA Respiratory',
+     'url': 'https://enarespiratory.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
