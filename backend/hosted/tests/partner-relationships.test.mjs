@@ -76,6 +76,29 @@ test('hosted validator rejects malformed logo and linkedin fields', async () => 
     { ...record, linkedin: 'https://example.com/company/example-fund', linkedin_source: 'https://fund.example.com/' }), { code: 'VALIDATION_ERROR' });
 });
 
+test('hosted validator accepts relationship validity declarations (#71)', async () => {
+  const mock = provider(), client = new GitHubCatalogue('test-token-not-real', mock);
+  const bounded = await client.validatePartner('Example Fund',
+    { ...record, relationships: [{ ...relationship, valid_from: '2020-01-01', valid_to: '2025-12-31', status: 'historical' }] });
+  assert.equal(bounded.name, 'Example Fund');
+  const superseded = await client.validatePartner('Example Fund',
+    { ...record, relationships: [{ ...relationship, superseded_by: 'member_of_network to partner:example-network-2' }] });
+  assert.equal(superseded.name, 'Example Fund');
+});
+
+test('hosted validator rejects malformed relationship validity declarations (#71)', async () => {
+  const mock = provider(), client = new GitHubCatalogue('test-token-not-real', mock);
+  for (const bad of [
+    { valid_from: '2026-02-30' },
+    { valid_from: 'not-a-date' },
+    { valid_from: '2025-01-01', valid_to: '2024-12-31' },
+    { status: 'active' },
+    { superseded_by: '   ' },
+    { superseded_by: 'x'.repeat(301) },
+  ]) await assert.rejects(client.validatePartner('Example Fund',
+    { ...record, relationships: [{ ...relationship, ...bad }] }), { code: 'VALIDATION_ERROR' });
+});
+
 test('hosted validator rejects malformed relationships and aliases', async () => {
   const mock = provider(), client = new GitHubCatalogue('test-token-not-real', mock);
   await assert.rejects(client.validatePartner('Example Fund',

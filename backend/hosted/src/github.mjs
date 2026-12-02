@@ -36,8 +36,10 @@ function partnerUpdate(reviewed, name, record) {
 // Optional partner-record fields beyond the four reviewed metadata fields
 // (docs/KG-CONNECTIVE-TISSUE.md §3): `aliases` (other names the partner is
 // known by) and `relationships` (typed links to other entities:
-// {type, target, note, source} plus optional reviewed_at;
-// `member_of_network` is the first type). The coverage programme adds
+// {type, target, note, source} plus optional reviewed_at and the #71
+// validity declaration — valid_from / valid_to / status / superseded_by —
+// under the same rules the graph builder and the hosted startup record
+// enforce; `member_of_network` is the first type). The coverage programme adds
 // `logo` / `linkedin` (the firm's own logo asset and LinkedIn company
 // page), each with a mandatory `*_source` companion naming the page the
 // value was verified on — the founder photo_url/photo_source convention
@@ -45,7 +47,8 @@ function partnerUpdate(reviewed, name, record) {
 // not an invalid record.
 const PARTNER_OPTIONAL_KEYS = ['aliases', 'relationships', 'logo', 'logo_source', 'linkedin', 'linkedin_source'];
 const PARTNER_RELATIONSHIP_TYPES = ['member_of_network'];
-const PARTNER_RELATIONSHIP_KEYS = ['type', 'target', 'note', 'source', 'reviewed_at'];
+const PARTNER_RELATIONSHIP_KEYS = ['type', 'target', 'note', 'source', 'reviewed_at', 'valid_from', 'valid_to', 'status', 'superseded_by'];
+const PARTNER_VALIDITY_STATUSES = ['current', 'historical', 'disputed', 'unknown'];
 const PARTNER_CANONICAL_ID = /^[a-z]+:[a-z0-9][a-z0-9-]*$/;
 function validatePartnerOptionalFields(record) {
   if (record.aliases !== undefined && (!Array.isArray(record.aliases) || record.aliases.length > 10 || record.aliases.some(a => typeof a !== 'string' || !a.trim() || a.length > 200)))
@@ -73,7 +76,7 @@ function validatePartnerOptionalFields(record) {
     throw new ServiceError('VALIDATION_ERROR', 'relationships must be an array of at most 10 entries.');
   for (const item of record.relationships) {
     if (!item || Array.isArray(item) || typeof item !== 'object' || Object.keys(item).some(k => !PARTNER_RELATIONSHIP_KEYS.includes(k)))
-      throw new ServiceError('VALIDATION_ERROR', 'Each relationship must contain only type, target, note, source and optional reviewed_at.');
+      throw new ServiceError('VALIDATION_ERROR', 'Each relationship must contain only type, target, note, source and optional reviewed_at, valid_from, valid_to, status and superseded_by.');
     if (!PARTNER_RELATIONSHIP_TYPES.includes(item.type))
       throw new ServiceError('VALIDATION_ERROR', 'Each relationship type must be one of: ' + PARTNER_RELATIONSHIP_TYPES.join(', ') + '.');
     if (typeof item.target !== 'string' || !PARTNER_CANONICAL_ID.test(item.target))
@@ -84,6 +87,21 @@ function validatePartnerOptionalFields(record) {
     catch { throw new ServiceError('VALIDATION_ERROR', 'Each relationship source must be an HTTPS URL without credentials.'); }
     if (item.reviewed_at !== undefined && (typeof item.reviewed_at !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(item.reviewed_at) || Number.isNaN(Date.parse(item.reviewed_at + 'T00:00:00Z')) || new Date(item.reviewed_at + 'T00:00:00Z').toISOString().slice(0, 10) !== item.reviewed_at))
       throw new ServiceError('VALIDATION_ERROR', 'Each relationship reviewed_at must be a valid YYYY-MM-DD date.');
+    // Validity declaration (#71): the same rules scripts/make-graph.py
+    // enforces when it turns the entry into an edge — parseable bounds,
+    // valid_to not before valid_from, a known status, and a non-empty
+    // supersession reference. An undeclared entry stays valid and reads
+    // as explicit `unknown` in the graph, never as current.
+    for (const bound of ['valid_from', 'valid_to']) {
+      if (item[bound] !== undefined && (typeof item[bound] !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(item[bound]) || Number.isNaN(Date.parse(item[bound] + 'T00:00:00Z')) || new Date(item[bound] + 'T00:00:00Z').toISOString().slice(0, 10) !== item[bound]))
+        throw new ServiceError('VALIDATION_ERROR', `Each relationship ${bound} must be a valid YYYY-MM-DD date.`);
+    }
+    if (item.valid_from !== undefined && item.valid_to !== undefined && item.valid_to < item.valid_from)
+      throw new ServiceError('VALIDATION_ERROR', 'Each relationship valid_to must not precede valid_from.');
+    if (item.status !== undefined && !PARTNER_VALIDITY_STATUSES.includes(item.status))
+      throw new ServiceError('VALIDATION_ERROR', 'Each relationship status must be one of: ' + PARTNER_VALIDITY_STATUSES.join(', ') + '.');
+    if (item.superseded_by !== undefined && (typeof item.superseded_by !== 'string' || !item.superseded_by.trim() || item.superseded_by.length > 300))
+      throw new ServiceError('VALIDATION_ERROR', 'Each relationship superseded_by must be a non-empty description of up to 300 characters.');
   }
 }
 function validatePartnerRecord(name, record) {
