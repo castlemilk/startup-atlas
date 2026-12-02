@@ -602,7 +602,12 @@ on the regenerated graph. PR and Pages checks fail if a retained company
 leaves its previous country facet, including a move to another country
 or to the distinct Multiple headquarters bucket, or stops being plottable
 in a previously supported currency. Denominator increases and a city
-correction within the same country alone never fail that check.
+correction within the same country alone never fail that check. The check
+also protects individual funding IDs: a retained startup cannot lose an
+already plotted round, or lose an incomplete round that was still present
+on its profile and in the review backlog. For example, replaying removal of
+Airwallex's undated 2017 Series A leaves its other USD rounds plottable but
+must still fail. Filling the missing date on the same ID remains valid.
 Review a justified reclassification or removal explicitly with its evidence
 rather than retaining a false figure to satisfy the guard. Coverage checks
 reuse the UI predicates and need only Node and the local graph; no network,

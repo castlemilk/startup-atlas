@@ -110,6 +110,33 @@ test('Airwallex Series D cannot silently disappear while its other USD rounds re
   assert.deepEqual(regressions(before, inventory(add)), []);
 });
 
+test('a sourced but unplottable earlier round cannot silently vanish from a retained profile', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'airwallex-2017-series-a';
+  const original = graph.funding_rounds.find(event => event.id === id);
+  assert.equal(original.startup_id, 'startup:airwallex');
+  // Replay the reviewed 2 December miss even if a later audit recovers the date.
+  const target = {...original, announced_on: null};
+  graph.funding_rounds = graph.funding_rounds.map(event => event.id === id ? target : event);
+  assert.equal(comparableEvent(target, 'funding'), false);
+  const before = inventory(graph);
+  const without = graph.funding_rounds.filter(event => event.id !== id);
+  const unrelated = {...target, id:'unrelated-airwallex-round', announced_on:'2017-05-01'};
+  assert.deepEqual(regressions(before, inventory({...graph, funding_rounds:[...without, unrelated]})),
+    ['startup:airwallex: no longer has recorded funding round airwallex-2017-series-a']);
+  assert.deepEqual(regressions(before, inventory({...graph,
+    funding_rounds:[...without, {...target, startup_id:'startup:canva'}],
+  })), ['startup:airwallex: no longer has recorded funding round airwallex-2017-series-a']);
+  // The same exact ID can become plottable without being treated as replaced.
+  assert.deepEqual(regressions(before, inventory({...graph,
+    funding_rounds:[...without, {...unrelated, id}],
+  })), []);
+  // Identity removal/merge belongs to a different review gate.
+  assert.deepEqual(regressions(before, inventory({...graph, funding_rounds:without,
+    entities:graph.entities.filter(entity => entity.id !== target.startup_id),
+  })), []);
+});
+
 test('MGA Thermal and Endua appear in Australia with sourced AUD events, not inferred equity', () => {
   const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
   const ids = ['startup:endua', 'startup:mga-thermal'];

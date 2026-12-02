@@ -8,18 +8,33 @@ import { comparableEvent, fundingPlotGaps } from '../web/treemap-model.js';
 export function inventory(graph) {
   const dimensions = indexCompanies(graph);
   const rounds = new Map();
+  const recorded = new Map();
+  const unplottable = new Map();
   for (const round of graph.funding_rounds ?? []) {
-    if (!dimensions.has(round.startup_id) || !comparableEvent(round, 'funding')) continue;
+    if (!dimensions.has(round.startup_id)) continue;
+    const hasId = typeof round.id === 'string' && round.id.trim();
+    const plottable = comparableEvent(round, 'funding');
+    if (hasId) {
+      if (!recorded.has(round.startup_id)) recorded.set(round.startup_id, new Set());
+      recorded.get(round.startup_id).add(round.id);
+      if (!plottable) {
+        if (!unplottable.has(round.startup_id)) unplottable.set(round.startup_id, new Set());
+        unplottable.get(round.startup_id).add(round.id);
+      }
+    }
+    if (!plottable) continue;
     if (!rounds.has(round.startup_id)) rounds.set(round.startup_id, new Map());
     const companyRounds = rounds.get(round.startup_id);
     if (!companyRounds.has(round.currency)) companyRounds.set(round.currency, new Set());
-    if (typeof round.id === 'string' && round.id.trim()) {
+    if (hasId) {
       companyRounds.get(round.currency).add(round.id);
     }
   }
   return new Map([...dimensions].map(([id, {country}]) => {
     const roundIds = rounds.get(id) ?? new Map();
-    return [id, {country, currencies:[...roundIds.keys()].sort(), roundIds}];
+    return [id, {country, currencies:[...roundIds.keys()].sort(), roundIds,
+      recordedRoundIds: recorded.get(id) ?? new Set(),
+      unplottableRoundIds: unplottable.get(id) ?? new Set()}];
   }));
 }
 
@@ -64,6 +79,12 @@ export function regressions(before, after) {
     if (prior.country && !next.country) lost.push(`${id}: no longer selectable by headquarters`);
     else if (prior.country && prior.country !== next.country) {
       lost.push(`${id}: headquarters filter changed from ${prior.country} to ${next.country}`);
+    }
+    // Incomplete events remain profile evidence and backlog entries even when invisible to the treemap.
+    for (const roundId of prior.unplottableRoundIds) {
+      if (!next.recordedRoundIds.has(roundId)) {
+        lost.push(`${id}: no longer has recorded funding round ${roundId}`);
+      }
     }
     for (const currency of prior.currencies) {
       if (!next.currencies.includes(currency)) {
