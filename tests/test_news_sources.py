@@ -149,7 +149,7 @@ ADDED_NEWSROOMS = [
     # "Latest news") was read live on 2026-12-02 and carries its
     # own press releases, including its CSIRO India-Australia TCC
     # grant release (24 Nov 2026); MGA Thermal's listing is titled
-    # "Company News | MGA Thermal" and carries its own releases,
+    # "MGA Thermal News & Resources | Industrial Heat" and carries its own releases,
     # including "Energy Storage Innovator MGA Thermal Secures
     # AUD $17M to Accelerate Decarbonisation of Heavy Industry"
     # (13 Mar 2026). Loam Bio, Cortical Labs, JigSpace, Go1,
@@ -161,7 +161,7 @@ ADDED_NEWSROOMS = [
     {'id': 'endua-news', 'name': 'Endua',
      'url': 'https://www.endua.com/news'},
     {'id': 'mga-thermal-news', 'name': 'MGA Thermal',
-     'url': 'https://mgathermal.com/news'},
+     'url': 'https://mgathermal.com/newsroom/all'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
@@ -517,6 +517,50 @@ class UluuNewswireReplayTests(unittest.TestCase):
         self.assertTrue(first['review_required'])
         self.assertEqual(first['publication_date_state'], 'missing')
         self.assertEqual(second['url'], home + '/industry-growth')
+
+
+class MgaThermalNewsroomReplayTests(unittest.TestCase):
+    def test_corrected_newsroom_recovers_issuer_funding_release(self):
+        # Reduced public-read fixture, 2026-12-02. The retired route really
+        # returned 404; this transport replays observations without I/O.
+        old = 'https://mgathermal.com/news'
+        listing = 'https://mgathermal.com/newsroom/all'
+        funding = ('https://mgathermal.com/newsroom-posts/'
+                   'energy-storage-innovator-mga-thermal-secures-aud-17m-to-accelerate-decarbonisation-of-heavy-industry')
+        listing_body = (
+            '<a href="/newsroom-posts/website">New company website</a>'
+            f'<a href="{funding}">MGA Thermal announces A$17 million funding</a>'
+            '<a href="https://external.example/funding">MGA Thermal funding</a>'
+        ).encode()
+        release = (b'<title>MGA Thermal announces A$17 million funding</title>'
+                   b'<p>MGA Thermal secured AUD $17 million in new investment.</p>')
+
+        def replay(registry):
+            calls = []
+            class Offline:
+                def request(self, url, host):
+                    calls.append((url, host))
+                    fixtures = {old: (404, b''), listing: (200, listing_body),
+                                funding: (200, release)}
+                    status, body = fixtures[url]
+                    return status, {'Content-Type': 'text/html'}, body, url
+
+            outcome = crawl.crawl_startup_news(
+                registry, types.SimpleNamespace(only=['mga-thermal-news'], limit=1, follow=1),
+                Offline(), startups=[{'name': 'MGA Thermal', 'website': 'https://mgathermal.com/'}])
+            return outcome, calls
+
+        prior, calls = replay({'sources': [{'id': 'mga-thermal-news', 'name': 'MGA Thermal', 'url': old}]})
+        self.assertEqual(calls, [(old, 'mgathermal.com')])
+        self.assertEqual(prior['coverage']['fetch_status'], 'none_succeeded')
+        self.assertEqual(prior['candidates'], [])
+        revised, calls = replay(REGISTRY)
+        self.assertEqual(calls, [(listing, 'mgathermal.com'), (funding, 'mgathermal.com')])
+        [candidate] = revised['candidates']
+        self.assertEqual(candidate['url'], funding)
+        self.assertEqual(candidate['startup'], 'MGA Thermal')
+        self.assertEqual(candidate['attribution'], 'source-newsroom')
+        self.assertTrue(candidate['review_required'])
 
 
 if __name__ == '__main__':
