@@ -16727,6 +16727,15 @@
       "website": "https://www.cloudflare.com",
       "source": "https://www.usv.com/portfolio/company/cloudflare",
       "founded_year": 2009,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, United States",
+          "source": "https://www.cloudflare.com/about/",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
       "listing": {
         "status": "unknown"
       },
@@ -16956,6 +16965,15 @@
       "website": "https://www.cxnpl.com",
       "source": "https://www.squarepeg.vc/portfolio/constantinople",
       "founded_year": 2022,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.cxnpl.com/about-us/why-constantinople",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -21147,6 +21165,58 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:constantinople",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.hsfkramer.com/news/2024-03/herbert-smith-freehills-advises-constantinople-on-its-a50-million-series-a-capital-raise",
+      "round_id": "constantinople-2024-series-a",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:constantinople",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-constantinople",
+      "round_id": "constantinople-2023-seed",
+      "validity": {
+        "valid_from": "2023-05-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -28987,6 +29057,32 @@
     {
       "from": "partner:square-peg",
       "to": "startup:constantinople",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-constantinople",
+      "round_id": "constantinople-2023-seed",
+      "validity": {
+        "valid_from": "2023-05-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:constantinople",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.squarepeg.vc/portfolio/constantinople",
@@ -29008,6 +29104,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:constantinople",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.hsfkramer.com/news/2024-03/herbert-smith-freehills-advises-constantinople-on-its-a50-million-series-a-capital-raise",
+      "round_id": "constantinople-2024-series-a",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:square-peg",
@@ -59598,6 +59720,41 @@
       "stage_normalised": "Grant"
     },
     {
+      "startup_id": "startup:constantinople",
+      "id": "constantinople-2023-seed",
+      "stage": "Seed",
+      "announced_on": "2023-05-16",
+      "amount_text": "A$32 million",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-constantinople",
+      "note": "Date is the lead investor’s published disclosure, not a legal close date.",
+      "amount": 32000000,
+      "currency": "AUD",
+      "lead_investor": "Square Peg Capital",
+      "participants": [
+        "Airtree Ventures",
+        "Great Southern Bank"
+      ],
+      "stage_normalised": "Seed"
+    },
+    {
+      "startup_id": "startup:constantinople",
+      "id": "constantinople-2024-series-a",
+      "stage": "Series A",
+      "event_on": "2024-04",
+      "event_on_source": "https://www.gunder.com/en/news-insights/client-news/prosus-ventures-leads-dollar33m-series-a-financing-of-constantinople",
+      "amount_text": "A$50 million",
+      "source": "https://www.hsfkramer.com/news/2024-03/herbert-smith-freehills-advises-constantinople-on-its-a50-million-series-a-capital-raise",
+      "note": "Issuer counsel confirms the AUD amount, lead and named participants. Prosus counsel’s April 8 disclosure corroborates the event (https://www.gunder.com/en/news-insights/client-news/prosus-ventures-leads-dollar33m-series-a-financing-of-constantinople); public reporting differs on the exact announcement day, so retain month precision only.",
+      "amount": 50000000,
+      "currency": "AUD",
+      "lead_investor": "Prosus Ventures",
+      "participants": [
+        "Square Peg Capital",
+        "Airtree Ventures"
+      ],
+      "stage_normalised": "Series A"
+    },
+    {
       "startup_id": "startup:countercurrent",
       "id": "countercurrent-2026-02-pre-seed",
       "stage": "Pre-Seed",
@@ -62089,6 +62246,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:constantinople",
+      "title": "Constantinople — Series A",
+      "url": "https://www.hsfkramer.com/news/2024-03/herbert-smith-freehills-advises-constantinople-on-its-a50-million-series-a-capital-raise",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:constantinople",
+      "title": "Constantinople — Seed",
+      "url": "https://www.squarepeg.vc/blog/investment-notes-constantinople",
+      "published_on": "2023-05-16",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:countercurrent",
       "title": "CounterCurrent announces a Southern Ocean routing trial aboard Douglas Mawson",
       "url": "https://countercurrent.ai/news/2025-10-22-aurora/",
@@ -63641,6 +63812,7 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
@@ -63791,6 +63963,7 @@
     "participant 'Global Founders Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi Partners' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gravity VC' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Great Southern Bank' for round constantinople-2023-seed (Constantinople) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks Capital' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
