@@ -1273,6 +1273,19 @@ test('Australian company and founder professional links retain their evidence an
   }
 });
 
+test('Goterra distinguishes June administration, July liquidation and August notice publication', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const company = graph.entities.find(row => row.id === 'startup:goterra');
+  const facts = new Map(company.profile_facts.map(row => [row.key, row]));
+  assert.match(facts.get('administration-event').value, /3 June 2026/);
+  const liquidation = facts.get('liquidation-resolution');
+  assert.equal(liquidation.label, 'Creditors’ voluntary liquidation');
+  assert.match(liquidation.value, /^8 July 2026: Goterra Pty Ltd \(ACN 612 974 688\)/);
+  assert.match(liquidation.value, /published the notice on 20 August 2026/);
+  assert.match(liquidation.source, /^https:\/\/publishednotices\.asic\.gov\.au\//);
+  assert.ok(!graph.funding_rounds.some(round => round.startup_id === company.id && /liquidation/i.test(round.stage ?? '')));
+});
+
 test('Goterra retains the sourced crowdfunding close month without a guessed announcement day', async () => {
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
   const row = graph.funding_rounds.find(r => r.id === 'goterra-2025-equity-crowdfunding');
