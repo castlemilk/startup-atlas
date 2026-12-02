@@ -26,7 +26,10 @@
   priced equity stage), not a guess.
 - Opportunity ``deadline`` + controlled status: ``deadline`` is an ISO
   date or null, extracted only when exactly one date parses unambiguously
-  from the status text. Controlled status vocabulary: Open, Closing soon,
+  from the status text — or, when the status carries no date, from an
+  explicit whole-opportunity closing-date statement in the limits text
+  (``parse_limits_deadline``; stream/round-qualified dates and non-closing
+  dates in limits never count). Controlled status vocabulary: Open, Closing soon,
   Closed, Check intake, Eligibility review, Partner required,
   Apply / verify, Unknown. The controlled value goes in the NEW field
   ``status_controlled``; ``status`` itself keeps the original free text
@@ -104,6 +107,19 @@ _ISO_DATE_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
 # Two streams/rounds in one status line means a date belongs to one of them,
 # not to the opportunity as a whole: refuse the deadline.
 _MULTI_STREAM_RE = re.compile(r"\bStream\s+[A-Z]\b.*\bStream\s+[A-Z]\b", re.IGNORECASE)
+
+# A limits sentence qualifies its date when it names the stream or round the
+# date belongs to: that date is not the opportunity's deadline either.
+_STREAM_OR_ROUND_RE = re.compile(r"\bStream\s+[A-Z]\b|\bRound\s+\d+\b", re.IGNORECASE)
+
+# Explicit whole-opportunity closing-date statements in limits text. Only
+# these two phrasings count: a date that merely appears in limits (a terms
+# change taking effect, a cohort opening, a notification date) is not a
+# deadline, however date-like it looks.
+_LIMITS_CLOSING_RES = (
+    re.compile(r"closing\s+date\s+is\s+(?:" + _DATE_RE.pattern + r")", re.IGNORECASE),
+    re.compile(r"\bcloses\s+(?:on\s+)?(?:" + _DATE_RE.pattern + r")", re.IGNORECASE),
+)
 
 
 def parse_hq(value):
@@ -204,6 +220,39 @@ def parse_deadline(text):
     return next(iter(found)).isoformat()
 
 
+def parse_limits_deadline(text):
+    """Extract an ISO deadline from an explicit closing-date statement in
+    an opportunity's limits text.
+
+    Some programmes record their closing date only in limits ("The listed
+    closing date is 30 June 2027") while the status line carries no date.
+    Returns the date only when exactly one unqualified closing-date
+    statement parses: a sentence naming a stream or round states that
+    stream's date, not the opportunity's, and any other date in limits
+    (an opening, an effective date, a notification date) is not a
+    deadline at all. Several distinct closing dates refuse, as does an
+    invalid date.
+    """
+    if not text or not isinstance(text, str):
+        return None
+    if _MULTI_STREAM_RE.search(text):
+        return None
+    found = set()
+    for sentence in re.split(r"[.;]\s+", text):
+        if _STREAM_OR_ROUND_RE.search(sentence):
+            continue
+        for pattern in _LIMITS_CLOSING_RES:
+            for day, month, year in pattern.findall(sentence):
+                try:
+                    found.add(date(int(year), _MONTHS[month.lower().rstrip('.')],
+                                   int(day)))
+                except ValueError:
+                    return None
+    if len(found) != 1:
+        return None
+    return next(iter(found)).isoformat()
+
+
 def map_status(text):
     """Map free-text opportunity status to the controlled vocabulary."""
     if not text or not isinstance(text, str):
@@ -295,6 +344,14 @@ def backfill(research_path, catalogue_path, dry_run=False, additions_path=None):
         original = opportunity.get('status_text') or opportunity.get('status', '')
         status = map_status(original)
         deadline = parse_deadline(original)
+        if deadline is None:
+            # The status line carries no date; a few programmes state their
+            # closing date only in limits. Only an explicit, unqualified
+            # closing-date statement there counts (see parse_limits_deadline).
+            deadline = parse_limits_deadline(opportunity.get('limits'))
+            if deadline is not None:
+                report['opportunities'].setdefault(
+                    'deadline_from_limits', []).append(opportunity['id'])
         if not dry_run:
             opportunity.pop('status_text', None)
             opportunity['status'] = original
