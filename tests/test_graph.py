@@ -433,3 +433,51 @@ class GraphTests(unittest.TestCase):
         t=Transport();args=types.SimpleNamespace(only=[],limit=0,follow=1)
         crawl.crawl_startup_news({'sources':[{'id':'example','name':'Example','url':'https://example.com/news'}]},args,t)
         self.assertEqual(t.calls,['https://example.com/news','https://example.com/funding'])
+    def test_published_graph_edges_all_carry_evidence_and_validity(self):
+        # #71 (DATA-03) acceptance: every published material relationship
+        # identifies evidence and an explicit validity status, and invalid
+        # endpoint types or unsourced factual edges fail validation. The
+        # builder tests above pin construction; this pins the published
+        # graph itself, so a data-side regression cannot silently ship an
+        # unsourced, unstatused or malformed-validity edge.
+        import datetime
+        published=json.loads((ROOT/'data'/'graph.json').read_text(encoding='utf-8'))
+        entity_ids={entity['id'] for entity in published['entities']}
+        allowed_pairs={
+            'co_founder':{('person','person')},
+            'founded':{('person','startup')},
+            'integrates_with':{('startup','provider')},
+            'led_round':{('partner','startup')},
+            'listed_in_portfolio':{('partner','startup'),('startup','partner')},
+            'member_of_network':{('partner','partner')},
+            'offers':{('provider','programme')},
+            'participated_in':{('partner','startup'),('startup','partner')},
+            'programme_relationship':{('provider','partner')},
+            'subsidiary_of':{('startup','startup')},
+            'supports':{('partner','startup'),('startup','partner')},
+            'supports_programme':{('provider','partner')},
+            'team_member':{('person','partner')},
+        }
+        self.assertTrue(published['edges'])
+        for edge in published['edges']:
+            with self.subTest(edge=edge):
+                self.assertIn(edge['kind'],allowed_pairs)
+                self.assertIn(edge['from'],entity_ids)
+                self.assertIn(edge['to'],entity_ids)
+                self.assertNotEqual(edge['from'],edge['to'])
+                pair=(edge['from'].split(':')[0],edge['to'].split(':')[0])
+                self.assertIn(pair,allowed_pairs[edge['kind']])
+                self.assertTrue((edge.get('source') or '').strip())
+                validity=edge.get('validity') or {}
+                self.assertIn(validity.get('status'),
+                              ('current','historical','unknown','disputed'))
+                for field in ('valid_from','valid_to'):
+                    value=validity.get(field)
+                    if value is not None:
+                        datetime.date.fromisoformat(value)
+                if validity.get('valid_from') and validity.get('valid_to'):
+                    self.assertLessEqual(validity['valid_from'],validity['valid_to'])
+                superseded_by=validity.get('superseded_by')
+                if superseded_by is not None:
+                    self.assertTrue(superseded_by.strip())
+                    self.assertEqual(validity['status'],'historical')
