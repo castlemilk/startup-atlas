@@ -256,6 +256,16 @@ are identity evidence and sources for subsequent review, not asset approvals.
 No asset hosts were added. This changes eligibility for future company-profile
 and portrait collection only; it does not fetch or publish any image.
 
+On 2 December 2026, three verified company websites were recorded as
+disabled, not as new allowlist entries. [Askable's website terms, §2](https://www.askable.com/legal/terms-of-use)
+prohibit automated access and extraction on both its main and Labs sites.
+[Blinq's website terms](https://blinq.me/legal/website-terms-of-use)
+expressly prohibit automated extraction. [Brighte's website terms, §7](https://brighte.com.au/support/website-terms)
+restrict copying beyond personal viewing; its source remains disabled for
+the capture and retention workflow. These are source-specific holds, not
+profile deletions. Use independently permitted publications for evidence,
+and do not treat the company's logo or portrait as licensed.
+
 ### Branded artwork in company navigation
 
 With explicitly enabled company logo capture, placement in a header or nav is
