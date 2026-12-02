@@ -1281,3 +1281,20 @@ test('Wise Series A and later secondary transactions retain distinct evidence an
     assert.match(row.note, /no (?:new )?primary capital/i);
   }
 });
+
+test('Crawl-review company socials retain their issuer evidence, not founder accounts', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  for (const [id, source, urls] of [
+    ['startup:crosscourtai', 'https://crosscourtai.com/', ['https://www.linkedin.com/company/crosscourtai/']],
+    ['startup:draper', 'https://draper.chat/contact', ['https://www.linkedin.com/company/draper-chat', 'https://x.com/DraperChat']],
+    ['startup:gheorg', 'https://www.gheorg.com/', ['https://www.linkedin.com/company/gheorg/']],
+    ['startup:guin', 'https://www.guin.ai/about', ['https://www.linkedin.com/company/guin-ai', 'https://www.youtube.com/@Guin_ai']]
+  ]) {
+    const company = graph.entities.find(row => row.id === id);
+    assert.ok(company, id);
+    for (const url of urls) {
+      assert.equal(company.socials.filter(row => row.url === url && row.source === source).length, 1, url);
+    }
+    assert.ok(company.socials.every(row => !/linkedin\.com\/in\//i.test(row.url)), id);
+  }
+});
