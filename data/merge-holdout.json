@@ -1763,6 +1763,28 @@
    "decided_at": "2026-11-29T21:37:23Z"
   },
   {
+   "queue_id": "merge:startup:uhg-acquired",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:uhg-acquired",
+    "kind": "startup",
+    "name": "uhg acquired",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:chope-acquired",
+    "kind": "startup",
+    "name": "Chope Acquired",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.65,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-02T20:39:56Z"
+  },
+  {
    "queue_id": "merge:startup:uluu",
    "label": "same",
    "subject": {

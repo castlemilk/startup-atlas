@@ -1,10 +1,10 @@
 # Merge matcher holdout (#88)
 
-Labelled set: every decided `merge` entry in `data/review-queue.json`, frozen in `data/merge-holdout.json` (78 pairs: 62 same-entity, 16 distinct). Regenerate with `python3 scripts/build_merge_holdout.py`, re-measure with `npm run report:merge-holdout`.
+Labelled set: every decided `merge` entry in `data/review-queue.json`, frozen in `data/merge-holdout.json` (82 pairs: 64 same-entity, 18 distinct). Regenerate with `python3 scripts/build_merge_holdout.py`, re-measure with `npm run report:merge-holdout`.
 
 | Metric | Value |
 | --- | --- |
-| Band precision (proposed pairs that are truly the same entity) | 79.5% (62/78) |
+| Band precision (proposed pairs that are truly the same entity) | 78.0% (64/82) |
 | Review rate (labelled pairs proposed at all) | 100.0% |
 | Same-entity recall (same pairs proposed) | 100.0% |
 | Auto-merges in replay | 0 |
