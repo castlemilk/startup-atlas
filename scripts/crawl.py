@@ -3065,9 +3065,13 @@ def crawl_company_profiles(startups, args, transport, progress=None):
         if row.get('kind') == 'company-profile')
     result['coverage']['founder_social_card_observations'] = sum(
         row.get('kind') == 'founder-social-card' for row in result['candidates'])
-    result['coverage']['profile_headshot_bindings']=sum(
-        1 for row in result['candidates']
-        if row.get('kind')=='people' and row.get('headshot_candidate'))
+    bindings_by_kind = dict.fromkeys(('people', 'professional-bio'), 0)
+    for row in result['candidates']:
+        if row.get('headshot_candidate'):
+            kind = row['kind']
+            bindings_by_kind[kind] = bindings_by_kind.get(kind, 0) + 1
+    result['coverage']['profile_headshot_bindings'] = sum(bindings_by_kind.values())
+    result['coverage']['profile_headshot_bindings_by_kind'] = bindings_by_kind
     result['warning']='Research-only page observations, not verified company profiles or headshots. Review each subject, role, social link and asset provenance before publication. No image or social destination is fetched by default.'
     if getattr(args, 'stage_company_logos', False):
         logo_sources = [{**row, 'pages': row['pages'][:1], 'asset_hosts': asset_hosts[row['name']]}
