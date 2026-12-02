@@ -43,7 +43,7 @@ RULES = {
             'tests/analytics.test.js', 'tests/build-modules.test.js',
            'tests/accessibility.test.js', 'tests/browser-transport.test.js',
            'tests/release-manifest.test.js'),
-    'collection': ('scripts/crawl.py', 'scripts/crawl_gap_report.py', 'scripts/publish_crawl_corpus.py',
+    'collection': ('data/startup-news-sources.json', 'scripts/crawl.py', 'scripts/crawl_gap_report.py', 'scripts/publish_crawl_corpus.py',
                    'scripts/run_scoped_collection.py', 'scripts/*company*profile*.py',
                    'scripts/*company*metadata*.py', 'scripts/*early_investments.py', 'scripts/collection_coverage.py',
                    'scripts/crawl_coverage_ledger.py',
