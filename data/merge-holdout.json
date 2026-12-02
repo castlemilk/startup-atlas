@@ -1235,6 +1235,50 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:alloy-robotics",
+   "label": "same",
+   "subject": {
+    "id": "startup:alloy-robotics",
+    "kind": "startup",
+    "name": "Alloy Robotics",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:alloy",
+    "kind": "startup",
+    "name": "Alloy",
+    "identity_key": "usealloy.ai",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:amber",
+   "label": "same",
+   "subject": {
+    "id": "startup:amber",
+    "kind": "startup",
+    "name": "Amber",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:amber-electric",
+    "kind": "startup",
+    "name": "Amber Electric",
+    "identity_key": "amber.com.au",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
    "queue_id": "merge:startup:andromeda",
    "label": "same",
    "subject": {
@@ -1257,6 +1301,72 @@
    "decided_at": "2026-11-26T21:38:42Z"
   },
   {
+   "queue_id": "merge:startup:apollo-shield",
+   "label": "same",
+   "subject": {
+    "id": "startup:apollo-shield",
+    "kind": "startup",
+    "name": "Apollo Shield",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:apolloshield",
+    "kind": "startup",
+    "name": "ApolloShield",
+    "identity_key": "apolloshield.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.82,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:ask-nicely",
+   "label": "same",
+   "subject": {
+    "id": "startup:ask-nicely",
+    "kind": "startup",
+    "name": "Ask Nicely",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:asknicely",
+    "kind": "startup",
+    "name": "AskNicely",
+    "identity_key": "asknicely.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.81,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:athena",
+   "label": "same",
+   "subject": {
+    "id": "startup:athena",
+    "kind": "startup",
+    "name": "Athena",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:athena-home-loans",
+    "kind": "startup",
+    "name": "Athena Home Loans",
+    "identity_key": "athena.com.au",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
    "queue_id": "merge:startup:bridge-the-gap-to-space-gilmour-space-australian-sovereign-rocket-and-satellite-company",
    "label": "same",
    "subject": {
@@ -1277,6 +1387,72 @@
    "proposed_basis": "name-similarity",
    "decided_by": "dogbox-review-loop",
    "decided_at": "2026-11-23T10:45:38Z"
+  },
+  {
+   "queue_id": "merge:startup:calreply-acquired",
+   "label": "same",
+   "subject": {
+    "id": "startup:calreply-acquired",
+    "kind": "startup",
+    "name": "Calreply Acquired",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:calreply",
+    "kind": "startup",
+    "name": "CalReply",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:caregp",
+   "label": "same",
+   "subject": {
+    "id": "startup:caregp",
+    "kind": "startup",
+    "name": "Caregp",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:care-gp",
+    "kind": "startup",
+    "name": "Care GP",
+    "identity_key": "caregp.com.au",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.78,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:chope-acquired",
+   "label": "same",
+   "subject": {
+    "id": "startup:chope-acquired",
+    "kind": "startup",
+    "name": "Chope Acquired",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:chope",
+    "kind": "startup",
+    "name": "Chope",
+    "identity_key": "chope.co",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
   },
   {
    "queue_id": "merge:startup:decarbonise-the-planet-uluu-material-that-replaces-plasticbetter-for-the-planet-built-for-scale",
@@ -1475,6 +1651,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "dogbox-review-loop",
    "decided_at": "2026-11-23T10:45:38Z"
+  },
+  {
+   "queue_id": "merge:startup:secure-code-warrior",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:secure-code-warrior",
+    "kind": "startup",
+    "name": "secure code warrior",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:code",
+    "kind": "startup",
+    "name": "Code",
+    "identity_key": "getcode.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-01T23:39:25Z"
   },
   {
    "queue_id": "merge:startup:totex",
