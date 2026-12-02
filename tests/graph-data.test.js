@@ -1298,3 +1298,24 @@ test('Crawl-review company socials retain their issuer evidence, not founder acc
     assert.ok(company.socials.every(row => !/linkedin\.com\/in\//i.test(row.url)), id);
   }
 });
+
+test('Wise Series E keeps the dated investor announcement separate from a legal close', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const id = 'wise-2017-series-e';
+  const matches = graph.funding_rounds.filter(row => row.id === id);
+  assert.equal(matches.length, 1);
+  const [round] = matches;
+  assert.equal(round.startup_id, 'startup:wise');
+  assert.equal(round.stage, 'Series E');
+  assert.equal(round.announced_on, '2017-11-02');
+  assert.equal(round.event_on, undefined);
+  assert.equal(round.amount, 280000000);
+  assert.equal(round.currency, 'USD');
+  assert.match(round.source, /^https:\/\/medium\.com\/ivpvc\//);
+  assert.match(round.note, /primary and secondary split is unverified/);
+  const links = graph.edges.filter(edge => edge.round_id === id);
+  assert.deepEqual(links.filter(e => e.kind === 'led_round').map(e => e.from).sort(),
+    ['partner:ivp', 'partner:old-mutual-global-investors']);
+  assert.deepEqual(links.filter(e => e.kind === 'participated_in').map(e => e.from).sort(),
+    ['partner:mitsui-co', 'partner:sapphire-ventures', 'partner:world-innovation-lab']);
+});
