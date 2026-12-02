@@ -1081,6 +1081,28 @@
    "decided_at": "2026-11-25T00:25:43Z"
   },
   {
+   "queue_id": "merge:partner:tenity-singapore-pte-ltd",
+   "label": "same",
+   "subject": {
+    "id": "partner:tenity-singapore-pte-ltd",
+    "kind": "partner",
+    "name": "Tenity Singapore Pte Ltd",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "partner:tenity",
+    "kind": "partner",
+    "name": "Tenity",
+    "identity_key": "tenity.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-02T01:40:30Z"
+  },
+  {
    "queue_id": "merge:partner:uncork-capital",
    "label": "same",
    "subject": {
@@ -1323,6 +1345,28 @@
    "decided_at": "2026-12-01T23:39:25Z"
   },
   {
+   "queue_id": "merge:startup:arinex",
+   "label": "same",
+   "subject": {
+    "id": "startup:arinex",
+    "kind": "startup",
+    "name": "Arinex",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:arinex-live",
+    "kind": "startup",
+    "name": "Arinex Live",
+    "identity_key": "arinexlive.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-02T01:40:30Z"
+  },
+  {
    "queue_id": "merge:startup:ask-nicely",
    "label": "same",
    "subject": {
@@ -1453,6 +1497,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:circular",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:circular",
+    "kind": "startup",
+    "name": "circular",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:circular-sourcing",
+    "kind": "startup",
+    "name": "Circular Sourcing",
+    "identity_key": "circularsourcing.world",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-02T01:40:30Z"
   },
   {
    "queue_id": "merge:startup:decarbonise-the-planet-uluu-material-that-replaces-plasticbetter-for-the-planet-built-for-scale",
