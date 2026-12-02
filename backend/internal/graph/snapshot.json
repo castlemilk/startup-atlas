@@ -21064,6 +21064,32 @@
     },
     {
       "from": "partner:baillie-gifford",
+      "to": "startup:airwallex",
+      "kind": "participated_in",
+      "description": "Participated in Series H round",
+      "source": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+      "round_id": "airwallex-2026-series-h",
+      "validity": {
+        "valid_from": "2026-06-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:baillie-gifford",
       "to": "startup:psiquantum",
       "kind": "participated_in",
       "description": "Participated in Series C round",
@@ -58313,10 +58339,20 @@
       "currency": "USD",
       "valuation": 11000000000,
       "valuation_currency": "USD",
-      "note": "Announced valuation; historical, not a current valuation. The round was led by Addition.",
+      "note": "Airwallex names Addition as lead and eight participating investor labels. Its footnote specifies accounts advised by T. Rowe Price Associates, Inc.; no legal fund vehicle or individual allocation is asserted. The announced valuation is historical, not current.",
       "source": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
       "stage_normalised": "Series H",
-      "lead_investor": "Addition"
+      "lead_investor": "Addition",
+      "participants": [
+        "Baillie Gifford",
+        "Hummingbird",
+        "QED Investors",
+        "Accounts advised by T. Rowe Price Associates, Inc.",
+        "Hedosophia",
+        "Haun Ventures",
+        "Washington University in St. Louis",
+        "Amex Ventures"
+      ]
     },
     {
       "startup_id": "startup:alloovium",
@@ -62775,6 +62811,7 @@
     "participant 'ANZi Ventures' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Abingworth' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Abingworth' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Accounts advised by T. Rowe Price Associates, Inc.' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Activant' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -62794,6 +62831,7 @@
     "participant 'Alpha Intelligence Capital' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Altimeter Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
+    "participant 'Amex Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Archangel Ventures' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Arm' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -62896,6 +62934,8 @@
     "participant 'Grok Ventures' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'HESTA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Harry Uffindell' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
+    "participant 'Haun Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hedosophia' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Hermitage Capital' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse Capital' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -62916,6 +62956,7 @@
     "participant 'Hostplus' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'Huashan Capital One' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'HubSpot Ventures' for round blinq-2025-series-a (Blinq) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hummingbird' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hyundai Motor Group' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
@@ -62982,6 +63023,7 @@
     "participant 'Possible Ventures' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Previously Unavailable' for round cuttable-2025-seed-extension (Cuttable) has no matching partner lead; participated_in edge skipped",
     "participant 'Proto Axiom' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'QED Investors' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC Ventures' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Qatar Investment Authority' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -63094,6 +63136,7 @@
     "participant 'Vulpes Investment Management' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'W23' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Washington University in St. Louis' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital Group' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Yu Liu' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped"
