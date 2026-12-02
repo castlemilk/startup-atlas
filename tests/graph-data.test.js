@@ -1262,3 +1262,22 @@ test('Goterra retains the sourced crowdfunding close month without a guessed ann
   assert.equal(row.event_on_source, 'https://www.onmarket.com.au/for-companies/past-transactions/');
   assert.ok(!row.announced_on && !row.lead_investor && !row.participants?.length);
 });
+
+test('Wise Series A and later secondary transactions retain distinct evidence and roles', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const rounds = new Map(graph.funding_rounds.filter(r => r.startup_id === 'startup:wise').map(r => [r.id, r]));
+  const a = rounds.get('wise-2013-series-a');
+  assert.deepEqual([a.stage_normalised, a.announced_on, a.amount, a.lead_investor, a.participants],
+    ['Series A', '2013-05-14', 6000000, 'Valar Ventures', ['SV Angel']]);
+  const earlier = rounds.get('wise-2019-secondary'), later = rounds.get('wise-2020-secondary');
+  assert.deepEqual([earlier.event_on, earlier.amount, earlier.valuation], ['2019-05', 292000000, 3500000000]);
+  assert.deepEqual([later.event_on, later.amount, later.valuation], ['2020-07', 319000000, 5000000000]);
+  assert.deepEqual(later.lead_investors, ['Lone Pine Capital', 'D1 Capital Partners']);
+  assert.ok(!later.participants.includes('Lone Pine Capital'));
+  for (const row of [earlier, later]) {
+    assert.equal(row.stage_normalised, 'Secondary');
+    assert.equal(row.currency, 'USD');
+    assert.ok(!row.announced_on && row.event_on_source);
+    assert.match(row.note, /no (?:new )?primary capital/i);
+  }
+});
