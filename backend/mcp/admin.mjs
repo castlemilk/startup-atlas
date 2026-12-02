@@ -28,6 +28,8 @@ const SESSION_TTL_MS = 12 * 60 * 60 * 1000;
 const LOGIN_TTL_MS = 10 * 60 * 1000;
 const QUEUE_PATH = 'data/review-queue.json';
 const GATING_PATH = 'data/review-gating.json';
+/** GitHub Contents API serves and accepts file content only up to 1 MiB. */
+export const CONTENTS_API_LIMIT_BYTES = 1024 * 1024;
 
 const base64url = buffer => Buffer.from(buffer).toString('base64url');
 const randomToken = (bytes = 32) => base64url(randomBytes(bytes));
@@ -95,13 +97,35 @@ export class QueueFileStore {
     const response = await this.fetchImpl(url, { method: 'GET', headers: this.headers(), redirect: 'manual' });
     if (!response.ok) await this.throwForResponse(response, `reading ${filePath}`);
     const body = await response.json();
-    const text = Buffer.from(String(body.content ?? '').replace(/\n/g, ''), 'base64').toString('utf8');
+    let text;
+    if (body.content) {
+      text = Buffer.from(String(body.content).replace(/\n/g, ''), 'base64').toString('utf8');
+    } else {
+      // The Contents API returns no content (encoding "none") for files
+      // over 1 MiB — e.g. data/review-queue.json crossed that limit on
+      // 2 Dec 2026 and every admin read failed with STORAGE_ERROR
+      // (issues #969/#980). The Git Blobs API serves the same blob at
+      // any size, keyed by the sha the Contents response still reports.
+      if (!body.sha) fail('GITHUB_ERROR', `GitHub returned no content and no blob sha for ${filePath}; the file could not be read.`, 502);
+      const blobUrl = `${this.apiBase}/repos/${this.repo}/git/blobs/${body.sha}`;
+      const blobResponse = await this.fetchImpl(blobUrl, { method: 'GET', headers: this.headers(), redirect: 'manual' });
+      if (!blobResponse.ok) await this.throwForResponse(blobResponse, `reading the blob for ${filePath}`);
+      const blob = await blobResponse.json();
+      text = Buffer.from(String(blob.content ?? '').replace(/\n/g, ''), 'base64').toString('utf8');
+    }
     return { data: JSON.parse(text), sha: body.sha, source: 'github' };
   }
 
   /** Write a JSON file back with a commit message. One attempt only. */
   async saveJson(filePath, data, sha, message) {
     if (!this.token) fail('GITHUB_TOKEN_MISSING', 'ATLAS_GITHUB_TOKEN is not configured, so decisions cannot be written back. The panel is read-only.', 503);
+    const text = JSON.stringify(data, null, 2) + '\n';
+    // The Contents API also refuses writes over 1 MiB; once a queue file
+    // crosses the limit, decisions must go through the Git Data API or
+    // the queue becomes read-only in practice (issues #969/#980).
+    if (Buffer.byteLength(text, 'utf8') > CONTENTS_API_LIMIT_BYTES) {
+      return this.saveJsonViaGitData(filePath, text, sha, message);
+    }
     const url = `${this.apiBase}/repos/${this.repo}/contents/${filePath}`;
     const response = await this.fetchImpl(url, {
       method: 'PUT',
@@ -111,12 +135,56 @@ export class QueueFileStore {
         message,
         branch: this.branch,
         sha,
-        content: Buffer.from(JSON.stringify(data, null, 2) + '\n', 'utf8').toString('base64'),
+        content: Buffer.from(text, 'utf8').toString('base64'),
       }),
     });
     if (!response.ok) await this.throwForResponse(response, `writing ${filePath}`);
     const body = await response.json();
     return { commit: body.commit?.sha ?? null };
+  }
+
+  /**
+   * Large-file write via the Git Data API (blob → tree → commit → ref).
+   * Preserves the Contents path's conflict discipline: the write only
+   * lands if the file's current blob sha still equals the sha the caller
+   * read, and the ref update is not forced, so a competing commit in
+   * between surfaces as QUEUE_CONFLICT instead of being overwritten.
+   */
+  async saveJsonViaGitData(filePath, text, sha, message) {
+    const api = async (method, suffix, payload, what) => {
+      const response = await this.fetchImpl(`${this.apiBase}/repos/${this.repo}${suffix}`, {
+        method,
+        headers: this.headers(),
+        redirect: 'manual',
+        ...(payload === undefined ? {} : { body: JSON.stringify(payload) }),
+      });
+      if (!response.ok) await this.throwForResponse(response, what);
+      return response.json();
+    };
+    // Conflict pre-check: the Contents metadata read still reports the
+    // blob sha for oversized files even though it withholds content.
+    const meta = await api('GET', `/contents/${filePath}?ref=${encodeURIComponent(this.branch)}`, undefined, `reading ${filePath}`);
+    if (sha && meta.sha && meta.sha !== sha) {
+      fail('QUEUE_CONFLICT', `GitHub rejected the write to ${filePath} — the file changed since it was read. Reload the queue and decide again; nothing was written twice.`, 409);
+    }
+    const blob = await api('POST', '/git/blobs', {
+      content: Buffer.from(text, 'utf8').toString('base64'),
+      encoding: 'base64',
+    }, `creating a blob for ${filePath}`);
+    const ref = await api('GET', `/git/ref/heads/${this.branch}`, undefined, `reading the ${this.branch} ref`);
+    const headCommitSha = ref.object?.sha;
+    const headCommit = await api('GET', `/git/commits/${headCommitSha}`, undefined, `reading the ${this.branch} head commit`);
+    const tree = await api('POST', '/git/trees', {
+      base_tree: headCommit.tree?.sha,
+      tree: [{ path: filePath, mode: '100644', type: 'blob', sha: blob.sha }],
+    }, `creating a tree for ${filePath}`);
+    const commit = await api('POST', '/git/commits', {
+      message,
+      tree: tree.sha,
+      parents: [headCommitSha],
+    }, `creating a commit for ${filePath}`);
+    await api('PATCH', `/git/refs/heads/${this.branch}`, { sha: commit.sha, force: false }, `updating the ${this.branch} ref`);
+    return { commit: commit.sha };
   }
 }
 
