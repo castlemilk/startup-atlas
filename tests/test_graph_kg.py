@@ -254,6 +254,46 @@ class BackfillMappingTests(unittest.TestCase):
         self.assertIsNone(backfill.parse_deadline('2026 applications closed'))
         self.assertIsNone(backfill.parse_deadline('Closes 31 February 2026'))
 
+    def test_limits_deadline_parse(self):
+        # The Ignite Program NT (funding-finder) record states its closing
+        # date only in limits; the status line is just "Check intake".
+        self.assertEqual(
+            backfill.parse_limits_deadline(
+                'Planning provides an A$2,000 voucher; creation may provide '
+                'up to A$15,000 for an MVP. The listed closing date is '
+                '30 June 2027; confirm the current round.'),
+            '2027-06-30')
+        self.assertEqual(
+            backfill.parse_limits_deadline('Applications closes on 4 February 2027.'),
+            '2027-02-04')
+
+    def test_limits_deadline_parse_refuses(self):
+        # Stream/round-qualified: the date is Stream B Round 2's, not the
+        # opportunity's (the Ignite Program NT founder-programme record).
+        self.assertIsNone(backfill.parse_limits_deadline(
+            'Stream B Round 2 closes 30 November 2026; check the official '
+            'page for later rounds.'))
+        self.assertIsNone(backfill.parse_limits_deadline(
+            'Stream A year-round; Stream B Round 2 closes 30 November 2026'))
+        # Dates in limits that are not closing dates never count.
+        self.assertIsNone(backfill.parse_limits_deadline(
+            'For startups accepted from 6 August 2026: a payment method is '
+            'required; after the allowance is exhausted a card is charged.'))
+        self.assertIsNone(backfill.parse_limits_deadline(
+            'Cohort 2 (Melbourne, 2027): recruitment opens April 2027, '
+            'offers around July; register interest now.'))
+        self.assertIsNone(backfill.parse_limits_deadline(
+            'Sydney and Melbourne, March 2027; applications open November 2026.'))
+        # Two distinct closing dates are ambiguous, and an invalid date
+        # refuses outright.
+        self.assertIsNone(backfill.parse_limits_deadline(
+            'The listed closing date is 30 June 2027. A later round closes '
+            '31 December 2027.'))
+        self.assertIsNone(backfill.parse_limits_deadline(
+            'The listed closing date is 31 February 2027.'))
+        self.assertIsNone(backfill.parse_limits_deadline(''))
+        self.assertIsNone(backfill.parse_limits_deadline(None))
+
     def test_status_map(self):
         self.assertEqual(backfill.map_status('Open until 4 February 2027'), 'Open')
         self.assertEqual(backfill.map_status('Closes 23 November 2026, 12:00 pm Pacific'),
