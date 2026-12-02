@@ -5785,18 +5785,20 @@
           "stage": "Grant award (non-equity)",
           "amount": 2980000,
           "currency": "AUD",
-          "source": "https://enarespiratory.com/about/",
-          "note": "Company reports Biointelect Venturer funding in 2026. Its news index announces funding on 1 September 2026; disbursement date is unknown. Kept separate from equity rounds.",
-          "stage_normalised": "Grant"
+          "source": "https://enarespiratory.com/ena-respiratory-awarded-biointelect-venturer-funding-to-support-new-study-in-asthma-patients-of-inna-051-nasal-spray-designed-to-protect-against-symptomatic-viral-respiratory-infections/",
+          "note": "The issuer announced its individual A$2.98 million Biointelect Venturer grant on 1 September 2026. Contract and disbursement dates are not established. Separate from equity.",
+          "stage_normalised": "Grant",
+          "announced_on": "2026-09-01"
         },
         {
           "id": "ena-respiratory-2024-cureator-grant",
           "stage": "Grant award (non-equity)",
           "amount": 950000,
           "currency": "AUD",
-          "source": "https://enarespiratory.com/about/",
-          "note": "Company reports a CUREator grant in 2024. Exact award and disbursement dates were not stated. Kept separate from equity rounds.",
-          "stage_normalised": "Grant"
+          "source": "https://brandoncapital.vc/2024/05/07/funding-australias-future-economy-cureator-deploys-7-21-million-to-propel-local-life-sciences-potential/",
+          "note": "CUREator by Brandon BioCatalyst announced the individual A$950,000 award on 7 May 2024. A$7.21 million is the wider cohort total. Contract and disbursement dates are not established. Separate from equity.",
+          "stage_normalised": "Grant",
+          "announced_on": "2024-05-07"
         },
         {
           "id": "ena-respiratory-2025-series-b",
@@ -11270,7 +11272,69 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "founded_year": 2019,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "funding_rounds": [
+        {
+          "id": "advancell-2025-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-02-03",
+          "amount": 112000000,
+          "currency": "USD",
+          "source": "https://www.advancell.com.au/news/advancell-successfully-completes-an-oversubscribed-us112m-series-c-financing/",
+          "lead_investors": [
+            "SV Health Investors",
+            "Sanofi Ventures",
+            "Abingworth",
+            "SymBiosis"
+          ],
+          "participants": [
+            "SV Health Investors",
+            "Sanofi Ventures",
+            "Abingworth",
+            "SymBiosis",
+            "Morningside",
+            "Tenmile",
+            "Brandon Capital"
+          ],
+          "note": "Issuer and participant Brandon Capital report the same US$112 million round on 3 February 2025. The issuer also displays a later page date; the original release dateline is used. The separate legal closing day was not given. Unnamed investors are not resolved."
+        },
+        {
+          "id": "advancell-2026-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-07-15",
+          "amount": 315000000,
+          "currency": "USD",
+          "source": "https://www.advancell.com.au/news/advancell-closes-us-315-million-oversubscribed-series-d-financing-to-advance-targeted-alpha-therapies-and-expand-clinical-and-commercial-manufacturing-infrastructure/",
+          "lead_investor": "Ally Bridge Group",
+          "lead_investors": [
+            "Alpha Wave"
+          ],
+          "participants": [
+            "Ally Bridge Group",
+            "Alpha Wave",
+            "Bain Capital Life Sciences",
+            "Fidelity Management & Research Company",
+            "Funds and accounts advised by T. Rowe Price Associates, Inc.",
+            "Eventide Asset Management",
+            "Velosity Capital",
+            "Morningside",
+            "Eli Lilly and Company",
+            "SV Health Investors",
+            "Sanofi Ventures",
+            "Abingworth",
+            "SymBiosis",
+            "Tenmile",
+            "Brandon Capital",
+            "Piper Heartland",
+            "Catalio Capital Management",
+            "Proto Axiom",
+            "Time BioVentures"
+          ],
+          "note": "The issuer describes Ally Bridge Group as lead and Alpha Wave as co-lead. Brandon Capital confirms its participation. The release says the round had closed by announcement; there is no separately confirmed legal close day. The unnamed sovereign wealth fund and other unnamed shareholders are not resolved."
+        }
+      ]
     },
     {
       "name": "Advano",
