@@ -592,16 +592,17 @@ test('Rainstick keeps its SAFE separate from grant, investor disclosures and rep
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url), 'utf8'));
   const id = 'startup:rainstick';
   const rounds = graph.funding_rounds.filter(r => r.startup_id === id);
-  assert.deepEqual(rounds.map(r => [r.id, r.stage_normalised, r.announced_on, r.amount, r.currency, r.participants]), [
+  const safeRounds = rounds.filter(r => r.stage_normalised === 'SAFE');
+  assert.deepEqual(safeRounds.map(r => [r.id, r.stage_normalised, r.announced_on, r.amount, r.currency, r.participants]), [
     ['rainstick-2025-rio-tinto-safe', 'SAFE', '2025-04-23', 315000, 'USD', ['Rio Tinto Ventures']],
   ]);
-  assert.match(rounds[0].note, /March 2025/);
-  assert.ok(!('closed_on' in rounds[0]) && !('lead_investor' in rounds[0]));
+  assert.match(safeRounds[0].note, /March 2025/);
+  assert.ok(!('closed_on' in safeRounds[0]) && !('lead_investor' in safeRounds[0]));
   assert.deepEqual(graph.edges.filter(e => e.to === id && e.kind === 'founded').map(e => e.from).sort(), [
     'person:darryl-lyons', 'person:mic-black',
   ]);
   assert.ok(graph.edges.some(e => e.from === id && e.to === 'partner:main-sequence' && e.kind === 'supports'));
-  assert.ok(!graph.edges.some(e => e.round_id === rounds[0].id), 'unresolved Rio investment identity stays textual');
+  assert.ok(!graph.edges.some(e => e.round_id === safeRounds[0].id), 'unresolved Rio investment identity stays textual');
   const company = graph.entities.find(e => e.id === id);
   const facts = new Map(company.profile_facts.map(f => [f.key, f.value]));
   assert.match(facts.get('industry-growth-program'), /A\$250,000 excluding GST.*A\$275,000 including GST.*6 March 2025.*same award/);
@@ -696,11 +697,12 @@ test('Totex keeps the A$50,000 grant, early Startmate backing and later Google c
     ['person:berlin-raj', 'person:bosco-raj', 'person:mailys-baerg']);
   assert.ok(graph.edges.some(e => e.from === id && e.to === 'partner:startmate' && e.kind === 'listed_in_portfolio'));
   const grants = graph.funding_rounds.filter(r => r.startup_id === id);
-  assert.deepEqual(grants.map(({ amount, currency, stage_normalised }) => [amount, currency, stage_normalised]), [[50000, 'AUD', 'Grant']]);
-  assert.ok(!grants[0].announced_on && !grants[0].participants?.length);
-  const grantArticles = graph.articles.filter(row => row.startup_id === id && row.url === grants[0].source);
+  const deeca = grants.find(row => row.id === 'totex-energy-2026-vic-energytech-market-ready-support-grant');
+  assert.deepEqual([deeca.amount, deeca.currency, deeca.stage_normalised], [50000, 'AUD', 'Grant']);
+  assert.ok(!deeca.participants?.length);
+  const grantArticles = graph.articles.filter(row => row.startup_id === id && row.url === deeca.source);
   assert.equal(grantArticles.length, 1);
-  assert.ok(!grantArticles[0].published_on);
+  assert.equal(grantArticles[0].published_on, '2026-11-02');
 });
 
 test('partner-profile portfolio listings use listed_in_portfolio; cohort edges keep supports (issue #78)', async () => {
@@ -932,7 +934,7 @@ test('Totex publishes sourced company identity and competition news without a ne
   assert.equal(company.socials[0].url, 'https://www.linkedin.com/company/totex/');
   assert.match(company.profile_facts.find(row => row.key === 'apac-energy-transition-challenge-2026').value, /No cash award or investment was disclosed/);
   assert.deepEqual(graph.articles.filter(row => row.startup_id === id && row.kind === 'competition result').map(row => row.published_on), ['2026-07-08']);
-  assert.equal(graph.funding_rounds.filter(row => row.startup_id === id).length, 1);
+  assert.ok(graph.funding_rounds.filter(row => row.startup_id === id).every(row => !/apac|google.*cohort/.test(row.id) && row.source !== graph.articles.find(article => article.startup_id === id && article.kind === 'competition result').url));
   assert.match(company.logo, /\/assets\/logos\/totex-energy\.png$/);
 });
 
@@ -1183,4 +1185,29 @@ test('energy-company enrichment preserves link ownership and headcount uncertain
   const fact = byId.get('startup:cactos').profile_facts.find(row => row.key === 'employee-count-company-reported');
   assert.equal(fact.source, 'https://cactos.com/about-us');
   assert.match(fact.value, /100\+ employees.*measurement date and exact count are not disclosed/);
+});
+
+test('NRMA Help Fund awards are separate AUD grants and retain earlier financing', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const rounds = new Map(graph.funding_rounds.map(row => [row.id, row]));
+  for (const [id, day] of [
+    ['floodmapp-2025-nrma-help-fund-grant', '2025-10-01'],
+    ['rainstick-2025-nrma-help-fund-grant', '2025-10-01'],
+    ['totex-energy-2026-nrma-help-fund-growth-grant', '2026-11-23']
+  ]) {
+    const row = rounds.get(id);
+    assert.equal(row.stage, 'Grant award (non-equity)');
+    assert.equal(row.stage_normalised, 'Grant');
+    assert.equal(row.announced_on, day);
+    assert.equal(row.amount, 100000);
+    assert.equal(row.currency, 'AUD');
+    assert.match(row.note, /Climate Salad is the .*delivery partner/);
+    assert.ok(!row.lead_investor);
+    assert.ok(!row.participants?.length);
+  }
+  const deeca = rounds.get('totex-energy-2026-vic-energytech-market-ready-support-grant');
+  assert.equal(deeca.announced_on, '2026-11-02');
+  assert.equal(deeca.amount, 50000);
+  assert.equal(rounds.get('rainstick-2025-rio-tinto-safe').currency, 'USD');
+  assert.equal(rounds.get('floodmapp-2022-02-seed').amount, 6000000);
 });
