@@ -13,7 +13,7 @@ const founder = {...fields({name:text(200),source:url,profile_url:url,linkedin:u
 const funding = {...fields({id:{...text(100),pattern:'^[a-z0-9]+(?:-[a-z0-9]+)*$'},stage:text(100),stage_normalised:text(100),announced_on:date,event_on:eventDate,event_on_source:url,amount:{type:'integer',minimum:0},amount_text:text(200),currency:{type:'string',pattern:'^[A-Z]{3}$'},valuation:{type:'integer',minimum:0},valuation_currency:{type:'string',pattern:'^[A-Z]{3}$'},note:text(2000),source:url,lead_investor:text(200),lead_investors:{type:'array',maxItems:10,items:text(200)},participants:{type:'array',maxItems:30,items:text(200)}}),required:['id','stage','source']};
 const article = {...fields({title:text(300),url,published_on:date,kind:text(100)}),required:['title','url']};
 const profileFact = {...fields({key:{...text(100),pattern:'^[a-z0-9]+(?:-[a-z0-9]+)*$'},label:text(100),value:text(1000),source:url,reviewed_at:date}),required:['key','label','value','source','reviewed_at']};
-const relationship = {...fields({target_id:{type:'string',pattern:'^(startup|partner|provider):[a-z0-9]+(?:-[a-z0-9]+)*$'},kind:{type:'string',pattern:'^[a-z][a-z0-9_]{0,49}$'},description:text(300),source:url}),required:['target_id','kind','description','source']};
+const relationship = {...fields({target_id:{type:'string',pattern:'^(startup|partner|provider):[a-z0-9]+(?:-[a-z0-9]+)*$'},kind:{type:'string',pattern:'^[a-z][a-z0-9_]{0,49}$'},description:text(300),source:url,valid_from:date,valid_to:date,status:{type:'string',pattern:'^(current|historical|disputed|unknown)$'},superseded_by:text(300)}),required:['target_id','kind','description','source']};
 export const startupRecordSchema = {...fields({
   name:text(200),description:text(2000),website:url,source:url,reviewed_at:date,
   founded_year:{type:'integer',minimum:1800,maximum:2100},hq_country:text(100),hq_city:text(200),logo:url,logo_source:url,socials,
@@ -118,6 +118,13 @@ export function validateStartupRecord(record){
     if(typeof item.target_id!=='string'||! /^(startup|partner|provider):[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.target_id))fail('relationship.target_id must be a graph identifier.');
     if(typeof item.kind!=='string'||! /^[a-z][a-z0-9_]{0,49}$/.test(item.kind))fail('relationship.kind must be a simple relation identifier.');
     checkText(item.description,'relationship.description',300);publicHttps(item.source,'relationship.source');
+    // Validity declarations (#71) mirror the graph builder's rules:
+    // parseable bounds, valid_to not before valid_from, a known status
+    // and a non-empty supersession note.
+    for(const bound of ['valid_from','valid_to'])if(item[bound]!==undefined)validDate(item[bound],`relationship.${bound}`);
+    if(item.valid_from!==undefined&&item.valid_to!==undefined&&item.valid_to<item.valid_from)fail('relationship.valid_to must not precede valid_from.');
+    if(item.status!==undefined&&!['current','historical','disputed','unknown'].includes(item.status))fail('relationship.status must be a known validity status.');
+    if(item.superseded_by!==undefined)checkText(item.superseded_by,'relationship.superseded_by',300);
   });
   return record;
 }
