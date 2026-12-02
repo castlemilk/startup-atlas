@@ -236,6 +236,40 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.coinjar.com/au/press'},
     {'id': 'lorikeet-news', 'name': 'Lorikeet',
      'url': 'https://www.lorikeetcx.ai/blog'},
+    # Fourteenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Stripe's listing is titled "Stripe Newsroom: The
+    # Latest News & Announcements"; Revolut's "News and Media"
+    # listing carries its own dated corporate releases, including
+    # "Revolut completes fundraising process establishing $115
+    # billion valuation" (4 Nov 2026); Attio's blog carries its own
+    # funding announcements under Company, including "Attio raises
+    # $52m Series B" (Aug 2025) and "Attio raises $33 million in
+    # funding" (Aug 2024); Partly's blog has a Press releases filter
+    # and carries "Partly raises Series B to bring frontier AI to
+    # the repair industry"; Wayve's /press/ describes itself as
+    # "The official media centre and source for press releases for
+    # Wayve" and lists its own dated releases. Carta, Wise,
+    # Coinbase, Synthesia, Consensus and UiPath were checked and
+    # deliberately not added: Carta's /news returns 404 and its blog
+    # is research and education with no own funding announcements;
+    # Wise's /gb/press page is press enquiries and a press kit only,
+    # with no release listing; Coinbase's blog is a mixed ecosystem
+    # and product publication; Synthesia's blog is how-to guides and
+    # case studies; Consensus's blog is product updates with no
+    # funding announcements visible; and UiPath's newsroom showed
+    # its Press Releases filter but no release entries in the
+    # static text read.
+    {'id': 'stripe-news', 'name': 'Stripe',
+     'url': 'https://stripe.com/newsroom'},
+    {'id': 'revolut-news', 'name': 'Revolut',
+     'url': 'https://www.revolut.com/news/'},
+    {'id': 'attio-news', 'name': 'Attio',
+     'url': 'https://attio.com/blog'},
+    {'id': 'partly-news', 'name': 'Partly',
+     'url': 'https://www.partly.com/blog'},
+    {'id': 'wayve-news', 'name': 'Wayve',
+     'url': 'https://wayve.ai/press/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
