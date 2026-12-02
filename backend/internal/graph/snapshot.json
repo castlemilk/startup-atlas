@@ -17030,6 +17030,22 @@
       "website": "https://www.endua.com",
       "source": "https://www.mseq.vc/portfolio/endua",
       "founded_year": 2021,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Brisbane, Australia",
+          "source": "https://www.endua.com/news/media-release-endua-receives-igp-grant",
+          "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "2025-industry-growth-program-grant-announcement",
+          "label": "Industry Growth Program grant release",
+          "value": "The company release datelined 15 July 2025 reports the Endua AHEAD grant, rounding A$4,881,900 to A$4.88 million; the page heading shows 5 August.",
+          "source": "https://www.endua.com/news/media-release-endua-receives-igp-grant",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -18113,6 +18129,22 @@
       "website": "https://mgathermal.com",
       "source": "https://www.mseq.vc/portfolio/mga-thermal",
       "founded_year": 2019,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Tomago, Australia",
+          "source": "https://mgathermal.com/newsroom-posts/arena-backing-for-mga-thermal-supercharges-renewable-energy-storage",
+          "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "2026-march-financing-lead",
+          "label": "March 2026 financing lead evidence",
+          "value": "IP Group Australia identifies itself as lead for the A$17 million raise and identifies Main Sequence as an existing investor in the round. Its heading date and body dateline disagree; the financing record uses the issuer announcement date.",
+          "source": "https://www.ipgroupanz.com/news/2026/2026-03-13",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -24958,11 +24990,63 @@
     {
       "from": "partner:main-sequence",
       "to": "startup:mga-thermal",
+      "kind": "led_round",
+      "description": "Led Funding round (stage undisclosed) round",
+      "source": "https://mgathermal.com/newsroom-posts/mga-thermal-raises-aud-8m",
+      "round_id": "mga-thermal-2021-08-financing",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:mga-thermal",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.mseq.vc/portfolio/mga-thermal",
       "first_seen": "2026-11-26",
       "last_verified": "2026-11-26",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:mga-thermal",
+      "kind": "participated_in",
+      "description": "Participated in Funding round (stage undisclosed) round",
+      "source": "https://mgathermal.com/newsroom-posts/energy-storage-innovator-mga-thermal-secures-aud-17m-to-accelerate-decarbonisation-of-heavy-industry",
+      "round_id": "mga-thermal-2026-03-financing",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
       "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
@@ -58637,6 +58721,18 @@
       "stage_normalised": "Grant"
     },
     {
+      "startup_id": "startup:endua",
+      "id": "endua-2025-industry-growth-program-ahead-grant",
+      "stage": "Grant award (non-equity)",
+      "stage_normalised": "Grant",
+      "announced_on": "2025-07-15",
+      "amount_text": "A$4,881,900 (ex GST)",
+      "amount": 4881900,
+      "currency": "AUD",
+      "source": "https://business.gov.au/grants-and-programs/industry-growth-program/grant-recipients",
+      "note": "The Australian Government lists the exact ex-GST award for Endua AHEAD. Endua's press release is datelined 15 July 2025; the webpage heading shows 5 August. The date records the release dateline, not an award decision, closing or payment date. The rounded A$4.88 million figure refers to the same grant."
+    },
+    {
       "startup_id": "startup:eucalyptus",
       "id": "eucalyptus-2023-series-c",
       "stage": "Series C",
@@ -59027,6 +59123,44 @@
       "stage_normalised": "Accelerator",
       "lead_investor": "Startmate",
       "announced_on": "2026-02-17"
+    },
+    {
+      "startup_id": "startup:mga-thermal",
+      "id": "mga-thermal-2021-08-financing",
+      "stage": "Funding round (stage undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2021-08-03",
+      "amount_text": "A$8 million",
+      "amount": 8000000,
+      "currency": "AUD",
+      "source": "https://mgathermal.com/newsroom-posts/mga-thermal-raises-aud-8m",
+      "note": "The issuer's 3 August announcement identifies new capital and its investors. The published USD equivalent is not a separate event. Stage and exact close day were not disclosed.",
+      "lead_investor": "Main Sequence",
+      "participants": [
+        "Alberts Impact Capital",
+        "New Zealand’s Climate Venture Capital Fund",
+        "The Melt",
+        "Chris Sang",
+        "Emlyn Scott",
+        "Glenn Butcher",
+        "CP Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:mga-thermal",
+      "id": "mga-thermal-2026-03-financing",
+      "stage": "Funding round (stage undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2026-03-13",
+      "amount_text": "A$17 million",
+      "amount": 17000000,
+      "currency": "AUD",
+      "source": "https://mgathermal.com/newsroom-posts/energy-storage-innovator-mga-thermal-secures-aud-17m-to-accelerate-decarbonisation-of-heavy-industry",
+      "note": "Use the issuer's 13 March announcement of new investment, not the cumulative A$50 million-plus figure. The lead investor's page header says 13 March while its dateline says 13 February. Neither supplies a verified legal close day or stage.",
+      "lead_investor": "IP Group Australia",
+      "participants": [
+        "Main Sequence"
+      ]
     },
     {
       "startup_id": "startup:morse-micro",
@@ -60823,6 +60957,13 @@
       "kind": "clinical development news index summary"
     },
     {
+      "startup_id": "startup:endua",
+      "title": "Endua — Grant award (non-equity)",
+      "url": "https://business.gov.au/grants-and-programs/industry-growth-program/grant-recipients",
+      "published_on": "2025-07-15",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:eucalyptus",
       "title": "Hims & Hers announces completion of Eucalyptus acquisition",
       "url": "https://investors.hims.com/news/news-details/2026/Hims--Hers-Completes-Acquisition-of-Eucalyptus-Advancing-its-Position-as-the-Worlds-Largest-Consumer-Health-Platform/default.aspx",
@@ -61241,6 +61382,20 @@
       "url": "https://www.einpresswire.com/article/928533977/merchmix-takes-its-ai-powered-retail-operating-system-mobile",
       "published_on": "2026-07-23",
       "kind": "product announcement"
+    },
+    {
+      "startup_id": "startup:mga-thermal",
+      "title": "MGA Thermal — Funding round (stage undisclosed)",
+      "url": "https://mgathermal.com/newsroom-posts/energy-storage-innovator-mga-thermal-secures-aud-17m-to-accelerate-decarbonisation-of-heavy-industry",
+      "published_on": "2026-03-13",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:mga-thermal",
+      "title": "MGA Thermal — Funding round (stage undisclosed)",
+      "url": "https://mgathermal.com/newsroom-posts/mga-thermal-raises-aud-8m",
+      "published_on": "2021-08-03",
+      "kind": "funding source"
     },
     {
       "startup_id": "startup:morse-micro",
@@ -62012,6 +62167,7 @@
     "lead_investor 'Grok Ventures' for round brighte-2020-series-c (Brighte) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'IP Group Australia' for round mga-thermal-2026-03-financing (MGA Thermal) has no matching partner lead; led_round edge skipped",
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
     "lead_investor 'KKR' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; led_round edge skipped",
@@ -62066,6 +62222,7 @@
     "participant 'Admiralty Capital Group' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Affinity Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Air Street Capital' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alberts Impact Capital' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Ventures' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Alice Anderson Fund' for round deeligence-2024-funding (Deeligence) has no matching partner lead; participated_in edge skipped",
@@ -62097,8 +62254,10 @@
     "participant 'CEFC' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CEFC' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CM Equity' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'CP Ventures' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
@@ -62125,6 +62284,7 @@
     "participant 'Edale Capital' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Venture' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
+    "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'FJ Labs' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
@@ -62149,6 +62309,7 @@
     "participant 'Giant Leap' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round goterra-2018-seed (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
+    "participant 'Glenn Butcher' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Glitch Capital' for round cuttable-2026-series-a (Cuttable) has no matching partner lead; participated_in edge skipped",
     "participant 'Global Founders Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi Partners' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -62230,6 +62391,7 @@
     "participant 'National Reconstruction Fund Corporation' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'New Enterprise Associates' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'New Zealand’s Climate Venture Capital Fund' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'NewView' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'NextGen Ventures' for round blunge-2025-nextgen-investment (Blunge) has no matching partner lead; participated_in edge skipped",
     "participant 'Nextrans' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
@@ -62320,6 +62482,7 @@
     "participant 'Tencent' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tesi' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
+    "participant 'The Melt' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Third Point Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Thistledown Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
