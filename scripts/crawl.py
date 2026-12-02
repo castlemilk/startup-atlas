@@ -2304,13 +2304,15 @@ def sidestage_home_team_batch(page):
     }
 
 
-def profile_landing_links(page, base, max_follow, include_about=False):
+def profile_landing_links(page, base, max_follow, include_about=False, *, founder_sources=()):
     """Select bounded same-host profile pages, with location pages for startups."""
     if max_follow<=0: return []
     host=urlsplit(base).hostname; selected=[]
     rules=dict(PROFILE_PAGE_RULES)
     if include_about:
         rules['about']=re.compile(r'\b(about|our company)\b',re.I)
+        if founder_sources and max_follow >= 2:
+            rules['press-kit']=re.compile(r'/press-kit/?')
         rules['contact']=LOCATION_CONTACT_PATH
     for kind,pattern in rules.items():
         preferred_path=PROFILE_INDEX_PATHS.get(kind)
@@ -2318,7 +2320,14 @@ def profile_landing_links(page, base, max_follow, include_about=False):
         for link in page.get('profile_links',[]):
             parts=urlsplit(link.get('url',''))
             if parts.scheme!='https' or parts.hostname!=host or parts.username or parts.password: continue
-            if kind == 'contact':
+            if kind == 'press-kit':
+                # Follow only a homepage-linked issuer page already reviewed as
+                # founder evidence. Do not prefer marketing/news links on labels alone.
+                if (not pattern.fullmatch(parts.path) or parts.netloc != urlsplit(base).netloc
+                        or parts.query or evidence_text(link.get('text'), 140).casefold() != 'press kit'
+                        or evidence_url(link.get('url'), base) not in founder_sources):
+                    continue
+            elif kind == 'contact':
                 if not pattern.fullmatch(parts.path): continue
             elif not pattern.search(link.get('text','')+' '+parts.path.replace('-',' ')): continue
             if parts.netloc == STARTMATE_HOST and parts.path.startswith('/portfolio-companies/'): continue
@@ -3035,7 +3044,8 @@ def crawl_company_profiles(startups, args, transport, progress=None):
     for seed in approved:
         if urlsplit(seed['url']).hostname != urlsplit(known[seed['name']].get('website','')).hostname:
             raise CrawlError('Company seed must match its reviewed official website host')
-    result=crawl_profiles({'partnerLeads':list(known)},args,transport,company=True,progress=progress)
+    result=crawl_profiles({'partnerLeads':list(known)},args,transport,company=True,progress=progress,
+                          reviewed_companies=known)
     result['mode']='company-profiles'
     for candidate in result['candidates']:
         candidate['company']=candidate.pop('partner')
@@ -3444,7 +3454,8 @@ def profile_batch_coverage(results):
     return by_kind
 
 
-def crawl_profiles(catalogue,args,transport,company=False,source_state=None,progress=None):
+def crawl_profiles(catalogue,args,transport,company=False,source_state=None,progress=None,
+                   *, reviewed_companies=None):
     seeds=load_approved_csv(args.approved,set(catalogue['partnerLeads']),require_qid=False)
     if args.partner: seeds=[s for s in seeds if args.partner.casefold() in s['name'].casefold()]
     seeds,sampling_skipped=_apply_sampling(seeds,source_state)
@@ -3477,7 +3488,17 @@ def crawl_profiles(catalogue,args,transport,company=False,source_state=None,prog
             media=extract_profile_media_leads(seed['name'],homepage,'homepage')
             kept,dropped=dedupe_profile_candidates(homepage_leads+media,seen)
             candidates.extend(kept); duplicates+=dropped
-            discovered=profile_landing_links(homepage,seed['url'],follow,include_about=company)
+            # Explicit document scopes override this default profile
+            # selection and never acquire permissions from the roster.
+            founder_sources = ()
+            if company and scope is None:
+                reviewed = (reviewed_companies or {}).get(seed['name'], {})
+                founder_sources = {
+                    source for founder in reviewed.get('founders', [])
+                    if (source := evidence_url(founder.get('source'), seed['url']))
+                }
+            discovered=profile_landing_links(homepage,seed['url'],follow,include_about=company,
+                                             founder_sources=founder_sources)
             if company and scope is not None:
                 kinds={item['url']:item['kind'] for item in discovered}
                 visited={scope_url(homepage['final_url'],host),scope_url(seed['url'],host)}

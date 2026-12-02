@@ -631,3 +631,16 @@ awaiting review. Use a listed capture's digest to locate the staged bytes in
 the same artifact. A successful capture does not authorize publication; use
 the existing identity, image and reuse review before applying the asset.
 No runnable crawl command or publication permission is added by this report.
+
+### Reviewed founder press kits
+
+A company-profile crawl can prefer an exact, same-host `/press-kit/` link
+labelled “Press Kit” over the generic contact page when the source is already
+cited for a reviewed founder and the follow budget is at least two. Earlier
+team, portfolio and About choices keep priority; explicit document scopes are
+unchanged. The crawl never expands the follow budget or enables image or social
+downloads. The Advanced Navigation fixture replays the retained homepage links
+from the 2 December three-company crawl: the same two slots now select About
+and Press Kit instead of About and Contact. Contact remains available in a
+third slot. This discovers the evidence page, not a verified headshot or
+permission to reproduce it.
