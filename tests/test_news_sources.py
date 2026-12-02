@@ -194,6 +194,22 @@ ADDED_NEWSROOMS = [
     # Rainstick's /news could not be verified (HTTP 429).
     {'id': 'tiliter-news', 'name': 'Tiliter',
      'url': 'https://www.tiliter.com/news'},
+    # Twelfth #82 expansion, verified live on 2026-12-02 on the
+    # company's own domain (matching data/startup-research.json
+    # website): JigSpace's blog listing is titled "JigSpace Blog:
+    # Cutting-Edge AR Insights for Business Growth" and carries its
+    # own dated company announcements, including "Announcing our
+    # AUD$6 million Series A funding" (30 Jun 2021) and its 2025
+    # Year in Review (11 Dec 2025). An earlier slice checked only
+    # JigSpace's /news (404); the listing is the blog, the same
+    # shape as Q-CTRL's /blog entry above. Go1 was re-checked and
+    # still not added: no first-party newsroom listing could be
+    # verified — its releases run through PR Newswire. Loam Bio
+    # remains not added for the fourth-expansion reason (posts
+    # split across /resources/ and /us/resources/, no single
+    # newsroom listing).
+    {'id': 'jigspace-news', 'name': 'JigSpace',
+     'url': 'https://www.jig.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
