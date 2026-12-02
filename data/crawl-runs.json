@@ -18937,6 +18937,53 @@
       "superseded_by": null,
       "supersedes": null,
       "version": 1
+    },
+    {
+      "version": 1,
+      "run_id": "crawl-20261202-company-profiles-01",
+      "mode": "company-profiles",
+      "scope": {
+        "source_ids": [
+          "Common Fabric",
+          "Amber Electric",
+          "Advanced Navigation"
+        ],
+        "seed_file": "data/company-profile-seeds.csv",
+        "seed_sha256": "174a7fd45bb5d5cb91727105a8c91f4fe25a78bb761c7e37d8a976ebce351017"
+      },
+      "args": {
+        "follow": 2,
+        "delay": 2,
+        "stage_company_logos": true,
+        "logo_limit": 2
+      },
+      "catalogue_revision": "24f65d420ca7126fe8ff8a2222d7758942e1ac26",
+      "source_revisions": {
+        "Common Fabric": "174a7fd45bb5d5cb91727105a8c91f4fe25a78bb761c7e37d8a976ebce351017",
+        "Amber Electric": "174a7fd45bb5d5cb91727105a8c91f4fe25a78bb761c7e37d8a976ebce351017",
+        "Advanced Navigation": "174a7fd45bb5d5cb91727105a8c91f4fe25a78bb761c7e37d8a976ebce351017"
+      },
+      "claimed_by": "atlas-crawl-coordinator",
+      "claimed_at": "2026-12-02T00:25:11Z",
+      "lease_expires_at": "2026-12-02T00:55:11Z",
+      "started_at": "2026-12-02T00:25:11Z",
+      "finished_at": null,
+      "status": "claimed",
+      "outcome": {
+        "sources_attempted": 0,
+        "sources_succeeded": 0,
+        "sources_failed": 0,
+        "candidates_discovered": 0,
+        "coverage_reference": null,
+        "notes": "Three reviewed company homepages, with up to two same-host related pages each. Review snapshots retained privately under this run ID."
+      },
+      "snapshot_sha256": null,
+      "artifact_url": null,
+      "run_url": null,
+      "review_status": "unreviewed",
+      "published_pr": null,
+      "supersedes": null,
+      "superseded_by": null
     }
   ],
   "version": 1
