@@ -168,3 +168,21 @@ test('ENA grants plot as grants, while AdvanCell has distinct Series C and D eve
   assert.equal(record(advId, 'series-d').lead_investor, 'Ally Bridge Group');
   assert.deepEqual(record(advId, 'series-d').lead_investors, ['Alpha Wave']);
 });
+
+test('DHI-AI uses the announced non-equity award, not either BRII contract value', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const registry = JSON.parse(readFileSync(new URL('../data/identity.json', import.meta.url)));
+  const id = 'startup:dhi-ai';
+  const company = filterCompanies(graph.entities, indexCompanies(graph), {countries:['AU']})
+    .find(entity => entity.id === id);
+  assert.ok(company);
+  assert.deepEqual(registry.entities[id].former_names, ['Eastern Analytica Pty Ltd']);
+  assert.deepEqual(graph.edges.filter(edge => edge.kind === 'founded' && edge.to === id)
+    .map(edge => edge.from).sort(), ['person:kenn-rodrigues', 'person:ross-pearson']);
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.deepEqual(rounds.map(({announced_on, amount, currency, stage_normalised}) =>
+    [announced_on, amount, currency, stage_normalised]), [['2023-05-26', 999650, 'AUD', 'Grant']]);
+  assert.equal(companyFigure(graph, company, 'funding', 'AUD').value, 999650);
+  assert.match(company.profile_facts.find(fact => fact.key === 'brii-feasibility').value,
+    /A\$109,993\.40 including GST/);
+});
