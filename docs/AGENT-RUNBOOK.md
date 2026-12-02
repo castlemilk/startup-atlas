@@ -256,15 +256,15 @@ are identity evidence and sources for subsequent review, not asset approvals.
 No asset hosts were added. This changes eligibility for future company-profile
 and portrait collection only; it does not fetch or publish any image.
 
-On 2 December 2026, [Askable](https://www.askable.com/) and
-[Brighte](https://brighte.com.au/) were added as exact HTTPS company-profile
-homepages. [Airtree's Askable entry](https://www.airtree.vc/companies/askable)
-and [Airtree's Brighte entry](https://www.airtree.vc/companies/brighte)
-link the same issuer hosts. No third-party asset hosts were approved. Blinq's
-host is explicitly disabled: its [website terms](https://blinq.me/legal/website-terms-of-use)
-prohibit automated extraction. Keep it disabled absent documented permission;
-review a separately permitted source rather than working around the hold.
-No image or professional profile was published in this source-only change.
+On 2 December 2026, three verified company websites were recorded as
+disabled, not as new allowlist entries. [Askable's website terms, §2](https://www.askable.com/legal/terms-of-use)
+prohibit automated access and extraction on both its main and Labs sites.
+[Blinq's website terms](https://blinq.me/legal/website-terms-of-use)
+expressly prohibit automated extraction. [Brighte's website terms, §7](https://brighte.com.au/support/website-terms)
+restrict copying beyond personal viewing; its source remains disabled for
+the capture and retention workflow. These are source-specific holds, not
+profile deletions. Use independently permitted publications for evidence,
+and do not treat the company's logo or portrait as licensed.
 
 ### Branded artwork in company navigation
 
