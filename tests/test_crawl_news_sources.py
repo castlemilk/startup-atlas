@@ -319,6 +319,25 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.cloudflare.com/press-releases/'},
     {'id': 'akeneo-news', 'name': 'Akeneo',
      'url': 'https://www.akeneo.com/press/'},
+    # Nineteenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): AMBOSS's newsroom listing ("Newsroom — We stay
+    # ahead. You stay updated.") carries its own dated
+    # announcements, including its NEJM Group master-classes
+    # release (30 Oct 2025, datelined Berlin / New York);
+    # Affinity's blog carries its own funding announcements,
+    # including "Affinity's Series C Funding for Relationship
+    # Intelligence" (its $80M Series C led by Menlo Ventures),
+    # alongside dated company and product-release posts — the
+    # same blog shape as the Attio and Partly entries above.
+    # Chuffed was checked and deliberately not added: its Press &
+    # Media page lists external coverage only ("In the News"
+    # links out to other publications), with no first-party
+    # release listing.
+    {'id': 'amboss-news', 'name': 'AMBOSS',
+     'url': 'https://www.amboss.com/us/newsroom'},
+    {'id': 'affinity-news', 'name': 'Affinity',
+     'url': 'https://www.affinity.co/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
