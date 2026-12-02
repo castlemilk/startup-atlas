@@ -180,6 +180,20 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.advancell.com.au/news'},
     {'id': 'ena-respiratory-news', 'name': 'ENA Respiratory',
      'url': 'https://enarespiratory.com/news'},
+    # Eleventh #82 expansion, verified live on 2026-12-02 on the
+    # company's own domain (matching data/startup-research.json
+    # website): Tiliter's listing is titled "News | Tiliter"
+    # (heading "News & announcements — Launches, partnerships and
+    # milestones from Tiliter") and carries its own dated releases,
+    # including its Google for Startups Accelerator selection
+    # (31 Aug 2026) and its Cleensight launch (3 Mar 2026). Eyes of
+    # AI, Fluency, Bower and Rainstick were checked and deliberately
+    # not added: Eyes of AI's /news is a mixed press roundup dominated
+    # by external links, Fluency's /news ("Fluency in the News") links
+    # out to external coverage only, Bower's /news returns 404, and
+    # Rainstick's /news could not be verified (HTTP 429).
+    {'id': 'tiliter-news', 'name': 'Tiliter',
+     'url': 'https://www.tiliter.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
