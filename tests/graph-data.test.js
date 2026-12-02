@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { entityDetails, fundingParticipantRows, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
 import { partnerRelationships } from '../web/relationships.js';
+import { companyFigure, comparableEvent } from '../web/treemap-model.js';
 
 test('Quantum Brilliance retains one participant-announced 2023 pre-Series A between Seed and Series A', async () => {
   const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
@@ -372,7 +373,17 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   const figures = new Map(graph.funding_rounds.map(round => [round.id, round]));
   assert.deepEqual([figures.get('uipath-2021-series-f').amount, figures.get('uipath-2021-series-f').currency], [750e6, 'USD']);
   assert.deepEqual([figures.get('jigspace-2021-series-a').amount, figures.get('jigspace-2021-series-a').currency], [6e6, 'AUD']);
-  assert.ok(!('amount' in figures.get('jigspace-2024-funding-round')));
+  const jigBridge = figures.get('jigspace-2023-bridge');
+  const jigB = figures.get('jigspace-2024-funding-round');
+  const jig = graph.entities.find(entity => entity.id === 'startup:jigspace');
+  assert.equal(graph.funding_rounds.filter(round => round.startup_id === jig.id && comparableEvent(round, 'funding')).length, 3);
+  assert.equal(companyFigure(graph, jig, 'funding', 'AUD').event.id, jigB.id);
+  assert.ok(!jigBridge.lead_investor);
+  assert.deepEqual([jigBridge.announced_on, jigBridge.amount, jigBridge.currency, jigBridge.stage_normalised],
+    ['2023-04-06', 5.2e6, 'AUD', 'Bridge']);
+  assert.deepEqual([jigB.announced_on, jigB.amount, jigB.currency, jigB.stage_normalised, jigB.lead_investor],
+    ['2024-07-12', 13e6, 'AUD', 'Series B', 'Breakthrough Victoria']);
+  assert.match(jigB.note, /separate A\$4\.4 million lead cheque/);
   assert.deepEqual([figures.get('wayve-2024-series-c').amount, figures.get('wayve-2024-series-c').currency], [1050e6, 'USD']);
   const wayveD = figures.get('wayve-2026-series-d');
   assert.deepEqual([wayveD.announced_on, wayveD.amount, wayveD.currency], ['2026-02-25', 1200e6, 'USD']);
