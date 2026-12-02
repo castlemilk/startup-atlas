@@ -563,6 +563,8 @@ class CompanyLocationMarkup:
             previous = (parent, position, text) if tag in self.headings else None
 
 
+ADVANCED_NAV_PRESS = 'https://www.advancednavigation.com/press-kit/'
+PRESS_PORTRAIT_EVENT_LIMIT = 240
 MERCHMIX_PRESS = 'https://merchmix.co/press'
 MERCHMIX_PRESS_LINKS = {
     'EIN Presswire (original release)': (
@@ -983,6 +985,7 @@ class PageParser(HTMLParser):
         self.article_markup=ArticleMarkup(base)
         self.terria_author = TerriaAuthorMarkup() if base == TERRIA_AUTHOR_ARTICLE and company_locations else None
         self.press_markup = MerchmixPressMarkup() if base == MERCHMIX_PRESS and company_locations else None
+        self.press_portrait_events = [] if base == ADVANCED_NAV_PRESS and company_locations else None
         self.location_markup = CompanyLocationMarkup() if company_locations else None
         self._startmate_portfolio = startmate_portfolio_page(urlsplit(base))
         self.startmate_card_names = {}
@@ -1006,6 +1009,11 @@ class PageParser(HTMLParser):
         self._demoday_card = None
         self._demoday_stack = []
         self._demoday_capture = None
+
+    def _press_portrait_event(self, event):
+        events = self.press_portrait_events
+        if events is not None and len(events) <= PRESS_PORTRAIT_EVENT_LIMIT:
+            events.append(event)
 
     def handle_comment(self, data):
         self._usv_pending_stream = (self._usv_portfolio and self._usv_in_main and not self._inactive and not self._hidden
@@ -1231,6 +1239,12 @@ class PageParser(HTMLParser):
                 if origin.scheme == 'https' and origin.path in ('', '/') and not (origin.query or origin.fragment):
                     if icon := company_homepage_social_icon(a):
                         self.company_social_icons.append(icon)
+        if (self.press_portrait_events is not None and not self._hidden and not self._founder_hidden
+                and not self._brand_regions and not self._footer_depth and tag == 'img'
+                and 'hidden' not in a and a.get('aria-hidden', '').lower() != 'true'):
+            self._press_portrait_event(('img',
+                (a.get('data-src') or a.get('data-lazy-src') or a.get('src') or '')[:2049],
+                a.get('alt', '')[:161]))
         if not self._hidden and tag=='img' and a.get('alt') and len(self.images)<200:
             raw=a.get('data-src') or a.get('data-lazy-src') or a.get('src')
             if raw:
@@ -1272,6 +1286,9 @@ class PageParser(HTMLParser):
             capture = self._captures[-1]
             if tag == 'a' and self._company_page and not self._founder_hidden and a.get('href'):
                 capture['founder_label'] = []
+            if (self.press_portrait_events is not None and tag in ('h1','h2','h3','h4')
+                    and not self._founder_hidden and not self._brand_regions and not self._footer_depth):
+                capture['press_portrait_heading'] = True
             if tag == 'p':
                 capture['visible_text'] = []
             elif self._startmate_portfolio:
@@ -1342,6 +1359,8 @@ class PageParser(HTMLParser):
                 if len(paragraph) <= 1000:
                     self.paragraphs.append(paragraph)
             value=' '.join(' '.join(capture['text']).split())[:300]
+            if capture.get('press_portrait_heading'):
+                self._press_portrait_event((tag, value, ''))
             if 'usv_heading' in capture:
                 anchor = next((c for c in reversed(self._captures) if c['tag'] == 'a'), {})
                 names = anchor.get('usv_names')
@@ -1831,6 +1850,8 @@ def google_anz_logo_candidates(html, startups):
 def extract_page(body,url,*,company_name=None):
     html=body.decode('utf-8','replace')
     parser=PageParser(url, company_locations=company_name is not None); parser.feed(html)
+    press_portrait = (extract_press_portrait(parser.press_portrait_events, url)
+                      if company_name == 'Advanced Navigation' else None)
     grant_selections=[]
     grant_parser=None
     canonical=parser.article_markup.canonical_hint()
@@ -1918,6 +1939,7 @@ def extract_page(body,url,*,company_name=None):
                                                         company_homepage=company_homepage),
             'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
+            **({'press_portrait_observation': press_portrait} if press_portrait else {}),
             **({'issuer_logo_candidates': issuer_logos} if issuer_logos else {}),
             **({'founder_card_links': parser.founder_cards}
                if 0 < len(parser.founder_cards) <= FOUNDER_CARD_LIMIT else {}),
@@ -2880,6 +2902,54 @@ def stage_newsroom_articles(company, observations):
                **({'published_on':next(iter(dates))} if date_state=='reported' else {})}
 
 
+def extract_press_portrait(events, source):
+    # Only the observed section shape: section heading, one inline image,
+    # named heading, and precise role. Never extract a download-link target.
+    if events is None or len(events) > PRESS_PORTRAIT_EVENT_LIMIT:
+        return None
+    starts = [i for i, event in enumerate(events) if event[:2] == ('h3', 'CEO Bio and Headshot')]
+    if len(starts) != 1:
+        return None
+    remaining = events[starts[0]+1:]
+    if len(remaining) < 3:
+        return None
+    image, subject, role = remaining[:3]
+    if (image[0] != 'img' or subject[:2] != ('h3', 'Chris Shaw')
+            or role[:2] != ('h4', 'CEO and co-founder of Advanced Navigation')
+            or (' '.join(image[2].split()).casefold() not in ('', 'chris shaw', 'photo of chris shaw'))):
+        return None
+    for event in remaining[3:]:
+        if event[0] in ('h1', 'h2', 'h3'):
+            break
+        if event[0] == 'img':
+            return None
+    url = evidence_url(image[1], source)
+    if not url or urlsplit(url).netloc != urlsplit(source).netloc:
+        return None
+    return {'name': subject[1], 'role': role[1], 'candidate_url': url}
+
+
+def reviewed_press_portrait(company, page):
+    source = page.get('final_url')
+    observation = page.get('press_portrait_observation')
+    if (page.get('status') != 'ok' or source != ADVANCED_NAV_PRESS or page.get('url') != source
+            or page.get('article_markup', {}).get('canonical_hint') != source
+            or company.get('name') != 'Advanced Navigation'
+            or urlsplit(company.get('website', '')).netloc != urlsplit(source).netloc
+            or not observation):
+        return None
+    roster = [row for row in company.get('founders', [])
+              if row.get('name') == observation['name'] and row.get('source') == source]
+    if len(roster) != 1:
+        return None
+    # Separate from the professional-bio staging contract and the preview
+    # review queue. This is a link observation, not permission to fetch bytes.
+    return {**observation, 'company': company['name'], 'kind': 'press-kit-portrait-lead',
+            'source_url': source, 'checked_at': page['checked_at'], 'status': 'not_fetched',
+            'binding_evidence': 'reviewed-press-heading-and-founder-role',
+            'review_required': True, 'reason': 'Review image identity and reuse before capture'}
+
+
 def professional_bio_observations(company, page, asset_hosts):
     """Require both the reviewed founder roster and a company-linked Person page."""
     source=page['final_url']
@@ -3066,6 +3136,8 @@ def crawl_company_profiles(startups, args, transport, progress=None):
                             press_targets.add(target)
                             result['candidates'].append(link)
                     result['candidates'].extend(professional_bio_observations(company,page,asset_hosts[row['name']]))
+                if portrait := reviewed_press_portrait(company, page):
+                    result['candidates'].append(portrait)
                 result['candidates'].extend(observed_founder_social_cards(company, page))
         result['candidates'].extend(stage_newsroom_articles(row['name'],articles))
         result['candidates'].extend(observed_founder_profile_leads(company, row['pages']))
@@ -3075,6 +3147,8 @@ def crawl_company_profiles(startups, args, transport, progress=None):
         if row.get('kind') == 'company-profile')
     result['coverage']['founder_social_card_observations'] = sum(
         row.get('kind') == 'founder-social-card' for row in result['candidates'])
+    result['coverage']['press_kit_portrait_leads'] = sum(
+        row.get('kind') == 'press-kit-portrait-lead' for row in result['candidates'])
     bindings_by_kind = dict.fromkeys(('people', 'professional-bio'), 0)
     for row in result['candidates']:
         if row.get('headshot_candidate'):
@@ -4001,6 +4075,7 @@ def crawl_portraits(args, transport, progress=None):
         'alt_label_leads': headshots,
         'excluded_image_observations': excluded,
         'professional_bio_rows': len(bios),
+        'press_kit_portrait_leads': sum(row.get('kind') == 'press-kit-portrait-lead' for row in kept),
         'bio_headshot_candidates': sum(bool(row.get('headshot_candidate')) for row in bios),
         'staging_rows': len(staged),
         # A guard inside staged retrieval may stop an attempt before HTTP.
