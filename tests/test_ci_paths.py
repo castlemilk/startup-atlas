@@ -61,6 +61,13 @@ class CiPathTests(unittest.TestCase):
         self.assertEqual(
             self.selected('tests/test_crawl_corpus.py'), {'collection'})
 
+    def test_news_frontier_changes_run_the_offline_collection_suite(self):
+        self.assertEqual(self.selected('data/startup-news-sources.json'),
+                         {'collection', 'data', 'hosted'})
+        self.assertEqual(self.selected('tests/test_crawl_news_sources.py'),
+                         {'collection'})
+        self.assertNotIn('collection', self.selected('data/catalogue.json'))
+
     def test_identity_registry_builder_runs_data_checks(self):
         # Issue #516: the identity-drift test lives in
         # test_entity_resolution.py and runs in the data lane, so the

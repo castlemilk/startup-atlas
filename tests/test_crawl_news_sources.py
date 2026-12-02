@@ -214,10 +214,9 @@ ADDED_NEWSROOMS = [
     # companies' own domains (matching data/startup-research.json
     # websites): Amber Electric's footer-linked Media Centre is
     # titled "Amber Media Centre | Latest News and Updates" and
-    # lists dated media coverage; Brighte's footer-linked media
-    # centre ("Media centre – Brighte") lists its own dated
-    # announcements, including the StrataCharge programme selection
-    # (15 Nov 2026); Cortical Labs' nav-linked Press page describes
+    # lists dated media coverage. Brighte's media route is excluded
+    # under the existing website source-use hold (#926).
+    # Cortical Labs' nav-linked Press page describes
     # itself as the "Cortical Labs newsroom" and lists dated press
     # releases; CoinJar's footer-linked Press page ("Read about
     # CoinJar in the press") lists dated coverage; Lorikeet's blog
@@ -231,8 +230,6 @@ ADDED_NEWSROOMS = [
     # news/press/media page at all (its blog is health education).
     {'id': 'amber-electric-news', 'name': 'Amber Electric',
      'url': 'https://www.amber.com.au/media-centre'},
-    {'id': 'brighte-news', 'name': 'Brighte',
-     'url': 'https://brighte.com.au/media/'},
     {'id': 'cortical-labs-news', 'name': 'Cortical Labs',
      'url': 'https://www.corticallabs.com/press/'},
     {'id': 'coinjar-news', 'name': 'CoinJar',
@@ -300,6 +297,10 @@ SOURCE_USE_HOLDS = [
     ('Morse Micro', 'morsemicro.com'),
     ('Gilmour Space', 'gspace.com'),
     ('Quantum Brilliance', 'quantumbrilliance.com'),
+    # #926 applies to the website address, not only the profile queue.
+    ('Askable', 'askable.com'),
+    ('Blinq', 'blinq.me'),
+    ('Brighte', 'brighte.com.au'),
 ]
 
 
@@ -308,9 +309,9 @@ class SourceUseHoldTests(unittest.TestCase):
         for name, host in SOURCE_USE_HOLDS:
             with self.subTest(company=name):
                 for entry in REGISTRY['sources']:
-                    self.assertNotEqual(
-                        urlsplit(entry['url']).hostname.removeprefix('www.'),
-                        host)
+                    entry_host = urlsplit(entry['url']).hostname
+                    self.assertFalse(entry_host == host or entry_host.endswith('.' + host),
+                                     entry['url'])
 
     def test_held_companies_are_not_approved_profile_seeds(self):
         import csv
