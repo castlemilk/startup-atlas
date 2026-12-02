@@ -18967,17 +18967,37 @@
       "claimed_at": "2026-12-02T00:25:11Z",
       "lease_expires_at": "2026-12-02T00:55:11Z",
       "started_at": "2026-12-02T00:25:11Z",
-      "finished_at": null,
-      "status": "claimed",
+      "finished_at": "2026-12-02T00:27:00Z",
+      "status": "completed",
       "outcome": {
-        "sources_attempted": 0,
-        "sources_succeeded": 0,
+        "sources_attempted": 3,
+        "sources_succeeded": 3,
         "sources_failed": 0,
-        "candidates_discovered": 0,
-        "coverage_reference": null,
-        "notes": "Three reviewed company homepages, with up to two same-host related pages each. Review snapshots retained privately under this run ID."
+        "candidates_discovered": 79,
+        "coverage_reference": "crawl-20261202-company-profiles-01/latest-company-profiles.json",
+        "notes": "Eight of eight pages fetched. Common Fabric and Advanced Navigation yielded their own branding candidates; Amber Electric branding is on a non-allowlisted asset host and was not fetched. Captures and review summary retained privately, no assets published.",
+        "sources": [
+          {
+            "source": "Common Fabric",
+            "status": "ok",
+            "pages_ok": 2,
+            "pages_attempted": 2
+          },
+          {
+            "source": "Amber Electric",
+            "status": "ok",
+            "pages_ok": 3,
+            "pages_attempted": 3
+          },
+          {
+            "source": "Advanced Navigation",
+            "status": "ok",
+            "pages_ok": 3,
+            "pages_attempted": 3
+          }
+        ]
       },
-      "snapshot_sha256": null,
+      "snapshot_sha256": "8c1f1db8ad3cbdce7fc107ee7831614d8541ad50daa46b8b3321d69adf91113f",
       "artifact_url": null,
       "run_url": null,
       "review_status": "unreviewed",
