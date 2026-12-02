@@ -455,4 +455,7 @@ class CompanyJourneyTests(unittest.TestCase):
         self.assertEqual(people[0]['headshot_candidate']['reason'], 'Rights and image review required')
         self.assertEqual(people[0]['headshot_candidate']['status'], 'not_fetched')
         self.assertEqual(report['coverage']['pages_succeeded'], 3)
+        self.assertEqual(report['coverage']['profile_headshot_bindings'], 1)
+        self.assertEqual(report['coverage']['profile_headshot_bindings_by_kind'],
+                         {'people': 0, 'professional-bio': 1})
         self.assertTrue(all(row['review_required'] for row in report['candidates']))
