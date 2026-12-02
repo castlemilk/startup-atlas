@@ -127,3 +127,16 @@ test('MGA Thermal and Endua appear in Australia with sourced AUD events, not inf
   ]);
   assert.ok(events.every(event => comparableEvent(event, 'funding')));
 });
+
+test('issuer headquarters place Rainstick and Totex in Australia without inventing a Totex funding date', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const byId = indexCompanies(graph);
+  const inAustralia = filterCompanies(graph.entities, byId, {countries:['AU']});
+  const ids = ['startup:rainstick', 'startup:totex-energy'];
+  assert.deepEqual(inAustralia.filter(row => ids.includes(row.id)).map(row => row.id).sort(), ids);
+  const ready = inventory(graph);
+  assert.deepEqual(ready.get(ids[0]).currencies, ['USD']);
+  assert.deepEqual(ready.get(ids[1]).currencies, []);
+  const totex = graph.entities.find(entity => entity.id === ids[1]);
+  assert.match(totex.profile_facts.find(f => f.label === 'Operating headquarters').value, /Dallas/);
+});
