@@ -1313,6 +1313,8 @@ test('Wise Series E keeps the dated investor announcement separate from a legal 
   assert.equal(round.currency, 'USD');
   assert.match(round.source, /^https:\/\/medium\.com\/ivpvc\//);
   assert.match(round.note, /primary and secondary split is unverified/);
+  assert.equal(comparableEvent(round, 'funding'), true);
+  assert.equal(comparableEvent({ ...round, announced_on: undefined }, 'funding'), false);
   const links = graph.edges.filter(edge => edge.round_id === id);
   assert.deepEqual(links.filter(e => e.kind === 'led_round').map(e => e.from).sort(),
     ['partner:ivp', 'partner:old-mutual-global-investors']);
