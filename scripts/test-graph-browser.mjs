@@ -483,13 +483,14 @@ try {
     const mark=document.querySelector('[data-node="${blockedPortrait}"] .network-loom-mark');
     return mark?.dataset.logo==='unavailable' && !mark.querySelector('span').hidden && mark.textContent==='BS';
   })()`),'A blocked portrait must leave visible initials in the graph');
+  await screenshot('graph-loom-mobile-fit.png');
+  await evaluate("document.querySelector('#graph-full-map').click()");
+  await until(()=>evaluate(`${loomNodeCount}===${neighbourhood.nodes.length}`),'Full map must draw the complete neighbourhood');
+  // Fit is a six-node preview; the wordmark check belongs on the complete map.
   assert.ok(await evaluate(`(() => {
     const mark=document.querySelector('[data-node="provider:launchvic"] .network-loom-mark');
     return mark?.classList.contains('logo-on-dark') && getComputedStyle(mark.querySelector('img')).objectFit==='contain';
   })()`),'The published light LaunchVic wordmark must fit on a dark tile');
-  await screenshot('graph-loom-mobile-fit.png');
-  await evaluate("document.querySelector('#graph-full-map').click()");
-  await until(()=>evaluate(`${loomNodeCount}===${neighbourhood.nodes.length}`),'Full map must draw the complete neighbourhood');
   assert.equal(await evaluate("document.querySelector('#graph-full-map').getAttribute('aria-pressed')"),'true');
   assert.deepEqual(await evaluate(listSources),expectedSources,'Changing the map view must keep the list sources');
   await evaluate('new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))');
