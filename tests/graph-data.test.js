@@ -1385,3 +1385,25 @@ test('Abridge and AgriDigital enter the sourced headquarters filters at the docu
     assert.deepEqual([row.country, row.city], [expectedCountry, expectedCity]);
   }
 });
+
+test('Constantinople and Cloudflare preserve issuer headquarters and scoped funding dates', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const companies = indexCompanies(graph);
+  for (const [id, country, city] of [
+    ['startup:constantinople', 'AU', 'Sydney'],
+    ['startup:cloudflare', 'US', 'San Francisco'],
+  ]) {
+    const row = companies.get(id);
+    assert.deepEqual([row.country, row.city], [country, city]);
+  }
+  const round = id => graph.funding_rounds.find(row => row.id === id && row.startup_id === 'startup:constantinople');
+  const seed = round('constantinople-2023-seed');
+  assert.deepEqual([seed.announced_on, seed.amount, seed.currency, seed.lead_investor], ['2023-05-16', 32000000, 'AUD', 'Square Peg Capital']);
+  assert.deepEqual(seed.participants, ['Airtree Ventures', 'Great Southern Bank']);
+  assert.equal(comparableEvent(seed, 'funding'), true);
+  const seriesA = round('constantinople-2024-series-a');
+  assert.deepEqual([seriesA.event_on, seriesA.amount, seriesA.currency, seriesA.lead_investor], ['2024-04', 50000000, 'AUD', 'Prosus Ventures']);
+  assert.equal(seriesA.event_on_source, 'https://www.gunder.com/en/news-insights/client-news/prosus-ventures-leads-dollar33m-series-a-financing-of-constantinople');
+  assert.equal(seriesA.announced_on, undefined);
+  assert.equal(comparableEvent(seriesA, 'funding'), false);
+});

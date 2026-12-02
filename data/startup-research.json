@@ -14389,7 +14389,18 @@
       "name": "Cloudflare",
       "reviewed_at": "2026-12-01",
       "source": "https://www.usv.com/portfolio/company/cloudflare",
-      "website": "https://www.cloudflare.com"
+      "website": "https://www.cloudflare.com",
+      "hq_city": "San Francisco",
+      "hq_country": "United States",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, United States",
+          "source": "https://www.cloudflare.com/about/",
+          "reviewed_at": "2026-12-02"
+        }
+      ]
     },
     {
       "description": "All-in-one cooking companion app for saving and importing recipes, meal planning, shared grocery lists and nutrition tracking.",
@@ -14681,7 +14692,53 @@
       "name": "Constantinople",
       "reviewed_at": "2026-12-01",
       "source": "https://www.squarepeg.vc/portfolio/constantinople",
-      "website": "https://www.cxnpl.com"
+      "website": "https://www.cxnpl.com",
+      "hq_city": "Sydney",
+      "hq_country": "Australia",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.cxnpl.com/about-us/why-constantinople",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "constantinople-2023-seed",
+          "stage": "Seed",
+          "announced_on": "2023-05-16",
+          "amount_text": "A$32 million",
+          "source": "https://www.squarepeg.vc/blog/investment-notes-constantinople",
+          "note": "Date is the lead investor’s published disclosure, not a legal close date.",
+          "amount": 32000000,
+          "currency": "AUD",
+          "lead_investor": "Square Peg Capital",
+          "participants": [
+            "Airtree Ventures",
+            "Great Southern Bank"
+          ],
+          "stage_normalised": "Seed"
+        },
+        {
+          "id": "constantinople-2024-series-a",
+          "stage": "Series A",
+          "event_on": "2024-04",
+          "event_on_source": "https://www.gunder.com/en/news-insights/client-news/prosus-ventures-leads-dollar33m-series-a-financing-of-constantinople",
+          "amount_text": "A$50 million",
+          "source": "https://www.hsfkramer.com/news/2024-03/herbert-smith-freehills-advises-constantinople-on-its-a50-million-series-a-capital-raise",
+          "note": "Issuer counsel confirms the AUD amount, lead and named participants. Prosus counsel’s April 8 disclosure corroborates the event (https://www.gunder.com/en/news-insights/client-news/prosus-ventures-leads-dollar33m-series-a-financing-of-constantinople); public reporting differs on the exact announcement day, so retain month precision only.",
+          "amount": 50000000,
+          "currency": "AUD",
+          "lead_investor": "Prosus Ventures",
+          "participants": [
+            "Square Peg Capital",
+            "Airtree Ventures"
+          ],
+          "stage_normalised": "Series A"
+        }
+      ]
     },
     {
       "description": "Biological computing company merging lab-grown neurons with silicon chips; maker of the CL1, the first code-deployable biological computer.",
