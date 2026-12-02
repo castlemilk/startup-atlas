@@ -1230,3 +1230,26 @@ test('Wise uses issuer announcement dates and keeps lead and participant roles d
   assert.ok(!graph.edges.some(e => e.round_id === seed.id && e.from === 'partner:ia-ventures' && e.kind === 'participated_in'));
   assert.ok(rounds.has('wise-2011-seedcamp-accelerator'));
 });
+
+test('Australian company and founder professional links retain their evidence and ownership', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const byId = new Map(graph.entities.map(row => [row.id, row]));
+  for (const [id, companyUrls, people] of [
+    ['startup:rainstick', ['https://www.linkedin.com/company/rainstick-technology/', 'https://twitter.com/rainstick_'],
+      [['person:mic-black', 'https://www.linkedin.com/in/micblackau', 'https://linktr.ee/micblackau']]],
+    ['startup:tiliter', ['https://www.linkedin.com/company/tilitertech', 'https://www.youtube.com/@tiliter1008'],
+      [['person:marcel-herz', 'https://de.linkedin.com/in/marcelherz', '/posts/marcelherz_'],
+       ['person:martin-karafilis', 'https://au.linkedin.com/in/martinkarafilis', '/posts/martinkarafilis_']]],
+    ['startup:advanced-navigation', ['https://www.linkedin.com/company/advanced-navigation'],
+      [['person:chris-shaw', 'https://au.linkedin.com/in/chris-adnav', '/posts/xavierorr_'],
+       ['person:xavier-orr', 'https://au.linkedin.com/in/xavierorr', '/posts/xavierorr_']]]
+  ]) {
+    const links = byId.get(id).socials;
+    assert.ok(companyUrls.every(url => links.some(link => link.url === url)));
+    for (const [person, url, source] of people) {
+      assert.ok(graph.edges.some(edge => edge.from === person && edge.to === id && edge.kind === 'founded'));
+      assert.ok(byId.get(person).socials.some(link => link.url === url && link.source.includes(source)));
+      assert.ok(!links.some(link => link.url === url));
+    }
+  }
+});
