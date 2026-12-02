@@ -2900,15 +2900,28 @@
       "name": "Tenity",
       "kind": "partner",
       "aliases": [
-        "F10"
+        "F10",
+        "Tenity Singapore Pte Ltd"
       ],
       "identity_key": "tenity.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-02T00:53:20Z",
+      "merged_from": [
+        "partner:tenity-singapore-pte-ltd"
+      ],
+      "updated_at": "2026-12-02T01:40:30Z",
       "external_ids": {
         "linkedin": "linkedin.com/company/tenity"
       }
+    },
+    "partner:tenity-singapore-pte-ltd": {
+      "name": "Tenity Singapore Pte Ltd",
+      "kind": "partner",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-02T01:40:30Z",
+      "merged_into": "partner:tenity"
     },
     "partner:the-embassy": {
       "name": "The Embassy",
@@ -9178,14 +9191,28 @@
       "merged_from": [],
       "updated_at": "2026-12-02T00:53:20Z"
     },
+    "startup:arinex": {
+      "name": "Arinex",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-02T01:40:30Z",
+      "merged_into": "startup:arinex-live"
+    },
     "startup:arinex-live": {
       "name": "Arinex Live",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Arinex"
+      ],
       "identity_key": "arinexlive.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-02T00:53:20Z"
+      "merged_from": [
+        "startup:arinex"
+      ],
+      "updated_at": "2026-12-02T01:40:30Z"
     },
     "startup:arkeus": {
       "name": "Arkeus",
@@ -11333,6 +11360,16 @@
       "decided_at": "2026-11-25T00:25:43Z"
     },
     {
+      "from": "partner:tenity-singapore-pte-ltd",
+      "to": "partner:tenity",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-02T01:40:30Z",
+      "aliases_added": [
+        "Tenity Singapore Pte Ltd"
+      ]
+    },
+    {
       "from": "partner:uncork-capital",
       "to": "partner:uncork",
       "basis": "name-similarity",
@@ -11571,6 +11608,16 @@
       "decided_at": "2026-12-01T23:39:25Z",
       "aliases_added": [
         "Apollo Shield"
+      ]
+    },
+    {
+      "from": "startup:arinex",
+      "to": "startup:arinex-live",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-02T01:40:30Z",
+      "aliases_added": [
+        "Arinex"
       ]
     },
     {

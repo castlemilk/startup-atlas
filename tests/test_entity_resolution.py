@@ -577,16 +577,21 @@ class SeedTests(unittest.TestCase):
         # the nine partner merges approved on 25 Nov 2026, plus the
         # two startup merges approved on 26 Nov 2026 — Andromeda and
         # Gilmour Space 2 — plus the Totex startup merge approved on
-        # 29 Nov 2026 and eight startup aliases approved on 1 Dec 2026);
+        # 29 Nov 2026, eight startup aliases approved on 1 Dec 2026,
+        # and the Tenity and Arinex aliases approved on 2 Dec 2026);
         # rejected and pending proposals record no merge.
         replayed = [m for m in registry['merges']
                     if m['decided_by'] != 'seed:reviewed-data']
-        self.assertEqual(len(registry['merges']), 82)
-        self.assertEqual(len(replayed), 61)
+        self.assertEqual(len(registry['merges']), 84)
+        self.assertEqual(len(replayed), 63)
         self.assertIn(('startup:totex', 'startup:totex-energy'),
                       {(m['from'], m['to']) for m in replayed})
         self.assertIn(('startup:amber', 'startup:amber-electric'),
                       {(m['from'], m['to']) for m in replayed})
+        pairs = {(m['from'], m['to']) for m in replayed}
+        self.assertIn(('partner:tenity-singapore-pte-ltd', 'partner:tenity'), pairs)
+        self.assertIn(('startup:arinex', 'startup:arinex-live'), pairs)
+        self.assertNotIn('startup:circular', {m['from'] for m in replayed})
         self.assertNotIn('startup:secure-code-warrior',
                          {m['from'] for m in replayed})
         self.assertIn('partner:airtree-ventures',
