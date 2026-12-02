@@ -20978,6 +20978,32 @@
     {
       "from": "partner:airtree",
       "to": "startup:brighte",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://medium.com/airtree-venture/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte-3837cfe25fe6",
+      "round_id": "brighte-2018-series-b",
+      "validity": {
+        "valid_from": "2018-05-31",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:brighte",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.airtree.vc/companies",
@@ -59305,6 +59331,47 @@
     },
     {
       "startup_id": "startup:brighte",
+      "id": "brighte-2016-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "event_on": "2016",
+      "event_on_source": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+      "source": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+      "note": "Company counsel recalls advising on a separate initial seed in 2016. Exact date, size, currency and participants are not stated."
+    },
+    {
+      "startup_id": "startup:brighte",
+      "id": "brighte-2017-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2017-09-05",
+      "amount_text": "A$4 million",
+      "amount": 4000000,
+      "currency": "AUD",
+      "source": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+      "lead_investor": "Grok Ventures",
+      "note": "Dated company counsel disclosure supplies amount, currency and lead; Airtree retrospectively confirms a distinct preceding Series A equity round (https://www.airtree.vc/open-source-vc/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte). Disclosure is not a legal close date."
+    },
+    {
+      "startup_id": "startup:brighte",
+      "id": "brighte-2018-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2018-05-31",
+      "amount_text": "A$18.5 million",
+      "amount": 18500000,
+      "currency": "AUD",
+      "source": "https://medium.com/airtree-venture/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte-3837cfe25fe6",
+      "lead_investor": "Airtree Ventures",
+      "participants": [
+        "Grok Ventures",
+        "Skip Capital",
+        "Naomi Milgrom’s family office"
+      ],
+      "note": "Date is Airtree’s own investment post, not the first press report or a close. Airtree’s portfolio confirms Series B (https://www.airtree.vc/companies/brighte); the founder interview identifies Airtree as lead (https://www.smartcompany.com.au/startupsmart/brighte-raises-18-5-million-founder-katherine-mcconnell-says-investment-waiting-game/) and contemporaneous Holland FinTech explicitly reports AUD (https://www.hollandfintech.com/2018/10/australian-fintech-companies-to-watch/). Excludes the separate NAB debt facility."
+    },
+    {
+      "startup_id": "startup:brighte",
       "id": "brighte-2020-series-c",
       "stage": "Series C",
       "announced_on": "2020-12-17",
@@ -61823,9 +61890,23 @@
     },
     {
       "startup_id": "startup:brighte",
+      "title": "Brighte — Series B",
+      "url": "https://medium.com/airtree-venture/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte-3837cfe25fe6",
+      "published_on": "2018-05-31",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:brighte",
       "title": "Brighte — Series C",
       "url": "https://www.hsfkramer.com/news/2020-12/herbert-smith-freehills-advises-grok-ventures-on-its-investment-in-brighte%E2%80%99s-a100-million",
       "published_on": "2020-12-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:brighte",
+      "title": "Brighte — Series A",
+      "url": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+      "published_on": "2017-09-05",
       "kind": "funding source"
     },
     {
@@ -63515,6 +63596,7 @@
     "lead_investor 'Glade Brook Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Gobi Partners' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Grok Ventures' for round brighte-2017-series-a (Brighte) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Grok Ventures' for round brighte-2020-series-c (Brighte) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
@@ -63687,6 +63769,7 @@
     "participant 'Greenoaks Capital' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Grok Ventures' for round brighte-2018-series-b (Brighte) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round goterra-2018-seed (Goterra) has no matching partner lead; participated_in edge skipped",
@@ -63763,6 +63846,7 @@
     "participant 'NGS' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'NRFC' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'NZVC' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
+    "participant 'Naomi Milgrom’s family office' for round brighte-2018-series-b (Brighte) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round advanced-navigation-2026-series-c (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -63839,6 +63923,7 @@
     "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round airwallex-2020-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Skip Capital' for round brighte-2018-series-b (Brighte) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round brighte-2020-series-c (Brighte) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
