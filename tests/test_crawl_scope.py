@@ -241,3 +241,78 @@ class ReviewedPressKitTests(unittest.TestCase):
                 result = crawl.crawl_company_profiles([company], args, transport)
                 self.assertEqual([call.args[0] for call in transport.request.call_args_list], expected)
                 self.assertEqual(result['coverage']['profile_headshot_bindings'], 0)
+
+class ReviewedPressPortraitTests(unittest.TestCase):
+    home = 'https://www.advancednavigation.com/'
+    press = home + 'press-kit/'
+    name = 'Advanced Navigation'
+    fixture = Path(__file__).parent / 'fixtures' / 'advanced-navigation-press-portrait.html'
+
+    def company(self, founders=None):
+        return {'name': self.name, 'website': self.home, 'founders': (
+            [{'name': 'Chris Shaw', 'source': self.press}] if founders is None else founders)}
+
+    def candidate(self, body, final=None, requested=None, company=None, status='ok'):
+        final = final or self.press
+        page = crawl.extract_page(body, final, company_name=self.name)
+        page.update(final_url=final, url=requested or self.press,
+                    status=status, checked_at='2026-12-02T07:00:00Z')
+        return crawl.reviewed_press_portrait(company or self.company(), page)
+
+    def test_reviewed_kit_yields_one_observation_and_no_asset_request(self):
+        home = b'<a href="/about/">About</a><a href="/press-kit/">Press Kit</a>'
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            seed = root / 'seeds.csv'
+            seed.write_text(f'partner,official_website,approved\n{self.name},{self.home},yes\n')
+            args = types.SimpleNamespace(approved=seed, partner=None, limit=0, follow=2, out=root)
+            transport = Mock()
+            def response(url, *args, **kwargs):
+                body = {self.home:home, self.home+'about/':b'', self.press:self.fixture.read_bytes()}[url]
+                return 200, {'Content-Type':'text/html'}, body, url
+            transport.request.side_effect = response
+            packet = crawl.crawl_company_profiles([self.company()], args, transport)
+            rows = [row for row in packet['candidates'] if row['kind'] == 'press-kit-portrait-lead']
+            self.assertEqual(len(rows), 1)
+            row = rows[0]
+            self.assertEqual((row['name'], row['candidate_url'], row['source_url'], row['status']),
+                             ('Chris Shaw', self.home+'example/portrait.png', self.press, 'not_fetched'))
+            self.assertTrue(row['review_required'])
+            self.assertNotIn('headshot_candidate', row)
+            self.assertEqual(packet['coverage']['press_kit_portrait_leads'], 1)
+            self.assertEqual(crawl.stage_headshots(packet, {}, args, transport), [])
+            self.assertEqual(list((root / 'portrait-files').iterdir()), [])
+            self.assertEqual([call.args[0] for call in transport.request.call_args_list],
+                             [self.home, self.home+'about/', self.press])
+
+    def test_rejects_ambiguity_and_does_not_guess_from_filename(self):
+        page = self.fixture.read_bytes()
+        self.assertIsNotNone(self.candidate(page))
+        for given, replacement in [
+            (b'<h3>CEO Bio and Headshot</h3>', b'<h3>Press Photos</h3>'),
+            (b'<h3>Chris Shaw</h3>', b'<h3>Xavier Orr</h3>'),
+            (b'co-founder of Advanced Navigation', b'co-founder of Other Company'),
+            (b'<img src="/example/portrait.png" alt="">', b'<img src="/example/chris-shaw.png" alt="Logo">'),
+            (b'<img src="/example/portrait.png" alt="">', b'<img src="https://media.example.com/chris.png">'),
+            (b'<img src="/example/portrait.png" alt="">', b'<div hidden><img src="/example/chris.png"></div>'),
+            (b'<img src="/example/portrait.png" alt="">', b'<img src="/example/a.png"><img src="/example/b.png">'),
+            (b'<p>Short Bio</p>', b'<img src="/example/b.png">'),
+            (b'<h3>Chris Shaw</h3>', b'<h3>Other Media</h3><h3>Chris Shaw</h3>'),
+            (b'</head>', b'<link rel="canonical" href="/other/"></head>'),
+            (b' rel="canonical"', b' rel="alternate"'),
+            (b'<h3>Other Media</h3>', b'<h3>CEO Bio and Headshot</h3>'),
+            (b'<h3>Other Media</h3>', b'<h3>Other Media</h3>'+b'<img src="/irrelevant.png">'*240),
+            (b'rel="canonical" href="https://www.advancednavigation.com/press-kit/"',
+             b'rel="canonical" href="https://www.advancednavigation.com/other/"'),
+        ]:
+            with self.subTest(replacement=replacement):
+                self.assertIn(given, page)
+                self.assertIsNone(self.candidate(page.replace(given, replacement, 1)))
+        for kwargs in [
+            {'final': self.press+'?alternate=1'}, {'requested':self.home+'another/'},
+            {'status':'failed'}, {'company':self.company([])},
+            {'company':self.company([{'name':'Chris Shaw', 'source':self.home+'other/'}])},
+            {'company':{**self.company(),'name':'Other Company'}},
+        ]:
+            with self.subTest(kwargs=kwargs):
+                self.assertIsNone(self.candidate(page, **kwargs))

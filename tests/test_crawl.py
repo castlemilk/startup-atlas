@@ -1594,9 +1594,11 @@ class WorkflowTests(unittest.TestCase):
                                               'source_url': site, 'status': 'not_fetched', 'reason': reason}
             bios.append(bio)
         bios.append({'kind': 'professional-bio', 'name': 'Bio without an image', 'company': 'Example'})
+        press_lead = {'kind': 'press-kit-portrait-lead', 'candidate_url': site+'/press-lead.png',
+                      'status': 'not_fetched', 'review_required': True}
         raw = {'results': [{'name': 'Example', 'pages': [page]},
                            {'name': 'Scoped', 'crawl_scope': {'version': 1}, 'pages': []}],
-               'candidates': [alt, other_image, social, *bios]}
+               'candidates': [alt, other_image, social, *bios, press_lead]}
         body = b'\x89PNG\r\n\x1a\nsynthetic'
         transport = object()
 
@@ -1615,18 +1617,18 @@ class WorkflowTests(unittest.TestCase):
                              [site + '/ada.png', site + '/unavailable.png'])
             self.assertEqual(result['results'][0]['pages'], [page])
             self.assertEqual(result['candidates'][0], {**alt, 'headshot': True, 'person_name': 'Ada Example'})
-            self.assertEqual(result['candidates'][1:7], [social, *bios])
-            staged = result['candidates'][7:]
+            self.assertEqual(result['candidates'][1:8], [social, *bios, press_lead])
+            staged = result['candidates'][8:]
             self.assertEqual([row['status'] for row in staged],
                              ['captured', 'not_fetched', 'skipped', 'not_fetched'])
             self.assertTrue(all(row['review_required'] for row in staged))
             files = list((Path(tmp) / 'portrait-files').glob('*.bin'))
             self.assertEqual([f.read_bytes() for f in files], [body])
 
-        self.assertEqual(result['coverage']['unreviewed_candidates'], 11)
+        self.assertEqual(result['coverage']['unreviewed_candidates'], 12)
         self.assertEqual(result['coverage']['portraits'], {
             'alt_label_leads': 1, 'excluded_image_observations': 1,
-            'professional_bio_rows': 5, 'bio_headshot_candidates': 4,
+            'professional_bio_rows': 5, 'bio_headshot_candidates': 4, 'press_kit_portrait_leads': 1,
             'staging_rows': 4, 'staging_attempted': 2, 'captured': 1,
             'not_fetched': 2, 'skipped': 1, 'staged_bytes': len(body),
         })
@@ -1642,7 +1644,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(result['coverage']['unreviewed_candidates'], 2)
         self.assertEqual(result['coverage']['portraits'], {
             'alt_label_leads': 1, 'excluded_image_observations': 0,
-            'professional_bio_rows': 0, 'bio_headshot_candidates': 0,
+            'professional_bio_rows': 0, 'bio_headshot_candidates': 0, 'press_kit_portrait_leads': 0,
             'staging_rows': 0, 'staging_attempted': 0, 'captured': 0,
             'not_fetched': 0, 'skipped': 0, 'staged_bytes': 0,
         })

@@ -644,3 +644,15 @@ from the 2 December three-company crawl: the same two slots now select About
 and Press Kit instead of About and Contact. Contact remains available in a
 third slot. This discovers the evidence page, not a verified headshot or
 permission to reproduce it.
+
+The company-profile artifact records a separate `press-kit-portrait-lead`
+for that exact, self-canonical issuer page when the visible CEO headshot
+section contains one inline same-host image, the named founder heading,
+and the precise affiliation. The reviewed founder roster must already cite
+that URL. No filename match, external download button, hidden image,
+or competing image is accepted. The reduced HTML test reconstructs the
+published heading and image order with synthetic media URLs; it is not a
+saved raw page or a live crawl. This changes the replay from zero to one
+review lead, with the same three document requests and zero asset requests.
+The lead is tracked separately in both profile and portrait coverage, never
+automatically staged, embedded in the review queue, or published.
