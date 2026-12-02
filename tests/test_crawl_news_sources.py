@@ -270,6 +270,23 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.partly.com/blog'},
     {'id': 'wayve-news', 'name': 'Wayve',
      'url': 'https://wayve.ai/press/'},
+    # Sixteenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Abridge's blog press filter lists dated items
+    # tagged PRESS, current to 16 Nov 2026 (Wiley partnership
+    # release), on the same listing shape as its other company
+    # announcements; Aidoc's "Read Our Latest News and Updates"
+    # listing carries dated announcements including "Aidoc Raises
+    # $150 Million Series E Led by Goldman Sachs" (29 Apr 2026).
+    # Abyss Solutions and Ambience Healthcare were checked and
+    # deliberately not added: Abyss's /news route serves its
+    # product homepage with no dated listing, and Ambience's blog
+    # is engineering/product-led with a News category but no own
+    # funding announcements visible.
+    {'id': 'abridge-news', 'name': 'Abridge',
+     'url': 'https://www.abridge.com/blog?type=press'},
+    {'id': 'aidoc-news', 'name': 'Aidoc',
+     'url': 'https://www.aidoc.com/about/news/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
