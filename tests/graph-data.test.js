@@ -1321,3 +1321,21 @@ test('Wise Series E keeps the dated investor announcement separate from a legal 
   assert.deepEqual(links.filter(e => e.kind === 'participated_in').map(e => e.from).sort(),
     ['partner:mitsui-co', 'partner:sapphire-ventures', 'partner:world-innovation-lab']);
 });
+
+test('Skykraft plots the sourced 2021 round without inventing stage, lead, close day or a 2023 amount', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const roundIds = graph.funding_rounds.filter(r => r.startup_id === 'startup:skykraft').map(r => r.id).sort();
+  assert.deepEqual(roundIds, ['skykraft-2021-december-financing', 'skykraft-2023-october-financing']);
+  const round = graph.funding_rounds.find(r => r.id === roundIds[0]);
+  assert.equal(round.announced_on, '2021-12-08');
+  assert.equal(round.event_on, undefined);
+  assert.equal(round.stage_normalised, 'Unknown');
+  assert.equal(round.lead_investor, undefined);
+  assert.equal(round.source, 'https://www.skykraft.com.au/post/skykraft-announces-3-5m-investment');
+  assert.deepEqual(round.participants, ['Allan Moss', 'Adcock Private Equity']);
+  assert.deepEqual([round.amount, round.currency], [3500000, 'AUD']);
+  assert.equal(comparableEvent(round, 'funding'), true);
+  const newer = graph.funding_rounds.find(r => r.id === roundIds[1]);
+  assert.equal(newer.amount_text, 'More than A$100 million');
+  assert.equal(comparableEvent(newer, 'funding'), false);
+});
