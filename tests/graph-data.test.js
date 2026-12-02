@@ -1253,3 +1253,12 @@ test('Australian company and founder professional links retain their evidence an
     }
   }
 });
+
+test('Goterra retains the sourced crowdfunding close month without a guessed announcement day', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const row = graph.funding_rounds.find(r => r.id === 'goterra-2025-equity-crowdfunding');
+  assert.deepEqual([row.event_on, row.amount, row.currency, row.stage_normalised],
+    ['2025-12', 2250000, 'AUD', 'Crowdfunding']);
+  assert.equal(row.event_on_source, 'https://www.onmarket.com.au/for-companies/past-transactions/');
+  assert.ok(!row.announced_on && !row.lead_investor && !row.participants?.length);
+});

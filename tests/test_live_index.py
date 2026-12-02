@@ -41,9 +41,9 @@ class FakeStore:
         self.put_order = []
         self.cache_control = {}
 
-    def set_cache_control(self, key, cache_control):
+    def put_json_with_cache_control(self, key, obj, cache_control):
         self.cache_control[key] = cache_control
-        return {'key': key, 'cacheControl': cache_control}
+        return self.put_json(key, obj)
 
     def put_object(self, key, data, content_type='application/octet-stream'):
         if isinstance(data, str):
