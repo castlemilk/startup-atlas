@@ -1249,6 +1249,47 @@ class CompanyLogoReviewSummaryTests(FixtureCase):
         assert not any('Common Fabric' in str(entry) for entry in queue['entries'])
 
 
+class CompanyFetchDispositionTests(FixtureCase):
+    def test_saved_skykraft_size_limit_is_not_429_missing_or_a_logo_candidate(self):
+        # Minimal replay of Skykraft's homepage observation in crawl 46850370801.
+        home = "https://www.skykraft.com.au/"
+        def result(name, reason):
+            return {"name": name, "pages": [
+                {"url": home, "status": "skipped", "reason": reason}]}
+        rows = [
+            result("Skykraft", "response exceeds size limit"),
+            result("Rate limited", "rate limited (429); host paused for this run"),
+            result("Access refused", "HTTP 403"),
+            result("DNS", "DNS lookup failed: https://opaque.example/private"),
+            result("Unknown", "https://opaque.example/private"),
+            result("Already reviewed", "response exceeds size limit"),
+            {"name": "Healthy", "pages": [
+                {"status": "ok", "final_url": home,
+                 "reason": "response exceeds size limit", "logo_candidates": []}]},
+        ]
+        write_json(self.artifact / "latest-company-profiles.json",
+                   {"results": rows, "company_logo_candidates": []})
+        write_json(self.data_dir / "graph.json", {"entities": [
+            {"name": name, "kind": "startup", "website": home,
+             **({"logo": home+"logo.png", "logo_source": home, "socials": [
+                 {"url": "https://www.linkedin.com/company/example/", "source": home}]}
+                if name == "Already reviewed" else {})}
+            for name in [r["name"] for r in rows] + ["No crawl seed"]
+        ]})
+        for render in (queue_mod.company_logo_review_summary,
+                       queue_mod.company_linkedin_review_summary):
+            report = render(self.artifact, self.data_dir)
+            assert "Skykraft (response exceeded the crawl size limit)" in report
+            assert "Rate limited (rate limited (HTTP 429); host paused)" in report
+            assert "Access refused (access refused (HTTP 403))" in report
+            assert "DNS (DNS lookup failed)" in report
+            assert "Unknown\n" in report and "opaque.example" not in report
+            assert "Already reviewed" not in report
+            assert report.count("response exceeded the crawl size limit") == 1
+            assert "Not included in this crawl: 1\n  - No crawl seed" in report
+            assert "candidate observed: 1\n  - Healthy" in report
+
+
 class CompanyLinkedInReviewSummaryTests(FixtureCase):
     def test_exposes_saved_company_link_without_person_posts_or_out_of_scope_pages(self):
         home = 'https://www.advancednavigation.com/'

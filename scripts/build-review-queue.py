@@ -1539,6 +1539,27 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
 
 # ------------------------------------------------------------------ summary
 
+def _profile_failure_labels(pages):
+    """Summarize known transport dispositions without echoing raw fetch errors."""
+    known = {
+        "response exceeds size limit": "response exceeded the crawl size limit",
+        "rate limited (429); host paused for this run": "rate limited (HTTP 429); host paused",
+        "redirect leaves the approved HTTPS host": "redirect left the approved host",
+        "HTTP 403": "access refused (HTTP 403)",
+    }
+    labels = set()
+    for page in pages:
+        if page.get("status") != "skipped":
+            continue
+        reason = page.get("reason")
+        label = known.get(reason) if isinstance(reason, str) else None
+        if label:
+            labels.add(label)
+        elif isinstance(reason, str) and reason.startswith("DNS lookup failed:"):
+            labels.add("DNS lookup failed")
+    return "; ".join(sorted(labels))
+
+
 def company_logo_review_summary(artifact_dir, data_dir):
     """Route unresolved staged company logos to the existing artifact review."""
     snapshot = load_artifact(artifact_dir, "company-profiles")
@@ -1588,11 +1609,13 @@ def company_logo_review_summary(artifact_dir, data_dir):
                   "No logo candidate observed", "No successful homepage fetch", "Not included in this crawl"):
         rows = groups[label]
         lines.append(f"- {label}: {len(rows)}")
-        for name, asset in rows:
+        for raw_name, asset in rows:
             # Untrusted crawl URLs/paths are never rendered inline in the summary.
             # Operators can find the original evidence with this digest in the artifact.
-            name = ' '.join(name.split()).translate(str.maketrans({'<': '&lt;', '>': '&gt;', '[': '&#91;', ']': '&#93;', '`': '&#96;'}))
-            lines.append(f"  - {name}" + (f" (SHA-256 `{asset['sha256']}`)" if asset else ""))
+            name = ' '.join(raw_name.split()).translate(str.maketrans({'<': '&lt;', '>': '&gt;', '[': '&#91;', ']': '&#93;', '`': '&#96;'}))
+            disposition = _profile_failure_labels(profiles.get(raw_name, [])[:1]) if label == "No successful homepage fetch" else ""
+            suffix = f" ({disposition})" if disposition else ""
+            lines.append(f"  - {name}" + (f" (SHA-256 `{asset['sha256']}`)" if asset else suffix))
     return "\n".join(lines) + "\n"
 
 
@@ -1668,7 +1691,8 @@ def company_linkedin_review_summary(artifact_dir, data_dir):
         for name in groups[label]:
             escaped = " ".join(name.split()).translate(str.maketrans({
                 '<': '&lt;', '>': '&gt;', '[': '&#91;', ']': '&#93;', '`': '&#96;'}))
-            lines.append(f"  - {escaped}")
+            disposition = _profile_failure_labels(results[name]) if label == "No successful issuer-page fetch" else ""
+            lines.append(f"  - {escaped}" + (f" ({disposition})" if disposition else ""))
     return "\n".join(lines) + "\n"
 
 
