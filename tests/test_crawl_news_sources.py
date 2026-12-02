@@ -301,6 +301,24 @@ ADDED_NEWSROOMS = [
      'url': 'https://go1.com/blog'},
     {'id': 'terria-news', 'name': 'Terria',
      'url': 'https://terria.com/news'},
+    # Eighteenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Cloudflare's press-releases listing ("Press
+    # Overview | Cloudflare — Official press releases distributed
+    # by Cloudflare, Inc.") carries 44 dated releases current to
+    # 13 Nov 2026; Akeneo's press page ("Press Articles & Bylines |
+    # Akeneo") has a Press Releases section with dated releases
+    # current to 28 Oct 2026. Baseten, Bitrise and Cyble were
+    # checked and deliberately not added: Baseten's blog is
+    # engineering/product-led (its News-tagged items are partner
+    # and product posts, with no own funding announcement on the
+    # listing), Bitrise's blog is product and engineering posts
+    # with no press listing, and Cyble's /press-release/ returns
+    # 404 with no press listing verified on its own domain.
+    {'id': 'cloudflare-news', 'name': 'Cloudflare',
+     'url': 'https://www.cloudflare.com/press-releases/'},
+    {'id': 'akeneo-news', 'name': 'Akeneo',
+     'url': 'https://www.akeneo.com/press/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
