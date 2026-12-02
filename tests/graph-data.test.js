@@ -1155,3 +1155,32 @@ test('Michelle Zatlyn has the exact reviewed portrait and licensing provenance',
   assert.equal(manifest.provenance.rights.basis, 'licence');
   assert.match(manifest.attribution, /Eóin Noonan.*https:\/\/creativecommons\.org\/licenses\/by\/2\.0\//);
 });
+
+test('energy-company enrichment preserves link ownership and headcount uncertainty', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const byId = new Map(graph.entities.map(row => [row.id, row]));
+  const mgaId = 'startup:mga-thermal';
+  const mgaSource = 'https://mgathermal.com/company/about-us';
+  const enduaSource = 'https://www.endua.com/';
+  const urlsOf = (id, source) => byId.get(id).socials.map(link => {
+    assert.equal(link.source, source);
+    return link.url;
+  });
+  assert.deepEqual(urlsOf(mgaId, mgaSource), [
+    'https://www.linkedin.com/company/mga-thermal',
+    'https://www.youtube.com/channel/UCvIlKGjCCcEMGWT_4HTL6mw'
+  ]);
+  assert.deepEqual(urlsOf('startup:endua', enduaSource), [
+    'https://www.linkedin.com/company/endua', 'https://www.instagram.com/endua_h2/'
+  ]);
+  for (const [id, url] of [
+    ['person:erich-kisi', 'https://www.linkedin.com/in/erich-kisi-ab246316/'],
+    ['person:alexander-post', 'https://www.linkedin.com/in/postalex88/']
+  ]) {
+    assert.ok(graph.edges.some(edge => edge.kind === 'founded' && edge.from === id && edge.to === mgaId));
+    assert.ok(urlsOf(id, mgaSource).includes(url));
+  }
+  const fact = byId.get('startup:cactos').profile_facts.find(row => row.key === 'employee-count-company-reported');
+  assert.equal(fact.source, 'https://cactos.com/about-us');
+  assert.match(fact.value, /100\+ employees.*measurement date and exact count are not disclosed/);
+});
