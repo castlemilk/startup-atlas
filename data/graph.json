@@ -7348,6 +7348,32 @@
       "logo_source": ""
     },
     {
+      "id": "person:kenn-rodrigues",
+      "canonical_id": "person:kenn-rodrigues",
+      "aliases": [],
+      "kind": "person",
+      "name": "Kenn Rodrigues",
+      "source": "https://dhi-ai.com/about.html",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (company-linked professional profile)",
+          "url": "https://au.linkedin.com/in/kenn-rodrigues",
+          "source": "https://www.linkedin.com/company/dhi-ai/",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "blurb": {
+        "text": "DHI-AI identifies Kenn Rodrigues as a co-founder and its chief executive officer.",
+        "sources": [
+          "https://dhi-ai.com/about.html"
+        ],
+        "verified_at": "2026-12-02"
+      }
+    },
+    {
       "id": "person:kevin-lu",
       "canonical_id": "person:kevin-lu",
       "aliases": [],
@@ -9927,6 +9953,32 @@
       "website": "",
       "logo": "",
       "logo_source": ""
+    },
+    {
+      "id": "person:ross-pearson",
+      "canonical_id": "person:ross-pearson",
+      "aliases": [],
+      "kind": "person",
+      "name": "Ross Pearson",
+      "source": "https://dhi-ai.com/about.html",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (company-linked professional profile)",
+          "url": "https://au.linkedin.com/in/pearson-ross",
+          "source": "https://www.linkedin.com/company/dhi-ai/",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "blurb": {
+        "text": "DHI-AI identifies Ross Pearson as a co-founder and its chief technology officer.",
+        "sources": [
+          "https://dhi-ai.com/about.html"
+        ],
+        "verified_at": "2026-12-02"
+      }
     },
     {
       "id": "person:rushana-maksudova",
@@ -16844,6 +16896,53 @@
           "value": "London, United Kingdom",
           "source": "https://au.linkedin.com/company/deeligence",
           "reviewed_at": "2026-11-26"
+        }
+      ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:dhi-ai",
+      "canonical_id": "startup:dhi-ai",
+      "aliases": [],
+      "kind": "startup",
+      "name": "DHI-AI",
+      "summary": "Melbourne regulatory technology company that helps compliance teams review corporate disclosures and surface anomalies.",
+      "website": "https://dhi-ai.com/",
+      "source": "https://dhi-ai.com/about.html",
+      "founded_year": 2019,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://dhi-ai.com/contact.html",
+          "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "registered-entity",
+          "label": "Registered entity and former legal name",
+          "value": "DHI-AI Pty Ltd (ABN 89 630 083 386) was previously Eastern Analytica Pty Ltd. Its ABN has been active since August 2018; the company dates its founding in Melbourne to 2019.",
+          "source": "https://abr.business.gov.au/AbnHistory/View?id=89630083386",
+          "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "brii-feasibility",
+          "label": "BRII RegTech feasibility phase",
+          "value": "ASIC identified Eastern Analytica as a feasibility grant recipient and reported a programme ceiling of A$100,000. The department’s contract schedule lists A$109,993.40 including GST from 25 January 2022 (https://www.industry.gov.au/sites/default/files/2023-02/senate-order-2021-22-financial-year.pdf#page=41). The contract start is not the award announcement date, and the gross value is not separately counted as a grant principal.",
+          "source": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-005mr-asic-embarks-on-regtech-innovation-initiative-into-poor-market-disclosure",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by DHI-AI)",
+          "url": "https://www.linkedin.com/company/dhi-ai/",
+          "source": "https://dhi-ai.com/contact.html",
+          "reviewed_at": "2026-12-02"
         }
       ],
       "listing": {
@@ -44467,6 +44566,57 @@
       }
     },
     {
+      "from": "person:kenn-rodrigues",
+      "to": "person:ross-pearson",
+      "kind": "co_founder",
+      "description": "Co-founder of DHI-AI",
+      "source": "https://dhi-ai.com/about.html",
+      "startup_id": "startup:dhi-ai",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:kenn-rodrigues",
+      "to": "startup:dhi-ai",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://dhi-ai.com/about.html",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:kevin-lu",
       "to": "startup:atrium",
       "kind": "founded",
@@ -50395,6 +50545,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:ross-pearson",
+      "to": "startup:dhi-ai",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://dhi-ai.com/about.html",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -58842,6 +59017,17 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:dhi-ai",
+      "id": "dhi-ai-2023-brii-proof-of-concept-grant",
+      "stage": "Grant award (non-equity)",
+      "amount": 999650,
+      "currency": "AUD",
+      "source": "https://www.minister.industry.gov.au/ministers/husic/media-releases/business-innovation-grants-solve-challenges",
+      "note": "The federal minister announced the A$999,650 BRII RegTech proof-of-concept award on 26 May 2023. The department’s separate A$1,099,615 contract value for the same project is not another award. The earlier feasibility phase is separate. This is not equity or confirmation of disbursement.",
+      "stage_normalised": "Grant",
+      "announced_on": "2023-05-26"
+    },
+    {
       "startup_id": "startup:diraq",
       "id": "diraq-2024-series-a-2",
       "stage": "Series A-2",
@@ -61175,6 +61361,13 @@
       "url": "https://www.startmate.com/writing/startmate-accelerator-investment-terms-101",
       "published_on": "2026-02-17",
       "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:dhi-ai",
+      "title": "Federal minister announces DHI-AI’s BRII proof-of-concept award",
+      "url": "https://www.minister.industry.gov.au/ministers/husic/media-releases/business-innovation-grants-solve-challenges",
+      "published_on": "2023-05-26",
+      "kind": "grant announcement"
     },
     {
       "startup_id": "startup:diraq",
