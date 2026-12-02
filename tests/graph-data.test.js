@@ -1407,3 +1407,25 @@ test('Constantinople and Cloudflare preserve issuer headquarters and scoped fund
   assert.equal(seriesA.announced_on, undefined);
   assert.equal(comparableEvent(seriesA, 'funding'), false);
 });
+
+test('AgriDigital keeps equity, government grant and mixed capital distinct', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:agridigital';
+  const entity = graph.entities.find(row => row.id === id);
+  assert.equal(indexCompanies(graph).get(id).country, 'AU');
+  const mixed = entity.profile_facts.find(row => row.key === 'mixed-debt-equity-financing-2022');
+  assert.match(mixed.value, /A\$25 million.*equity and debt amounts were not disclosed/i);
+  assert.ok(graph.articles.some(row => row.startup_id === id && row.published_on === '2022-05-03' && row.url === mixed.source));
+  const rounds = graph.funding_rounds.filter(row => row.startup_id === id);
+  assert.equal(rounds.length, 2);
+  const grant = rounds.find(row => row.stage_normalised === 'Grant');
+  assert.deepEqual([grant.event_on, grant.announced_on, grant.amount, grant.currency], ['2017-07', undefined, 1000000, 'AUD']);
+  assert.equal(comparableEvent(grant, 'funding'), false);
+  const seriesA = rounds.find(row => row.stage_normalised === 'Series A');
+  assert.deepEqual([seriesA.announced_on, seriesA.event_on, seriesA.amount, seriesA.currency], ['2018-02-28', undefined, 5500000, 'AUD']);
+  assert.equal(comparableEvent(seriesA, 'funding'), true);
+  for (const [key, slug] of [['emma-weston', 'emmamweston'], ['bob-mckay', 'bobmckay1']]) {
+    const founder = graph.entities.find(row => row.id === 'person:' + key);
+    assert.ok(founder.socials.some(row => row.url === 'https://au.linkedin.com/in/' + slug && row.source));
+  }
+});

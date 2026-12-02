@@ -11661,6 +11661,13 @@
           "value": "Sydney, Australia",
           "source": "https://www.linkedin.com/company/agridigital/",
           "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "mixed-debt-equity-financing-2022",
+          "label": "Mixed debt and equity financing",
+          "value": "A$25 million announced 3 May 2022. The equity and debt amounts were not disclosed separately. AUD confirmed by co-founder Bob McKay in his public announcement.",
+          "source": "https://www.agridigital.io/post/agridigitial-raises-25m-to-grow-the-value-of-grain",
+          "reviewed_at": "2026-12-02"
         }
       ],
       "website": "https://agridigital.io/",
@@ -11668,11 +11675,29 @@
       "founders": [
         {
           "name": "Emma Weston",
-          "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital"
+          "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
+          "linkedin": "https://au.linkedin.com/in/emmamweston",
+          "socials": [
+            {
+              "label": "LinkedIn (speaker profile)",
+              "url": "https://au.linkedin.com/in/emmamweston",
+              "source": "https://marcusoldham.vic.edu.au/luncheon-with-emma-weston",
+              "reviewed_at": "2026-12-02"
+            }
+          ]
         },
         {
           "name": "Bob McKay",
-          "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital"
+          "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
+          "linkedin": "https://au.linkedin.com/in/bobmckay1",
+          "socials": [
+            {
+              "label": "LinkedIn (co-founder’s public financing post)",
+              "url": "https://au.linkedin.com/in/bobmckay1",
+              "source": "https://www.linkedin.com/posts/bobmckay1_agridigital-raises-25m-to-grow-the-value-activity-6927862781933223936-lazq",
+              "reviewed_at": "2026-12-02"
+            }
+          ]
         },
         {
           "name": "Ben Reid",
@@ -11682,7 +11707,41 @@
       "founded_year": 2015,
       "reviewed_at": "2026-12-01",
       "hq_city": "Sydney",
-      "hq_country": "Australia"
+      "hq_country": "Australia",
+      "articles": [
+        {
+          "title": "AgriDigital announces A$25m in combined debt and equity",
+          "url": "https://www.agridigital.io/post/agridigitial-raises-25m-to-grow-the-value-of-grain",
+          "published_on": "2022-05-03",
+          "kind": "Company announcement"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "agridigital-2017-accelerating-commercialisation-grant",
+          "stage": "Grant award (non-equity)",
+          "event_on": "2017-07",
+          "event_on_source": "https://www.industry.gov.au/sites/default/files/2019-11/innovation-and-science-australia-annual-report-2018-19.pdf#page=46",
+          "amount": 1000000,
+          "currency": "AUD",
+          "amount_text": "A$1 million",
+          "source": "https://www.industry.gov.au/sites/default/files/2019-11/innovation-and-science-australia-annual-report-2018-19.pdf#page=46",
+          "note": "Innovation and Science Australia records the grant award in July 2017. Exact day and payment timing were not supplied. This is a government grant, not equity.",
+          "stage_normalised": "Grant"
+        },
+        {
+          "id": "agridigital-2018-series-a-public-disclosure",
+          "stage": "Series A",
+          "announced_on": "2018-02-28",
+          "amount": 5500000,
+          "currency": "AUD",
+          "amount_text": "A$5.5 million",
+          "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
+          "note": "Date is the 28 February 2018 SmartCompany public report (https://www.smartcompany.com.au/startupsmart/agriculture-blockchain-startup-agridigital-5-5-million-plans-agricoin-digital-currency/), not a legal close date. Square Peg identifies an unnamed family office and describes itself as a co-lead in its 2018 review (https://medium.com/square-peg-capital/2018-the-square-peg-vc-year-in-review-4cb0b4c4b0ff). Issuer and investor histories differ on the 2017 finalisation month; no close date was mapped.",
+          "lead_investor": "Square Peg Capital",
+          "stage_normalised": "Series A"
+        }
+      ]
     },
     {
       "name": "ai-coustics",
