@@ -1211,3 +1211,22 @@ test('NRMA Help Fund awards are separate AUD grants and retain earlier financing
   assert.equal(rounds.get('rainstick-2025-rio-tinto-safe').currency, 'USD');
   assert.equal(rounds.get('floodmapp-2022-02-seed').amount, 6000000);
 });
+
+test('Wise uses issuer announcement dates and keeps lead and participant roles distinct', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const rounds = new Map(graph.funding_rounds.filter(row => row.startup_id === 'startup:wise').map(row => [row.id, row]));
+  const seed = rounds.get('wise-2012-seed'), seriesC = rounds.get('wise-2015-series-c');
+  assert.deepEqual([seed.announced_on, seed.amount, seed.currency, seed.lead_investor],
+    ['2012-04-18', 1300000, 'USD', 'IA Ventures']);
+  assert.deepEqual(seed.participants, ['Index Ventures', 'Kima Ventures', 'Seedcamp']);
+  assert.equal(seed.source, 'https://wise.com/gb/blog/meet-our-new-smart-investors');
+  assert.deepEqual([seriesC.announced_on, seriesC.amount, seriesC.currency, seriesC.lead_investor],
+    ['2015-01-26', 58000000, 'USD', 'Andreessen Horowitz']);
+  assert.deepEqual(seriesC.participants, ['Richard Branson', 'Valar Ventures', 'Index Ventures', 'IA Ventures', 'Seedcamp']);
+  assert.equal(seriesC.source, 'https://wise.com/gb/blog/andreessen-horowitz-lead-58-million-transferwise-funding');
+  assert.match(seriesC.note, /Annual-Report-Accounts-FY2023\.pdf/);
+  assert.ok(!seed.closed_on && !seriesC.closed_on);
+  assert.ok(graph.edges.some(e => e.round_id === seed.id && e.from === 'partner:ia-ventures' && e.kind === 'led_round'));
+  assert.ok(!graph.edges.some(e => e.round_id === seed.id && e.from === 'partner:ia-ventures' && e.kind === 'participated_in'));
+  assert.ok(rounds.has('wise-2011-seedcamp-accelerator'));
+});
