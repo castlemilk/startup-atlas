@@ -76,6 +76,10 @@ EOF
     note "pre-commit: accelerator standard-deal table consistency"
     run python3 -m unittest tests.test_accelerator_deals
   fi
+  if any_staged '^(data/opportunity-terms-history\.json|scripts/opportunity_terms_history\.py|tests/test_opportunity_terms_history\.py)$'; then
+    note "pre-commit: opportunity terms history consistency"
+    run python3 -m unittest tests.test_opportunity_terms_history
+  fi
   if any_staged '^(scripts/convert_cohort_rounds\.py|tests/test_convert_cohort_rounds\.py)$'; then
     note "pre-commit: cohort round conversion consistency"
     run python3 -m unittest tests.test_convert_cohort_rounds
@@ -165,6 +169,9 @@ check_range() {
     fi
     if echo "$paths" | grep -Eq '^(data/accelerator-deals\.json|scripts/accelerator_deals\.py|tests/test_accelerator_deals\.py)$'; then
       run python3 -m unittest tests.test_accelerator_deals
+    fi
+    if echo "$paths" | grep -Eq '^(data/opportunity-terms-history\.json|scripts/opportunity_terms_history\.py|tests/test_opportunity_terms_history\.py)$'; then
+      run python3 -m unittest tests.test_opportunity_terms_history
     fi
     if echo "$paths" | grep -Eq '^(scripts/convert_cohort_rounds\.py|tests/test_convert_cohort_rounds\.py)$'; then
       run python3 -m unittest tests.test_convert_cohort_rounds
