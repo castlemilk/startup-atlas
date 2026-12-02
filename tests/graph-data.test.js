@@ -1,3 +1,4 @@
+import { indexCompanies } from '../web/atlas-exploration.js';
 import { startupSourceCoverage } from '../backend/hosted/src/coverage.mjs';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
@@ -1370,4 +1371,17 @@ test('Skykraft plots the sourced 2021 round without inventing stage, lead, close
   const newer = graph.funding_rounds.find(r => r.id === roundIds[1]);
   assert.equal(newer.amount_text, 'More than A$100 million');
   assert.equal(comparableEvent(newer, 'funding'), false);
+});
+
+
+test('Abridge and AgriDigital enter the sourced headquarters filters at the documented precision', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const companies = indexCompanies(graph);
+  for (const [id, expectedCountry, expectedCity] of [
+    ['startup:abridge', 'US', ''],
+    ['startup:agridigital', 'AU', 'Sydney'],
+  ]) {
+    const row = companies.get(id);
+    assert.deepEqual([row.country, row.city], [expectedCountry, expectedCity]);
+  }
 });
