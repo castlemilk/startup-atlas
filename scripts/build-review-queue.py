@@ -1066,6 +1066,50 @@ def _extract_draft_investors(item, investors):
     return leads, participants
 
 
+def _article_texts(item):
+    """The article's own words: title plus every evidence excerpt."""
+    texts = [item.get("title") or ""]
+    for excerpts in (item.get("evidence") or {}).values():
+        for excerpt in excerpts:
+            if excerpt.get("text"):
+                texts.append(excerpt["text"])
+    return texts
+
+
+def _article_names_subject(item):
+    """True when the article itself names the attributed startup (#1000).
+
+    The crawl's attribution is a claim, not evidence: the MGA Thermal
+    draft was built from a Startup Daily article about Refilled that
+    never mentions MGA Thermal. A draft round is only queued when the
+    company name appears in the article's title or evidence excerpts,
+    so a round can never be stamped onto a company the source does
+    not name.
+    """
+    name = (item.get("startup") or "").strip()
+    if not name:
+        return False
+    pattern = re.compile(r"(?<!\w)" + re.escape(name) + r"(?!\w)", re.I)
+    return any(pattern.search(text) for text in _article_texts(item))
+
+
+def _title_lead_window(title):
+    """Text the headline itself puts after "led by", or None.
+
+    The window ends at the next funding anchor or sentence end, the
+    same convention ``_extract_draft_investors`` uses for windows.
+    """
+    match = _LEAD_ANCHOR_RE.search(title or "")
+    if not match:
+        return None
+    rest = title[match.end():]
+    stops = [m.start() for m in _PARTICIPANT_ANCHOR_RE.finditer(rest)]
+    stops += [m.start() for m in _LEAD_ANCHOR_RE.finditer(rest)]
+    if stops:
+        rest = rest[:min(stops)]
+    return rest
+
+
 def _reported_publication_day(item):
     """Accept a real date, never the fetch time or conflicted markup."""
     if item.get("publication_date_state") not in (None, "reported"):
@@ -1089,6 +1133,8 @@ def _draft_round(item, investors=None):
 
     Requires a funding signal in the title and an amount mention that
     appears in the title (so valuations and product prices are skipped).
+    Also requires the article to name the attributed startup itself
+    (``_article_names_subject``, #1000).
     When ``investors`` (the recorded-investor registry) is supplied,
     investors the article itself names for the round are added as
     crawl-extracted, unverified candidates — see
@@ -1096,6 +1142,8 @@ def _draft_round(item, investors=None):
     """
     title = item.get("title") or ""
     if not FUNDING_TITLE_RE.search(title):
+        return None
+    if not _article_names_subject(item):
         return None
     amount = None
     for mention in item.get("amount_mentions", []):
@@ -1131,6 +1179,20 @@ def _draft_round(item, investors=None):
     }
     if investors:
         leads, participants = _extract_draft_investors(item, investors)
+        # Headline check (#1000): when the title itself names the lead
+        # ("… led by Goldman Sachs"), an extracted lead the headline
+        # does not name is contradicted by the article's own headline
+        # — the Aidoc draft named "Foundation" while its headline
+        # named Goldman Sachs, and its participants were wrong too.
+        # A contradiction discredits the whole extraction for this
+        # item, so no investor fields are stamped; the round itself
+        # still queues for human research.
+        window = _title_lead_window(title)
+        if window is not None and leads and not any(
+                re.search(r"(?<!\w)" + re.escape(lead) + r"(?!\w)",
+                          window, re.I)
+                for lead in leads):
+            leads, participants = [], []
         if leads or participants:
             draft["lead_investor"] = leads[0] if leads else None
             if len(leads) > 1:
