@@ -147,6 +147,28 @@ class GraphTests(unittest.TestCase):
         edge=next(edge for edge in result['edges'] if edge['kind']=='member_of_network')
         self.assertEqual(edge['validity']['status'],'historical')
         self.assertEqual(edge['validity']['superseded_by'],'member_of_network to partner:alliance')
+    def test_round_edges_are_historical_from_the_announced_date(self):
+        research={'reviewed':'2026-01-15','startups':[{'name':'Example',
+            'source':'https://example.com/about',
+            'funding_rounds':[{'id':'example-2025-seed','stage':'Seed',
+                'announced_on':'2025-03-04','source':'https://example.com/seed',
+                'lead_investor':'Acme','participants':['Network']}]}]}
+        result=graph.build_graph({},['Acme','Network'],{},{'opportunities':[]},
+                                 research,today='2026-06-01')
+        for kind in ('led_round','participated_in'):
+            edge=next(edge for edge in result['edges'] if edge['kind']==kind)
+            self.assertEqual(edge['validity'],{'valid_from':'2025-03-04','valid_to':None,
+                                               'status':'historical','superseded_by':None})
+    def test_undated_round_edges_keep_unknown_validity(self):
+        research={'reviewed':'2026-01-15','startups':[{'name':'Example',
+            'source':'https://example.com/about',
+            'funding_rounds':[{'id':'example-seed','stage':'Seed',
+                'source':'https://example.com/seed','lead_investor':'Acme'}]}]}
+        result=graph.build_graph({},['Acme'],{},{'opportunities':[]},
+                                 research,today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='led_round')
+        self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                           'status':'unknown','superseded_by':None})
     def test_relationship_validity_rejects_malformed_declarations(self):
         base={'target_id':'partner:acme','kind':'supports','description':'Cohort member',
               'source':'https://example.org/cohort'}
