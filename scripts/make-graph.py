@@ -244,6 +244,27 @@ def _round_validity(event, today):
             'status': 'historical', 'superseded_by': None}
 
 
+def _offers_validity(offer):
+    """Validity declaration for a programme ``offers`` edge (#71).
+
+    Returns a declaration in the shape ``_edge_validity`` normalises, or
+    an empty dict. The catalogue's reviewed ``status_controlled`` is the
+    evidence: a programme recorded as Closed is no longer offered, so
+    the edge declares ``historical`` with ``valid_to`` on its recorded
+    deadline when one exists. A closed programme without a deadline
+    declares the status only — no date is invented. Any other status
+    declares nothing and keeps the explicit ``unknown`` status: an open
+    listing is not proof the offer relationship is current.
+    """
+    if offer.get('status_controlled') != 'Closed':
+        return {}
+    declaration = {'status': 'historical'}
+    deadline = _as_date(offer.get('deadline'))
+    if deadline:
+        declaration['valid_to'] = deadline.isoformat()
+    return declaration
+
+
 def _identity_maps(identity):
     """Build (merge_map, aliases) from a data/identity.json registry.
 
@@ -363,8 +384,13 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
             programme_id = add('programme', offer['name'], identity='programme:' + offer['id'],
                                summary=offer.get('summary', ''), website=offer['url'],
                                source=offer['url'], opportunity_id=offer['id'])
+            # A closed programme's offer is historical (#71); the
+            # declaration rides under the private key so the enrichment
+            # pass places ``validity`` where undeclared edges carry it.
+            offers_validity = _offers_validity(offer)
             emit({'from': provider_id, 'to': programme_id, 'kind': 'offers',
-                  'description': 'Programme offered by', 'source': offer['url']},
+                  'description': 'Programme offered by', 'source': offer['url'],
+                  **({'_declared_validity': offers_validity} if offers_validity else {})},
                  offer.get('checked'))
     for partner, profile in profiles.items():
         partner_id = add('partner', partner)
