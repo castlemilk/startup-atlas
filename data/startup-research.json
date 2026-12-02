@@ -13649,6 +13649,44 @@
       ],
       "funding_rounds": [
         {
+          "id": "brighte-2016-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2016",
+          "event_on_source": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+          "source": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+          "note": "Company counsel recalls advising on a separate initial seed in 2016. Exact date, size, currency and participants are not stated."
+        },
+        {
+          "id": "brighte-2017-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-09-05",
+          "amount_text": "A$4 million",
+          "amount": 4000000,
+          "currency": "AUD",
+          "source": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+          "lead_investor": "Grok Ventures",
+          "note": "Dated company counsel disclosure supplies amount, currency and lead; Airtree retrospectively confirms a distinct preceding Series A equity round (https://www.airtree.vc/open-source-vc/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte). Disclosure is not a legal close date."
+        },
+        {
+          "id": "brighte-2018-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-05-31",
+          "amount_text": "A$18.5 million",
+          "amount": 18500000,
+          "currency": "AUD",
+          "source": "https://medium.com/airtree-venture/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte-3837cfe25fe6",
+          "lead_investor": "Airtree Ventures",
+          "participants": [
+            "Grok Ventures",
+            "Skip Capital",
+            "Naomi Milgrom’s family office"
+          ],
+          "note": "Date is Airtree’s own investment post, not the first press report or a close. Airtree’s portfolio confirms Series B (https://www.airtree.vc/companies/brighte); the founder interview identifies Airtree as lead (https://www.smartcompany.com.au/startupsmart/brighte-raises-18-5-million-founder-katherine-mcconnell-says-investment-waiting-game/) and contemporaneous Holland FinTech explicitly reports AUD (https://www.hollandfintech.com/2018/10/australian-fintech-companies-to-watch/). Excludes the separate NAB debt facility."
+        },
+        {
           "id": "brighte-2020-series-c",
           "stage": "Series C",
           "announced_on": "2020-12-17",

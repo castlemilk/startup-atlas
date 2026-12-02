@@ -431,9 +431,21 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   ]);
   assert.equal(figures.get('askable-2024-series-a').lead_investor, 'Airtree Ventures');
   const brighte = figures.get('brighte-2020-series-c');
-  assert.deepEqual(history('startup:brighte'), [
+  const brighteRounds = graph.funding_rounds.filter(r => r.startup_id === 'startup:brighte');
+  assert.deepEqual(brighteRounds.map(r => [r.id, r.announced_on ?? r.event_on, r.amount, r.currency]), [
+    ['brighte-2016-seed', '2016', undefined, undefined],
+    ['brighte-2017-series-a', '2017-09-05', 4e6, 'AUD'],
+    ['brighte-2018-series-b', '2018-05-31', 18.5e6, 'AUD'],
     ['brighte-2020-series-c', '2020-12-17', 100e6, 'AUD'],
   ]);
+  const [brighteSeed, brighteA, brighteB] = brighteRounds;
+  assert.equal(brighteSeed.event_on_source, brighteA.source);
+  assert.equal(brighteSeed.announced_on, undefined);
+  assert.equal(comparableEvent(brighteSeed, 'funding'), false);
+  assert.equal(brighteA.lead_investor, 'Grok Ventures');
+  assert.equal(brighteB.lead_investor, 'Airtree Ventures');
+  assert.deepEqual(brighteB.participants, ['Grok Ventures', 'Skip Capital', 'Naomi Milgrom’s family office']);
+  assert.ok([brighteA, brighteB].every(r => comparableEvent(r, 'funding')));
   assert.equal(brighte.lead_investor, 'Grok Ventures');
   assert.deepEqual(brighte.participants, ['Qualgro', 'Airtree Ventures', 'Skip Capital']);
   assert.match(figures.get('amber-electric-2019-seed').note, /September 2019/);
