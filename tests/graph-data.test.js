@@ -438,11 +438,18 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   assert.deepEqual(brighte.participants, ['Qualgro', 'Airtree Ventures', 'Skip Capital']);
   assert.match(figures.get('amber-electric-2019-seed').note, /September 2019/);
   assert.match(figures.get('amber-electric-2020-series-a').note, /2020 event/);
+  const amberSeed = figures.get('amber-electric-2019-seed');
+  const amberSeriesA = figures.get('amber-electric-2020-series-a');
+  for (const round of [amberSeed, amberSeriesA]) {
+    assert.equal(round.event_on_source, 'https://www.amber.com.au/about-us');
+    assert.equal(round.announced_on, undefined);
+    assert.equal(comparableEvent(round, 'funding'), false);
+  }
   const amber = graph.funding_rounds.filter(r => r.startup_id === 'startup:amber-electric')
     .map(r => [r.id, r.announced_on ?? r.event_on, r.amount, r.currency]);
   assert.deepEqual(amber, [
-    ['amber-electric-2019-seed', undefined, 2.5e6, 'AUD'],
-    ['amber-electric-2020-series-a', undefined, undefined, undefined],
+    ['amber-electric-2019-seed', '2019-09', 2.5e6, 'AUD'],
+    ['amber-electric-2020-series-a', '2020', undefined, undefined],
     ['amber-electric-2021-series-b', '2021-05-25', 20e6, 'AUD'],
     ['amber-electric-2024-series-c', '2024-01-31', 29e6, 'AUD'],
     ['amber-electric-2025-international-investment', '2025-09-30', 10e6, 'AUD'],
