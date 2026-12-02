@@ -138,6 +138,32 @@ class GraphTests(unittest.TestCase):
         for edge in result['edges']:
             self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
                                                'status':'unknown','superseded_by':None})
+    def test_profile_company_validity_declaration_reaches_the_edge(self):
+        profiles={'Acme':{'companies':[{'name':'Example','relationship':'Summer 2025 accelerator cohort',
+                                        'source':'https://example.org/cohort','status':'historical'}]}}
+        result=graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='supports')
+        self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                           'status':'historical','superseded_by':None})
+    def test_profile_company_undeclared_entry_keeps_unknown_validity(self):
+        profiles={'Acme':{'companies':[{'name':'Example','relationship':'Listed in portfolio',
+                                        'source':'https://example.org/portfolio'}]}}
+        result=graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='listed_in_portfolio')
+        self.assertEqual(edge['validity']['status'],'unknown')
+    def test_profile_company_validity_rejects_malformed_declarations(self):
+        profiles={'Acme':{'companies':[{'name':'Example','relationship':'Summer 2025 accelerator cohort',
+                                        'source':'https://example.org/cohort','status':'active'}]}}
+        with self.assertRaises(ValueError):
+            graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+    def test_completed_cohort_profile_entries_are_historical_in_the_published_graph(self):
+        published=json.loads((ROOT/'data'/'graph.json').read_text(encoding='utf-8'))
+        cohort=[edge for edge in published['edges'] if edge['kind']=='supports'
+                and 'cohort' in (edge.get('description') or '')
+                and edge['from'].startswith('partner:')]
+        self.assertTrue(cohort)
+        for edge in cohort:
+            self.assertEqual(edge['validity']['status'],'historical',edge)
     def test_partner_relationship_supersession_is_recorded_as_historical(self):
         reviewed={'Acme':{'relationships':[{'type':'member_of_network','target':'partner:network',
                                             'note':'Former member','source':'https://example.org/members',
