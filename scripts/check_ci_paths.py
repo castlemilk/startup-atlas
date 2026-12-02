@@ -30,6 +30,7 @@ RULES = {
              'scripts/entity_resolution.py', 'scripts/accelerator_deals.py',
              'scripts/convert_cohort_rounds.py',
              'scripts/company-finance-coverage.mjs', 'tests/company-finance-coverage.test.js',
+             'scripts/opportunity_terms_history.py', 'tests/test_opportunity_terms_history.py',
              'tests/test_graph.py', 'tests/catalogue.test.js', 'tests/graph-data.test.js',
              'tests/test_entity_resolution.py', 'tests/test_accelerator_deals.py',
              'tests/test_convert_cohort_rounds.py',
