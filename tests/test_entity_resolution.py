@@ -386,6 +386,43 @@ class ExternalIdMergeTests(unittest.TestCase):
             {'linkedin': 'linkedin.com/company/canva-labs'})
 
 
+class FormerNameMergeTests(unittest.TestCase):
+    """#68 (DATA-02): former names and website history survive a merge
+    and reverse with it, like external IDs."""
+
+    def _registry(self):
+        registry = tiny_registry()
+        registry['entities']['startup:canva-labs'] = {
+            'name': 'Canva Labs', 'kind': 'startup', 'aliases': [],
+            'identity_key': 'canvalabs.example', 'identity_basis': 'website-host',
+            'merged_from': [], 'updated_at': '2026-11-23T00:00:00Z',
+            'former_names': ['Canva Labs Old'],
+            'website_history': ['old-canvalabs.example']}
+        return registry
+
+    def test_merge_absorbs_and_unmerge_removes_former_names(self):
+        registry = self._registry()
+        er.apply_merge(registry, 'startup:canva-labs', 'startup:canva',
+                       basis='review', decided_by='tester',
+                       decided_at='2026-11-23T01:00:00Z')
+        winner = registry['entities']['startup:canva']
+        self.assertEqual(winner['former_names'], ['Canva Labs Old'])
+        self.assertEqual(winner['website_history'],
+                         ['old-canvalabs.example'])
+        record = registry['merges'][0]
+        self.assertEqual(record['former_names_added'], ['Canva Labs Old'])
+        self.assertEqual(record['website_history_added'],
+                         ['old-canvalabs.example'])
+        er.apply_unmerge(registry, 'startup:canva-labs', decided_by='tester',
+                         decided_at='2026-11-23T02:00:00Z')
+        self.assertNotIn('former_names', winner)
+        self.assertNotIn('website_history', winner)
+        loser = registry['entities']['startup:canva-labs']
+        self.assertEqual(loser['former_names'], ['Canva Labs Old'])
+        self.assertEqual(loser['website_history'],
+                         ['old-canvalabs.example'])
+
+
 class UnmergeRegenerationTests(unittest.TestCase):
     """A recorded unmerge survives regeneration of the registry."""
 
@@ -467,6 +504,41 @@ class StartupAliasDeclarationTests(unittest.TestCase):
                         er.build_registry(data_dir=data)
 
 
+    def test_former_names_and_websites_bind_like_aliases(self):
+        home = 'https://reviewed.example/'
+        source = 'https://registry.example/record/42'
+        facts = [{'key': 'rename', 'source': source}]
+        record = {'name': 'New Name', 'website': home, 'profile_facts': facts}
+        good = {'website': home, 'former_names': ['Old Name'],
+                'former_websites': ['old.example'], 'source': source}
+        with tempfile.TemporaryDirectory() as temp:
+            data = Path(temp)
+            for name, content in [
+                ('partner-leads.json', []), ('partners-reviewed.json', {}),
+                ('partner-profiles.json', {}), ('startup-research.json', {'startups': [record]}),
+            ]:
+                (data / name).write_text(json.dumps(content))
+            aliases = data / 'startup-identity-aliases.json'
+            aliases.write_text(json.dumps({'startup:new-name': good}))
+            result = er.build_registry(data_dir=data)
+            entity = result['entities']['startup:new-name']
+            self.assertEqual(entity['former_names'], ['Old Name'])
+            self.assertEqual(entity['website_history'], ['old.example'])
+            self.assertEqual(entity['aliases'], [])
+            for declaration in [
+                {**good, 'source': 'https://registry.example/else'},
+                {**good, 'former_names': ['New Name']},
+                {**good, 'former_websites': ['reviewed.example']},
+                {**good, 'former_websites': ['https://old.example/']},
+                {**good, 'former_names': [], 'former_websites': []},
+            ]:
+                with self.subTest(declaration=declaration):
+                    aliases.write_text(json.dumps(
+                        {'startup:new-name': declaration}))
+                    with self.assertRaises(ValueError):
+                        er.build_registry(data_dir=data)
+
+
 class SeedTests(unittest.TestCase):
     def test_registry_seed_is_structurally_sound(self):
         registry = er.build_registry()
@@ -490,7 +562,16 @@ class SeedTests(unittest.TestCase):
                 'name', 'kind', 'aliases', 'identity_key', 'identity_basis',
                 'merged_from', 'updated_at'} |
                 ({'merged_into'} if entity.get('merged_into') else set()) |
-                ({'external_ids'} if entity.get('external_ids') else set()))
+                ({'external_ids'} if entity.get('external_ids') else set()) |
+                ({'former_names'} if entity.get('former_names') else set()) |
+                ({'website_history'} if entity.get('website_history') else set()))
+            if entity.get('former_names'):
+                self.assertNotIn(entity['name'].casefold(),
+                                 {f.casefold()
+                                  for f in entity['former_names']})
+            if entity.get('website_history'):
+                self.assertNotIn(entity['identity_key'],
+                                 entity['website_history'])
             if entity.get('external_ids'):
                 # External IDs are normalised LinkedIn URLs only, and
                 # a person's external ID is their identity key.
