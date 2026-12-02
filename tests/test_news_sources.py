@@ -210,6 +210,35 @@ ADDED_NEWSROOMS = [
     # newsroom listing).
     {'id': 'jigspace-news', 'name': 'JigSpace',
      'url': 'https://www.jig.com/blog'},
+    # Thirteenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Amber Electric's footer-linked Media Centre is
+    # titled "Amber Media Centre | Latest News and Updates" and
+    # lists dated media coverage; Brighte's footer-linked media
+    # centre ("Media centre – Brighte") lists its own dated
+    # announcements, including the StrataCharge programme selection
+    # (15 Nov 2026); Cortical Labs' nav-linked Press page describes
+    # itself as the "Cortical Labs newsroom" and lists dated press
+    # releases; CoinJar's footer-linked Press page ("Read about
+    # CoinJar in the press") lists dated coverage; Lorikeet's blog
+    # ("The Perch") has a Company News filter and carries its own
+    # funding announcement ("Why we've raised another $11m").
+    # Athena Home Loans, Askable and Eucalyptus were checked and
+    # deliberately not added: Athena has no newsroom (its /learn
+    # index's newest news-tagged item is from Feb 2024), Askable's
+    # only dated listing is a product changelog (its blog carries
+    # research-method articles only), and Eucalyptus has no
+    # news/press/media page at all (its blog is health education).
+    {'id': 'amber-electric-news', 'name': 'Amber Electric',
+     'url': 'https://www.amber.com.au/media-centre'},
+    {'id': 'brighte-news', 'name': 'Brighte',
+     'url': 'https://brighte.com.au/media/'},
+    {'id': 'cortical-labs-news', 'name': 'Cortical Labs',
+     'url': 'https://www.corticallabs.com/press/'},
+    {'id': 'coinjar-news', 'name': 'CoinJar',
+     'url': 'https://www.coinjar.com/au/press'},
+    {'id': 'lorikeet-news', 'name': 'Lorikeet',
+     'url': 'https://www.lorikeetcx.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
