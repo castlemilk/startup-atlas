@@ -43,10 +43,14 @@ or renamed, so old readers ignore the new fields):
   declare any of these; the builder validates them (parseable dates,
   ``valid_to`` not before ``valid_from``, known status) and derives an
   undeclared status — a past ``valid_to`` or a supersession reads
-  ``historical``, any other declaration reads ``current``. Edges whose
-  source declares nothing get the explicit ``unknown`` status with null
-  bounds: no current-ness is ever implied by silence, so an old
-  self-reported claim cannot read as a current entitlement.
+  ``historical``, any other declaration reads ``current``. Funding-round
+  edges (``led_round`` / round ``participated_in``) derive theirs from
+  the round itself: leading or joining a round is a completed event, so
+  a round with a reviewed ``announced_on`` date yields ``historical``
+  with ``valid_from`` on that date; an undated round declares nothing.
+  Edges whose source declares nothing get the explicit ``unknown``
+  status with null bounds: no current-ness is ever implied by silence,
+  so an old self-reported claim cannot read as a current entitlement.
 - Startup entities gain a derived ``latest_value`` figure and a ``listing``
   status when ``data/treemap-evidence.json`` is supplied (see
   ``scripts/latest_value.py``): the figure is computed from the evidence
@@ -221,6 +225,22 @@ def _edge_validity(record, today):
             'valid_to': valid_to.isoformat() if valid_to else None,
             'status': status,
             'superseded_by': superseded_by}
+
+
+def _round_validity(event, today):
+    """Validity for a funding-round edge (#71).
+
+    Leading or participating in a round is a completed event, not an
+    ongoing relationship: when the reviewed round record carries an
+    ``announced_on`` date, the edge is ``historical`` from that date.
+    An undated round declares nothing and keeps the explicit
+    ``unknown`` status — no date is invented for it.
+    """
+    announced = _as_date(event.get('announced_on'))
+    if announced is None:
+        return _edge_validity({}, today)
+    return {'valid_from': announced.isoformat(), 'valid_to': None,
+            'status': 'historical', 'superseded_by': None}
 
 
 def _identity_maps(identity):
@@ -460,7 +480,8 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
                 else:
                     emit({'from': funder_id, 'to': startup_id, 'kind': 'led_round',
                           'description': f'Led {stage} round', 'source': event['source'],
-                          'round_id': event.get('id')}, round_verified)
+                          'round_id': event.get('id'),
+                          'validity': _round_validity(event, today)}, round_verified)
             for participant in event.get('participants', []) or []:
                 funder_id = resolve_funder(participant)
                 if funder_id is None:
@@ -471,7 +492,8 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
                 else:
                     emit({'from': funder_id, 'to': startup_id, 'kind': 'participated_in',
                           'description': f'Participated in {stage} round',
-                          'source': event['source'], 'round_id': event.get('id')},
+                          'source': event['source'], 'round_id': event.get('id'),
+                          'validity': _round_validity(event, today)},
                          round_verified)
         for article in startup.get('articles', []):
             articles.append({'startup_id': startup_id, 'title': article['title'], 'url': article['url'], 'published_on': article.get('published_on', ''), 'kind': article.get('kind', 'news')})
