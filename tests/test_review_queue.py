@@ -1245,5 +1245,56 @@ class CompanyLogoReviewSummaryTests(FixtureCase):
         assert 'No logo candidate observed: 1\n  - No mark' in report
         assert 'No successful homepage fetch: 1\n  - Fetch failed' in report
         assert 'Not included in this crawl: 1\n  - No seed' in report
-        assert 'Already published' not in report and logo not in report
+        assert 'Already published' not in report.split('## Company LinkedIn', 1)[0] and logo not in report
         assert not any('Common Fabric' in str(entry) for entry in queue['entries'])
+
+
+class CompanyLinkedInReviewSummaryTests(FixtureCase):
+    def test_exposes_saved_company_link_without_person_posts_or_out_of_scope_pages(self):
+        home = 'https://www.advancednavigation.com/'
+        press = home + 'press-kit/'
+        other = 'https://other.example/'
+        link = 'https://www.linkedin.com/company/advanced-navigation/'
+        def case(name, site=home, status='ok', scoped=False):
+            result = {'name':name, 'pages':[{'status':status, 'final_url':site}]}
+            if scoped:
+                result['crawl_scope'] = {'document_only':True}
+            return result
+        def candidate(name, url=link, page=home, label='LinkedIn'):
+            return {'company':name,'kind':'social','review_required':True,
+                    'candidate_url':url,'source_url':page,'name':label}
+        real = case('Advanced Navigation')
+        real['pages'].append({'status':'ok','final_url':press})
+        data = [real, case('Employee only'), case('External result',site=other),
+                case('Different label'), case('Ambiguous'), case('Fetch failed',status='error'),
+                case('Scoped',scoped=True), case('Already recorded')]
+        write_json(self.artifact / 'latest-company-profiles.json', {
+            'results':data,
+            'candidates':[
+                candidate('Advanced Navigation', label='Advanced Navigation LinkedIn Link'),
+                candidate('Advanced Navigation', 'https://au.linkedin.com/company/advanced-navigation?trk=footer', press),
+                candidate('Employee only', 'https://www.linkedin.com/in/chris-adnav'),
+                candidate('Employee only', 'https://www.linkedin.com/posts/some-post'),
+                candidate('Employee only', 'https://www.linkedin.com.evil.example/company/spoof'),
+                candidate('External result', page=other),
+                candidate('Different label', label='A portfolio company'),
+                candidate('Ambiguous'), candidate('Ambiguous', 'https://www.linkedin.com/company/another-business'),
+                candidate('Fetch failed'), candidate('Scoped'),
+                candidate('Already recorded'),
+            ],
+        })
+        entities = [{'kind':'startup','name':name,'website':home} for name in
+                    [r['name'] for r in data] + ['No crawl selection']]
+        entities[-2]['socials'] = [{'url':link,'source':home}]
+        write_json(self.data_dir / 'graph.json', {'entities':entities,'edges':[]})
+        summary_path = self.artifact / 'review-queue-summary.md'
+        queue, _, _ = queue_mod.build(self.artifact, '58', self.queue_path, self.data_dir, summary_path)
+        report = summary_path.read_text().split('## Company LinkedIn', 1)[1]
+        assert 'Recorded company LinkedIn plus source: 1/9 startups.' in report
+        assert 'Company profile candidate, review needed: 1\n  - Advanced Navigation' in report
+        assert 'Multiple company profiles, review needed: 1\n  - Ambiguous' in report
+        assert 'No eligible company profile candidate observed: 2\n  - Different label\n  - Employee only' in report
+        assert 'No successful issuer-page fetch: 2\n  - External result\n  - Fetch failed' in report
+        assert 'Not included in this crawl: 2\n  - No crawl selection\n  - Scoped' in report
+        assert link not in report and 'Already recorded' not in report
+        assert not any('Advanced Navigation' in str(entry) for entry in queue['entries'])

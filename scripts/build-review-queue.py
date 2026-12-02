@@ -1596,6 +1596,82 @@ def company_logo_review_summary(artifact_dir, data_dir):
     return "\n".join(lines) + "\n"
 
 
+def _company_linkedin_key(url):
+    """Match a public company profile, never a person, post or tracking URL."""
+    try:
+        parts = urlparse(url or "")
+        host = parts.hostname or ""
+        if (parts.scheme != "https" or parts.username or parts.password
+                or parts.port is not None
+                or not re.fullmatch(r"(?:[a-z]{2,3}\.|www\.)?linkedin\.com", host)):
+            return None
+    except (TypeError, ValueError, AttributeError):
+        return None
+    match = re.fullmatch(r"/company/([a-zA-Z0-9][a-zA-Z0-9_-]*)/?", parts.path)
+    return match.group(1).casefold() if match else None
+
+
+def company_linkedin_review_summary(artifact_dir, data_dir):
+    """Surface exact issuer-page company candidates without enqueuing or publishing."""
+    snapshot = load_artifact(artifact_dir, "company-profiles")
+    graph = load_json(Path(data_dir) / "graph.json", {}) or {}
+    startups = {r["name"]: r for r in graph.get("entities", [])
+                if r.get("kind") == "startup" and r.get("name")}
+    if not startups:
+        return "## Company LinkedIn\n\nNo startup graph available to measure coverage.\n"
+    missing = {name: row for name, row in startups.items()
+               if not any(s.get("source") and _company_linkedin_key(s.get("url"))
+                          for s in (row.get("socials") or []) if isinstance(s, dict))}
+    results = {r["name"]: r.get("pages", []) for r in snapshot.get("results", [])
+               if r.get("name") in missing and not r.get("crawl_scope")}
+    page_keys = {
+        name: {p["final_url"] for p in pages if p.get("status") == "ok"
+               and p.get("final_url") and normalise_host(p["final_url"])
+               and normalise_host(p["final_url"]) == normalise_host(missing[name].get("website"))}
+        for name, pages in results.items()
+    }
+    candidates = defaultdict(set)
+    for candidate in snapshot.get("candidates", []):
+        name = candidate.get("company")
+        if (candidate.get("kind") != "social" or candidate.get("review_required") is not True
+                or name not in page_keys or candidate.get("source_url") not in page_keys[name]):
+            continue
+        label = " ".join(str(candidate.get("name") or "").casefold().split())
+        issuer = " ".join(name.casefold().split())
+        if label not in {"linkedin", "linkedin link", f"{issuer} linkedin",
+                         f"{issuer} linkedin link"}:
+            continue
+        key = _company_linkedin_key(candidate.get("candidate_url"))
+        if key:
+            candidates[name].add(key)
+    groups = defaultdict(list)
+    for name in sorted(missing, key=str.casefold):
+        if name not in results:
+            label = "Not included in this crawl"
+        elif not page_keys[name]:
+            label = "No successful issuer-page fetch"
+        elif len(candidates[name]) > 1:
+            label = "Multiple company profiles, review needed"
+        elif candidates[name]:
+            label = "Company profile candidate, review needed"
+        else:
+            label = "No eligible company profile candidate observed"
+        groups[label].append(name)
+    lines = ["## Company LinkedIn", "",
+             f"Recorded company LinkedIn plus source: {len(startups)-len(missing)}/{len(startups)} startups.",
+             "Candidates are crawl observations, not identity verification. See the company-profiles artifact for exact URLs and sources.", ""]
+    for label in ("Company profile candidate, review needed",
+                  "Multiple company profiles, review needed",
+                  "No eligible company profile candidate observed",
+                  "No successful issuer-page fetch", "Not included in this crawl"):
+        lines.append(f"- {label}: {len(groups[label])}")
+        for name in groups[label]:
+            escaped = " ".join(name.split()).translate(str.maketrans({
+                '<': '&lt;', '>': '&gt;', '[': '&#91;', ']': '&#93;', '`': '&#96;'}))
+            lines.append(f"  - {escaped}")
+    return "\n".join(lines) + "\n"
+
+
 def build_summary(queue, added, skipped, run):
     """Human-readable markdown summary of the queue state after a run."""
     by_kind = Counter(e["kind"] for e in queue["entries"])
@@ -2062,7 +2138,9 @@ def build(artifact_dir, run, queue_path, data_dir, summary_path=None):
             _review_gating.apply_gating(queue, gating_config)
     save_queue(queue, queue_path)
     if summary_path:
-        summary = build_summary(queue, added, skipped, run) + "\n" + company_logo_review_summary(artifact_dir, data_dir)
+        summary = "\n".join((build_summary(queue, added, skipped, run),
+                             company_logo_review_summary(artifact_dir, data_dir),
+                             company_linkedin_review_summary(artifact_dir, data_dir)))
         Path(summary_path).write_text(summary, encoding="utf-8")
     return queue, added, skipped
 
