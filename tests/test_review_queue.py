@@ -766,6 +766,59 @@ class NewsDraftTests(FixtureCase):
         self.assertNotIn("participants", draft)
         self.assertNotIn("investors_source", draft)
 
+    def test_article_about_another_company_produces_no_draft(self):
+        # #1000: the source article is about Refilled; the crawl
+        # attributed it to MGA Thermal, which the article never names.
+        self._append_news({
+            "startup": "MGA Thermal",
+            "title": "Thirst quenched: office drinks dispenser "
+                     "Refilled taps $5.6 million Series A",
+            "url": "https://example.com/news/refilled-series-a",
+            "discovered_from": "https://example.com/trade-press",
+            "published_hint": "2026-11-13",
+            "checked_at": "2026-11-23T07:16:00+00:00",
+            "amount_mentions": [
+                {"mention": "$5.6 million",
+                 "normalised": {"value": 5600000.0, "currency": None}}],
+            "evidence": {"funding_stage": [
+                {"text": "Refilled has raised a $5.6 million Series A "
+                         "round led by OIF Ventures.",
+                 "source": "https://example.com/news/refilled-series-a"}]}})
+        _, added, _ = self.build()
+        amounts = [d["amount"] for d in self._drafts(added)]
+        self.assertNotIn(5600000.0, amounts)
+
+    def test_headline_contradicted_lead_is_dropped(self):
+        # #1000: the headline names Zephyr Capital as lead; an
+        # evidence sentence naming a different recorded investor
+        # cannot override the article's own headline, and the whole
+        # extraction is dropped rather than half-trusted.
+        candidate = self._series_f_candidate(
+            "The Series F round was led by Square Peg, with "
+            "participation from Airtree.")
+        candidate["title"] = ("Airwallex raises $200 million in "
+                              "Series F funding led by Zephyr Capital")
+        self._append_news(candidate)
+        _, added, _ = self.build()
+        draft = next(d for d in self._drafts(added)
+                     if d["amount"] == 200000000.0)
+        self.assertNotIn("lead_investor", draft)
+        self.assertNotIn("participants", draft)
+        self.assertNotIn("investors_source", draft)
+
+    def test_headline_confirmed_lead_is_kept(self):
+        candidate = self._series_f_candidate(
+            "The Series F round was led by Square Peg, with "
+            "participation from Airtree.")
+        candidate["title"] = ("Airwallex raises $200 million in "
+                              "Series F funding led by Square Peg")
+        self._append_news(candidate)
+        _, added, _ = self.build()
+        draft = next(d for d in self._drafts(added)
+                     if d["amount"] == 200000000.0)
+        self.assertEqual(draft["lead_investor"], "Square Peg")
+        self.assertEqual(draft["participants"], ["Airtree"])
+
     def test_unrecorded_investor_name_is_not_extracted(self):
         # "Zephyr Capital" is named as lead in the article's own words
         # but is not an investor Atlas records, so it cannot be
