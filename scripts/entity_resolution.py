@@ -48,6 +48,20 @@ in sorted order with the entry's own ``decided_at`` / ``decided_by``,
 never the wall clock.
 
 External identifiers (#68, DATA-02): an entity may carry
+Former names and website history (#68, DATA-02): an entity may carry
+``former_names`` (names it previously traded under) and
+``website_history`` (hosts it previously used), asserted the same way
+as ``external_ids`` — only from a reviewed source, never invented.
+For startups the assertion lives in
+``data/startup-identity-aliases.json`` alongside the alias
+declarations, bound to a non-superseded profile-fact source on the
+startup's own record. The fields are present only when a reviewed
+source asserts at least one entry; a former website is recorded as a
+normalised host and never equals the entity's current identity host.
+``apply_merge`` absorbs the loser's entries the winner lacks and
+records them as ``former_names_added`` / ``website_history_added`` so
+``apply_unmerge`` can reverse exactly.
+
 ``external_ids`` — identifiers asserted by a reviewed source file,
 keyed by scheme (today only ``linkedin``, the normalised
 ``linkedin.com/in/<slug>`` or ``linkedin.com/company/<slug>`` URL).
@@ -411,6 +425,18 @@ def apply_merge(registry, from_id, to_id, basis, decided_by, decided_at=None):
         if scheme not in winner.get('external_ids', {}):
             winner.setdefault('external_ids', {})[scheme] = value
             external_ids_added[scheme] = value
+    former_names_added = []
+    for former in loser.get('former_names', []):
+        if former.casefold() != winner.get('name', '').casefold() \
+                and former not in winner.setdefault('former_names', []):
+            winner['former_names'].append(former)
+            former_names_added.append(former)
+    website_history_added = []
+    for host in loser.get('website_history', []):
+        if host != winner.get('identity_key') \
+                and host not in winner.setdefault('website_history', []):
+            winner['website_history'].append(host)
+            website_history_added.append(host)
     if from_id not in winner.setdefault('merged_from', []):
         winner['merged_from'].append(from_id)
     winner['updated_at'] = decided_at
@@ -422,6 +448,10 @@ def apply_merge(registry, from_id, to_id, basis, decided_by, decided_at=None):
         record['aliases_added'] = aliases_added
     if external_ids_added:
         record['external_ids_added'] = external_ids_added
+    if former_names_added:
+        record['former_names_added'] = former_names_added
+    if website_history_added:
+        record['website_history_added'] = website_history_added
     merges.append(record)
     merges.sort(key=lambda m: (m['from'], m['to']))
     return registry
@@ -489,6 +519,18 @@ def apply_unmerge(registry, from_id, decided_by, decided_at=None,
             del winner['external_ids'][scheme]
     if winner.get('external_ids') == {}:
         winner.pop('external_ids', None)
+    # Former names and website history reverse the same way: only the
+    # entries the merge record says it added leave the winner.
+    for former in record.get('former_names_added', []):
+        if former in winner.get('former_names', []):
+            winner['former_names'].remove(former)
+    if winner.get('former_names') == []:
+        winner.pop('former_names', None)
+    for host in record.get('website_history_added', []):
+        if host in winner.get('website_history', []):
+            winner['website_history'].remove(host)
+    if winner.get('website_history') == []:
+        winner.pop('website_history', None)
     if from_id in winner.get('merged_from', []):
         winner['merged_from'].remove(from_id)
     winner['updated_at'] = decided_at
@@ -524,7 +566,8 @@ def resolve_canonical_id(registry, entity_id):
 
 
 def _add_entity(entities, kind, name, identity_key, identity_basis,
-                aliases=None, updated_at=None, external_ids=None):
+                aliases=None, updated_at=None, external_ids=None,
+                former_names=None, former_websites=None):
     entity_id = f'{kind}:{slug(name)}'
     if not slug(name):
         raise ValueError(f'Empty entity identity: {name!r}')
@@ -543,6 +586,14 @@ def _add_entity(entities, kind, name, identity_key, identity_basis,
         for alias in (aliases or []):
             if alias not in existing['aliases']:
                 existing['aliases'].append(alias)
+        for former in (former_names or []):
+            if former.casefold() != existing['name'].casefold() \
+                    and former not in existing.setdefault('former_names', []):
+                existing['former_names'].append(former)
+        for host in (former_websites or []):
+            if host != existing.get('identity_key') \
+                    and host not in existing.setdefault('website_history', []):
+                existing['website_history'].append(host)
         # External IDs are first-recorded-wins: a later seed pass
         # never overwrites an identifier a reviewed source already
         # asserted for this entity.
@@ -564,6 +615,13 @@ def _add_entity(entities, kind, name, identity_key, identity_basis,
                 in (external_ids or {}).items() if value}
     if external:
         entity['external_ids'] = external
+    formers = [f for f in (former_names or [])
+               if f.casefold() != name.casefold()]
+    if formers:
+        entity['former_names'] = formers
+    history = [h for h in (former_websites or []) if h != identity_key]
+    if history:
+        entity['website_history'] = history
     entities[entity_id] = entity
     return entity_id
 
@@ -877,25 +935,47 @@ def build_registry(data_dir=None, source_revision=None, generated_at=None):
         has_declaration = sid in startup_aliases
         declaration = startup_aliases.pop(sid, None)
         aliases = []
+        former_names = []
+        former_websites = []
         if has_declaration:
-            if not isinstance(declaration, dict) or set(declaration) != {'website', 'aliases', 'source'}:
+            if not isinstance(declaration, dict) \
+                    or not {'website', 'source'} <= set(declaration) \
+                    or not set(declaration) <= {'website', 'aliases', 'source',
+                                                'former_names', 'former_websites'}:
                 raise ValueError(f'Invalid startup alias declaration for {sid}')
-            aliases = declaration['aliases']
+            aliases = declaration.get('aliases', [])
+            former_names = declaration.get('former_names', [])
+            former_websites = declaration.get('former_websites', [])
             provenance = declaration['source']
+
+            def _name_list(values):
+                return isinstance(values, list) and len(values) <= 10 \
+                    and all(isinstance(a, str) and a.strip() and len(a) <= 200
+                            and a.strip() == a for a in values) \
+                    and len({a.casefold() for a in values}) == len(values)
+
             if (not key or declaration['website'] != startup.get('website')
                     or not isinstance(provenance, str) or not provenance.startswith('https://')
                     or provenance not in {f.get('source') for f in startup.get('profile_facts', [])
                                           if not f.get('superseded_by')}
-                    or not isinstance(aliases, list) or not 1 <= len(aliases) <= 10
-                    or any(not isinstance(a, str) or not a.strip() or len(a) > 200 or a.strip() != a
-                           for a in aliases) or len({a.casefold() for a in aliases}) != len(aliases)):
+                    or not _name_list(aliases) or not _name_list(former_names)
+                    or not (aliases or former_names or former_websites)
+                    or any(isinstance(a, str) and a.casefold() == startup['name'].casefold()
+                           for a in former_names)
+                    or not isinstance(former_websites, list)
+                    or len(former_websites) > 10
+                    or any(not isinstance(w, str) or normalise_host(w) != w
+                           or w == key for w in former_websites)
+                    or len(set(former_websites)) != len(former_websites)):
                 raise ValueError(f'Unbound or invalid startup alias declaration for {sid}')
         company_linkedin = _company_linkedin_from_socials(
             startup.get('socials'))
         _add_entity(entities, 'startup', startup['name'], key, basis,
                     aliases=aliases, updated_at=now,
                     external_ids={'linkedin': company_linkedin}
-                    if company_linkedin else None)
+                    if company_linkedin else None,
+                    former_names=former_names,
+                    former_websites=former_websites)
         for founder in startup.get('founders', []):
             linkedin = _person_linkedin(founder)
             key, basis = identity_key_for(
