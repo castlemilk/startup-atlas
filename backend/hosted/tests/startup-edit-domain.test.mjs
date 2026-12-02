@@ -237,6 +237,22 @@ test('founder blurb carries its own sourced provenance (#528)',async()=>{
   ])assert.throws(()=>validateStartupRecord({...research.startups[0],founders:[{name:'Pat Founder',source:'https://example.com/team',blurb:bad}]}),{code:'VALIDATION_ERROR'});
 });
 
+test('relationship validity declarations validate and malformed ones are rejected (#71)',async()=>{
+  const research=fixture();
+  const base={target_id:'partner:acme',kind:'supports',description:'Cohort member',source:'https://example.org/cohort'};
+  const declared={...research.startups[0],relationships:[{...base,valid_from:'2025-01-01',valid_to:'2025-12-31',status:'historical'}]};
+  assert.equal(validateStartupRecord(declared),declared);
+  const superseded={...research.startups[0],relationships:[{...base,superseded_by:'supports to partner:alliance'}]};
+  assert.equal(validateStartupRecord(superseded),superseded);
+  for(const bad of [
+    {...base,valid_from:'2025-13-01'},
+    {...base,valid_from:'2025-12-31',valid_to:'2025-01-01'},
+    {...base,status:'active'},
+    {...base,superseded_by:' '},
+    {...base,valid_from:'2025-01-01',extra:true},
+  ])assert.throws(()=>validateStartupRecord({...research.startups[0],relationships:[bad]}),{code:'VALIDATION_ERROR'});
+});
+
 test('full merged collection limits are checked after valid individual patches',async()=>{
   for(const nested of [false,true]) {
     const research=fixture(), links=Array.from({length:30},(_,index)=>social(String(index)));
