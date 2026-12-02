@@ -109,3 +109,21 @@ test('Airwallex Series D cannot silently disappear while its other USD rounds re
   ]};
   assert.deepEqual(regressions(before, inventory(add)), []);
 });
+
+test('MGA Thermal and Endua appear in Australia with sourced AUD events, not inferred equity', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const ids = ['startup:endua', 'startup:mga-thermal'];
+  const ready = inventory(graph);
+  for (const id of ids) {
+    assert.equal(ready.get(id).country, 'AU');
+    assert.deepEqual(ready.get(id).currencies, ['AUD']);
+  }
+  const events = graph.funding_rounds.filter(event => ids.includes(event.startup_id));
+  assert.deepEqual(events.map(({id, announced_on, amount, stage_normalised}) =>
+    [id, announced_on, amount, stage_normalised]).sort(), [
+    ['endua-2025-industry-growth-program-ahead-grant', '2025-07-15', 4881900, 'Grant'],
+    ['mga-thermal-2021-08-financing', '2021-08-03', 8000000, 'Unknown'],
+    ['mga-thermal-2026-03-financing', '2026-03-13', 17000000, 'Unknown'],
+  ]);
+  assert.ok(events.every(event => comparableEvent(event, 'funding')));
+});
