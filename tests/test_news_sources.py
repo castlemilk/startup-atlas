@@ -143,6 +143,25 @@ ADDED_NEWSROOMS = [
               'url': 'https://www.skykraft.com.au/news'},
         {'id': 'andromeda-robotics-news', 'name': 'Andromeda Robotics',
               'url': 'https://andromedarobotics.ai/news'},
+    # Ninth #82 expansion, verified on the companies' own domains
+    # (matching data/startup-research.json websites): Endua's
+    # listing (titled "Endua hydrogen technology | News", heading
+    # "Latest news") was read live on 2026-12-02 and carries its
+    # own press releases, including its CSIRO India-Australia TCC
+    # grant release (24 Nov 2026); MGA Thermal's listing is titled
+    # "Company News | MGA Thermal" and carries its own releases,
+    # including "Energy Storage Innovator MGA Thermal Secures
+    # AUD $17M to Accelerate Decarbonisation of Heavy Industry"
+    # (13 Mar 2026). Loam Bio, Cortical Labs, JigSpace, Go1,
+    # Carbonaught and Goterra were checked and deliberately not
+    # added: Loam Bio's and Carbonaught's /news redirect to their
+    # homepages, Cortical Labs' and JigSpace's /news return 404,
+    # Go1's newsroom is a third-party coverage listing with no
+    # entries after 2021, and Goterra's /news did not resolve.
+    {'id': 'endua-news', 'name': 'Endua',
+     'url': 'https://www.endua.com/news'},
+    {'id': 'mga-thermal-news', 'name': 'MGA Thermal',
+     'url': 'https://mgathermal.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
