@@ -333,6 +333,30 @@ class CompanyJourneyTests(unittest.TestCase):
         self.assertEqual({row['name']: row['candidate_url'] for row in
                           crawl.observed_founder_profile_leads(company, [media, already_observed])}, reduced)
 
+    def test_regional_professional_urls_survive_structured_bio_extraction(self):
+        # Real public profile URL forms, replayed in a fictional issuer page.
+        # This fixture does not assert that their companies publish sameAs.
+        regional = 'https://au.linkedin.com/in/jarrod-webb'
+        other_regional = 'https://au.linkedin.com/in/christhompson0'
+        global_profile = 'https://www.linkedin.com/in/johngoleby'
+        same_as = [regional, regional, other_regional, global_profile,
+                   'https://au.linkedin.com/company/blinq',
+                   'https://au.linkedin.com.example.com/in/jarrod-webb',
+                   'https://docs.linkedin.com/in/jarrod-webb',
+                   regional + '?track=1', regional + '#track',
+                   'https://au.linkedin.com/in/%6Aarrod-webb',
+                   'https://au.linkedin.com/in/jarrod-webb/extra']
+        source = '/team/ada'
+        row, = crawl.professional_bio_observations(
+            COMPANY, page(source, founder(source, sameAs=same_as)), [])
+        self.assertEqual(row['social_candidates'], [regional, other_regional, global_profile])
+        self.assertEqual(row['source_url'], HOME + 'team/ada')
+        self.assertTrue(row['review_required'])
+        wrong_company = {**founder(source, sameAs=regional),
+                         'worksFor': {'name': 'Different', 'url': 'https://different.example/'}}
+        self.assertEqual(list(crawl.professional_bio_observations(
+            COMPANY, page(source, wrong_company), [])), [])
+
     def test_only_direct_safe_socials_and_explicit_person_images_are_staged(self):
         path = '/team/ada'
         socials = ['https://www.linkedin.com/in/ada-example/','https://www.linkedin.com.evil.test/in/ada',
@@ -431,4 +455,7 @@ class CompanyJourneyTests(unittest.TestCase):
         self.assertEqual(people[0]['headshot_candidate']['reason'], 'Rights and image review required')
         self.assertEqual(people[0]['headshot_candidate']['status'], 'not_fetched')
         self.assertEqual(report['coverage']['pages_succeeded'], 3)
+        self.assertEqual(report['coverage']['profile_headshot_bindings'], 1)
+        self.assertEqual(report['coverage']['profile_headshot_bindings_by_kind'],
+                         {'people': 0, 'professional-bio': 1})
         self.assertTrue(all(row['review_required'] for row in report['candidates']))

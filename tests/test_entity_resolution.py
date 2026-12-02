@@ -68,6 +68,30 @@ class NormaliserTests(unittest.TestCase):
             er.normalise_linkedin('https://www.linkedin.com/in/michael-de-nil/'),
             'linkedin.com/in/michael-de-nil')
 
+    def test_linkedin_company_normalisation(self):
+        self.assertEqual(
+            er.normalise_linkedin_company(
+                'https://www.linkedin.com/company/Forerunner-Ventures/'),
+            'linkedin.com/company/forerunner-ventures')
+        self.assertEqual(
+            er.normalise_linkedin_company(
+                'https://au.linkedin.com/company/canva?trk=public'),
+            'linkedin.com/company/canva')
+        self.assertEqual(
+            er.linkedin_external_id('https://linkedin.com/in/jane'),
+            'linkedin.com/in/jane')
+        self.assertEqual(
+            er.linkedin_external_id('https://linkedin.com/company/example'),
+            'linkedin.com/company/example')
+
+    def test_linkedin_company_normalisation_rejects_other_urls(self):
+        self.assertEqual(
+            er.normalise_linkedin_company('https://linkedin.com/in/jane'), '')
+        self.assertEqual(
+            er.normalise_linkedin_company('https://example.com/company/x'), '')
+        self.assertEqual(er.normalise_linkedin_company(''), '')
+        self.assertEqual(er.normalise_linkedin_company(None), '')
+
     def test_linkedin_normalisation_rejects_non_profile_urls(self):
         self.assertEqual(er.normalise_linkedin('https://linkedin.com/company/example'), '')
         self.assertEqual(er.normalise_linkedin('https://example.com/in/jane'), '')
@@ -312,6 +336,56 @@ class UnmergeTests(unittest.TestCase):
             self.assertEqual(registry['unmerges'], [])
 
 
+class ExternalIdMergeTests(unittest.TestCase):
+    """#68 (DATA-02): external IDs survive a merge and reverse with it."""
+
+    def _registry(self):
+        registry = tiny_registry()
+        registry['entities']['startup:canva']['external_ids'] = {
+            'linkedin': 'linkedin.com/company/canva'}
+        registry['entities']['startup:canva-labs'] = {
+            'name': 'Canva Labs', 'kind': 'startup', 'aliases': [],
+            'identity_key': None, 'identity_basis': 'name-only',
+            'merged_from': [], 'updated_at': '2026-11-23T00:00:00Z',
+            'external_ids': {'linkedin': 'linkedin.com/company/canva-labs'}}
+        return registry
+
+    def test_merge_keeps_winners_external_id_and_records_nothing(self):
+        # Same scheme on both sides: the winner's asserted identifier
+        # wins; the loser's stays on the loser entity, unabsorbed.
+        registry = self._registry()
+        er.apply_merge(registry, 'startup:canva-labs', 'startup:canva',
+                       basis='review', decided_by='tester',
+                       decided_at='2026-11-23T01:00:00Z')
+        winner = registry['entities']['startup:canva']
+        self.assertEqual(winner['external_ids'],
+                         {'linkedin': 'linkedin.com/company/canva'})
+        self.assertNotIn('external_ids_added', registry['merges'][0])
+        er.apply_unmerge(registry, 'startup:canva-labs', decided_by='tester',
+                         decided_at='2026-11-23T02:00:00Z')
+        self.assertEqual(winner['external_ids'],
+                         {'linkedin': 'linkedin.com/company/canva'})
+
+    def test_merge_absorbs_and_unmerge_removes_external_ids(self):
+        registry = self._registry()
+        del registry['entities']['startup:canva']['external_ids']
+        er.apply_merge(registry, 'startup:canva-labs', 'startup:canva',
+                       basis='review', decided_by='tester',
+                       decided_at='2026-11-23T01:00:00Z')
+        winner = registry['entities']['startup:canva']
+        self.assertEqual(winner['external_ids'],
+                         {'linkedin': 'linkedin.com/company/canva-labs'})
+        self.assertEqual(registry['merges'][0]['external_ids_added'],
+                         {'linkedin': 'linkedin.com/company/canva-labs'})
+        er.apply_unmerge(registry, 'startup:canva-labs', decided_by='tester',
+                         decided_at='2026-11-23T02:00:00Z')
+        self.assertNotIn('external_ids', winner)
+        # The loser's own record was never stripped.
+        self.assertEqual(
+            registry['entities']['startup:canva-labs']['external_ids'],
+            {'linkedin': 'linkedin.com/company/canva-labs'})
+
+
 class UnmergeRegenerationTests(unittest.TestCase):
     """A recorded unmerge survives regeneration of the registry."""
 
@@ -415,7 +489,17 @@ class SeedTests(unittest.TestCase):
             self.assertEqual(set(entity), {
                 'name', 'kind', 'aliases', 'identity_key', 'identity_basis',
                 'merged_from', 'updated_at'} |
-                ({'merged_into'} if entity.get('merged_into') else set()))
+                ({'merged_into'} if entity.get('merged_into') else set()) |
+                ({'external_ids'} if entity.get('external_ids') else set()))
+            if entity.get('external_ids'):
+                # External IDs are normalised LinkedIn URLs only, and
+                # a person's external ID is their identity key.
+                self.assertEqual(set(entity['external_ids']), {'linkedin'})
+                self.assertTrue(er.linkedin_external_id(
+                    entity['external_ids']['linkedin']))
+                if entity['kind'] == 'person':
+                    self.assertEqual(entity['external_ids']['linkedin'],
+                                     entity['identity_key'])
             self.assertIn(entity['identity_basis'],
                           {'website-host', 'linkedin-url', 'name-only'})
             self.assertTrue(entity['updated_at'])
@@ -444,6 +528,21 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['person:bill-bartee']['identity_key'],
             'linkedin.com/in/billbartee')
+        # External identifiers (#68): reviewed LinkedIn URLs land in
+        # external_ids — a partner's company page, a startup's company
+        # page from its socials, and a person's profile URL.
+        self.assertEqual(
+            entities['partner:forerunner']['external_ids'],
+            {'linkedin': 'linkedin.com/company/forerunner-ventures'})
+        self.assertEqual(
+            entities['startup:canva']['external_ids'],
+            {'linkedin': 'linkedin.com/company/canva'})
+        self.assertEqual(
+            entities['person:bill-bartee']['external_ids'],
+            {'linkedin': 'linkedin.com/in/billbartee'})
+        with_external = [e for e in entities.values()
+                         if e.get('external_ids')]
+        self.assertGreater(len(with_external), 250)
         self.assertEqual(
             entities['person:bill-bartee']['merged_from'],
             ['person:bill-bartee--main-sequence'])
@@ -478,14 +577,23 @@ class SeedTests(unittest.TestCase):
         # the nine partner merges approved on 25 Nov 2026, plus the
         # two startup merges approved on 26 Nov 2026 — Andromeda and
         # Gilmour Space 2 — plus the Totex startup merge approved on
-        # 29 Nov 2026);
+        # 29 Nov 2026, eight startup aliases approved on 1 Dec 2026,
+        # and the Tenity and Arinex aliases approved on 2 Dec 2026);
         # rejected and pending proposals record no merge.
         replayed = [m for m in registry['merges']
                     if m['decided_by'] != 'seed:reviewed-data']
-        self.assertEqual(len(registry['merges']), 74)
-        self.assertEqual(len(replayed), 53)
+        self.assertEqual(len(registry['merges']), 84)
+        self.assertEqual(len(replayed), 63)
         self.assertIn(('startup:totex', 'startup:totex-energy'),
                       {(m['from'], m['to']) for m in replayed})
+        self.assertIn(('startup:amber', 'startup:amber-electric'),
+                      {(m['from'], m['to']) for m in replayed})
+        pairs = {(m['from'], m['to']) for m in replayed}
+        self.assertIn(('partner:tenity-singapore-pte-ltd', 'partner:tenity'), pairs)
+        self.assertIn(('startup:arinex', 'startup:arinex-live'), pairs)
+        self.assertNotIn('startup:circular', {m['from'] for m in replayed})
+        self.assertNotIn('startup:secure-code-warrior',
+                         {m['from'] for m in replayed})
         self.assertIn('partner:airtree-ventures',
                       entities['partner:airtree']['merged_from'])
         self.assertEqual(

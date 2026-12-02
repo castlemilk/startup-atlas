@@ -69,6 +69,30 @@ class ToolchainContractTests(unittest.TestCase):
         self.assertIn(f"CHROME_BIN: {self.contract['chrome']['binary']}", workflow("signal-motion.yml"))
 
 
+class CommittedCoverageGateTests(unittest.TestCase):
+    def test_pages_checks_committed_and_generated_graph_in_order(self):
+        text = workflow("pages.yml")
+        committed = text.index("Check committed coverage against PR base")
+        generate = text.index("Generate catalogue and graph for selected checks")
+        generated = text.index("Check country and funding coverage against PR base")
+        self.assertLess(committed, generate)
+        self.assertLess(generate, generated)
+        check = 'node scripts/company-finance-coverage.mjs check data/graph.json "$ATLAS_PR_BASE"'
+        self.assertIn(check, text[committed:generate])
+        self.assertIn(check, text[generated:])
+
+    def test_corpus_checks_exact_committed_graph_before_authentication_or_upload(self):
+        text = workflow("publish-reviewed-corpus.yml")
+        checkout = text.index("uses: actions/checkout")
+        check = text.index("node scripts/company-finance-coverage.mjs check data/graph.json")
+        auth = text.index("uses: google-github-actions/auth")
+        publish = text.index("run: python3 scripts/publish_reviewed_corpus.py")
+        self.assertIn("fetch-depth: 2", text[checkout:check])
+        self.assertIn('$(git rev-parse HEAD^1)', text[check:auth])
+        self.assertLess(check, auth)
+        self.assertLess(auth, publish)
+
+
 class ToolchainProbeGatingTests(unittest.TestCase):
     """Warm rigs skip the setup action; drifted rigs fall back to it."""
 

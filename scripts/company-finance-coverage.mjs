@@ -3,18 +3,24 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { indexCompanies } from '../web/atlas-exploration.js';
-import { comparableEvent } from '../web/treemap-model.js';
+import { comparableEvent, fundingPlotGaps } from '../web/treemap-model.js';
 
 export function inventory(graph) {
   const dimensions = indexCompanies(graph);
   const rounds = new Map();
   for (const round of graph.funding_rounds ?? []) {
     if (!dimensions.has(round.startup_id) || !comparableEvent(round, 'funding')) continue;
-    if (!rounds.has(round.startup_id)) rounds.set(round.startup_id, new Set());
-    rounds.get(round.startup_id).add(round.currency);
+    if (!rounds.has(round.startup_id)) rounds.set(round.startup_id, new Map());
+    const companyRounds = rounds.get(round.startup_id);
+    if (!companyRounds.has(round.currency)) companyRounds.set(round.currency, new Set());
+    if (typeof round.id === 'string' && round.id.trim()) {
+      companyRounds.get(round.currency).add(round.id);
+    }
   }
-  return new Map([...dimensions].map(([id, {country}]) =>
-    [id, {country, currencies:[...(rounds.get(id) ?? [])].sort()}]));
+  return new Map([...dimensions].map(([id, {country}]) => {
+    const roundIds = rounds.get(id) ?? new Map();
+    return [id, {country, currencies:[...roundIds.keys()].sort(), roundIds}];
+  }));
 }
 
 export function gapScopes(companies) {
@@ -31,6 +37,25 @@ export function gapScopes(companies) {
   }).filter(scope=>scope.eligible_total);
 }
 
+export function roundGapScope(graph, companies) {
+  const rounds = (graph.funding_rounds ?? []).filter(round =>
+    companies.has(round.startup_id) && typeof round.id === 'string' && round.id.trim());
+  if (!rounds.length) return [];
+  const uncovered_rounds = Object.fromEntries(rounds
+    .filter(round => !comparableEvent(round, 'funding'))
+    .sort((a, b) => a.id.localeCompare(b.id))
+    .map(round => [round.id, {startup_id: round.startup_id, fields: fundingPlotGaps(round)}]));
+  const uncovered_ids = Object.keys(uncovered_rounds).sort();
+  const eligible_total = rounds.length;
+  const uncovered = uncovered_ids.length;
+  const covered = eligible_total - uncovered;
+  return [{
+    scope_id:'round-plottable-funding', entity_kind:'funding_round', eligible_total,
+    uncovered_ids, uncovered_rounds, verification_ratio:covered/eligible_total,
+    completion:uncovered ? 'partial' : 'complete', counts:{covered, uncovered},
+  }];
+}
+
 export function regressions(before, after) {
   const lost = [];
   for (const [id, prior] of before) {
@@ -41,7 +66,16 @@ export function regressions(before, after) {
       lost.push(`${id}: headquarters filter changed from ${prior.country} to ${next.country}`);
     }
     for (const currency of prior.currencies) {
-      if (!next.currencies.includes(currency)) lost.push(`${id}: no longer has a plottable ${currency} funding event`);
+      if (!next.currencies.includes(currency)) {
+        lost.push(`${id}: no longer has a plottable ${currency} funding event`);
+        continue;
+      }
+      // An unrelated round in the same currency must not mask lost history.
+      for (const roundId of prior.roundIds.get(currency)) {
+        if (!next.roundIds.get(currency).has(roundId)) {
+          lost.push(`${id}: no longer has plottable ${currency} funding round ${roundId}`);
+        }
+      }
     }
   }
   return lost.sort();
@@ -52,8 +86,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   if (!input || !['gaps','check'].includes(mode) || (mode==='check' && !/^[a-f0-9]{40}$/.test(baseline || ''))) {
     throw new Error('Usage: company-finance-coverage.mjs gaps GRAPH | check GRAPH BASE_COMMIT_SHA');
   }
-  const current = inventory(JSON.parse(readFileSync(input,'utf8')));
-  if (mode==='gaps') console.log(JSON.stringify(gapScopes(current)));
+  const graph = JSON.parse(readFileSync(input,'utf8'));
+  const current = inventory(graph);
+  if (mode==='gaps') console.log(JSON.stringify([...gapScopes(current), ...roundGapScope(graph, current)]));
   else {
     const priorGraph = execFileSync('git',['show',`${baseline}:data/graph.json`],{encoding:'utf8',maxBuffer:64*1024*1024});
     const lost = regressions(inventory(JSON.parse(priorGraph)),current);

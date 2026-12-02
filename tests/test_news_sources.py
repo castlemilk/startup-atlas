@@ -27,7 +27,11 @@ NEWSROOMS = [
     {'id': 'canva-news', 'name': 'Canva', 'url': 'https://www.canva.com/newsroom/news/'},
     {'id': 'airwallex-news', 'name': 'Airwallex', 'url': 'https://www.airwallex.com/global/newsroom'},
     {'id': 'bugcrowd-news', 'name': 'Bugcrowd', 'url': 'https://www.bugcrowd.com/about/press-releases/'},
-    {'id': 'morse-micro-news', 'name': 'Morse Micro', 'url': 'https://www.morsemicro.com/news'},
+    # Morse Micro was one of the original four newsrooms but was
+    # removed on 2026-12-01 (UTC): its website terms explicitly
+    # prohibit robots/page-scraping, so it sits on a source-use hold
+    # in #213 and must not be an active crawl source. The hold is
+    # pinned by SourceUseHoldTests below.
 ]
 ADDED_NEWSROOMS = [
     # #82 registry expansion, verified live on the companies' own
@@ -92,6 +96,90 @@ ADDED_NEWSROOMS = [
      'url': 'https://arkeus.com/news'},
     {'id': 'arlula-news', 'name': 'Arlula',
      'url': 'https://arlula.com/news'},
+    # Sixth #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): AgriDigital's listing is titled "News" ("Recent
+    # News & Media Releases", with /news/media-releases and
+    # /news/in-the-news sections), and August Robotics' listing is
+    # titled "August Robotics | News" and carries its own releases
+    # including "August Robotics raises $30M Series B to accelerate
+    # autonomous construction robotics". AskNicely and Archistar
+    # were checked and deliberately not added: neither serves a
+    # newsroom listing on its own domain (AskNicely's /blog
+    # redirects to a customer-experience resource hub; Archistar
+    # serves only a /blog publication).
+    {'id': 'agridigital-news', 'name': 'AgriDigital',
+     'url': 'https://www.agridigital.io/news'},
+    {'id': 'august-robotics-news', 'name': 'August Robotics',
+     'url': 'https://augustrobotics.com/news'},
+    # Seventh #82 expansion, verified live on 2026-12-01 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Baraja's official blog ("Inner Circle") lists its
+    # press releases, including the Veoneer investment release
+    # (3 Jan 2023) and the TIER IV MOU release (5 Jan 2023);
+    # SunDrive's "News Page | Latest News" carries entries to
+    # 9 Nov 2026, including ARENA A$25.3M funding coverage
+    # (Nov 2025) and its own releases. Athena Home Loans and
+    # Abridge were checked and deliberately not added: Athena's
+    # articles sit under /learn/ with no single newsroom listing,
+    # and Abridge's press filter was the weaker candidate this
+    # round.
+    {'id': 'baraja-news', 'name': 'Baraja',
+     'url': 'https://www.baraja.com/en/blog'},
+    {'id': 'sundrive-news', 'name': 'SunDrive',
+     'url': 'https://www.sundrivesolar.com/news'},
+    {'id': 'uluu-news', 'name': 'ULUU', 'url': 'https://www.uluu.com.au/press'},
+    # Eighth #82 expansion, verified live on 2026-12-01 (UTC) on the
+        # companies' own domains (matching data/startup-research.json
+        # websites): ULUU's listing is titled "Press" and carries its
+        # own releases including "Uluu attracts $16m to scale
+        # world-first plastic alternative" (its Series A announcement);
+        # Skykraft's listing is titled "News | Skykraft" and carries
+        # its own releases including its FAA director appointment
+        # release; Andromeda Robotics' listing is titled "News about
+        # Abi and our industry | Andromeda" (heading "News & Insights")
+        # and carries its own announcements and funding coverage.
+        {'id': 'skykraft-news', 'name': 'Skykraft',
+              'url': 'https://www.skykraft.com.au/news'},
+        {'id': 'andromeda-robotics-news', 'name': 'Andromeda Robotics',
+              'url': 'https://andromedarobotics.ai/news'},
+    # Ninth #82 expansion, verified on the companies' own domains
+    # (matching data/startup-research.json websites): Endua's
+    # listing (titled "Endua hydrogen technology | News", heading
+    # "Latest news") was read live on 2026-12-02 and carries its
+    # own press releases, including its CSIRO India-Australia TCC
+    # grant release (24 Nov 2026); MGA Thermal's listing is titled
+    # "MGA Thermal News & Resources | Industrial Heat" and carries its own releases,
+    # including "Energy Storage Innovator MGA Thermal Secures
+    # AUD $17M to Accelerate Decarbonisation of Heavy Industry"
+    # (13 Mar 2026). Loam Bio, Cortical Labs, JigSpace, Go1,
+    # Carbonaught and Goterra were checked and deliberately not
+    # added: Loam Bio's and Carbonaught's /news redirect to their
+    # homepages, Cortical Labs' and JigSpace's /news return 404,
+    # Go1's newsroom is a third-party coverage listing with no
+    # entries after 2021, and Goterra's /news did not resolve.
+    {'id': 'endua-news', 'name': 'Endua',
+     'url': 'https://www.endua.com/news'},
+    {'id': 'mga-thermal-news', 'name': 'MGA Thermal',
+     'url': 'https://mgathermal.com/newsroom/all'},
+    # Tenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): AdvanCell's listing is titled "AdvanCell | Cancer
+    # Research & Treatment News" and carries its own releases,
+    # including "AdvanCell Closes US $315 Million Oversubscribed
+    # Series D Financing" (15 Jul 2026); ENA Respiratory's listing
+    # is titled "News – ENA Respiratory" (heading "Press Releases")
+    # and carries its own releases, including its AUD $2,980,000
+    # Biointelect Venturer funding announcement (1 Sep 2026).
+    # Abyss Solutions, Terria, StrongRoom AI and 90 Seconds were
+    # checked and deliberately not added: Abyss's /news redirects
+    # to its homepage, Terria's /news is an "Insights" blog,
+    # StrongRoom AI's /news is a mixed blog with no entries after
+    # Feb 2025, and 90 Seconds' /news redirects to its blog.
+    {'id': 'advancell-news', 'name': 'AdvanCell',
+     'url': 'https://www.advancell.com.au/news'},
+    {'id': 'ena-respiratory-news', 'name': 'ENA Respiratory',
+     'url': 'https://enarespiratory.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
@@ -141,6 +229,39 @@ class RegistryShapeTests(unittest.TestCase):
         for entry in ADDED_NEWSROOMS:
             with self.subTest(id=entry['id']):
                 self.assertEqual(by_id[entry['id']], entry)
+
+
+# Companies on source-use holds in #213 (bounded review, 2026-11-18):
+# Morse Micro's terms explicitly prohibit automated acquisition,
+# Gilmour Space requires prior written permission for copying, and
+# Quantum Brilliance's rights review is inconclusive. None may be an
+# active crawl source — neither a news-frontier entry nor an approved
+# company-profile seed — until applicable permission evidence exists.
+SOURCE_USE_HOLDS = [
+    ('Morse Micro', 'morsemicro.com'),
+    ('Gilmour Space', 'gspace.com'),
+    ('Quantum Brilliance', 'quantumbrilliance.com'),
+]
+
+
+class SourceUseHoldTests(unittest.TestCase):
+    def test_held_companies_have_no_news_frontier_source(self):
+        for name, host in SOURCE_USE_HOLDS:
+            with self.subTest(company=name):
+                for entry in REGISTRY['sources']:
+                    self.assertNotEqual(
+                        urlsplit(entry['url']).hostname.removeprefix('www.'),
+                        host)
+
+    def test_held_companies_are_not_approved_profile_seeds(self):
+        import csv
+        with open(ROOT / 'data/company-profile-seeds.csv',
+                  newline='') as handle:
+            seeds = {row['partner']: row['approved']
+                     for row in csv.DictReader(handle)}
+        for name, _host in SOURCE_USE_HOLDS:
+            with self.subTest(company=name):
+                self.assertEqual(seeds.get(name), 'no')
 
 
 class FrontierTransport:
@@ -372,6 +493,92 @@ class RecordedDedupeTests(unittest.TestCase):
         self.assertFalse(candidate['already_recorded'])
         self.assertNotIn('already_recorded_as', candidate)
         self.assertEqual(out['already_recorded_candidates'], 0)
+
+
+
+class UluuNewswireReplayTests(unittest.TestCase):
+    def test_exact_series_link_keeps_a_slot_under_normal_two_article_budget(self):
+        # Reduced replay of the issuer's press archive (2026-12-01).
+        # The older Series A label says "attracts"; the stage is in its href.
+        home = 'https://www.uluu.com.au/press'
+        listing = b"""<html><main>
+          <a href="/press/good-citizens">Uluu and Good Citizens launch sunglasses</a>
+          <a href="/press/industry-growth">Uluu awarded $2.1 million in Australian Government funding</a>
+          <a href="/press/carbon-innovation">Uluu awarded $1.5 million in grant funding</a>
+          <a href="/press/series-a">Uluu attracts $16m to scale world-first plastic alternative</a>
+          <a href="/press/series-awards">Uluu funding awards series</a>
+          <a href="https://news.example.com/series-a">Uluu Series A elsewhere</a>
+        </main></html>"""
+        existing = home + '/series-a'
+        calls = []
+        class Offline:
+            def request(self, url, allowed_host=None, **kwargs):
+                calls.append(url)
+                if url == home:
+                    return 200, {'Content-Type': 'text/html'}, listing, url
+                if url == existing:
+                    # This test deliberately does not invent an announcement
+                    # date in markup; the date needs review against the archive.
+                    return 200, {'Content-Type': 'text/html'}, b'<title>Uluu Series A</title><p>Uluu raised $16 million in Series A funding.</p>', url
+                return 200, {'Content-Type': 'text/html'}, b'<title>Uluu awarded government funding</title>', url
+
+        result = crawl.crawl_startup_news(
+            {'sources': [{'id': 'uluu-news', 'name': 'ULUU', 'url': home}]},
+            types.SimpleNamespace(only=[], limit=0, follow=2), Offline(),
+            startups=[{'name': 'ULUU', 'website': 'https://www.uluu.com.au/',
+                       'funding_rounds': [{'id': 'uluu-series-a-official-announcement', 'source': existing}]}])
+        self.assertEqual(calls, [home, existing, home + '/industry-growth'])
+        first, second = result['candidates']
+        self.assertEqual(first['startup'], 'ULUU')
+        self.assertEqual(first['attribution'], 'source-newsroom')
+        self.assertTrue(first['already_recorded'])
+        self.assertTrue(first['review_required'])
+        self.assertEqual(first['publication_date_state'], 'missing')
+        self.assertEqual(second['url'], home + '/industry-growth')
+
+
+class MgaThermalNewsroomReplayTests(unittest.TestCase):
+    def test_corrected_newsroom_recovers_issuer_funding_release(self):
+        # Reduced public-read fixture, 2026-12-02. The retired route really
+        # returned 404; this transport replays observations without I/O.
+        old = 'https://mgathermal.com/news'
+        listing = 'https://mgathermal.com/newsroom/all'
+        funding = ('https://mgathermal.com/newsroom-posts/'
+                   'energy-storage-innovator-mga-thermal-secures-aud-17m-to-accelerate-decarbonisation-of-heavy-industry')
+        listing_body = (
+            '<a href="/newsroom-posts/website">New company website</a>'
+            f'<a href="{funding}">MGA Thermal announces A$17 million funding</a>'
+            '<a href="https://external.example/funding">MGA Thermal funding</a>'
+        ).encode()
+        release = (b'<title>MGA Thermal announces A$17 million funding</title>'
+                   b'<p>MGA Thermal secured AUD $17 million in new investment.</p>')
+
+        def replay(registry):
+            calls = []
+            class Offline:
+                def request(self, url, host):
+                    calls.append((url, host))
+                    fixtures = {old: (404, b''), listing: (200, listing_body),
+                                funding: (200, release)}
+                    status, body = fixtures[url]
+                    return status, {'Content-Type': 'text/html'}, body, url
+
+            outcome = crawl.crawl_startup_news(
+                registry, types.SimpleNamespace(only=['mga-thermal-news'], limit=1, follow=1),
+                Offline(), startups=[{'name': 'MGA Thermal', 'website': 'https://mgathermal.com/'}])
+            return outcome, calls
+
+        prior, calls = replay({'sources': [{'id': 'mga-thermal-news', 'name': 'MGA Thermal', 'url': old}]})
+        self.assertEqual(calls, [(old, 'mgathermal.com')])
+        self.assertEqual(prior['coverage']['fetch_status'], 'none_succeeded')
+        self.assertEqual(prior['candidates'], [])
+        revised, calls = replay(REGISTRY)
+        self.assertEqual(calls, [(listing, 'mgathermal.com'), (funding, 'mgathermal.com')])
+        [candidate] = revised['candidates']
+        self.assertEqual(candidate['url'], funding)
+        self.assertEqual(candidate['startup'], 'MGA Thermal')
+        self.assertEqual(candidate['attribution'], 'source-newsroom')
+        self.assertTrue(candidate['review_required'])
 
 
 if __name__ == '__main__':

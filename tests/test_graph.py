@@ -102,6 +102,63 @@ class GraphTests(unittest.TestCase):
         result=graph.build_graph({},[],{},{'opportunities':[]},research)
         pairs=[edge for edge in result['edges'] if edge['kind']=='co_founder']
         self.assertEqual(sorted(edge['startup_id'] for edge in pairs),['startup:first','startup:second'])
+    def test_relationship_validity_declared_bounds_become_historical(self):
+        research={'startups':[{'name':'Example','source':'https://example.com/about',
+            'relationships':[{'target_id':'partner:acme','kind':'supports',
+                              'description':'Cohort member','source':'https://example.org/cohort',
+                              'valid_from':'2025-01-01','valid_to':'2025-12-31'}]}]}
+        result=graph.build_graph({},['Acme'],{},{'opportunities':[]},research,today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='supports')
+        self.assertEqual(edge['validity'],{'valid_from':'2025-01-01','valid_to':'2025-12-31',
+                                           'status':'historical','superseded_by':None})
+    def test_relationship_validity_open_ended_declaration_is_current(self):
+        research={'startups':[{'name':'Example','source':'https://example.com/about',
+            'relationships':[{'target_id':'partner:acme','kind':'supports',
+                              'description':'Cohort member','source':'https://example.org/cohort',
+                              'valid_from':'2026-01-01'}]}]}
+        result=graph.build_graph({},['Acme'],{},{'opportunities':[]},research,today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='supports')
+        self.assertEqual(edge['validity']['status'],'current')
+        self.assertEqual(edge['validity']['valid_from'],'2026-01-01')
+        self.assertIsNone(edge['validity']['valid_to'])
+    def test_relationship_validity_explicit_status_wins_over_derivation(self):
+        research={'startups':[{'name':'Example','source':'https://example.com/about',
+            'relationships':[{'target_id':'partner:acme','kind':'supports',
+                              'description':'Cohort member','source':'https://example.org/cohort',
+                              'valid_from':'2025-01-01','valid_to':'2025-12-31',
+                              'status':'disputed'}]}]}
+        result=graph.build_graph({},['Acme'],{},{'opportunities':[]},research,today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='supports')
+        self.assertEqual(edge['validity']['status'],'disputed')
+    def test_undeclared_edges_carry_explicit_unknown_validity(self):
+        research={'startups':[{'name':'Example','source':'https://example.com/about',
+            'founders':[{'name':'Example Founder','source':'https://example.com/team'}]}]}
+        result=graph.build_graph({},[],{},{'opportunities':[]},research,today='2026-06-01')
+        self.assertTrue(result['edges'])
+        for edge in result['edges']:
+            self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                               'status':'unknown','superseded_by':None})
+    def test_partner_relationship_supersession_is_recorded_as_historical(self):
+        reviewed={'Acme':{'relationships':[{'type':'member_of_network','target':'partner:network',
+                                            'note':'Former member','source':'https://example.org/members',
+                                            'superseded_by':'member_of_network to partner:alliance'}]}}
+        result=graph.build_graph({},['Acme','Network'],reviewed,{'opportunities':[]},
+                                 {'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='member_of_network')
+        self.assertEqual(edge['validity']['status'],'historical')
+        self.assertEqual(edge['validity']['superseded_by'],'member_of_network to partner:alliance')
+    def test_relationship_validity_rejects_malformed_declarations(self):
+        base={'target_id':'partner:acme','kind':'supports','description':'Cohort member',
+              'source':'https://example.org/cohort'}
+        for extra in ({'valid_from':'2026-06-01','valid_to':'2026-01-01'},
+                      {'valid_from':'not-a-date'},
+                      {'status':'active'},
+                      {'superseded_by':'  '}):
+            with self.subTest(extra=extra):
+                research={'startups':[{'name':'Example','source':'https://example.com/about',
+                                        'relationships':[{**base,**extra}]}]}
+                with self.assertRaises(ValueError):
+                    graph.build_graph({},['Acme'],{},{'opportunities':[]},research,today='2026-06-01')
     def test_public_catalogue_snapshot_round_trips_sources_and_mappings(self):
         with tempfile.TemporaryDirectory() as temp:
             data_dir=Path(temp)/'data'; shutil.copytree(ROOT/'data',data_dir)

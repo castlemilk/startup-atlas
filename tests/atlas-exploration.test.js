@@ -105,6 +105,7 @@ test('registry-only business bases preserve country without implying a city', as
   const disclosed = new Map([
     ['CrossCourtAI','Sydney'], ['Superstat','Melbourne'],
     ['Remi AI','Melbourne'], ['Strongroom AI','Melbourne'],
+    ['ULUU','Perth'],
   ]);
   for (const [name,city] of disclosed) {
     const observed = entities.find(entity=>entity.kind==='startup' && entity.name===name);
@@ -115,7 +116,8 @@ test('registry-only business bases preserve country without implying a city', as
   assert.equal(dimensions.get('startup:loam-bio').city,'Orange','an explicit city remains selectable');
   assert.equal(dimensions.get('startup:zabidou').city,'North Sydney','the disclosed headquarters supersedes the registry-only base');
   assert.equal(dimensions.get('startup:eucalyptus').city,'Sydney','the disclosed headquarters is selectable by city');
-  assert.equal(dimensions.get('startup:uluu').city,'','the separately sourced operating base does not imply a headquarters city');
+  // ULUU moved to the disclosed map above: a sourced headquarters fact
+  // (PR Newswire, reviewed 2026-12-01) now supersedes its operating base.
   assert.equal(companyPlaceLabel(dimensions.get('startup:goterra')),'Canberra, Australia (historical)','explorer locations preserve the historical headquarters qualifier');
   assert.equal(dimensions.get('startup:bugcrowd').country,'multiple','explicit co-headquarters remain grouped');
 });

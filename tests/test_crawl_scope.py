@@ -175,3 +175,69 @@ class ScopeTests(unittest.TestCase):
                 packet.write_text(json.dumps({'version':1,'mode':'company-profiles','generated_at':at,'results':[row],'candidates':[]}))
                 with self.subTest(field=field,value=value),self.assertRaises(crawl.CrawlError):
                     compile_replay(self.overlay,self.csv,packet,'a'*40,at)
+
+class ReviewedPressKitTests(unittest.TestCase):
+    def test_saved_advanced_navigation_home_routes_press_kit_within_budget(self):
+        path = Path(__file__).parent / 'fixtures' / 'advanced-navigation-profile-links.json'
+        page = json.loads(path.read_text())
+        home = page['url']
+        press = home + 'press-kit/'
+        reviewed = {press}
+        choose = crawl.profile_landing_links
+        self.assertEqual(choose(page, home, 2, include_about=True), page['prior_pages'])
+        self.assertEqual(choose(page, home, 0, include_about=True, founder_sources=reviewed), [])
+        self.assertEqual(choose(page, home, 1, include_about=True, founder_sources=reviewed),
+                         page['prior_pages'][:1])
+        self.assertEqual(choose(page, home, 2, include_about=True, founder_sources=reviewed),
+                         [page['prior_pages'][0], {'kind': 'press-kit', 'url': press}])
+        self.assertEqual(choose(page, home, 3, include_about=True, founder_sources=reviewed),
+                         [page['prior_pages'][0], {'kind': 'press-kit', 'url': press},
+                          page['prior_pages'][1]])
+        self.assertEqual(choose(page, home, 2, founder_sources=reviewed), [])
+
+    def test_unreviewed_or_non_issuer_press_kit_does_not_beat_contact(self):
+        for target, label, source in [
+            (HOME+'press-kit/', 'Press Kit', HOME+'other-evidence/'),
+            (HOME+'press-kit/', 'Product photos', HOME+'press-kit/'),
+            (HOME+'press-kit/?v=1', 'Press Kit', HOME+'press-kit/'),
+            ('https://elsewhere.example/press-kit/', 'Press Kit', 'https://elsewhere.example/press-kit/'),
+            ('https://example.com:444/press-kit/', 'Press Kit', HOME+'press-kit/'),
+            (HOME+'products/press-kit/', 'Press Kit', HOME+'products/press-kit/'),
+        ]:
+            with self.subTest(target=target, label=label):
+                page = {'profile_links': [
+                    {'url': target, 'text': label},
+                    {'url': HOME+'about/', 'text': 'About'},
+                    {'url': HOME+'contact/', 'text': 'Contact'},
+                ]}
+                self.assertEqual(crawl.profile_landing_links(
+                    page, HOME, 2, include_about=True, founder_sources={source}), [
+                        {'kind': 'about', 'url': HOME+'about/'},
+                        {'kind': 'contact', 'url': HOME+'contact/'},
+                    ])
+
+    def test_company_crawl_uses_reviewed_roster_but_never_extends_explicit_scope(self):
+        company = {'name': 'Example', 'website': HOME, 'founders': [
+            {'name': 'Ari Example', 'source': HOME+'press-kit/'},
+        ]}
+        html = (b'<a href="/about/">About</a><a href="/contact/">Contact</a>'
+                b'<a href="/press-kit/">Press Kit</a>')
+        for scope, expected in [
+            ('', [HOME, HOME+'about/', HOME+'press-kit/']),
+            (json.dumps({'version': 1, 'allowed_urls': [HOME, HOME+'contact/'],
+                         'denied_urls': [HOME+'press-kit/'], 'max_follow': 1}),
+             [HOME, HOME+'contact/']),
+        ]:
+            with self.subTest(scope=scope), tempfile.TemporaryDirectory() as tmp:
+                path = Path(tmp) / 'seeds.csv'
+                with path.open('w') as out:
+                    writer = csv.writer(out)
+                    writer.writerow(['partner', 'official_website', 'approved', 'crawl_scope'])
+                    writer.writerow(['Example', HOME, 'yes', scope])
+                args = types.SimpleNamespace(approved=path, partner=None, limit=0, follow=2)
+                transport = Mock()
+                transport.request.side_effect = lambda url, *a, **kw: (
+                    200, {'Content-Type': 'text/html'}, html if url == HOME else b'', url)
+                result = crawl.crawl_company_profiles([company], args, transport)
+                self.assertEqual([call.args[0] for call in transport.request.call_args_list], expected)
+                self.assertEqual(result['coverage']['profile_headshot_bindings'], 0)

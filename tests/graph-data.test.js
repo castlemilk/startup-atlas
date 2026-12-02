@@ -2,8 +2,48 @@ import { startupSourceCoverage } from '../backend/hosted/src/coverage.mjs';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { entityDetails, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
+import { entityDetails, fundingParticipantRows, fundingTimelineArticles, neighborhood, rankSearchResults, searchSnapshot, searchTier, slug, teamPersonId, verificationLabel } from '../web/graph-model.js';
 import { partnerRelationships } from '../web/relationships.js';
+
+test('Quantum Brilliance retains one participant-announced 2023 pre-Series A between Seed and Series A', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const {rounds} = entityDetails(graph, 'startup:quantum-brilliance');
+  assert.deepEqual(rounds.map(r => [r.id, r.stage, r.announced_on, r.amount, r.currency]), [
+    ['quantum-brilliance-2021-seed', 'Seed', '2021-08-25', 9.7e6, 'USD'],
+    ['quantum-brilliance-2023-funding', 'Pre-Series A', '2023-02-15', 18e6, 'USD'],
+    ['quantum-brilliance-2025-series-a', 'Series A', '2025-01-15', 20e6, 'USD'],
+    ['quantum-brilliance-2026-nrfc-follow-on', 'Funding round (stage not stated)', '2026-10-23', 10e6, 'AUD'],
+  ]);
+  const round = rounds[1];
+  assert.equal(round.source, 'https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a');
+  assert.equal(round.stage_normalised, 'Pre-Series A');
+  assert.equal(round.event_on, undefined);
+  assert.equal(round.lead_investor, 'Breakthrough Victoria');
+  assert.deepEqual(round.participants, [
+    'Investible', 'Main Sequence', 'Ultratech Capital Partners', 'MA Financial',
+    'Jelix Ventures', 'Rampersand', 'CM Equity',
+  ]);
+});
+
+test('round profile keeps reviewed names even without a graph identity', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const round = entityDetails(graph, 'startup:advanced-navigation').rounds.find(r => r.id === 'advanced-navigation-2019-series-a');
+  assert.deepEqual(fundingParticipantRows(round), [
+    {name: 'Main Sequence', role: 'lead'},
+    {name: 'Brick & Mortar Ventures', role: 'participant'},
+    {name: 'In-Q-Tel', role: 'participant'},
+  ]);
+});
+
+test('round profile supports co-leads and preserves explicit record evidence without invented links', () => {
+  const typed = {name: 'Lead Fund', entity_id: 'partner:lead-fund', role: 'lead', source: 'https://example.com/filing'};
+  assert.deepEqual(fundingParticipantRows({
+    lead_investor: 'Lead Fund',
+    lead_investors: [' lead fund ', 'Co-Lead', ''],
+    participants: [typed, 'LEAD FUND', ' Other Fund ', '', null, {not_a_name: true}],
+  }), [typed, {name: 'Co-Lead', role: 'lead'}, {name: 'Other Fund', role: 'participant'}]);
+  assert.deepEqual(fundingParticipantRows({participants: [null, ' ']}), []);
+});
 
 test('funding timeline keeps reviewed evidence and hides duplicate round links', () => {
   const source = 'https://example.com/closed-offer';
@@ -334,10 +374,52 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   assert.deepEqual([figures.get('jigspace-2021-series-a').amount, figures.get('jigspace-2021-series-a').currency], [6e6, 'AUD']);
   assert.ok(!('amount' in figures.get('jigspace-2024-funding-round')));
   assert.deepEqual([figures.get('wayve-2024-series-c').amount, figures.get('wayve-2024-series-c').currency], [1050e6, 'USD']);
-  assert.ok(!('amount' in figures.get('wayve-2026-series-d')));
+  const wayveD = figures.get('wayve-2026-series-d');
+  assert.deepEqual([wayveD.announced_on, wayveD.amount, wayveD.currency], ['2026-02-25', 1200e6, 'USD']);
+  assert.deepEqual(wayveD.lead_investors, ['Eclipse', 'Balderton', 'SoftBank Vision Fund 2']);
+  assert.equal(wayveD.source, 'https://wayve.ai/press/series-d/');
+  assert.match(wayveD.note, /milestone-based Uber capital/);
+  const extension = figures.get('wayve-2026-series-d-extension-20260415');
+  assert.deepEqual([extension.announced_on, extension.amount, extension.currency], ['2026-04-15', undefined, undefined]);
+  const revolutE = figures.get('revolut-2021-series-e');
+  assert.deepEqual([revolutE.announced_on, revolutE.amount, revolutE.currency], ['2021-07-15', 800e6, 'USD']);
+  assert.deepEqual(revolutE.lead_investors, ['SoftBank Vision Fund 2', 'Tiger Global Management']);
+  assert.equal(revolutE.source, 'https://www.revolut.com/en-US/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/');
+  assert.ok(!revolutE.participants.includes('Seedcamp'));
   const history = id => graph.funding_rounds.filter(r => r.startup_id === id)
     .sort((a,b) => a.announced_on.localeCompare(b.announced_on))
     .map(r => [r.id, r.announced_on, r.amount, r.currency]);
+  assert.deepEqual(history('startup:advanced-navigation'), [
+    ['advanced-navigation-2019-series-a', '2019-11-26', 20e6, 'AUD'],
+    ['advanced-navigation-2022-series-b', '2022-11-17', 108e6, 'AUD'],
+    ['advanced-navigation-2026-series-c', '2026-03-18', 110e6, 'USD'],
+  ]);
+  const advancedA = figures.get('advanced-navigation-2019-series-a');
+  assert.equal(advancedA.lead_investor, 'Main Sequence');
+  assert.deepEqual(advancedA.participants, ['Brick & Mortar Ventures', 'In-Q-Tel']);
+  assert.deepEqual(history('startup:askable'), [
+    ['askable-2024-series-a', '2024-12-11', 22e6, 'AUD'],
+  ]);
+  assert.equal(figures.get('askable-2024-series-a').lead_investor, 'Airtree Ventures');
+  const brighte = figures.get('brighte-2020-series-c');
+  assert.deepEqual(history('startup:brighte'), [
+    ['brighte-2020-series-c', '2020-12-17', 100e6, 'AUD'],
+  ]);
+  assert.equal(brighte.lead_investor, 'Grok Ventures');
+  assert.deepEqual(brighte.participants, ['Qualgro', 'Airtree Ventures', 'Skip Capital']);
+  assert.match(figures.get('amber-electric-2019-seed').note, /September 2019/);
+  assert.match(figures.get('amber-electric-2020-series-a').note, /2020 event/);
+  const amber = graph.funding_rounds.filter(r => r.startup_id === 'startup:amber-electric')
+    .map(r => [r.id, r.announced_on ?? r.event_on, r.amount, r.currency]);
+  assert.deepEqual(amber, [
+    ['amber-electric-2019-seed', undefined, 2.5e6, 'AUD'],
+    ['amber-electric-2020-series-a', undefined, undefined, undefined],
+    ['amber-electric-2021-series-b', '2021-05-25', 20e6, 'AUD'],
+    ['amber-electric-2024-series-c', '2024-01-31', 29e6, 'AUD'],
+    ['amber-electric-2025-international-investment', '2025-09-30', 10e6, 'AUD'],
+    ['amber-electric-2025-series-d', '2025-06-04', 45e6, 'AUD'],
+    ['amber-electric-2026-series-e', '2026-09-21', 49e6, 'EUR'],
+  ]);
   assert.deepEqual(history('startup:blinq'), [
     ['blinq-2022-seed', '2022-05-17', 5e6, 'AUD'],
     ['blinq-2025-series-a', '2025-05-06', 25e6, 'USD'],
@@ -1012,4 +1094,35 @@ test('Vercel change detection records the Emergence Capital Partners listing und
   assert.equal(edge.verification, 'provider_confirmed');
   assert.equal(edge.source, 'https://vercel.com/startups');
   assert.equal(edge.last_verified, '2026-12-01');
+});
+
+test('Common Fabric keeps company channels separate from the three founder links', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const byId = new Map(graph.entities.map(row => [row.id, row]));
+  const startup = byId.get('startup:common-fabric');
+  assert.deepEqual(startup.socials.map(row => row.url), [
+    'https://www.linkedin.com/company/commonfabric', 'https://github.com/commonfabric',
+    'https://bsky.app/profile/commonfabric.com', 'https://x.com/common_fabric'
+  ]);
+  const founders = graph.edges.filter(row => row.to === startup.id && row.kind === 'founded');
+  assert.deepEqual(founders.map(row => byId.get(row.from).socials.map(social => social.url)).flat().sort(), [
+    'https://www.linkedin.com/in/alex-komoroske-6597336/',
+    'https://www.linkedin.com/in/seefeld',
+    'https://www.linkedin.com/in/tonyespinoza/'
+  ]);
+  assert.ok(founders.every(row => !byId.get(row.from).logo), 'issuer photos with unresolved reuse are not published');
+});
+
+test('Michelle Zatlyn has the exact reviewed portrait and licensing provenance', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const person = graph.entities.find(row => row.id === 'person:michelle-zatlyn');
+  const manifest = JSON.parse(await readFile(new URL('../web/assets/manifests/8285611b477378a1e4fc1ecbf3fa8bf3a5372ef1ed4a12fa26bac2d210c8dc43.json', import.meta.url)));
+  const { createHash } = await import('node:crypto');
+  const bytes = await readFile(new URL('../' + manifest.target, import.meta.url));
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), manifest.blob.sha256);
+  assert.ok(person.logo.endsWith('/assets/portraits/michelle-zatlyn.png'));
+  assert.equal(person.logo_source, manifest.source_page);
+  assert.equal(person.id, manifest.subject_id);
+  assert.equal(manifest.provenance.rights.basis, 'licence');
+  assert.match(manifest.attribution, /Eóin Noonan.*https:\/\/creativecommons\.org\/licenses\/by\/2\.0\//);
 });

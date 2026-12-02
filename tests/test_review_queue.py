@@ -1077,11 +1077,13 @@ class SocialProducerTests(unittest.TestCase):
         write_json(self.artifact / "latest-portraits.json", {
             "candidates": [self._bio_row(
                 "Melanie Perkins", "Canva",
-                ["https://www.linkedin.com/in/melanieperkins"])]})
+                ["https://au.linkedin.com/in/melanieperkins"])]})
         entries = self.produce()
         self.assertEqual(len(entries), 1)
         self.assertEqual(entries[0]["id"],
                          "social:canva:melanie-perkins:linkedin")
+        self.assertEqual(entries[0]["social"]["candidate_urls"],
+                         ["https://au.linkedin.com/in/melanieperkins"])
 
     def test_recorded_linkedin_respelled_is_not_requeued(self):
         # Locale subdomain + trailing slash: the identity key is the
@@ -1193,3 +1195,55 @@ class SocialProducerTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CompanyLogoReviewSummaryTests(FixtureCase):
+    def test_common_fabric_staged_capture_reaches_report_not_public_queue(self):
+        from hashlib import sha256
+        from types import SimpleNamespace
+        from scripts import crawl
+        home = 'https://commonfabric.com/'
+        logo = home+'icon-512.png'
+        markup = ('<head><script type="application/ld+json">'
+                  '{"@type":"Organization","name":"Common Fabric",'
+                  '"url":"https://commonfabric.com/","logo":"https://commonfabric.com/icon-512.png"}'
+                  '</script><meta property="og:image" content="/preview.png"></head>')
+        page = dict(crawl.extract_page(markup.encode(), home, company_name='Common Fabric'),
+                    final_url=home, status='ok')
+        pages = [
+            {'name':'Common Fabric','pages':[page]},
+            {'name':'Captured not ready','pages':[dict(page, final_url='https://held.example/')]},
+            {'name':'Fetch failed','pages':[dict(page, status='failed')]},
+            {'name':'No mark','pages':[dict(page, logo_candidates=[{'kind':'social-image'}])]},
+            {'name':'Metadata only','pages':[dict(page, final_url='https://other.example/')]},
+        ]
+        body = b'\x89PNG\r\n\x1a\n'  # Transport recognition fixture, never a publishable asset.
+        class Transport:
+            def request(self, url, host, **kwargs):
+                assert url == logo and host == 'commonfabric.com', (url, host)
+                return 200, {}, body, url
+        assets = crawl.stage_logo_candidates(pages[:1],
+            SimpleNamespace(out=self.artifact, logo_limit=1), Transport(), subject='company')
+        assets += [{'company':'Captured not ready','page':'https://held.example/',
+                    'kind':'structured-logo','status':'skipped','review_required':True},
+                   {'company':'Metadata only','page':'https://other.example/',
+                    'kind':'social-image','status':'captured','review_required':True,'sha256':'f'*64}]
+        write_json(self.artifact / "latest-company-profiles.json",
+                   {'results':pages,'company_logo_candidates':assets})
+        write_json(self.data_dir / 'graph.json', {'entities':[
+            *[{'kind':'startup','name':r['name']} for r in pages],
+            {'kind':'startup','name':'No seed'},
+            {'kind':'startup','name':'Already published','logo':logo,'logo_source':home}],
+            'edges':[]})
+        summary_path = self.artifact/'review-queue-summary.md'
+        queue, _, _ = queue_mod.build(self.artifact, '58', self.queue_path, self.data_dir, summary_path)
+        report = summary_path.read_text()
+        assert 'Recorded logo plus source: 1/7 startups' in report
+        assert f'Captured, needs identity and use review: 1\n  - Common Fabric (SHA-256 `{sha256(body).hexdigest()}`)' in report
+        assert 'Candidate fetch did not complete: 1\n  - Captured not ready' in report
+        assert 'Discovered, not staged in this run: 1\n  - Metadata only' in report
+        assert 'No logo candidate observed: 1\n  - No mark' in report
+        assert 'No successful homepage fetch: 1\n  - Fetch failed' in report
+        assert 'Not included in this crawl: 1\n  - No seed' in report
+        assert 'Already published' not in report and logo not in report
+        assert not any('Common Fabric' in str(entry) for entry in queue['entries'])

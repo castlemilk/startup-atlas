@@ -1539,6 +1539,63 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
 
 # ------------------------------------------------------------------ summary
 
+def company_logo_review_summary(artifact_dir, data_dir):
+    """Route unresolved staged company logos to the existing artifact review."""
+    snapshot = load_artifact(artifact_dir, "company-profiles")
+    graph = load_json(Path(data_dir) / "graph.json", {}) or {}
+    startups = {row["name"]: row for row in graph.get("entities", [])
+                if row.get("kind") == "startup" and row.get("name")}
+    if not startups:
+        return "## Company logos\n\nNo startup graph available to measure coverage.\n"
+    missing = {name for name, row in startups.items()
+               if not (row.get("logo") and row.get("logo_source"))}
+    profiles = {row["name"]: row.get("pages", []) for row in snapshot.get("results", [])
+                if row.get("name") in missing and not row.get("crawl_scope")}
+    staged = defaultdict(list)
+    for row in snapshot.get("company_logo_candidates", []):
+        if row.get("company") in profiles:
+            staged[row["company"]].append(row)
+    groups = defaultdict(list)
+    for name in sorted(missing, key=str.casefold):
+        if name not in profiles:
+            groups["Not included in this crawl"].append((name, None))
+            continue
+        pages = profiles[name]
+        if not pages or pages[0].get("status") != "ok":
+            groups["No successful homepage fetch"].append((name, None))
+            continue
+        home = pages[0]
+        assets = [r for r in staged[name] if r.get("page") == home.get("final_url")
+                  and r.get("review_required") is True and r.get("kind") != "social-image"]
+        captures = [r for r in assets if r.get("status") == "captured"
+                    and isinstance(r.get("sha256"), str)
+                    and re.fullmatch(r"[a-f0-9]{64}", r["sha256"])]
+        if captures:
+            groups["Captured, needs identity and use review"].append((name, captures[0]))
+        elif any(r.get("status") == "skipped" for r in assets):
+            groups["Candidate fetch did not complete"].append((name, None))
+        elif assets:
+            groups["Candidate not fetched"].append((name, None))
+        elif any(r.get("kind") != "social-image" for r in home.get("logo_candidates", [])):
+            groups["Discovered, not staged in this run"].append((name, None))
+        else:
+            groups["No logo candidate observed"].append((name, None))
+    lines = ["## Company logos", "",
+             f"Recorded logo plus source: {len(startups)-len(missing)}/{len(startups)} startups in the input graph.",
+             "Counts describe observations, not verified marks or live images.", ""]
+    for label in ("Captured, needs identity and use review", "Candidate fetch did not complete",
+                  "Candidate not fetched", "Discovered, not staged in this run",
+                  "No logo candidate observed", "No successful homepage fetch", "Not included in this crawl"):
+        rows = groups[label]
+        lines.append(f"- {label}: {len(rows)}")
+        for name, asset in rows:
+            # Untrusted crawl URLs/paths are never rendered inline in the summary.
+            # Operators can find the original evidence with this digest in the artifact.
+            name = ' '.join(name.split()).translate(str.maketrans({'<': '&lt;', '>': '&gt;', '[': '&#91;', ']': '&#93;', '`': '&#96;'}))
+            lines.append(f"  - {name}" + (f" (SHA-256 `{asset['sha256']}`)" if asset else ""))
+    return "\n".join(lines) + "\n"
+
+
 def build_summary(queue, added, skipped, run):
     """Human-readable markdown summary of the queue state after a run."""
     by_kind = Counter(e["kind"] for e in queue["entries"])
@@ -2005,7 +2062,7 @@ def build(artifact_dir, run, queue_path, data_dir, summary_path=None):
             _review_gating.apply_gating(queue, gating_config)
     save_queue(queue, queue_path)
     if summary_path:
-        summary = build_summary(queue, added, skipped, run)
+        summary = build_summary(queue, added, skipped, run) + "\n" + company_logo_review_summary(artifact_dir, data_dir)
         Path(summary_path).write_text(summary, encoding="utf-8")
     return queue, added, skipped
 

@@ -67,6 +67,14 @@ jobs:
             cat shadow-selection.json
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+      # The corpus publisher consumes the committed graph, not this build’s
+      # regenerated copy. A stale merge can drop a round from SQL even when
+      # regeneration makes the Pages build pass.
+      - name: Check committed coverage against PR base
+        if: steps.changes.outputs.data == 'true' || steps.changes.outputs.web == 'true'
+        env:
+          ATLAS_PR_BASE: ${{ steps.changes.outputs.base }}
+        run: node scripts/company-finance-coverage.mjs check data/graph.json "$ATLAS_PR_BASE"
       - name: Generate catalogue and graph for selected checks
         if: steps.changes.outputs.data == 'true' || steps.changes.outputs.web == 'true'
         run: npm run data:generate

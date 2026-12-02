@@ -32,7 +32,7 @@ The local stdio MCP can be driven directly over JSON-RPC (`node backend/mcp/serv
 
 - `atlas_upsert_partner` requires the name to already be in `data/partner-leads.json`. Validate returns `NOT_FOUND` ("resolve and add the lead through the research workflow first") for any other name — new crawl candidates must become leads before the MCP will write them.
 - The snapshot revision is computed from the checkout's data files. Sync the checkout's data files from remote main before validating, or the revision and merge base go stale (remote main had gained Lyra Capital and Y Combinator after the local base on 21 Nov 2026).
-- `npm test` regenerates `data/graph.json` and `backend/internal/graph/snapshot.json` from reviewed data. These are build outputs — do not commit them in data PRs; the Pages build regenerates them from the merged data.
+- For reviewed data that changes the public graph, run `npm run data:generate` and commit the changed generated graph snapshots with their inputs. Pages rebuilds them, but the independent corpus publisher consumes the committed graph. Check committed-versus-built coverage before pushing; see the preflight and CI gate below.
 
 Run `npm run crawl -- partners --follow 0` to discover directory leads and `npm run crawl -- logos --approved data/partner-logo-seeds.csv --partners-only --follow 0 --logo-limit 3` to stage candidates. Approved websites can omit a Wikidata ID for crawling; identity import still requires one. Allow additional CDN hosts only when independently identified on the official organisation page. Candidate order prioritises structured/metadata logos and header logos over favicons, so the limit fetches the real logo first. For headshots, run `npm run crawl -- portraits --approved data/company-profile-seeds.csv --follow 2`: it runs the company-profiles crawl and then fetches portrait bytes for professional-bio headshot candidates under the same host rules. Publication of any captured logo or portrait goes through the reviewed asset pipeline in `docs/MCP-ASSETS.md` (`atlas_assets.py` review gate → `scripts/publish_asset.py`); unreviewed captures never enter Git.
 
@@ -182,6 +182,8 @@ Setup (once per clone/worktree): `bash scripts/setup-hooks.sh` sets `core.hooksP
 
 - **At commit** (`preflight.sh --staged`): whitespace/conflict markers, staged JSON validity, Python/JS/shell syntax; catalogue/graph integrity tests when `data/` is staged; review-queue/gating tests when the queue, gating config or their builders are staged; the hosted or MCP suite when its backend is staged. Target: seconds.
 - **At push** (`preflight.sh`, also what `pre-push` runs): the CI lanes for `origin/main...HEAD`, routed by `scripts/check_ci_paths.py` — the same function CI uses, so local and CI selection cannot drift. Data changes also run `npm run data:generate` and block if it dirties `data/` — generation is reproducible since #443: `data:generate` includes `scripts/backfill_structured_fields.py`, so regeneration preserves the `status_controlled`/`deadline` fields the committed catalogue carries (before that fix the check only warned, because regeneration silently dropped them). Measured on this repo: hosted lane ≈6s, MCP ≈10s, Python data tests ≈2s, worst case about a minute.
+- **Committed coverage parity**: the PR checks the committed graph before regenerating it, then checks the generated output, using the exact tested merge base. The independent corpus publisher checks the committed graph against the release commit’s first parent before authentication or upload. This prevents a stale generated snapshot such as #897 from temporarily dropping reviewed coverage in SQL while Pages rebuilds correctly. Refresh stale branches and regenerate from current sources; investigate genuine corrections instead of retaining inaccurate facts to satisfy a check.
+- **Funding timeline parity**: for a retained company, the coverage gate protects each previously plottable stable round ID in its reported currency, even if other rounds keep that currency selectable. If an entire currency disappears, the company-level diagnostic covers it without listing every lost round. Update better evidence in place for the same event. A genuine withdrawal, deduplication or currency correction that trips the guard requires explicit source-backed review and narrowly scoped handling of that exact round; do not silently keep known-wrong evidence or disable the guard globally.
 - **Identity parity**: selected pre-push data checks run `tests/test_entity_resolution.py` just like Pages PR validation. If a new founder identifier changes the expected registry, regenerate and review `data/identity.json`; company social edits that do not change identity should pass without a registry rebuild.
 - **MCP-push flows**: GitHub-MCP `push_files` never touches local git, so hooks do not fire. Running `scripts/preflight.sh` before such a push is mandatory for the main agent, subagents and the burn-down / agent-review cron jobs; a red preflight means fix first, push second.
 - **Bypass**: `ATLAS_SKIP_HOOKS=1` prints a loud warning and skips. Reserve it for broken checks, and record the bypass in the PR description.
@@ -199,6 +201,26 @@ The separate knowledge graph explorer builds a SQLite/FTS4 snapshot during `npm 
 `python3 scripts/crawl.py company-profiles --approved data/company-profile-seeds.csv --partner PsiQuantum --follow 2` collects page-scoped company research using the same HTTPS/public-address, response-size, throttle, redirect and rate-limit controls as partner profiles. The CSV retains the historical `partner` column name but this mode validates against researched startup names and their reviewed official website hosts, not partner leads. It does not modify the partner importer or publish records.
 
 Packets retain page descriptions, structured subjects (including source-claimed person roles/images/sameAs), logo candidates, labelled image candidates and outbound social links. These are observations, not verified profiles, headshots, employment or company-owned accounts. A team page can contain other organisations and people; never attach its images or socials to the company automatically. Image leads may report `label_distinct_image_paths` when the same caption is reused across multiple host/path pairs in the retained page evidence. This is a review warning, not a person match or an image-identity verdict; query variants and repeated copies of the same URL do not trigger it. An absent warning is not proof the caption is accurate. Image and social destinations are not fetched by default. The existing workflow enables `--stage-company-logos` on `company-profiles` to stage up to two homepage candidates per company under the existing transport limits, with site-brand evidence ranked ahead of icons. Read `company_logo_candidates` and `coverage.company_logos` in `latest-company-profiles.json` and the opaque bytes in `logo-files/` of the review artifact. No additional HTML fetches are needed. Social previews, generic in-body marks, unapproved hosts and scoped documents are held; nothing is published automatically. The `portraits` mode fetches portrait bytes for professional-bio headshot candidates under the same host rules (LinkedIn and other social hosts are never fetched; scoped rows never authorize an asset download). Coverage distinguishes failed pages from successful empty results. Inspect each source, subject and asset permission before a separate reviewed publication.
+
+### Portrait binding coverage
+
+The company-profile packet counts bound portrait observations from both
+visible people rows and issuer structured professional bios, with a separate
+count per evidence kind. These are observation counts, not unique people,
+downloads or publication approvals. The three-company sample from
+2 December 2026 had 41 generic image observations and no bound portrait rows;
+the structured-bio undercount did not change that specific outcome.
+
+### Founder professional profile URLs
+
+Structured founder bios and visible founder cards recognise the same strict
+LinkedIn personal-profile route, including regional hosts such as
+`au.linkedin.com`. A replay using the public Christopher Thompson and Jarrod
+Webb URL forms in fictional issuer markup recovered both regional references,
+while the standard-host control and negative cases stayed correct. The
+fixture does not assert that either actual issuer uses this markup. Roster,
+self-URL and employer affiliation checks still gate structured bios; the
+social queue retains the observed source and requires human review.
 
 ### Reviewed company website moves
 
@@ -227,6 +249,31 @@ response doubles: the old seed never reaches metadata; the corrected seed
 starts on the exact new host and extracts metadata. This is not live crawl
 evidence. The transport rejects the same unexpected cross-host redirect before
 any destination request.
+
+### Reviewed homepage additions
+
+On 1 December 2026, the company-profile frontier added the exact HTTPS
+homepages for [Amber Electric](https://www.amber.com.au/) and
+[Advanced Navigation](https://www.advancednavigation.com/). Both already had
+reviewed company profiles but were absent from the crawler allowlist.
+[Square Peg's Amber portfolio entry](https://www.squarepeg.vc/portfolio/amber)
+and [Main Sequence's Advanced Navigation entry](https://www.mseq.vc/portfolio/advanced-navigation)
+independently link the same respective issuer hosts. The issuer's
+[Amber About page](https://www.amber.com.au/about-us) and
+[Advanced Navigation press kit](https://www.advancednavigation.com/press-kit/)
+are identity evidence and sources for subsequent review, not asset approvals.
+No asset hosts were added. This changes eligibility for future company-profile
+and portrait collection only; it does not fetch or publish any image.
+
+On 2 December 2026, three verified company websites were recorded as
+disabled, not as new allowlist entries. [Askable's website terms, §2](https://www.askable.com/legal/terms-of-use)
+prohibit automated access and extraction on both its main and Labs sites.
+[Blinq's website terms](https://blinq.me/legal/website-terms-of-use)
+expressly prohibit automated extraction. [Brighte's website terms, §7](https://brighte.com.au/support/website-terms)
+restrict copying beyond personal viewing; its source remains disabled for
+the capture and retention workflow. These are source-specific holds, not
+profile deletions. Use independently permitted publications for evidence,
+and do not treat the company's logo or portrait as licensed.
 
 ### Branded artwork in company navigation
 
@@ -291,6 +338,8 @@ controls were Bower and Co Connect App; a portrait with the actual Startmate
 label `TOTEX` was not accepted as a logo. No new crawl or asset publication
 was part of this replay.
 
+
+For the separate funding news crawl, explicit Series-stage text (including an article URL slug) breaks ties ahead of generic funding items within the existing follow budget. Replay the ULUU press-archive example in `tests/test_news_sources.py`: the collector should retain both the financing link and the next eligible general funding link, without following off-host links or minting an announcement date. A source already attached to a round is not proof that the round is complete: review missing fields and amend its stable round ID, not a duplicate. Use dated issuer/investor evidence to distinguish the announcement from an update, a retrospective or a closing date.
 
 Company packets also stage newsroom and professional-bio candidates. A digest-verified company scope can name exact approved documents in priority order. The collector reads at most the lower of the scope's `max_follow` and the caller's `--follow` after the homepage and skips denied URLs. Review and approve those documents separately before collection. For unscoped company seeds, use `--follow 4` to include the same-host About and Contact or Locations links when present alongside the existing team and portfolio pages.
 
@@ -539,6 +588,15 @@ not a close date, a fetch time is never event evidence, and a bare dollar
 sign is not proof of currency. Do not duplicate an event reported in two
 currencies or turn cumulative funding, valuation or a cap into a round.
 
+The separate `round-plottable-funding` scope files known round IDs even
+when another round already makes the company plottable. Its
+`uncovered_rounds` records include the canonical startup ID and the exact
+fields that fail the treemap predicate. The existing queue shards those same
+round IDs. For instance, Amber Electric's 2019 Seed is missing an exact
+announcement day, even though its dated 2021 round passes. A reported
+month, undisclosed amount, conflicted currency or inaccessible source should
+stay unresolved with evidence rather than being filled just to clear the queue.
+
 Run `node scripts/company-finance-coverage.mjs check data/graph.json BASE_SHA`
 on the regenerated graph. PR and Pages checks fail if a retained company
 leaves its previous country facet, including a move to another country
@@ -549,3 +607,40 @@ Review a justified reclassification or removal explicitly with its evidence
 rather than retaining a false figure to satisfy the guard. Coverage checks
 reuse the UI predicates and need only Node and the local graph; no network,
 extra crawl, dependency install or separate CI job is required.
+
+### Issuer JSON-LD founder roster
+
+A successful, self-canonical issuer page can add source-scoped
+`organization_founder_claims` to its company-profile observation when a typed
+Organization or Corporation exactly matches the reviewed company and website.
+The crawler retains only bounded inline Person names and explicitly supplied
+job titles from its `founder` field; it does not resolve references, fetch
+profiles or match people by name. Conflicting titles for the same name in
+matched subjects suppress that person's observation. These are review leads,
+not verified roster changes. The reduced Common Fabric replay recovered three
+explicit names previously dropped; the company LinkedIn observation still
+passes and unrelated, redirected, malformed and over-limit inputs remain out.
+
+### Company logo review handoff
+
+The existing crawl's `review-queue-summary.md` artifact has a Company logos
+section. Its denominator is the input graph's startups, not only seeded sites.
+For missing sourced logos it distinguishes not included, unsuccessful homepage,
+no candidate, discovered without staging, not fetched, failed fetch and captured
+awaiting review. Use a listed capture's digest to locate the staged bytes in
+the same artifact. A successful capture does not authorize publication; use
+the existing identity, image and reuse review before applying the asset.
+No runnable crawl command or publication permission is added by this report.
+
+### Reviewed founder press kits
+
+A company-profile crawl can prefer an exact, same-host `/press-kit/` link
+labelled “Press Kit” over the generic contact page when the source is already
+cited for a reviewed founder and the follow budget is at least two. Earlier
+team, portfolio and About choices keep priority; explicit document scopes are
+unchanged. The crawl never expands the follow budget or enables image or social
+downloads. The Advanced Navigation fixture replays the retained homepage links
+from the 2 December three-company crawl: the same two slots now select About
+and Press Kit instead of About and Contact. Contact remains available in a
+third slot. This discovers the evidence page, not a verified headshot or
+permission to reproduce it.

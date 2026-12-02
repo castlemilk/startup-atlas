@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {filterCompanies, indexCompanies} from '../web/atlas-exploration.js';
 import {gapScopes, inventory, regressions} from '../scripts/company-finance-coverage.mjs';
+import {comparableEvent, fundingPlotGaps} from '../web/treemap-model.js';
 
 const source = 'https://example.com/evidence';
 const company = (id, profile_facts = []) => ({id:`startup:${id}`, kind:'startup', profile_facts});
@@ -29,6 +30,23 @@ test('exact UI predicates reject raw intake location, undated, invalid, unsource
   ]);
 });
 
+test('round diagnostics agree with the exact plot predicate without treating event_on as announcement', () => {
+  const valid = round('fixture','good');
+  const cases = [
+    [valid, []],
+    [{...valid, announced_on:'2025-02-30'}, ['announced_on']],
+    [{...valid, announced_on:'2025-05', event_on:'2025-05-19'}, ['announced_on']],
+    [{...valid, amount:'100'}, ['amount']],
+    [{...valid, currency:'aud', source:'http://example.com'}, ['currency','source']],
+    [{...valid, source:'', amount:0, currency:'', announced_on:null},
+      ['announced_on','amount','currency','source']],
+  ];
+  for (const [event, fields] of cases) {
+    assert.deepEqual(fundingPlotGaps(event), fields);
+    assert.equal(comparableEvent(event, 'funding'), fields.length === 0);
+  }
+});
+
 test('new gaps are queue work, not losses; retained profiles cannot silently lose HQ or a currency', () => {
   const seed = company('ready',[fact('Sydney, Australia')]);
   const aud = round('ready','aud'), usd = round('ready','usd','USD');
@@ -42,8 +60,9 @@ test('new gaps are queue work, not losses; retained profiles cannot silently los
 
 test('reviewed Australian repairs retain country and distinct reported currencies', () => {
   const map = inventory(JSON.parse(readFileSync(new URL('../data/graph.json',import.meta.url))));
-  assert.deepEqual(map.get('startup:advanced-navigation'),{country:'AU', currencies:['AUD','USD']});
-  assert.deepEqual(map.get('startup:amber-electric'),{country:'AU', currencies:['AUD','EUR']});
+  const coverage = ({country, currencies}) => ({country, currencies});
+  assert.deepEqual(coverage(map.get('startup:advanced-navigation')),{country:'AU', currencies:['AUD','USD']});
+  assert.deepEqual(coverage(map.get('startup:amber-electric')),{country:'AU', currencies:['AUD','EUR']});
 });
 
 
@@ -66,4 +85,45 @@ test('retained companies leaving their exact country filter are flagged even wit
   assert.deepEqual(visibleInAustralia(same), visibleInAustralia(au));
   assert.deepEqual(regressions(inventory(au), inventory(same)), []);
   assert.deepEqual(regressions(inventory(asGraph(company('atlas-example'))), inventory(au)), []);
+});
+
+test('Airwallex Series D cannot silently disappear while its other USD rounds remain', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const isTarget = r => r.startup_id === 'startup:airwallex' && r.id === 'airwallex-2020-series-d';
+  const target = graph.funding_rounds.find(isTarget);
+  assert.equal(target.currency, 'USD');
+  const before = inventory(graph);
+  const remove = {...graph, funding_rounds: graph.funding_rounds.filter(r => !isTarget(r))};
+  assert.ok(inventory(remove).get('startup:airwallex').currencies.includes('USD'));
+  const expected = [
+    'startup:airwallex: no longer has plottable USD funding round airwallex-2020-series-d',
+  ];
+  assert.deepEqual(regressions(before, inventory(remove)), expected);
+  const undated = {...graph, funding_rounds: graph.funding_rounds.map(
+    r => isTarget(r) ? {...r, announced_on: null} : r,
+  )};
+  assert.deepEqual(regressions(before, inventory(undated)), expected);
+  const add = {...graph, funding_rounds: [
+    ...graph.funding_rounds.map(r => isTarget(r) ? {...r, note: 'More reviewed context'} : r),
+    {...target, id: 'nearby-new-usd-round'},
+  ]};
+  assert.deepEqual(regressions(before, inventory(add)), []);
+});
+
+test('MGA Thermal and Endua appear in Australia with sourced AUD events, not inferred equity', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const ids = ['startup:endua', 'startup:mga-thermal'];
+  const ready = inventory(graph);
+  for (const id of ids) {
+    assert.equal(ready.get(id).country, 'AU');
+    assert.deepEqual(ready.get(id).currencies, ['AUD']);
+  }
+  const events = graph.funding_rounds.filter(event => ids.includes(event.startup_id));
+  assert.deepEqual(events.map(({id, announced_on, amount, stage_normalised}) =>
+    [id, announced_on, amount, stage_normalised]).sort(), [
+    ['endua-2025-industry-growth-program-ahead-grant', '2025-07-15', 4881900, 'Grant'],
+    ['mga-thermal-2021-08-financing', '2021-08-03', 8000000, 'Unknown'],
+    ['mga-thermal-2026-03-financing', '2026-03-13', 17000000, 'Unknown'],
+  ]);
+  assert.ok(events.every(event => comparableEvent(event, 'funding')));
 });

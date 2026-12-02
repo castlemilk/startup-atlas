@@ -3123,7 +3123,7 @@
     {
       "name": "ULUU",
       "source": "https://www.uluu.com.au/about",
-      "reviewed_at": "2026-11-25",
+      "reviewed_at": "2026-12-01",
       "founders": [
         {
           "name": "Julia Reisser",
@@ -3183,9 +3183,9 @@
         {
           "key": "headquarters",
           "label": "Headquarters",
-          "value": "Australia",
-          "source": "https://www.linkedin.com/company/uluu/",
-          "reviewed_at": "2026-11-26"
+          "value": "Perth, Australia",
+          "source": "https://www.prnewswire.com/news-releases/seaweed-startup-uluu-attracts-16m-to-scale-world-first-plastic-alternative-302598634.html",
+          "reviewed_at": "2026-12-01"
         },
         {
           "key": "operating-base",
@@ -3206,9 +3206,9 @@
         {
           "id": "uluu-series-a-official-announcement",
           "stage": "Series A",
-          "amount_text": "$16 million (currency unspecified in inspected source)",
+          "amount_text": "A$16 million",
           "source": "https://www.uluu.com.au/press/series-a",
-          "note": "The official page names Burda Principal Investments as lead, with Main Sequence, Novel Investments, Startmate, Fairground and Trinity Ventures. Currency and announcement date were not explicit in inspected content and remain unknown. Participant identities are unresolved.",
+          "note": "The issuer press archive dates its announcement to 30 October 2025 in Perth (https://www.uluu.com.au/press). Uluu’s contemporaneous wire release explicitly reports AU$16 million (https://www.prnewswire.com/news-releases/seaweed-startup-uluu-attracts-16m-to-scale-world-first-plastic-alternative-302598634.html); its 29 October 12:33 EDT timestamp is already 30 October in Perth. Burda’s June 2026 retrospective labels the same round USD (https://www.burda.com/en/news/dld-stage-wef-technology-pioneer/); retain the issuer’s contemporaneous denomination and do not add a second round. Legal close day is unverified.",
           "stage_normalised": "Series A",
           "lead_investor": "Burda Principal Investments",
           "participants": [
@@ -3217,7 +3217,10 @@
             "Startmate",
             "Fairground",
             "Trinity Ventures"
-          ]
+          ],
+          "announced_on": "2025-10-30",
+          "amount": 16000000,
+          "currency": "AUD"
         },
         {
           "id": "uluu-2022-seed",
@@ -3296,6 +3299,11 @@
           "url": "https://www.burdaprincipalinvestments.com/2025/10/29/bpi-series-a-round-uluu/",
           "published_on": "2025-10-29",
           "kind": "investor statement"
+        },
+        {
+          "title": "ULUU’s Series A release · Australian-dollar denomination",
+          "url": "https://www.prnewswire.com/news-releases/seaweed-startup-uluu-attracts-16m-to-scale-world-first-plastic-alternative-302598634.html",
+          "kind": "issuer press release"
         }
       ],
       "socials": [
@@ -3311,7 +3319,9 @@
           "source": "https://www.uluu.com.au/",
           "reviewed_at": "2026-12-01"
         }
-      ]
+      ],
+      "hq_city": "Perth",
+      "hq_country": "Australia"
     },
     {
       "name": "Go1",
@@ -3947,13 +3957,24 @@
         },
         {
           "id": "quantum-brilliance-2023-funding",
-          "stage": "Funding round (stage not stated)",
+          "stage": "Pre-Series A",
+          "announced_on": "2023-02-15",
+          "amount_text": "US$18 million",
           "amount": 18000000,
           "currency": "USD",
-          "source": "https://venturebeat.com/programming-development/quantum-brilliance-snags-18m-funding-on-synthetic-diamond-road-to-quantum-chips",
+          "source": "https://www.investible.com/blog/investible-quantum-brilliance-18m-pre-series-a",
           "lead_investor": "Breakthrough Victoria",
-          "note": "US$18 million round reported by VentureBeat in February 2023; stage and exact announcement day not stated in the report.",
-          "stage_normalised": "Unknown"
+          "participants": [
+            "Investible",
+            "Main Sequence",
+            "Ultratech Capital Partners",
+            "MA Financial",
+            "Jelix Ventures",
+            "Rampersand",
+            "CM Equity"
+          ],
+          "note": "Investible publicly announced its participation on 15 February 2023, naming the stage, full round total and lead. Breakthrough Victoria also announced its own contribution that day; it is part of this round. The issuer's 1 March update is the same financing, not a second round or proof of the exact closing day.",
+          "stage_normalised": "Pre-Series A"
         },
         {
           "id": "quantum-brilliance-2026-nrfc-follow-on",
@@ -4720,13 +4741,15 @@
           "id": "revolut-2021-series-e",
           "stage": "Series E",
           "announced_on": "2021-07-15",
-          "amount_text": "$800 million; dollar currency not explicit in inspected source",
-          "source": "https://www.balderton.com/news/revolut-valued-at-33bn-after-raising-800m/",
+          "amount_text": "US$800 million",
+          "amount": 800000000,
+          "currency": "USD",
+          "source": "https://www.revolut.com/en-US/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/",
           "lead_investors": [
             "SoftBank Vision Fund 2",
             "Tiger Global Management"
           ],
-          "note": "Balderton reports the round and $33bn valuation. Currency is not normalized. Balderton's earlier investment does not establish its participation in this round. Two named leads only; no exhaustive list. Named participants: SoftBank Vision Fund 2 (lead), Tiger Global Management (lead). Identities remain unresolved.",
+          "note": "Revolut’s 15 July issuer announcement names SoftBank Vision Fund 2 and Tiger Global Management. Existing investor Seedcamp explicitly identifies the amount in US dollars: https://seedcamp.com/company/revolut/. Neither Seedcamp’s retrospective nor Balderton’s earlier investment establishes participation in this round.",
           "stage_normalised": "Series E",
           "participants": [
             "SoftBank Vision Fund 2",
@@ -6854,9 +6877,11 @@
           "id": "wayve-2026-series-d",
           "stage": "Series D",
           "announced_on": "2026-02-25",
-          "amount_text": "$1.2 billion",
+          "amount_text": "US$1.2 billion",
+          "amount": 1200000000,
+          "currency": "USD",
           "source": "https://wayve.ai/press/series-d/",
-          "note": "Wayve reported a closed round led by Eclipse, Balderton and SoftBank Vision Fund 2. Named participants include Ontario Teachers’ Pension Plan, Baillie Gifford, British Business Bank, Icehouse Ventures, Schroders Capital, Microsoft, NVIDIA, Uber, Mercedes-Benz, Nissan and Stellantis. The separate $1.5 billion headline includes milestone-based Uber capital. The company’s release uses a dollar sign without a currency code.",
+          "note": "Wayve reported a closed round led by Eclipse, Balderton and SoftBank Vision Fund 2. Named participants include Ontario Teachers’ Pension Plan, Baillie Gifford, British Business Bank, Icehouse Ventures, Schroders Capital, Microsoft, NVIDIA, Uber, Mercedes-Benz, Nissan and Stellantis. The separate $1.5 billion headline includes milestone-based Uber capital. Wayve’s transaction counsel explicitly confirms the US-dollar denomination: https://www.lw.com/en/news/latham-advises-wayve-as-the-uk-self-driving-firm-deploy-its-global-autonomy-platform",
           "stage_normalised": "Series D",
           "lead_investors": [
             "Eclipse",
@@ -10978,11 +11003,22 @@
       "founders": [
         {
           "name": "Sam Kroonenburg",
-          "source": "https://www.summitpartners.com/news/a-cloud-guru-raises-33m-to-scale-its-leading-online-cloud-training-platform"
+          "source": "https://www.summitpartners.com/news/a-cloud-guru-raises-33m-to-scale-its-leading-online-cloud-training-platform",
+          "linkedin": "https://au.linkedin.com/in/skroonenburg",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from Cuttable's About page as 'Follow Sam on LinkedIn')",
+              "url": "https://au.linkedin.com/in/skroonenburg",
+              "source": "https://www.cuttable.com/about/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Ryan Kroonenburg",
-          "source": "https://www.summitpartners.com/news/a-cloud-guru-raises-33m-to-scale-its-leading-online-cloud-training-platform"
+          "source": "https://www.summitpartners.com/news/a-cloud-guru-raises-33m-to-scale-its-leading-online-cloud-training-platform",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/ryan-kroonenburg.png",
+          "photo_source": "https://aws.amazon.com/blogs/aws/welcome-to-the-newest-aws-community-heroes-spring-2016/"
         }
       ],
       "founded_year": 2015,
@@ -11006,19 +11042,36 @@
       "founders": [
         {
           "name": "Shivdev Rao",
-          "source": "https://www.usv.com/portfolio/company/abridge"
+          "source": "https://www.usv.com/portfolio/company/abridge",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/shivdev-rao.png",
+          "photo_source": "https://www.beckershospitalreview.com/recognition/great-leaders-in-healthcare-2/shiv-rao-md/"
         },
         {
           "name": "Sandeep Konam",
-          "source": "https://www.usv.com/portfolio/company/abridge"
+          "source": "https://www.usv.com/portfolio/company/abridge",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/sandeep-konam.png",
+          "photo_source": "https://www.cs.cmu.edu/news/2020/robotics-institute-alumnus-named-forbes-30-under-30"
         },
         {
           "name": "Florian Metze",
-          "source": "https://www.usv.com/portfolio/company/abridge"
+          "source": "https://www.usv.com/portfolio/company/abridge",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/florian-metze.png",
+          "photo_source": "https://msaii.cs.cmu.edu/node/222215645"
         },
         {
           "name": "Zachary Lipton",
-          "source": "https://www.usv.com/portfolio/company/abridge"
+          "source": "https://www.usv.com/portfolio/company/abridge",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/zachary-lipton.png",
+          "photo_source": "https://expertfile.com/experts/zachary.lipton",
+          "linkedin": "https://www.linkedin.com/in/zacharylipton/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile listed on the Building with AI podcast episode page)",
+              "url": "https://www.linkedin.com/in/zacharylipton/",
+              "source": "https://www.listennotes.com/fi/podcasts/building-with-ai/how-abridge-scaled-to-a-53b-BbCnTuswIcR/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         }
       ],
       "hq_city": "San Francisco",
@@ -11054,7 +11107,9 @@
       "founders": [
         {
           "name": "Geoff McQueen",
-          "source": "https://www.blackbird.vc/portfolio/accelo"
+          "source": "https://www.blackbird.vc/portfolio/accelo",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/geoff-mcqueen.png",
+          "photo_source": "https://www.geoffmcqueen.com/bio/"
         },
         {
           "name": "Glenn Fowler",
@@ -11124,9 +11179,32 @@
           "value": "Sydney, Australia",
           "source": "https://www.advancednavigation.com/news/advanced-navigation-secures-us110m-series-c-to-catalyze-the-next-era-of-autonomous-systems/",
           "reviewed_at": "2026-12-01"
+        },
+        {
+          "key": "series-a-currency",
+          "label": "2019 Series A currency evidence",
+          "value": "Contemporaneous reporting specifies Australian dollars and gives a US-dollar equivalent for the same announced round.",
+          "source": "https://www.unmannedsystemstechnology.com/2019/11/advanced-navigation-to-undergo-global-expansion-and-accelerate-rd/",
+          "reviewed_at": "2026-12-01"
         }
       ],
       "funding_rounds": [
+        {
+          "id": "advanced-navigation-2019-series-a",
+          "stage": "Series A",
+          "announced_on": "2019-11-26",
+          "amount_text": "A$20 million",
+          "amount": 20000000,
+          "currency": "AUD",
+          "source": "https://www.advancednavigation.com/news/advanced-navigation-raises-20-million-to-transform-robotics-and-autonomous-vehicles/",
+          "note": "The issuer's 26 November release names the round, lead and participants but uses an unqualified dollar sign. Unmanned Systems Technology's 27 November 2019 reporting identifies A$20 million and the approximate US$13 million equivalent for the same event. Our Innovation Fund was identified as an earlier investor, not a participant in this announcement. Exact close date was not stated.",
+          "participants": [
+            "Brick & Mortar Ventures",
+            "In-Q-Tel"
+          ],
+          "lead_investor": "Main Sequence",
+          "stage_normalised": "Series A"
+        },
         {
           "id": "advanced-navigation-2022-series-b",
           "stage": "Series B",
@@ -11378,11 +11456,22 @@
       "founders": [
         {
           "name": "Frédéric de Gombert",
-          "source": "https://en.wikipedia.org/wiki/Akeneo"
+          "source": "https://en.wikipedia.org/wiki/Akeneo",
+          "linkedin": "https://fr.linkedin.com/in/fredericdegombert/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his card on Akeneo's Leadership page)",
+              "url": "https://fr.linkedin.com/in/fredericdegombert/",
+              "source": "https://www.akeneo.com/akeneo-leadership/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Benoit Jacquemont",
-          "source": "https://en.wikipedia.org/wiki/Akeneo"
+          "source": "https://en.wikipedia.org/wiki/Akeneo",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/benoit-jacquemont.png",
+          "photo_source": "https://www.akeneo.com/akeneo-leadership/"
         },
         {
           "name": "Nicolas Dupont",
@@ -11390,7 +11479,16 @@
         },
         {
           "name": "Yoav Kutner",
-          "source": "https://en.wikipedia.org/wiki/Akeneo"
+          "source": "https://en.wikipedia.org/wiki/Akeneo",
+          "linkedin": "https://www.linkedin.com/in/yoavkutner/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile printed in Industrial Talk's episode contact block for Yoav Kutner)",
+              "url": "https://www.linkedin.com/in/yoavkutner/",
+              "source": "https://industrialtalk.com/episodes/yoav-kutner-with-oro-inc-talks-about-change-management-through-digital-transformation/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         }
       ],
       "hq_city": "Nantes",
@@ -11499,23 +11597,76 @@
       "founders": [
         {
           "name": "Pierre-Louis Theron",
-          "source": "https://alpic.ai/about"
+          "source": "https://alpic.ai/about",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/pierre-louis-theron.png",
+          "photo_source": "https://alpic.ai/about",
+          "linkedin": "https://www.linkedin.com/in/theronpl/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from Alpic's own About page founders section)",
+              "url": "https://www.linkedin.com/in/theronpl/",
+              "source": "https://alpic.ai/about",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Frédéric Barthelet",
-          "source": "https://alpic.ai/about"
+          "source": "https://alpic.ai/about",
+          "linkedin": "https://www.linkedin.com/in/frederic-barthelet/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from Alpic's own About page founders section)",
+              "url": "https://www.linkedin.com/in/frederic-barthelet/",
+              "source": "https://alpic.ai/about",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Nikolay Rodionov",
-          "source": "https://alpic.ai/about"
+          "source": "https://alpic.ai/about",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/nikolay-rodionov.png",
+          "photo_source": "https://alpic.ai/about",
+          "linkedin": "https://www.linkedin.com/in/nikolayrodionov/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from Alpic's own About page founders section)",
+              "url": "https://www.linkedin.com/in/nikolayrodionov/",
+              "source": "https://alpic.ai/about",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Erica Beavers",
-          "source": "https://alpic.ai/about"
+          "source": "https://alpic.ai/about",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/erica-beavers.png",
+          "photo_source": "https://alpic.ai/about",
+          "linkedin": "https://www.linkedin.com/in/ericabeavers/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from Alpic's own About page founders section)",
+              "url": "https://www.linkedin.com/in/ericabeavers/",
+              "source": "https://alpic.ai/about",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Charles Sonigo",
-          "source": "https://alpic.ai/about"
+          "source": "https://alpic.ai/about",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/charles-sonigo.png",
+          "photo_source": "https://alpic.ai/about",
+          "linkedin": "https://www.linkedin.com/in/charles-sonigo-135a4340/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from Alpic's own About page founders section)",
+              "url": "https://www.linkedin.com/in/charles-sonigo-135a4340/",
+              "source": "https://alpic.ai/about",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         }
       ],
       "hq_city": "Paris",
@@ -11531,7 +11682,16 @@
       "founders": [
         {
           "name": "Hanh Nguyen",
-          "source": "https://alqem.ai/"
+          "source": "https://alqem.ai/",
+          "linkedin": "https://www.linkedin.com/in/hanh-p-nguyen",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from her name on alqem's homepage)",
+              "url": "https://www.linkedin.com/in/hanh-p-nguyen",
+              "source": "https://alqem.ai/",
+              "reviewed_at": "2026-12-02"
+            }
+          ]
         },
         {
           "name": "Tiago Cerqueira",
@@ -11539,7 +11699,16 @@
         },
         {
           "name": "Milan Allan",
-          "source": "https://alqem.ai/"
+          "source": "https://alqem.ai/",
+          "linkedin": "https://www.linkedin.com/in/milan-allan-65505614a",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his name on alqem's homepage)",
+              "url": "https://www.linkedin.com/in/milan-allan-65505614a",
+              "source": "https://alqem.ai/",
+              "reviewed_at": "2026-12-02"
+            }
+          ]
         }
       ],
       "hq_city": "Munich",
@@ -11625,6 +11794,81 @@
         }
       ],
       "funding_rounds": [
+        {
+          "id": "amber-electric-2019-seed",
+          "stage": "Seed",
+          "amount_text": "A$2.5 million",
+          "amount": 2500000,
+          "currency": "AUD",
+          "source": "https://www.squarepeg.vc/blog/investment-notes-amber",
+          "note": "Lead investor confirms the round and AUD. Amber’s company history dates it to September 2019 (https://www.amber.com.au/about-us); no exact first issuer announcement or close day was verified. The issuer names the supporting investors (https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors).",
+          "lead_investor": "Square Peg",
+          "participants": [
+            "Giant Leap",
+            "Black Sheep Capital"
+          ],
+          "stage_normalised": "Seed"
+        },
+        {
+          "id": "amber-electric-2020-series-a",
+          "stage": "Series A",
+          "amount_text": "$10 million (currency not explicit)",
+          "source": "https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors",
+          "note": "Amber names Main Sequence and Square Peg as co-leads of this 2020 event. Its company timeline gives September while a media-centre item gives December. The exact month, announcement day and currency are not normalized.",
+          "lead_investors": [
+            "Main Sequence",
+            "Square Peg"
+          ],
+          "stage_normalised": "Series A"
+        },
+        {
+          "id": "amber-electric-2021-series-b",
+          "stage": "Series B",
+          "announced_on": "2021-05-25",
+          "amount_text": "A$20 million",
+          "amount": 20000000,
+          "currency": "AUD",
+          "source": "https://www.amber.com.au/blog/we-have-partnered-with-commbank",
+          "note": "Issuer announcement reports CommBank’s investment; its company history identifies the A$20 million event as Series B (https://www.amber.com.au/about-us). Square Peg’s year review explicitly reports AUD (https://www.squarepeg.vc/blog/2021-wrapped-a-record-breaking-year-for-fundraising-and-growth). This is the initial announced financing, not a later extension or the bank’s aggregate investment across multiple companies.",
+          "participants": [
+            "Commonwealth Bank of Australia"
+          ],
+          "stage_normalised": "Series B"
+        },
+        {
+          "id": "amber-electric-2024-series-c",
+          "stage": "Series C",
+          "announced_on": "2024-01-31",
+          "amount_text": "A$29 million",
+          "amount": 29000000,
+          "currency": "AUD",
+          "source": "https://www.nzx.com/announcements/425560",
+          "note": "Gentrack’s exchange release supplies the date, round total, and its separate A$12 million participation, not a second round. Contemporary coverage explicitly describes the whole round in AUD (https://www.reseller.co.nz/article/1308784/gentrack-invests-12m-in-australian-energy-innovator-amber-electric.html). Existing shareholders are not assumed to have participated.",
+          "lead_investor": "Gentrack",
+          "participants": [
+            "Breakthrough Victoria",
+            "Rubio Impact Ventures"
+          ],
+          "stage_normalised": "Series C"
+        },
+        {
+          "id": "amber-electric-2025-series-d",
+          "stage": "Series D",
+          "announced_on": "2025-06-04",
+          "amount_text": "A$45 million",
+          "amount": 45000000,
+          "currency": "AUD",
+          "source": "https://www.amber.com.au/blog/amber-raises-45m-to-accelerate-global-expansion-of-smart-energy-tech",
+          "note": "Amber identifies the June round and participants. The FY25 Venture Capital Opportunities Fund annual report confirms the Series D and AUD (https://www.venturecapitalopportunitiesfund.com.au/sites/default/files/venture_capital_opportunities_fund_2025_annual_report_-_website_0.pdf#page=5). The fund’s A$10 million contribution is not counted again or confused with Amber’s separate September announcement.",
+          "lead_investor": "ETF Partners",
+          "participants": [
+            "Square Peg",
+            "Gentrack",
+            "Rubio Impact Ventures",
+            "Breakthrough Victoria"
+          ],
+          "stage_normalised": "Series D"
+        },
         {
           "id": "amber-electric-2025-international-investment",
           "stage": "Funding round (stage undisclosed)",
@@ -11997,7 +12241,30 @@
       "hq_city": "Brisbane",
       "hq_country": "Australia",
       "founded_year": 2017,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Brisbane, Australia",
+          "source": "https://jobs.airtree.vc/companies/askable-2/jobs/47999668-events-manager",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "askable-2024-series-a",
+          "stage": "Series A",
+          "announced_on": "2024-12-11",
+          "amount_text": "A$22 million",
+          "source": "https://www.prweb.com/releases/22m-sees-askable-rise-above-research-tools-to-automate-research-delivery-on-demand-302331005.html",
+          "note": "The issuer’s 11 December announcement (https://www.askable.com/blog/funding-to-rise-above-research-tools) supplies the announcement date; its 13 December syndicated release confirms AUD and describes this as the first external round. These are the same event, with no separate legal close day reported.",
+          "amount": 22000000,
+          "currency": "AUD",
+          "lead_investor": "Airtree Ventures",
+          "stage_normalised": "Series A"
+        }
+      ]
     },
     {
       "name": "Astrix Astronautics",
@@ -12076,11 +12343,31 @@
       "founders": [
         {
           "name": "Matt Wildoer",
-          "source": "https://hiretop.com/articles-archive/atopile-tools-design-electronics-circuit-boards/"
+          "source": "https://hiretop.com/articles-archive/atopile-tools-design-electronics-circuit-boards/",
+          "linkedin": "https://www.linkedin.com/in/matthew-wildoer-467a4992",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his name in atopile's YC launch post)",
+              "url": "https://www.linkedin.com/in/matthew-wildoer-467a4992",
+              "source": "https://www.ycombinator.com/companies/atopile",
+              "reviewed_at": "2026-12-02"
+            }
+          ]
         },
         {
           "name": "Narayan Powderly",
-          "source": "https://podcast.altium.com/e/code-based-pcb-design-with-ai-inside-atopile/"
+          "source": "https://podcast.altium.com/e/code-based-pcb-design-with-ai-inside-atopile/",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/narayan-powderly.png",
+          "photo_source": "https://www.ycombinator.com/founders/narayan-powderly",
+          "linkedin": "https://www.linkedin.com/in/narayan-powderly-21949a180",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his YC founder profile and launch post)",
+              "url": "https://www.linkedin.com/in/narayan-powderly-21949a180",
+              "source": "https://www.ycombinator.com/companies/atopile",
+              "reviewed_at": "2026-12-02"
+            }
+          ]
         },
         {
           "name": "Timothée Peter",
@@ -12330,19 +12617,63 @@
       "founders": [
         {
           "name": "Tuhin Srivastava",
-          "source": "https://www.blackbird.vc/portfolio/baseten"
+          "source": "https://www.blackbird.vc/portfolio/baseten",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/tuhin-srivastava.png",
+          "photo_source": "https://www.baseten.co/author/tuhin-srivastava/",
+          "linkedin": "https://www.linkedin.com/in/tuhin-srivastava-60601114/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his Baseten author page)",
+              "url": "https://www.linkedin.com/in/tuhin-srivastava-60601114/",
+              "source": "https://www.baseten.co/author/tuhin-srivastava/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Amir Haghighat",
-          "source": "https://www.blackbird.vc/portfolio/baseten"
+          "source": "https://www.blackbird.vc/portfolio/baseten",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/amir-haghighat.png",
+          "photo_source": "https://www.baseten.co/author/amir-haghighat/",
+          "linkedin": "https://www.linkedin.com/in/amirhaghighat/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his Baseten author page)",
+              "url": "https://www.linkedin.com/in/amirhaghighat/",
+              "source": "https://www.baseten.co/author/amir-haghighat/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Phil Howes",
-          "source": "https://www.blackbird.vc/portfolio/baseten"
+          "source": "https://www.blackbird.vc/portfolio/baseten",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/phil-howes.png",
+          "photo_source": "https://www.baseten.co/author/phil-howes/",
+          "linkedin": "https://www.linkedin.com/in/philhowes/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his Baseten author page)",
+              "url": "https://www.linkedin.com/in/philhowes/",
+              "source": "https://www.baseten.co/author/phil-howes/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Pankaj Gupta",
-          "source": "https://www.blackbird.vc/portfolio/baseten"
+          "source": "https://www.blackbird.vc/portfolio/baseten",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/pankaj-gupta.png",
+          "photo_source": "https://www.baseten.co/author/pankaj-gupta/",
+          "linkedin": "https://www.linkedin.com/in/pankaj-gupta-9944152b/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his Baseten author page)",
+              "url": "https://www.linkedin.com/in/pankaj-gupta-9944152b/",
+              "source": "https://www.baseten.co/author/pankaj-gupta/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         }
       ],
       "hq_city": "San Francisco",
@@ -12444,19 +12775,54 @@
       "founders": [
         {
           "name": "Robhy Bustami",
-          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/robhy-bustami.png",
+          "photo_source": "https://www.biotics.ai/team",
+          "linkedin": "https://www.linkedin.com/in/robhybustami/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from AI Startup Scout's BioticsAI founder profile)",
+              "url": "https://www.linkedin.com/in/robhybustami/",
+              "source": "https://ai-startup-scout.beehiiv.com/p/bioticsai",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Salman Khan",
-          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/salman-khan.png",
+          "photo_source": "https://www.biotics.ai/team",
+          "linkedin": "https://www.linkedin.com/in/salmankhan28/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from AI Startup Scout's BioticsAI founder profile)",
+              "url": "https://www.linkedin.com/in/salmankhan28/",
+              "source": "https://ai-startup-scout.beehiiv.com/p/bioticsai",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Chaskin Saroff",
-          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/chaskin-saroff.png",
+          "photo_source": "https://www.biotics.ai/team",
+          "linkedin": "https://www.linkedin.com/in/chaskin-saroff/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from AI Startup Scout's BioticsAI founder profile)",
+              "url": "https://www.linkedin.com/in/chaskin-saroff/",
+              "source": "https://ai-startup-scout.beehiiv.com/p/bioticsai",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Hisham Elgammal",
-          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/hisham-elgammal.png",
+          "photo_source": "https://www.biotics.ai/team"
         }
       ],
       "founded_year": 2021,
@@ -12624,7 +12990,16 @@
       "founders": [
         {
           "name": "Charlotta Holmquist",
-          "source": "https://www.usv.com/portfolio/company/blixt"
+          "source": "https://www.usv.com/portfolio/company/blixt",
+          "linkedin": "https://www.linkedin.com/in/charlottaholmquist/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile printed in the Leaders in Cleantech guest links for Charlotta Holmquist)",
+              "url": "https://www.linkedin.com/in/charlottaholmquist/",
+              "source": "https://leadersincleantech.com/charlotta-holmquist-blixt",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Trued Holmquist",
@@ -12742,7 +13117,37 @@
         }
       ],
       "founded_year": 2015,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "hq_city": "Sydney",
+      "hq_country": "Australia",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://brighte.com.au/media/press-releases/nsw-home-energy-saver-loan-announcement",
+          "reviewed_at": "2026-12-01"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "brighte-2020-series-c",
+          "stage": "Series C",
+          "announced_on": "2020-12-17",
+          "amount_text": "A$100 million",
+          "source": "https://www.hsfkramer.com/news/2020-12/herbert-smith-freehills-advises-grok-ventures-on-its-investment-in-brighte%E2%80%99s-a100-million",
+          "note": "Brighte’s announcement supplies the date (https://brighte.com.au/media/press-releases/brighte-to-simplify-household-energy); counsel for the lead confirms the stage and AUD. The issuer separates this equity round from cumulative equity, debt and its October asset-backed issuance. No separate close day recorded.",
+          "participants": [
+            "Qualgro",
+            "Airtree Ventures",
+            "Skip Capital"
+          ],
+          "amount": 100000000,
+          "currency": "AUD",
+          "lead_investor": "Grok Ventures",
+          "stage_normalised": "Series C"
+        }
+      ]
     },
     {
       "name": "Brosa",
@@ -13221,7 +13626,9 @@
         },
         {
           "name": "Michelle Zatlyn",
-          "source": "https://www.usv.com/portfolio/company/cloudflare"
+          "source": "https://www.usv.com/portfolio/company/cloudflare",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/michelle-zatlyn.png",
+          "photo_source": "https://commons.wikimedia.org/wiki/File:Michelle_Zatlyn_-_Collision_2019_-_Toronto_-_ENX_9646_(47894937341)_(cropped).jpg"
         },
         {
           "name": "Lee Holloway",
@@ -13353,12 +13760,73 @@
       "founders": [
         {
           "name": "Alex Komoroske",
-          "source": "https://www.oreilly.com/radar/resonant-computing-and-common-fabric/"
+          "source": "https://www.oreilly.com/radar/resonant-computing-and-common-fabric/",
+          "profile_url": "https://komoroske.com/",
+          "socials": [
+            {
+              "label": "LinkedIn (linked by the founder)",
+              "url": "https://www.linkedin.com/in/alex-komoroske-6597336/",
+              "source": "https://komoroske.com/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "name": "Bernhard Seefeld",
+          "source": "https://commonfabric.com/",
+          "profile_url": "https://www.wildbuilt.world/",
+          "socials": [
+            {
+              "label": "LinkedIn (listed on company profile)",
+              "url": "https://www.linkedin.com/in/seefeld",
+              "source": "https://www.linkedin.com/company/commonfabric",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "name": "Tony Espinoza",
+          "source": "https://commonfabric.com/",
+          "socials": [
+            {
+              "label": "LinkedIn (listed by Common Fabric)",
+              "url": "https://www.linkedin.com/in/tonyespinoza/",
+              "source": "https://commonfabric.com/",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         }
       ],
       "name": "Common Fabric",
       "reviewed_at": "2026-12-01",
-      "source": "https://www.usv.com/portfolio/company/commonfabric"
+      "source": "https://www.usv.com/portfolio/company/commonfabric",
+      "website": "https://commonfabric.com/",
+      "socials": [
+        {
+          "label": "LinkedIn (listed by Common Fabric)",
+          "url": "https://www.linkedin.com/company/commonfabric",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "label": "GitHub (listed by Common Fabric)",
+          "url": "https://github.com/commonfabric",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "label": "Bluesky (listed by Common Fabric)",
+          "url": "https://bsky.app/profile/commonfabric.com",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        },
+        {
+          "label": "X (listed by Common Fabric)",
+          "url": "https://x.com/common_fabric",
+          "source": "https://commonfabric.com/",
+          "reviewed_at": "2026-12-01"
+        }
+      ]
     },
     {
       "description": "AI search engine that answers questions using evidence from over 200 million peer-reviewed research papers.",
@@ -13767,7 +14235,36 @@
       "name": "Endua",
       "reviewed_at": "2026-12-01",
       "source": "https://www.mseq.vc/portfolio/endua",
-      "website": "https://www.endua.com"
+      "website": "https://www.endua.com",
+      "funding_rounds": [
+        {
+          "id": "endua-2025-industry-growth-program-ahead-grant",
+          "stage": "Grant award (non-equity)",
+          "stage_normalised": "Grant",
+          "announced_on": "2025-07-15",
+          "amount_text": "A$4,881,900 (ex GST)",
+          "amount": 4881900,
+          "currency": "AUD",
+          "source": "https://business.gov.au/grants-and-programs/industry-growth-program/grant-recipients",
+          "note": "The Australian Government lists the exact ex-GST award for Endua AHEAD. Endua's press release is datelined 15 July 2025; the webpage heading shows 5 August. The date records the release dateline, not an award decision, closing or payment date. The rounded A$4.88 million figure refers to the same grant."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Brisbane, Australia",
+          "source": "https://www.endua.com/news/media-release-endua-receives-igp-grant",
+          "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "2025-industry-growth-program-grant-announcement",
+          "label": "Industry Growth Program grant release",
+          "value": "The company release datelined 15 July 2025 reports the Endua AHEAD grant, rounding A$4,881,900 to A$4.88 million; the page heading shows 5 August.",
+          "source": "https://www.endua.com/news/media-release-endua-receives-igp-grant",
+          "reviewed_at": "2026-12-02"
+        }
+      ]
     },
     {
       "description": "Microbial synthetic-biology platform using precision fermentation to produce designer, high-performance oils and ingredients, beginning with cosmetics and sustainable alternatives to agricultural oils.",
@@ -13821,7 +14318,63 @@
       "name": "MGA Thermal",
       "reviewed_at": "2026-12-01",
       "source": "https://www.mseq.vc/portfolio/mga-thermal",
-      "website": "https://mgathermal.com"
+      "website": "https://mgathermal.com",
+      "funding_rounds": [
+        {
+          "id": "mga-thermal-2021-08-financing",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-08-03",
+          "amount_text": "A$8 million",
+          "amount": 8000000,
+          "currency": "AUD",
+          "source": "https://mgathermal.com/newsroom-posts/mga-thermal-raises-aud-8m",
+          "note": "The issuer's 3 August announcement identifies new capital and its investors. The published USD equivalent is not a separate event. Stage and exact close day were not disclosed.",
+          "lead_investor": "Main Sequence",
+          "participants": [
+            "Alberts Impact Capital",
+            "New Zealand’s Climate Venture Capital Fund",
+            "The Melt",
+            "Chris Sang",
+            "Emlyn Scott",
+            "Glenn Butcher",
+            "CP Ventures"
+          ]
+        },
+        {
+          "id": "mga-thermal-2026-03-financing",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-03-13",
+          "amount_text": "A$17 million",
+          "amount": 17000000,
+          "currency": "AUD",
+          "source": "https://mgathermal.com/newsroom-posts/energy-storage-innovator-mga-thermal-secures-aud-17m-to-accelerate-decarbonisation-of-heavy-industry",
+          "note": "Use the issuer's 13 March announcement of new investment, not the cumulative A$50 million-plus figure. The lead investor's page header says 13 March while its dateline says 13 February. Neither supplies a verified legal close day or stage.",
+          "lead_investor": "IP Group Australia",
+          "participants": [
+            "Main Sequence"
+          ]
+        }
+      ],
+      "hq_city": "Tomago",
+      "hq_country": "Australia",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Tomago, Australia",
+          "source": "https://mgathermal.com/newsroom-posts/arena-backing-for-mga-thermal-supercharges-renewable-energy-storage",
+          "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "2026-march-financing-lead",
+          "label": "March 2026 financing lead evidence",
+          "value": "IP Group Australia identifies itself as lead for the A$17 million raise and identifies Main Sequence as an existing investor in the round. Its heading date and body dateline disagree; the financing record uses the issuer announcement date.",
+          "source": "https://www.ipgroupanz.com/news/2026/2026-03-13",
+          "reviewed_at": "2026-12-02"
+        }
+      ]
     },
     {
       "description": "Building the first global platform for replacement parts, starting with auto parts — connecting the world's parts.",
@@ -13829,11 +14382,33 @@
       "founders": [
         {
           "name": "Levi Fawcett",
-          "source": "https://www.squarepeg.vc/portfolio/partly"
+          "source": "https://www.squarepeg.vc/portfolio/partly",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/levi-fawcett.png",
+          "photo_source": "https://www.partly.com/us/about",
+          "linkedin": "https://www.linkedin.com/in/levi4sit/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his Partly About leadership card)",
+              "url": "https://www.linkedin.com/in/levi4sit/",
+              "source": "https://www.partly.com/us/about",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Nathan Taylor",
-          "source": "https://www.squarepeg.vc/portfolio/partly"
+          "source": "https://www.squarepeg.vc/portfolio/partly",
+          "photo_url": "https://castlemilk.github.io/startup-atlas/assets/portraits/nathan-taylor.png",
+          "photo_source": "https://www.partly.com/us/about",
+          "linkedin": "https://www.linkedin.com/in/nathan-r-taylor/",
+          "socials": [
+            {
+              "label": "LinkedIn (profile linked from his Partly About leadership card)",
+              "url": "https://www.linkedin.com/in/nathan-r-taylor/",
+              "source": "https://www.partly.com/us/about",
+              "reviewed_at": "2026-12-01"
+            }
+          ]
         },
         {
           "name": "Evan Jia",

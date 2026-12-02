@@ -3,12 +3,14 @@ import { EntryError, publicHttps, validDate } from '../../../scripts/catalogue-e
 const text = maxLength => ({type:'string',minLength:1,maxLength});
 const url = {type:'string',format:'uri',maxLength:2048};
 const date = {type:'string',pattern:'^\\d{4}-\\d{2}-\\d{2}$'};
+export const EVENT_DATE_PATTERN = '^\\d{4}(?:-\\d{2}(?:-\\d{2})?)?$';
+const eventDate = {type:'string',pattern:EVENT_DATE_PATTERN};
 const fields = properties => ({type:'object',additionalProperties:false,properties});
 const social = {...fields({label:text(100),url,source:url,reviewed_at:date}),required:['label','url','source','reviewed_at']};
 const socials = {type:'array',maxItems:30,items:social};
 const blurb = {...fields({text:text(1000),sources:{type:'array',minItems:1,maxItems:10,items:url},verified_at:date}),required:['text','sources','verified_at']};
 const founder = {...fields({name:text(200),source:url,profile_url:url,linkedin:url,photo_url:url,photo_source:url,socials,blurb}),required:['name','source']};
-const funding = {...fields({id:{...text(100),pattern:'^[a-z0-9]+(?:-[a-z0-9]+)*$'},stage:text(100),stage_normalised:text(100),announced_on:date,amount:{type:'integer',minimum:0},amount_text:text(200),currency:{type:'string',pattern:'^[A-Z]{3}$'},valuation:{type:'integer',minimum:0},valuation_currency:{type:'string',pattern:'^[A-Z]{3}$'},note:text(2000),source:url,lead_investor:text(200),lead_investors:{type:'array',maxItems:10,items:text(200)},participants:{type:'array',maxItems:30,items:text(200)}}),required:['id','stage','source']};
+const funding = {...fields({id:{...text(100),pattern:'^[a-z0-9]+(?:-[a-z0-9]+)*$'},stage:text(100),stage_normalised:text(100),announced_on:date,event_on:eventDate,event_on_source:url,amount:{type:'integer',minimum:0},amount_text:text(200),currency:{type:'string',pattern:'^[A-Z]{3}$'},valuation:{type:'integer',minimum:0},valuation_currency:{type:'string',pattern:'^[A-Z]{3}$'},note:text(2000),source:url,lead_investor:text(200),lead_investors:{type:'array',maxItems:10,items:text(200)},participants:{type:'array',maxItems:30,items:text(200)}}),required:['id','stage','source']};
 const article = {...fields({title:text(300),url,published_on:date,kind:text(100)}),required:['title','url']};
 const profileFact = {...fields({key:{...text(100),pattern:'^[a-z0-9]+(?:-[a-z0-9]+)*$'},label:text(100),value:text(1000),source:url,reviewed_at:date}),required:['key','label','value','source','reviewed_at']};
 const relationship = {...fields({target_id:{type:'string',pattern:'^(startup|partner|provider):[a-z0-9]+(?:-[a-z0-9]+)*$'},kind:{type:'string',pattern:'^[a-z][a-z0-9_]{0,49}$'},description:text(300),source:url}),required:['target_id','kind','description','source']};
@@ -35,6 +37,12 @@ function checkText(value,label,max){
 const normalize = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
 export const startupSlug = value => value.normalize('NFKD').replace(/[^\x00-\x7f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 function checkDate(value,label) {validDate(value,label);if(value>new Date().toISOString().slice(0,10))fail(`${label} cannot be in the future.`);}
+export function checkEventDate(value,label) {
+  if(typeof value!=='string'||!new RegExp(EVENT_DATE_PATTERN).test(value)||value.startsWith('0000'))fail(`${label} must be YYYY, YYYY-MM or YYYY-MM-DD.`);
+  // Validate the earliest possible day, without storing or exposing it.
+  // The current year/month is not future evidence merely because it isn't over.
+  checkDate(value + (value.length===4?'-01-01':value.length===7?'-01':''),label);
+}
 function checkPair(value, left, right, label) {if(Object.hasOwn(value,left)!==Object.hasOwn(value,right))fail(`${label} requires ${left} and ${right} together.`);}
 function checkRecords(value,key,max,spec,validate){
   if(!Array.isArray(value)||value.length>max)fail(`${key} must be an array with at most ${max} items.`);
@@ -78,6 +86,10 @@ export function validateStartupRecord(record){
     checkText(item.id,'funding.id',100);if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.id))fail('funding.id must be a slug.');
     checkText(item.stage,'funding.stage',100);publicHttps(item.source,'funding.source');
     if(item.announced_on!==undefined)checkDate(item.announced_on,'funding.announced_on');
+    checkPair(item,'event_on','event_on_source','Funding event date');
+    if(item.event_on!==undefined){
+      checkEventDate(item.event_on,'funding.event_on');publicHttps(item.event_on_source,'funding.event_on_source');
+    }
     if(item.note!==undefined)checkText(item.note,'funding.note',2000);
     if(item.amount_text!==undefined)checkText(item.amount_text,'funding.amount_text',200);
     if(item.lead_investor!==undefined)checkText(item.lead_investor,'funding.lead_investor',200);

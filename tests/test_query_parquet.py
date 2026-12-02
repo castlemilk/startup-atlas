@@ -74,6 +74,39 @@ class QueryParquetTests(unittest.TestCase):
                 latest['tables'],
                 {name: info['rows'] for name, info in manifest['tables'].items()})
 
+    def test_amber_event_precision_does_not_populate_announcement_column(self):
+        import shutil
+        import pyarrow.parquet as pq
+        generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
+        with tempfile.TemporaryDirectory() as temp:
+            data = Path(temp) / 'data'
+            data.mkdir()
+            for name in ('catalogue.json', 'startup-research.json', 'partners-reviewed.json',
+                         'partner-profiles.json', 'graph.json', 'treemap-evidence.json'):
+                shutil.copyfile(ROOT / 'data' / name, data / name)
+            source = data / 'startup-research.json'
+            research = json.loads(source.read_text())
+            amber = next(s for s in research['startups'] if s['name'] == 'Amber Electric')
+            rounds = {r['id']: r for r in amber['funding_rounds']}
+            rounds['amber-electric-2019-seed']['event_on'] = '2019-09'
+            rounds['amber-electric-2020-series-a']['event_on'] = '2020'
+            for round_id in ('amber-electric-2019-seed', 'amber-electric-2020-series-a'):
+                rounds[round_id]['event_on_source'] = 'https://www.amber.com.au/about-us'
+            source.write_text(json.dumps(research))
+            out = Path(temp) / 'query'
+            manifest = generator.build(out, data_dir=data)
+            rows = {r['id']: r for r in pq.read_table(out / 'funding_rounds.parquet').to_pylist()
+                    if r['startup'] == 'Amber Electric'}
+            self.assertIn('event_on', manifest['tables']['funding_rounds']['columns'])
+            for round_id, value in [('amber-electric-2019-seed', '2019-09'),
+                                    ('amber-electric-2020-series-a', '2020')]:
+                self.assertEqual(rows[round_id]['event_on'], value)
+                self.assertEqual(rows[round_id]['event_on_source'], 'https://www.amber.com.au/about-us')
+                self.assertIsNone(rows[round_id]['announced_on'])
+            self.assertIsNone(rows['amber-electric-2021-series-b']['event_on'])
+            self.assertIsNone(rows['amber-electric-2021-series-b']['event_on_source'])
+            self.assertEqual(rows['amber-electric-2021-series-b']['announced_on'], '2021-05-25')
+
     def test_live_corpus_founder_social_is_separate_from_company_and_profile_links(self):
         generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
         tables = generator.build_tables(ROOT / 'data')

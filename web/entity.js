@@ -2,7 +2,7 @@ import { escapeHtml as esc, sourceUrl } from './logic.js';
 import { logoClassFor } from './logos.js';
 import { graphArtwork } from './graph-artwork.js';
 import { openGraph } from './graph-store.js';
-import { entityDetails, entityHref, fundingTimelineArticles, kindName } from './graph-model.js';
+import { entityDetails, entityHref, fundingParticipantRows, fundingTimelineArticles, kindName } from './graph-model.js';
 import { icon, renderEvidenceHeading } from './atlas-ui.js';
 import { companyLocationFacts, countryName, indexCompanies } from './atlas-exploration.js';
 import { createProfileEvidence, profileSource, profileTime, recordedProfileDate } from './profile-evidence.js';
@@ -162,8 +162,7 @@ function fundingDate(round) {
 }
 
 function fundingParticipants(round, named, evidence, citation) {
-  if (!Array.isArray(round.participants) || !round.participants.length) return '<p>Participants have not been recorded for this event.</p>';
-  const rows = round.participants.map(participant => {
+  const rows = fundingParticipantRows(round).map(participant => {
     const entity = named.get(participant.entity_id);
     const name = entity?.name || participant.name;
     if (!name) return '';
@@ -187,7 +186,11 @@ function recordRound(round, evidence, citation) {
     ['Announcement date', recordedProfileDate(round.announced_on)?.label || 'Not recorded'],
     ['Currency', round.currency || 'Not specified']
   ];
-  const claim = evidence.add({ label: `${title} · reported amount`, value: amount, fields, sources: [citation(round.source)], note: round.note });
+  const sources = [citation(round.source)];
+  if (round.event_on_source && round.event_on_source !== round.source) {
+    sources.push(citation(round.event_on_source, { title: 'Event date source' }));
+  }
+  const claim = evidence.add({ label: `${title} · reported amount`, value: amount, fields, sources, note: round.note });
   return { round, title, date, dateLabel, claim, amount, fields };
 }
 
@@ -315,7 +318,16 @@ async function renderProfile() {
   };
   const summary = entity.summary || '';
   const summaryProof = evidence.add({ label: !summary && focusedDossier ? 'Profile identity' : 'Profile description', value: summary || entity.name, sources: [citation(entity.source)] });
-  evidence.add({ label: 'Profile image', value: entity.name, sources: [citation(entity.logo_source)] });
+  const imageSources = [citation(entity.logo_source)];
+  // Point at both the source credit and license for this on-site derivative.
+  // Bind to the published asset and source, so a later replacement cannot inherit the credit.
+  if (entity.id === 'person:michelle-zatlyn'
+      && entity.logo?.endsWith('/assets/portraits/michelle-zatlyn.png')
+      && entity.logo_source === 'https://commons.wikimedia.org/wiki/File:Michelle_Zatlyn_-_Collision_2019_-_Toronto_-_ENX_9646_(47894937341)_(cropped).jpg') {
+    imageSources[0].title = 'Eóin Noonan / Collision / Sportsfile · Commons crop by Rosiestep · resized and converted by Startup Atlas';
+    imageSources.push(citation('https://creativecommons.org/licenses/by/2.0/', { title: 'CC BY 2.0' }));
+  }
+  evidence.add({ label: 'Profile image', value: entity.name, sources: imageSources });
   const facts = (Array.isArray(entity.profile_facts) ? entity.profile_facts : []).filter(fact => fact.label && fact.value);
   const foundingYear = Number.isInteger(entity.founded_year) && entity.founded_year > 0 ? String(entity.founded_year) : '';
   if (foundingYear && !facts.some(fact => /^(?:founding year|founded)$/i.test(fact.label))) facts.unshift({ label: 'Founding year', value: foundingYear, source: entity.source });

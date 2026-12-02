@@ -77,6 +77,17 @@ export function indexTreemapEvidence(graph, document) {
 export function comparableEvent(round, metric) {
   return sourcedAmount(round, metric) && positive(amountOf(round, metric));
 }
+// Diagnostic only: these are the same checks used by comparableEvent, not
+// permission to infer a missing field (some rounds are intentionally unpriced).
+export function fundingPlotGaps(round) {
+  const fields = [];
+  if (!dated(dateOf(round, 'funding'))) fields.push('announced_on');
+  if (!positive(amountOf(round, 'funding'))) fields.push('amount');
+  if (!validCurrency(currencyOf(round, 'funding'))) fields.push('currency');
+  if (!source(round.source)) fields.push('source');
+  return fields;
+}
+
 export function currencies(graph, metric, marketCaps = [], companyValues = new Map()) {
   if (metric === 'companies') return [];
   if (metric === COMPANY_VALUE) return [...new Set([...companyValues.values()].flatMap(figure => figure.currency || []))].sort();

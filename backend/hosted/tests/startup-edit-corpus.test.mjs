@@ -52,3 +52,29 @@ test('every researched startup previews review-only edits without altering inher
   }
   assert.deepEqual((await load()).bytes, bytes);
 });
+
+test('Amber event evidence retains month and year precision without creating an announcement date', async () => {
+  const {snapshot} = await load();
+  const id = 'startup:amber-electric';
+  const read = await describeStartupRecord(snapshot.research, id, snapshot.head);
+  // Existing reviewed notes preserve the month/year because the former schema
+  // rejected the field. Replay those values offline, without editing the corpus.
+  const partials = {'amber-electric-2019-seed': '2019-09', 'amber-electric-2020-series-a': '2020'};
+  const event_on_source = 'https://www.amber.com.au/about-us';
+  const patch = read.record.funding_rounds.filter(r => Object.hasOwn(partials, r.id))
+    .map(({id, stage, source}) => ({id, stage, source, event_on: partials[id], event_on_source}));
+  assert.equal(patch.length, 2);
+  const preview = await prepareStartupEdit(snapshot, {
+    id, expectedRecordRevision: read.recordRevision,
+    patch: {reviewed_at: read.record.reviewed_at, funding_rounds: patch},
+  });
+  for (const {id, event_on} of patch) {
+    const old = read.record.funding_rounds.find(r => r.id === id);
+    assert.equal(Object.hasOwn(old, 'announced_on'), false);
+    assert.deepEqual(preview.merged.funding_rounds.find(r => r.id === id), {...old, event_on, event_on_source});
+  }
+  const control = read.record.funding_rounds.find(r => r.id === 'amber-electric-2021-series-b');
+  assert.equal(control.announced_on, '2021-05-25');
+  assert.deepEqual(preview.merged.funding_rounds.find(r => r.id === control.id), control);
+  assert.equal(preview.published, false);
+});

@@ -166,8 +166,23 @@ Owner: subagent B. Pure functions; no other file edits except its tests.
  "confidence": 0.65,
  "confidence_basis": {"sources": 1, "source_types": ["secondary"],
    "agreement": false, "inferred": false},
- "stale": false}
+ "stale": false,
+ "validity": {"valid_from": null, "valid_to": null,
+   "status": "unknown", "superseded_by": null}}
 ```
+
+### Validity (#71)
+
+Every edge also carries a `validity` object: `valid_from` / `valid_to`
+(ISO dates or `null`), `status` (`current`, `historical`, `disputed` or
+`unknown`) and `superseded_by` (the replacing relationship's description,
+or `null`). A reviewed relationship record may declare bounds, a status
+or a supersession; the builder validates the declaration (parseable
+dates, `valid_to` not before `valid_from`, known status) and derives an
+undeclared status — a past `valid_to` or a supersession reads
+`historical`, any other declaration reads `current`. Silence is the
+explicit `unknown`: an old self-reported claim never reads as a current
+entitlement merely because nothing superseded it in the data.
 
 ## 3. Extended schema + graph builder — `scripts/make-graph.py`, `scripts/backfill_structured_fields.py`
 
@@ -186,9 +201,15 @@ contract: deterministic ordering, unique round IDs, no self-relations.
 ### Funding edges (KG-5)
 
 - Round schema gains `lead_investor` (string or null) and `participants`
-  (list, default `[]`) and `event_on` (date or null, when known). These
-  are additive fields on `startup-research.json` rounds; no existing
-  round is rewritten.
+  (list, default `[]`). Record an explicitly sourced event date as
+  `event_on` (YYYY, YYYY-MM or YYYY-MM-DD) with `event_on_source`; omit
+  both fields if unknown. This is separate from the exact `announced_on`
+  date. Never pad a year or month with an invented day, use retrieval time,
+  infer a closing date, or promote partial evidence to the funding chart.
+  Both optional event fields are preserved in the graph and appended to
+  the funding-round Parquet export; existing columns keep their meanings.
+  Check the hosted MCP's schema separately before using these fields in
+  production edits.
 - `make-graph.py` emits `led_round` (funder → startup, with `round_id`
   and the round source) when `lead_investor` is set, and
   `participated_in` for each participant. The funder node is resolved
