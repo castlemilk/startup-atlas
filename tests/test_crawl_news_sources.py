@@ -287,6 +287,20 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.abridge.com/blog?type=press'},
     {'id': 'aidoc-news', 'name': 'Aidoc',
      'url': 'https://www.aidoc.com/about/news/'},
+    # Seventeenth #82 expansion, verified live on 2026-12-02 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Go1's blog listing leads with its OpenAI Academy
+    # partnership announcement alongside dated company posts (the
+    # www host redirects to the apex domain recorded here); Terria's
+    # /news listing carries dated company updates including its
+    # CSIRO spin-out announcement. Loam Bio, Abyss Solutions and
+    # Rainstick were checked and deliberately not added: Loam's and
+    # Abyss's /news routes serve their homepages with no dated
+    # listing, and Rainstick's /news returns 404.
+    {'id': 'go1-news', 'name': 'Go1',
+     'url': 'https://go1.com/blog'},
+    {'id': 'terria-news', 'name': 'Terria',
+     'url': 'https://terria.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
