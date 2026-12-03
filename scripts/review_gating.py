@@ -19,7 +19,17 @@ Rules are per kind and deliberately conservative:
 - ``fact`` — confidence >= ``auto_approve_at`` AND, when
   ``require_complete_draft`` is set, the draft round has stage, amount,
   date and source URL.
-- ``startup-lead`` — confidence >= ``auto_approve_at``.
+- ``startup-lead`` — confidence >= ``auto_approve_at`` AND, when
+  ``require_website_name_match`` is set, any website the lead carries
+  must be plausibly the company's own: its host must relate to the
+  company name (a name token, the joined name, or the name's initials
+  for multi-word names). A lead whose website bears no relation to the
+  name never auto-proceeds — it stays pending for a human, because the
+  website is an identity key and a wrong one copied from a source page
+  (#1069: AlfaDocs carrying all3dp.com from Bayern Kapital's portfolio
+  page) would corrupt entity resolution for both companies. Legitimate
+  rebrands and abbreviations a human can verify still pass review
+  manually; only the auto path is closed to them.
 - Any kind with ``auto_approve_at: null`` (``edge``, ``headshot`` and
   ``social`` in v1) never auto-proceeds; every such item queues for a
   human.
@@ -40,9 +50,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 IDENTITY_KEY_MARKERS = ("host", "linkedin", "website")
@@ -87,7 +99,50 @@ def _generic_rule(entry, rule):
     return "confidence at or above the kind threshold"
 
 
-_RULES = {"merge": _merge_rule, "fact": _fact_rule}
+def website_relates_to_name(website, subject_key):
+    """True when ``website``'s host plausibly belongs to the named company.
+
+    The host's first label (dashes removed) relates to the subject key
+    when it contains the joined name or a name token of 3+ characters,
+    is contained in the joined name, or starts with the initials of a
+    multi-word name (Oxford Quantum Circuits -> oqc.tech, Deep
+    Intelligent Pharma -> dip-ai.com). Anything else — e.g. all3dp.com
+    for AlfaDocs (#1069) — does not relate.
+    """
+    try:
+        host = (urlparse(website).hostname or "").lower()
+    except ValueError:
+        return False
+    if host.startswith("www."):
+        host = host[4:]
+    label = host.split(".")[0].replace("-", "")
+    tokens = [t for t in re.split(r"[^a-z0-9]+", (subject_key or "").lower()) if t]
+    if not label or not tokens:
+        return False
+    joined = "".join(tokens)
+    if joined in label or label in joined:
+        return True
+    if any(len(t) >= 3 and t in label for t in tokens):
+        return True
+    if len(tokens) >= 2:
+        initials = "".join(t[0] for t in tokens)
+        if label.startswith(initials):
+            return True
+    return False
+
+
+def _startup_lead_rule(entry, rule):
+    if rule.get("require_website_name_match"):
+        website = (entry.get("mentions") or {}).get("website")
+        if website:
+            if not website_relates_to_name(website, entry.get("subject_key")):
+                return None
+            return "lead website host relates to the company name"
+    return "no website/name-match requirement configured"
+
+
+_RULES = {"merge": _merge_rule, "fact": _fact_rule,
+          "startup-lead": _startup_lead_rule}
 
 
 def check_entry(entry, config):
