@@ -534,6 +534,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://cyble.com/press/'},
     {'id': 'darwinium-news', 'name': 'Darwinium',
      'url': 'https://www.darwinium.com/resources/news'},
+    # Twenty-eighth #82 expansion, verified live on 2026-12-03 on
+    # the company's own domain (matching data/startup-research.json
+    # websites): Azura Ophthalmics' /press-releases/ listing
+    # ("press releases – Azura Ophthalmics") is a single first-party
+    # listing of dated releases, including "Azura Ophthalmics
+    # Receives $16 Million in Series B Funding" and "Azura
+    # Ophthalmics Raises US$20 Million for Registration Studies",
+    # current to its NDA-submission corporate update. Also checked
+    # and deliberately not added: Aravax's only listing ("In the
+    # News") links exclusively to third-party publishers and its
+    # own releases are standalone posts with no first-party listing;
+    # Anthro Energy, BioticsAI, Cotiss and Agave Games publish no
+    # first-party newsroom listing on their own domains (their
+    # funding coverage is third-party only); AstronauTx's releases
+    # are syndicated through newswires with no first-party listing;
+    # Aumio's seed release sits on its investor's site, not its own;
+    # atopile's blog is engineering and release notes with no
+    # funding announcements; Gheorg's blog News category is awards,
+    # podcasts and features with no funding announcement; and
+    # Constantinople's site carries insights and case studies but
+    # no newsroom or funding listing.
+    {'id': 'azura-ophthalmics-news', 'name': 'Azura Ophthalmics',
+     'url': 'https://azuraophthalmics.com/press-releases/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
