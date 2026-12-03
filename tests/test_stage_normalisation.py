@@ -69,6 +69,7 @@ STAGE_LESS_SPELLINGS = {
     'Early investment',
         'Strategic investment (stage undisclosed)',
     'Investment announcement (stage undisclosed)',
+    'Acquisition-related investment (stage undisclosed)',
 }
 
 
@@ -90,6 +91,15 @@ class NormaliserSpellingTests(unittest.TestCase):
         self.assertEqual(backfill.normalise_stage('SAFE note'), 'SAFE')
         self.assertEqual(
             backfill.normalise_stage('Spin-out financing'), 'Spin-out')
+
+    def test_acquisition_related_investment_does_not_inherit_m_and_a_stage(self):
+        self.assertEqual(backfill.normalise_stage(
+            'Acquisition-related investment (stage undisclosed)'), 'Unknown')
+        self.assertEqual(backfill.normalise_stage('Acquisition'), 'Acquisition')
+        self.assertEqual(backfill.normalise_stage(
+            'Acquisition of a subsidiary'), 'Acquisition')
+        self.assertEqual(backfill.normalise_stage(
+            'Growth equity (numbered stage not disclosed)'), 'Growth')
 
     def test_stage_less_spellings_stay_unknown(self):
         for spelling in STAGE_LESS_SPELLINGS:

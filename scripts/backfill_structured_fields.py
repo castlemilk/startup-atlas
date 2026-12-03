@@ -151,6 +151,8 @@ _STAGE_EXACT = {
     'crowdfunding': 'Crowdfunding', 'crowdfund': 'Crowdfunding',
     'ipo': 'IPO', 'initial public offering': 'IPO',
     'acquisition': 'Acquisition', 'acquired': 'Acquisition',
+    # Investment into the acquiring company, not consideration for the sale.
+    'acquisition-related investment (stage undisclosed)': 'Unknown',
     'pre-series a': 'Pre-Series A', 'pre series a': 'Pre-Series A',
     'accelerator': 'Accelerator', 'accelerator round': 'Accelerator',
     'growth': 'Growth', 'growth round': 'Growth',
