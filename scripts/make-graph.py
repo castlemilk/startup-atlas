@@ -49,6 +49,12 @@ or renamed, so old readers ignore the new fields):
   the round itself: leading or joining a round is a completed event, so
   a round with a reviewed ``announced_on`` date yields ``historical``
   with ``valid_from`` on that date; an undated round declares nothing.
+  Founding edges (``founded`` and the derived ``co_founder``) derive
+  theirs from the startup record: founding is likewise a completed
+  event, so a reviewed ``founded_year`` in the past yields ``historical``
+  with no bounds — year precision cannot name a day, and a 1 January
+  ``valid_from`` would be an invented date; a current-year or absent
+  year declares nothing.
   Edges whose source declares nothing get the explicit ``unknown``
   status with null bounds: no current-ness is ever implied by silence,
   so an old self-reported claim cannot read as a current entitlement.
@@ -265,6 +271,31 @@ def _offers_validity(offer):
     return declaration
 
 
+def _founded_validity(startup, today):
+    """Validity declaration for a founding edge (#71), or None.
+
+    Founding a startup is a completed event, not an ongoing relationship:
+    when the reviewed startup record carries a ``founded_year`` in the
+    past, the edge declares ``historical``. Year precision cannot name a
+    day, so no ``valid_from`` is derived — a 1 January bound would be an
+    invented date. A current-year founding may still be in progress and
+    an absent or unparseable year declares nothing, so both return None
+    and keep the explicit ``unknown`` status. The declaration rides the
+    private ``_declared_validity`` key (like the profile-company and
+    offers derivations) so the enrichment pass places ``validity``
+    where undeclared edges carry it. ``co_founder`` edges derive from
+    the same founding facts and share this validity.
+    """
+    year = startup.get('founded_year')
+    try:
+        year = int(str(year).strip()[:4]) if year is not None else None
+    except ValueError:
+        year = None
+    if year is None or year >= today.year:
+        return None
+    return {'status': 'historical'}
+
+
 def _identity_maps(identity):
     """Build (merge_map, aliases) from a data/identity.json registry.
 
@@ -454,8 +485,11 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
         founder_records = []
         for founder in startup.get('founders', []):
             founder_id = add('person', founder['name'], source=founder['source'], website=founder.get('profile_url', ''), logo=founder.get('photo_url', ''), logo_source=founder.get('photo_source', ''), **({'socials': founder['socials']} if founder.get('socials') else {}), **({'blurb': founder['blurb']} if founder.get('blurb') else {}))
+            founded_validity = _founded_validity(startup, today)
             emit({'from': founder_id, 'to': startup_id, 'kind': 'founded',
-                  'description': 'Founder', 'source': founder['source']},
+                  'description': 'Founder', 'source': founder['source'],
+                  **({'_declared_validity': founded_validity}
+                     if founded_validity else {})},
                  founder.get('reviewed_at') or research_reviewed)
             founder_records.append((founder_id, founder))
         # Co-founder edges (#527): one derived person-to-person edge per
@@ -487,9 +521,12 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
                                   for founder in (left_founder, right_founder)]
                 known_dates = [d for d in verified_dates if d is not None]
                 pair_verified = max(known_dates).isoformat() if known_dates else None
+                founded_validity = _founded_validity(startup, today)
                 emit({'from': from_id, 'to': to_id, 'kind': 'co_founder',
                       'description': f"Co-founder of {startup['name']}",
-                      'source': pair_source, 'startup_id': startup_id},
+                      'source': pair_source, 'startup_id': startup_id,
+                      **({'_declared_validity': founded_validity}
+                         if founded_validity else {})},
                      pair_verified)
         for event in startup.get('funding_rounds', []):
             if 'superseded_by' in event:
