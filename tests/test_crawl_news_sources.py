@@ -98,9 +98,8 @@ ADDED_NEWSROOMS = [
      'url': 'https://arlula.com/news'},
     # Sixth #82 expansion, verified live on 2026-12-01 on the
     # companies' own domains (matching data/startup-research.json
-    # websites): AgriDigital's listing is titled "News" ("Recent
-    # News & Media Releases", with /news/media-releases and
-    # /news/in-the-news sections), and August Robotics' listing is
+    # websites): AgriDigital's News category exposes direct article
+    # links, unlike the /news section navigation. August Robotics' listing is
     # titled "August Robotics | News" and carries its own releases
     # including "August Robotics raises $30M Series B to accelerate
     # autonomous construction robotics". AskNicely and Archistar
@@ -109,7 +108,7 @@ ADDED_NEWSROOMS = [
     # redirects to a customer-experience resource hub; Archistar
     # serves only a /blog publication).
     {'id': 'agridigital-news', 'name': 'AgriDigital',
-     'url': 'https://www.agridigital.io/news'},
+     'url': 'https://www.agridigital.io/blog-categories/news'},
     {'id': 'august-robotics-news', 'name': 'August Robotics',
      'url': 'https://augustrobotics.com/news'},
     # Seventh #82 expansion, verified live on 2026-12-01 on the
@@ -745,3 +744,48 @@ class MgaThermalNewsroomReplayTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class AgriDigitalNewsroomReplayTests(unittest.TestCase):
+    def test_news_category_recovers_mixed_financing_without_increasing_follow_limit(self):
+        # Reduced issuer HTML replay, 2026-12-03. Both listing routes returned
+        # 200. /news had section navigation, not usable article links.
+        host = 'www.agridigital.io'
+        root = 'https://' + host
+        old = root + '/news'
+        new = root + '/blog-categories/news'
+        financing = root + '/post/agridigitial-raises-25m-to-grow-the-value-of-grain'
+        integration = root + '/post/agridigital-and-geora-launch-integration'
+        fixtures = {
+            old: b'<a href="/news/media-releases">Media Releases</a>',
+            new: (f'<a href="{financing}">AgriDigital Raises $25M</a>'
+                  f'<a href="{financing}">AgriDigital Raises $25M</a>'
+                  f'<a href="{integration}">AgriDigital and Geora launch integration</a>'
+                  '<a href="https://news.example/raises">AgriDigital raises capital</a>').encode(),
+            financing: b'<title>AgriDigital Raises $25M</title><p>The round combines debt and equity.</p>',
+            integration: b'<title>AgriDigital and Geora launch integration</title><p>A software integration.</p>',
+        }
+        calls = []
+
+        class Offline:
+            def request(self, url, allowed_host):
+                calls.append((url, allowed_host))
+                return 200, {'Content-Type': 'text/html'}, fixtures[url], url
+
+        args = types.SimpleNamespace(only=['agridigital-news'], limit=1, follow=2)
+        startups = [{'name': 'AgriDigital', 'website': 'https://agridigital.io/',
+                     'articles': [{'url': financing}]}]
+        entry = next(s for s in REGISTRY['sources'] if s['id'] == 'agridigital-news')
+        prior = crawl.crawl_startup_news({'sources': [{**entry, 'url': old}]},
+                                        args, Offline(), startups=startups)
+        self.assertEqual(prior['candidates'], [])
+        self.assertEqual(calls, [(old, host)])
+        calls.clear()
+        result = crawl.crawl_startup_news(REGISTRY, args, Offline(), startups=startups)
+        self.assertEqual(calls, [(new, host), (financing, host), (integration, host)])
+        first, second = result['candidates']
+        self.assertEqual((first['startup'], first['already_recorded_as']),
+                         ('AgriDigital', 'article'))
+        self.assertEqual(second['url'], integration)
+        self.assertFalse(second['already_recorded'])
+        self.assertTrue(all(row['review_required'] for row in result['candidates']))
