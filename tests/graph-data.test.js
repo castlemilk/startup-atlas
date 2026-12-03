@@ -1493,3 +1493,40 @@ test('SunDrive and Atticus retain distinct sourced geography and chartable equit
   assert.equal(facts.filter(f => f.key.startsWith('arena-')).length, 3);
   assert.match(facts.find(f => f.key === 'arena-technology-development-grant').value, /25,330,023.*6 million/);
 });
+
+test('Crawl 59 company channels retain exact issuer links without duplicating LinkedIn', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  for (const [id, source, urls] of [
+    ['startup:advanced-navigation', 'https://www.advancednavigation.com/', [
+      'https://www.youtube.com/channel/UCPX_JbYkBGKU7SFdQDbBM9g',
+    ]],
+    ['startup:airwallex', 'https://www.airwallex.com/en-us', [
+      'https://facebook.com/airwallex',
+      'https://twitter.com/airwallex',
+    ]],
+    ['startup:culture-amp', 'https://www.cultureamp.com/', [
+      'https://twitter.com/cultureamp',
+      'https://www.facebook.com/CultureAmp',
+      'https://www.instagram.com/cultureamp/',
+      'https://www.youtube.com/channel/UCBz-KK036_WU5x0Hm0le30w',
+    ]],
+    ['startup:loam-bio', 'https://www.loambio.com/', [
+      'https://www.instagram.com/loambio_au',
+      'https://twitter.com/loambio',
+      'https://www.youtube.com/@loambio/videos',
+      'https://www.facebook.com/LoamBio/',
+    ]],
+    ['startup:q-ctrl', 'https://q-ctrl.com/', [
+      'https://www.facebook.com/qctrl',
+      'https://x.com/qctrlHQ',
+      'https://www.youtube.com/qctrl',
+    ]],
+  ]) {
+    const { socials } = graph.entities.find(row => row.id === id);
+    for (const url of urls) {
+      assert.equal(socials.filter(row => row.url === url && row.source === source).length, 1, url);
+    }
+    assert.equal(socials.filter(row => /linkedin\.com\/company\//i.test(row.url)).length, 1, id);
+    assert.ok(socials.every(row => !/linkedin\.com\/in\//i.test(row.url)), id);
+  }
+});
