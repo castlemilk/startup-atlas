@@ -3395,7 +3395,9 @@ def _baraja_archive_links(body, page):
         if not isinstance(title, str) or not 0 < len(title) <= 300:
             continue
         title = ' '.join(title.split())
-        if not re.search(r'\bBaraja\b', title, re.I) or not NEWS_PRIORITY.search(title):
+        if (not re.match(r'^(?:press release:\s*)?(?:lidar innovator\s+)?Baraja\b', title, re.I)
+                or not NEWS_PRIORITY.search(title)
+                or not (NEWS_SERIES.search(title) or re.search(r'\$\s*\d', title))):
             continue
         url = urljoin(BARAJA_NEWS_ARCHIVE, path)
         key = _canonical_recorded_url(url)

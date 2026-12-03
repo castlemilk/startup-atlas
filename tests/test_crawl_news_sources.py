@@ -776,7 +776,8 @@ class BarajaArchiveReplayTests(unittest.TestCase):
             {'path': '/en/blog/x/../secret', 'title': 'Baraja raises Series C'},
             {'path': '/en/blog/x?token=private', 'title': 'Baraja raises Series C'},
             {'path': '/en/blog/fundamental-flaw', 'title': 'Baraja discusses a fundamental flaw'},
-            {'path': '/en/blog/other-company', 'title': 'OtherCo raises a Series C'},
+            {'path': '/en/blog/other-company', 'title': 'OtherCo raises a Series C with Baraja as a customer'},
+            {'path': '/en/blog/raises-the-bar', 'title': 'Baraja raises the bar for road safety'},
         ]
         doc = {'page': '/[lang]/[...path]', 'query': {'lang': 'en', 'path': [path]},
                'props': {'pageProps': {'content': [{'_type': 'recentBlogPosts', 'posts': posts}]}}}
