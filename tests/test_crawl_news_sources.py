@@ -637,6 +637,25 @@ ADDED_NEWSROOMS = [
     # under its name.
     {'id': 'catalym-news', 'name': 'CatalYm',
      'url': 'https://www.catalym.com/news-events/'},
+    # Thirty-fourth #82 expansion, verified live on 2026-12-03 on
+    # the company's own domain (matching data/startup-research.json
+    # website): Currus Biologics' News and Resources listing
+    # (/news, "News and Resources | Currus Bio") is a single
+    # first-party listing of dated posts carrying its own funding
+    # announcement ("Currus Biologics raises $10 million Series A
+    # investment", June 2021) and current to its September 2026
+    # FDA IND clearance announcement. Also checked and deliberately
+    # not added in this pass: Advano's site serves a hosting
+    # "Account Suspended" page; Akridata's /news/ serves a
+    # navigation shell with no article links and its News link
+    # points at a different domain (akridata.ai); David Energy's
+    # /press and /newsroom both 404; Checkmate's /news, Blixt's
+    # /news, Aaru's /news, Coherence Neuro's /news, Beacon Power
+    # Services' /news, Thermal Dawn's /news, Kimia's /news and
+    # Daylight's /blog all 404; Anon's /blog 404s; and Build Club's
+    # blog is course content with no funding announcements.
+    {'id': 'currus-biologics-news', 'name': 'Currus Biologics',
+     'url': 'https://currusbio.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
