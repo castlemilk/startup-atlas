@@ -192,6 +192,42 @@ class GraphTests(unittest.TestCase):
         self.assertTrue(offers)
         for edge in offers:
             self.assertEqual(edge['validity']['status'],'historical',edge)
+    def test_past_founding_year_makes_founding_edges_historical(self):
+        research={'startups':[{'name':'Example','source':'https://example.com/about',
+            'founded_year':2018,
+            'founders':[{'name':'Amy Founder','source':'https://example.com/team'},
+                        {'name':'Zoe Founder','source':'https://example.com/team'}]}]}
+        result=graph.build_graph({},[],{},{'opportunities':[]},research,today='2026-06-01')
+        founded=[edge for edge in result['edges'] if edge['kind']=='founded']
+        self.assertEqual(len(founded),2)
+        for edge in founded:
+            self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                               'status':'historical','superseded_by':None})
+        pairs=[edge for edge in result['edges'] if edge['kind']=='co_founder']
+        self.assertEqual(len(pairs),1)
+        self.assertEqual(pairs[0]['validity'],{'valid_from':None,'valid_to':None,
+                                               'status':'historical','superseded_by':None})
+    def test_current_year_or_missing_founding_year_keeps_unknown_validity(self):
+        for year in (2026,None):
+            with self.subTest(year=year):
+                startup={'name':'Example','source':'https://example.com/about',
+                         'founders':[{'name':'Amy Founder','source':'https://example.com/team'}]}
+                if year is not None: startup['founded_year']=year
+                result=graph.build_graph({},[],{},{'opportunities':[]},{'startups':[startup]},today='2026-06-01')
+                edge=next(edge for edge in result['edges'] if edge['kind']=='founded')
+                self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                                   'status':'unknown','superseded_by':None})
+    def test_published_founding_edges_follow_the_reviewed_founding_year(self):
+        from datetime import date
+        published=json.loads((ROOT/'data'/'graph.json').read_text(encoding='utf-8'))
+        years={node['id']:node.get('founded_year') for node in published['entities']}
+        founded=[edge for edge in published['edges'] if edge['kind']=='founded']
+        self.assertTrue(founded)
+        for edge in founded:
+            year=years.get(edge['to'])
+            expected='historical' if isinstance(year,int) and year<date.today().year else 'unknown'
+            self.assertEqual(edge['validity']['status'],expected,edge)
+            self.assertIsNone(edge['validity']['valid_from'],edge)
     def test_completed_cohort_profile_entries_are_historical_in_the_published_graph(self):
         published=json.loads((ROOT/'data'/'graph.json').read_text(encoding='utf-8'))
         cohort=[edge for edge in published['edges'] if edge['kind']=='supports'
