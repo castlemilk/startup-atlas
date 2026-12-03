@@ -451,6 +451,27 @@ ADDED_NEWSROOMS = [
      'url': 'https://blog.anytype.io/'},
     {'id': 'cais-news', 'name': 'CAIS',
      'url': 'https://www.caisgroup.com/our-company/press'},
+    # Twenty-fifth #82 expansion, verified live on 2026-12-03 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Archistar's News category listing ("News articles |
+    # Archistar", 62 articles) carries its own dated announcements,
+    # including "The Australian Financial Review Ranks Archistar on
+    # its 2026 AFR Fast 100 List" (11 Nov 2026); Daybreak Health's
+    # "In the News" listing carries its own announcements, including
+    # "Daybreak Health Named Statewide Partner in California" and
+    # its $13M Series B raise coverage. Brighte and Blinq were
+    # checked and deliberately not added: both are on the #926
+    # source-use hold list pinned below. Avarni, Ascenda, Chope,
+    # Eyes of AI and Strongroom AI were also checked and not added:
+    # Avarni splits posts across /news/ and /news-detail/ with no
+    # single verified listing, Ascenda publishes releases only via
+    # PR Newswire (no first-party listing), Chope's press page is a
+    # dormant coverage list, and neither Eyes of AI nor Strongroom
+    # AI publishes a first-party news listing.
+    {'id': 'archistar-news', 'name': 'Archistar',
+     'url': 'https://www.archistar.ai/blog/category/news/'},
+    {'id': 'daybreak-health-news', 'name': 'Daybreak Health',
+     'url': 'https://www.daybreakhealth.com/in-the-news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
