@@ -15725,6 +15725,15 @@
       "website": "https://www.baraja.com",
       "source": "https://www.blackbird.vc/portfolio/baraja-1",
       "founded_year": 2016,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.hitachicm.com/global/en/news/press-releases/2021/21-03-25/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -22681,6 +22690,32 @@
     {
       "from": "partner:blackbird-ventures",
       "to": "startup:baraja",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.baraja.com/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner",
+      "round_id": "baraja-2021-series-b",
+      "validity": {
+        "valid_from": "2021-03-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:baraja",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.blackbird.vc/portfolio/baraja-1",
@@ -22702,6 +22737,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:baraja",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.baraja.com/en/blog/baraja-maker-of-lidar--closes-series-a-32-million",
+      "round_id": "baraja-2019-series-a",
+      "validity": {
+        "valid_from": "2019-01-03",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:blackbird-ventures",
@@ -24905,6 +24966,32 @@
       "round_id": "wise-2012-seed",
       "validity": {
         "valid_from": "2012-04-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:intervalley-ventures",
+      "to": "startup:baraja",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.baraja.com/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner",
+      "round_id": "baraja-2021-series-b",
+      "validity": {
+        "valid_from": "2021-03-24",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -59791,6 +59878,46 @@
       "stage_normalised": "Series D"
     },
     {
+      "startup_id": "startup:baraja",
+      "id": "baraja-2019-series-a",
+      "stage": "Series A",
+      "announced_on": "2019-01-03",
+      "amount": 32000000,
+      "currency": "USD",
+      "amount_text": "US$32 million",
+      "source": "https://www.baraja.com/en/blog/baraja-maker-of-lidar--closes-series-a-32-million",
+      "note": "CSIRO’s 2018–19 annual report confirms US dollars and co-leads (https://www.csiro.au/-/media/About/AnnualReport/Files/2018-19/19-00400_CORP_AnnualReport2018-19_WEB_191014.pdf#page=57). Main Sequence Ventures managed the CSIRO Innovation Fund.",
+      "lead_investors": [
+        "Sequoia China",
+        "CSIRO Innovation Fund"
+      ],
+      "participants": [
+        "Blackbird Ventures"
+      ],
+      "stage_normalised": "Series A"
+    },
+    {
+      "startup_id": "startup:baraja",
+      "id": "baraja-2021-series-b",
+      "stage": "Series B",
+      "announced_on": "2021-03-24",
+      "amount": 40000000,
+      "currency": "AUD",
+      "amount_text": "A$40 million",
+      "source": "https://www.baraja.com/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner",
+      "note": "Uses the issuer press release’s San Francisco dateline (24 March); the archive page is dated 25 March. The issuer confirms Series B in https://www.baraja.com/en/blog/baraja-raises-40m-to-enable-autonomous-vehicles-sooner. Contemporary release supplies roles. Later US-dollar reporting does not represent another round.",
+      "lead_investor": "Blackbird Ventures",
+      "participants": [
+        "Hitachi Construction Machinery",
+        "Main Sequence Ventures",
+        "Regal Funds Management",
+        "Perennial Value Management",
+        "HESTA",
+        "InterValley Ventures"
+      ],
+      "stage_normalised": "Series B"
+    },
+    {
       "startup_id": "startup:blinq",
       "id": "blinq-2022-seed",
       "stage": "Seed",
@@ -62421,6 +62548,34 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:baraja",
+      "title": "Baraja — Series A",
+      "url": "https://www.baraja.com/en/blog/baraja-maker-of-lidar--closes-series-a-32-million",
+      "published_on": "2019-01-03",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:baraja",
+      "title": "Baraja — Series B",
+      "url": "https://www.baraja.com/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner",
+      "published_on": "2021-03-24",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:baraja",
+      "title": "Baraja discloses Veoneer investment",
+      "url": "https://www.baraja.com/en/blog/press-release-baraja-receives-investment-from-veoneer-on-the-heels-of-the-advanced-development",
+      "published_on": "2023-01-03",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:baraja",
+      "title": "Oshkosh discloses Baraja investment",
+      "url": "https://www.oshkoshcorp.com/news/2023/4-18-23-baraja",
+      "published_on": "2023-04-18",
+      "kind": "news"
+    },
+    {
       "startup_id": "startup:blinq",
       "title": "Blinq — Series A",
       "url": "https://blinq.me/blog/blinq-raises-us-25m-series-a-to-reimagine-the-start-of-every-professional-relationship",
@@ -64212,6 +64367,7 @@
     "lead_investor 'Breakthrough Victoria' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Breakthrough Victoria' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Burda Principal Investments' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'CSIRO Innovation Fund' for round baraja-2019-series-a (Baraja) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round revolut-2024-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round revolut-2025-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; led_round edge skipped",
@@ -64255,6 +64411,7 @@
     "lead_investor 'Sequoia Capital China' for round culture-amp-2019-series-e (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia China' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Sequoia China' for round baraja-2019-series-a (Baraja) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Group' for round wayve-2024-series-c (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round go1-2021-series-d (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
@@ -64414,6 +64571,7 @@
     "participant 'Grok Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Grok Ventures' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'HESTA' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'HESTA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Harry Uffindell' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Haun Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -64423,6 +64581,7 @@
     "participant 'Hillhouse Capital' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse Capital' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hitachi Construction Machinery' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -64467,6 +64626,7 @@
     "participant 'MPower Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Bank' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Main Sequence Ventures' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Main Sequence Ventures' for round q-ctrl-2018-seed (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Main Sequence Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Malcolm Turnbull' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
@@ -64504,6 +64664,7 @@
     "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
+    "participant 'Perennial Value Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Piper Heartland' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Playground Global' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
@@ -64523,6 +64684,7 @@
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Rando Ventures Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Regal Funds Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Rethink Impact' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Ribbit Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Ribbit Capital' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",

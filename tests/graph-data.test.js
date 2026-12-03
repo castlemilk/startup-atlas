@@ -1448,3 +1448,20 @@ test('Athena’s three AUD rounds exclude REA’s minority stake and unresolved 
   assert.match(stake.value, /19\.9%.*A\$60 million.*31 October 2024/);
   assert.ok(!rounds.some(row => row.amount === 60000000 || row.amount === 62000000));
 });
+
+test('Baraja enters the Australia filter with two original-currency funding events', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:baraja';
+  const company = indexCompanies(graph).get(id);
+  assert.equal(company.country, 'AU');
+  assert.equal(company.city, 'Sydney');
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.deepEqual(rounds.map(round => [round.stage_normalised, round.announced_on, round.currency, round.amount]), [
+    ['Series A', '2019-01-03', 'USD', 32000000],
+    ['Series B', '2021-03-24', 'AUD', 40000000],
+  ]);
+  assert.ok(rounds.every(round => comparableEvent(round, 'funding')));
+  assert.equal(rounds[1].lead_investor, 'Blackbird Ventures');
+  assert.ok(rounds[1].participants.includes('Hitachi Construction Machinery'));
+  assert.equal(graph.articles.filter(article => article.startup_id === id && article.kind === 'news').length, 2);
+});
