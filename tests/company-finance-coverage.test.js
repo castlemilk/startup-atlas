@@ -213,3 +213,34 @@ test('DHI-AI uses the announced non-equity award, not either BRII contract value
   assert.match(company.profile_facts.find(fact => fact.key === 'brii-feasibility').value,
     /A\$109,993\.40 including GST/);
 });
+
+test('Abridge charts five issuer-announced rounds and retains unpriced disclosures separately', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:abridge';
+  const company = filterCompanies(graph.entities, indexCompanies(graph), {countries:['US']})
+    .find(entity => entity.id === id);
+  assert.ok(company);
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  const fixture = [
+    ['2022-series-a-1', 'Series A-1', '2022-08-11', 12500000],
+    ['2023-series-b', 'Series B', '2023-10-26', 30000000],
+    ['2024-series-c', 'Series C', '2024-02-23', 150000000],
+    ['2025-series-d', 'Series D', '2025-02-17', 250000000],
+    ['2025-series-e', 'Series E', '2025-06-24', 300000000],
+  ];
+  for (const [suffix, stage, day, amount] of fixture) {
+    const round = rounds.find(r => r.id === 'abridge-' + suffix);
+    assert.deepEqual([round.stage, round.announced_on, round.amount, round.currency],
+      [stage, day, amount, 'USD']);
+    assert.ok(comparableEvent(round, 'funding'));
+  }
+  assert.deepEqual(rounds.find(r => r.id === 'abridge-2024-series-c').lead_investors,
+    ['Lightspeed Venture Partners', 'Redpoint Ventures']);
+  assert.deepEqual(rounds.find(r => r.id === 'abridge-2025-series-d').lead_investors,
+    ['Elad Gil', 'IVP']);
+  assert.ok(!rounds.some(r => [15000000, 315934583, 318998519].includes(r.amount)));
+  assert.match(company.profile_facts.find(f => f.key === 'early-funding-disclosure').value,
+    /across its Seed and Series A/);
+  assert.match(company.profile_facts.find(f => f.key === 'strategic-investment-2026').value,
+    /did not state an amount/);
+});
