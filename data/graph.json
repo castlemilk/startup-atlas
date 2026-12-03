@@ -9363,7 +9363,15 @@
       "source": "https://www.blackbird.vc/portfolio/adora",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Adora)",
+          "url": "https://au.linkedin.com/in/iamnathanscully",
+          "source": "https://www.linkedin.com/posts/adora-so_why-we-built-adora-every-product-professional-activity-7295294835521982464-O7Xf",
+          "reviewed_at": "2026-12-03"
+        }
+      ]
     },
     {
       "id": "person:nathan-taylor",
@@ -14691,9 +14699,40 @@
       "kind": "startup",
       "name": "Adora",
       "summary": "AI platform that maps a product's live screens and user journeys in real time and flags friction points and broken flows.",
-      "website": "https://www.adora.so/",
+      "website": "https://www.adora.ai/",
       "source": "https://www.blackbird.vc/portfolio/adora",
       "founded_year": 2023,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, New South Wales, Australia",
+          "source": "https://au.linkedin.com/company/adora-so",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "founding-year",
+          "label": "Founding year",
+          "value": "2023, as reported by Adora",
+          "source": "https://www.adora.help/about-us/",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "earlier-backing",
+          "label": "Earlier backing",
+          "value": "Blackbird lists 2024 as its investment year. Its portfolio entry does not identify an earlier round amount, stage or exact date.",
+          "source": "https://www.blackbird.vc/portfolio/adora",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (Adora company profile)",
+          "url": "https://au.linkedin.com/company/adora-so",
+          "source": "https://au.linkedin.com/company/adora-so",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -23143,6 +23182,32 @@
     {
       "from": "partner:blackbird-ventures",
       "to": "startup:adora",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.blackbird.vc/blog/investment-notes-adora-seed",
+      "round_id": "adora-2026-seed",
+      "validity": {
+        "valid_from": "2026-02-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:adora",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.blackbird.vc/portfolio/adora",
@@ -25051,6 +25116,32 @@
       "round_id": "wise-2020-secondary",
       "validity": {
         "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:designer-fund",
+      "to": "startup:adora",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.blackbird.vc/blog/investment-notes-adora-seed",
+      "round_id": "adora-2026-seed",
+      "validity": {
+        "valid_from": "2026-02-11",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -60722,6 +60813,25 @@
       "stage_normalised": "Series A"
     },
     {
+      "startup_id": "startup:adora",
+      "id": "adora-2026-seed",
+      "stage": "Seed",
+      "announced_on": "2026-02-11",
+      "amount": 7000000,
+      "currency": "USD",
+      "amount_text": "US$7 million",
+      "source": "https://www.blackbird.vc/blog/investment-notes-adora-seed",
+      "lead_investor": "Blackbird Ventures",
+      "participants": [
+        "Skip Capital",
+        "Designer Fund",
+        "Garuda Ventures",
+        "Co Ventures"
+      ],
+      "note": "Blackbird and Adora announced the round on 11 February 2026. The company names the same four institutional participants; Blackbird also reports unnamed angels from Canva, Notion and Linktree, not those companies as investors. Close date was not disclosed.",
+      "stage_normalised": "Seed"
+    },
+    {
       "startup_id": "startup:advanced-navigation",
       "id": "advanced-navigation-2019-series-a",
       "stage": "Series A",
@@ -64053,6 +64163,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:adora",
+      "title": "Adora announces public launch and seed financing",
+      "url": "https://www.adora.help/blog/Adora-launches/",
+      "published_on": "2026-02-11",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:adora",
+      "title": "Adora — Seed",
+      "url": "https://www.blackbird.vc/blog/investment-notes-adora-seed",
+      "published_on": "2026-02-11",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:advanced-navigation",
       "title": "Advanced Navigation — Series A",
       "url": "https://www.advancednavigation.com/news/advanced-navigation-raises-20-million-to-transform-robotics-and-autonomous-vehicles/",
@@ -66473,6 +66597,7 @@
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Club Investible' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
+    "participant 'Co Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Commonwealth Bank of Australia' for round amber-electric-2021-series-b (Amber Electric) has no matching partner lead; participated_in edge skipped",
@@ -66527,6 +66652,7 @@
     "participant 'Funds managed by BlackRock' for round wise-2019-secondary (Wise) has no matching partner lead; participated_in edge skipped",
     "participant 'Future Fund' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'G Squared' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Garuda Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
     "participant 'Gates Foundation' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Gentrack' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Georgian' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
@@ -66724,6 +66850,7 @@
     "participant 'Sequoia India' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'Sierra Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'Skip Capital' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round airwallex-2020-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round archistar-2021-april-financing (Archistar) has no matching partner lead; participated_in edge skipped",
