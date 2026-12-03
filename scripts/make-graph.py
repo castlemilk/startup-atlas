@@ -40,7 +40,7 @@ or renamed, so old readers ignore the new fields):
   ``historical``, ``disputed``, ``unknown``) and ``superseded_by`` (the
   replacing relationship's description, or ``null``). A reviewed
   relationship record (startup or partner ``relationships`` entries, or a
-  partner-profile ``companies`` entry) may
+  partner-profile ``companies``, ``people`` or ``sponsors`` entry) may
   declare any of these; the builder validates them (parseable dates,
   ``valid_to`` not before ``valid_from``, known status) and derives an
   undeclared status — a past ``valid_to`` or a supersession reads
@@ -432,8 +432,15 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
             person_id = add('person', person['name'], identity='person:' + slug(person['name']) + '--' + slug(partner),
                             source=person['source'], logo=person.get('photo', ''),
                             logo_source=person.get('photo_source', ''), socials=person.get('socials', []))
+            # A team entry may declare validity (#71) like a profile-company
+            # entry; it rides under a private key so the enrichment pass
+            # below can place ``validity`` where undeclared edges carry it.
+            person_declared = {field: person[field] for field in
+                               ('valid_from', 'valid_to', 'status', 'superseded_by')
+                               if field in person}
             emit({'from': person_id, 'to': partner_id, 'kind': 'team_member',
-                  'description': person.get('role', 'Team member'), 'source': person['source']},
+                  'description': person.get('role', 'Team member'), 'source': person['source'],
+                  **({'_declared_validity': person_declared} if person_declared else {})},
                  person.get('reviewed_at') or partner_verified)
         for company in profile.get('companies', []):
             startup_id = add('startup', company['name'])
@@ -462,9 +469,14 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
             if sponsor.get('logo') and sponsor.get('logo_source'):
                 nodes[sponsor_id]['logo'] = sponsor['logo']
                 nodes[sponsor_id]['logo_source'] = sponsor['logo_source']
+            # A sponsor entry may declare validity (#71) the same way.
+            sponsor_declared = {field: sponsor[field] for field in
+                                ('valid_from', 'valid_to', 'status', 'superseded_by')
+                                if field in sponsor}
             emit({'from': sponsor_id, 'to': partner_id, 'kind': 'supports_programme',
                   'description': sponsor.get('relationship', 'Programme supporter'),
-                  'source': sponsor['source']},
+                  'source': sponsor['source'],
+                  **({'_declared_validity': sponsor_declared} if sponsor_declared else {})},
                  sponsor.get('reviewed_at') or partner_verified)
     for startup in research['startups']:
 
