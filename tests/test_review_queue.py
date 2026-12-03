@@ -495,6 +495,61 @@ class BuildTests(FixtureCase):
                  if e["kind"] == "startup-lead"}
         self.assertEqual(leads, {"co2-ai"})
 
+    def test_harvest_artifacts_are_not_startup_leads(self):
+        # #1083: three artifact shapes rejected in agent review —
+        # a subdomain token as the company name (app.finvoice.co),
+        # an OCR-mangled duplicate of a separately leaded company
+        # ("ApoIIo.io" for Apollo), and legacy mega-cap names from
+        # investor portfolio walls (AOL, Apple). A real lead on the
+        # same listings still queues.
+        rows = [
+            {"partner": "StartX", "kind": "companies",
+             "name": "app",
+             "candidate_url": "https://app.finvoice.co",
+             "source_url": "https://startx.com/companies"},
+            {"partner": "SV Angel", "kind": "companies",
+             "name": "ApoIIo.io",
+             "candidate_url": "https://www.apollo.io",
+             "source_url": "https://svangel.com/portfolio"},
+            {"partner": "SV Angel", "kind": "companies",
+             "name": "Apollo",
+             "candidate_url": "https://www.apollo.io",
+             "source_url": "https://svangel.com/portfolio"},
+            {"partner": "Kleiner Perkins", "kind": "companies",
+             "name": "AOL",
+             "candidate_url": "https://www.aol.com",
+             "source_url": "https://www.kleinerperkins.com/portfolio"},
+            {"partner": "Matrix", "kind": "companies",
+             "name": "Apple",
+             "candidate_url": "https://www.apple.com",
+             "source_url": "https://matrix.vc/portfolio"},
+            {"partner": "StartX", "kind": "companies",
+             "name": "Finvoice",
+             "candidate_url": "https://app.finvoice.co",
+             "source_url": "https://startx.com/companies"},
+        ]
+        write_json(self.artifact / "latest-profiles.json",
+                   {"candidates": rows})
+        _, added, _ = self.build()
+        leads = {e["subject_key"] for e in added
+                 if e["kind"] == "startup-lead"}
+        self.assertEqual(leads, {"apollo", "finvoice"})
+
+    def test_subdomain_and_megacap_units(self):
+        self.assertTrue(queue_mod.is_subdomain_token_name(
+            "app", ["https://app.finvoice.co"]))
+        self.assertTrue(queue_mod.is_subdomain_token_name(
+            "Portal", ["https://example.com/portal"]))
+        self.assertFalse(queue_mod.is_subdomain_token_name(
+            "Finvoice", ["https://app.finvoice.co"]))
+        self.assertFalse(queue_mod.is_subdomain_token_name(
+            "App Academy", ["https://www.appacademy.io"]))
+        self.assertTrue(queue_mod.is_legacy_megacap("Apple"))
+        self.assertTrue(queue_mod.is_legacy_megacap("AOL"))
+        self.assertFalse(queue_mod.is_legacy_megacap("Applecart"))
+        self.assertEqual(queue_mod.confusable_key("apoiio-io"), "apollo")
+        self.assertEqual(queue_mod.confusable_key("apollo"), "apollo")
+
     def test_is_ui_label_unit(self):
         self.assertTrue(queue_mod.is_ui_label("Full Profile"))
         self.assertTrue(queue_mod.is_ui_label("( FULL PROFILE )"))
