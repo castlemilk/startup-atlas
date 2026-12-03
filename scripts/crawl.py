@@ -971,6 +971,48 @@ class TerriaAuthorMarkup:
         return None
 
 
+_SRCSET_SPACE = ' \t\n\f\r'
+_SRCSET_URL = re.compile(r'[^ \t\n\f\r]+')
+_SRCSET_DESCRIPTOR = re.compile(r'(?:[0-9]+w|(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?x)')
+
+
+def logo_srcset_urls(value):
+    """Yield at most eight URL tokens; commas inside a URL are not separators.
+
+    This is a conservative subset of HTML srcset parsing for logo evidence,
+    not browser image selection. Keep the previous no-data-srcset policy.
+    """
+    if 'data:' in value.lower():
+        return
+    pos = 0
+    for _ in range(8):
+        while pos < len(value) and value[pos] in _SRCSET_SPACE + ',':
+            pos += 1
+        match = _SRCSET_URL.match(value, pos)
+        if not match:
+            return
+        raw = match[0]
+        pos = match.end()
+        if raw.endswith(','):
+            yield raw.rstrip(',')
+            continue
+        start = pos
+        parens = 0
+        while pos < len(value):
+            char = value[pos]
+            if char == ',' and not parens:
+                break
+            if char == '(':
+                parens += 1
+            elif char == ')' and parens:
+                parens -= 1
+            pos += 1
+        descriptor = value[start:pos].strip(_SRCSET_SPACE)
+        if not descriptor or _SRCSET_DESCRIPTOR.fullmatch(descriptor):
+            yield raw
+        pos += 1
+
+
 class PageParser(HTMLParser):
     def __init__(self,base,*,company_locations=False):
         super().__init__(convert_charrefs=True); self.base=base; self.meta={}; self.links=[]; self.headings=[]
@@ -1256,16 +1298,18 @@ class PageParser(HTMLParser):
         if not self._hidden and tag=='img' and re.search(r'logo', ' '.join((a.get('class',''),a.get('id',''),a.get('alt',''))),re.I):
             evidence={'in_header_or_nav':bool(self._brand_regions),'home_link':any(self._anchor_homes),'in_footer':self._footer_depth>0,'alt':a.get('alt','')[:160]}
             def add_logo(raw):
-                if raw and len(self.logo_images)<200: self.logo_images.append({'url':urljoin(self.base,raw),**evidence})
+                if not raw or len(self.logo_images) >= 200:
+                    return
+                try:
+                    resolved = urljoin(self.base, raw)
+                except ValueError:
+                    return  # Malformed URL observations should not discard the page.
+                self.logo_images.append({'url':resolved,**evidence})
             for attr in ('data-src','data-lazy-src','data-original','src'):
                 add_logo(a.get(attr,''))
-            # Ignore data-URI srcsets entirely: commas in embedded data are not separators.
             for attr in ('data-srcset','srcset'):
-                value=a.get(attr,'')
-                if 'data:' in value.lower(): continue
-                for option in value.split(',')[:8]:
-                    parts=option.strip().split()
-                    if parts: add_logo(parts[0])
+                for url in logo_srcset_urls(a.get(attr,'')):
+                    add_logo(url)
         if tag=='script':
             self._hidden+=1
             if self._hidden==1 and a.get('type','').lower()=='application/ld+json':
