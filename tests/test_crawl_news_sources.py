@@ -896,3 +896,98 @@ class AgriDigitalNewsroomReplayTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class AbridgeSitemapReplayTests(unittest.TestCase):
+    origin = 'https://www.abridge.com'
+    listing = origin + '/blog?type=press'
+    sitemap = origin + '/sitemap.xml'
+    c = origin + '/press-release/series-c-150'
+    d = origin + '/press-release/series-d'
+    e = origin + '/blog/series-e'
+    a1 = origin + '/press-release/abridge-secures-12-5m-in-funding'
+    b = origin + '/press-release/abridge-raises-30m-to-accelerate-adoption-of-its-proven-generative-ai-solution-across-u-s-healthcare-systems'
+
+    def xml(self, urls):
+        return ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+                ''.join(f'<url><loc>{url}</loc><lastmod>2026-12-02</lastmod></url>' for url in urls) +
+                '</urlset>').encode()
+
+    def replay(self, xml, *, follow=2, source_id='abridge-news',
+               website=None, listing_body=b'<h1>Recent announcements</h1>',
+               listing_final=None, sitemap_final=None, content_type='application/xml; charset=utf-8',
+               redirect=None):
+        calls = []
+        case = self
+        class Offline:
+            def request(self, url, host, **kwargs):
+                calls.append((url, host))
+                if url == case.listing:
+                    return 200, {'Content-Type': 'text/html'}, listing_body, listing_final or url
+                if url == case.sitemap:
+                    assert kwargs['accept'] == 'application/xml,text/xml'
+                    if redirect:
+                        kwargs['redirect_guard'](redirect)
+                    return 200, {'Content-Type': content_type}, xml, sitemap_final or url
+                assert url == case.c
+                return 200, {'Content-Type': 'text/html'}, b'<title>Abridge raises a Series C</title>', url
+        out = crawl.crawl_startup_news(
+            {'sources':[{'id':source_id,'name':'Abridge','url':self.listing}]},
+            types.SimpleNamespace(only=[], limit=1, follow=follow), Offline(),
+            startups=[{'name':'Abridge','website':website or self.origin,
+                       'funding_rounds':[{'source':self.e}]}])
+        return out, calls
+
+    def test_archive_uses_unused_slot_and_keeps_only_unvisited_finance_urls(self):
+        noise = [
+            self.e, self.e + '-media-recap', self.origin + '/blog/beckers-series-e',
+            self.origin + '/blog/abridge-raises-30m-for-charity',
+            self.origin + '/press-release/otherco-raises-30m-in-funding',
+            self.origin + '/press-release/series-z',
+            'https://evil.example/press-release/series-f', self.origin + '/platform/series-f',
+            self.origin + '/blog/series-f?preview=true', self.origin + '/blog/%73eries-f',
+            self.origin + '/blog/series-f#more', self.origin + '/blog/../series-f',
+        ]
+        result, calls = self.replay(self.xml([self.a1,self.b,self.c,self.d,self.e]+noise),follow=1)
+        self.assertEqual(calls, [(self.listing, 'www.abridge.com'), (self.sitemap, 'www.abridge.com')])
+        self.assertEqual(result['candidates'], [])
+        self.assertEqual(result['results'][0]['archive_sitemap']['lead_count'], 5)
+        leads = result['archive_review_leads']
+        self.assertEqual([c['url'] for c in leads], [self.a1,self.b,self.c,self.d,self.e])
+        self.assertEqual([c['already_recorded'] for c in leads], [False,False,False,False,True])
+        self.assertTrue(all(c['review_required'] and c['discovered_from']==self.sitemap
+                            and 'published_hint' not in c and 'amount_mentions' not in c for c in leads))
+
+    def test_existing_funding_follow_takes_precedence_and_zero_has_no_archive_fetch(self):
+        xml = self.xml([self.e])
+        out, calls = self.replay(xml, listing_body=b'<a href="/press-release/series-c-150">Series C funding</a>')
+        self.assertEqual(calls, [(self.listing, 'www.abridge.com'), (self.c, 'www.abridge.com')])
+        self.assertEqual([c['url'] for c in out['candidates']], [self.c])
+        self.assertNotIn('archive_sitemap', out['results'][0])
+        for context in ({'follow':0}, {'source_id':'wrong-id'}, {'website':'https://other.example'},
+                        {'listing_final':self.origin+'/blog'}):
+            with self.subTest(context=context):
+                out, calls = self.replay(xml, **context)
+                self.assertEqual(calls, [(self.listing, 'www.abridge.com')])
+                self.assertEqual(out['archive_review_leads'], [])
+
+    def test_rejects_redirects_non_xml_oversized_and_nested_indexes(self):
+        xml = self.xml([self.e])
+        invalid = [
+            (xml, {'sitemap_final':self.origin+'/elsewhere.xml'}),
+            (xml, {'redirect':self.origin+'/different.xml'}),
+            (xml, {'content_type':'text/html'}),
+            (b'<!DOCTYPE urlset [<!ENTITY d "https://elsewhere.example">]>'+xml, {}),
+            (xml.decode().encode('utf-16'), {}),
+            (b' ' * crawl.ABRIDGE_SITEMAP_LIMIT+xml, {}),
+            (self.xml([self.e]*(crawl.ABRIDGE_SITEMAP_URL_LIMIT+1)), {}),
+            (xml[:-7], {}),
+            (b'<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap>'
+             b'<loc>https://www.abridge.com/nested.xml</loc></sitemap></sitemapindex>', {}),
+        ]
+        for body, kwargs in invalid:
+            with self.subTest(kwargs=kwargs, body=body[:75]):
+                out, calls = self.replay(body, **kwargs)
+                self.assertEqual(len(calls), 2)
+                self.assertEqual(out['archive_review_leads'], [])
+                self.assertEqual(out['results'][0]['archive_sitemap']['status'], 'skipped')
