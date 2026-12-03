@@ -7259,6 +7259,17 @@
       "logo_source": "https://www.privateequitymedia.com.au/news/investment-activity/robotics-data-analysis-attracts-45m-in-pre-seed-fu/"
     },
     {
+      "id": "person:joe-lonsdale",
+      "canonical_id": "person:joe-lonsdale",
+      "aliases": [],
+      "kind": "person",
+      "name": "Joe Lonsdale",
+      "source": "https://www.prweb.com/releases/relationship-intelligence-platform-affinity-hires-four-new-vice-presidents-809948544.html",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:joe-papp",
       "canonical_id": "person:joe-papp",
       "aliases": [],
@@ -10314,7 +10325,15 @@
       "source": "https://www.affinity.co/blog/forbes-30-under-30-ray-zhou-shubham-goel",
       "website": "",
       "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/ray-zhou.png",
-      "logo_source": "https://thestartupconference.com/speakers/ray-zhou/"
+      "logo_source": "https://thestartupconference.com/speakers/ray-zhou/",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by seed investor Pear VC)",
+          "url": "https://www.linkedin.com/in/ray-zhou-02524761/",
+          "source": "https://pear.vc/companies/affinity/",
+          "reviewed_at": "2026-12-03"
+        }
+      ]
     },
     {
       "id": "person:renaud-joannes-boyau",
@@ -14902,7 +14921,45 @@
       "name": "Affinity",
       "summary": "Relationship-intelligence CRM that helps private capital firms and dealmakers turn their networks into deal flow.",
       "website": "https://www.affinity.co/",
-      "source": "https://pear.vc/companies/affinity/",
+      "source": "https://www.prweb.com/releases/relationship-intelligence-platform-affinity-hires-four-new-vice-presidents-809948544.html",
+      "founded_year": 2014,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.affinity.co/press-release/affinitys-ai-powered-relationship-intelligence-transforms-investment-landscape-strengthening-deals-portfolio-management-investor-relations",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "founded",
+          "label": "Founded",
+          "value": "2014",
+          "source": "https://www.affinity.co/press-release/affinitys-ai-powered-relationship-intelligence-transforms-investment-landscape-strengthening-deals-portfolio-management-investor-relations",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "early-financing-history",
+          "label": "Pre-seed and seed backing",
+          "value": "Pear VC reports joining the pre-seed and bringing 8VC into the later seed. The source does not give an announcement date or round amount for either.",
+          "source": "https://pear.vc/companies/affinity/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Affinity)",
+          "url": "https://www.linkedin.com/company/project-affinity",
+          "source": "https://www.affinity.co/",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "label": "X (linked by Affinity)",
+          "url": "https://x.com/affinity__crm",
+          "source": "https://www.affinity.co/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -21267,6 +21324,32 @@
     }
   ],
   "edges": [
+    {
+      "from": "partner:8vc",
+      "to": "startup:affinity",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://pear.vc/companies/affinity/",
+      "round_id": "affinity-2017-series-a",
+      "validity": {
+        "valid_from": "2017-05-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
     {
       "from": "partner:accel",
       "to": "startup:fluency",
@@ -28069,6 +28152,32 @@
       "stale": false
     },
     {
+      "from": "partner:menlo-ventures",
+      "to": "startup:affinity",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.affinity.co/press-release/affinity-rings-up-80m-in-series-c-funding-to-bring-relationship-intelligence-to-dealmakers",
+      "round_id": "affinity-2021-series-c",
+      "validity": {
+        "valid_from": "2021-09-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:mitsui-co",
       "to": "startup:wise",
       "kind": "participated_in",
@@ -29002,6 +29111,84 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:pear",
+      "to": "startup:affinity",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://pear.vc/companies/affinity/",
+      "round_id": "affinity-2017-series-a",
+      "validity": {
+        "valid_from": "2017-05-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:pear",
+      "to": "startup:affinity",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.affinity.co/blog/series-b-and-beyond",
+      "round_id": "affinity-2019-series-b",
+      "validity": {
+        "valid_from": "2019-02-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:pear",
+      "to": "startup:affinity",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.affinity.co/press-release/affinity-rings-up-80m-in-series-c-funding-to-bring-relationship-intelligence-to-dealmakers",
+      "round_id": "affinity-2021-series-c",
+      "validity": {
+        "valid_from": "2021-09-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:pear",
@@ -46363,6 +46550,83 @@
       }
     },
     {
+      "from": "person:joe-lonsdale",
+      "to": "person:ray-zhou",
+      "kind": "co_founder",
+      "description": "Co-founder of Affinity",
+      "source": "https://www.prweb.com/releases/relationship-intelligence-platform-affinity-hires-four-new-vice-presidents-809948544.html",
+      "startup_id": "startup:affinity",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:joe-lonsdale",
+      "to": "person:shubham-goel",
+      "kind": "co_founder",
+      "description": "Co-founder of Affinity",
+      "source": "https://www.prweb.com/releases/relationship-intelligence-platform-affinity-hires-four-new-vice-presidents-809948544.html",
+      "startup_id": "startup:affinity",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:joe-lonsdale",
+      "to": "startup:affinity",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.prweb.com/releases/relationship-intelligence-platform-affinity-hires-four-new-vice-presidents-809948544.html",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:joe-papp",
       "to": "startup:anthro-energy",
       "kind": "founded",
@@ -53118,7 +53382,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53143,7 +53407,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54527,7 +54791,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -61275,6 +61539,68 @@
       "note": "The issuer describes Ally Bridge Group as lead and Alpha Wave as co-lead. Brandon Capital confirms its participation. The release says the round had closed by announcement; there is no separately confirmed legal close day. The unnamed sovereign wealth fund and other unnamed shareholders are not resolved."
     },
     {
+      "startup_id": "startup:affinity",
+      "id": "affinity-2017-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2017-05-18",
+      "amount": 13500000,
+      "currency": "USD",
+      "amount_text": "US$13.5 million",
+      "source": "https://pear.vc/companies/affinity/",
+      "participants": [
+        "Sway Ventures",
+        "Pear Ventures",
+        "Great Oaks Venture Capital",
+        "Western Technology Investment"
+      ],
+      "note": "Pear confirms the stage, amount, 8VC lead and its own participation. May 18 is the contemporaneous public reporting date, not a closing date. This is distinct from the earlier pre-seed and seed.",
+      "lead_investor": "8VC"
+    },
+    {
+      "startup_id": "startup:affinity",
+      "id": "affinity-2019-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2019-02-13",
+      "amount": 26500000,
+      "currency": "USD",
+      "amount_text": "US$26.5 million",
+      "source": "https://www.affinity.co/blog/series-b-and-beyond",
+      "participants": [
+        "MassMutual Ventures",
+        "Pear Ventures",
+        "Lars Dalgaard"
+      ],
+      "note": "The founders name both co-leads and the three disclosed participants. February 13 is the contemporaneous announcement reporting date, not the later blog update or a closing date.",
+      "lead_investors": [
+        "Advance Venture Partners",
+        "Sway Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:affinity",
+      "id": "affinity-2021-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2021-09-09",
+      "amount": 80000000,
+      "currency": "USD",
+      "amount_text": "US$80 million",
+      "source": "https://www.affinity.co/press-release/affinity-rings-up-80m-in-series-c-funding-to-bring-relationship-intelligence-to-dealmakers",
+      "participants": [
+        "Advance Venture Partners",
+        "Sprints Capital",
+        "Pear Ventures",
+        "Sway Ventures",
+        "MassMutual Ventures",
+        "Teamworthy Ventures",
+        "Brian N. Sheth (ECT Capital Partners)"
+      ],
+      "note": "The original issuer newswire announcement was September 9, 2021. The founders’ blog was updated later; neither the update nor separately reported lifetime funding is another round. Brian N. Sheth / ECT is retained as one disclosed participant entry.",
+      "lead_investor": "Menlo Ventures"
+    },
+    {
       "startup_id": "startup:agicap",
       "id": "agicap-2019-seed",
       "stage": "Seed",
@@ -64645,6 +64971,41 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:affinity",
+      "title": "Affinity — Series A",
+      "url": "https://pear.vc/companies/affinity/",
+      "published_on": "2017-05-18",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:affinity",
+      "title": "Affinity Series A reported with beta launch",
+      "url": "https://techcrunch.com/2017/05/18/for-investors-seeking-a-purpose-built-crm-toolkit-affinity-raised-13-5-million-to-get-you-covered/",
+      "published_on": "2017-05-18",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:affinity",
+      "title": "Affinity Series B announcement covered by VentureBeat",
+      "url": "https://venturebeat.com/technology/affinity-raises-26-5-million-to-manage-relationships-with-machine-learning",
+      "published_on": "2019-02-13",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:affinity",
+      "title": "Affinity — Series B",
+      "url": "https://www.affinity.co/blog/series-b-and-beyond",
+      "published_on": "2019-02-13",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:affinity",
+      "title": "Affinity announces Series C",
+      "url": "https://www.affinity.co/press-release/affinity-rings-up-80m-in-series-c-funding-to-bring-relationship-intelligence-to-dealmakers",
+      "published_on": "2021-09-09",
+      "kind": "news"
+    },
+    {
       "startup_id": "startup:agicap",
       "title": "Agicap announces €45 million Series C",
       "url": "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
@@ -66934,6 +67295,7 @@
     "lead_investor 'Abingworth' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Advance Venture Partners' for round affinity-2019-series-b (Affinity) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Airbus Ventures' for round q-ctrl-2021-series-b (Q-CTRL) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Alkeon Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Allectus Capital' for round diraq-initial-series-a (Diraq) has no matching partner lead; led_round edge skipped",
@@ -67009,6 +67371,7 @@
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round a-cloud-guru-2019-growth-equity (A Cloud Guru) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Sway Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round revolut-2020-series-d (Revolut) has no matching partner lead; led_round edge skipped",
@@ -67043,6 +67406,7 @@
     "participant 'Adage Capital Management' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Adcock Private Equity' for round skykraft-2021-december-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
     "participant 'Admiralty Capital Group' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
+    "participant 'Advance Venture Partners' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Affinity Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'AfterWork Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Air Street Capital' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
@@ -67086,6 +67450,7 @@
     "participant 'Breakthrough Victoria' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Brian N. Sheth (ECT Capital Partners)' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Brick & Mortar Ventures' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'British Business Bank' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -67174,6 +67539,7 @@
     "participant 'Global Founders Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi Partners' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gravity VC' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Great Oaks Venture Capital' for round affinity-2017-series-a (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Great Southern Bank' for round constantinople-2023-seed (Constantinople) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks Capital' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
@@ -67238,6 +67604,7 @@
     "participant 'Kima Ventures' for round agicap-2019-seed (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round wise-2012-seed (Wise) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lars Dalgaard' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifepoint Health' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round arlula-2023-lockheed-strategic (Arlula) has no matching partner lead; participated_in edge skipped",
@@ -67254,6 +67621,8 @@
     "participant 'Main Sequence Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Malcolm Turnbull' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Mass General Brigham Artificial Intelligence and Digital Innovation Fund (AIDIF)' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'MassMutual Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
+    "participant 'MassMutual Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Mastercard' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Mayo Clinic' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercedes-Benz' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -67377,12 +67746,15 @@
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Sprint Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sprints Capital' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Summit Partners' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Sunsuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Superhero Capital' for round cactos-2022-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Susquehanna International Group (SIG)' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sway Ventures' for round affinity-2017-series-a (Affinity) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sway Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'SymBiosis' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
@@ -67393,6 +67765,7 @@
     "participant 'TIAA Ventures' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'TRaCE' for round countercurrent-2026-02-pre-seed (CounterCurrent) has no matching partner lead; participated_in edge skipped",
     "participant 'TSG Consumer Partners' for round revolut-2020-series-d (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Teamworthy Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Tenacious Ventures' for round goterra-2023-bridge (Goterra) has no matching partner lead; participated_in edge skipped",
@@ -67444,6 +67817,7 @@
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'W23' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Washington University in St. Louis' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Western Technology Investment' for round affinity-2017-series-a (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Whistler Capital' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Wittington Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital Group' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
