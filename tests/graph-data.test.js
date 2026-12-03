@@ -1429,3 +1429,22 @@ test('AgriDigital keeps equity, government grant and mixed capital distinct', as
     assert.ok(founder.socials.some(row => row.url === 'https://au.linkedin.com/in/' + slug && row.source));
   }
 });
+
+test('Athena’s three AUD rounds exclude REA’s minority stake and unresolved early financing', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:athena-home-loans';
+  const company = indexCompanies(graph).get(id);
+  assert.deepEqual([company.country, company.city], ['AU', 'Sydney']);
+  const rounds = graph.funding_rounds.filter(row => row.startup_id === id);
+  assert.deepEqual(rounds.map(row => [row.stage, row.announced_on, row.amount, row.currency]), [
+    ['Series B', '2018-11-26', 25000000, 'AUD'],
+    ['Series C', '2019-10-22', 70000000, 'AUD'],
+    ['Series D', '2021-05-12', 90000000, 'AUD'],
+  ]);
+  assert.deepEqual(rounds[1].lead_investors, ['Square Peg Capital', 'Airtree Ventures', 'Hostplus']);
+  assert.ok(rounds.every(row => comparableEvent(row, 'funding') && row.valuation === undefined));
+  const entity = graph.entities.find(row => row.id === id);
+  const stake = entity.profile_facts.find(row => row.key === 'rea-group-minority-stake');
+  assert.match(stake.value, /19\.9%.*A\$60 million.*31 October 2024/);
+  assert.ok(!rounds.some(row => row.amount === 60000000 || row.amount === 62000000));
+});

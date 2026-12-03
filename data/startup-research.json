@@ -12904,7 +12904,85 @@
         }
       ],
       "founded_year": 2017,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "hq_city": "Sydney",
+      "hq_country": "Australia",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://announcements.asx.com.au/asxpdf/20250613/pdf/06kq737lq9pv6x.pdf#page=88",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "rea-group-minority-stake",
+          "label": "REA Group minority investment",
+          "value": "REA Group acquired 19.9% of Athena Financial Pty Ltd for A$60 million on 31 October 2024. This is the amount REA paid for the stake, not a disclosed company valuation or confirmed capital proceeds for Athena.",
+          "source": "https://cdn.rea-group.com/wp-content/uploads/2025/08/06082640/Annual-Report-to-shareholders-2025.pdf#page=148",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "athena-home-loans-2018-series-b",
+          "stage": "Series B",
+          "announced_on": "2018-11-26",
+          "amount": 25000000,
+          "currency": "AUD",
+          "amount_text": "A$25 million",
+          "source": "https://www.squarepeg.vc/blog/investment-notes-athena-home-loans",
+          "note": "Date is the public report retained on Athena’s website (https://www.athena.com.au/learn/ex-nab-home-loan-disruptors-score-25-million-from-square-peg-hostplus-and-airtree), not a legal close date.",
+          "lead_investor": "Square Peg Capital",
+          "participants": [
+            "Hostplus",
+            "Airtree Ventures"
+          ],
+          "stage_normalised": "Series B"
+        },
+        {
+          "id": "athena-home-loans-2019-series-c",
+          "stage": "Series C",
+          "announced_on": "2019-10-22",
+          "amount": 70000000,
+          "currency": "AUD",
+          "amount_text": "A$70 million",
+          "source": "https://www.athena.com.au/learn/home-loan-disruptor-athena-breaks-australian-investment-record",
+          "note": "Date is the issuer’s public disclosure. The release body distinguishes the three lead investors from other named participants; transaction counsel corroborates the AUD amount: https://legalvision.com.au/wp-content/uploads/2023/12/LegalVision-Capital-Raising-Capability-Statement.pdf#page=3",
+          "lead_investors": [
+            "Square Peg Capital",
+            "Airtree Ventures",
+            "Hostplus"
+          ],
+          "participants": [
+            "AustralianSuper",
+            "Salesforce Ventures",
+            "NAB Ventures"
+          ],
+          "stage_normalised": "Series C"
+        },
+        {
+          "id": "athena-home-loans-2021-series-d",
+          "stage": "Series D",
+          "announced_on": "2021-05-12",
+          "amount": 90000000,
+          "currency": "AUD",
+          "amount_text": "A$90 million",
+          "source": "https://legalvision.com.au/wp-content/uploads/2023/12/LegalVision-Capital-Raising-Capability-Statement.pdf#page=3",
+          "note": "Date is the public report (https://www.brokerdaily.au/lender/15636-athena-announces-90m-funding-round), not a legal close date. Issuer counsel confirms the currency, amount and listed investor roles.",
+          "lead_investor": "Square Peg Capital",
+          "participants": [
+            "Airtree Ventures",
+            "Macquarie Bank",
+            "AustralianSuper",
+            "Hostplus",
+            "Sunsuper",
+            "Salesforce Ventures",
+            "Apex Capital"
+          ],
+          "stage_normalised": "Series D"
+        }
+      ]
     },
     {
       "name": "atopile",
