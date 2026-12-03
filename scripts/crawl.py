@@ -23,6 +23,7 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, unquote, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, HTTPRedirectHandler, build_opener
+from xml.etree import ElementTree
 
 try:
     from scripts import currency as _currency
@@ -3410,6 +3411,82 @@ def _baraja_archive_links(body, page):
     return links
 
 
+
+ABRIDGE_NEWS_LISTING = 'https://www.abridge.com/blog?type=press'
+ABRIDGE_NEWS_SITEMAP = 'https://www.abridge.com/sitemap.xml'
+ABRIDGE_SITEMAP_LIMIT = 128 * 1024
+ABRIDGE_SITEMAP_URL_LIMIT = 1500
+ABRIDGE_SITEMAP_LEAD_LIMIT = 12
+_SITEMAP_NS = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+_ABRIDGE_ARTICLE_URL = re.compile(
+    r'https://www\.abridge\.com/(?:blog|press-release)/([a-z0-9][a-z0-9-]{0,179})')
+_ABRIDGE_SERIES_SLUG = re.compile(r'series-[a-h](?:-\d{1,4})?')
+_ABRIDGE_RAISE_PREFIX = re.compile(r'abridge-(?:raises|secures)-\d{1,4}(?:-\d{1,3})?m-')
+_ABRIDGE_SERIES_B_SLUG = ('abridge-raises-30m-to-accelerate-adoption-of-'
+                         'its-proven-generative-ai-solution-across-u-s-healthcare-systems')
+
+
+def _abridge_funding_slug(slug):
+    if slug == _ABRIDGE_SERIES_B_SLUG or _ABRIDGE_SERIES_SLUG.fullmatch(slug):
+        return True
+    return (_ABRIDGE_RAISE_PREFIX.match(slug) is not None
+            and NEWS_PRIORITY.search(slug.replace('-', ' ')) is not None
+            and bool({'funding','investment','round'} & set(slug.split('-'))))
+
+
+def _abridge_sitemap_links(body):
+    """Read bounded URL leads, not dates, article content or funding facts."""
+    if len(body) > ABRIDGE_SITEMAP_LIMIT:
+        raise CrawlError('Abridge sitemap exceeds archive size limit')
+    xml = body.decode('utf-8-sig')
+    if '<!' in xml or '\x00' in xml:
+        raise CrawlError('Abridge sitemap contains unsupported XML markup')
+    try:
+        root = ElementTree.fromstring(xml)
+    except ElementTree.ParseError as exc:
+        raise CrawlError('Abridge sitemap is not valid XML') from exc
+    if root.tag != _SITEMAP_NS+'urlset' or len(root) > ABRIDGE_SITEMAP_URL_LIMIT:
+        raise CrawlError('Abridge sitemap is not a bounded URL set')
+    seen = set()
+    leads = []
+    for row in root:
+        if row.tag != _SITEMAP_NS+'url':
+            continue
+        locations = row.findall(_SITEMAP_NS+'loc')
+        if len(locations) != 1 or len(locations[0]):
+            continue
+        url = (locations[0].text or '').strip()
+        match = _ABRIDGE_ARTICLE_URL.fullmatch(url)
+        if not match or url in seen or not _abridge_funding_slug(match[1]):
+            continue
+        seen.add(url)
+        leads.append({'url':url, 'slug':match[1]})
+        if len(leads) >= ABRIDGE_SITEMAP_LEAD_LIMIT:
+            break
+    return leads
+
+
+def _abridge_sitemap_observation(transport, host):
+    """Spend one otherwise-unused follow slot; never follow sitemap URLs."""
+    def reject_redirect(url):
+        raise CrawlError('Abridge sitemap redirects are not allowed')
+
+    try:
+        status, headers, body, final = transport.request(
+            ABRIDGE_NEWS_SITEMAP, host, accept='application/xml,text/xml',
+            redirect_guard=reject_redirect)
+        if final != ABRIDGE_NEWS_SITEMAP or status != 200:
+            raise CrawlError('Abridge sitemap did not return directly with status 200')
+        ctype = headers.get('Content-Type','').split(';',1)[0].strip().lower()
+        if ctype not in {'application/xml','text/xml'}:
+            raise CrawlError('Abridge sitemap response is not XML')
+        leads = _abridge_sitemap_links(body)
+        return {'url':final,'status':'ok','checked_at':utc_now(),'lead_count':len(leads)}, leads
+    except (CrawlError, ValueError) as exc:
+        return {'url':ABRIDGE_NEWS_SITEMAP, 'status':'skipped','checked_at':utc_now(),
+                'reason':str(exc)}, []
+
+
 def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None):
     """Discover dated, source-attributed candidates; never publish extracted claims."""
     sources=registry['sources']
@@ -3437,6 +3514,7 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
     for entry in sources:
         host=urlsplit(entry['url']).hostname
         page=fetch(entry['url'],host,archive=entry['id']=='baraja-news'); pages=[page]; selected=[]
+        sitemap = None
         for lead in page.pop('archive_review_links', []):
             recorded = recorded_urls.get(_canonical_recorded_url(lead['url']))
             archive_review_leads.append({**lead, 'source_id': entry['id'],
@@ -3458,6 +3536,18 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 score=(4 if NEWS_PRIORITY.search(text) else 0)+(2 if entry['name'].casefold() in label.casefold() else 0)+(1 if NEWS_SERIES.search(text) else 0)
                 ranked.append((score,position,{'url':clean,'title':label[:200]}))
             selected=[item for _,_,item in sorted(ranked,key=lambda row:(-row[0],row[1]))[:args.follow]]
+            # The exact approved Abridge listing dropped all historical round
+            # links; its own sitemap lists them. Never displace a normal follow.
+            if (not selected and args.follow > 0 and entry['id']=='abridge-news'
+                    and entry['name']=='Abridge' and entry['url']==page['final_url']==ABRIDGE_NEWS_LISTING
+                    and startup_index.get('abridge')==('Abridge','abridge.com')):
+                sitemap, leads = _abridge_sitemap_observation(transport,host)
+                for lead in leads:
+                    recorded = recorded_urls.get(_canonical_recorded_url(lead['url']))
+                    archive_review_leads.append({**lead, 'source_id': entry['id'],
+                        'discovered_from': sitemap['url'], 'checked_at': sitemap['checked_at'],
+                        'acquisition': 'issuer-sitemap-funding-slug', 'review_required': True,
+                        'already_recorded': recorded is not None})
             for target in selected:
                 article=fetch(target['url'],host); pages.append(article)
                 if article['status']!='ok': continue
@@ -3481,7 +3571,10 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                     candidate['already_recorded_as']=recorded['recorded_as']
                     candidate['already_recorded_for']=recorded['startup']
                 candidates.append(candidate)
-        results.append({'name':entry['name'],'url':entry['url'],'pages':pages})
+        result = {'name':entry['name'],'url':entry['url'],'pages':pages}
+        if sitemap is not None:
+            result['archive_sitemap'] = sitemap
+        results.append(result)
         if progress: progress.source_done(args.mode,entry['name'],failed=page['status']!='ok',candidates=len(candidates),error=page.get('reason'))
         print(f"[{len(results)}/{len(sources)}] {entry['name']}: {page['status']}; {len(selected)} articles",file=sys.stderr)
     return {'version':1,'mode':'news','generated_at':utc_now(),'results':results,'candidates':candidates,
