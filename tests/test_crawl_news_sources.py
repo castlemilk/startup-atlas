@@ -337,6 +337,23 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.amboss.com/us/newsroom'},
     {'id': 'affinity-news', 'name': 'Affinity',
      'url': 'https://www.affinity.co/blog'},
+    # Twentieth #82 expansion, verified live on 2026-12-03 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Wise's official newsroom releases archive carries
+    # dated first-party releases current to 2 Dec 2026 (Banco do
+    # Brasil / Wise Platform); Synthesia's company-news blog
+    # category carries its own dated announcements, including
+    # "Synthesia raises $200 million Series E at $4 billion
+    # valuation" (26 Jan 2026) — the same blog shape as the Attio,
+    # Partly and Affinity entries above; UiPath's official
+    # investor-relations news listing carries its dated press
+    # releases (financial results, partnerships, product launches).
+    {'id': 'wise-news', 'name': 'Wise',
+     'url': 'https://newsroom.wise.com/en-UKI/releases/'},
+    {'id': 'synthesia-news', 'name': 'Synthesia',
+     'url': 'https://www.synthesia.io/blog/category/synthesia'},
+    {'id': 'uipath-news', 'name': 'UiPath',
+     'url': 'https://ir.uipath.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
