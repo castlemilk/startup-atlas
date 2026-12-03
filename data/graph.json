@@ -12025,7 +12025,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Xavier Orr",
-      "source": "https://www.nasdaq.com/press-release/kkr-leads-us$68-million-series-b-funding-round-in-ai-leader-advanced-navigation-2022",
+      "source": "https://www.aicd.com.au/innovative-technology/disruptive-innovation/five-emerging-technologies-australian-boards.html",
       "website": "",
       "logo": "",
       "logo_source": "",
@@ -15298,6 +15298,60 @@
         "fx_rate": 0.662,
         "fx_date": "2026-11-21"
       },
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:anitron",
+      "canonical_id": "startup:anitron",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Anitron",
+      "summary": "Develops on-device AI that helps humanoid robots adapt to general-purpose tasks.",
+      "website": "https://anitron.com/",
+      "source": "https://anitron.com/",
+      "founded_year": 2024,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, New South Wales, Australia",
+          "source": "https://au.linkedin.com/company/anitron",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "founding-year",
+          "label": "Founding year",
+          "value": "2024, as reported by Anitron",
+          "source": "https://au.linkedin.com/company/anitron",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "abn-active-from",
+          "label": "ABN active from",
+          "value": "13 May 2025 for Anitron Pty Ltd",
+          "source": "https://abr.business.gov.au/ABN/View?abn=14687043929",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "early-financing",
+          "label": "Early financing",
+          "value": "In July 2025, Business News Australia reported that Xavier Orr had funded the company himself and was seeking a seed round. The interview did not confirm a completed external round.",
+          "source": "https://www.businessnewsaustralia.com/articles/advanced-navigation-founder-xavier-orr-returns-to-r-d-with-new-humanoid-robot-brain-venture-anitron.html",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (Anitron company profile)",
+          "url": "https://au.linkedin.com/company/anitron",
+          "source": "https://au.linkedin.com/company/anitron",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -55641,6 +55695,31 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://www.nasdaq.com/press-release/kkr-leads-us$68-million-series-b-funding-round-in-ai-leader-advanced-navigation-2022",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:xavier-orr",
+      "to": "startup:anitron",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.aicd.com.au/innovative-technology/disruptive-innovation/five-emerging-technologies-australian-boards.html",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
