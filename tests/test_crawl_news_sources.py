@@ -572,6 +572,20 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.procore.com/press'},
     {'id': 'accelo-news', 'name': 'Accelo',
      'url': 'https://www.accelo.com/blog'},
+    # Thirty-first #82 expansion, verified live on 2026-12-03 on
+    # the company's own domain (matching data/startup-research.json
+    # website): Cactos's /news listing ("Latest news and press
+    # releases") is a single first-party listing of dated releases
+    # carrying its own funding announcements, including "Cactos
+    # raises \u20ac12.5 million to expand battery storage across
+    # Europe", "Finnish startup Cactos raises over \u20ac26m to
+    # increase its battery energy storage system portfolio" and
+    # "Cactos raised 2.5 million in funding to address the energy
+    # transition". Also checked and deliberately not added in this
+    # pass: Abyss Solutions' /newsroom is a JS-rendered page whose
+    # static HTML carries no article links (the #356 pattern).
+    {'id': 'cactos-news', 'name': 'Cactos',
+     'url': 'https://cactos.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
