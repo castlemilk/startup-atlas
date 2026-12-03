@@ -48,7 +48,10 @@ or renamed, so old readers ignore the new fields):
   edges (``led_round`` / round ``participated_in``) derive theirs from
   the round itself: leading or joining a round is a completed event, so
   a round with a reviewed ``announced_on`` date yields ``historical``
-  with ``valid_from`` on that date; an undated round declares nothing.
+  with ``valid_from`` on that date; a round dated only by a coarse,
+  separately sourced ``event_on`` (year or year-month) whose period has
+  fully passed likewise yields ``historical`` but with no bounds, since
+  the precision cannot name a day; an undated round declares nothing.
   Founding edges (``founded`` and the derived ``co_founder``) derive
   theirs from the startup record: founding is likewise a completed
   event, so a reviewed ``founded_year`` in the past yields ``historical``
@@ -234,20 +237,55 @@ def _edge_validity(record, today):
             'superseded_by': superseded_by}
 
 
+def _event_on_period_passed(value, today):
+    """Whether a coarse ``event_on`` period has fully passed (#71).
+
+    Round records may date an event at year (``YYYY``) or year-month
+    (``YYYY-MM``) precision in ``event_on`` (with its own
+    ``event_on_source``) when no day-precision ``announced_on`` is
+    reviewed. The period counts as passed only once it has fully ended
+    — a current year or current month may still be in progress, and an
+    absent or unparseable value declares nothing.
+    """
+    if value is None:
+        return False
+    parts = str(value).strip().split('-')
+    try:
+        if len(parts) == 1:
+            return int(parts[0]) < today.year
+        if len(parts) == 2:
+            return (int(parts[0]), int(parts[1])) < (today.year, today.month)
+    except ValueError:
+        return False
+    return False
+
+
 def _round_validity(event, today):
     """Validity for a funding-round edge (#71).
 
     Leading or participating in a round is a completed event, not an
     ongoing relationship: when the reviewed round record carries an
     ``announced_on`` date, the edge is ``historical`` from that date.
-    An undated round declares nothing and keeps the explicit
-    ``unknown`` status — no date is invented for it.
+    A round dated only by a coarse ``event_on`` (year or year-month,
+    separately sourced) whose period has fully passed is likewise
+    ``historical``, but with no ``valid_from`` — the precision cannot
+    name a day, and a period-start bound would be an invented date,
+    the same rule founding edges follow. An undated round declares
+    nothing and keeps the explicit ``unknown`` status — no date is
+    invented for it.
     """
     announced = _as_date(event.get('announced_on'))
-    if announced is None:
-        return _edge_validity({}, today)
-    return {'valid_from': announced.isoformat(), 'valid_to': None,
-            'status': 'historical', 'superseded_by': None}
+    if announced is not None:
+        return {'valid_from': announced.isoformat(), 'valid_to': None,
+                'status': 'historical', 'superseded_by': None}
+    event_on = _as_date(event.get('event_on'))
+    if event_on is not None and event_on < today:
+        return {'valid_from': event_on.isoformat(), 'valid_to': None,
+                'status': 'historical', 'superseded_by': None}
+    if _event_on_period_passed(event.get('event_on'), today):
+        return {'valid_from': None, 'valid_to': None,
+                'status': 'historical', 'superseded_by': None}
+    return _edge_validity({}, today)
 
 
 def _offers_validity(offer):
