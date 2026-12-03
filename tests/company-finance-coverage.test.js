@@ -275,3 +275,17 @@ test('Diraq CTCP grant is non-equity and the CHIPS ceiling is not plottable proc
   assert.ok(!rounds.some(r => r.amount === 38000000));
   assert.match(company.profile_facts.find(f => f.key === 'chips-rd-award-ceiling').value,/up to US\$38 million/);
 });
+
+test('Avarni is selectable in Australia without guessing the 2022 round currency', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:avarni';
+  assert.ok(filterCompanies(graph.entities,indexCompanies(graph),{countries:['AU']}).some(c => c.id === id));
+  const [earlier,extension] = graph.funding_rounds.filter(r => r.startup_id === id);
+  assert.equal(earlier.announced_on,'2022-12-12');
+  assert.match(earlier.amount_text,/currency unspecified/);
+  assert.ok(!comparableEvent(earlier,'funding'));
+  assert.deepEqual([extension.announced_on,extension.amount,extension.currency,extension.stage_normalised],
+    ['2023-11-21',2500000,'AUD','Pre-Seed']);
+  assert.ok(comparableEvent(extension,'funding'));
+  assert.equal(graph.edges.filter(e => e.kind === 'founded' && e.to === id).length,3);
+});

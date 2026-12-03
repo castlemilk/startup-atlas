@@ -3744,7 +3744,15 @@
       "source": "https://www.mseq.vc/portfolio/avarni",
       "website": "",
       "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/anuj-paudel.png",
-      "logo_source": "https://www.mseq.vc/portfolio/avarni"
+      "logo_source": "https://www.mseq.vc/portfolio/avarni",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by investor AfterWork Ventures)",
+          "url": "https://www.linkedin.com/in/anuj-paudel",
+          "source": "https://www.afterwork.vc/articles/spotlight-on-misha-cajic-and-anuj-paudel-founders-of-decarbonisation-platform-avarni",
+          "reviewed_at": "2026-12-03"
+        }
+      ]
     },
     {
       "id": "person:arran-salerno",
@@ -11769,6 +11777,17 @@
       ]
     },
     {
+      "id": "person:tony-yammine",
+      "canonical_id": "person:tony-yammine",
+      "aliases": [],
+      "kind": "person",
+      "name": "Tony Yammine",
+      "source": "https://www.avarni.co/news-detail/avarni-raises-3m-to-speed-up-decarbonisation-efforts-with-the-worlds-largest-consultancies-and-enterprises",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:tristan-shannon",
       "canonical_id": "person:tristan-shannon",
       "aliases": [],
@@ -16143,6 +16162,30 @@
       "website": "https://www.avarni.co/",
       "source": "https://www.mseq.vc/portfolio/avarni",
       "founded_year": 2021,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, New South Wales, Australia",
+          "source": "https://aidirectory.industry.gov.au/organisation/avarni",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "historical-founding-team",
+          "label": "Founding team in 2022",
+          "value": "Avarni’s December 2022 announcement names Tony Yammine as co-founder and then-CEO alongside co-founders Misha Cajic and Anuj Paudel. It does not establish current executive roles.",
+          "source": "https://www.avarni.co/news-detail/avarni-raises-3m-to-speed-up-decarbonisation-efforts-with-the-worlds-largest-consultancies-and-enterprises",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (Avarni company profile)",
+          "url": "https://au.linkedin.com/company/avarni",
+          "source": "https://au.linkedin.com/company/avarni",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -27163,6 +27206,32 @@
     {
       "from": "partner:main-sequence",
       "to": "startup:avarni",
+      "kind": "led_round",
+      "description": "Led Funding round (stage not disclosed) round",
+      "source": "https://www.avarni.co/news-detail/avarni-raises-3m-to-speed-up-decarbonisation-efforts-with-the-worlds-largest-consultancies-and-enterprises",
+      "round_id": "avarni-2022-financing",
+      "validity": {
+        "valid_from": "2022-12-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:avarni",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.mseq.vc/portfolio/avarni",
@@ -27184,6 +27253,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:avarni",
+      "kind": "participated_in",
+      "description": "Participated in Pre-seed round",
+      "source": "https://www.avarni.co/news-detail/avarni-raises-2-5-million-extension-to-accelerate-pathway-to-net-zero-across-1-5-trillion-supply-chain-data",
+      "round_id": "avarni-2023-pre-seed-extension",
+      "validity": {
+        "valid_from": "2023-11-21",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:main-sequence",
@@ -35967,6 +36062,32 @@
     {
       "from": "person:anuj-paudel",
       "to": "person:misha-cajic",
+      "kind": "co_founder",
+      "description": "Co-founder of Avarni",
+      "source": "https://www.mseq.vc/portfolio/avarni",
+      "startup_id": "startup:avarni",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:anuj-paudel",
+      "to": "person:tony-yammine",
       "kind": "co_founder",
       "description": "Co-founder of Avarni",
       "source": "https://www.mseq.vc/portfolio/avarni",
@@ -50986,6 +51107,32 @@
     },
     {
       "from": "person:misha-cajic",
+      "to": "person:tony-yammine",
+      "kind": "co_founder",
+      "description": "Co-founder of Avarni",
+      "source": "https://www.mseq.vc/portfolio/avarni",
+      "startup_id": "startup:avarni",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:misha-cajic",
       "to": "startup:avarni",
       "kind": "founded",
       "description": "Founder",
@@ -55370,6 +55517,31 @@
         "valid_from": null,
         "valid_to": null,
         "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:tony-yammine",
+      "to": "startup:avarni",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.avarni.co/news-detail/avarni-raises-3m-to-speed-up-decarbonisation-efforts-with-the-worlds-largest-consultancies-and-enterprises",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -61927,6 +62099,38 @@
       "stage_normalised": "Unknown"
     },
     {
+      "startup_id": "startup:avarni",
+      "id": "avarni-2022-financing",
+      "stage": "Funding round (stage not disclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2022-12-12",
+      "amount_text": "$3 million (currency unspecified)",
+      "source": "https://www.avarni.co/news-detail/avarni-raises-3m-to-speed-up-decarbonisation-efforts-with-the-worlds-largest-consultancies-and-enterprises",
+      "lead_investor": "Main Sequence",
+      "participants": [
+        "Vulpes Ventures",
+        "Common Sense Ventures"
+      ],
+      "note": "Issuer press release dated December 12 reported its second financing as $3 million without an explicit currency. The later extension announcement refers to the earlier raise as occurring in November 2022; neither establishes a closing day. No chartable amount or separate first round is inferred."
+    },
+    {
+      "startup_id": "startup:avarni",
+      "id": "avarni-2023-pre-seed-extension",
+      "stage": "Pre-seed",
+      "stage_normalised": "Pre-Seed",
+      "announced_on": "2023-11-21",
+      "amount": 2500000,
+      "currency": "AUD",
+      "amount_text": "A$2.5 million",
+      "source": "https://www.avarni.co/news-detail/avarni-raises-2-5-million-extension-to-accelerate-pathway-to-net-zero-across-1-5-trillion-supply-chain-data",
+      "participants": [
+        "Main Sequence",
+        "Sprint Ventures",
+        "AfterWork Ventures"
+      ],
+      "note": "The issuer calls this an extension and names Main Sequence as returning, with Sprint and AfterWork as new investors. AfterWork describes it as pre-seed. Existing investor Vulpes Ventures reproduces contemporaneous reporting that explicitly identifies A$2.5 million; the USD translation and lifetime total are not additional raises."
+    },
+    {
       "startup_id": "startup:baraja",
       "id": "baraja-2019-series-a",
       "stage": "Series A",
@@ -64852,6 +65056,27 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:avarni",
+      "title": "AfterWork Ventures confirms pre-seed participation and interviews two Avarni founders",
+      "url": "https://www.afterwork.vc/articles/spotlight-on-misha-cajic-and-anuj-paudel-founders-of-decarbonisation-platform-avarni",
+      "published_on": "2023-11-22",
+      "kind": "investor announcement"
+    },
+    {
+      "startup_id": "startup:avarni",
+      "title": "Avarni announces A$2.5 million extension",
+      "url": "https://www.avarni.co/news-detail/avarni-raises-2-5-million-extension-to-accelerate-pathway-to-net-zero-across-1-5-trillion-supply-chain-data",
+      "published_on": "2023-11-21",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:avarni",
+      "title": "Avarni announces $3 million financing",
+      "url": "https://www.avarni.co/news-detail/avarni-raises-3m-to-speed-up-decarbonisation-efforts-with-the-worlds-largest-consultancies-and-enterprises",
+      "published_on": "2022-12-12",
+      "kind": "funding announcement"
+    },
+    {
       "startup_id": "startup:baraja",
       "title": "Baraja — Series A",
       "url": "https://www.baraja.com/en/blog/baraja-maker-of-lidar--closes-series-a-32-million",
@@ -66803,6 +67028,7 @@
     "participant 'Adcock Private Equity' for round skykraft-2021-december-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
     "participant 'Admiralty Capital Group' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Affinity Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'AfterWork Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Air Street Capital' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Capital' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Ventures' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
@@ -66867,6 +67093,7 @@
     "participant 'Co Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
+    "participant 'Common Sense Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Commonwealth Bank of Australia' for round amber-electric-2021-series-b (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Cornell University' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
@@ -67133,6 +67360,7 @@
     "participant 'Smash Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sprint Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Summit Partners' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
@@ -67196,6 +67424,7 @@
     "participant 'Visible Ventures' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Vision Creator' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes Investment Management' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
+    "participant 'Vulpes Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'W23' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Washington University in St. Louis' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
