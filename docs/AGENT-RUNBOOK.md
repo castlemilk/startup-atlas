@@ -341,6 +341,9 @@ was part of this replay.
 
 For the separate funding news crawl, explicit Series-stage text (including an article URL slug) breaks ties ahead of generic funding items within the existing follow budget. Replay the ULUU press-archive example in `tests/test_crawl_news_sources.py`: the collector should retain both the financing link and the next eligible general funding link, without following off-host links or minting an announcement date. A source already attached to a round is not proof that the round is complete: review missing fields and amend its stable round ID, not a duplicate. Use dated issuer/investor evidence to distinguish the announcement from an update, a retrospective or a closing date.
 
+A successful listing fetch does not establish that its article frontier works. In the 3 December AgriDigital replay, the old `/news` route returned HTTP 200 with zero eligible article links. The same host’s News category recovered the already-recorded mixed debt/equity disclosure and a separate integration announcement within the two-follow limit. Neither becomes a funding round automatically. Check first-party category listings when section navigation yields no article links. The reduced fixture covers a repeated link and an off-host lookalike without changing the source host or transport rules.
+
+
 Company packets also stage newsroom and professional-bio candidates. A digest-verified company scope can name exact approved documents in priority order. The collector reads at most the lower of the scope's `max_follow` and the caller's `--follow` after the homepage and skips denied URLs. Review and approve those documents separately before collection. For unscoped company seeds, use `--follow 4` to include the same-host About and Contact or Locations links when present alongside the existing team and portfolio pages.
 
 ### Company location evidence
