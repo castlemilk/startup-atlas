@@ -143,6 +143,7 @@ def parse_hq(value):
 _SERIES_RE = re.compile(r"(?i)^series\s+([A-H])(?:\+|[-\s].*)?$")
 _STAGE_EXACT = {
     'pre-seed': 'Pre-Seed', 'pre seed': 'Pre-Seed', 'preseed': 'Pre-Seed',
+    'pre-seed extension': 'Pre-Seed', 'pre seed extension': 'Pre-Seed',
     'seed': 'Seed', 'seed round': 'Seed', 'seed extension': 'Seed',
     'bridge': 'Bridge', 'bridge round': 'Bridge',
     'grant': 'Grant', 'grant award': 'Grant',
