@@ -506,6 +506,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.avarni.co/news'},
     {'id': 'strongroom-ai-news', 'name': 'Strongroom AI',
      'url': 'https://strongroom.ai/news'},
+    # Twenty-seventh #82 expansion, verified live on 2026-12-03 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Cyble's /press/ listing ("Cyble Mentions In News,
+    # Media, And Press") groups its first-party press releases by
+    # year, 2020-2026, including its $24M Series B release, its
+    # Series B close at US$30.2M and its $4M seed release, current
+    # to its 2026 releases; Darwinium's /resources/news ("Darwinium
+    # News, Updates and Insights on Fraud Prevention") is a dated
+    # first-party press listing carrying its GBG partnership
+    # release (30 Sep 2026) and its U.S. expansion release
+    # (19 Apr 2023), current to 8 Oct 2026. Blinq, Brighte and
+    # Askable have qualifying first-party listings (Blinq's
+    # announcements category carries both its raises; Brighte's
+    # media centre carries its funding releases) but were
+    # deliberately NOT added: all three sit on #926 source-use
+    # holds, pinned by SourceUseHoldTests below. Also checked and
+    # not added: Accelo's blog is professional-services how-to
+    # content with no funding announcements; 90 Seconds' current
+    # blog is video-production marketing content and its funding
+    # posts sit on a stale inside.90seconds.com blog; Consensus's
+    # blog is dominated by research Q&A and product posts, with a
+    # single $30M funding post and no dedicated newsroom listing;
+    # and Eucalyptus's blog is patient and health content with no
+    # funding announcements.
+    {'id': 'cyble-news', 'name': 'Cyble',
+     'url': 'https://cyble.com/press/'},
+    {'id': 'darwinium-news', 'name': 'Darwinium',
+     'url': 'https://www.darwinium.com/resources/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
