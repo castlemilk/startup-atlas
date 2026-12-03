@@ -354,6 +354,25 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.synthesia.io/blog/category/synthesia'},
     {'id': 'uipath-news', 'name': 'UiPath',
      'url': 'https://ir.uipath.com/news'},
+    # Twenty-first #82 expansion, verified live on 2026-12-03 on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Coinbase's company blog landing carries its own
+    # dated announcements current to 28 Nov 2026 (Q3 2026 earnings,
+    # 28 Oct 2026; National Trust Company launch, 9 Nov 2026);
+    # Ambience Healthcare's news listing carries its dated first-party
+    # announcements, including its $243M Series C co-led by Oak HC/FT
+    # and Andreessen Horowitz; Loam Bio's Blog & Insights resources
+    # listing carries its own dated posts (newest verified on the
+    # live listing: "Pulse inoculation takes a new step", 22 Oct
+    # 2026; CEO appointment, 24 Jun 2026). Brighte was checked and
+    # deliberately not added: brighte.com.au is on the #926
+    # source-use hold list below.
+    {'id': 'coinbase-news', 'name': 'Coinbase',
+     'url': 'https://www.coinbase.com/en-au/blog/landing/company'},
+    {'id': 'ambience-healthcare-news', 'name': 'Ambience Healthcare',
+     'url': 'https://www.ambiencehealthcare.com/blog-legacy'},
+    {'id': 'loam-bio-news', 'name': 'Loam Bio',
+     'url': 'https://www.loambio.com/resources/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
