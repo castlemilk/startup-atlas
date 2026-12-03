@@ -292,6 +292,19 @@ test('without a GitHub token the panel serves the bundled queue read-only', asyn
   assert.equal((await decideRes.json()).code, 'GITHUB_TOKEN_MISSING');
 });
 
+test('gatingVerdict: startup-lead with an unrelated website never auto-proceeds (#1069)', async () => {
+  const { gatingVerdict, websiteRelatesToName } = await import('../admin.mjs');
+  const gating = { version: 1, enabled: true, kinds: { 'startup-lead': { auto_approve_at: 0.65, require_website_name_match: true } } };
+  const bad = { kind: 'startup-lead', confidence: 0.9, subject_key: 'alfadocs', mentions: { partners: [], website: 'https://all3dp.com/' } };
+  assert.equal(gatingVerdict(bad, gating).auto, false);
+  const good = { ...bad, mentions: { partners: [], website: 'https://www.alfadocs.com/' } };
+  assert.equal(gatingVerdict(good, gating).auto, true);
+  const bare = { ...bad, mentions: { partners: [] } };
+  assert.equal(gatingVerdict(bare, gating).auto, true);
+  assert.equal(websiteRelatesToName('https://oqc.tech/', 'oxford-quantum-circuits'), true);
+  assert.equal(websiteRelatesToName('https://www.bayernkapital.de/', 'alfadocs'), false);
+});
+
 test('buildConfig: admin list falls back to the write list, ATLAS_ADMIN_EMAILS wins', () => {
   const base = { ATLAS_GOOGLE_CLIENT_ID: 'x', ATLAS_GOOGLE_ALLOWED_EMAILS: 'a@example.com', ATLAS_GOOGLE_WRITE_EMAILS: 'writer@example.com' };
   assert.deepEqual([...buildConfig(base, []).adminEmails], ['writer@example.com']);

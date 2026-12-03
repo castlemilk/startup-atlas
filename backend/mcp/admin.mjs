@@ -191,6 +191,31 @@ export class QueueFileStore {
 const IDENTITY_KEY_MARKERS = ['host', 'linkedin', 'website'];
 
 /**
+ * True when a website's host plausibly belongs to the named company:
+ * the host's first label (dashes removed) contains the joined name or
+ * a name token of 3+ characters, is contained in the joined name, or
+ * starts with the initials of a multi-word name. Mirrors
+ * website_relates_to_name() in scripts/review_gating.py (#1069).
+ */
+export function websiteRelatesToName(website, subjectKey) {
+  let host;
+  try {
+    host = (new URL(website).hostname || '').toLowerCase();
+  } catch {
+    return false;
+  }
+  if (host.startsWith('www.')) host = host.slice(4);
+  const label = (host.split('.')[0] || '').replaceAll('-', '');
+  const tokens = String(subjectKey ?? '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  if (!label || !tokens.length) return false;
+  const joined = tokens.join('');
+  if (label.includes(joined) || joined.includes(label)) return true;
+  if (tokens.some(t => t.length >= 3 && label.includes(t))) return true;
+  if (tokens.length >= 2 && label.startsWith(tokens.map(t => t[0]).join(''))) return true;
+  return false;
+}
+
+/**
  * Would this pending entry auto-proceed under the gating config?
  * Mirrors scripts/review_gating.py check_entry(): the same per-kind
  * rules, so the panel and the admin MCP report the same verdict the
@@ -214,6 +239,13 @@ export function gatingVerdict(entry, gating) {
       return { auto: false, threshold, reason: 'no candidate basis carries a shared identity key (website host or LinkedIn); name similarity alone never auto-approves' };
     }
     return { auto: true, threshold, reason: `confidence ${confidence.toFixed(2)} >= ${entry.kind} threshold ${Number(threshold).toFixed(2)}; candidate basis carries a shared identity key` };
+  }
+  if (entry.kind === 'startup-lead' && rule.require_website_name_match) {
+    const website = entry.mentions?.website;
+    if (website && !websiteRelatesToName(website, entry.subject_key)) {
+      return { auto: false, threshold, reason: `lead website ${website} bears no relation to the company name; a website copied from a source page can be another company's site (#1069), so this lead needs human review` };
+    }
+    if (website) return { auto: true, threshold, reason: `confidence ${confidence.toFixed(2)} >= ${entry.kind} threshold ${Number(threshold).toFixed(2)}; lead website host relates to the company name` };
   }
   if (entry.kind === 'fact' && rule.require_complete_draft) {
     const draft = entry.draft_round ?? {};

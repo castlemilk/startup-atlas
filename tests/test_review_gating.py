@@ -108,6 +108,46 @@ class GatingRuleTests(unittest.TestCase):
         self.assertEqual(decided, [strong])
         self.assertEqual(weak["status"], "pending")
 
+    def test_startup_lead_unrelated_website_never_auto_approves(self):
+        # #1069: AlfaDocs carried all3dp.com, copied from the source
+        # portfolio page. The website is an identity key, so a lead
+        # whose website bears no relation to its name stays pending
+        # for a human even above the confidence threshold.
+        config = json.loads(json.dumps(CONFIG))
+        config["kinds"]["startup-lead"]["require_website_name_match"] = True
+        e = entry("startup-lead", 0.90, subject_key="alfadocs",
+                  mentions={"partners": [], "website": "https://all3dp.com/"})
+        self.assertEqual(gating.apply_gating(queue_of(e), config), [])
+        self.assertEqual(e["status"], "pending")
+
+    def test_startup_lead_related_website_auto_approves(self):
+        config = json.loads(json.dumps(CONFIG))
+        config["kinds"]["startup-lead"]["require_website_name_match"] = True
+        e = entry("startup-lead", 0.90, subject_key="alfadocs",
+                  mentions={"partners": [],
+                            "website": "https://www.alfadocs.com/"})
+        self.assertEqual(gating.apply_gating(queue_of(e), config), [e])
+
+    def test_startup_lead_without_website_auto_approves(self):
+        config = json.loads(json.dumps(CONFIG))
+        config["kinds"]["startup-lead"]["require_website_name_match"] = True
+        e = entry("startup-lead", 0.90, subject_key="alfadocs",
+                  mentions={"partners": []})
+        self.assertEqual(gating.apply_gating(queue_of(e), config), [e])
+
+    def test_website_relates_to_name_unit(self):
+        relates = gating.website_relates_to_name
+        self.assertTrue(relates("https://www.alfadocs.com/", "alfadocs"))
+        self.assertFalse(relates("https://all3dp.com/", "alfadocs"))
+        # Multi-word names: token containment and initials both relate.
+        self.assertTrue(relates("https://oxfordnanoimaging.example/",
+                                "oxford-nanoimaging"))
+        self.assertTrue(relates("https://oqc.tech/", "oxford-quantum-circuits"))
+        self.assertTrue(relates("https://dip-ai.com/",
+                                "deep-intelligent-pharma"))
+        self.assertFalse(relates("https://www.bayernkapital.de/",
+                                 "alfadocs"))
+
     def test_headshot_and_edge_never_auto_approve(self):
         h = entry("headshot", 0.99)
         ed = entry("edge", 0.99)
@@ -145,6 +185,9 @@ class ShippedConfigTests(unittest.TestCase):
         self.assertIsNone(kinds["social"]["auto_approve_at"])
         self.assertTrue(kinds["merge"]["require_identity_key"])
         self.assertGreaterEqual(kinds["merge"]["auto_approve_at"], 0.85)
+        # #1069: a startup-lead's website is an identity key; an
+        # unrelated one must never ride the auto-gate into the index.
+        self.assertTrue(kinds["startup-lead"]["require_website_name_match"])
 
 
 class HeadshotProducerTests(unittest.TestCase):
