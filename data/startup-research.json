@@ -13323,7 +13323,68 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "founded_year": 2016,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.hitachicm.com/global/en/news/press-releases/2021/21-03-25/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "baraja-2019-series-a",
+          "stage": "Series A",
+          "announced_on": "2019-01-03",
+          "amount": 32000000,
+          "currency": "USD",
+          "amount_text": "US$32 million",
+          "source": "https://www.baraja.com/en/blog/baraja-maker-of-lidar--closes-series-a-32-million",
+          "note": "CSIRO’s 2018–19 annual report confirms US dollars and co-leads (https://www.csiro.au/-/media/About/AnnualReport/Files/2018-19/19-00400_CORP_AnnualReport2018-19_WEB_191014.pdf#page=57). Main Sequence Ventures managed the CSIRO Innovation Fund.",
+          "lead_investors": [
+            "Sequoia China",
+            "CSIRO Innovation Fund"
+          ],
+          "participants": [
+            "Blackbird Ventures"
+          ],
+          "stage_normalised": "Series A"
+        },
+        {
+          "id": "baraja-2021-series-b",
+          "stage": "Series B",
+          "announced_on": "2021-03-24",
+          "amount": 40000000,
+          "currency": "AUD",
+          "amount_text": "A$40 million",
+          "source": "https://www.baraja.com/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner",
+          "note": "Uses the issuer press release’s San Francisco dateline (24 March); the archive page is dated 25 March. The issuer confirms Series B in https://www.baraja.com/en/blog/baraja-raises-40m-to-enable-autonomous-vehicles-sooner. Contemporary release supplies roles. Later US-dollar reporting does not represent another round.",
+          "lead_investor": "Blackbird Ventures",
+          "participants": [
+            "Hitachi Construction Machinery",
+            "Main Sequence Ventures",
+            "Regal Funds Management",
+            "Perennial Value Management",
+            "HESTA",
+            "InterValley Ventures"
+          ],
+          "stage_normalised": "Series B"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Baraja discloses Veoneer investment",
+          "url": "https://www.baraja.com/en/blog/press-release-baraja-receives-investment-from-veoneer-on-the-heels-of-the-advanced-development",
+          "published_on": "2023-01-03"
+        },
+        {
+          "title": "Oshkosh discloses Baraja investment",
+          "url": "https://www.oshkoshcorp.com/news/2023/4-18-23-baraja",
+          "published_on": "2023-04-18"
+        }
+      ]
     },
     {
       "name": "Baseten",
