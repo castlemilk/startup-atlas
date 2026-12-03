@@ -156,6 +156,32 @@ class GraphTests(unittest.TestCase):
                                         'source':'https://example.org/cohort','status':'active'}]}}
         with self.assertRaises(ValueError):
             graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+    def test_profile_person_validity_declaration_reaches_the_edge(self):
+        profiles={'Acme':{'people':[{'name':'Former Partner','role':'Partner',
+                                     'source':'https://example.org/team',
+                                     'valid_from':'2023-01-01','valid_to':'2025-06-30'}]}}
+        result=graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='team_member')
+        self.assertEqual(edge['validity'],{'valid_from':'2023-01-01','valid_to':'2025-06-30',
+                                           'status':'historical','superseded_by':None})
+    def test_profile_person_undeclared_entry_keeps_unknown_validity(self):
+        profiles={'Acme':{'people':[{'name':'Current Partner','role':'Partner',
+                                     'source':'https://example.org/team'}]}}
+        result=graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='team_member')
+        self.assertEqual(edge['validity']['status'],'unknown')
+    def test_profile_person_validity_rejects_malformed_declarations(self):
+        profiles={'Acme':{'people':[{'name':'Bad Status','role':'Partner',
+                                     'source':'https://example.org/team','status':'active'}]}}
+        with self.assertRaises(ValueError):
+            graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+    def test_profile_sponsor_validity_declaration_reaches_the_edge(self):
+        profiles={'Acme':{'sponsors':[{'name':'Example Sponsor',
+                                       'source':'https://example.org/sponsor','status':'historical'}]}}
+        result=graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='supports_programme')
+        self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                           'status':'historical','superseded_by':None})
     def test_closed_programme_offers_edge_is_historical_to_its_deadline(self):
         catalogue={'opportunities':[{'id':'example-programme','name':'Example Programme',
             'org':'Example Org','url':'https://example.org/programme','checked':'2026-01-01',
