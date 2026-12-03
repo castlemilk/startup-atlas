@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join, resolve} from 'node:path';
-import {launchBrowserTransport, saveScreenshot} from './browser-transport.mjs';
+import {launchBrowserTransport, saveScreenshot, unmappedExternalRequests} from './browser-transport.mjs';
 
 import {pathToFileURL} from 'node:url';
 import {checkDesignAesthetic} from './design-aesthetic-browser-checks.mjs';
@@ -810,6 +810,8 @@ try {
   await checkDesignAesthetic({command,evaluate,navigate,until,click,press,screenshot,assertNoOverflow,features:aestheticFeatures,symbols:featureSymbols,exportFeatureSymbol});
 
   assert.deepEqual(exceptions,[],'The design microsite must not raise unhandled JavaScript exceptions');
+  const graph=JSON.parse(await readFile(join(root,'data','graph.json'),'utf8'));
+  assert.deepEqual(unmappedExternalRequests(session,graph.entities.map(entity=>entity.logo)),[],'Design lab resources must remain self-hosted apart from sourced entity image URLs');
   console.log('Design lab phase timings:',JSON.stringify(transport.timings.summary()));
   assert.deepEqual(browserMessages.filter(message=>message.level==='error'),[],'The design microsite must not log application errors');
   const missingAssets=requests.filter(request=>request.status===404&&!request.url.startsWith('/favicon.ico'));
