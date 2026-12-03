@@ -853,7 +853,16 @@ test('Facere AI distinguishes its registration, disclosed backing and consortium
   assert.equal(facts.get('logo-source-reference').source, 'https://bestpracticesoftware.com/partner-network/our-partners/facrere/');
   assert.equal(facts.get('bin-rong-video-interview').source, 'https://www.youtube.com/watch?v=WiKH1tsBc3c');
   const edges = graph.edges.filter(row => row.to === id);
-  assert.deepEqual(edges.filter(row => row.kind === 'founded').map(row => row.from), ['person:bin-rong']);
+  const founders = edges.filter(row => row.kind === 'founded');
+  assert.deepEqual(founders.map(row => row.from), ['person:bin-rong', 'person:victor-huang']);
+  const victor = graph.entities.find(row => row.id === 'person:victor-huang');
+  assert.equal(victor.logo, '');
+  assert.deepEqual(victor.blurb.sources, [
+    'https://sapiengroup.co/people/',
+    'https://clutch.co/profile/cloudforgers-global-pte?page=5',
+  ]);
+  assert.equal(founders[1].source, victor.blurb.sources[0]);
+  assert.equal(searchSnapshot(graph, 'Victor Huang')[0].id, victor.id);
   assert.ok(!edges.some(row => row.kind === 'participated_in'));
   assert.ok(!graph.funding_rounds.some(row => row.startup_id === id));
   const articles = graph.articles.filter(row => row.startup_id === id);

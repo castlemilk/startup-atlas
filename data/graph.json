@@ -11965,6 +11965,25 @@
       "logo_source": "https://www.blendid.com/about"
     },
     {
+      "id": "person:victor-huang",
+      "canonical_id": "person:victor-huang",
+      "aliases": [],
+      "kind": "person",
+      "name": "Victor Huang",
+      "source": "https://sapiengroup.co/people/",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Victor Huang co-founded Facere Australia, the healthcare workflow software company. He identified himself as a co-founder of Facere AI in an October 2025 interview.",
+        "sources": [
+          "https://sapiengroup.co/people/",
+          "https://clutch.co/profile/cloudforgers-global-pte?page=5"
+        ],
+        "verified_at": "2026-12-03"
+      }
+    },
+    {
       "id": "person:victor-riparbelli",
       "canonical_id": "person:victor-riparbelli",
       "aliases": [],
@@ -37917,6 +37936,32 @@
     },
     {
       "from": "person:bin-rong",
+      "to": "person:victor-huang",
+      "kind": "co_founder",
+      "description": "Co-founder of Facere AI",
+      "source": "https://facere.ai/",
+      "startup_id": "startup:facere-ai",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bin-rong",
       "to": "startup:facere-ai",
       "kind": "founded",
       "description": "Founder",
@@ -56239,6 +56284,31 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:victor-huang",
+      "to": "startup:facere-ai",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://sapiengroup.co/people/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
