@@ -3319,6 +3319,95 @@ def _recorded_news_urls(startups):
                                         {'startup':name,'recorded_as':'funding-round-source'})
     return recorded
 
+BARAJA_NEWS_ARCHIVE = 'https://www.baraja.com/en/blog'
+BARAJA_ARCHIVE_POST = re.compile(r'/en/blog/[a-z0-9][a-z0-9-]{0,179}')
+BARAJA_ARCHIVE_HTML_LIMIT = 256 * 1024
+BARAJA_ARCHIVE_POST_LIMIT = 128
+BARAJA_ARCHIVE_LEAD_LIMIT = 12
+
+
+class _BarajaArchivePayload(HTMLParser):
+    """Collect one inert Next.js data block, never execute runtime scripts."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.inert_depth = 0
+        self.blocks = []
+        self.collecting = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ('template', 'noscript'):
+            self.inert_depth += 1
+        if tag != 'script' or self.inert_depth:
+            return
+        attrs = dict(attrs)
+        if attrs.get('id') != '__NEXT_DATA__':
+            return
+        # An extra block or a script with the wrong type invalidates the signal.
+        self.blocks.append([])
+        self.collecting = attrs.get('type') == 'application/json' and 'src' not in attrs
+
+    def handle_endtag(self, tag):
+        if tag in ('template', 'noscript') and self.inert_depth:
+            self.inert_depth -= 1
+        elif tag == 'script':
+            self.collecting = False
+
+    def handle_data(self, text):
+        if self.collecting:
+            self.blocks[-1].append(text)
+
+
+def _baraja_archive_links(body, page):
+    """Return unvisited, exact-site article links as review leads only."""
+    if len(body) > BARAJA_ARCHIVE_HTML_LIMIT:
+        return []
+    parser = _BarajaArchivePayload()
+    parser.feed(body.decode('utf-8', 'replace'))
+    parser.close()
+    if len(parser.blocks) != 1 or not parser.blocks[0]:
+        return []
+    try:
+        data = json.loads(''.join(parser.blocks[0]))
+        if (data['page'] != '/[lang]/[...path]'
+                or data['query'] != {'lang': 'en', 'path': ['blog']}):
+            return []
+        content = data['props']['pageProps']['content']
+    except (ValueError, TypeError, KeyError, RecursionError):
+        return []
+    if not isinstance(content, list):
+        return []
+    sections = [part for part in content
+                if isinstance(part, dict) and part.get('_type') == 'recentBlogPosts']
+    if len(sections) != 1:
+        return []
+    posts = sections[0].get('posts')
+    if not isinstance(posts, list) or len(posts) > BARAJA_ARCHIVE_POST_LIMIT:
+        return []
+    seen = {_canonical_recorded_url(link['url']) for link in page.get('profile_links', [])}
+    links = []
+    for row in posts:
+        if not isinstance(row, dict):
+            continue
+        path, title = row.get('path'), row.get('title')
+        if not isinstance(path, str) or not BARAJA_ARCHIVE_POST.fullmatch(path):
+            continue
+        if not isinstance(title, str) or not 0 < len(title) <= 300:
+            continue
+        title = ' '.join(title.split())
+        if not re.search(r'\bBaraja\b', title, re.I) or not NEWS_PRIORITY.search(title):
+            continue
+        url = urljoin(BARAJA_NEWS_ARCHIVE, path)
+        key = _canonical_recorded_url(url)
+        if key in seen:
+            continue
+        seen.add(key)
+        links.append({'url': url, 'title': title})
+        if len(links) >= BARAJA_ARCHIVE_LEAD_LIMIT:
+            break
+    return links
+
+
 def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None):
     """Discover dated, source-attributed candidates; never publish extracted claims."""
     sources=registry['sources']
@@ -3330,19 +3419,28 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
     name_patterns=_startup_name_patterns(startup_index)
     recorded_urls=_recorded_news_urls(startups)
     if progress: progress.set_total(args.mode,len(sources))
-    results=[]; candidates=[]
-    def fetch(url,host):
+    results=[]; candidates=[]; archive_review_leads=[]
+    def fetch(url,host,*,archive=False):
         try:
             status,headers,body,final=transport.request(url,host)
             if status!=200: raise CrawlError(f'HTTP {status}')
             ctype=headers.get('Content-Type','').lower()
             if ctype and 'html' not in ctype: raise CrawlError(f'not HTML: {ctype[:100]}')
-            return {'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok',**extract_page(body,final)}
+            page = {'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok',**extract_page(body,final)}
+            if archive and url == final == BARAJA_NEWS_ARCHIVE:
+                page['archive_review_links'] = _baraja_archive_links(body, page)
+            return page
         except (CrawlError,ValueError) as exc:
             return {'url':url,'checked_at':utc_now(),'status':'skipped','reason':str(exc)}
     for entry in sources:
         host=urlsplit(entry['url']).hostname
-        page=fetch(entry['url'],host); pages=[page]; selected=[]
+        page=fetch(entry['url'],host,archive=entry['id']=='baraja-news'); pages=[page]; selected=[]
+        for lead in page.pop('archive_review_links', []):
+            recorded = recorded_urls.get(_canonical_recorded_url(lead['url']))
+            archive_review_leads.append({**lead, 'source_id': entry['id'],
+                'discovered_from': page['final_url'], 'checked_at': page['checked_at'],
+                'acquisition': 'issuer-embedded-archive-link', 'review_required': True,
+                'already_recorded': recorded is not None})
         if page['status']=='ok':
             ranked=[];seen_links=set()
             for position,link in enumerate(page.get('profile_links',[])):
@@ -3386,6 +3484,7 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
         print(f"[{len(results)}/{len(sources)}] {entry['name']}: {page['status']}; {len(selected)} articles",file=sys.stderr)
     return {'version':1,'mode':'news','generated_at':utc_now(),'results':results,'candidates':candidates,
             'already_recorded_candidates':sum(1 for c in candidates if c.get('already_recorded')),
+            'archive_review_leads':archive_review_leads,
             'run_report':news_run_report(results,candidates,previous),
             'coverage':page_fetch_coverage(results,candidates),
             'warning':'Unreviewed article and amount candidates; verify the startup, transaction, currency, date and source before publication.'}

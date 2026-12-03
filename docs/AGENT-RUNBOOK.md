@@ -343,6 +343,9 @@ For the separate funding news crawl, explicit Series-stage text (including an ar
 
 A successful listing fetch does not establish that its article frontier works. In the 3 December AgriDigital replay, the old `/news` route returned HTTP 200 with zero eligible article links. The same host’s News category recovered the already-recorded mixed debt/equity disclosure and a separate integration announcement within the two-follow limit. Neither becomes a funding round automatically. Check first-party category listings when section navigation yields no article links. The reduced fixture covers a repeated link and an off-host lookalike without changing the source host or transport rules.
 
+Baraja’s approved archive is a different case: older releases are listed in the HTML’s inert Next.js data but not the visible first page. The news snapshot’s `archive_review_leads` field surfaces same-site, finance-labelled article links from that exact listing; they are not fetched, assigned an event date or included in normal candidate counts. The saved-run control still follows Veoneer only. Replay of the 3 December listing recovered three distinct URLs for two historical rounds (two links concern the same Series B), with no additional requests. Review or deduplicate by financing event before any data update.
+
+
 
 Company packets also stage newsroom and professional-bio candidates. A digest-verified company scope can name exact approved documents in priority order. The collector reads at most the lower of the scope's `max_follow` and the caller's `--follow` after the homepage and skips denied URLs. Review and approve those documents separately before collection. For unscoped company seeds, use `--follow 4` to include the same-host About and Contact or Locations links when present alongside the existing team and portfolio pages.
 

@@ -759,8 +759,75 @@ class MgaThermalNewsroomReplayTests(unittest.TestCase):
         self.assertTrue(candidate['review_required'])
 
 
-if __name__ == '__main__':
-    unittest.main()
+class BarajaArchiveReplayTests(unittest.TestCase):
+    root = 'https://www.baraja.com'
+    archive = root + '/en/blog'
+    a = '/en/blog/baraja-maker-of-lidar--closes-series-a-32-million'
+    b = '/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner'
+    veoneer = '/en/blog/press-release-baraja-receives-investment-from-veoneer-on-the-heels-of-the-advanced-development'
+
+    def index(self, supplement='', *, block_type='application/json', path='blog'):
+        posts = [
+            {'path': self.veoneer, 'title': 'Baraja receives investment from Veoneer'},
+            {'path': self.a, 'title': 'Baraja closes Series A with $32 million'},
+            {'path': self.a, 'title': 'Baraja closes Series A with $32 million'},
+            {'path': self.b, 'title': 'Baraja raises AUD$40m'},
+            {'path': '//outside.example/en/blog/other', 'title': 'Baraja raises Series C'},
+            {'path': '/en/blog/x/../secret', 'title': 'Baraja raises Series C'},
+            {'path': '/en/blog/x?token=private', 'title': 'Baraja raises Series C'},
+            {'path': '/en/blog/fundamental-flaw', 'title': 'Baraja discusses a fundamental flaw'},
+            {'path': '/en/blog/other-company', 'title': 'OtherCo raises a Series C'},
+        ]
+        doc = {'page': '/[lang]/[...path]', 'query': {'lang': 'en', 'path': [path]},
+               'props': {'pageProps': {'content': [{'_type': 'recentBlogPosts', 'posts': posts}]}}}
+        return (f'<a href="{self.veoneer}">Learn more</a><button>2</button>'
+                f'<script id="__NEXT_DATA__" type="{block_type}">{json.dumps(doc)}</script>'
+                + supplement).encode()
+
+    def replay(self, body, *, entry_id='baraja-news', final=None):
+        calls = []
+        case = self
+        class Offline:
+            def request(self, url, host):
+                calls.append((url, host))
+                if url == case.archive:
+                    return 200, {'Content-Type': 'text/html'}, body, final or case.archive
+                assert url == case.root + case.veoneer
+                return 200, {'Content-Type': 'text/html'}, b'<title>Baraja receives investment from Veoneer</title>', url
+
+        args = types.SimpleNamespace(only=[], limit=1, follow=2)
+        registry = {'sources': [{'id': entry_id, 'name': 'Baraja', 'url': self.archive}]}
+        startups = [{'name': 'Baraja', 'website': self.root,
+                     'funding_rounds': [{'source': self.root + self.a}]}]
+        out = crawl.crawl_startup_news(registry, args, Offline(), startups=startups)
+        return out, calls
+
+    def test_retains_page_one_and_extracts_older_embedded_links_without_following_them(self):
+        out, calls = self.replay(self.index())
+        self.assertEqual(calls, [(self.archive, 'www.baraja.com'),
+                                 (self.root + self.veoneer, 'www.baraja.com')])
+        self.assertEqual([c['url'] for c in out['candidates']], [self.root + self.veoneer])
+        leads = out['archive_review_leads']
+        self.assertEqual([c['url'] for c in leads], [self.root + self.a, self.root + self.b])
+        self.assertEqual([c['already_recorded'] for c in leads], [True, False])
+        self.assertTrue(all(c['review_required'] and c['discovered_from'] == self.archive for c in leads))
+        self.assertTrue(all('published_hint' not in c and 'amount_mentions' not in c for c in leads))
+
+    def test_fails_closed_for_wrong_route_schema_and_extra_blocks(self):
+        cases = [
+            (self.index(), {'entry_id': 'other-source'}),
+            (self.index(), {'final': self.archive + '?mode=preview'}),
+            (self.index(block_type='text/javascript'), {}),
+            (self.index(path='products'), {}),
+            (self.index(self.index().decode()), {}),
+            (b'<script id="__NEXT_DATA__" type="application/json">' + b'[' * 1500 + b'</script>', {}),
+            (b'<template>' + self.index() + b'</template>', {}),
+            (b' ' * (256 * 1024) + self.index(), {}),
+        ]
+        for body, kwargs in cases:
+            with self.subTest(kwargs=kwargs, body=body[:75]):
+                out, _ = self.replay(body, **kwargs)
+                self.assertEqual(out['archive_review_leads'], [])
 
 
 class AgriDigitalNewsroomReplayTests(unittest.TestCase):
@@ -806,3 +873,6 @@ class AgriDigitalNewsroomReplayTests(unittest.TestCase):
         self.assertEqual(second['url'], integration)
         self.assertFalse(second['already_recorded'])
         self.assertTrue(all(row['review_required'] for row in result['candidates']))
+
+if __name__ == '__main__':
+    unittest.main()
