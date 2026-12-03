@@ -16,7 +16,14 @@ on the same day: it states that capital was raised, not a stage.
 "Early investment" joined the stage-less spellings on 2026-11-29 on
 the same basis (Blunge's 2025 NextGen Ventures round, landed in
 PR #744: the round's own note records that no named stage was
-stated — "early" describes timing, not a stage). This test keeps them from
+stated — "early" describes timing, not a stage).
+"Strategic investment (stage undisclosed)" joined the stage-less
+spellings on 2026-12-03 on the same basis (Arlula's October 2023
+Lockheed Martin Ventures round, landed in PR #1033: the round's own
+note records that the issuer gave no amount, currency, instrument
+or stage — "strategic" describes the investor's intent, not a
+stage, and the spelling itself states the stage was undisclosed,
+exactly like "Funding round (stage undisclosed)"). This test keeps them from
 silently regressing: every committed round's ``stage_normalised`` must
 equal what the normaliser derives from its raw ``stage``, and any raw
 spelling that still maps to Unknown must be one of the known
@@ -54,6 +61,7 @@ STAGE_LESS_SPELLINGS = {
     'Funding round (stage undisclosed)',
         'Capital raise',
     'Early investment',
+        'Strategic investment (stage undisclosed)',
 }
 
 
