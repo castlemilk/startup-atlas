@@ -421,6 +421,36 @@ ADDED_NEWSROOMS = [
      'url': 'https://bitrise.io/blog'},
     {'id': 'carta-news', 'name': 'Carta',
      'url': 'https://carta.com/blog/category/announcements/'},
+    # Twenty-fourth #82 expansion, verified live on 2026-12-03 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Agicap's News category listing ("Blog - News")
+    # carries its own dated releases, including "Agicap raises
+    # €45m in Series C" (12 Nov 2024) and its CashLab acquisition;
+    # Alloy's blog ("Stories from the frontline of robotics")
+    # carries dated announcements including "Alloy Robotics emerges
+    # from stealth with $4.5m pre-seed from Blackbird, Airtree and
+    # Skip Capital" (Sep 2025); Anytype's blog (on its blog
+    # subdomain; /blog and /news on the apex return 404) carries
+    # "Announcing our $13.4M Raise" (23 Aug 2023) alongside current
+    # community updates (Feb 2026); CAIS's Press listing ("CAIS in
+    # the News", dated archive back to 2021) carries "CAIS Welcomes
+    # New Strategic Investors, Valuing the Company at Over
+    # $2 Billion" (29 Jul 2026). Accelo, A Cloud Guru, Appear Here
+    # and Chronicle were checked and deliberately not added:
+    # Accelo's blog carries leadership/awards announcements but no
+    # funding announcement was seen, A Cloud Guru's /blog and /news
+    # redirect off-domain to Pluralsight with no listing on its own
+    # domain, Appear Here's press releases are dormant (newest
+    # Oct 2017), and Chronicle's Company news category holds a
+    # single launch post with no funding announcement.
+    {'id': 'agicap-news', 'name': 'Agicap',
+     'url': 'https://agicap.com/en/category/news/'},
+    {'id': 'alloy-news', 'name': 'Alloy',
+     'url': 'https://www.usealloy.ai/blog'},
+    {'id': 'anytype-news', 'name': 'Anytype',
+     'url': 'https://blog.anytype.io/'},
+    {'id': 'cais-news', 'name': 'CAIS',
+     'url': 'https://www.caisgroup.com/our-company/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
