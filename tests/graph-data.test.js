@@ -1465,3 +1465,22 @@ test('Baraja enters the Australia filter with two original-currency funding even
   assert.ok(rounds[1].participants.includes('Hitachi Construction Machinery'));
   assert.equal(graph.articles.filter(article => article.startup_id === id && article.kind === 'news').length, 2);
 });
+
+test('SunDrive and Atticus retain distinct sourced geography and chartable equity or funding', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const companies = indexCompanies(graph);
+  const sun = companies.get('startup:sundrive');
+  assert.deepEqual([sun.country, sun.city, sun.businessBase], ['AU', 'Sydney', true]);
+  const att = companies.get('startup:atticus');
+  assert.equal(att.country, 'multiple');
+  assert.equal(att.location, 'Melbourne, Australia and London, United Kingdom');
+  const rows = graph.funding_rounds.filter(round => ['startup:sundrive', 'startup:atticus'].includes(round.startup_id));
+  assert.deepEqual(rows.map(r => [r.id, r.stage, r.announced_on, r.currency, r.amount]), [
+    ['atticus-2024-funding', 'Funding round (stage not stated)', '2024-06-10', 'AUD', 10840000],
+    ['sundrive-2022-series-a', 'Series A', '2022-10-13', 'AUD', 21000000],
+  ]);
+  assert.ok(rows.every(r => comparableEvent(r, 'funding')));
+  const facts = graph.entities.find(e => e.id === 'startup:sundrive').profile_facts;
+  assert.equal(facts.filter(f => f.key.startsWith('arena-')).length, 3);
+  assert.match(facts.find(f => f.key === 'arena-technology-development-grant').value, /25,330,023.*6 million/);
+});

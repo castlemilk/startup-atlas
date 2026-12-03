@@ -13091,7 +13091,33 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "founded_year": 2017,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-01",
+      "profile_facts": [
+        {
+          "key": "co-headquarters",
+          "label": "Co-headquarters",
+          "value": "Melbourne, Australia and London, United Kingdom",
+          "source": "https://www.atticus.tech/instructions-for-llm-ai",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "atticus-2024-funding",
+          "stage": "Funding round (stage not stated)",
+          "announced_on": "2024-06-10",
+          "amount": 10840000,
+          "currency": "AUD",
+          "amount_text": "A$10.84 million",
+          "source": "https://www.atticus.tech/blog/skip-capital-and-blackbird-invest-in-atticus",
+          "note": "The issuer gives the exact A$10.84 million in the body (headline rounds to $10.8m). No numbered stage was disclosed.",
+          "lead_investor": "Skip Capital",
+          "participants": [
+            "Blackbird Ventures"
+          ],
+          "stage_normalised": "Unknown"
+        }
+      ]
     },
     {
       "name": "August Robotics",
@@ -15836,7 +15862,72 @@
       "name": "SunDrive",
       "reviewed_at": "2026-12-01",
       "source": "https://www.mseq.vc/portfolio/sundrive",
-      "website": "https://www.sundrivesolar.com"
+      "website": "https://www.sundrivesolar.com",
+      "profile_facts": [
+        {
+          "key": "business-base",
+          "label": "Business base",
+          "value": "Sydney, Australia",
+          "source": "https://www.sundrivesolar.com/",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "arena-technology-development-grant",
+          "label": "ARENA Technology Development grant",
+          "value": "ARENA announced up to A$25.3 million on 11 November 2025 (https://arena.gov.au/news/arena-commits-25-3-million-to-continue-sundrives-copper-solar-cell-breakthrough/). Its FY2025–26 project table lists A$25,330,023 in financial assistance committed and A$6 million in financial assistance provided (ex GST). This is separate from the Series A.",
+          "source": "https://arena.gov.au/assets/2026/11/ARENA-Annual-Report-2025-26.pdf#page=123",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "arena-commercialisation-grant",
+          "label": "ARENA copper metallisation commercialisation grant",
+          "value": "ARENA originally announced A$11 million on 1 November 2023 (https://arena.gov.au/news/scaling-up-sundrives-advanced-solar-pv-manufacturing/). The FY2025–26 project table lists A$8 million committed and marks the project closed. These are figures for the same project, not separate awards.",
+          "source": "https://arena.gov.au/assets/2026/11/ARENA-Annual-Report-2025-26.pdf#page=123",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "arena-demonstration-grant",
+          "label": "ARENA copper metallisation demonstration grant",
+          "value": "ARENA’s November 2023 release records an earlier A$3 million demonstration award. It is separate from the later commercialisation and technology development projects.",
+          "source": "https://arena.gov.au/news/scaling-up-sundrives-advanced-solar-pv-manufacturing/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "sundrive-2022-series-a",
+          "stage": "Series A",
+          "announced_on": "2022-10-13",
+          "amount": 21000000,
+          "currency": "AUD",
+          "amount_text": "A$21 million",
+          "source": "https://www.cefc.com.au/media/media-release/cefc-invests-in-sundrive-to-supercharge-solar-panel-efficiency-and-drive-down-costs/",
+          "note": "CEFC’s A$7 million via its Innovation Fund, managed by Virescent Ventures, is included in the round total. Contemporary coverage confirms original AUD: https://www.pv-magazine.com/2022/10/13/sundrive-lands-13-million-to-scale-copper-based-solar-tech/. ARENA grants are separate.",
+          "lead_investors": [
+            "Clean Energy Finance Corporation",
+            "Main Sequence Ventures"
+          ],
+          "participants": [
+            "Blackbird Ventures",
+            "Grok Ventures"
+          ],
+          "stage_normalised": "Series A"
+        }
+      ],
+      "articles": [
+        {
+          "title": "ARENA announces funding for SunDrive Technology Development",
+          "url": "https://arena.gov.au/news/arena-commits-25-3-million-to-continue-sundrives-copper-solar-cell-breakthrough/",
+          "published_on": "2025-11-11",
+          "kind": "grant news"
+        },
+        {
+          "title": "ARENA announces SunDrive copper metallisation commercialisation support",
+          "url": "https://arena.gov.au/news/scaling-up-sundrives-advanced-solar-pv-manufacturing/",
+          "published_on": "2023-11-01",
+          "kind": "grant news"
+        }
+      ]
     },
     {
       "name": "DHI-AI",
