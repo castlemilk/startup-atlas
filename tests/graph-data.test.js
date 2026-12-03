@@ -1530,3 +1530,25 @@ test('Crawl 59 company channels retain exact issuer links without duplicating Li
     assert.ok(socials.every(row => !/linkedin\.com\/in\//i.test(row.url)), id);
   }
 });
+
+test('Crawl 59 homepage backfill keeps issuer provenance and one company LinkedIn per profile', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  for (const [id, source, urls] of [
+    ["startup:alloovium", "https://alloovium.com/", ["https://x.com/alloovium", "https://www.instagram.com/alloovium", "https://www.youtube.com/@Alloovium"]],
+    ["startup:cuttable", "https://www.cuttable.com/", ["https://www.instagram.com/cuttable.ads/"]],
+    ["startup:gheorg", "https://www.gheorg.com/", ["https://www.facebook.com/gheorgtherobot/", "https://www.instagram.com/gheorgtherobot/", "https://www.youtube.com/channel/UCLrUb4bED-NEDELYxovpr6w/"]],
+    ["startup:puralink", "https://puralink.com/", ["https://www.linkedin.com/company/puralink/", "https://www.youtube.com/@puralink"]],
+    ["startup:rossops", "https://rossops.com/", ["https://www.instagram.com/teamrossops/", "https://x.com/TeamRossOps"]],
+    ["startup:synthesia", "https://www.synthesia.io/", ["https://twitter.com/synthesiaio?lang=en", "https://www.youtube.com/channel/UC0Rqs6pyPoGaMT5HFMFdslg"]],
+    ["startup:uipath", "https://www.uipath.com/", ["https://facebook.com/uipath", "https://www.instagram.com/uipathglobal/", "https://twitter.com/uipath"]],
+    ["startup:vixia", "https://www.vixia.ai/", ["https://www.linkedin.com/company/vixia-ai/"]],
+    ["startup:wise", "https://wise.com/", ["https://www.facebook.com/wise", "https://x.com/wise", "https://www.instagram.com/wiseaccount", "https://www.youtube.com/@wise"]],
+  ]) {
+    const { socials } = graph.entities.find(row => row.id === id);
+    for (const url of urls) {
+      assert.equal(socials.filter(row => row.url === url && row.source === source).length, 1, url);
+    }
+    assert.equal(socials.filter(row => /linkedin\.com\/company\//i.test(row.url)).length, 1, id);
+    assert.ok(socials.every(row => !/linkedin\.com\/in\//i.test(row.url)), id);
+  }
+});
