@@ -398,6 +398,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.billogram.com/news'},
     {'id': 'cardless-news', 'name': 'Cardless',
      'url': 'https://www.cardless.com/blog'},
+    # Twenty-third #82 expansion, verified live on 2026-12-03 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Baseten's blog carries its own dated announcements
+    # current to Nov 2026 (the Grid/Sandboxes/Loops launches of
+    # 3-5 Nov 2026), including "Announcing Baseten's $300M Series E"
+    # (24 Jan 2026); Bitrise's blog carries its own dated posts,
+    # including "We've raised $60M Series C to help you be faster,
+    # more efficient and more successful on mobile" (24 Nov 2021);
+    # Carta's Announcements category listing carries its own
+    # company announcements, including "Carta announces Middle East
+    # expansion" and the Accelex acquisition announcement
+    # (2 Oct 2025). Athena Home Loans and Consensus were checked
+    # and deliberately not added: Athena's /learn/ hub carries no
+    # company announcement newer than 2021, so it is dormant as a
+    # news source; Consensus's /home/blog/ is a science digest for
+    # researchers, not a company-announcements listing (its $30M
+    # Series B post is a one-off there).
+    {'id': 'baseten-news', 'name': 'Baseten',
+     'url': 'https://www.baseten.co/blog'},
+    {'id': 'bitrise-news', 'name': 'Bitrise',
+     'url': 'https://bitrise.io/blog'},
+    {'id': 'carta-news', 'name': 'Carta',
+     'url': 'https://carta.com/blog/category/announcements/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
