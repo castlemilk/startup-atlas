@@ -92,6 +92,22 @@ class NormaliserSpellingTests(unittest.TestCase):
         self.assertEqual(
             backfill.normalise_stage('Spin-out financing'), 'Spin-out')
 
+    def test_avarni_pre_seed_extension_is_not_an_unknown_or_seed_stage(self):
+        # Avarni calls the 2023 financing an extension; participating
+        # investor AfterWork calls the same event pre-seed.
+        for label in ("Pre-seed extension", "  PRE SEED   EXTENSION "):
+            with self.subTest(label=label):
+                self.assertEqual(backfill.normalise_stage(label), "Pre-Seed")
+        for label, expected in (
+            ("Seed extension", "Seed"),
+            ("Series D extension", "Series D"),
+            ("Extension round", "Unknown"),
+            ("Pre-seed and Series A combined", "Unknown"),
+            ("Pre-seed extension (stage disputed)", "Unknown"),
+        ):
+            with self.subTest(label=label):
+                self.assertEqual(backfill.normalise_stage(label), expected)
+
     def test_acquisition_related_investment_does_not_inherit_m_and_a_stage(self):
         self.assertEqual(backfill.normalise_stage(
             'Acquisition-related investment (stage undisclosed)'), 'Unknown')
