@@ -11,10 +11,12 @@ links followed, everything else left alone, candidates unreviewed.
 No URL is fetched; transports are fixtures.
 """
 import importlib.util
+import io
 import json
 from pathlib import Path
 import types
 import unittest
+from unittest.mock import patch
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -95,7 +97,7 @@ ADDED_NEWSROOMS = [
     {'id': 'arkeus-news', 'name': 'Arkeus',
      'url': 'https://arkeus.com/news'},
     {'id': 'arlula-news', 'name': 'Arlula',
-     'url': 'https://arlula.com/news'},
+     'url': 'https://www.arlula.com/news'},
     # Sixth #82 expansion, verified live on 2026-12-01 on the
     # companies' own domains (matching data/startup-research.json
     # websites): AgriDigital's News category exposes direct article
@@ -896,6 +898,53 @@ class AgriDigitalNewsroomReplayTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ArlulaNewsroomReplayTests(unittest.TestCase):
+    def test_pinned_www_seed_recovers_current_round_without_following_old_redirect(self):
+        entry = next(x for x in REGISTRY['sources'] if x['id'] == 'arlula-news')
+        old = 'https://arlula.com/news'
+        root = 'https://www.arlula.com/news'
+        url = root + '/arlula-raises-3-4m-as-defence-and-ai-demands-reshape-satellite-data-infrastructure'
+        self.assertEqual(entry['url'], root)
+        # Minimise the captured redirect and listing to their operative
+        # structure. The other links are controls, not funding evidence.
+        responses = {
+            old: (301, {'Location': root}, b''),
+            root: (200, {}, b'<a href="/news/product-update">Product update</a>'
+                            b'<a href="https://example.org/news/funding">Funding story</a>'
+                            + f'<a href="{url}">Arlula raises $3.4m</a>'.encode()),
+            url: (200, {}, b'<title>Arlula raises $3.4m</title>'
+                           b'<p>March 25, 2026: Arlula announced a $3.4 million capital raise.</p>'),
+        }
+        args = types.SimpleNamespace(only=[], limit=1, follow=2)
+        startups = [{'name': 'Arlula', 'website': 'https://www.arlula.com/'}]
+        for source in ({**entry, 'url': old}, entry):
+            calls = []
+            transport = crawl.Transport()
+
+            def open_response(request, **_):
+                calls.append(request.full_url)
+                status, headers, body = responses[request.full_url]
+                res = io.BytesIO(body)
+                res.status = status
+                res.headers = {'Content-Type': 'text/html', **headers}
+                return res
+
+            with patch.object(transport.opener, 'open', side_effect=open_response), \
+                 patch.object(crawl.socket, 'getaddrinfo',
+                              return_value=[(2, 1, 6, '', ('8.8.8.8', 443))]), \
+                 patch.object(crawl.time, 'sleep'):
+                result = crawl.crawl_startup_news({'sources': [source]}, args, transport, startups=startups)
+            if source['url'] == old:
+                self.assertEqual(calls, [old])
+                self.assertEqual(result['results'][0]['pages'][0]['reason'],
+                                 'redirect leaves the approved HTTPS host')
+                self.assertEqual(result['candidates'], [])
+            else:
+                self.assertEqual(calls, [root, url])
+                self.assertEqual([(x['startup'], x['url'], x['review_required'])
+                                  for x in result['candidates']], [('Arlula', url, True)])
 
 
 class AbridgeSitemapReplayTests(unittest.TestCase):

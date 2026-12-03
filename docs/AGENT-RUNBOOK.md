@@ -669,3 +669,18 @@ saved raw page or a live crawl. This changes the replay from zero to one
 review lead, with the same three document requests and zero asset requests.
 The lead is tracked separately in both profile and portrait coverage, never
 automatically staged, embedded in the review queue, or published.
+
+### Arlula newsroom host correction (3 December 2026)
+
+The old curated `https://arlula.com/news` recorded three attempts without a
+successful fetch. A bounded issuer capture returned HTTP 301 to
+`https://www.arlula.com/news`, which returned HTTP 200. Replay through the
+existing transport with those response bytes rejected the old cross-host
+redirect and accepted the replacement exact-host seed. At the same two-follow
+limit, the replacement recovered one review candidate, the March 2026 capital
+raise, using one listing and one article request. The older Seed and October
+2023 articles were not present in the listing and were independently reviewed
+from their direct issuer pages. The replay did not run a production crawl,
+change transport policy, verify the March currency, or establish archive
+completeness. Issuer-visible dates were reviewed independently of the migrated
+site's later schema.org timestamps.
