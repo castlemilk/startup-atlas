@@ -156,6 +156,42 @@ class GraphTests(unittest.TestCase):
                                         'source':'https://example.org/cohort','status':'active'}]}}
         with self.assertRaises(ValueError):
             graph.build_graph(profiles,['Acme'],{},{'opportunities':[]},{'startups':[]},today='2026-06-01')
+    def test_closed_programme_offers_edge_is_historical_to_its_deadline(self):
+        catalogue={'opportunities':[{'id':'example-programme','name':'Example Programme',
+            'org':'Example Org','url':'https://example.org/programme','checked':'2026-01-01',
+            'status_controlled':'Closed','deadline':'2026-02-01'}]}
+        result=graph.build_graph({},[],{},catalogue,{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='offers')
+        self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':'2026-02-01',
+                                           'status':'historical','superseded_by':None})
+    def test_closed_programme_without_deadline_is_historical_without_a_date(self):
+        catalogue={'opportunities':[{'id':'example-programme','name':'Example Programme',
+            'org':'Example Org','url':'https://example.org/programme','checked':'2026-01-01',
+            'status_controlled':'Closed','deadline':None}]}
+        result=graph.build_graph({},[],{},catalogue,{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='offers')
+        self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                           'status':'historical','superseded_by':None})
+    def test_open_programme_offers_edge_keeps_unknown_validity(self):
+        catalogue={'opportunities':[{'id':'example-programme','name':'Example Programme',
+            'org':'Example Org','url':'https://example.org/programme','checked':'2026-01-01',
+            'status_controlled':'Open','deadline':'2027-02-01'}]}
+        result=graph.build_graph({},[],{},catalogue,{'startups':[]},today='2026-06-01')
+        edge=next(edge for edge in result['edges'] if edge['kind']=='offers')
+        self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                           'status':'unknown','superseded_by':None})
+    def test_published_closed_programme_offers_are_historical(self):
+        published=json.loads((ROOT/'data'/'graph.json').read_text(encoding='utf-8'))
+        catalogue=json.loads((ROOT/'data'/'catalogue.json').read_text(encoding='utf-8'))
+        closed={offer['id'] for offer in catalogue['opportunities']
+                if offer.get('status_controlled')=='Closed'}
+        programmes={node['id']:node.get('opportunity_id') for node in published['entities']
+                    if node['id'].startswith('programme:')}
+        offers=[edge for edge in published['edges'] if edge['kind']=='offers'
+                and programmes.get(edge['to']) in closed]
+        self.assertTrue(offers)
+        for edge in offers:
+            self.assertEqual(edge['validity']['status'],'historical',edge)
     def test_completed_cohort_profile_entries_are_historical_in_the_published_graph(self):
         published=json.loads((ROOT/'data'/'graph.json').read_text(encoding='utf-8'))
         cohort=[edge for edge in published['edges'] if edge['kind']=='supports'
