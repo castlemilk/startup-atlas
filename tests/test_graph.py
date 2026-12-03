@@ -283,6 +283,59 @@ class GraphTests(unittest.TestCase):
             edge=next(edge for edge in result['edges'] if edge['kind']==kind)
             self.assertEqual(edge['validity'],{'valid_from':'2025-03-04','valid_to':None,
                                                'status':'historical','superseded_by':None})
+    def test_event_on_round_edges_are_historical_without_an_invented_date(self):
+        # A round dated only at year or year-month precision in the
+        # separately sourced event_on is still a completed event once
+        # that period has fully passed (#71): historical, but no
+        # valid_from — the precision cannot name a day.
+        for event_on in ('2019-09', '2020'):
+            with self.subTest(event_on=event_on):
+                research={'reviewed':'2026-01-15','startups':[{'name':'Example',
+                    'source':'https://example.com/about',
+                    'funding_rounds':[{'id':'example-seed','stage':'Seed',
+                        'event_on':event_on,
+                        'event_on_source':'https://example.com/history',
+                        'source':'https://example.com/seed',
+                        'lead_investor':'Acme','participants':['Network']}]}]}
+                result=graph.build_graph({},['Acme','Network'],{},{'opportunities':[]},
+                                         research,today='2026-06-01')
+                for kind in ('led_round','participated_in'):
+                    edge=next(edge for edge in result['edges'] if edge['kind']==kind)
+                    self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                                       'status':'historical','superseded_by':None})
+    def test_current_period_event_on_round_edges_keep_unknown_validity(self):
+        # A current year or current month may still be in progress, so
+        # a coarse event_on inside it declares nothing yet (#71).
+        for event_on in ('2026', '2026-06'):
+            with self.subTest(event_on=event_on):
+                research={'reviewed':'2026-01-15','startups':[{'name':'Example',
+                    'source':'https://example.com/about',
+                    'funding_rounds':[{'id':'example-seed','stage':'Seed',
+                        'event_on':event_on,
+                        'event_on_source':'https://example.com/history',
+                        'source':'https://example.com/seed','lead_investor':'Acme'}]}]}
+                result=graph.build_graph({},['Acme'],{},{'opportunities':[]},
+                                         research,today='2026-06-01')
+                edge=next(edge for edge in result['edges'] if edge['kind']=='led_round')
+                self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                                   'status':'unknown','superseded_by':None})
+    def test_published_event_on_round_edges_are_historical(self):
+        from datetime import date
+        published=json.loads((ROOT/'data'/'graph.json').read_text())
+        rounds={round_['id']:round_ for round_ in published['funding_rounds']}
+        checked=0
+        for edge in published['edges']:
+            if edge['kind'] not in ('led_round','participated_in'):
+                continue
+            round_=rounds.get(edge.get('round_id') or '')
+            if not round_ or round_.get('announced_on') or not round_.get('event_on'):
+                continue
+            if not graph._event_on_period_passed(round_['event_on'],date.today()):
+                continue
+            checked+=1
+            self.assertEqual(edge['validity'],{'valid_from':None,'valid_to':None,
+                                               'status':'historical','superseded_by':None},edge)
+        self.assertGreater(checked,0)
     def test_undated_round_edges_keep_unknown_validity(self):
         research={'reviewed':'2026-01-15','startups':[{'name':'Example',
             'source':'https://example.com/about',
