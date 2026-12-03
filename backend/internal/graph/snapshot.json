@@ -3747,7 +3747,15 @@
       "source": "https://www.arlula.com/news/arlula-closes-2-2-million-seed-round-to-enable-global-space-data-access",
       "website": "",
       "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/arran-salerno.png",
-      "logo_source": "https://www.mseq.vc/portfolio/arlula"
+      "logo_source": "https://www.mseq.vc/portfolio/arlula",
+      "socials": [
+        {
+          "label": "LinkedIn (linked from founder’s public Arlula announcement)",
+          "url": "https://au.linkedin.com/in/arransalerno",
+          "source": "https://www.linkedin.com/posts/arransalerno_arlula-raises-34m-as-defence-and-ai-demands-activity-7442388252520779776-cyte",
+          "reviewed_at": "2026-12-03"
+        }
+      ]
     },
     {
       "id": "person:arrif-ziaudeen",
@@ -10762,7 +10770,15 @@
       "source": "https://www.arlula.com/news/arlula-closes-2-2-million-seed-round-to-enable-global-space-data-access",
       "website": "",
       "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/sebastian-chaoui.png",
-      "logo_source": "https://www.mseq.vc/portfolio/arlula"
+      "logo_source": "https://www.mseq.vc/portfolio/arlula",
+      "socials": [
+        {
+          "label": "LinkedIn (public Arlula professional profile)",
+          "url": "https://au.linkedin.com/in/sebastian-chaoui-58535a54",
+          "source": "https://au.linkedin.com/in/sebastian-chaoui-58535a54",
+          "reviewed_at": "2026-12-03"
+        }
+      ]
     },
     {
       "id": "person:sebastien-beyet",
@@ -15451,9 +15467,26 @@
       "kind": "startup",
       "name": "Arlula",
       "summary": "Earth observation data infrastructure whose Geostack platform connects enterprises to satellite imagery and automates ordering, delivery and processing workflows.",
-      "website": "https://arlula.com/",
+      "website": "https://www.arlula.com/",
       "source": "https://www.mseq.vc/portfolio/arlula",
       "founded_year": 2018,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.arlula.com/contact-us",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked from Arlula’s contact page)",
+          "url": "https://www.linkedin.com/company/arlula/?originalSubdomain=au",
+          "source": "https://www.arlula.com/contact-us",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -26353,6 +26386,32 @@
     {
       "from": "partner:main-sequence",
       "to": "startup:arlula",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.arlula.com/news/arlula-closes-2-2-million-seed-round-to-enable-global-space-data-access",
+      "round_id": "arlula-2023-seed",
+      "validity": {
+        "valid_from": "2023-05-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:arlula",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.mseq.vc/portfolio/arlula",
@@ -26374,6 +26433,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:arlula",
+      "kind": "participated_in",
+      "description": "Participated in Funding round (stage undisclosed) round",
+      "source": "https://www.arlula.com/news/arlula-raises-3-4m-as-defence-and-ai-demands-reshape-satellite-data-infrastructure",
+      "round_id": "arlula-2026-march-financing",
+      "validity": {
+        "valid_from": "2026-03-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:main-sequence",
@@ -30517,6 +30602,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:startmate",
+      "to": "startup:arlula",
+      "kind": "participated_in",
+      "description": "Participated in Funding round (stage undisclosed) round",
+      "source": "https://www.arlula.com/news/arlula-raises-3-4m-as-defence-and-ai-demands-reshape-satellite-data-infrastructure",
+      "round_id": "arlula-2026-march-financing",
+      "validity": {
+        "valid_from": "2026-03-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:startmate",
@@ -60516,6 +60627,50 @@
       ]
     },
     {
+      "startup_id": "startup:arlula",
+      "id": "arlula-2023-lockheed-strategic",
+      "stage": "Strategic investment (stage undisclosed)",
+      "announced_on": "2023-10-19",
+      "source": "https://www.arlula.com/news/arlula-secures-strategic-funding-from-lockheed-martin-ventures-to-enable-global-space-data-access",
+      "note": "Arlula announces a distinct strategic investment after the earlier Seed. The issuer gives no amount, currency, instrument or stage.",
+      "participants": [
+        "Lockheed Martin Ventures"
+      ],
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:arlula",
+      "id": "arlula-2023-seed",
+      "stage": "Seed",
+      "announced_on": "2023-05-18",
+      "amount": 2200000,
+      "currency": "AUD",
+      "amount_text": "A$2.2 million",
+      "source": "https://www.arlula.com/news/arlula-closes-2-2-million-seed-round-to-enable-global-space-data-access",
+      "note": "Issuer release dateline is 18 May; the page displays 19 May. Main Sequence disclosed its investment earlier on 31 March (https://www.mseq.vc/news-and-insights/our-investment-in-arlula-unlocking-the-full-potential-of-earth-observation-data). The issuer’s US$1.5m is an equivalent for this same round, not a separate investment. No legal closing day is asserted.",
+      "lead_investor": "Main Sequence",
+      "participants": [
+        "Black Nova Venture Capital"
+      ],
+      "stage_normalised": "Seed"
+    },
+    {
+      "startup_id": "startup:arlula",
+      "id": "arlula-2026-march-financing",
+      "stage": "Funding round (stage undisclosed)",
+      "announced_on": "2026-03-25",
+      "amount_text": "$3.4 million (currency not disclosed)",
+      "source": "https://www.arlula.com/news/arlula-raises-3-4m-as-defence-and-ai-demands-reshape-satellite-data-infrastructure",
+      "note": "Issuer gives no currency or stage. It distinguishes the participants named here from existing backers. The earlier conditional Croc Pitch offer and the organiser’s subsequent follow-on disclosure may overlap; no additive rounds or total are claimed.",
+      "lead_investor": "Paspalis Capital",
+      "participants": [
+        "Main Sequence",
+        "Startmate",
+        "Moonshot"
+      ],
+      "stage_normalised": "Unknown"
+    },
+    {
       "startup_id": "startup:ascenda",
       "id": "ascenda-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -63308,6 +63463,27 @@
       "kind": "technical milestone"
     },
     {
+      "startup_id": "startup:arlula",
+      "title": "Arlula closes A$2.2 million Seed round",
+      "url": "https://www.arlula.com/news/arlula-closes-2-2-million-seed-round-to-enable-global-space-data-access",
+      "published_on": "2023-05-19",
+      "kind": "company funding announcement"
+    },
+    {
+      "startup_id": "startup:arlula",
+      "title": "Arlula announces a new $3.4 million capital raise",
+      "url": "https://www.arlula.com/news/arlula-raises-3-4m-as-defence-and-ai-demands-reshape-satellite-data-infrastructure",
+      "published_on": "2026-03-25",
+      "kind": "company funding announcement"
+    },
+    {
+      "startup_id": "startup:arlula",
+      "title": "Arlula announces strategic investment from Lockheed Martin Ventures",
+      "url": "https://www.arlula.com/news/arlula-secures-strategic-funding-from-lockheed-martin-ventures-to-enable-global-space-data-access",
+      "published_on": "2023-10-19",
+      "kind": "company funding announcement"
+    },
+    {
       "startup_id": "startup:ascenda",
       "title": "Meet our Summer’26 Accelerator Cohort",
       "url": "https://www.startmate.com/writing/meet-our-summer26-accelerator-cohort",
@@ -65240,6 +65416,7 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round emesent-2026-venture-debt (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
@@ -65320,6 +65497,7 @@
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Black Nova Venture Capital' for round arlula-2023-seed (Arlula) has no matching partner lead; participated_in edge skipped",
     "participant 'Black Sheep Capital' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackRock' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
@@ -65470,6 +65648,7 @@
     "participant 'Kima Ventures' for round wise-2012-seed (Wise) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifepoint Health' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lockheed Martin Ventures' for round arlula-2023-lockheed-strategic (Arlula) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'MA Financial Growth Ventures Fund' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -65490,6 +65669,7 @@
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Mistletoe, Inc.' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
+    "participant 'Moonshot' for round arlula-2026-march-financing (Arlula) has no matching partner lead; participated_in edge skipped",
     "participant 'Morningside' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Morningside' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Mundi Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
