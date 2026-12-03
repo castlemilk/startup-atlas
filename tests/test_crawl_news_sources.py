@@ -557,6 +557,19 @@ ADDED_NEWSROOMS = [
     # no newsroom or funding listing.
     {'id': 'azura-ophthalmics-news', 'name': 'Azura Ophthalmics',
      'url': 'https://azuraophthalmics.com/press-releases/'},
+    # Twenty-ninth #82 expansion, verified live on 2026-12-03 on
+    # the company's own domain (matching data/startup-research.json
+    # websites): Procore's Pressroom (/press, "Procore Pressroom |
+    # Procore") is a single first-party listing of dated press
+    # releases, current to its third-quarter fiscal 2026 earnings
+    # releases and carrying its acquisition releases ("Procore to
+    # Acquire DroneDeploy", "Procore Acquires Datagrid"). Also
+    # checked and deliberately not added: Evatto's /news serves its
+    # own 404 page, almentor's /en/news serves its page-not-found
+    # page, and Applied's /news returns 404 — none publishes a
+    # first-party newsroom listing on its own domain.
+    {'id': 'procore-news', 'name': 'Procore',
+     'url': 'https://www.procore.com/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
