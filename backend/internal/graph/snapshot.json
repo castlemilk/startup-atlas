@@ -8837,8 +8837,8 @@
       "name": "Melvin Chen",
       "source": "https://www.startmate.com/writing/from-sabbatical-to-super-agents-how-caregp-is-building-the-future-of-healthcare-admin",
       "website": "",
-      "logo": "",
-      "logo_source": ""
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/melvin-chen.png",
+      "logo_source": "https://www.ycombinator.com/founders/1162884-melvin-chen"
     },
     {
       "id": "person:mic-black",
@@ -11543,8 +11543,8 @@
       "name": "Tina Funder",
       "source": "https://alt-leather.com/",
       "website": "",
-      "logo": "",
-      "logo_source": ""
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/tina-funder.png",
+      "logo_source": "https://www.evokeag.com/evokeag-2026/speakers/"
     },
     {
       "id": "person:tobias-chien",
@@ -15056,6 +15056,22 @@
       "website": "https://www.ambiencehealthcare.com/",
       "source": "https://www.airtree.vc/companies",
       "founded_year": 2020,
+      "profile_facts": [
+        {
+          "key": "seed-backing",
+          "label": "Seed backing",
+          "value": "Andreessen Horowitz says it backed Ambience at seed. The source does not state the seed amount or date.",
+          "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, United States",
+          "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -21897,6 +21913,58 @@
     },
     {
       "from": "partner:andreessen-horowitz",
+      "to": "startup:ambience-healthcare",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+      "round_id": "ambience-healthcare-series-c",
+      "validity": {
+        "valid_from": "2025-07-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:ambience-healthcare",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-raises-70m-to-scale-the-most-comprehensive-ai-operating-system-for-healthcare-organizations",
+      "round_id": "ambience-healthcare-series-b",
+      "validity": {
+        "valid_from": "2024-02-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
       "to": "startup:revolut",
       "kind": "participated_in",
       "description": "Participated in Secondary round",
@@ -25924,6 +25992,58 @@
       "round_id": "abridge-2025-series-e",
       "validity": {
         "valid_from": "2025-06-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:kleiner-perkins",
+      "to": "startup:ambience-healthcare",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-raises-70m-to-scale-the-most-comprehensive-ai-operating-system-for-healthcare-organizations",
+      "round_id": "ambience-healthcare-series-b",
+      "validity": {
+        "valid_from": "2024-02-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:kleiner-perkins",
+      "to": "startup:ambience-healthcare",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+      "round_id": "ambience-healthcare-series-c",
+      "validity": {
+        "valid_from": "2025-07-29",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -60661,6 +60781,52 @@
       "stage_normalised": "Series E"
     },
     {
+      "startup_id": "startup:ambience-healthcare",
+      "id": "ambience-healthcare-series-b",
+      "stage": "Series B",
+      "announced_on": "2024-02-06",
+      "amount": 70000000,
+      "currency": "USD",
+      "amount_text": "US$70 million",
+      "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-raises-70m-to-scale-the-most-comprehensive-ai-operating-system-for-healthcare-organizations",
+      "note": "Issuer-announced Series B amount, not the separately stated US$100 million cumulative funding. The US Form D corroborates the offered amount: https://www.sec.gov/Archives/edgar/data/2006432/000200643224000001/primary_doc.xml.",
+      "lead_investors": [
+        "Kleiner Perkins",
+        "OpenAI Startup Fund"
+      ],
+      "participants": [
+        "Andreessen Horowitz",
+        "Optum Ventures"
+      ],
+      "stage_normalised": "Series B"
+    },
+    {
+      "startup_id": "startup:ambience-healthcare",
+      "id": "ambience-healthcare-series-c",
+      "stage": "Series C",
+      "announced_on": "2025-07-29",
+      "amount": 243000000,
+      "currency": "USD",
+      "amount_text": "US$243 million",
+      "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+      "note": "Issuer-announced round size, not a closing date, securities-filing amount or valuation. Co-lead corroboration: https://www.oakhcft.com/company/ambience-healthcare.",
+      "lead_investors": [
+        "Oak HC/FT",
+        "Andreessen Horowitz"
+      ],
+      "participants": [
+        "OpenAI Startup Fund",
+        "Kleiner Perkins",
+        "Optum Ventures",
+        "Frist Cressey Ventures",
+        "Town Hall Ventures",
+        "Smash Capital",
+        "Georgian",
+        "Founders Circle Capital"
+      ],
+      "stage_normalised": "Series C"
+    },
+    {
       "startup_id": "startup:andromeda-robotics",
       "id": "andromeda-2023-12-pre-seed",
       "stage": "Pre-seed",
@@ -63561,6 +63727,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:ambience-healthcare",
+      "title": "Ambience Healthcare announces US$243 million Series C",
+      "url": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+      "published_on": "2025-07-29",
+      "kind": "funding"
+    },
+    {
+      "startup_id": "startup:ambience-healthcare",
+      "title": "Ambience Healthcare announces US$70 million Series B",
+      "url": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-raises-70m-to-scale-the-most-comprehensive-ai-operating-system-for-healthcare-organizations",
+      "published_on": "2024-02-06",
+      "kind": "funding"
+    },
+    {
       "startup_id": "startup:andromeda-robotics",
       "title": "Eskaton announces Abi pilot at one California memory-care site with a UC Davis study",
       "url": "https://discover.eskaton.org/blog/eskaton-introduces-companion-robot-pilot-at-eskaton-village-carmichael-in-partnership-with-uc-davis-school-of-nursing/",
@@ -65612,6 +65792,8 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round emesent-2026-venture-debt (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
@@ -65763,8 +65945,10 @@
     "participant 'Flu Lab' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Folklore Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Foresight Australia' for round skykraft-2023-october-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
+    "participant 'Founders Circle Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Frist Cressey Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds SA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds and accounts advised by T. Rowe Price Associates, Inc.' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds managed by BlackRock' for round wise-2019-secondary (Wise) has no matching partner lead; participated_in edge skipped",
@@ -65772,6 +65956,7 @@
     "participant 'G Squared' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gates Foundation' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Gentrack' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Georgian' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round goterra-2018-seed (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
@@ -65891,6 +66076,9 @@
     "participant 'OPTrust' for round skykraft-2023-october-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
     "participant 'OneVentures' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Ontario Teachers’ Pension Plan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'OpenAI Startup Fund' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Optum Ventures' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Optum Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Orion Resource Partners' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
@@ -65968,6 +66156,7 @@
     "participant 'Skip Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round kimia-2026-seed-announcement (Kimia) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Smash Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -66004,6 +66193,7 @@
     "participant 'Tiger Global' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Time BioVentures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Town Hall Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Trampoline' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Transition Level Investments' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Trinity Ventures' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; participated_in edge skipped",
