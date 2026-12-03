@@ -349,6 +349,8 @@ Abridge’s approved filtered news listing returned 200 but provided no historic
 
 
 
+A saved Diraq newsroom run (46850370801) contained the signed CHIPS research award link but did not select it: its headline had a monetary amount and “R&D Award”, but no conventional financing term. On a tracked company's own approved newsroom, an exact same-host link whose headline names that company as the recipient and explicitly describes a priced R&D award may fill a spare follow slot behind every existing financing lead. Nearby fellowship, medal and letter-of-intent links did not qualify. Offline replay kept the existing CTCP lead and recovered one award target; it did not fetch the new article or classify the amount as received, equity or a separate award. The page/host budgets and evidence review are unchanged.
+
 Company packets also stage newsroom and professional-bio candidates. A digest-verified company scope can name exact approved documents in priority order. The collector reads at most the lower of the scope's `max_follow` and the caller's `--follow` after the homepage and skips denied URLs. Review and approve those documents separately before collection. For unscoped company seeds, use `--follow 4` to include the same-host About and Contact or Locations links when present alongside the existing team and portfolio pages.
 
 ### Company location evidence

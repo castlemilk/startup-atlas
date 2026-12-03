@@ -1251,3 +1251,51 @@ class AbridgeSitemapReplayTests(unittest.TestCase):
                 self.assertEqual(len(calls), 2)
                 self.assertEqual(out['archive_review_leads'], [])
                 self.assertEqual(out['results'][0]['archive_sitemap']['status'], 'skipped')
+
+
+class IssuerRDAwardReplayTests(unittest.TestCase):
+    def test_diraq_issuer_award_fills_a_spare_follow_slot(self):
+        listing = 'https://www.diraq.com/newsdesk'
+        rows = json.loads((ROOT / 'tests/fixtures/diraq-award-news-links.json').read_text())
+        award = next(r['url'] for r in rows if 'finalizes-38m' in r['url'])
+        prior = next(r['url'] for r in rows if 'secures-ctcp' in r['url'])
+        original = list(rows)
+        original += [
+            {'url':'https://outside.example/award','text':'Diraq secures $12m R&D award'},
+            {'url':listing+'/other-company-award','text':'Other Company secures $12m R&D award with Diraq'},
+            {'url':listing+'/unpriced-r-and-d-award','text':'Diraq secures R&D award'},
+            {'url':listing+'/honorary-award','text':'Diraq wins $10,000 leadership award'},
+        ]
+
+        def replay(follow, official=True):
+            entry = {'id':'diraq-news','name':'Diraq','url':listing}
+            calls = []
+            class Offline:
+                def request(self, url, host):
+                    calls.append(url)
+                    if url == listing:
+                        return 200, {'Content-Type':'text/html'}, b'fixture', url
+                    if url in (prior,award):
+                        return 200, {'Content-Type':'text/html'}, b'<title>Issuer announcement</title>', url
+                    raise AssertionError(f'unexpected follow {url}')
+
+            parser = crawl.extract_page
+            def extract(body, url):
+                if url == listing:
+                    return {'profile_links':original}
+                return parser(body, url)
+
+            with patch.object(crawl,'extract_page',side_effect=extract):
+                result = crawl.crawl_startup_news(
+                    {'sources':[entry]},types.SimpleNamespace(only=[],limit=0,follow=follow),Offline(),
+                    startups=[{'name':'Diraq','website':listing if official else 'https://unrelated.example/'}])
+            return calls, result['candidates']
+
+        self.assertEqual(replay(0)[0],[listing])
+        self.assertEqual(replay(1)[0],[listing,prior])
+        calls, candidates = replay(2)
+        self.assertEqual(calls,[listing,prior,award])
+        self.assertEqual([r['url'] for r in candidates],[prior,award])
+        self.assertTrue(all(r['review_required'] for r in candidates))
+        self.assertEqual(replay(20)[0],[listing,prior,award])
+        self.assertEqual(replay(2,official=False)[0],[listing,prior])

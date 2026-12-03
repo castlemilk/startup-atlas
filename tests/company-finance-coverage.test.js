@@ -262,3 +262,16 @@ test('Agicap retains France membership and four distinct original-currency round
   assert.deepEqual(rounds[1].participants,['BlackFin Capital Partners','Kima Ventures']);
   assert.deepEqual(rounds[2].participants,['BlackFin Capital Partners','Partech']);
 });
+
+test('Diraq CTCP grant is non-equity and the CHIPS ceiling is not plottable proceeds', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:diraq';
+  const company = graph.entities.find(e => e.id === id);
+  const rounds = graph.funding_rounds.filter(r => r.startup_id === id);
+  const grant = rounds.find(r => r.id === 'diraq-2025-ctcp-energy-grant');
+  assert.deepEqual([grant.stage_normalised,grant.currency,grant.amount,grant.announced_on],
+    ['Grant','AUD',500000,'2025-07-23']);
+  assert.ok(comparableEvent(grant,'funding'));
+  assert.ok(!rounds.some(r => r.amount === 38000000));
+  assert.match(company.profile_facts.find(f => f.key === 'chips-rd-award-ceiling').value,/up to US\$38 million/);
+});
