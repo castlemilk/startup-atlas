@@ -4171,7 +4171,15 @@
       "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (co-founder’s public financing post)",
+          "url": "https://au.linkedin.com/in/bobmckay1",
+          "source": "https://www.linkedin.com/posts/bobmckay1_agridigital-raises-25m-to-grow-the-value-activity-6927862781933223936-lazq",
+          "reviewed_at": "2026-12-02"
+        }
+      ]
     },
     {
       "id": "person:bodhi-hawken",
@@ -5774,7 +5782,15 @@
       "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (speaker profile)",
+          "url": "https://au.linkedin.com/in/emmamweston",
+          "source": "https://marcusoldham.vic.edu.au/luncheon-with-emma-weston",
+          "reviewed_at": "2026-12-02"
+        }
+      ]
     },
     {
       "id": "person:eric-olson",
@@ -14551,6 +14567,13 @@
           "label": "Headquarters",
           "value": "Sydney, Australia",
           "source": "https://www.linkedin.com/company/agridigital/",
+          "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "mixed-debt-equity-financing-2022",
+          "label": "Mixed debt and equity financing",
+          "value": "A$25 million announced 3 May 2022. The equity and debt amounts were not disclosed separately. AUD confirmed by co-founder Bob McKay in his public announcement.",
+          "source": "https://www.agridigital.io/post/agridigitial-raises-25m-to-grow-the-value-of-grain",
           "reviewed_at": "2026-12-02"
         }
       ],
@@ -28349,6 +28372,32 @@
       "round_id": "puralink-2025-pre-seed",
       "validity": {
         "valid_from": "2025-09-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:agridigital",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
+      "round_id": "agridigital-2018-series-a-public-disclosure",
+      "validity": {
+        "valid_from": "2018-02-28",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -58862,6 +58911,32 @@
       "note": "The issuer describes Ally Bridge Group as lead and Alpha Wave as co-lead. Brandon Capital confirms its participation. The release says the round had closed by announcement; there is no separately confirmed legal close day. The unnamed sovereign wealth fund and other unnamed shareholders are not resolved."
     },
     {
+      "startup_id": "startup:agridigital",
+      "id": "agridigital-2017-accelerating-commercialisation-grant",
+      "stage": "Grant award (non-equity)",
+      "event_on": "2017-07",
+      "event_on_source": "https://www.industry.gov.au/sites/default/files/2019-11/innovation-and-science-australia-annual-report-2018-19.pdf#page=46",
+      "amount": 1000000,
+      "currency": "AUD",
+      "amount_text": "A$1 million",
+      "source": "https://www.industry.gov.au/sites/default/files/2019-11/innovation-and-science-australia-annual-report-2018-19.pdf#page=46",
+      "note": "Innovation and Science Australia records the grant award in July 2017. Exact day and payment timing were not supplied. This is a government grant, not equity.",
+      "stage_normalised": "Grant"
+    },
+    {
+      "startup_id": "startup:agridigital",
+      "id": "agridigital-2018-series-a-public-disclosure",
+      "stage": "Series A",
+      "announced_on": "2018-02-28",
+      "amount": 5500000,
+      "currency": "AUD",
+      "amount_text": "A$5.5 million",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
+      "note": "Date is the 28 February 2018 SmartCompany public report (https://www.smartcompany.com.au/startupsmart/agriculture-blockchain-startup-agridigital-5-5-million-plans-agricoin-digital-currency/), not a legal close date. Square Peg identifies an unnamed family office and describes itself as a co-lead in its 2018 review (https://medium.com/square-peg-capital/2018-the-square-peg-vc-year-in-review-4cb0b4c4b0ff). Issuer and investor histories differ on the 2017 finalisation month; no close date was mapped.",
+      "lead_investor": "Square Peg Capital",
+      "stage_normalised": "Series A"
+    },
+    {
       "startup_id": "startup:airwallex",
       "id": "airwallex-2016-pre-series-a",
       "stage": "Pre-Series A",
@@ -61697,6 +61772,27 @@
       "title": "AdvanCell — Series C",
       "url": "https://www.advancell.com.au/news/advancell-successfully-completes-an-oversubscribed-us112m-series-c-financing/",
       "published_on": "2025-02-03",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:agridigital",
+      "title": "AgriDigital announces A$25m in combined debt and equity",
+      "url": "https://www.agridigital.io/post/agridigitial-raises-25m-to-grow-the-value-of-grain",
+      "published_on": "2022-05-03",
+      "kind": "Company announcement"
+    },
+    {
+      "startup_id": "startup:agridigital",
+      "title": "AgriDigital — Grant award (non-equity)",
+      "url": "https://www.industry.gov.au/sites/default/files/2019-11/innovation-and-science-australia-annual-report-2018-19.pdf#page=46",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:agridigital",
+      "title": "AgriDigital — Series A",
+      "url": "https://www.squarepeg.vc/blog/investment-notes-agridigital",
+      "published_on": "2018-02-28",
       "kind": "funding source"
     },
     {
