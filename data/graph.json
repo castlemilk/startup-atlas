@@ -15213,6 +15213,15 @@
       "website": "https://www.akeneo.com/",
       "source": "https://partechpartners.com/companies/akeneo",
       "founded_year": 2013,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Nantes, France",
+          "source": "https://annuaire-entreprises.data.gouv.fr/etablissement/79067258800031",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -28676,6 +28685,58 @@
     },
     {
       "from": "partner:partech",
+      "to": "startup:akeneo",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.akeneo.com/press-release/akeneo-announces-135-million-series-d-to-redefine-product-information-management-category/",
+      "round_id": "akeneo-2022-series-d",
+      "validity": {
+        "valid_from": "2022-03-15",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:partech",
+      "to": "startup:akeneo",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.akeneo.com/press-release/press-release-akeneo-raises-46-million-to-expand-its-leadership-in-product-experience-management/",
+      "round_id": "akeneo-2019-series-c",
+      "validity": {
+        "valid_from": "2019-09-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:partech",
       "to": "startup:akridata",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -29801,6 +29862,58 @@
       "round_id": "airwallex-2022-series-e2",
       "validity": {
         "valid_from": "2022-10-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:akeneo",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.akeneo.com/press-release/press-release-akeneo-raises-46-million-to-expand-its-leadership-in-product-experience-management/",
+      "round_id": "akeneo-2019-series-c",
+      "validity": {
+        "valid_from": "2019-09-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:akeneo",
+      "kind": "participated_in",
+      "description": "Participated in Strategic investment (stage undisclosed) round",
+      "source": "https://www.akeneo.com/press-release/product-information-management-provider-akeneo-secures-strategic-funding-amid-growing-u-s-expansion/",
+      "round_id": "akeneo-2018-strategic-investment",
+      "validity": {
+        "valid_from": "2018-12-19",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -62078,6 +62191,84 @@
       ]
     },
     {
+      "startup_id": "startup:akeneo",
+      "id": "akeneo-2014-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2014-09-23",
+      "source": "https://alven.co/news/akeneo-leve-18-million-deuros-aupres-dalven-capital-pour-accelerer-son-developpement-international-et-renforcer-ses-equipes-techniques",
+      "note": "Alven dates the €1.8 million disclosure to September 23, 2014 and identifies this as its seed investment. The dollar equivalent in the reporting is not a second financing.",
+      "amount": 1800000,
+      "currency": "EUR",
+      "amount_text": "€1.8 million",
+      "lead_investor": "Alven Capital"
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "id": "akeneo-2017-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2017-03-20",
+      "source": "https://www.akeneo.com/fr/press-release/akeneo-leve-11-millions-deuros-democratiser-lexperience-produit/",
+      "note": "Akeneo’s French release reports €11 million. Its founder’s English announcement identifies the same financing as Series B, led by Partech Ventures with Alven Capital participating, and describes it as $13 million. One event; the other currency figure is not a second round.",
+      "amount": 11000000,
+      "currency": "EUR",
+      "amount_text": "€11 million",
+      "lead_investor": "Partech Ventures",
+      "participants": [
+        "Alven Capital"
+      ]
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "id": "akeneo-2018-strategic-investment",
+      "stage": "Strategic investment (stage undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2018-12-19",
+      "source": "https://www.akeneo.com/press-release/product-information-management-provider-akeneo-secures-strategic-funding-amid-growing-u-s-expansion/",
+      "note": "Akeneo separately disclosed a strategic investment from Salesforce Ventures and Stephan Dietrich. No amount, currency, stage or separate closing date was disclosed.",
+      "participants": [
+        "Salesforce Ventures",
+        "Stephan Dietrich"
+      ]
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "id": "akeneo-2019-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2019-09-12",
+      "source": "https://www.akeneo.com/press-release/press-release-akeneo-raises-46-million-to-expand-its-leadership-in-product-experience-management/",
+      "note": "The September 12 U.S. announcement reports $46 million and names the lead and four other participants. The March 2022 issuer release explicitly identifies that September financing as Series C.",
+      "amount": 46000000,
+      "currency": "USD",
+      "amount_text": "US$46 million",
+      "lead_investor": "Summit Partners",
+      "participants": [
+        "Alven",
+        "Partech",
+        "Salesforce Ventures",
+        "Stephan Dietrich"
+      ]
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "id": "akeneo-2022-series-d",
+      "stage": "Series D",
+      "stage_normalised": "Series D",
+      "announced_on": "2022-03-15",
+      "source": "https://www.akeneo.com/press-release/akeneo-announces-135-million-series-d-to-redefine-product-information-management-category/",
+      "note": "The March 15 issuer statement announces $135 million, separate from the cumulative total reported in the same release. Later issuer reporting confirms completion but does not establish the exact closing day.",
+      "amount": 135000000,
+      "currency": "USD",
+      "amount_text": "US$135 million",
+      "lead_investor": "Summit Partners",
+      "participants": [
+        "Alven",
+        "Partech"
+      ]
+    },
+    {
       "startup_id": "startup:alloovium",
       "id": "alloovium-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -65272,6 +65463,41 @@
       "kind": "company announcement"
     },
     {
+      "startup_id": "startup:akeneo",
+      "title": "Alven reports Akeneo’s seed financing",
+      "url": "https://alven.co/news/akeneo-leve-18-million-deuros-aupres-dalven-capital-pour-accelerer-son-developpement-international-et-renforcer-ses-equipes-techniques",
+      "published_on": "2014-09-23",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "title": "Akeneo announces its Series B in French",
+      "url": "https://www.akeneo.com/fr/press-release/akeneo-leve-11-millions-deuros-democratiser-lexperience-produit/",
+      "published_on": "2017-03-20",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "title": "Akeneo announces its Series D",
+      "url": "https://www.akeneo.com/press-release/akeneo-announces-135-million-series-d-to-redefine-product-information-management-category/",
+      "published_on": "2022-03-15",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "title": "Akeneo announces its $46 million financing",
+      "url": "https://www.akeneo.com/press-release/press-release-akeneo-raises-46-million-to-expand-its-leadership-in-product-experience-management/",
+      "published_on": "2019-09-12",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:akeneo",
+      "title": "Akeneo discloses a strategic investment",
+      "url": "https://www.akeneo.com/press-release/product-information-management-provider-akeneo-secures-strategic-funding-amid-growing-u-s-expansion/",
+      "published_on": "2018-12-19",
+      "kind": "news"
+    },
+    {
       "startup_id": "startup:alloovium",
       "title": "Alloovium — Accelerator",
       "url": "https://pitchbook.com/profiles/company/1318473-19",
@@ -67413,6 +67639,7 @@
     "lead_investor 'Allectus Capital' for round diraq-initial-series-a (Diraq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Ally Bridge Group' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Alven Capital' for round akeneo-2014-seed (Akeneo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Archangel Ventures' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
@@ -67463,6 +67690,7 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Partech Ventures' for round akeneo-2017-series-b (Akeneo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
@@ -67483,6 +67711,8 @@
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round a-cloud-guru-2019-growth-equity (A Cloud Guru) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Summit Partners' for round akeneo-2019-series-c (Akeneo) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Summit Partners' for round akeneo-2022-series-d (Akeneo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sway Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
@@ -67535,6 +67765,9 @@
     "participant 'Alpha Intelligence Capital' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Altimeter Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alven Capital' for round akeneo-2017-series-b (Akeneo) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alven' for round akeneo-2019-series-c (Akeneo) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alven' for round akeneo-2022-series-d (Akeneo) has no matching partner lead; participated_in edge skipped",
     "participant 'American College of Cardiology' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Amex Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
@@ -67860,6 +68093,8 @@
     "participant 'Sprint Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Sprints Capital' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Stephan Dietrich' for round akeneo-2018-strategic-investment (Akeneo) has no matching partner lead; participated_in edge skipped",
+    "participant 'Stephan Dietrich' for round akeneo-2019-series-c (Akeneo) has no matching partner lead; participated_in edge skipped",
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Summit Partners' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Sunsuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",

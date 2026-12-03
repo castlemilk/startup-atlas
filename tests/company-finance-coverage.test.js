@@ -311,3 +311,26 @@ test('Affinity retains three chartable USD rounds and does not invent early roun
   assert.equal(graph.edges.filter(e => e.kind === 'founded' && e.to === id).length,3);
   assert.equal(company.socials.length,2);
 });
+
+test('Akeneo keeps the priced Seed and B–D rounds separate from the unpriced investment', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const profile = inventory(graph).get('startup:akeneo');
+  assert.equal(profile.country, 'FR');
+  const rounds = new Map(graph.funding_rounds.filter(x => x.startup_id === 'startup:akeneo').map(x => [x.id, x]));
+  const expected = [
+    ['2014-seed', 'Seed', '2014-09-23', 'EUR', 1_800_000],
+    ['2017-series-b', 'Series B', '2017-03-20', 'EUR', 11_000_000],
+    ['2019-series-c', 'Series C', '2019-09-12', 'USD', 46_000_000],
+    ['2022-series-d', 'Series D', '2022-03-15', 'USD', 135_000_000],
+  ];
+  for (const [suffix, stage, date, currency, amount] of expected) {
+    const x = rounds.get('akeneo-' + suffix);
+    assert.ok(x, suffix);
+    assert.deepEqual([x.stage_normalised, x.announced_on, x.currency, x.amount], [stage, date, currency, amount]);
+    assert.equal(comparableEvent(x, 'funding'), true);
+  }
+  const strategic = rounds.get('akeneo-2018-strategic-investment');
+  assert.deepEqual([strategic.stage_normalised, strategic.announced_on], ['Unknown', '2018-12-19']);
+  assert.deepEqual(strategic.participants, ['Salesforce Ventures', 'Stephan Dietrich']);
+  assert.deepEqual(fundingPlotGaps(strategic).sort(), ['amount', 'currency']);
+});
