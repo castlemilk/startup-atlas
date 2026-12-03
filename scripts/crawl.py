@@ -11,6 +11,7 @@ import csv
 import datetime as dt
 import difflib
 import hashlib
+from html import unescape
 from html.parser import HTMLParser
 import ipaddress
 import json
@@ -3171,6 +3172,17 @@ NEWS_PRIORITY = re.compile(r'\b(fund(?:ing|ed|raise)?|rais(?:e|es|ed|ing)|series
 
 NEWS_SERIES = re.compile(r'\bseries\s+[a-z](?:\d+)?\b', re.I)
 
+NEWS_RD_AWARD = re.compile(r'\b(?:r\s*&\s*d|research and development)\s+award\b', re.I)
+NEWS_CASH_AMOUNT = re.compile(r'[$€£]\s*\d(?:[\d,.]*\d)?\s*(?:[kmb]\b|million\b|billion\b|thousand\b)', re.I)
+
+
+def _issuer_rd_award_link(label, name):
+    """Recognize a narrow review lead, never an award fact or payable amount."""
+    label = unescape(label).strip()
+    return bool(re.match(re.escape(name) + r'\s+(?:finali[sz]es|secures|receives)\b', label, re.I)
+                and NEWS_RD_AWARD.search(label) and NEWS_CASH_AMOUNT.search(label))
+
+
 def _tracked_startup_index(startups):
     """Map casefolded tracked-startup name -> (canonical name, website host).
 
@@ -3523,9 +3535,18 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 'already_recorded': recorded is not None})
         if page['status']=='ok':
             ranked=[];seen_links=set()
+            source_identity = startup_index.get(entry['name'].casefold())
+            own_newsroom = (source_identity is not None
+                and source_identity[1] == host.removeprefix('www.')
+                and urlsplit(page['final_url']).hostname == host)
             for position,link in enumerate(page.get('profile_links',[])):
                 url=link.get('url',''); parts=urlsplit(url); label=link.get('text','')
-                if parts.hostname!=host or not NEWS_FUNDING.search(label+' '+parts.path): continue
+                if parts.hostname != host: continue
+                existing_funding_lead = NEWS_FUNDING.search(label+' '+parts.path)
+                award_lead = (not existing_funding_lead and own_newsroom
+                    and parts.scheme == 'https' and parts.path != urlsplit(entry['url']).path
+                    and not parts.query and _issuer_rd_award_link(label, entry['name']))
+                if not existing_funding_lead and not award_lead: continue
                 clean=urlunsplit((parts.scheme,parts.netloc,parts.path,parts.query,''))
                 if clean==entry['url'] or clean in seen_links: continue
                 seen_links.add(clean)
@@ -3534,7 +3555,7 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 # headline says "attracts"). Break funding ties ahead of
                 # generic awards without adding requests or classifying facts.
                 score=(4 if NEWS_PRIORITY.search(text) else 0)+(2 if entry['name'].casefold() in label.casefold() else 0)+(1 if NEWS_SERIES.search(text) else 0)
-                ranked.append((score,position,{'url':clean,'title':label[:200]}))
+                ranked.append((-1 if award_lead else score, position, {'url':clean,'title':label[:200]}))
             selected=[item for _,_,item in sorted(ranked,key=lambda row:(-row[0],row[1]))[:args.follow]]
             # The exact approved Abridge listing dropped all historical round
             # links; its own sitemap lists them. Never displace a normal follow.
