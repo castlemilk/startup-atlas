@@ -14417,6 +14417,20 @@
           "value": "United States",
           "source": "https://www.abridge.com/privacy",
           "reviewed_at": "2026-12-02"
+        },
+        {
+          "key": "early-funding-disclosure",
+          "label": "Seed and Series A disclosure",
+          "value": "Abridge reported raising $15 million across its Seed and Series A in October 2020. The release did not break down the amounts or dates by round.",
+          "source": "https://www.abridge.com/press-release/abridge-launches-to-help-people-stay-on-top-of-their-health",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "strategic-investment-2026",
+          "label": "Eli Lilly strategic investment",
+          "value": "Abridge announced a strategic investment by Eli Lilly and Company in June 2026. It did not state an amount, instrument or numbered stage.",
+          "source": "https://www.abridge.com/vision",
+          "reviewed_at": "2026-12-03"
         }
       ],
       "listing": {
@@ -21644,6 +21658,32 @@
     },
     {
       "from": "partner:andreessen-horowitz",
+      "to": "startup:abridge",
+      "kind": "led_round",
+      "description": "Led Series E round",
+      "source": "https://www.abridge.com/blog/series-e",
+      "round_id": "abridge-2025-series-e",
+      "validity": {
+        "valid_from": "2025-06-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
       "to": "startup:revolut",
       "kind": "participated_in",
       "description": "Participated in Secondary round",
@@ -22373,6 +22413,110 @@
       "round_id": "wayve-2026-series-d",
       "validity": {
         "valid_from": "2026-02-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:bessemer",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.abridge.com/press-release/abridge-raises-30m-to-accelerate-adoption-of-its-proven-generative-ai-solution-across-u-s-healthcare-systems",
+      "round_id": "abridge-2023-series-b",
+      "validity": {
+        "valid_from": "2023-10-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:bessemer",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series A-1 round",
+      "source": "https://www.abridge.com/press-release/abridge-secures-12-5m-in-funding-and-launches-enterprise-solution-to-combat-physician-burnout-in-healthcare-and-help-patients-stay-on-top-of-their-health",
+      "round_id": "abridge-2022-series-a-1",
+      "validity": {
+        "valid_from": "2022-08-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:bessemer",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.abridge.com/press-release/series-c-150",
+      "round_id": "abridge-2024-series-c",
+      "validity": {
+        "valid_from": "2024-02-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:bessemer",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "round_id": "abridge-2025-series-d",
+      "validity": {
+        "valid_from": "2025-02-17",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -24445,6 +24589,32 @@
       "stale": false
     },
     {
+      "from": "partner:elad-gil",
+      "to": "startup:abridge",
+      "kind": "led_round",
+      "description": "Led Series D round",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "round_id": "abridge-2025-series-d",
+      "validity": {
+        "valid_from": "2025-02-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:evp-opportunities-fund",
       "to": "startup:strongroom-ai",
       "kind": "led_round",
@@ -25404,6 +25574,58 @@
     },
     {
       "from": "partner:ivp",
+      "to": "startup:abridge",
+      "kind": "led_round",
+      "description": "Led Series D round",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "round_id": "abridge-2025-series-d",
+      "validity": {
+        "valid_from": "2025-02-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.abridge.com/press-release/series-c-150",
+      "round_id": "abridge-2024-series-c",
+      "validity": {
+        "valid_from": "2024-02-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
       "to": "startup:uipath",
       "kind": "participated_in",
       "description": "Participated in Series F round",
@@ -25481,6 +25703,32 @@
       "stale": false
     },
     {
+      "from": "partner:khosla",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.abridge.com/blog/series-e",
+      "round_id": "abridge-2025-series-e",
+      "validity": {
+        "valid_from": "2025-06-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:kleiner-perkins",
       "to": "startup:synthesia",
       "kind": "participated_in",
@@ -25489,6 +25737,58 @@
       "round_id": "synthesia-2026-series-e",
       "validity": {
         "valid_from": "2026-01-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:abridge",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.abridge.com/press-release/series-c-150",
+      "round_id": "abridge-2024-series-c",
+      "validity": {
+        "valid_from": "2024-02-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "round_id": "abridge-2025-series-d",
+      "validity": {
+        "valid_from": "2025-02-17",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -26840,6 +27140,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:nvidia",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "round_id": "abridge-2025-series-d",
+      "validity": {
+        "valid_from": "2025-02-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -28744,6 +29070,84 @@
       "round_id": "puralink-2025-pre-seed",
       "validity": {
         "valid_from": "2025-09-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:abridge",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.abridge.com/press-release/abridge-raises-30m-to-accelerate-adoption-of-its-proven-generative-ai-solution-across-u-s-healthcare-systems",
+      "round_id": "abridge-2023-series-b",
+      "validity": {
+        "valid_from": "2023-10-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.abridge.com/press-release/series-c-150",
+      "round_id": "abridge-2024-series-c",
+      "validity": {
+        "valid_from": "2024-02-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "round_id": "abridge-2025-series-d",
+      "validity": {
+        "valid_from": "2025-02-17",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -31486,6 +31890,32 @@
     },
     {
       "from": "partner:sv-angel",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "round_id": "abridge-2025-series-d",
+      "validity": {
+        "valid_from": "2025-02-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sv-angel",
       "to": "startup:wise",
       "kind": "participated_in",
       "description": "Participated in Series A round",
@@ -32289,7 +32719,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32314,7 +32744,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32340,7 +32770,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32365,7 +32795,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32391,7 +32821,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32417,7 +32847,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32442,7 +32872,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32468,7 +32898,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32494,7 +32924,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32519,7 +32949,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32545,7 +32975,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32570,7 +33000,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32699,7 +33129,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32725,7 +33155,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32750,7 +33180,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32801,7 +33231,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32826,7 +33256,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -32928,7 +33358,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33005,7 +33435,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33030,7 +33460,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33056,7 +33486,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33081,7 +33511,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33107,7 +33537,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33133,7 +33563,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33159,7 +33589,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33184,7 +33614,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33210,7 +33640,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33236,7 +33666,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33262,7 +33692,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33287,7 +33717,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33312,7 +33742,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33338,7 +33768,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33364,7 +33794,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33389,7 +33819,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33414,7 +33844,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33440,7 +33870,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33465,7 +33895,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33491,7 +33921,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33517,7 +33947,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33543,7 +33973,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33568,7 +33998,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33594,7 +34024,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33620,7 +34050,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33646,7 +34076,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33672,7 +34102,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33697,7 +34127,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33722,7 +34152,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33748,7 +34178,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33774,7 +34204,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33799,7 +34229,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33824,7 +34254,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33850,7 +34280,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33876,7 +34306,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33902,7 +34332,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33927,7 +34357,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33952,7 +34382,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -33978,7 +34408,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34004,7 +34434,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34029,7 +34459,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34131,7 +34561,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34156,7 +34586,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34182,7 +34612,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34208,7 +34638,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34233,7 +34663,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34259,7 +34689,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34285,7 +34715,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34310,7 +34740,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34336,7 +34766,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34361,7 +34791,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34438,7 +34868,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34463,7 +34893,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34590,7 +35020,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34615,7 +35045,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34641,7 +35071,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34666,7 +35096,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34692,7 +35122,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34717,7 +35147,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34742,7 +35172,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34845,7 +35275,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34870,7 +35300,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34921,7 +35351,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34947,7 +35377,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34972,7 +35402,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -34998,7 +35428,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35023,7 +35453,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35202,7 +35632,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35253,7 +35683,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35279,7 +35709,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35304,7 +35734,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35355,7 +35785,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35380,7 +35810,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35406,7 +35836,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35432,7 +35862,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35458,7 +35888,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35483,7 +35913,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35509,7 +35939,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35534,7 +35964,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35560,7 +35990,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35586,7 +36016,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35611,7 +36041,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35637,7 +36067,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35663,7 +36093,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35689,7 +36119,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35714,7 +36144,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35740,7 +36170,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35766,7 +36196,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35791,7 +36221,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35892,7 +36322,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35943,7 +36373,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35968,7 +36398,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -35993,7 +36423,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36018,7 +36448,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36044,7 +36474,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36069,7 +36499,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36095,7 +36525,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36120,7 +36550,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36171,7 +36601,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36196,7 +36626,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36221,7 +36651,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36247,7 +36677,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36272,7 +36702,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36298,7 +36728,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36323,7 +36753,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36349,7 +36779,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36374,7 +36804,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36399,7 +36829,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36425,7 +36855,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36450,7 +36880,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36604,7 +37034,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36630,7 +37060,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36655,7 +37085,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36681,7 +37111,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36707,7 +37137,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36732,7 +37162,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36783,7 +37213,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36809,7 +37239,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36834,7 +37264,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36911,7 +37341,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36936,7 +37366,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36962,7 +37392,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -36988,7 +37418,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37014,7 +37444,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37040,7 +37470,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37065,7 +37495,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37091,7 +37521,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37116,7 +37546,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37142,7 +37572,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37168,7 +37598,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37194,7 +37624,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37219,7 +37649,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37245,7 +37675,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37271,7 +37701,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37297,7 +37727,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37322,7 +37752,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37348,7 +37778,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37374,7 +37804,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37399,7 +37829,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37476,7 +37906,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37502,7 +37932,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37527,7 +37957,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37553,7 +37983,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37578,7 +38008,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37604,7 +38034,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37629,7 +38059,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37655,7 +38085,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37680,7 +38110,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37706,7 +38136,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37731,7 +38161,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37757,7 +38187,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37782,7 +38212,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37859,7 +38289,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37884,7 +38314,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37910,7 +38340,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37936,7 +38366,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37962,7 +38392,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -37987,7 +38417,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38013,7 +38443,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38039,7 +38469,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38064,7 +38494,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38089,7 +38519,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38218,7 +38648,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38244,7 +38674,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38269,7 +38699,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38372,7 +38802,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38397,7 +38827,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38525,7 +38955,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38551,7 +38981,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38576,7 +39006,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38602,7 +39032,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38628,7 +39058,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38653,7 +39083,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38678,7 +39108,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38857,7 +39287,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38883,7 +39313,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38908,7 +39338,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -38983,7 +39413,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39086,7 +39516,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39111,7 +39541,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39137,7 +39567,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39162,7 +39592,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39188,7 +39618,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39213,7 +39643,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39239,7 +39669,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39265,7 +39695,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39290,7 +39720,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39418,7 +39848,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39443,7 +39873,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39520,7 +39950,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39545,7 +39975,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39571,7 +40001,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39596,7 +40026,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39622,7 +40052,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39648,7 +40078,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39674,7 +40104,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39699,7 +40129,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39725,7 +40155,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39750,7 +40180,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39776,7 +40206,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39801,7 +40231,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39827,7 +40257,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39853,7 +40283,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39878,7 +40308,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39904,7 +40334,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39929,7 +40359,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -39954,7 +40384,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40031,7 +40461,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40056,7 +40486,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40261,7 +40691,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40389,7 +40819,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40415,7 +40845,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40440,7 +40870,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40543,7 +40973,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40569,7 +40999,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40594,7 +41024,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40720,7 +41150,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40746,7 +41176,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40772,7 +41202,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40797,7 +41227,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40847,7 +41277,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40872,7 +41302,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40898,7 +41328,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40924,7 +41354,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40950,7 +41380,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -40975,7 +41405,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41000,7 +41430,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41051,7 +41481,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41076,7 +41506,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41102,7 +41532,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41127,7 +41557,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41153,7 +41583,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41179,7 +41609,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41205,7 +41635,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41230,7 +41660,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41358,7 +41788,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41383,7 +41813,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41409,7 +41839,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41434,7 +41864,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41459,7 +41889,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41485,7 +41915,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41511,7 +41941,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41537,7 +41967,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41562,7 +41992,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41588,7 +42018,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41613,7 +42043,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41638,7 +42068,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41664,7 +42094,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41690,7 +42120,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41716,7 +42146,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41741,7 +42171,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41767,7 +42197,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41793,7 +42223,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41819,7 +42249,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41845,7 +42275,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41870,7 +42300,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41895,7 +42325,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41921,7 +42351,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41947,7 +42377,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41972,7 +42402,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -41998,7 +42428,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42024,7 +42454,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42049,7 +42479,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42075,7 +42505,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42100,7 +42530,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42126,7 +42556,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42152,7 +42582,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42177,7 +42607,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42203,7 +42633,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42228,7 +42658,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42253,7 +42683,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42278,7 +42708,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42303,7 +42733,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42328,7 +42758,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42354,7 +42784,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42380,7 +42810,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42406,7 +42836,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42431,7 +42861,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42457,7 +42887,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42482,7 +42912,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42508,7 +42938,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42534,7 +42964,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42559,7 +42989,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42815,7 +43245,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42840,7 +43270,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42866,7 +43296,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42892,7 +43322,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42917,7 +43347,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42943,7 +43373,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -42968,7 +43398,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43019,7 +43449,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43045,7 +43475,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43070,7 +43500,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43095,7 +43525,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43120,7 +43550,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43146,7 +43576,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43171,7 +43601,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43196,7 +43626,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43222,7 +43652,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43247,7 +43677,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43297,7 +43727,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43374,7 +43804,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43399,7 +43829,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43476,7 +43906,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43501,7 +43931,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43578,7 +44008,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43603,7 +44033,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43704,7 +44134,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43730,7 +44160,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43756,7 +44186,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43781,7 +44211,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43807,7 +44237,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43833,7 +44263,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43858,7 +44288,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43908,7 +44338,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -43958,7 +44388,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44111,7 +44541,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44137,7 +44567,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44162,7 +44592,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44188,7 +44618,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44214,7 +44644,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44239,7 +44669,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44264,7 +44694,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44340,7 +44770,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44366,7 +44796,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44391,7 +44821,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44417,7 +44847,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44443,7 +44873,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44468,7 +44898,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44494,7 +44924,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44519,7 +44949,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44595,7 +45025,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44620,7 +45050,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44646,7 +45076,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44672,7 +45102,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44698,7 +45128,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44723,7 +45153,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44749,7 +45179,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44774,7 +45204,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44800,7 +45230,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44825,7 +45255,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44850,7 +45280,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44875,7 +45305,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44926,7 +45356,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44951,7 +45381,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -44977,7 +45407,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45002,7 +45432,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45028,7 +45458,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45053,7 +45483,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45205,7 +45635,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45307,7 +45737,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45332,7 +45762,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45358,7 +45788,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45383,7 +45813,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45409,7 +45839,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45434,7 +45864,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45484,7 +45914,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45637,7 +46067,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45663,7 +46093,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45688,7 +46118,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45790,7 +46220,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45816,7 +46246,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45841,7 +46271,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45943,7 +46373,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45968,7 +46398,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -45993,7 +46423,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46019,7 +46449,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46044,7 +46474,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46198,7 +46628,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46224,7 +46654,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46250,7 +46680,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46275,7 +46705,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46352,7 +46782,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46378,7 +46808,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46403,7 +46833,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46429,7 +46859,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46454,7 +46884,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46480,7 +46910,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46505,7 +46935,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46556,7 +46986,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46582,7 +47012,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46607,7 +47037,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46633,7 +47063,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46659,7 +47089,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46684,7 +47114,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46710,7 +47140,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46736,7 +47166,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46761,7 +47191,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46837,7 +47267,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46887,7 +47317,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46913,7 +47343,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46939,7 +47369,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46965,7 +47395,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -46990,7 +47420,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47016,7 +47446,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47041,7 +47471,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47066,7 +47496,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47092,7 +47522,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47118,7 +47548,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47143,7 +47573,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47169,7 +47599,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47194,7 +47624,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47219,7 +47649,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47245,7 +47675,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47271,7 +47701,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47296,7 +47726,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47321,7 +47751,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47346,7 +47776,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47371,7 +47801,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47421,7 +47851,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47447,7 +47877,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47472,7 +47902,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47498,7 +47928,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47523,7 +47953,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47600,7 +48030,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47625,7 +48055,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47650,7 +48080,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47726,7 +48156,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47752,7 +48182,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47777,7 +48207,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47803,7 +48233,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47829,7 +48259,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47854,7 +48284,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47879,7 +48309,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47956,7 +48386,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -47981,7 +48411,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48083,7 +48513,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48211,7 +48641,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48237,7 +48667,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48262,7 +48692,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48339,7 +48769,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48364,7 +48794,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48390,7 +48820,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48415,7 +48845,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48465,7 +48895,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48491,7 +48921,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48517,7 +48947,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48542,7 +48972,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48644,7 +49074,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48669,7 +49099,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48695,7 +49125,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48720,7 +49150,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48746,7 +49176,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48771,7 +49201,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48796,7 +49226,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48821,7 +49251,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48871,7 +49301,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48896,7 +49326,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48921,7 +49351,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48947,7 +49377,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48972,7 +49402,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -48997,7 +49427,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49022,7 +49452,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49048,7 +49478,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49073,7 +49503,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49099,7 +49529,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49124,7 +49554,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49150,7 +49580,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49175,7 +49605,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49200,7 +49630,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49226,7 +49656,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49251,7 +49681,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49276,7 +49706,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49302,7 +49732,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49327,7 +49757,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49353,7 +49783,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49378,7 +49808,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49455,7 +49885,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49481,7 +49911,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49507,7 +49937,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49532,7 +49962,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49558,7 +49988,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49583,7 +50013,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49608,7 +50038,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49634,7 +50064,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49660,7 +50090,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49685,7 +50115,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49711,7 +50141,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49736,7 +50166,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49761,7 +50191,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49837,7 +50267,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49888,7 +50318,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49913,7 +50343,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49938,7 +50368,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49963,7 +50393,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -49989,7 +50419,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50014,7 +50444,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50091,7 +50521,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50116,7 +50546,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50141,7 +50571,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50166,7 +50596,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50266,7 +50696,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50291,7 +50721,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50317,7 +50747,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50342,7 +50772,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50443,7 +50873,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50494,7 +50924,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50519,7 +50949,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50595,7 +51025,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50645,7 +51075,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50695,7 +51125,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50771,7 +51201,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50796,7 +51226,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50822,7 +51252,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50848,7 +51278,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50873,7 +51303,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50898,7 +51328,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50973,7 +51403,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -50999,7 +51429,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51024,7 +51454,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51050,7 +51480,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51075,7 +51505,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51100,7 +51530,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51126,7 +51556,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51152,7 +51582,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51177,7 +51607,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51203,7 +51633,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51228,7 +51658,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51278,7 +51708,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51304,7 +51734,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51330,7 +51760,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51355,7 +51785,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51380,7 +51810,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51557,7 +51987,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51658,7 +52088,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51733,7 +52163,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51759,7 +52189,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51784,7 +52214,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51834,7 +52264,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51859,7 +52289,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51884,7 +52314,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51909,7 +52339,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51934,7 +52364,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -51984,7 +52414,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52010,7 +52440,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52035,7 +52465,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52061,7 +52491,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52086,7 +52516,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52111,7 +52541,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52136,7 +52566,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52186,7 +52616,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52211,7 +52641,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52236,7 +52666,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52261,7 +52691,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52311,7 +52741,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52336,7 +52766,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52387,7 +52817,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52412,7 +52842,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52438,7 +52868,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52464,7 +52894,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52489,7 +52919,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52515,7 +52945,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52540,7 +52970,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52565,7 +52995,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52590,7 +53020,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52615,7 +53045,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52640,7 +53070,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52665,7 +53095,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52690,7 +53120,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52715,7 +53145,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52740,7 +53170,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52765,7 +53195,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52840,7 +53270,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52866,7 +53296,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52891,7 +53321,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -52992,7 +53422,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53017,7 +53447,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53068,7 +53498,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53093,7 +53523,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53119,7 +53549,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53144,7 +53574,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53194,7 +53624,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53219,7 +53649,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53245,7 +53675,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53270,7 +53700,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53295,7 +53725,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53321,7 +53751,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53346,7 +53776,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53371,7 +53801,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53471,7 +53901,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53496,7 +53926,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53521,7 +53951,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53571,7 +54001,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53621,7 +54051,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53671,7 +54101,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53721,7 +54151,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53746,7 +54176,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53796,7 +54226,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53871,7 +54301,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53946,7 +54376,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53971,7 +54401,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -53996,7 +54426,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54021,7 +54451,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54047,7 +54477,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54073,7 +54503,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54098,7 +54528,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54123,7 +54553,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54149,7 +54579,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54174,7 +54604,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54199,7 +54629,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54224,7 +54654,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54249,7 +54679,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54274,7 +54704,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54324,7 +54754,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54349,7 +54779,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54424,7 +54854,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54449,7 +54879,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54474,7 +54904,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54499,7 +54929,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54524,7 +54954,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54549,7 +54979,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54574,7 +55004,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54624,7 +55054,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54674,7 +55104,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -54724,7 +55154,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -59245,6 +59675,119 @@
   ],
   "funding_rounds": [
     {
+      "startup_id": "startup:abridge",
+      "id": "abridge-2022-series-a-1",
+      "stage": "Series A-1",
+      "announced_on": "2022-08-11",
+      "amount": 12500000,
+      "currency": "USD",
+      "amount_text": "US$12.5 million",
+      "source": "https://www.abridge.com/press-release/abridge-secures-12-5m-in-funding-and-launches-enterprise-solution-to-combat-physician-burnout-in-healthcare-and-help-patients-stay-on-top-of-their-health",
+      "note": "The issuer explicitly calls this Series A-1, separate from the Seed and Series A disclosed together in 2020.",
+      "lead_investor": "Wittington Ventures",
+      "participants": [
+        "Union Square Ventures",
+        "Bessemer Venture Partners",
+        "Pillar Venture Capital",
+        "UPMC Enterprises",
+        "Yoshua Bengio",
+        "Whistler Capital"
+      ],
+      "stage_normalised": "Series A"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "id": "abridge-2023-series-b",
+      "stage": "Series B",
+      "announced_on": "2023-10-26",
+      "amount": 30000000,
+      "currency": "USD",
+      "amount_text": "US$30 million",
+      "source": "https://www.abridge.com/press-release/abridge-raises-30m-to-accelerate-adoption-of-its-proven-generative-ai-solution-across-u-s-healthcare-systems",
+      "note": "Round participants were cross-checked against the issuer’s year-in-review at https://www.abridge.com/blog/a-year-of-abridge-in-summary so the general company backer roster is not mistaken for Series B participation.",
+      "lead_investor": "Spark Capital",
+      "participants": [
+        "Bessemer Venture Partners",
+        "CVS Health Ventures",
+        "Kaiser Permanente Ventures",
+        "Lifepoint Health",
+        "Mayo Clinic",
+        "SCAN Group",
+        "UC Investments",
+        "American College of Cardiology"
+      ],
+      "stage_normalised": "Series B"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "id": "abridge-2024-series-c",
+      "stage": "Series C",
+      "announced_on": "2024-02-23",
+      "amount": 150000000,
+      "currency": "USD",
+      "amount_text": "US$150 million",
+      "source": "https://www.abridge.com/press-release/series-c-150",
+      "note": "Issuer announcement amount. The separately filed SEC Form D equity offering states US$149,999,730 offered and US$141,103,188 sold at filing; those are filing figures, not a second round (https://www.sec.gov/Archives/edgar/data/1737537/000173753724000005/xslFormDX01/primary_doc.xml).",
+      "lead_investors": [
+        "Lightspeed Venture Partners",
+        "Redpoint Ventures"
+      ],
+      "participants": [
+        "IVP",
+        "Spark Capital",
+        "Union Square Ventures",
+        "Bessemer Venture Partners",
+        "Wittington Ventures",
+        "Mass General Brigham Artificial Intelligence and Digital Innovation Fund (AIDIF)",
+        "Kaiser Permanente Ventures",
+        "CVS Health Ventures"
+      ],
+      "stage_normalised": "Series C"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "id": "abridge-2025-series-d",
+      "stage": "Series D",
+      "announced_on": "2025-02-17",
+      "amount": 250000000,
+      "currency": "USD",
+      "amount_text": "US$250 million",
+      "source": "https://www.abridge.com/press-release/series-d",
+      "note": "Uses the formal February 17 press release dateline rather than the issuer blog’s February 16 page date. Named participants are not an exhaustive cap table.",
+      "lead_investors": [
+        "Elad Gil",
+        "IVP"
+      ],
+      "participants": [
+        "Bessemer Venture Partners",
+        "California Health Care Foundation",
+        "CapitalG",
+        "CVS Health Ventures",
+        "Lightspeed Venture Partners",
+        "NVentures",
+        "Redpoint Ventures",
+        "Spark Capital",
+        "SV Angel"
+      ],
+      "stage_normalised": "Series D"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "id": "abridge-2025-series-e",
+      "stage": "Series E",
+      "announced_on": "2025-06-24",
+      "amount": 300000000,
+      "currency": "USD",
+      "amount_text": "US$300 million",
+      "source": "https://www.abridge.com/blog/series-e",
+      "note": "Issuer announcement amount. The SEC Form D filing separately reports a US$318,998,519 offering and US$315,934,583 sold at filing. The announcement does not establish how those figures reconcile; do not add them as another round (https://www.sec.gov/Archives/edgar/data/1737537/000173753725000003/xslFormDX01/primary_doc.xml).",
+      "lead_investor": "Andreessen Horowitz",
+      "participants": [
+        "Khosla Ventures"
+      ],
+      "stage_normalised": "Series E"
+    },
+    {
       "startup_id": "startup:advanced-navigation",
       "id": "advanced-navigation-2019-series-a",
       "stage": "Series A",
@@ -62327,6 +62870,41 @@
   ],
   "articles": [
     {
+      "startup_id": "startup:abridge",
+      "title": "Abridge — Series E",
+      "url": "https://www.abridge.com/blog/series-e",
+      "published_on": "2025-06-24",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "title": "Abridge — Series B",
+      "url": "https://www.abridge.com/press-release/abridge-raises-30m-to-accelerate-adoption-of-its-proven-generative-ai-solution-across-u-s-healthcare-systems",
+      "published_on": "2023-10-26",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "title": "Abridge — Series A-1",
+      "url": "https://www.abridge.com/press-release/abridge-secures-12-5m-in-funding-and-launches-enterprise-solution-to-combat-physician-burnout-in-healthcare-and-help-patients-stay-on-top-of-their-health",
+      "published_on": "2022-08-11",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "title": "Abridge — Series C",
+      "url": "https://www.abridge.com/press-release/series-c-150",
+      "published_on": "2024-02-23",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:abridge",
+      "title": "Abridge — Series D",
+      "url": "https://www.abridge.com/press-release/series-d",
+      "published_on": "2025-02-17",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:advanced-navigation",
       "title": "Advanced Navigation — Series A",
       "url": "https://www.advancednavigation.com/news/advanced-navigation-raises-20-million-to-transform-robotics-and-autonomous-vehicles/",
@@ -64579,6 +65157,7 @@
     "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Redpoint Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2019-series-e (Culture Amp) has no matching partner lead; led_round edge skipped",
@@ -64605,6 +65184,7 @@
     "lead_investor 'Union Square Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vitruvian Partners' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Wittington Ventures' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; led_round edge skipped",
     "participant '1789 Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2021-series-e1 (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -64638,6 +65218,7 @@
     "participant 'Alpha Intelligence Capital' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Altimeter Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
+    "participant 'American College of Cardiology' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Amex Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Apex Capital' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
@@ -64667,6 +65248,11 @@
     "participant 'CM Equity' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'CVS Health Ventures' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'CVS Health Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'CVS Health Ventures' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'California Health Care Foundation' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'CapitalG' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Catalio Capital Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
@@ -64791,7 +65377,10 @@
     "participant 'Jelix Ventures' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
+    "participant 'Kaiser Permanente Ventures' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'Kaiser Permanente Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round wise-2012-seed (Wise) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lifepoint Health' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
@@ -64805,7 +65394,9 @@
     "participant 'Main Sequence Ventures' for round q-ctrl-2018-seed (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Main Sequence Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Malcolm Turnbull' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mass General Brigham Artificial Intelligence and Digital Innovation Fund (AIDIF)' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Mastercard' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mayo Clinic' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercedes-Benz' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercurian' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -64840,6 +65431,7 @@
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Perennial Value Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
+    "participant 'Pillar Venture Capital' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Piper Heartland' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Playground Global' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
@@ -64858,6 +65450,7 @@
     "participant 'R3I Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Rando Ventures Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'Redpoint Ventures' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Regal Funds Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Rethink Impact' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
@@ -64874,6 +65467,7 @@
     "participant 'Rubio Impact Ventures' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Rubio Impact Ventures' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'S Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'SCAN Group' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'SPARX Asset Management' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
@@ -64945,10 +65539,14 @@
     "participant 'Transition Level Investments' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Trinity Ventures' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Type One Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'UC Investments' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'UPMC Enterprises' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Uber' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Ultratech Capital Partners' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Ultratech Capital Partners' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'UniSuper' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
+    "participant 'Union Square Ventures' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'Union Square Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Union Square Ventures' for round cactos-2025-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
@@ -64965,8 +65563,11 @@
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'W23' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Washington University in St. Louis' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Whistler Capital' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'Wittington Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital Group' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Yoshua Bengio' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Yu Liu' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped"
   ]
 }
