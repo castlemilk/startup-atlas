@@ -79,6 +79,42 @@
       }
     },
     {
+      "id": "fact:agicap:series-c:45000000",
+      "kind": "fact",
+      "subject": "startup:agicap",
+      "subject_key": "agicap:series-c:45000000",
+      "candidates": [],
+      "evidence": [
+        "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
+        "https://agicap.com/en/category/news/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-03T21:16:08Z",
+      "run": "59",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-03T21:39:15Z",
+      "decision_note": "Verified on Agicap's own article (agicap.com, published 2024-11-12): 'Agicap raises €45m in Series C', round led by AVP — matches draft amount €45,000,000 EUR, Series C, lead investor AVP and date exactly.",
+      "evidence_fingerprint": "a9927e15fc7b49c71d0df16e392a4192075eed3804391a29ac70bef519b95e25",
+      "draft_round": {
+        "startup": "Agicap",
+        "amount": 45000000,
+        "currency": "EUR",
+        "stage": "Series C",
+        "date": "2024-11-12",
+        "date_basis": "article-publication",
+        "source_url": "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
+        "lead_investor": "AVP",
+        "lead_investors": [
+          "AVP",
+          "Greenoaks Capital",
+          "Greenoaks"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
       "id": "fact:aidoc:series-e:150000000",
       "kind": "fact",
       "subject": "startup:aidoc",
@@ -440,6 +476,42 @@
       }
     },
     {
+      "id": "fact:ambience-healthcare:series-c:243000000",
+      "kind": "fact",
+      "subject": "startup:ambience-healthcare",
+      "subject_key": "ambience-healthcare:series-c:243000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.ambiencehealthcare.com/blog-legacy",
+        "https://www.ambiencehealthcare.com/blog-legacy/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-03T21:16:08Z",
+      "run": "59",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-03T21:39:15Z",
+      "decision_note": "Verified on Ambience Healthcare's own announcement (ambiencehealthcare.com, 29 Jul 2025): $243 million Series C co-led by Oak HC/FT and Andreessen Horowitz (a16z) — matches draft amount 243,000,000, Series C and lead investors.",
+      "evidence_fingerprint": "fcfa593114fa9d1d769889a7fd1099e27a7b616504ba2d3133e03cc74fab44b7",
+      "draft_round": {
+        "startup": "Ambience Healthcare",
+        "amount": 243000000,
+        "currency": null,
+        "stage": "Series C",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.ambiencehealthcare.com/blog-legacy/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+        "lead_investor": "Oak HC/FT",
+        "lead_investors": [
+          "Oak HC/FT",
+          "Andreessen Horowitz",
+          "a16z"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
       "id": "fact:arkeus:series-a:25000000",
       "kind": "fact",
       "subject": "startup:arkeus",
@@ -767,6 +839,34 @@
       }
     },
     {
+      "id": "fact:catalym:series-e:140800000",
+      "kind": "fact",
+      "subject": "startup:catalym",
+      "subject_key": "catalym:series-e:140800000",
+      "candidates": [],
+      "evidence": [
+        "https://www.catalym.com/news-events/",
+        "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-03T21:16:08Z",
+      "run": "59",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-03T21:39:15Z",
+      "decision_note": "Verified on CatalYm's own press release (catalym.com, 2 Dec 2026): successful closing of a €140.8 million Series E financing — matches draft amount €140,800,000 EUR, Series E.",
+      "evidence_fingerprint": "7ae72fa20a92aa6ae5fb912566b061240990323fb0826289270ad8b34666d651",
+      "draft_round": {
+        "startup": "CatalYm",
+        "amount": 140800000,
+        "currency": "EUR",
+        "stage": "Series E",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/"
+      }
+    },
+    {
       "id": "fact:cauldron:series-a:9500000",
       "kind": "fact",
       "subject": "startup:cauldron",
@@ -792,6 +892,96 @@
         "date": null,
         "date_basis": null,
         "source_url": "https://www.cauldronferm.com/post/cauldrons-series-a"
+      }
+    },
+    {
+      "id": "fact:cyble:series-a:10000000",
+      "kind": "fact",
+      "subject": "startup:cyble",
+      "subject_key": "cyble:series-a:10000000",
+      "candidates": [],
+      "evidence": [
+        "https://cyble.com/press/",
+        "https://cyble.com/press/darkweb-and-cybercrime-monitoring-startup-cyble-announces-us-10-million-in-series-a-funding/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-03T21:16:08Z",
+      "run": "59",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-03T21:39:15Z",
+      "decision_note": "Verified on Cyble's own press release (cyble.com, Business Wire 22 Feb 2022): raised US $10M Series A led by Blackbird — matches draft amount 10,000,000, Series A, lead investor Blackbird.",
+      "evidence_fingerprint": "30ac96897937d2f594077f7ee9f77947474a28b9d352c0d627d3b037ee1a42b2",
+      "draft_round": {
+        "startup": "Cyble",
+        "amount": 10000000,
+        "currency": null,
+        "stage": "Series A",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://cyble.com/press/darkweb-and-cybercrime-monitoring-startup-cyble-announces-us-10-million-in-series-a-funding/",
+        "lead_investor": "Blackbird",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:cyble:series-b:30000000",
+      "kind": "fact",
+      "subject": "startup:cyble",
+      "subject_key": "cyble:series-b:30000000",
+      "candidates": [],
+      "evidence": [
+        "https://cyble.com/press/",
+        "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-03T21:16:08Z",
+      "run": "59",
+      "status": "deferred",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-03T21:39:15Z",
+      "decision_note": "Round is real but draft amount is imprecise: Cyble's own press release (cyble.com, 14 Nov 2023) states the Series B closed at $30.2 million total ($24M initial tranche + $6.2M close), not the $30,000,000 headline figure in the draft. Deferring until the draft amount is corrected to 30,200,000.",
+      "evidence_fingerprint": "9b56eb9237fd4075ca70291629a21791a0826c229c8869257072482d1d14db28",
+      "draft_round": {
+        "startup": "Cyble",
+        "amount": 30000000,
+        "currency": null,
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/"
+      }
+    },
+    {
+      "id": "fact:daybreak-health:series-b:13000000",
+      "kind": "fact",
+      "subject": "startup:daybreak-health",
+      "subject_key": "daybreak-health:series-b:13000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.daybreakhealth.com/in-the-news",
+        "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-03T21:16:08Z",
+      "run": "59",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-03T21:39:15Z",
+      "decision_note": "Verified on Daybreak Health's own announcement (daybreakhealth.com, 8 Aug 2023): raised $13 million Series B led by Union Square Ventures — matches draft amount 13,000,000, Series B and lead investor.",
+      "evidence_fingerprint": "e699874a43a032e631dca2dceb096dbf633566312d87f1281e124ceb2df0cc99",
+      "draft_round": {
+        "startup": "Daybreak Health",
+        "amount": 13000000,
+        "currency": null,
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
+        "lead_investor": "Union Square Ventures",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
       }
     },
     {
@@ -1129,6 +1319,34 @@
         "stage": "Series E",
         "date": "2021-07",
         "source_url": "https://techcrunch.com/2021/07/15/revolut-confirms-a-fresh-800m-in-funding-at-a-33b-valuation-to-supercharge-its-financial-services-superapp/"
+      }
+    },
+    {
+      "id": "fact:synthesia:series-e:200000000",
+      "kind": "fact",
+      "subject": "startup:synthesia",
+      "subject_key": "synthesia:series-e:200000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.synthesia.io/blog/category/synthesia",
+        "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-03T21:16:08Z",
+      "run": "59",
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-03T21:39:15Z",
+      "decision_note": "Verified on Synthesia's own post (synthesia.io, 26 Jan 2026): raised a $200 million Series E at a $4 billion valuation, led by Google Ventures — matches draft amount 200,000,000, Series E.",
+      "evidence_fingerprint": "22b2e9c1795e2d6d37c194f00d2ce587f84913028c89473020fdaadb11b11ad6",
+      "draft_round": {
+        "startup": "Synthesia",
+        "amount": 200000000,
+        "currency": null,
+        "stage": "Series E",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
       }
     },
     {
@@ -1777,6 +1995,30 @@
       "decided_by": "agent-review",
       "decided_at": "2026-11-26T21:38:42Z",
       "decision_note": "Checked GitHub for Startups partners evidence page: IBB Ventures and Scribble Ventures are listed as two separate Venture Capital partner entries on the same page. Distinct firms matched only on the generic 'Ventures' token; do not merge.",
+      "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
+    },
+    {
+      "id": "merge:partner:jumpstart",
+      "kind": "merge",
+      "subject": "partner:jumpstart",
+      "subject_key": "jumpstart",
+      "candidates": [
+        {
+          "id": "partner:jumpstart-studio",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://github.com/enterprise/startups/partners"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-03T21:16:05Z",
+      "run": "59",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
       "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
     },
     {
@@ -107392,248 +107634,6 @@
         "partners": [],
         "website": "https://zoth.io"
       }
-    },
-    {
-      "id": "fact:agicap:series-c:45000000",
-      "kind": "fact",
-      "subject": "startup:agicap",
-      "subject_key": "agicap:series-c:45000000",
-      "candidates": [],
-      "evidence": [
-        "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
-        "https://agicap.com/en/category/news/"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-03T21:16:08Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "a9927e15fc7b49c71d0df16e392a4192075eed3804391a29ac70bef519b95e25",
-      "draft_round": {
-        "startup": "Agicap",
-        "amount": 45000000.0,
-        "currency": "EUR",
-        "stage": "Series C",
-        "date": "2024-11-12",
-        "date_basis": "article-publication",
-        "source_url": "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
-        "lead_investor": "AVP",
-        "lead_investors": [
-          "AVP",
-          "Greenoaks Capital",
-          "Greenoaks"
-        ],
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:ambience-healthcare:series-c:243000000",
-      "kind": "fact",
-      "subject": "startup:ambience-healthcare",
-      "subject_key": "ambience-healthcare:series-c:243000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.ambiencehealthcare.com/blog-legacy",
-        "https://www.ambiencehealthcare.com/blog-legacy/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-03T21:16:08Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "fcfa593114fa9d1d769889a7fd1099e27a7b616504ba2d3133e03cc74fab44b7",
-      "draft_round": {
-        "startup": "Ambience Healthcare",
-        "amount": 243000000.0,
-        "currency": null,
-        "stage": "Series C",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.ambiencehealthcare.com/blog-legacy/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
-        "lead_investor": "Oak HC/FT",
-        "lead_investors": [
-          "Oak HC/FT",
-          "Andreessen Horowitz",
-          "a16z"
-        ],
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:catalym:series-e:140800000",
-      "kind": "fact",
-      "subject": "startup:catalym",
-      "subject_key": "catalym:series-e:140800000",
-      "candidates": [],
-      "evidence": [
-        "https://www.catalym.com/news-events/",
-        "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-03T21:16:08Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "7ae72fa20a92aa6ae5fb912566b061240990323fb0826289270ad8b34666d651",
-      "draft_round": {
-        "startup": "CatalYm",
-        "amount": 140800000.0,
-        "currency": "EUR",
-        "stage": "Series E",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/"
-      }
-    },
-    {
-      "id": "fact:cyble:series-a:10000000",
-      "kind": "fact",
-      "subject": "startup:cyble",
-      "subject_key": "cyble:series-a:10000000",
-      "candidates": [],
-      "evidence": [
-        "https://cyble.com/press/",
-        "https://cyble.com/press/darkweb-and-cybercrime-monitoring-startup-cyble-announces-us-10-million-in-series-a-funding/"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-03T21:16:08Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "30ac96897937d2f594077f7ee9f77947474a28b9d352c0d627d3b037ee1a42b2",
-      "draft_round": {
-        "startup": "Cyble",
-        "amount": 10000000.0,
-        "currency": null,
-        "stage": "Series A",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://cyble.com/press/darkweb-and-cybercrime-monitoring-startup-cyble-announces-us-10-million-in-series-a-funding/",
-        "lead_investor": "Blackbird",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:cyble:series-b:30000000",
-      "kind": "fact",
-      "subject": "startup:cyble",
-      "subject_key": "cyble:series-b:30000000",
-      "candidates": [],
-      "evidence": [
-        "https://cyble.com/press/",
-        "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-03T21:16:08Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "9b56eb9237fd4075ca70291629a21791a0826c229c8869257072482d1d14db28",
-      "draft_round": {
-        "startup": "Cyble",
-        "amount": 30000000.0,
-        "currency": null,
-        "stage": "Series B",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/"
-      }
-    },
-    {
-      "id": "fact:daybreak-health:series-b:13000000",
-      "kind": "fact",
-      "subject": "startup:daybreak-health",
-      "subject_key": "daybreak-health:series-b:13000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.daybreakhealth.com/in-the-news",
-        "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-03T21:16:08Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "e699874a43a032e631dca2dceb096dbf633566312d87f1281e124ceb2df0cc99",
-      "draft_round": {
-        "startup": "Daybreak Health",
-        "amount": 13000000.0,
-        "currency": null,
-        "stage": "Series B",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
-        "lead_investor": "Union Square Ventures",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:synthesia:series-e:200000000",
-      "kind": "fact",
-      "subject": "startup:synthesia",
-      "subject_key": "synthesia:series-e:200000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.synthesia.io/blog/category/synthesia",
-        "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-03T21:16:08Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "22b2e9c1795e2d6d37c194f00d2ce587f84913028c89473020fdaadb11b11ad6",
-      "draft_round": {
-        "startup": "Synthesia",
-        "amount": 200000000.0,
-        "currency": null,
-        "stage": "Series E",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work"
-      }
-    },
-    {
-      "id": "merge:partner:jumpstart",
-      "kind": "merge",
-      "subject": "partner:jumpstart",
-      "subject_key": "jumpstart",
-      "candidates": [
-        {
-          "id": "partner:jumpstart-studio",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://github.com/enterprise/startups/partners"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-03T21:16:05Z",
-      "run": "59",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
     }
   ]
 }
