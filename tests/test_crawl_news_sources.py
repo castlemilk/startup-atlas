@@ -586,6 +586,37 @@ ADDED_NEWSROOMS = [
     # static HTML carries no article links (the #356 pattern).
     {'id': 'cactos-news', 'name': 'Cactos',
      'url': 'https://cactos.com/news'},
+    # Thirty-second #82 expansion, verified live on 2026-12-03 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Alta's Newsroom (/news/, "Newsroom — Alta") is a
+    # single first-party listing carrying its own announcements,
+    # including "Raising $80M to Optimise Global Finance"
+    # (10 Nov 2026, its Series A release) and its launch post;
+    # CounterCurrent's /news listing ("News") carries its own dated
+    # posts and press summaries, including its featured announcement
+    # "CounterCurrent secures pre-seed investment from TRaCE and
+    # Investible to scale AI shipping solution" (12 Feb 2026);
+    # Puralink's /news/ listing ("Puralink news, trials and field
+    # notes") carries its own dated funding posts, including
+    # "Puralink raises $6.4M to take the Ferret from sewers to
+    # energy, mining and data centres" (30 Nov 2026) and its
+    # $2.5M pre-seed post. Also checked and deliberately not added:
+    # Fluency's /news ("Fluency in the News") links exclusively to
+    # third-party publishers with no first-party posts;
+    # OriginsNext's /news is project and traceability updates with
+    # no funding announcement; Blendid's /press is a third-party
+    # coverage list dormant since 2020; CarbonChain serves no
+    # newsroom listing on its own domain (/news, /blog and
+    # /newsroom 404, /press redirects to the homepage); and
+    # Aquila's /news, /blog and /press all serve the same SPA
+    # shell with no article links in static HTML (the #356
+    # pattern).
+    {'id': 'alta-news', 'name': 'Alta',
+     'url': 'https://alta.finance/news/'},
+    {'id': 'countercurrent-news', 'name': 'CounterCurrent',
+     'url': 'https://countercurrent.ai/news'},
+    {'id': 'puralink-news', 'name': 'Puralink',
+     'url': 'https://puralink.com/news/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
