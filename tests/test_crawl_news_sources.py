@@ -570,6 +570,8 @@ ADDED_NEWSROOMS = [
     # first-party newsroom listing on its own domain.
     {'id': 'procore-news', 'name': 'Procore',
      'url': 'https://www.procore.com/press'},
+    {'id': 'accelo-news', 'name': 'Accelo',
+     'url': 'https://www.accelo.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
