@@ -472,6 +472,40 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.archistar.ai/blog/category/news/'},
     {'id': 'daybreak-health-news', 'name': 'Daybreak Health',
      'url': 'https://www.daybreakhealth.com/in-the-news'},
+    # Twenty-sixth #82 expansion, verified live on 2026-12-03 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Atticus's blog ("News, insights and more") carries
+    # a Press releases category and its own dated company posts,
+    # including "Skip Capital and Blackbird invest $10.8M in
+    # Atticus" (10 Jun 2024), current to its Glide launch release
+    # (16 Oct 2026); Avarni's /news is a single "Media releases"
+    # listing of dated first-party releases, including "Avarni
+    # raises $2.5 million extension" (21 Nov 2023) and "Avarni
+    # raises $3M" (12 Dec 2022), current to 4 Sep 2026; Strongroom
+    # AI's /news ("News • StrongRoom AI") lists its own dated
+    # releases, including its global-footprint expansion release
+    # (6 Feb 2025) and its UK launch (1 Oct 2024). The twenty-fifth
+    # expansion recorded Avarni and Strongroom AI as checked and
+    # not added; a direct live read of the two listings on
+    # 2026-12-03 shows each is a single first-party listing, so
+    # both are added here — the same kind of re-check reversal as
+    # JigSpace (twelfth), Carta and Wise (twentieth/twenty-third).
+    # Cuttable, Beam, Breedr, Authsignal, Carepatron, A Cloud Guru
+    # and Chronicle were checked and deliberately not added:
+    # Cuttable's /news returns 404 and its /blog serves the
+    # product homepage; Beam's /news returns 404; Breedr's news
+    # listing shows no dated funding announcement; Authsignal's
+    # and Carepatron's blogs are product/how-to publications with
+    # no funding announcements; A Cloud Guru's recorded website is
+    # a Pluralsight product page with no first-party newsroom; and
+    # Chronicle's blog is product and customer stories with no
+    # funding announcement visible.
+    {'id': 'atticus-news', 'name': 'Atticus',
+     'url': 'https://www.atticus.tech/blog'},
+    {'id': 'avarni-news', 'name': 'Avarni',
+     'url': 'https://www.avarni.co/news'},
+    {'id': 'strongroom-ai-news', 'name': 'Strongroom AI',
+     'url': 'https://strongroom.ai/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
