@@ -617,6 +617,26 @@ ADDED_NEWSROOMS = [
      'url': 'https://countercurrent.ai/news'},
     {'id': 'puralink-news', 'name': 'Puralink',
      'url': 'https://puralink.com/news/'},
+    # Thirty-third #82 expansion, verified live on 2026-12-03 on
+    # the company's own domain (matching data/startup-research.json
+    # website): CatalYm's News & Events listing
+    # (/news-events/, "News & Events - CatalYm") is a single
+    # first-party listing of dated press releases carrying its own
+    # funding announcements, including "CatalYm Raises
+    # \u20ac140.8 Million in Series E Financing to Advance
+    # Visugromab's Late-Stage Clinical Development in Solid Tumors
+    # and Cancer-associated Cachexia" (2 Dec 2026). Also checked
+    # and deliberately not added in this pass: Wise and UiPath
+    # are already in the frontier (wise-news, uipath-news);
+    # Breedr's /news is product and insights posts with no
+    # funding announcement; Askable's, Chronicle's, Blinq's and
+    # Brighte's blogs carry no first-party funding announcements;
+    # Eucalyptus's blog is health content with no funding post;
+    # and Carbonaught's recorded website now redirects to a
+    # different company (Kallion Labs), so no source was added
+    # under its name.
+    {'id': 'catalym-news', 'name': 'CatalYm',
+     'url': 'https://www.catalym.com/news-events/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
