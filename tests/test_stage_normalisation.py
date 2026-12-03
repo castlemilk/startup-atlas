@@ -23,7 +23,13 @@ Lockheed Martin Ventures round, landed in PR #1033: the round's own
 note records that the issuer gave no amount, currency, instrument
 or stage — "strategic" describes the investor's intent, not a
 stage, and the spelling itself states the stage was undisclosed,
-exactly like "Funding round (stage undisclosed)"). This test keeps them from
+exactly like "Funding round (stage undisclosed)").
+"Investment announcement (stage undisclosed)" joined the stage-less
+spellings on 2026-12-03 on the same basis (90 Seconds' May 2022
+Bombora investment, landed in PR #1045: the round's own note records
+that the investment date, primary/secondary split and any numbered
+stage are not established, and the spelling itself states the stage
+was undisclosed). This test keeps them from
 silently regressing: every committed round's ``stage_normalised`` must
 equal what the normaliser derives from its raw ``stage``, and any raw
 spelling that still maps to Unknown must be one of the known
@@ -62,6 +68,7 @@ STAGE_LESS_SPELLINGS = {
         'Capital raise',
     'Early investment',
         'Strategic investment (stage undisclosed)',
+    'Investment announcement (stage undisclosed)',
 }
 
 
