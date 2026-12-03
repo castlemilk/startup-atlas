@@ -291,3 +291,23 @@ test('Avarni is selectable in Australia without guessing the 2022 round currency
   assert.ok(comparableEvent(extension,'funding'));
   assert.equal(graph.edges.filter(e => e.kind === 'founded' && e.to === id).length,3);
 });
+
+test('Affinity retains three chartable USD rounds and does not invent early round dates', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:affinity';
+  const company = filterCompanies(graph.entities,indexCompanies(graph),{countries:['US']})
+    .find(c => c.id === id);
+  assert.ok(company);
+  assert.match(company.profile_facts.find(f => f.key === 'early-financing-history').value,/pre-seed.*later seed/);
+  const [a,b,c,...extra] = graph.funding_rounds.filter(r => r.startup_id === id);
+  assert.equal(extra.length,0);
+  assert.deepEqual([a,b,c].map(r => [r.stage,r.announced_on,r.amount,r.currency]),[
+    ['Series A','2017-05-18',13500000,'USD'],
+    ['Series B','2019-02-13',26500000,'USD'],
+    ['Series C','2021-09-09',80000000,'USD'],
+  ]);
+  assert.deepEqual(b.lead_investors,['Advance Venture Partners','Sway Ventures']);
+  assert.ok([a,b,c].every(r => comparableEvent(r,'funding')));
+  assert.equal(graph.edges.filter(e => e.kind === 'founded' && e.to === id).length,3);
+  assert.equal(company.socials.length,2);
+});
