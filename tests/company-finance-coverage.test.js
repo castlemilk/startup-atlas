@@ -244,3 +244,21 @@ test('Abridge charts five issuer-announced rounds and retains unpriced disclosur
   assert.match(company.profile_facts.find(f => f.key === 'strategic-investment-2026').value,
     /did not state an amount/);
 });
+
+test('Agicap retains France membership and four distinct original-currency rounds', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:agicap';
+  const companies = indexCompanies(graph);
+  assert.ok(filterCompanies(graph.entities, companies, {countries:['FR']}).some(c => c.id === id));
+  assert.ok(!filterCompanies(graph.entities, companies, {countries:['GB','US']}).some(c => c.id === id));
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.deepEqual(rounds.map(r => [r.stage_normalised,r.announced_on,r.amount,r.currency,r.lead_investor]),[
+    ['Seed','2019-09-09',2400000,'EUR','BlackFin Capital Partners'],
+    ['Series A','2020-05-05',15000000,'EUR','Partech'],
+    ['Series B','2021-05-27',100000000,'USD','Greenoaks Capital'],
+    ['Series C','2024-11-12',45000000,'EUR','AVP'],
+  ]);
+  assert.ok(rounds.every(r => comparableEvent(r,'funding') && !r.event_on));
+  assert.deepEqual(rounds[1].participants,['BlackFin Capital Partners','Kima Ventures']);
+  assert.deepEqual(rounds[2].participants,['BlackFin Capital Partners','Partech']);
+});

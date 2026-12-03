@@ -14888,6 +14888,23 @@
       "website": "https://agicap.com/",
       "source": "https://partechpartners.com/companies/agicap",
       "founded_year": 2016,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Lyon, Auvergne-Rhône-Alpes, France",
+          "source": "https://www.linkedin.com/company/agicap/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Agicap)",
+          "url": "https://www.linkedin.com/company/agicap/",
+          "source": "https://agicap.com/en/contact-us/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -28179,6 +28196,32 @@
     {
       "from": "partner:partech",
       "to": "startup:agicap",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://partechpartners.com/news/agicap-raises-15m-to-help-smbs-manage-their-cash",
+      "round_id": "agicap-2020-series-a",
+      "validity": {
+        "valid_from": "2020-05-05",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:partech",
+      "to": "startup:agicap",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://partechpartners.com/companies/agicap",
@@ -28200,6 +28243,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:partech",
+      "to": "startup:agicap",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://partechpartners.com/news/agicap-raises-100-million-series-b-accelerate-international-expansion-and-bolster-european-leadership",
+      "round_id": "agicap-2021-series-b",
+      "validity": {
+        "valid_from": "2021-05-27",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:partech",
@@ -60996,6 +61065,69 @@
       "note": "The issuer describes Ally Bridge Group as lead and Alpha Wave as co-lead. Brandon Capital confirms its participation. The release says the round had closed by announcement; there is no separately confirmed legal close day. The unnamed sovereign wealth fund and other unnamed shareholders are not resolved."
     },
     {
+      "startup_id": "startup:agicap",
+      "id": "agicap-2019-seed",
+      "stage": "Seed",
+      "announced_on": "2019-09-09",
+      "amount": 2400000,
+      "currency": "EUR",
+      "amount_text": "€2.4 million",
+      "source": "https://medium.com/blackfintech/with-agicap-lets-make-sure-smes-the-heart-of-our-modern-economies-don-t-fail-because-of-a-lack-7b1d3332441b",
+      "lead_investor": "BlackFin Capital Partners",
+      "note": "Date of BlackFin Tech's public investment announcement; contemporary press coverage preceded it. This is not a closing date.",
+      "stage_normalised": "Seed",
+      "participants": [
+        "Kima Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:agicap",
+      "id": "agicap-2020-series-a",
+      "stage": "Series A",
+      "announced_on": "2020-05-05",
+      "amount": 15000000,
+      "currency": "EUR",
+      "amount_text": "€15 million",
+      "source": "https://partechpartners.com/news/agicap-raises-15m-to-help-smbs-manage-their-cash",
+      "lead_investor": "Partech",
+      "note": "Uses the original euro amount from lead investor Partech's contemporaneous announcement. The later dollar descriptions of Series A do not represent additional rounds.",
+      "stage_normalised": "Series A",
+      "participants": [
+        "BlackFin Capital Partners",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:agicap",
+      "id": "agicap-2021-series-b",
+      "stage": "Series B",
+      "announced_on": "2021-05-27",
+      "amount": 100000000,
+      "currency": "USD",
+      "amount_text": "US$100 million",
+      "source": "https://partechpartners.com/news/agicap-raises-100-million-series-b-accelerate-international-expansion-and-bolster-european-leadership",
+      "lead_investor": "Greenoaks Capital",
+      "note": "Partech and Agicap announced the round on May 27. The separately reported lifetime total and contemporaneous valuation are not round proceeds.",
+      "stage_normalised": "Series B",
+      "participants": [
+        "BlackFin Capital Partners",
+        "Partech"
+      ]
+    },
+    {
+      "startup_id": "startup:agicap",
+      "id": "agicap-2024-series-c",
+      "stage": "Series C",
+      "announced_on": "2024-11-12",
+      "amount": 45000000,
+      "currency": "EUR",
+      "amount_text": "€45 million",
+      "source": "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
+      "lead_investor": "AVP",
+      "note": "Only AVP is named as lead in the issuer announcement. Other participants and closing date were not disclosed there.",
+      "stage_normalised": "Series C"
+    },
+    {
       "startup_id": "startup:agridigital",
       "id": "agridigital-2017-accelerating-commercialisation-grant",
       "stage": "Grant award (non-equity)",
@@ -64260,6 +64392,41 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:agicap",
+      "title": "Agicap announces €45 million Series C",
+      "url": "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
+      "published_on": "2024-11-12",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:agicap",
+      "title": "Agicap announces US$100 million Series B",
+      "url": "https://agicap.com/fr/article/agicap-leve-cent-millions-dollars-serie-b/",
+      "published_on": "2021-05-27",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:agicap",
+      "title": "Agicap — Seed",
+      "url": "https://medium.com/blackfintech/with-agicap-lets-make-sure-smes-the-heart-of-our-modern-economies-don-t-fail-because-of-a-lack-7b1d3332441b",
+      "published_on": "2019-09-09",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:agicap",
+      "title": "Agicap — Series B",
+      "url": "https://partechpartners.com/news/agicap-raises-100-million-series-b-accelerate-international-expansion-and-bolster-european-leadership",
+      "published_on": "2021-05-27",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:agicap",
+      "title": "Agicap — Series A",
+      "url": "https://partechpartners.com/news/agicap-raises-15m-to-help-smbs-manage-their-cash",
+      "published_on": "2020-05-05",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:agridigital",
       "title": "AgriDigital announces A$25m in combined debt and equity",
       "url": "https://www.agridigital.io/post/agridigitial-raises-25m-to-grow-the-value-of-grain",
@@ -66475,6 +66642,7 @@
   "warnings": [
     "lead_investor \"QxBranch founders' investment consortium\" for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ANZi Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'AVP' for round agicap-2024-series-c (Agicap) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Abingworth' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; led_round edge skipped",
@@ -66486,6 +66654,7 @@
     "lead_investor 'Archangel Ventures' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'BlackFin Capital Partners' for round agicap-2019-seed (Agicap) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BlackRock' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BlackRock' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Bradley Tabone' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
@@ -66508,6 +66677,7 @@
     "lead_investor 'Gentrack' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Glade Brook Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Gobi Partners' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Greenoaks Capital' for round agicap-2021-series-b (Agicap) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Grok Ventures' for round brighte-2017-series-a (Brighte) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Grok Ventures' for round brighte-2020-series-c (Brighte) has no matching partner lead; led_round edge skipped",
@@ -66619,6 +66789,8 @@
     "participant 'Beenext' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'Black Nova Venture Capital' for round arlula-2023-seed (Arlula) has no matching partner lead; participated_in edge skipped",
     "participant 'Black Sheep Capital' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'BlackFin Capital Partners' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
+    "participant 'BlackFin Capital Partners' for round agicap-2021-series-b (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackRock' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'Bombora Investment Management' for round 90-seconds-bombora-announcement (90 Seconds) has no matching partner lead; participated_in edge skipped",
@@ -66773,6 +66945,8 @@
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
     "participant 'Kaiser Permanente Ventures' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Kaiser Permanente Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'Kima Ventures' for round agicap-2019-seed (Agicap) has no matching partner lead; participated_in edge skipped",
+    "participant 'Kima Ventures' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round wise-2012-seed (Wise) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifepoint Health' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
