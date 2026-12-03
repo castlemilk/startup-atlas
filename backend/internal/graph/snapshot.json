@@ -6758,8 +6758,8 @@
       "name": "Jake Davy",
       "source": "https://90seconds.com/about/",
       "website": "",
-      "logo": "",
-      "logo_source": "",
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/jake-davy.png",
+      "logo_source": "https://90seconds.com/about/",
       "socials": [
         {
           "label": "LinkedIn (linked from the 90 Seconds About page)",
@@ -7191,8 +7191,8 @@
       "name": "Joe Harris",
       "source": "https://www.squarepeg.vc/blog/investment-notes-alloy-robotics",
       "website": "",
-      "logo": "",
-      "logo_source": ""
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/joe-harris.png",
+      "logo_source": "https://www.privateequitymedia.com.au/news/investment-activity/robotics-data-analysis-attracts-45m-in-pre-seed-fu/"
     },
     {
       "id": "person:joe-papp",
@@ -9201,8 +9201,8 @@
       "name": "Mischa Malane",
       "source": "https://90seconds.com/about/",
       "website": "",
-      "logo": "",
-      "logo_source": "",
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/mischa-malane.png",
+      "logo_source": "https://90seconds.com/about/",
       "socials": [
         {
           "label": "LinkedIn (linked from the 90 Seconds About page)",
@@ -11564,8 +11564,8 @@
       "name": "Tim Norton",
       "source": "https://90seconds.com/about/",
       "website": "",
-      "logo": "",
-      "logo_source": "",
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/tim-norton.png",
+      "logo_source": "https://90seconds.com/about/",
       "socials": [
         {
           "label": "LinkedIn (linked from the 90 Seconds About page)",
@@ -14466,10 +14466,34 @@
       "aliases": [],
       "kind": "startup",
       "name": "A Cloud Guru",
-      "summary": "Online cloud computing training platform, acquired by Pluralsight in 2021.",
-      "website": "https://acloud.guru/",
-      "source": "https://www.airtree.vc/companies",
+      "summary": "Cloud computing training and certification courses with hands-on labs. Pluralsight acquired A Cloud Guru in 2021 and integrated its training content into Pluralsight.",
+      "website": "https://www.pluralsight.com/cloud-guru",
+      "source": "https://www.pluralsight.com/cloud-guru",
       "founded_year": 2015,
+      "profile_facts": [
+        {
+          "key": "melbourne-2019-business-base",
+          "label": "Business base reported in 2019",
+          "value": "Melbourne, Australia. Airtree described A Cloud Guru as Melbourne-based and reported teams in Melbourne, London and Austin. This is historical, not a current headquarters claim.",
+          "source": "https://www.airtree.vc/open-source-vc/reskilling-for-the-digital-age-our-investment-in-a-cloud-guru",
+          "reviewed_at": "2026-12-03"
+        },
+        {
+          "key": "acquisition-completion",
+          "label": "Acquired by",
+          "value": "Pluralsight completed the acquisition on 8 July 2021. The completion announcement does not disclose consideration.",
+          "source": "https://www.pluralsight.com/newsroom/press-releases/pluralsight-and-a-cloud-guru-close",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (A Cloud Guru | A Pluralsight Company)",
+          "url": "https://www.linkedin.com/company/a-cloud-guru/",
+          "source": "https://www.linkedin.com/company/a-cloud-guru/",
+          "reviewed_at": "2026-12-03"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -21151,6 +21175,58 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:a-cloud-guru",
+      "kind": "participated_in",
+      "description": "Participated in Acquisition-related investment (stage undisclosed) round",
+      "source": "https://www.summitpartners.com/news/a-cloud-guru-announces-acquisition-of-linux-academy",
+      "round_id": "a-cloud-guru-2019-bain-investment",
+      "validity": {
+        "valid_from": "2019-12-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:a-cloud-guru",
+      "kind": "participated_in",
+      "description": "Participated in Growth equity (numbered stage not disclosed) round",
+      "source": "https://www.summitpartners.com/news/a-cloud-guru-raises-33m-to-scale-its-leading-online-cloud-training-platform",
+      "round_id": "a-cloud-guru-2019-growth-equity",
+      "validity": {
+        "valid_from": "2019-04-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:airtree",
@@ -60355,6 +60431,51 @@
       "stage_normalised": "Series B"
     },
     {
+      "startup_id": "startup:a-cloud-guru",
+      "id": "a-cloud-guru-2017-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2017-07-31",
+      "amount": 7000000,
+      "currency": "USD",
+      "amount_text": "US$7 million",
+      "source": "https://www.startupdaily.net/topic/australian-founded-training-platform-cloud-guru-raises-us7-million-series-round/",
+      "note": "31 July is the contemporaneous reporting date, not a legal closing date. An Australian Computer Society interview corroborates the amount, currency and Elephant investment (https://ia.acs.org.au/article/2017/aussie-cloud-gurus-find-silver-lining.html).",
+      "lead_investor": "Elephant Venture Capital"
+    },
+    {
+      "startup_id": "startup:a-cloud-guru",
+      "id": "a-cloud-guru-2019-bain-investment",
+      "stage": "Acquisition-related investment (stage undisclosed)",
+      "stage_normalised": "Acquisition",
+      "announced_on": "2019-12-16",
+      "source": "https://www.summitpartners.com/news/a-cloud-guru-announces-acquisition-of-linux-academy",
+      "note": "New investment in A Cloud Guru disclosed alongside its acquisition of Linux Academy. The investment size and acquisition consideration are not disclosed. This is neither the April financing nor the later sale of A Cloud Guru to Pluralsight.",
+      "participants": [
+        "Bain Capital Tech Opportunities",
+        "Elephant",
+        "Summit Partners",
+        "AirTree Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:a-cloud-guru",
+      "id": "a-cloud-guru-2019-growth-equity",
+      "stage": "Growth equity (numbered stage not disclosed)",
+      "stage_normalised": "Growth",
+      "announced_on": "2019-04-29",
+      "amount": 33000000,
+      "currency": "USD",
+      "amount_text": "US$33 million",
+      "source": "https://www.summitpartners.com/news/a-cloud-guru-raises-33m-to-scale-its-leading-online-cloud-training-platform",
+      "note": "Summit’s issuer announcement describes growth equity without a numbered round. Contemporaneous coverage explicitly confirms USD (https://www.startupdaily.net/other/cloud-computing-a-cloud-guru-capital-raise-airtree-summit-47-million/). Australian-dollar equivalents are not separate financing.",
+      "lead_investor": "Summit Partners",
+      "participants": [
+        "AirTree Ventures",
+        "Elephant"
+      ]
+    },
+    {
       "startup_id": "startup:abridge",
       "id": "abridge-2022-series-a-1",
       "stage": "Series A-1",
@@ -63737,6 +63858,41 @@
       "kind": "funding"
     },
     {
+      "startup_id": "startup:a-cloud-guru",
+      "title": "Pluralsight announces agreement to acquire A Cloud Guru",
+      "url": "https://www.pluralsight.com/newsroom/press-releases/pluralsight-and-a-cloud-guru",
+      "published_on": "2021-06-02",
+      "kind": "acquisition"
+    },
+    {
+      "startup_id": "startup:a-cloud-guru",
+      "title": "Pluralsight completes acquisition of A Cloud Guru",
+      "url": "https://www.pluralsight.com/newsroom/press-releases/pluralsight-and-a-cloud-guru-close",
+      "published_on": "2021-07-08",
+      "kind": "acquisition completion"
+    },
+    {
+      "startup_id": "startup:a-cloud-guru",
+      "title": "A Cloud Guru — Series A",
+      "url": "https://www.startupdaily.net/topic/australian-founded-training-platform-cloud-guru-raises-us7-million-series-round/",
+      "published_on": "2017-07-31",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:a-cloud-guru",
+      "title": "A Cloud Guru acquires Linux Academy and announces new investment",
+      "url": "https://www.summitpartners.com/news/a-cloud-guru-announces-acquisition-of-linux-academy",
+      "published_on": "2019-12-16",
+      "kind": "acquisition"
+    },
+    {
+      "startup_id": "startup:a-cloud-guru",
+      "title": "A Cloud Guru — Growth equity (numbered stage not disclosed)",
+      "url": "https://www.summitpartners.com/news/a-cloud-guru-raises-33m-to-scale-its-leading-online-cloud-training-platform",
+      "published_on": "2019-04-29",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:abridge",
       "title": "Abridge — Series E",
       "url": "https://www.abridge.com/blog/series-e",
@@ -66062,6 +66218,7 @@
     "lead_investor 'DST Global' for round revolut-2018-series-c (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ETF Partners' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Eclipse' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Elephant Venture Capital' for round a-cloud-guru-2017-series-a (A Cloud Guru) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Felicis Ventures' for round culture-amp-2015-series-a (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Galileo Ventures' for round andromeda-2023-12-pre-seed (Andromeda Robotics) has no matching partner lead; led_round edge skipped",
@@ -66110,6 +66267,7 @@
     "lead_investor 'SoftBank Vision Fund 2' for round go1-2021-series-d (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Summit Partners' for round a-cloud-guru-2019-growth-equity (A Cloud Guru) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round revolut-2020-series-d (Revolut) has no matching partner lead; led_round edge skipped",
@@ -66172,6 +66330,7 @@
     "participant 'AustralianSuper' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bain Capital Tech Opportunities' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beenext' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; participated_in edge skipped",
@@ -66228,6 +66387,8 @@
     "participant 'Edale Capital' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Venture' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
+    "participant 'Elephant' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
+    "participant 'Elephant' for round a-cloud-guru-2019-growth-equity (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Eli Lilly and Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
@@ -66467,6 +66628,7 @@
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
+    "participant 'Summit Partners' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Sunsuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Superhero Capital' for round cactos-2022-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Susquehanna International Group (SIG)' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
