@@ -375,6 +375,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.ambiencehealthcare.com/blog-legacy'},
     {'id': 'loam-bio-news', 'name': 'Loam Bio',
      'url': 'https://www.loambio.com/resources/'},
+    # Twenty-second #82 expansion, verified live on 2026-12-03 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Billogram's "News & press" listing carries its own
+    # dated announcements current to 7 Sep 2026 (Billogram and coeo
+    # partnership), including its funding releases (Partech's
+    # 350 MSEK investment, 13 Sep 2021; Swisscom Ventures joining
+    # the 15 MEUR round, 31 Aug 2022); Cardless's blog carries its
+    # own dated announcements, including "Announcing our Series C"
+    # (its $60M round led by Spark Capital) and its American
+    # Express network launch release — the same blog shape as the
+    # Attio, Partly and Affinity entries above. 90 Seconds,
+    # CarbonChain and CatalYm were checked and deliberately not
+    # added: 90 Seconds' blog announcements are dormant (newest
+    # verified posts from 2022); CarbonChain's press page is an
+    # external-coverage roundup ("In the News" links out to other
+    # publications) and its own releases run only through
+    # PR Newswire; CatalYm publishes first-party releases as
+    # individual /press-release/ pages but no listing page could
+    # be verified in this pass.
+    {'id': 'billogram-news', 'name': 'Billogram',
+     'url': 'https://www.billogram.com/news'},
+    {'id': 'cardless-news', 'name': 'Cardless',
+     'url': 'https://www.cardless.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
