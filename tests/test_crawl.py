@@ -446,6 +446,33 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(urls['https://example.com/meta.svg']['kind'],'metadata-logo')
         self.assertFalse(urls['https://cdn.example.com/large.svg']['same_host'])
         self.assertTrue(all(row['review_required'] for row in rows))
+    def test_floodmapp_wix_srcset_preserves_complete_logo_urls(self):
+        fixture = json.loads((Path(__file__).parent / 'fixtures/floodmapp-wix-logo-srcset.json').read_text())
+        rows = crawl.extract_page(fixture['html'].encode(), fixture['source'])['logo_candidates']
+        self.assertEqual([row['url'] for row in rows], fixture['expected_logo_urls'])
+        self.assertTrue(all(row['review_required'] and not row['same_host'] for row in rows))
+        self.assertTrue(all(row['evidence']['home_link'] for row in rows))
+        class NoRequests:
+            def request(self, *_args, **_kwargs):
+                raise AssertionError('Unapproved asset host must not reach transport')
+        with tempfile.TemporaryDirectory() as tmp:
+            staged = crawl.stage_logo_candidates(
+                [{'name':'FloodMapp','asset_hosts':[], 'pages':[
+                    {'status':'ok','final_url':fixture['source'],'logo_candidates':rows}]}],
+                types.SimpleNamespace(out=Path(tmp),logo_limit=2), NoRequests(), subject='company')
+        self.assertEqual([r['status'] for r in staged], ['not_fetched', 'not_fetched'])
+        self.assertTrue(all('External asset host' in r['reason'] for r in staged))
+
+    def test_srcset_caps_variants_and_does_not_salvage_invalid_descriptors(self):
+        valid = ', '.join(f'/logo-{i}.svg {i+1}x' for i in range(9))
+        html = f'<img class="logo" srcset="{valid}">'.encode()
+        rows = crawl.extract_page(html, 'https://example.com/')['logo_candidates']
+        self.assertEqual([row['url'] for row in rows], [f'https://example.com/logo-{i}.svg' for i in range(8)])
+        html = b'<img class="logo" srcset="/invalid.svg 2x extra, /one.svg, /two.svg 200w, /bad.svg foo(/fragment, /ghost.svg), /three.svg .5x">'
+        rows = crawl.extract_page(html, 'https://example.com/')['logo_candidates']
+        self.assertEqual([row['url'] for row in rows], [
+            'https://example.com/one.svg', 'https://example.com/two.svg', 'https://example.com/three.svg'])
+
     def test_brand_candidates_precede_portfolio_and_preserve_evidence(self):
         portfolio=''.join('<img class="portfolio-logo" src="/portfolio-%s.png">' % n for n in range(60))
         html=('<html><body>'+portfolio+'<header><a href="/"><img alt="Example logo" src="/brand.svg"></a></header><link rel="icon" href="/icon.png"></body></html>').encode()
