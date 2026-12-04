@@ -4631,8 +4631,8 @@
       "name": "Charlotta Holmquist",
       "source": "https://www.usv.com/portfolio/company/blixt",
       "website": "",
-      "logo": "",
-      "logo_source": "",
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/charlotta-holmquist.png",
+      "logo_source": "https://www.blixt.tech/insights/the-swedish-start-up-ecosystem-blixt-and-swedens-energy-start-ups/",
       "socials": [
         {
           "label": "LinkedIn (profile printed in the Leaders in Cleantech guest links for Charlotta Holmquist)",
@@ -4669,8 +4669,8 @@
       "name": "Chinakrit Piamchon",
       "source": "https://techcrunch.com/2022/11/15/thailands-beam-simplifies-checkout-for-social-commerce/",
       "website": "",
-      "logo": "",
-      "logo_source": ""
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/chinakrit-piamchon.png",
+      "logo_source": "https://beamcheckout.com/stories/co-founders-vision-leading-thailands-cashless-movement"
     },
     {
       "id": "person:chirag-babu",
@@ -9670,8 +9670,8 @@
       "name": "Nattapat Chaimanowong",
       "source": "https://techcrunch.com/2022/11/15/thailands-beam-simplifies-checkout-for-social-commerce/",
       "website": "",
-      "logo": "",
-      "logo_source": ""
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/nattapat-chaimanowong.png",
+      "logo_source": "https://beamcheckout.com/stories/co-founders-vision-leading-thailands-cashless-movement"
     },
     {
       "id": "person:naveed-nekoo",
@@ -11750,8 +11750,8 @@
       "name": "Thibault Duchemin",
       "source": "https://www.inc.com/john-boitnott/this-entrepreneur-is-solving-one-of-the-biggest-problems-all-deaf-people-face.html",
       "website": "",
-      "logo": "",
-      "logo_source": "",
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/thibault-duchemin.png",
+      "logo_source": "https://vcresearch.berkeley.edu/news/mission-make-world-accessible-deaf-people-started-big-ideas-contest",
       "socials": [
         {
           "label": "LinkedIn (profile printed in his own signed Hacker News hiring post for Ava)",
@@ -12048,8 +12048,8 @@
       "name": "Trued Holmquist",
       "source": "https://www.usv.com/portfolio/company/blixt",
       "website": "",
-      "logo": "",
-      "logo_source": ""
+      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/trued-holmquist.png",
+      "logo_source": "https://news.cision.com/blixt-tech-ab/i/trued-1-2,c3361976"
     },
     {
       "id": "person:tuhin-srivastava",
@@ -16449,6 +16449,15 @@
       "summary": "The data-driven CRM for modern teams.",
       "website": "https://attio.com",
       "source": "https://www.balderton.com/companies/",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom",
+          "source": "https://www.gv.com/news/interview-with-nicholas-sharp-founder-of-attio",
+          "reviewed_at": "2026-12-04"
+        }
+      ],
       "socials": [
         {
           "label": "LinkedIn (listed by Attio)",
@@ -23657,6 +23666,32 @@
     {
       "from": "partner:balderton",
       "to": "startup:attio",
+      "kind": "led_round",
+      "description": "Led Funding round round",
+      "source": "https://www.balderton.com/news/attio-raises-33-million-in-funding/",
+      "round_id": "attio-2024-additional-financing",
+      "validity": {
+        "valid_from": "2024-08-28",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:balderton",
+      "to": "startup:attio",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.balderton.com/companies/",
@@ -23678,6 +23713,84 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:balderton",
+      "to": "startup:attio",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.balderton.com/news/attio-raises-23-5-million-series-a-to-usher-in-a-new-era-of-crm/",
+      "round_id": "attio-2023-series-a",
+      "validity": {
+        "valid_from": "2023-03-02",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:balderton",
+      "to": "startup:attio",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.balderton.com/news/attio-raises-52m-to-scale-the-first-ai-native-crm-for-go-to-market-builders/",
+      "round_id": "attio-2025-series-b",
+      "validity": {
+        "valid_from": "2025-08-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:balderton",
+      "to": "startup:attio",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.balderton.com/news/attio-raises-a-7-7m-seed-round/",
+      "round_id": "attio-2021-seed",
+      "validity": {
+        "valid_from": "2021-11-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:balderton",
@@ -63308,6 +63421,82 @@
       "stage_normalised": "Unknown"
     },
     {
+      "startup_id": "startup:attio",
+      "id": "attio-2021-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2021-11-24",
+      "amount_text": "$7.7 million (currency not stated in the issuer or investor release)",
+      "source": "https://www.balderton.com/news/attio-raises-a-7-7m-seed-round/",
+      "lead_investor": "Point Nine",
+      "participants": [
+        "Balderton Capital",
+        "Headline",
+        "Passion Capital",
+        "Mathilde Collin",
+        "Vinay Hiremath",
+        "Sahed Khan",
+        "Paul Forster"
+      ],
+      "note": "Roles and announcement date come from the participating investor’s release. The issuer also confirms Point Nine as lead: https://attio.com/blog/seed-round . No separate closing date or validated numeric currency."
+    },
+    {
+      "startup_id": "startup:attio",
+      "id": "attio-2023-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2023-03-02",
+      "amount": 23500000,
+      "currency": "USD",
+      "amount_text": "US$23.5 million",
+      "source": "https://www.balderton.com/news/attio-raises-23-5-million-series-a-to-usher-in-a-new-era-of-crm/",
+      "lead_investor": "Redpoint Ventures",
+      "participants": [
+        "Balderton Capital",
+        "Point Nine"
+      ],
+      "note": "Attio and Balderton confirm the amount, date and lead; LUMA’s Q1 2023 financings table reports on a USD basis: https://lumapartners.com/wp-content/uploads/2023/04/2y108ayxCu1rGaxGmvuytOoiu91ZEsuu1a2ZegAAw9FmwgxDWH24d.Ve_.pdf#page=48"
+    },
+    {
+      "startup_id": "startup:attio",
+      "id": "attio-2024-additional-financing",
+      "stage": "Funding round",
+      "announced_on": "2024-08-28",
+      "amount": 33000000,
+      "currency": "USD",
+      "amount_text": "US$33 million",
+      "source": "https://www.balderton.com/news/attio-raises-33-million-in-funding/",
+      "lead_investors": [
+        "Redpoint Ventures",
+        "Balderton Capital",
+        "Point Nine"
+      ],
+      "participants": [
+        "01 Advisors"
+      ],
+      "note": "Issuer and Balderton report an additional financing and give no series label. The issuer names 01 Advisors as a new backer; the three explicitly identified existing leads are listed separately. LUMA’s Q3 2024 table reports on a USD basis: https://lumapartners.com/wp-content/uploads/2024/10/2y10eQ5uA1bE6dbWGTltQQLpm.6rZOewPjVIcl0CuyulOrwKgJB5BhmyC.pdf#page=41",
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:attio",
+      "id": "attio-2025-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2025-08-26",
+      "amount": 52000000,
+      "currency": "USD",
+      "amount_text": "US$52 million",
+      "source": "https://www.balderton.com/news/attio-raises-52m-to-scale-the-first-ai-native-crm-for-go-to-market-builders/",
+      "lead_investor": "GV",
+      "participants": [
+        "Redpoint Ventures",
+        "Point Nine",
+        "01 Advisors",
+        "Balderton Capital"
+      ],
+      "note": "Balderton corroborates the issuer’s announcement and round roles. The $116 million figure is cumulative and is not a fifth round. USD is corroborated independently: https://technologymagazine.com/news/attio-raises-52m-series-b"
+    },
+    {
       "startup_id": "startup:avarni",
       "id": "avarni-2022-financing",
       "stage": "Funding round (stage undisclosed)",
@@ -66511,6 +66700,34 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:attio",
+      "title": "Attio announces its $23.5 million Series A",
+      "url": "https://www.balderton.com/news/attio-raises-23-5-million-series-a-to-usher-in-a-new-era-of-crm/",
+      "published_on": "2023-03-02",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:attio",
+      "title": "Attio announces $33 million in additional financing",
+      "url": "https://www.balderton.com/news/attio-raises-33-million-in-funding/",
+      "published_on": "2024-08-28",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:attio",
+      "title": "Attio announces its $52 million Series B",
+      "url": "https://www.balderton.com/news/attio-raises-52m-to-scale-the-first-ai-native-crm-for-go-to-market-builders/",
+      "published_on": "2025-08-26",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:attio",
+      "title": "Attio announces its $7.7 million seed",
+      "url": "https://www.balderton.com/news/attio-raises-a-7-7m-seed-round/",
+      "published_on": "2021-11-24",
+      "kind": "news"
+    },
+    {
       "startup_id": "startup:avarni",
       "title": "AfterWork Ventures confirms pre-seed participation and interviews two Avarni founders",
       "url": "https://www.afterwork.vc/articles/spotlight-on-misha-cajic-and-anuj-paudel-founders-of-decarbonisation-platform-avarni",
@@ -68461,6 +68678,7 @@
     "lead_investor 'Felicis Ventures' for round culture-amp-2015-series-a (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Forbion' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'GV' for round attio-2025-series-b (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Galileo Ventures' for round andromeda-2023-12-pre-seed (Andromeda Robotics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Gentrack' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Gilde Healthcare' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
@@ -68497,10 +68715,14 @@
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Point Nine' for round attio-2021-seed (Attio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Point Nine' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Redpoint Ventures' for round attio-2023-series-a (Attio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Redpoint Ventures' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2019-series-e (Culture Amp) has no matching partner lead; led_round edge skipped",
@@ -68536,6 +68758,8 @@
     "lead_investor 'Vesalius Biocapital III' for round catalym-2020-series-b (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vitruvian Partners' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Wittington Ventures' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; led_round edge skipped",
+    "participant '01 Advisors' for round attio-2024-additional-financing (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant '01 Advisors' for round attio-2025-series-b (Attio) has no matching partner lead; participated_in edge skipped",
     "participant '1789 Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2021-series-e1 (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -68724,6 +68948,7 @@
     "participant 'HESTA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Harry Uffindell' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Haun Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Headline' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Hermitage Capital' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -68794,6 +69019,7 @@
     "participant 'MassMutual Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'MassMutual Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Mastercard' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mathilde Collin' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Mayo Clinic' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercedes-Benz' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercurian' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -68839,6 +69065,8 @@
     "participant 'Orion Resource Partners' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'Passion Capital' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Paul Forster' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Perennial Value Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Picus Capital' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
@@ -68848,6 +69076,8 @@
     "participant 'Playground Global' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Point Nine' for round attio-2023-series-a (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Point Nine' for round attio-2025-series-b (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Possible Ventures' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Previously Unavailable' for round cuttable-2025-seed-extension (Cuttable) has no matching partner lead; participated_in edge skipped",
     "participant 'Proto Axiom' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -68864,6 +69094,7 @@
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Rando Ventures Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'Redpoint Ventures' for round attio-2025-series-b (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Regal Funds Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Rethink Impact' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
@@ -68888,6 +69119,7 @@
     "participant 'SPARX Asset Management' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'SV Health Investors' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sahed Khan' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Salus Ventures' for round arkeus-2023-seed (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Salus Ventures' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Salus Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
@@ -68993,6 +69225,7 @@
     "participant 'Vesalius Biocapital III' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Vesalius Biocapital III' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Vetamer Capital' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Vinay Hiremath' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Virescent Ventures' for round amber-electric-2025-international-investment (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Visa Ventures' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Visible Ventures' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",

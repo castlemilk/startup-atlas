@@ -1597,3 +1597,29 @@ test('CatalYm keeps undated early capital and four distinct chartable rounds', a
     assert.equal(matching[0].published_on, round.announced_on);
   }
 });
+
+test('Attio keeps the 2024 financing separate and the seed currency unknown', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:attio';
+  assert.equal(indexCompanies(graph).get(id).country, 'GB');
+  const { rounds } = entityDetails(graph, id);
+  assert.equal(rounds.length, 4);
+  const prices = rounds.filter(x => comparableEvent(x, 'funding'));
+  assert.deepEqual(prices.map(r => [r.stage, r.announced_on, r.amount, r.currency]), [
+    ['Series A', '2023-03-02', 23500000, 'USD'],
+    ['Funding round', '2024-08-28', 33000000, 'USD'],
+    ['Series B', '2025-08-26', 52000000, 'USD'],
+  ]);
+  const seed = rounds.find(r => r.stage === 'Seed');
+  assert.equal(seed.announced_on, '2021-11-24');
+  assert.equal(seed.lead_investor, 'Point Nine');
+  assert.ok(seed.amount == null && !seed.currency);
+  assert.match(seed.amount_text, /currency not stated/);
+  assert.equal(prices[2].lead_investor, 'GV');
+  assert.match(prices[2].note, /cumulative/);
+  for (const round of rounds) {
+    const matching = graph.articles.filter(r => r.startup_id === id && r.url === round.source);
+    assert.equal(matching.length, 1);
+    assert.equal(matching[0].published_on, round.announced_on);
+  }
+});
