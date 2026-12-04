@@ -597,6 +597,28 @@
    "decided_at": "2026-11-26T21:38:42Z"
   },
   {
+   "queue_id": "merge:partner:jumpstart",
+   "label": "distinct",
+   "subject": {
+    "id": "partner:jumpstart",
+    "kind": "partner",
+    "name": "jumpstart",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "partner:jumpstart-studio",
+    "kind": "partner",
+    "name": "Jumpstart Studio",
+    "identity_key": "jumpstartstudio.com.au",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-04T18:39:07Z"
+  },
+  {
    "queue_id": "merge:partner:khosla-ventures",
    "label": "same",
    "subject": {
@@ -617,6 +639,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "dogbox-review-loop",
    "decided_at": "2026-11-23T10:45:38Z"
+  },
+  {
+   "queue_id": "merge:partner:leap",
+   "label": "distinct",
+   "subject": {
+    "id": "partner:leap",
+    "kind": "partner",
+    "name": "leap",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "partner:leap-investment",
+    "kind": "partner",
+    "name": "LEAP Investment",
+    "identity_key": "leapinvestment.co",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-04T18:39:18Z"
   },
   {
    "queue_id": "merge:partner:lightspeed-venture-partners",
