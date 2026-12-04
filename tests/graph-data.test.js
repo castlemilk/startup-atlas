@@ -856,7 +856,7 @@ test('Facere AI distinguishes its registration, disclosed backing and consortium
   const founders = edges.filter(row => row.kind === 'founded');
   assert.deepEqual(founders.map(row => row.from), ['person:bin-rong', 'person:victor-huang']);
   const victor = graph.entities.find(row => row.id === 'person:victor-huang');
-  assert.equal(victor.logo, '');
+  assert.equal(victor.logo, 'https://castlemilk.github.io/startup-atlas/assets/portraits/victor-huang.png');
   assert.deepEqual(victor.blurb.sources, [
     'https://sapiengroup.co/people/',
     'https://clutch.co/profile/cloudforgers-global-pte?page=5',
