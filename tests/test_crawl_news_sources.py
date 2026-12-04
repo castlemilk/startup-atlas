@@ -889,6 +889,26 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.usebyron.com/blog'},
     {'id': 't0-news', 'name': 'T:0',
      'url': 'https://t0.ai/blog'},
+    # Forty-fifth #82 pass, verified live on 2026-12-04: no new
+    # newsroom added — this pass closes out the first-party pool.
+    # Every startup in data/startup-research.json with a recorded
+    # website has now been probed for a newsroom on its own domain
+    # or pinned below. The last six unchecked companies were
+    # checked and deliberately not added: Antares Aerospace and
+    # 01Health (each /news, /blog, /press and /newsroom returns
+    # 404 on its own domain; 01Health's paths first redirect to
+    # its /us/ locale prefix), Circular Sourcing and CLUTCH Glue
+    # (bot-walled for scripted fetches — 403/429 — and /blog and
+    # /news return 404 through the browser fetcher), Relay
+    # (429/403 bot wall on every path, so no listing could be
+    # verified), and Coco (its recorded domain cocothecreator.com
+    # now redirects to trustcoco.ai, whose /blog carries a single
+    # dated partnership post, 3 Oct 2026 — off the recorded
+    # domain, the AI-NC/Fusion Books pattern, and a single post
+    # is not a crawlable announcement listing). Future frontier
+    # growth therefore depends on new startups entering
+    # data/startup-research.json, on bot-walled hosts becoming
+    # verifiable, or on re-check reversals of earlier pins.
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
