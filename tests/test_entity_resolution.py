@@ -641,6 +641,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:uipath']['former_names'], ['DeskOver'])
         self.assertNotIn('website_history', entities['startup:uipath'])
+        # Stripe's former name (#68): Contrary Research's founding
+        # history records the venture was known as /dev/payments before
+        # the rename to Stripe — no former website is asserted.
+        self.assertEqual(
+            entities['startup:stripe']['former_names'], ['/dev/payments'])
+        self.assertNotIn('website_history', entities['startup:stripe'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
