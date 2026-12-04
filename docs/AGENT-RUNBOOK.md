@@ -312,6 +312,19 @@ source from #1106, remains eligible. This hold does not change existing
 reviewed Beam facts, funding rounds or the public index. Use independently
 permitted investor or trade sources for future Beam coverage.
 
+On 4 December 2026, the saved Daybreak Health crawl (47202935179) found
+the issuer's Series B in `/in-the-news` but not the Series A, which is
+linked from a later page of `/resources`. The footer's
+[Terms of Use, §§ introduction and 5](https://www.daybreakhealth.com/daybreak-terms-of-use)
+expressly include daybreakhealth.com in their definition of the Platform
+and limit Platform use to personal use. Pending clarification that the
+public press archives are outside that restriction, hold the domain
+(including `www`) out of automated news, company-profile and portrait
+collection. Do not add the resources, sitemap or query-page variants
+as a fallback. The already-reviewed funding records and source links
+remain intact. Use independently permitted issuer distribution or investor
+sources for future review; do not infer that district awards are company funding.
+
 ### Branded artwork in company navigation
 
 With explicitly enabled company logo capture, placement in a header or nav is
