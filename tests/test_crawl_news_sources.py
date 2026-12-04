@@ -801,6 +801,25 @@ ADDED_NEWSROOMS = [
     # Chuffed (each /blog or /news returns 404 on its own domain).
     {'id': 'breaker-news', 'name': 'Breaker',
      'url': 'https://breakerindustries.com/news'},
+    # Forty-second #82 expansion, verified live on 2026-12-04 on
+    # the company's own domain (matching
+    # data/startup-research.json website): Consensus's Blog
+    # listing carries a dated first-party "Company news" stream,
+    # including its US$30M Series B announcement led by
+    # GreatPoint Ventures and its AAAS partnership release
+    # (21 Sep 2026), current to 1 Dec 2026. Also checked and
+    # deliberately not added in this pass: Chirp (blog is
+    # sales-insights thought leadership with no company
+    # announcements), Cotiss (blog is commercial-intelligence
+    # thought leadership with no company announcements),
+    # Cuttable (/blog serves its homepage with no listing),
+    # Brosa (an e-commerce storefront with no newsroom listing),
+    # Build Club, Caligra and Care GP (no newsroom or blog
+    # listing on their own domains), and Causal Labs, Circular
+    # Sourcing and Constantinople (each /blog or /news returns
+    # 404 on its own domain).
+    {'id': 'consensus-news', 'name': 'Consensus',
+     'url': 'https://consensus.app/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
