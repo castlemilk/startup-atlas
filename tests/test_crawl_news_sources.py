@@ -681,6 +681,26 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.originsnext.com/news'},
     {'id': 'eyes-of-ai-news', 'name': 'Eyes of AI',
      'url': 'https://eyesofai.com/news'},
+    # Thirty-sixth #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Beam's blog ("Beam Highlights") carries its own city
+    # and partnership announcements, including its UniSA partnership;
+    # Chronicle's blog carries a company-news category and its own
+    # announcements, including its public-launch post. Also checked
+    # and deliberately not added in this pass: Brighte, Askable and
+    # Blinq are on the #926 source-use hold (see SOURCE_USE_HOLDS
+    # below) and may not be crawl sources at all; Eucalyptus (its
+    # blog, "The Check-up", is health content with no
+    # company-announcement listing verified) and Carepatron
+    # (content/product blog, no announcement evidence on the
+    # listing); Breedr and Cotiss (their /news and /newsroom
+    # listings are JS-rendered, so their content could not be
+    # verified in a bounded pass); and Consensus and Aravax
+    # (bot-walled, HTTP 403).
+    {'id': 'beam-news', 'name': 'Beam',
+     'url': 'https://www.ridebeam.com/blog'},
+    {'id': 'chronicle-news', 'name': 'Chronicle',
+     'url': 'https://chroniclehq.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
