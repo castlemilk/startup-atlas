@@ -1569,3 +1569,31 @@ test('Cyble funding includes a single full Series B and a sourced United States 
   assert.equal(graph.articles.filter(r => r.startup_id === id).length, 3);
   assert.equal(graph.entities.find(r => r.id === id).profile_facts[0].source, 'https://cyble.com/about-us/');
 });
+
+test('CatalYm keeps undated early capital and four distinct chartable rounds', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:catalym';
+  const { rounds } = entityDetails(graph, id);
+  assert.equal(rounds.length, 6);
+  const priced = rounds.filter(r => comparableEvent(r, 'funding'));
+  assert.deepEqual(priced.map(r => [r.stage, r.announced_on, r.amount, r.currency]), [
+    ['Series B', '2020-11-10', 50000000, 'EUR'],
+    ['Series C', '2022-11-22', 50000000, 'EUR'],
+    ['Series D', '2024-07-16', 150000000, 'USD'],
+    ['Series E', '2026-12-02', 140800000, 'EUR'],
+  ]);
+  for (const stage of ['Seed', 'Series A']) {
+    const early = rounds.find(r => r.stage === stage);
+    assert.ok(early && early.source && !early.announced_on && early.amount == null && !early.currency);
+  }
+  assert.deepEqual(priced[2].lead_investors, ['Canaan Partners', 'Bioqube Ventures']);
+  assert.match(priced[2].note, /co-lead.*disputed/);
+  assert.deepEqual(priced[3].lead_investors, ['Pacific Bridge NY', 'Forbion', 'Gilde Healthcare']);
+  assert.ok(!priced[3].participants.some(name => name.includes('ATHOS')));
+  assert.match(priced[3].note, /US\$153 million.*ATHOS KG.*ATHOS AG/);
+  for (const round of priced) {
+    const matching = graph.articles.filter(r => r.startup_id === id && r.url === round.source);
+    assert.equal(matching.length, 1);
+    assert.equal(matching[0].published_on, round.announced_on);
+  }
+});
