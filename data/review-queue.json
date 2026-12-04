@@ -107634,6 +107634,97 @@
         "partners": [],
         "website": "https://zoth.io"
       }
+    },
+    {
+      "id": "fact:aravax:series-b:42000000",
+      "kind": "fact",
+      "subject": "startup:aravax",
+      "subject_key": "aravax:series-b:42000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.aravax.com.au/aravax-closes-series-b-round-with-us42m-to-accelerate-phase-2-development-for-peanut-allergy-therapy/",
+        "https://www.aravax.com.au/news/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-04T21:19:36Z",
+      "run": "60",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "11a7221956a30a18b49b34dee735fe177dbe944dac8ab3dfb3307bfcebc147c8",
+      "draft_round": {
+        "startup": "Aravax",
+        "amount": 42000000.0,
+        "currency": "USD",
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.aravax.com.au/aravax-closes-series-b-round-with-us42m-to-accelerate-phase-2-development-for-peanut-allergy-therapy/"
+      }
+    },
+    {
+      "id": "fact:breaker:seed:6000000",
+      "kind": "fact",
+      "subject": "startup:breaker",
+      "subject_key": "breaker:seed:6000000",
+      "candidates": [],
+      "evidence": [
+        "https://breakerindustries.com/news/",
+        "https://breakerindustries.com/news/breaker-raises-6m-seed-round-led-by-bessemer-venture-partners/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-04T21:19:36Z",
+      "run": "60",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "c88cad61847f03505f8ad87945d52be55607fe97aab07ff7236450b5ac1048b3",
+      "draft_round": {
+        "startup": "Breaker",
+        "amount": 6000000.0,
+        "currency": "USD",
+        "stage": "Seed",
+        "date": "2026-02-17",
+        "date_basis": "article-publication",
+        "source_url": "https://breakerindustries.com/news/breaker-raises-6m-seed-round-led-by-bessemer-venture-partners/",
+        "lead_investor": "Bessemer",
+        "lead_investors": [
+          "Bessemer",
+          "Bessemer Venture Partners"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:cyble:series-b:30000000",
+      "kind": "fact",
+      "subject": "startup:cyble",
+      "subject_key": "cyble:series-b:30000000",
+      "candidates": [],
+      "evidence": [
+        "https://cyble.com/press/",
+        "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-04T21:19:36Z",
+      "run": "60",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9b56eb9237fd4075ca70291629a21791a0826c229c8869257072482d1d14db28",
+      "draft_round": {
+        "startup": "Cyble",
+        "amount": 30000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/"
+      }
     }
   ]
 }
