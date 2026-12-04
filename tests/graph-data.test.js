@@ -1650,3 +1650,27 @@ test('reviewed accelerator-company geography is selectable without promoting the
   }
   assert.equal(companies.get('startup:blunge').country, '', 'conflicting city signals do not create a selectable headquarters');
 });
+
+test('Accelo, AgriDigital and Aidoc company socials preserve exact source relationships', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const expected = {
+    'startup:accelo': [
+      ['https://www.linkedin.com/company/accelo', 'https://www.accelo.com/'],
+      ['https://www.youtube.com/@AcceloInc', 'https://www.accelo.com/'],
+    ],
+    'startup:agridigital': [
+      ['https://au.linkedin.com/company/agridigital', 'https://au.linkedin.com/company/agridigital'],
+      ['https://www.instagram.com/agridigital.global/', 'https://www.agridigital.io/our-team'],
+    ],
+    'startup:aidoc': [
+      ['https://www.linkedin.com/company/aidoc/', 'https://www.aidoc.com/'],
+      ['https://twitter.com/aidocmed', 'https://www.aidoc.com/'],
+    ],
+  };
+  for (const [id, socials] of Object.entries(expected)) {
+    const company = graph.entities.find(row => row.id === id);
+    assert.equal(company.kind, 'startup');
+    assert.deepEqual(company.socials.map(row => [row.url, row.source]), socials);
+    assert.ok(company.socials.every(row => row.reviewed_at === '2026-12-04'));
+  }
+});
