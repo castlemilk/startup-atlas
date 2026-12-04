@@ -111,7 +111,8 @@ class GapReportTests(unittest.TestCase):
         archive = report['archive_link_review']
         self.assertEqual(archive['status'], 'measured')
         self.assertEqual(archive['counts'], {'observed': 7, 'awaiting_review': 2,
-                                           'already_recorded': 1, 'duplicate': 1, 'rejected': 3})
+                                           'already_recorded': 1, 'reviewed_alternate': 0,
+                                           'duplicate': 1, 'rejected': 3})
         self.assertEqual({row['url'] for row in archive['leads']}, {baraja['url'], abridge['url']})
         self.assertTrue(all(row['review_required'] for row in archive['leads']))
         summary = gap_report.render_summary(report)
@@ -120,6 +121,41 @@ class GapReportTests(unittest.TestCase):
         self.assertNotIn('flowgoai', summary)
         self.assertNotIn('token=private', summary)
         self.assertNotIn(baraja['title'], summary)
+
+    def test_reviewed_archive_alias_requires_the_exact_current_round(self):
+        url = 'https://www.abridge.com/blog/series-d'
+        row = {
+            'source_id': 'abridge-news',
+            'acquisition': 'issuer-sitemap-funding-slug',
+            'discovered_from': 'https://www.abridge.com/sitemap.xml',
+            'url': url,
+            'review_required': True,
+            'already_recorded': False,
+        }
+        snapshot = {'version': 1, 'mode': 'news', 'archive_review_leads': [
+            row, {**row, 'url': 'https://www.abridge.com/blog/series-d-extension'},
+        ]}
+        exact = {'id': 'abridge-2025-series-d', 'startup_id': 'startup:abridge',
+                 'source': 'https://www.abridge.com/press-release/series-d',
+                 'amount': 250000000, 'currency': 'USD', 'announced_on': '2025-02-17'}
+        def review(*rounds):
+            return gap_report.build_report({'funding_rounds': list(rounds)},
+                                           generated_at=GENERATED, archive_news=snapshot)
+        result = review(exact)
+        section = result['archive_link_review']
+        self.assertEqual(section['counts']['reviewed_alternate'], 1)
+        self.assertEqual(section['counts']['already_recorded'], 0)
+        self.assertEqual(section['reviewed_alternates'][0]['round_id'], exact['id'])
+        self.assertEqual([lead['url'] for lead in section['leads']],
+                         ['https://www.abridge.com/blog/series-d-extension'])
+        self.assertIn('abridge-2025-series-d', gap_report.render_summary(result))
+        for rounds in ((), (exact, exact), ({**exact, 'amount': 3},),
+                       ({**exact, 'source': url},), ({**exact, 'startup_id': 'startup:other'},),
+                       ({**exact, 'announced_on': '2025-02-18'},)):
+            with self.subTest(rounds=rounds):
+                section = review(*rounds)['archive_link_review']
+                self.assertEqual(section['counts']['reviewed_alternate'], 0)
+                self.assertEqual(section['counts']['awaiting_review'], 2)
 
     def test_missing_archive_snapshot_is_not_measured_zero(self):
         report = gap_report.build_report({}, generated_at=GENERATED, archive_news={})
