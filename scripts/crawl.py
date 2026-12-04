@@ -2904,7 +2904,7 @@ def reported_article_day(value):
         return None
 
 
-def news_publication_hint(article):
+def news_publication_hint(article, *, issuer_webpage=False):
     """Surface bound publication evidence, including disagreement, for review."""
     markup = article.get('article_markup') or {}
     source = article.get('final_url')
@@ -2912,7 +2912,10 @@ def news_publication_hint(article):
     documents = {source_key, markup.get('canonical_hint')} - {None}
     hints = [hint['value'] for hint in markup.get('date_evidence', [])]
     for subject in article.get('structured_data', []):
-        if (source_key and structured_types(subject) & ARTICLE_TYPES
+        types = structured_types(subject)
+        aidoc_webpage = (issuer_webpage and types == {'WebPage'}
+                         and subject.get('url') == source)
+        if (source_key and (types & ARTICLE_TYPES or aidoc_webpage)
                 and structured_article_binding(subject, source, documents) is True):
             hints.append(evidence_text(subject.get('datePublished'), 100))
     dates = {day for hint in hints if (day := reported_article_day(hint))}
@@ -3543,6 +3546,27 @@ def _abridge_sitemap_observation(transport, host):
                 'reason':str(exc)}, []
 
 
+AIDOC_NEWS_LISTING = 'https://www.aidoc.com/about/news/'
+
+
+def issuer_news_publication_hint(entry, startup_index, listing, article):
+    # Two saved Aidoc crawls have no NewsArticle or article:published_time,
+    # but the self-canonical WordPress WebPage asserts datePublished. Keep
+    # this exception at the exact tracked issuer and its direct news pages.
+    url = article.get('final_url') or ''
+    metadata = article.get('metadata', {})
+    aidoc_webpage = (
+        entry['id'] == 'aidoc-news' and entry['name'] == 'Aidoc'
+        and startup_index.get('aidoc') == ('Aidoc', 'aidoc.com')
+        and entry['url'] == listing.get('final_url') == AIDOC_NEWS_LISTING
+        and article.get('url') == url
+        and re.fullmatch(re.escape(AIDOC_NEWS_LISTING) + r'[a-z0-9-]+/', url)
+        and article.get('article_markup', {}).get('canonical_hint') == url
+        and metadata.get('og:type') == 'article' and metadata.get('og:url') == url
+    )
+    return news_publication_hint(article, issuer_webpage=bool(aidoc_webpage))
+
+
 def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None):
     """Discover dated, source-attributed candidates; never publish extracted claims."""
     sources=registry['sources']
@@ -3620,7 +3644,7 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 startup,basis=attribute_news_candidate(
                     entry,startup_index,name_patterns,title,
                     article.get('evidence',{}))
-                published_hint, date_state = news_publication_hint(article)
+                published_hint, date_state = issuer_news_publication_hint(entry, startup_index, page, article)
                 recorded=recorded_urls.get(
                     _canonical_recorded_url(article.get('final_url')))
                 candidate={'startup':startup,'attribution':basis,
