@@ -681,24 +681,8 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.originsnext.com/news'},
     {'id': 'eyes-of-ai-news', 'name': 'Eyes of AI',
      'url': 'https://eyesofai.com/news'},
-    # Thirty-sixth #82 expansion, verified live on 2026-12-04 on
-    # the companies' own domains (matching data/startup-research.json
-    # websites): Beam's blog ("Beam Highlights") carries its own city
-    # and partnership announcements, including its UniSA partnership;
-    # Chronicle's blog carries a company-news category and its own
-    # announcements, including its public-launch post. Also checked
-    # and deliberately not added in this pass: Brighte, Askable and
-    # Blinq are on the #926 source-use hold (see SOURCE_USE_HOLDS
-    # below) and may not be crawl sources at all; Eucalyptus (its
-    # blog, "The Check-up", is health content with no
-    # company-announcement listing verified) and Carepatron
-    # (content/product blog, no announcement evidence on the
-    # listing); Breedr and Cotiss (their /news and /newsroom
-    # listings are JS-rendered, so their content could not be
-    # verified in a bounded pass); and Consensus and Aravax
-    # (bot-walled, HTTP 403).
-    {'id': 'beam-news', 'name': 'Beam',
-     'url': 'https://www.ridebeam.com/blog'},
+    # Chronicle was added in #1106. Beam was present in that slice but
+    # removed after the source-use review; see SOURCE_USE_HOLDS below.
     {'id': 'chronicle-news', 'name': 'Chronicle',
      'url': 'https://chroniclehq.com/blog'},
     # Thirty-seventh #82 expansion, verified live on 2026-12-04 on
@@ -716,6 +700,28 @@ ADDED_NEWSROOMS = [
     # frontier via its investor-relations newsroom (uipath-news).
     {'id': 'carbonchain-news', 'name': 'CarbonChain',
      'url': 'https://carbonchain.com/news'},
+    # Thirty-eighth #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Adora's blog carries a NEWS-tagged listing with its
+    # own funding announcement ("Adora's launches! We raised $7M to
+    # map your entire product experience", 11 Feb 2026), and Blink's
+    # blog carries Newsroom-tagged company announcements, including
+    # "Blink named a Leader in the first Gartner Magic Quadrant for
+    # frontline worker communications" and "Blink Unites Frontline
+    # Communication and Task Management in One App". Also checked
+    # and deliberately not added in this pass: Alpic (blog is
+    # industry content on MCP/ChatGPT apps with no company
+    # announcements), Tendor (blog is tender/procurement industry
+    # content only), Black.ai (/blog returns 404), Guin (/news
+    # returns 404), Deeligence (no news or blog listing; homepage
+    # nav offers Platform/Customers/Resources only), Board
+    # (Shopify storefront with no news listing), Totex Energy (no
+    # news listing; newsletter signup only) and Alts (newsletter and
+    # investor-community content, not company announcements).
+    {'id': 'adora-news', 'name': 'Adora',
+     'url': 'https://www.adora.ai/blog'},
+    {'id': 'blink-news', 'name': 'Blink',
+     'url': 'https://www.joinblink.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
@@ -781,6 +787,7 @@ SOURCE_USE_HOLDS = [
     ('Askable', 'askable.com'),
     ('Blinq', 'blinq.me'),
     ('Brighte', 'brighte.com.au'),
+    ('Beam', 'ridebeam.com'),
 ]
 
 
@@ -846,6 +853,18 @@ class TradePressTraversalTests(unittest.TestCase):
                          [entry['url'] for entry in REGISTRY['sources']])
         for url, allowed_host in transport.calls:
             self.assertEqual(allowed_host, urlsplit(url).hostname)
+
+    def test_beam_source_use_hold_blocks_requests_but_keeps_chronicle(self):
+        transport = FrontierTransport()
+        args = types.SimpleNamespace(only=['beam-news', 'chronicle-news'], limit=0, follow=1)
+        out = crawl.crawl_startup_news(REGISTRY, args, transport)
+        self.assertEqual(transport.calls, [
+            ('https://chroniclehq.com/blog', 'chroniclehq.com'),
+            ('https://chroniclehq.com/article/acme-raises', 'chroniclehq.com'),
+        ])
+        candidate, = out['candidates']
+        self.assertEqual(candidate['source_id'], 'chronicle-news')
+        self.assertTrue(candidate['review_required'])
 
     def test_trade_press_listings_yield_unreviewed_candidates(self):
         out, _ = self.run_frontier()

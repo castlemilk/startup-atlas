@@ -303,6 +303,15 @@ the capture and retention workflow. These are source-specific holds, not
 profile deletions. Use independently permitted publications for evidence,
 and do not treat the company's logo or portrait as licensed.
 
+On 4 December 2026, Beam's [AU/NZ Site terms, §§5.2–5.3](https://www.ridebeam.com/terms-of-service/terms-of-service-australia-new-zealand)
+were reviewed. They restrict storage and reuse of website materials without
+permission. Hold `ridebeam.com` (including `www`) out of the news frontier
+and record the company-profile and portrait seed as disabled. Do not replace
+the blog seed with its newsroom on the same domain. Chronicle, the other
+source from #1106, remains eligible. This hold does not change existing
+reviewed Beam facts, funding rounds or the public index. Use independently
+permitted investor or trade sources for future Beam coverage.
+
 ### Branded artwork in company navigation
 
 With explicitly enabled company logo capture, placement in a header or nav is
