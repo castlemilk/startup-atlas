@@ -621,6 +621,14 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['person:bill-bartee']['external_ids'],
             {'linkedin': 'linkedin.com/in/billbartee'})
+        # Former names and website history (#68): Wise's own rename
+        # announcement (22 Feb 2021) asserts the TransferWise name and
+        # the transferwise.com host it replaced.
+        self.assertEqual(
+            entities['startup:wise']['former_names'], ['TransferWise'])
+        self.assertEqual(
+            entities['startup:wise']['website_history'],
+            ['transferwise.com'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
