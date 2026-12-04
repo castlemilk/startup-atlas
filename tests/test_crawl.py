@@ -315,8 +315,11 @@ class ExtractionTests(unittest.TestCase):
         )
         for url, company, page, expected in (
             (source, 'Go1', html, [linkedin, youtube]),
+            (source, 'Go1', f'<nav>{anchor(linkedin)}</nav><main>{anchor(youtube)}</main>', []),
             (source, 'Go1', f'<footer>{anchor(linkedin, extra="hidden")}</footer>', []),
+            (source, 'Go1', f'<footer aria-hidden="true">{anchor(youtube)}</footer>', []),
             (source, 'Go1', f'<footer>{anchor(youtube, css="unrelated")}</footer>', []),
+            (source, 'Go1', f'<footer>{anchor(linkedin, extra='aria-label="Company LinkedIn"')}</footer>', [linkedin]),
             (source + 'about-us', 'Go1', html, []),
             ('https://example.com/', 'Example', html, []),
             (source, None, html, []),
