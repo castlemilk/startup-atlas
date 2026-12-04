@@ -27873,6 +27873,58 @@
       "stale": false
     },
     {
+      "from": "partner:lightspeed",
+      "to": "startup:daybreak-health",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.daybreakhealth.com/resources/series-a",
+      "round_id": "daybreak-health-2022-series-a",
+      "validity": {
+        "valid_from": "2022-03-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:daybreak-health",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
+      "round_id": "daybreak-health-2023-series-b",
+      "validity": {
+        "valid_from": "2023-08-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:localglobe",
       "to": "startup:wise",
       "kind": "participated_in",
@@ -28048,6 +28100,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lux-capital",
+      "to": "startup:daybreak-health",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
+      "round_id": "daybreak-health-2023-series-b",
+      "validity": {
+        "valid_from": "2023-08-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -35096,6 +35174,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:y-combinator",
+      "to": "startup:daybreak-health",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
+      "round_id": "daybreak-health-2023-series-b",
+      "validity": {
+        "valid_from": "2023-08-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -64739,6 +64843,55 @@
       "note": "Full Series B as reported at completion: US$24 million initial tranche in July plus US$6.2 million additional, both included in US$30.2 million. Investor roles here describe the completion release. The earlier tranche announcement named Blackbird Ventures and King River Capital as co-leads; it is not a separate priced event."
     },
     {
+      "startup_id": "startup:daybreak-health",
+      "id": "daybreak-health-2021-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2021-02-09",
+      "amount": 1800000,
+      "currency": "USD",
+      "source": "https://www.globenewswire.com/news-release/2021/02/09/2172353/0/en/daybreak-health-raises-1-8-million-in-seed-funding-to-increase-mental-health-support-for-teens-through-its-clinically-validated-online-counseling-platform.html",
+      "lead_investor": "Maven Ventures",
+      "participants": [],
+      "note": "The issuer release, datelined San Francisco, gives the announcement date, Seed stage, $1.8 million amount and Maven Ventures as lead. The dollar amount is presented in its U.S. context; no separate closing date or further investors are stated."
+    },
+    {
+      "startup_id": "startup:daybreak-health",
+      "id": "daybreak-health-2022-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2022-03-01",
+      "amount": 10000000,
+      "currency": "USD",
+      "source": "https://www.daybreakhealth.com/resources/series-a",
+      "lead_investor": "Lightspeed Venture Partners",
+      "participants": [
+        "Maven Ventures",
+        "Alexi Robichaux",
+        "Brian Grey",
+        "Deborah Quazzo"
+      ],
+      "note": "The issuer confirms the $10 million Series A, Lightspeed lead and Maven participation. Its undated page does not supply a close date. Daybreak’s direct disclosure to Axios (https://www.axios.com/2022/03/01/daybreak-series-a-closes) dates the public announcement and identifies the three named individual participants. The dollar amount is presented in its U.S. context."
+    },
+    {
+      "startup_id": "startup:daybreak-health",
+      "id": "daybreak-health-2023-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2023-08-08",
+      "amount": 13000000,
+      "currency": "USD",
+      "source": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
+      "lead_investor": "Union Square Ventures",
+      "participants": [
+        "Lux Capital",
+        "Lightspeed Venture Partners",
+        "Maven Ventures",
+        "Y Combinator"
+      ],
+      "note": "The issuer’s San Francisco dateline supplies the announcement date. The release names USV as lead, Lux Capital as a new investor and Lightspeed, Maven and Y Combinator as returning participants. This is the individual $13 million U.S. round, not the separate rounded $25 million total the issuer reported. No separate closing date is assumed."
+    },
+    {
       "startup_id": "startup:deeligence",
       "id": "deeligence-2024-funding",
       "stage": "Funding round",
@@ -67727,6 +67880,27 @@
       "kind": "news"
     },
     {
+      "startup_id": "startup:daybreak-health",
+      "title": "Daybreak Health — Series B",
+      "url": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
+      "published_on": "2023-08-08",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:daybreak-health",
+      "title": "Daybreak Health — Series A",
+      "url": "https://www.daybreakhealth.com/resources/series-a",
+      "published_on": "2022-03-01",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:daybreak-health",
+      "title": "Daybreak Health — Seed",
+      "url": "https://www.globenewswire.com/news-release/2021/02/09/2172353/0/en/daybreak-health-raises-1-8-million-in-seed-funding-to-increase-mental-health-support-for-teens-through-its-clinically-validated-online-counseling-platform.html",
+      "published_on": "2021-02-09",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:deeligence",
       "title": "Deeligence — Funding round",
       "url": "https://launchvic.org/case-studies/the-legaltech-startup-revolutionising-due-diligence-with-ai/",
@@ -69185,6 +69359,7 @@
     "lead_investor 'Lowercarbon Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Main Sequence Ventures' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Main Sequence Ventures' for round sundrive-2022-series-a (SunDrive) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Maven Ventures' for round daybreak-health-2021-seed (Daybreak Health) has no matching partner lead; led_round edge skipped",
     "lead_investor 'MegaChips' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Morgan Stanley 1GT' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'NEA' for round synthesia-2025-series-d (Synthesia) has no matching partner lead; led_round edge skipped",
@@ -69239,6 +69414,7 @@
     "lead_investor 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Touring Capital' for round blinq-2025-series-a (Blinq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Union Square Ventures' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Union Square Ventures' for round daybreak-health-2023-series-b (Daybreak Health) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Union Square Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vesalius Biocapital III' for round catalym-2020-series-b (CatalYm) has no matching partner lead; led_round edge skipped",
@@ -69274,6 +69450,7 @@
     "participant 'Alberts Impact Capital' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Ventures' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alexi Robichaux' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Alice Anderson Fund' for round deeligence-2024-funding (Deeligence) has no matching partner lead; participated_in edge skipped",
     "participant 'Alium Capital Management' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Alkeon Capital' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
@@ -69322,6 +69499,7 @@
     "participant 'Breakthrough Victoria' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Brian Grey' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Brian N. Sheth (ECT Capital Partners)' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Brick & Mortar Ventures' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
@@ -69362,6 +69540,7 @@
     "participant 'DST Global' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'DYNE Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Dean Kelly' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
+    "participant 'Deborah Quazzo' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer Investment Group' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer Investments' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
@@ -69516,6 +69695,8 @@
     "participant 'MassMutual Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Mastercard' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Mathilde Collin' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Maven Ventures' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
+    "participant 'Maven Ventures' for round daybreak-health-2023-series-b (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Mayo Clinic' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercedes-Benz' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Mercurian' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
