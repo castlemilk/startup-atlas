@@ -626,6 +626,23 @@ not a close date, a fetch time is never event evidence, and a bare dollar
 sign is not proof of currency. Do not duplicate an event reported in two
 currencies or turn cumulative funding, valuation or a cap into a round.
 
+For manual location triage, use the graph and its matching research overlay:
+
+```sh
+node scripts/company-finance-coverage.mjs location-review data/graph.json data/startup-research.json
+```
+
+This advisory report retains the exact published country predicate and splits
+its uncovered startup IDs into sourced facts needing reconciliation, legacy
+location leads, ambiguous overlay matches and records with no such lead.
+Overlay joins use unique exact names, not aliases or fuzzy matches. A
+`legacy_location.record_source` belongs to the overlay record and is not
+automatically evidence for that location. A city in an accelerator roster
+or office listing remains a research lead, not a headquarters claim.
+Neither the coverage gates, crawl queue, search index nor public records
+are changed. For a live review pair the exact released graph with the overlay
+at the revision in its manifest; do not combine live and newer main inputs.
+
 The separate `round-plottable-funding` scope files known round IDs even
 when another round already makes the company plottable. Its
 `uncovered_rounds` records include the canonical startup ID and the exact

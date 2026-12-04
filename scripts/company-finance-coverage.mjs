@@ -2,7 +2,8 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { indexCompanies } from '../web/atlas-exploration.js';
+import { companyLocationFacts, indexCompanies } from '../web/atlas-exploration.js';
+import { sourceUrl } from '../web/logic.js';
 import { comparableEvent, fundingPlotGaps } from '../web/treemap-model.js';
 
 export function inventory(graph) {
@@ -71,6 +72,62 @@ export function roundGapScope(graph, companies) {
   }];
 }
 
+// Advisory only: a scalar from intake is a lead, not evidence of a headquarters.
+export function locationReview(graph, research) {
+  if (!Array.isArray(graph?.entities) || !Array.isArray(research?.startups)) {
+    throw new TypeError('Expected a graph with entities and a research overlay with startups');
+  }
+  const dimensions = indexCompanies(graph);
+  const byName = new Map();
+  for (const row of research.startups) {
+    if (typeof row?.name !== 'string' || !row.name) continue;
+    const matches = byName.get(row.name) ?? [];
+    matches.push(row);
+    byName.set(row.name, matches);
+  }
+  const counts = {
+    sourced_fact_needs_reconciliation:0, legacy_location_lead:0, ambiguous_overlay:0, no_location_lead:0,
+  };
+  const rows = [];
+  const graphNames = new Map();
+  for (const entity of graph.entities) {
+    if (entity.kind === 'startup') graphNames.set(entity.name, (graphNames.get(entity.name) ?? 0) + 1);
+  }
+  const seen = new Set();
+  const field = value => typeof value === 'string' ? value.trim() : '';
+  for (const entity of graph.entities) {
+    if (entity.kind !== 'startup') continue;
+    if (seen.has(entity.id)) throw new TypeError('Duplicate startup ID in graph: ' + entity.id);
+    seen.add(entity.id);
+    if (dimensions.get(entity.id).country) continue;
+    const matches = byName.get(entity.name) ?? [];
+    const facts = companyLocationFacts(Array.isArray(entity.profile_facts) ? entity.profile_facts : []);
+    const row = {startup_id:entity.id, name:entity.name};
+    if (facts.length > 0) {
+      row.status = 'sourced_fact_needs_reconciliation';
+      row.candidate_facts = facts.map(({label,value,source}) => ({label,value,source}));
+    } else if (matches.length > 1 || (matches.length === 1 && graphNames.get(entity.name) > 1)) {
+      row.status = 'ambiguous_overlay';
+    } else {
+      const [record] = matches;
+      const city = field(record?.hq_city);
+      const country = field(record?.hq_country);
+      row.status = city || country ? 'legacy_location_lead' : 'no_location_lead';
+      if (city || country) {
+        row.legacy_location = {city,country,record_source:sourceUrl(record.source) || null};
+      }
+    }
+    counts[row.status]++;
+    rows.push(row);
+  }
+  rows.sort((a,b) => a.startup_id.localeCompare(b.startup_id));
+  return {
+    status:'advisory', graph_source_revision:graph.source_revision || null,
+    eligible_total:dimensions.size, selectable:dimensions.size - rows.length,
+    counts, rows,
+  };
+}
+
 export function regressions(before, after) {
   const lost = [];
   for (const [id, prior] of before) {
@@ -103,14 +160,20 @@ export function regressions(before, after) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const [mode, input, baseline] = process.argv.slice(2);
-  if (!input || !['gaps','check'].includes(mode) || (mode==='check' && !/^[a-f0-9]{40}$/.test(baseline || ''))) {
-    throw new Error('Usage: company-finance-coverage.mjs gaps GRAPH | check GRAPH BASE_COMMIT_SHA');
+  const [mode, input, baseline, ...extra] = process.argv.slice(2);
+  if (extra.length || !input || !['gaps','check','location-review'].includes(mode)
+      || (mode==='gaps' && baseline) || (mode==='location-review' && !baseline)
+      || (mode==='check' && !/^[a-f0-9]{40}$/.test(baseline || ''))) {
+    throw new Error('Usage: company-finance-coverage.mjs gaps GRAPH | check GRAPH BASE_COMMIT_SHA | location-review GRAPH STARTUP_RESEARCH');
   }
   const graph = JSON.parse(readFileSync(input,'utf8'));
-  const current = inventory(graph);
-  if (mode==='gaps') console.log(JSON.stringify([...gapScopes(current), ...roundGapScope(graph, current)]));
-  else {
+  if (mode==='location-review') {
+    console.log(JSON.stringify(locationReview(graph, JSON.parse(readFileSync(baseline,'utf8')))));
+  } else if (mode==='gaps') {
+    const current = inventory(graph);
+    console.log(JSON.stringify([...gapScopes(current), ...roundGapScope(graph, current)]));
+  } else {
+    const current = inventory(graph);
     const priorGraph = execFileSync('git',['show',`${baseline}:data/graph.json`],{encoding:'utf8',maxBuffer:64*1024*1024});
     const lost = regressions(inventory(JSON.parse(priorGraph)),current);
     for (const issue of lost) console.error(issue);
