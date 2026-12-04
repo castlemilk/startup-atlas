@@ -629,6 +629,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:wise']['website_history'],
             ['transferwise.com'])
+        # Carta's former name (#68): USV, which led the Series A when
+        # the company was called eShares, records the Q4 2017 rebrand
+        # to Carta — no former website is asserted.
+        self.assertEqual(
+            entities['startup:carta']['former_names'], ['eShares'])
+        self.assertNotIn('website_history', entities['startup:carta'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
