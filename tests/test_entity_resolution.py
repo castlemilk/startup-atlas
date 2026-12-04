@@ -635,6 +635,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:carta']['former_names'], ['eShares'])
         self.assertNotIn('website_history', entities['startup:carta'])
+        # UiPath's former name (#68): the Széchenyi Funds history of
+        # Romania's first unicorn states DeskOver was renamed UiPath
+        # in 2015 — no former website is asserted.
+        self.assertEqual(
+            entities['startup:uipath']['former_names'], ['DeskOver'])
+        self.assertNotIn('website_history', entities['startup:uipath'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
