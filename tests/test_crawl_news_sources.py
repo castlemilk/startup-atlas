@@ -786,6 +786,21 @@ ADDED_NEWSROOMS = [
     # domain).
     {'id': 'astronautx-news', 'name': 'AstronauTx',
      'url': 'https://astronautx.bio/news'},
+    # Forty-first #82 expansion, verified live on 2026-12-04 on the
+    # company's own domain (matching data/startup-research.json
+    # website): Breaker's Newsroom listing carries its own dated
+    # first-party releases, including its US$6M seed round led by
+    # Bessemer Venture Partners (17 Feb 2026) and its AU$1.7M
+    # Australian Government CRC Projects grant with Rheinmetall and
+    # UNSW (25 Nov 2026), current to Nov 2026. Also checked and
+    # deliberately not added in this pass: Carepatron (blog is
+    # practice-management content with no company announcements),
+    # Checkmate (blog is shopping-deals content), Carbonaught
+    # (/news serves the Kallion homepage with no listing), and
+    # Breedr, Beacon Power Services, Blixt, Borne, Bower and
+    # Chuffed (each /blog or /news returns 404 on its own domain).
+    {'id': 'breaker-news', 'name': 'Breaker',
+     'url': 'https://breakerindustries.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
