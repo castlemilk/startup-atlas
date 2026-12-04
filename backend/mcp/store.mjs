@@ -3,6 +3,7 @@ import { readFile, lstat, realpath, open, rename, unlink } from 'node:fs/promise
 import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { EntryError, parseAdditions, validateOpportunity, validateProvenance } from '../../scripts/catalogue-entries.mjs';
+import { filesCacheKey } from './snapshot-cache.mjs';
 
 const normalize = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 export class CatalogueStore {
@@ -11,7 +12,9 @@ export class CatalogueStore {
     this.writeEnabled = writeEnabled;
     this.additionsPath = path.join(this.root, 'data/opportunities-added.json');
     this.cataloguePath = path.join(this.root, 'data/catalogue.json');
+    this.generatorPath = path.join(this.root, 'scripts/make-data.py');
     this.lockPath = path.join(this.root, 'data/.atlas-mcp-write.lock');
+    this.cachedSnapshot = null;
   }
 
   async paths() {
@@ -25,8 +28,16 @@ export class CatalogueStore {
 
   async snapshot() {
     await this.paths();
+    // The snapshot is a pure function of three files; serve the cached
+    // parse while their inode/size/mtime key is unchanged instead of
+    // re-reading and re-parsing on every call. The safety checks in
+    // paths() above still run on every call, and any rewrite (the
+    // store's own rename-write included) changes the key.
+    const files = [this.cataloguePath, this.additionsPath, this.generatorPath];
+    const keyBefore = await filesCacheKey(files);
+    if (keyBefore && this.cachedSnapshot?.key === keyBefore) return this.cachedSnapshot.value;
     const [catalogueText, additionsText, generatorText] = await Promise.all([
-      readFile(this.cataloguePath, 'utf8'), readFile(this.additionsPath, 'utf8'), readFile(path.join(this.root, 'scripts/make-data.py'), 'utf8'),
+      readFile(this.cataloguePath, 'utf8'), readFile(this.additionsPath, 'utf8'), readFile(this.generatorPath, 'utf8'),
     ]);
     const catalogue = JSON.parse(catalogueText);
     if (!Array.isArray(catalogue.opportunities) || !Array.isArray(catalogue.partnerLeads)) throw new EntryError('INVALID_CATALOGUE', 'Generate a valid Startup Atlas catalogue before starting the server');
@@ -39,7 +50,11 @@ export class CatalogueStore {
     const ids = new Set(catalogue.opportunities.map(entry => entry.id));
     const opportunities = [...catalogue.opportunities, ...additions.entries.filter(record => !ids.has(record.entry.id)).map(record => record.entry)];
     const revision = createHash('sha256').update(JSON.stringify([catalogueText, additionsText, generatorText])).digest('hex');
-    return { catalogue, additions, additionsText, opportunities, revision };
+    const value = { catalogue, additions, additionsText, opportunities, revision };
+    // Cache only when the files held still while they were read, so a
+    // mid-read rewrite can never pin new content under an old key.
+    if (keyBefore && keyBefore === await filesCacheKey(files)) this.cachedSnapshot = { key: keyBefore, value };
+    return value;
   }
 
   async info() {

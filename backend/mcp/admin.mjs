@@ -55,6 +55,14 @@ export class QueueFileStore {
     this.apiBase = apiBase.replace(/\/$/, '');
     this.fetchImpl = fetchImpl;
     this.root = root;
+    // Parsed-JSON cache for GitHub reads, keyed by blob sha (a content
+    // hash, so a sha match means byte-identical content). loadJson
+    // still performs the Contents metadata read on every call — that
+    // is what validates the cached sha — but an unchanged file skips
+    // the blob fetch and the multi-MB parse. Callers always receive a
+    // clone, so mutating a loaded document can never corrupt the
+    // cache; saveJson refreshes or drops the entry on every write.
+    this.jsonCache = new Map();
   }
 
   get canWrite() {
@@ -97,6 +105,10 @@ export class QueueFileStore {
     const response = await this.fetchImpl(url, { method: 'GET', headers: this.headers(), redirect: 'manual' });
     if (!response.ok) await this.throwForResponse(response, `reading ${filePath}`);
     const body = await response.json();
+    const cached = body.sha ? this.jsonCache.get(filePath) : undefined;
+    if (cached && cached.sha === body.sha) {
+      return { data: structuredClone(cached.data), sha: body.sha, source: 'github' };
+    }
     let text;
     if (body.content) {
       text = Buffer.from(String(body.content).replace(/\n/g, ''), 'base64').toString('utf8');
@@ -113,34 +125,53 @@ export class QueueFileStore {
       const blob = await blobResponse.json();
       text = Buffer.from(String(blob.content ?? '').replace(/\n/g, ''), 'base64').toString('utf8');
     }
-    return { data: JSON.parse(text), sha: body.sha, source: 'github' };
+    const data = JSON.parse(text);
+    if (body.sha) this.jsonCache.set(filePath, { sha: body.sha, data });
+    return { data: structuredClone(data), sha: body.sha, source: 'github' };
   }
 
   /** Write a JSON file back with a commit message. One attempt only. */
   async saveJson(filePath, data, sha, message) {
     if (!this.token) fail('GITHUB_TOKEN_MISSING', 'ATLAS_GITHUB_TOKEN is not configured, so decisions cannot be written back. The panel is read-only.', 503);
     const text = JSON.stringify(data, null, 2) + '\n';
-    // The Contents API also refuses writes over 1 MiB; once a queue file
-    // crosses the limit, decisions must go through the Git Data API or
-    // the queue becomes read-only in practice (issues #969/#980).
-    if (Buffer.byteLength(text, 'utf8') > CONTENTS_API_LIMIT_BYTES) {
-      return this.saveJsonViaGitData(filePath, text, sha, message);
+    try {
+      // The Contents API also refuses writes over 1 MiB; once a queue file
+      // crosses the limit, decisions must go through the Git Data API or
+      // the queue becomes read-only in practice (issues #969/#980).
+      if (Buffer.byteLength(text, 'utf8') > CONTENTS_API_LIMIT_BYTES) {
+        const { commit, blobSha } = await this.saveJsonViaGitData(filePath, text, sha, message);
+        // The written blob's sha is known exactly, so the read cache
+        // can serve the just-written document without a re-fetch.
+        this.jsonCache.set(filePath, { sha: blobSha, data: structuredClone(data) });
+        return { commit };
+      }
+      const url = `${this.apiBase}/repos/${this.repo}/contents/${filePath}`;
+      const response = await this.fetchImpl(url, {
+        method: 'PUT',
+        headers: this.headers(),
+        redirect: 'manual',
+        body: JSON.stringify({
+          message,
+          branch: this.branch,
+          sha,
+          content: Buffer.from(text, 'utf8').toString('base64'),
+        }),
+      });
+      if (!response.ok) await this.throwForResponse(response, `writing ${filePath}`);
+      const body = await response.json();
+      const newSha = body.content?.sha ?? null;
+      // Cache the written document under its new blob sha when GitHub
+      // reports one; otherwise drop the entry so the next read
+      // re-fetches rather than trusting a sha we cannot name.
+      if (newSha) this.jsonCache.set(filePath, { sha: newSha, data: structuredClone(data) });
+      else this.jsonCache.delete(filePath);
+      return { commit: body.commit?.sha ?? null };
+    } catch (error) {
+      // A failed or unconfirmed write must never leave a stale parse
+      // behind: the next read re-fetches and re-validates the sha.
+      this.jsonCache.delete(filePath);
+      throw error;
     }
-    const url = `${this.apiBase}/repos/${this.repo}/contents/${filePath}`;
-    const response = await this.fetchImpl(url, {
-      method: 'PUT',
-      headers: this.headers(),
-      redirect: 'manual',
-      body: JSON.stringify({
-        message,
-        branch: this.branch,
-        sha,
-        content: Buffer.from(text, 'utf8').toString('base64'),
-      }),
-    });
-    if (!response.ok) await this.throwForResponse(response, `writing ${filePath}`);
-    const body = await response.json();
-    return { commit: body.commit?.sha ?? null };
   }
 
   /**
@@ -184,7 +215,7 @@ export class QueueFileStore {
       parents: [headCommitSha],
     }, `creating a commit for ${filePath}`);
     await api('PATCH', `/git/refs/heads/${this.branch}`, { sha: commit.sha, force: false }, `updating the ${this.branch} ref`);
-    return { commit: commit.sha };
+    return { commit: commit.sha, blobSha: blob.sha };
   }
 }
 
