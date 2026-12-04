@@ -844,6 +844,56 @@ ADDED_NEWSROOMS = [
      'url': 'https://axeliaoncology.com/news'},
     {'id': 'flowgo-news', 'name': 'FlowGo',
      'url': 'https://flowgoai.com/blog'},
+    # Forty-fourth #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching
+    # data/startup-research.json websites): Byron's Blog listing
+    # carries a dated first-party Insights stream, including
+    # "Byron Opens 1040 Preparation to All CPA Firms" (3 Dec 2026)
+    # and "Byron Ranks #1 in Tax Preparation Software for Firms
+    # and AI Tax Assistants" (1 Dec 2026), alongside a separate
+    # "In the News" third-party section; and T:0's Blog carries a
+    # dated first-party Company News stream, including its launch
+    # release "T:0 has Arrived: Real-Time Accounting and Financial
+    # Intelligence for Startups" (1 Sep 2026) and its Product
+    # Launch post "T:0 MCP: Connect Your Accounting to Claude,
+    # ChatGPT, or Cursor" (9 Nov 2026). Also checked and
+    # deliberately not added in this pass: Brainwaves, iBnkVault,
+    # Superstat, Unseen, AMI Labs, Aigentsphere, Amblea, Ao Air,
+    # Beam Checkout, Aatmunn, Co Connect App and Boosters (each
+    # /news, /blog, /press and /newsroom returns 404 on its own
+    # domain), Fusion Books (its recorded domain now redirects to
+    # canva.com, so no newsroom on its own domain), AI-NC (its
+    # recorded domain redirects to designonce.ai, where each path
+    # returns 404), AI Hay (each path serves the homepage SPA
+    # shell), alqem (each path serves the same unrendered template
+    # shell with no article links, the #356 pattern), Alassio (its
+    # pages are JS-rendered with no extractable listing), Zabidou
+    # (/news carries its "News from Zabidou" heading but no
+    # listing items; its WordPress posts feed is empty),
+    # Blackbird Labs (/news serves a bare page with no listing
+    # items), Clausifai (each path redirects to a login page),
+    # ApolloShield (blog is counter-drone guides), cascayd (blog
+    # is Shopify A/B-testing guides), CheckGen (blog is skincare
+    # evidence guides), Blunge (blog is customer stories and
+    # tutorials), Atrium (blog is VC relationship-management
+    # thought leadership), ablefy (blog is creator-business
+    # content), BrandViz.AI (blog is AI-visibility research and
+    # guides), CrossCourtAI (its /insights listing is a property-
+    # market newsletter), RossOps (blog is manufacturing thought
+    # leadership mixed with Press-tagged third-party roundups),
+    # PI.EXCHANGE (Mentana's blog is thought leadership whose
+    # newest dated item is 30 Jan 2024), Alt. Leather (its
+    # /press-and-blog listing mixes third-party coverage with
+    # blog essays and its newest item is 9 Oct 2025), Merchmix
+    # (/press mixes its own headlines with third-party coverage
+    # and carries no dates on the listing) and Clove (its blog
+    # carries News-tagged first-party announcements, including a
+    # Hardie Grant Books partnership post, but the listing
+    # carries no dates for its posts).
+    {'id': 'byron-news', 'name': 'Byron',
+     'url': 'https://www.usebyron.com/blog'},
+    {'id': 't0-news', 'name': 'T:0',
+     'url': 'https://t0.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
