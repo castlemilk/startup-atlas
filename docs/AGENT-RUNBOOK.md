@@ -354,7 +354,9 @@ Default company-profile observation and partner logo capture are unchanged.
 
 [FlowGo's Terms of Service §8](https://flowgoai.com/pages/terms-of-service)
 requires authorisation for bots and scrapers. Keep the FlowGo official website
-seed disabled unless scope or permission is independently verified. This does
+seed disabled and its host out of the automated news frontier unless scope or
+permission is independently verified. The cross-queue source hold and adjacent
+Axelia news fixture are covered by `tests/test_crawl_news_sources.py`. This does
 not change its published profile, or prevent separately reviewing a permitted
 alternative publisher. Saved FlowGo social observations remain unpublished
 leads and do not justify a fresh automated fetch.
