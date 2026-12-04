@@ -1552,3 +1552,20 @@ test('Crawl 59 homepage backfill keeps issuer provenance and one company LinkedI
     assert.ok(socials.every(row => !/linkedin\.com\/in\//i.test(row.url)), id);
   }
 });
+
+test('Cyble funding includes a single full Series B and a sourced United States headquarters', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:cyble';
+  assert.equal(indexCompanies(graph).get(id).country, 'US');
+  const { rounds } = entityDetails(graph, id);
+  assert.deepEqual(rounds.map(r => [r.id, r.announced_on, r.amount, r.currency]), [
+    ['cyble-2021-seed', '2021-04-05', 4000000, 'USD'],
+    ['cyble-2022-series-a', '2022-02-22', 10000000, 'USD'],
+    ['cyble-2023-series-b', '2023-11-14', 30200000, 'USD'],
+  ]);
+  assert.ok(rounds.every(r => comparableEvent(r, 'funding') && !r.event_on));
+  assert.deepEqual(rounds[2].lead_investors, ['Summit Peak Ventures', 'King River Capital']);
+  assert.match(rounds[2].note, /US\$24 million.*US\$6\.2 million/);
+  assert.equal(graph.articles.filter(r => r.startup_id === id).length, 3);
+  assert.equal(graph.entities.find(r => r.id === id).profile_facts[0].source, 'https://cyble.com/about-us/');
+});
