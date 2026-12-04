@@ -701,6 +701,21 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.ridebeam.com/blog'},
     {'id': 'chronicle-news', 'name': 'Chronicle',
      'url': 'https://chroniclehq.com/blog'},
+    # Thirty-seventh #82 expansion, verified live on 2026-12-04 on
+    # the company's own domain (matching data/startup-research.json
+    # websites): CarbonChain's listing is titled "News" and carries
+    # its own releases, including "CarbonChain Raises $10M Series A
+    # to Accelerate Global Decarbonization through Carbon
+    # Accounting". Also checked and deliberately not added in this
+    # pass: Wise (/newsroom returns 404), Athena Home Loans (/news
+    # returns 410), AskNicely (/blog is a customer-experience
+    # resource hub with no company-news listing), 90 Seconds
+    # (/press/ returns 404; blog-only, as noted in an earlier pass)
+    # and Rainstick (/news returns 404; no listing, as noted in an
+    # earlier pass). UiPath was also checked: it is already in the
+    # frontier via its investor-relations newsroom (uipath-news).
+    {'id': 'carbonchain-news', 'name': 'CarbonChain',
+     'url': 'https://carbonchain.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
