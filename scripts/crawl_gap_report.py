@@ -174,8 +174,61 @@ def partner_scopes(partners):
     return scopes
 
 
+def approved_funding_reconciliation(graph, queue):
+    """Triage approved funding drafts; never infer matches or publish records."""
+    if not isinstance(queue.get('entries'), list):
+        return {'status': 'unavailable'}
+    startup_ids = {entity['id'] for entity in graph.get('entities', [])
+                   if entity.get('kind') == 'startup'}
+    by_startup = {}
+    for published in graph.get('funding_rounds', []):
+        by_startup.setdefault(published.get('startup_id'), []).append(published)
+
+    def stage(row):
+        return ' '.join(str(row.get('stage') or '').casefold().split())
+
+    rows = []
+    counts = dict.fromkeys(('exact_evidence_match', 'rounds_need_reconciliation',
+                            'no_indexed_rounds', 'startup_not_indexed'), 0)
+    for item in queue['entries']:
+        if item.get('kind') != 'fact' or item.get('status') != 'approved':
+            continue
+        draft = item.get('draft_round')
+        if not isinstance(draft, dict):
+            continue
+        subject = item['subject']
+        published = by_startup.get(subject, [])
+        draft_stage = stage(draft)
+        amount, source = draft.get('amount'), draft.get('source_url')
+        exact = [
+            row['id'] for row in published
+            if draft_stage and stage(row) == draft_stage
+            and type(amount) in (int, float) and amount > 0 and row.get('amount') == amount
+            and isinstance(source, str) and source.startswith('https://') and row.get('source') == source
+            and (not draft.get('currency') or draft['currency'] == row.get('currency'))
+            and (not draft.get('date') or (
+                draft.get('date_basis') == 'article-publication'
+                and draft['date'] == row.get('announced_on')))
+        ]
+        if subject not in startup_ids:
+            status = 'startup_not_indexed'
+        elif not published:
+            status = 'no_indexed_rounds'
+        elif len(exact) == 1:
+            status = 'exact_evidence_match'
+        else:
+            status = 'rounds_need_reconciliation'
+        counts[status] += 1
+        row = {'review_id': item['id'], 'startup_id': subject, 'status': status}
+        if status == 'exact_evidence_match':
+            row['round_id'] = exact[0]
+        rows.append(row)
+    return {'status': 'measured', 'counts': counts,
+            'rows': sorted(rows, key=lambda row: row['review_id'])}
+
+
 def build_report(graph, *, generated_at, catalogue_revision=None,
-                 research=None, partners=None, finance_scopes=()):
+                 research=None, partners=None, finance_scopes=(), review_queue=None):
     """Structured gap report for one graph snapshot.
 
     ``research`` (startup-research.json) and ``partners``
@@ -194,6 +247,8 @@ def build_report(graph, *, generated_at, catalogue_revision=None,
         'generated_at': generated_at,
         'catalogue_revision': catalogue_revision,
         'scopes': scopes,
+        **({'approved_funding_reconciliation': approved_funding_reconciliation(graph, review_queue)}
+           if review_queue is not None else {}),
         'totals': {
             'eligible': sum(s['eligible_total'] for s in scopes),
             'covered': sum(s['counts']['covered'] for s in scopes),
@@ -237,6 +292,18 @@ def render_summary(report):
         else:
             lines.append('No gaps.')
         lines.append('')
+    if audit := report.get('approved_funding_reconciliation'):
+        lines += ['## Approved funding drafts vs this graph', '',
+                  'Review triage only. This does not establish a missing event, '
+                  'validate investor roles, or publish a draft.', '']
+        if audit['status'] == 'measured':
+            lines.extend(f'- {key}: {count}' for key, count in audit['counts'].items())
+            lines.extend(['', 'Approved drafts for indexed startups with no rounds:'])
+            lines.extend(f"- {row['review_id']}" for row in audit['rows']
+                         if row['status'] == 'no_indexed_rounds')
+        else:
+            lines.append('Review queue unavailable.')
+        lines.append('')
     return '\n'.join(lines)
 
 
@@ -259,6 +326,8 @@ def main(argv=None):
                         default=ROOT / 'data/partners-reviewed.json',
                         help='Reviewed partners for the partner field '
                              'scopes (skipped when unreadable)')
+    parser.add_argument('--review-queue', type=Path, default=ROOT / 'data/review-queue.json',
+                        help='Committed review queue for read-only funding reconciliation')
     parser.add_argument('--out', type=Path, default=None,
                         help='Write the JSON report here (default: stdout)')
     parser.add_argument('--summary-md', type=Path, default=None,
@@ -295,7 +364,8 @@ def main(argv=None):
                           catalogue_revision=args.catalogue_revision,
                           research=_optional_json(args.research),
                           partners=_optional_json(args.partners),
-                          finance_scopes=finance_scopes)
+                          finance_scopes=finance_scopes,
+                          review_queue=_optional_json(args.review_queue) or {})
     text = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
     if args.out is not None:
         _write(args.out, text)

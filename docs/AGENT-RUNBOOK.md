@@ -222,6 +222,23 @@ roster names do not count as matches. This is caption-based triage only, not
 image binding, a request for bytes, reuse approval, or a publication.
 
 
+### Approved funding vs the reviewed graph
+
+The existing crawl gap report compares approved funding-draft rows in
+`data/review-queue.json` with the graph from the same revision. The
+supplemental `approved_funding_reconciliation` section distinguishes an exact
+evidence match (issuer subject ID, stage, amount, source and any explicit
+currency or supported announcement date), indexed companies with no funding
+rows, missing companies, and rows that need reconciliation. Match counts
+describe draft rows, not unique companies or full funding histories. Investor
+roles are not checked here. A different source, uncertain date, or possible
+tranche overlap must be reviewed rather than copied or treated as a missing
+round. The section is not a crawl scope, does not change existing coverage
+metrics or queue shards, and never writes to the ledger, graph or live index.
+Use `--review-queue` paired with `--graph` and `--catalogue-revision` for an
+explicit replay. Cyble's A and B were approved before publication and match
+against the sourced graph added by #1098.
+
 ### Founder professional profile URLs
 
 Structured founder bios and visible founder cards recognise the same strict
