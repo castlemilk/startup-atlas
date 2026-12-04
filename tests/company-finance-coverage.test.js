@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {filterCompanies, indexCompanies} from '../web/atlas-exploration.js';
-import {gapScopes, inventory, regressions} from '../scripts/company-finance-coverage.mjs';
+import {gapScopes, inventory, locationReview, regressions} from '../scripts/company-finance-coverage.mjs';
 import {comparableEvent, companyFigure, fundingPlotGaps} from '../web/treemap-model.js';
 
 const source = 'https://example.com/evidence';
@@ -333,4 +333,51 @@ test('Akeneo keeps the priced Seed and B–D rounds separate from the unpriced i
   assert.deepEqual([strategic.stage_normalised, strategic.announced_on], ['Unknown', '2018-12-19']);
   assert.deepEqual(strategic.participants, ['Salesforce Ventures', 'Stephan Dietrich']);
   assert.deepEqual(fundingPlotGaps(strategic).sort(), ['amount', 'currency']);
+});
+
+
+test('location review preserves exact facet results and never upgrades legacy or cohort geography', () => {
+  const eligible = company('eligible',[fact('Gold Coast, Australia','Business base')]);
+  const conflict = company('conflict',[fact('Sydney, Australia'),fact('London, United Kingdom')]);
+  const cohort = company('cohort',[fact('Sydney, Australia','Accelerator roster location')]);
+  const office = company('office',[fact('Sydney, Australia','Office')]);
+  const graph = {
+    source_revision:'synthetic-fixture',
+    entities:[{...eligible,name:'Bower'}, {...cohort,name:'Co Connect App'},
+      {...conflict,name:'Conflicting HQ'}, {...office,name:'Office only'},
+      {...company('ambiguous'),name:'Shared'},
+      {...company('namesake-one'),name:'Namesake'}, {...company('namesake-two'),name:'Namesake'},
+      {...company('unmapped'),name:'Different name',aliases:['Near match']},
+      {...company('bad-evidence',[{...fact('Sydney, Australia'),source:'http://example.com/report'}]),name:'Bad evidence'}],
+  };
+  const research = {startups:[
+    {name:'Bower',hq_country:'Australia'},
+    {name:'Co Connect App',hq_country:'Australia',hq_city:'Perth',source},
+    {name:'Conflicting HQ',hq_country:'Australia',source},
+    {name:'Shared',hq_country:'United States'}, {name:'Shared',hq_country:'Australia'},
+    {name:'Namesake',hq_country:'Australia'}, {name:'Near match',hq_city:'Sydney',hq_country:'Australia'},
+  ]};
+  const before = JSON.stringify([graph,research]);
+  const report = locationReview(graph, research);
+  assert.equal(report.status,'advisory');
+  assert.equal(report.graph_source_revision,'synthetic-fixture');
+  assert.equal(report.selectable, 1);
+  assert.equal(report.eligible_total, 9);
+  assert.deepEqual(report.counts, {
+    sourced_fact_needs_reconciliation:1,legacy_location_lead:1,ambiguous_overlay:3,no_location_lead:3,
+  });
+  const byId = new Map(report.rows.map(row => [row.startup_id,row]));
+  assert.deepEqual(byId.get('startup:cohort').legacy_location, {city:'Perth',country:'Australia',record_source:source});
+  assert.deepEqual(byId.get('startup:conflict').candidate_facts, conflict.profile_facts);
+  assert.ok(!byId.has('startup:eligible'));
+  assert.equal(byId.get('startup:office').status,'no_location_lead');
+  assert.equal(byId.get('startup:ambiguous').legacy_location,undefined);
+  assert.deepEqual(report.rows.map(row=>row.startup_id),gapScopes(inventory(graph))[0].uncovered_ids);
+  assert.equal(JSON.stringify([graph,research]),before);
+});
+
+test('location review rejects invalid overlay shape and duplicate startup IDs', () => {
+  const entity = company('duplicate');
+  assert.throws(() => locationReview({entities:[entity]},{}), /research overlay/);
+  assert.throws(() => locationReview({entities:[entity,entity]},{startups:[]}), /Duplicate startup ID/);
 });
