@@ -825,10 +825,7 @@ ADDED_NEWSROOMS = [
     # data/startup-research.json websites): Axelia Oncology's
     # News Archive carries its own first-patient dosing release
     # under its Regeneron Clinical Supply Agreement (14 Feb 2025),
-    # and FlowGo's Blog carries a dated first-party Company
-    # stream, including joining the Startmate Summer '26
-    # accelerator (Mar 2026) and its AUD 1.2M raise pitched at
-    # Startmate Demo Day (May 2026), current to Aug 2026. Also
+    # FlowGo was removed under its existing automated collection hold. Also
     # checked and deliberately not added in this pass: DDLoop,
     # Daybreak Health, Deeligence, Draper, Evatto, Antares
     # Aerospace, Neuralindex, Vixia and Lockii (each /blog or
@@ -842,8 +839,6 @@ ADDED_NEWSROOMS = [
     # "Company news" but serves no listing items).
     {'id': 'axelia-oncology-news', 'name': 'Axelia Oncology',
      'url': 'https://axeliaoncology.com/news'},
-    {'id': 'flowgo-news', 'name': 'FlowGo',
-     'url': 'https://flowgoai.com/blog'},
     # Forty-fourth #82 expansion, verified live on 2026-12-04 on
     # the companies' own domains (matching
     # data/startup-research.json websites): Byron's Blog listing
@@ -961,6 +956,8 @@ SOURCE_USE_HOLDS = [
     ('Brighte', 'brighte.com.au'),
     ('Beam', 'ridebeam.com'),
     ('Daybreak Health', 'daybreakhealth.com'),
+    # #816 documented the hold before #1139 reintroduced this host in news.
+    ('FlowGo', 'flowgoai.com'),
 ]
 
 
@@ -969,7 +966,7 @@ class SourceUseHoldTests(unittest.TestCase):
         for name, host in SOURCE_USE_HOLDS:
             with self.subTest(company=name):
                 for entry in REGISTRY['sources']:
-                    entry_host = urlsplit(entry['url']).hostname
+                    entry_host = (urlsplit(entry['url']).hostname or '').rstrip('.')
                     self.assertFalse(entry_host == host or entry_host.endswith('.' + host),
                                      entry['url'])
 
@@ -1049,6 +1046,19 @@ class TradePressTraversalTests(unittest.TestCase):
         ])
         candidate, = out['candidates']
         self.assertEqual(candidate['source_id'], 'chronicle-news')
+        self.assertTrue(candidate['review_required'])
+
+    def test_flowgo_source_use_hold_keeps_adjacent_axelia(self):
+        transport = FrontierTransport()
+        args = types.SimpleNamespace(only=['flowgo-news', 'axelia-oncology-news'],
+                                     limit=0, follow=1)
+        out = crawl.crawl_startup_news(REGISTRY, args, transport)
+        self.assertEqual(transport.calls, [
+            ('https://axeliaoncology.com/news', 'axeliaoncology.com'),
+            ('https://axeliaoncology.com/article/acme-raises', 'axeliaoncology.com'),
+        ])
+        candidate, = out['candidates']
+        self.assertEqual(candidate['source_id'], 'axelia-oncology-news')
         self.assertTrue(candidate['review_required'])
 
     def test_trade_press_listings_yield_unreviewed_candidates(self):
