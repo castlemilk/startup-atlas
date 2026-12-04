@@ -48,6 +48,10 @@ const tools = [
   { name: 'atlas_create_issue', description: 'File a GitHub issue in the Startup Atlas repository (default castlemilk/startup-atlas) through the GitHub API, so the loop can populate issues itself. Requires --write and a configured ATLAS_GITHUB_TOKEN. Create-only: it never edits, closes or deletes an issue. With dedup_key it first searches for an open issue carrying the [kpi-backlog:KEY] marker and returns that issue instead of filing a duplicate. Never retries a create, so a failed call is never silently doubled.', inputSchema: { ...schema({ repo: { type: 'string', pattern: '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$', maxLength: 200 }, title: { type: 'string', minLength: 1, maxLength: 200 }, body: { type: 'string', minLength: 1, maxLength: 65536 }, labels: { type: 'array', maxItems: 10, items: { type: 'string', minLength: 1, maxLength: 50 } }, dedup_key: { type: 'string', pattern: '^[A-Z]+[0-9]+(-[a-z])?$' } }), required: ['title', 'body'] }, annotations: { ...readonly, readOnlyHint: false, idempotentHint: false } },
 ];
 
+// Parsed data/graph.json for atlas_get_coverage_kpis, keyed by the
+// file's inode/size/mtime (see the call site in createServer).
+let coverageGraphCache = null;
+
 export const CATALOGUE_TOOL_COUNT = tools.length;
 export const WRITE_TOOLS = ['atlas_apply_startup_edit', 'atlas_upsert_partner', 'atlas_add_opportunity', 'atlas_create_issue'];
 
@@ -84,10 +88,23 @@ export function createServer(store, options = {}) {
           const file=path.join(store.root,'data/graph.json');
           const info=await lstat(file);
           if(!info.isFile()||info.isSymbolicLink()||info.size>5_000_000)throw new EntryError('INVALID_DATA','Expected a bounded regular generated graph file.');
+          // Cache the parsed graph keyed by the file's inode/size/mtime:
+          // the graph is ~2.4 MB, and re-reading + re-parsing it on every
+          // call blocks the event loop. Any rewrite changes the key.
+          const key=`${info.ino}:${info.size}:${info.mtimeMs}`;
+          if (coverageGraphCache?.key===key) {
+            result=await getCoverageKpis({graph:coverageGraphCache.graph,revision:coverageGraphCache.revision,snapshotType:'checkout'},args);
+            break;
+          }
           const bytes=await readFile(file);
           if(bytes.length>5_000_000)throw new EntryError('INVALID_DATA','Generated graph exceeds the size limit.');
           const revision='sha256:'+createHash('sha256').update(bytes).digest('hex');
-          result=await getCoverageKpis({graph:JSON.parse(bytes),revision,snapshotType:'checkout'},args);
+          const graph=JSON.parse(bytes);
+          // Cache only when the file held still while it was read, so a
+          // mid-read rewrite can never pin new content under an old key.
+          const after=await lstat(file).catch(()=>null);
+          if (after && `${after.ino}:${after.size}:${after.mtimeMs}`===key) coverageGraphCache={key,graph,revision};
+          result=await getCoverageKpis({graph,revision,snapshotType:'checkout'},args);
           break;
         }
         case 'atlas_search_startup_records': result = await startups.search(args.query ?? '',args.limit ?? 20); break;

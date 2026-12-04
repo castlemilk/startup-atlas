@@ -3,6 +3,7 @@ import { readFile, lstat, realpath, open, rename, unlink } from 'node:fs/promise
 import path from 'node:path';
 import { EntryError } from '../../scripts/catalogue-entries.mjs';
 import { publishAfterUpsert } from './corpus.mjs';
+import { filesCacheKey } from './snapshot-cache.mjs';
 
 const digest=(...parts)=>createHash('sha256').update(JSON.stringify(parts)).digest('hex');
 const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().trim();
@@ -121,6 +122,7 @@ export class PartnerStore {
     this.file=path.join(this.root,'data/partners-reviewed.json');
     this.leads=path.join(this.root,'data/partner-leads.json');
     this.lock=path.join(this.root,'data/.atlas-mcp-write.lock');
+    this.cachedSnapshot=null;
   }
   async snapshot() {
     const root=await realpath(this.root);
@@ -129,11 +131,19 @@ export class PartnerStore {
       const stat=await lstat(file);
       if (!stat.isFile() || stat.isSymbolicLink() || stat.nlink!==1) throw new EntryError('UNSAFE_PATH','Partner files must be regular unlinked files.');
     }
+    // Serve the cached parse while the files' inode/size/mtime key is
+    // unchanged; the safety checks above still run on every call, and
+    // any rewrite (this store's rename-write included) changes the key.
+    const files=[this.leads,this.file];
+    const keyBefore=await filesCacheKey(files);
+    if (keyBefore && this.cachedSnapshot?.key===keyBefore) return this.cachedSnapshot.value;
     const [leadsText,reviewedText]=await Promise.all([readFile(this.leads,'utf8'),readFile(this.file,'utf8')]);
     const leads=JSON.parse(leadsText), reviewed=JSON.parse(reviewedText);
     if (!Array.isArray(leads) || leads.some(n=>typeof n!=='string') || !reviewed || typeof reviewed!=='object' || Array.isArray(reviewed))
       throw new EntryError('INVALID_CATALOGUE','Invalid partner data.');
-    return {leads,reviewed,revision:digest(leadsText,reviewedText)};
+    const value={leads,reviewed,revision:digest(leadsText,reviewedText)};
+    if (keyBefore && keyBefore===await filesCacheKey(files)) this.cachedSnapshot={key:keyBefore,value};
+    return value;
   }
   async search(query='',limit=20) {
     if (typeof query!=='string' || query.length>200 || !Number.isInteger(limit) || limit<1 || limit>100)

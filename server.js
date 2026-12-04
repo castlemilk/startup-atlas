@@ -19,6 +19,12 @@
  */
 import { createHandler } from './backend/mcp/http-server.mjs';
 
+const startedAt = performance.now();
 const handler = await createHandler();
+// One line per worker start, so the platform log shows how long
+// handler construction took when a start is slow (the "handler could
+// not start" episodes of Dec 2026: a worker is not ready until this
+// import + createHandler() finish).
+console.log(`handler_ready_ms=${Math.round(performance.now() - startedAt)}`);
 
 export default handler;

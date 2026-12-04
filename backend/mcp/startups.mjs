@@ -4,6 +4,7 @@ import path from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { EntryError } from '../../scripts/catalogue-entries.mjs';
 import { publishAfterUpsert } from './corpus.mjs';
+import { filesCacheKey } from './snapshot-cache.mjs';
 import { startupSlug } from '../hosted/src/startup-record.mjs';
 import {
   STARTUP_EDIT_VERSION, describeStartupRecord, prepareStartupEdit,
@@ -24,6 +25,7 @@ export class StartupStore {
     this.writeEnabled = writeEnabled;
     this.file = path.join(this.root, sourceFile);
     this.lock = path.join(this.root, 'data/.atlas-mcp-write.lock');
+    this.cachedSnapshot = null;
   }
 
   async paths() {
@@ -44,7 +46,16 @@ export class StartupStore {
 
   async snapshot() {
     await this.paths();
-    const contents = await Promise.all(inputFiles.map(relative => readFile(path.join(this.root, relative))));
+    // The snapshot is a pure function of the four input files (the
+    // graph alone is ~2.4 MB of JSON); serve the cached parse while
+    // their inode/size/mtime key is unchanged instead of re-reading
+    // and re-parsing on every call. The safety checks in paths()
+    // above still run on every call, and any rewrite (the store's own
+    // rename-write included) changes the key.
+    const files = inputFiles.map(relative => path.join(this.root, relative));
+    const keyBefore = await filesCacheKey(files);
+    if (keyBefore && this.cachedSnapshot?.key === keyBefore) return this.cachedSnapshot.value;
+    const contents = await Promise.all(files.map(file => readFile(file)));
     if (contents.some(content => content.byteLength > maxFileBytes)) {
       throw failure('INVALID_DATA', 'A startup edit input exceeds the 5 MB limit.', { action: 'Review the input size before retrying.' });
     }
@@ -59,7 +70,11 @@ export class StartupStore {
     }
     // The full raw input set is a local snapshot token, not a Git commit SHA.
     const revision = createHash('sha256').update(JSON.stringify(contents.map(content => content.toString('utf8')))).digest('hex');
-    return { head: revision, revision, research, graph, leads, catalogue };
+    const value = { head: revision, revision, research, graph, leads, catalogue };
+    // Cache only when the files held still while they were read, so a
+    // mid-read rewrite can never pin new content under an old key.
+    if (keyBefore && keyBefore === await filesCacheKey(files)) this.cachedSnapshot = { key: keyBefore, value };
+    return value;
   }
 
   async search(query = '', limit = 20) {
