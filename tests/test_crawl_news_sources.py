@@ -1147,6 +1147,81 @@ class RecordedDedupeTests(unittest.TestCase):
 
 
 
+class AidocWebPageDateReplayTests(unittest.TestCase):
+    # Reduced evidence from run 47202935179, latest-news.json. The issuer
+    # publishes datePublished on WebPage rather than NewsArticle. Its
+    # matching newsroom card also displays April 29, 2026.
+    home = 'https://www.aidoc.com/about/news/'
+    article = home + 'aidoc-raises-150-million-series-e-led-by-goldman-sachs-to-scale-clinical-ai-for-earlier-safer-diagnoses/'
+
+    def packet(self, *, page_url=None, canonical=None, final=None,
+               structured_day='2026-04-29T13:01:44+00:00', meta_day=None,
+               og_type='article', startup_url='https://www.aidoc.com/',
+               source_id='aidoc-news'):
+        page_url = page_url or self.article
+        canonical = canonical or self.article
+        final = final or self.article
+        structured = json.dumps({'@context': 'https://schema.org',
+                                 '@type': 'WebPage', '@id': page_url,
+                                 'url': page_url, 'datePublished': structured_day})
+        om = (f'<meta property="article:published_time" content="{meta_day}">'
+              if meta_day else '')
+        body = (f'<html><head><title>Aidoc raises $150 million in Series E</title>'
+                f'<link rel="canonical" href="{canonical}">'
+                f'<meta property="og:type" content="{og_type}">'
+                f'<meta property="og:url" content="{self.article}">'
+                f'{om}<meta property="article:modified_time" content="2026-10-10">'
+                f'<script type="application/ld+json">{structured}</script></head></html>').encode()
+        listing = (f'<a href="{self.article}">news April 29, 2026 '
+                   'Aidoc Raises $150 Million Series E</a>').encode()
+        calls = []
+        home = self.home
+
+        class Offline:
+            def request(self, url, allowed_host=None, **kwargs):
+                calls.append(url)
+                if url == home:
+                    return 200, {'Content-Type': 'text/html'}, listing, url
+                return 200, {'Content-Type': 'text/html'}, body, final
+
+        out = crawl.crawl_startup_news(
+            {'sources': [{'id': source_id, 'name': 'Aidoc', 'url': home}]},
+            types.SimpleNamespace(only=[], limit=0, follow=2), Offline(),
+            startups=[{'name': 'Aidoc', 'website': startup_url,
+                       'funding_rounds': [{'id': 'aidoc-e', 'source': self.article}]}])
+        self.assertEqual(calls, [self.home, self.article])
+        [item] = out['candidates']
+        self.assertTrue(item['review_required'])
+        return item
+
+    def test_reads_exact_issuer_article_webpage_date(self):
+        item = self.packet()
+        self.assertEqual(item['published_hint'], '2026-04-29')
+        self.assertEqual(item['publication_date_state'], 'reported')
+        self.assertTrue(item['already_recorded'])
+
+    def test_other_sources_and_unbound_or_invalid_markup_remain_missing(self):
+        for kwargs in ({'page_url': self.home}, {'canonical': self.home},
+                       {'og_type': 'website'}, {'startup_url': 'https://example.com/'},
+                       {'source_id': 'another-news-source'},
+                       {'final': self.home + 'a-different-article/'},
+                       {'structured_day': '2026-02-30'}):
+            with self.subTest(kwargs=kwargs):
+                item = self.packet(**kwargs)
+                self.assertEqual((item['published_hint'], item['publication_date_state']),
+                                 ('', 'missing'))
+
+    def test_conflicting_bound_assertions_withhold_date(self):
+        item = self.packet(meta_day='2026-04-30')
+        self.assertEqual((item['published_hint'], item['publication_date_state']),
+                         ('', 'conflict'))
+
+    def test_valid_explicit_date_remains_available(self):
+        item = self.packet(meta_day='2026-04-29', page_url=self.home)
+        self.assertEqual((item['published_hint'], item['publication_date_state']),
+                         ('2026-04-29', 'reported'))
+
+
 class UluuNewswireReplayTests(unittest.TestCase):
     def test_exact_series_link_keeps_a_slot_under_normal_two_article_budget(self):
         # Reduced replay of the issuer's press archive (2026-12-01).

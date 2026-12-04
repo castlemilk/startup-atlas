@@ -89,6 +89,21 @@ name, role, relationship or image was promoted to published data.
 
 The visible HTML parser keeps script and style text out of headings, link labels and contextual excerpts. Structured JSON-LD remains a separate evidence stream. For a link with no visible label, the existing accessible label fallback still applies. This protects the review context, not the truth of a link, programme or amount. In the 22 November newsroom review, an Airwallex card's customer-savings headline appeared alongside CSS in the saved link label. The saved artifact contains extracted evidence, not original DOM bytes; offline regression fixtures reproduce that pattern without treating the card as funding or rerunning a crawl.
 
+### Aidoc publication-date evidence
+
+Aidoc's exact approved newsroom sometimes publishes the date as
+`WebPage.datePublished` instead of `NewsArticle.datePublished`. Two saved
+news crawls ([2 December](https://github.com/castlemilk/startup-atlas/actions/runs/46850370801)
+and [3 December](https://github.com/castlemilk/startup-atlas/actions/runs/47202935179))
+fetched the Series E press release but recorded no publication hint. The
+matching newsroom card corroborates 29 April 2026. The same-host, direct
+news article must match its request, canonical URL, Open Graph article URL and
+the bound structured page. Conflicting assertions withhold the date. No use
+is made of modification time, crawl time or a date in link text. Replaying
+both digest-matched snapshots changes only that existing review candidate in
+each snapshot (144 other candidate date outcomes unchanged). A hint is not a
+transaction close or approval, and this rule does not fetch additional URLs.
+
 ### Currency normalisation
 
 Every amount mention the crawler captures carries a `normalised` record (see `docs/CURRENCY.md`): the original figure and currency, its USD conversion, the FX rate, rate date and rate source. USD is the standard reporting currency. Live rates come from Frankfurter when the network is available; otherwise the committed table `data/fx-rates.json` (dated 2026-11-21) is used, so offline runs still convert. A bare `$` with no known HQ country is `ambiguous` and is left unconverted — never guessed. When drafting a reviewed description, keep the original figure with the USD equivalent in parentheses and attach the structured `amounts` array from `python3 scripts/currency.py "<mention>" --country <HQ>`.
