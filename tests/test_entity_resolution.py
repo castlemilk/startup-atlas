@@ -647,6 +647,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:stripe']['former_names'], ['/dev/payments'])
         self.assertNotIn('website_history', entities['startup:stripe'])
+        # Loam Bio's former name (#68): AgFunderNews reported in
+        # October 2021 that Soil Carbon Co had rebranded to Loam Bio
+        # alongside its Series A — no former website is asserted.
+        self.assertEqual(
+            entities['startup:loam-bio']['former_names'], ['Soil Carbon Co'])
+        self.assertNotIn('website_history', entities['startup:loam-bio'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
