@@ -722,6 +722,50 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.adora.ai/blog'},
     {'id': 'blink-news', 'name': 'Blink',
      'url': 'https://www.joinblink.com/blog'},
+    # Thirty-ninth #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Aravax's News & Events listing carries its own
+    # announcements, including "Aravax closes Series B round with
+    # US$42m to accelerate Phase 2 development for peanut allergy
+    # therapy" and "Aravax Announces Positive Results of Phase 2
+    # Clinical Trial of PVX108, a Novel Immunotherapy for the
+    # Treatment of Peanut Allergy"; Akridata's News listing carries
+    # its own announcements, including "Akridata Closes $15 Million
+    # in Series A Financing Round" and "Akridata Launches World's
+    # First Edge Data Platform for Data-Centric AI"; Authsignal's
+    # blog carries its own launch announcements, including
+    # "Authsignal launches new UK data region for authentication",
+    # "Authsignal launches Call Connect for Salesforce Service
+    # Cloud" and "Authsignal joins IATA Strategic Partnership
+    # Program to advance digital identity adoption in travel and
+    # aviation"; and atopile's blog leads with its own product
+    # launch and release announcements, including "atopile can now
+    # lay out your board" and "atopile now runs in your browser".
+    # Also checked and deliberately not added in this pass:
+    # Eucalyptus (blog "The check-up" is telehealth thought
+    # leadership and policy content with no company announcements;
+    # /news, /press and /newsroom all return 404), Abyss Solutions
+    # (abysssolutions.co now redirects to abyssfabric.com, where
+    # /news returns 404 and no news listing was found), Askable
+    # (blog is UX-research industry content only), Goterra (site
+    # did not respond to fetches, so no live listing could be
+    # verified), Cuttable (/blog redirects to the homepage and
+    # /news returns 404), Aumio (/blog, /news and /press all
+    # return 404), Anon (/blog, /news and /press all return 404),
+    # Advano (advano.io redirects to a hosting "Account Suspended"
+    # page), Ascenda (blog is personal-productivity thought
+    # leadership with no company announcements; /news returns
+    # 404) and Fluency (blog is enterprise-AI thought leadership
+    # listicles; /news is third-party press clippings, "Fluency in
+    # the news", not the company's own announcements).
+    {'id': 'aravax-news', 'name': 'Aravax',
+     'url': 'https://www.aravax.com.au/news'},
+    {'id': 'akridata-news', 'name': 'Akridata',
+     'url': 'https://akridata.com/news/'},
+    {'id': 'authsignal-news', 'name': 'Authsignal',
+     'url': 'https://www.authsignal.com/blog'},
+    {'id': 'atopile-news', 'name': 'atopile',
+     'url': 'https://atopile.io/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
