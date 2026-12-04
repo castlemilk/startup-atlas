@@ -1281,7 +1281,10 @@ class PageParser(HTMLParser):
                     and len(self.company_social_icons) < PROFILE_SOCIAL_LINK_LIMIT):
                 origin = urlsplit(self.base)
                 if origin.scheme == 'https' and origin.path in ('', '/') and not (origin.query or origin.fragment):
-                    if icon := company_homepage_social_icon(a):
+                    icon = company_homepage_social_icon(a)
+                    if icon is None and self._footer_depth and self.base == GO1_SOCIAL_HOME:
+                        icon = go1_footer_social_icon(a)
+                    if icon is not None:
                         self.company_social_icons.append(icon)
         if (self.press_portrait_events is not None and not self._hidden and not self._founder_hidden
                 and not self._brand_regions and not self._footer_depth and tag == 'img'
@@ -1711,6 +1714,27 @@ def company_location_mentions(company_name, page):
 PROFILE_SOCIAL_HOSTS = ('linkedin.com','instagram.com','facebook.com','youtube.com','twitter.com','x.com')
 PROFILE_SOCIAL_LINK_LIMIT = 250
 BARE_LINKEDIN_COMPANY_PROFILE = re.compile(r'https://(?:www[.])?linkedin[.]com/company/[A-Za-z0-9-]+/?')
+
+GO1_SOCIAL_HOME = 'https://www.go1.com/'
+GO1_FOOTER_SOCIAL_LINKS = {
+    'https://www.linkedin.com/company/go1/': 'LinkedIn (footer icon)',
+    'https://www.youtube.com/channel/UCL0rzER3FHXQMjAziF31wgA': 'YouTube (footer icon)',
+}
+
+
+def go1_footer_social_icon(attrs):
+    # Go1's unlabelled SVG links share generic utility classes. Those
+    # classes are not evidence of a platform; only the reviewed exact pair
+    # on the issuer homepage footer is eligible, as a review lead.
+    if (attrs.get('target') != '_blank'
+            or 'noreferrer' not in attrs.get('rel', '').lower().split()
+            or not {'flex', 'h-5', 'items-center'} <= set(attrs.get('class', '').split())):
+        return None
+    href = attrs.get('href', '')
+    if label := GO1_FOOTER_SOCIAL_LINKS.get(href):
+        return {'url': href, 'text': label}
+    return None
+
 
 def company_homepage_social_icon(attrs):
     """Identify the limited social-item/platform class pattern as a review lead."""
