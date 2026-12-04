@@ -1623,3 +1623,30 @@ test('Attio keeps the 2024 financing separate and the seed currency unknown', as
     assert.equal(matching[0].published_on, round.announced_on);
   }
 });
+
+test('reviewed accelerator-company geography is selectable without promoting the cohort location', async () => {
+  const graph = JSON.parse(await readFile(new URL('../data/graph.json', import.meta.url)));
+  const companies = indexCompanies(graph);
+  const byId = new Map(graph.entities.map(row => [row.id, row]));
+  const expected = [
+    ['co-connect-app', 'AU', '', 'Headquarters', 'Australia', 'https://www.coconnectapp.com/About.dc.html'],
+    ['countercurrent', 'AU', 'Sydney', 'Headquarters', 'Sydney, Australia', 'https://au.linkedin.com/company/countercurrent-ai'],
+    ['kimia', 'AU', 'Sydney', 'Headquarters', 'Sydney, Australia', 'https://au.linkedin.com/company/kimia-ai'],
+    ['gheorg', 'US', 'Hollywood', 'Global headquarters', 'Hollywood, United States', 'https://www.linkedin.com/company/gheorg'],
+    ['bower', 'AU', 'Gold Coast', 'Business base', 'Gold Coast, Australia', 'https://bowerlabs.ai/content-hub/bower-google-for-startups-accelerator'],
+  ];
+  for (const [slug, country, city, label, value, source] of expected) {
+    const id = 'startup:' + slug;
+    const selected = companies.get(id);
+    assert.equal(selected.country, country, id);
+    assert.equal(selected.city, city, id);
+    assert.equal(Boolean(selected.businessBase), label === 'Business base', id);
+    const row = byId.get(id);
+    assert.ok(row.profile_facts.some(f => f.label === label && f.value === value && f.source === source), id);
+    assert.ok(row.profile_facts.some(f => f.key === 'accelerator-location' || /accelerator cohort/i.test(f.label)), id);
+    if (['countercurrent', 'kimia'].includes(slug)) {
+      assert.deepEqual(row.socials.map(s => [s.url, s.source]), [[source, source]], id);
+    }
+  }
+  assert.equal(companies.get('startup:blunge').country, '', 'conflicting city signals do not create a selectable headquarters');
+});
