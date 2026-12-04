@@ -32,6 +32,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import subprocess
 from datetime import datetime, timezone
@@ -227,8 +228,63 @@ def approved_funding_reconciliation(graph, queue):
             'rows': sorted(rows, key=lambda row: row['review_id'])}
 
 
+# Same public archive origins as the two gated news fallbacks. The gap report
+# is read-only: it neither follows links nor converts them to queue entries.
+ARCHIVE_NEWS_PROVENANCE = {
+    'baraja-news': (
+        'issuer-embedded-archive-link', 'https://www.baraja.com/en/blog',
+        re.compile(r'https://www[.]baraja[.]com/en/blog/[A-Za-z0-9-]{1,240}/?'),
+    ),
+    'abridge-news': (
+        'issuer-sitemap-funding-slug', 'https://www.abridge.com/sitemap.xml',
+        re.compile(r'https://www[.]abridge[.]com/(?:blog|press-release)/[A-Za-z0-9-]{1,240}/?'),
+    ),
+}
+
+
+def archive_link_review(snapshot):
+    """Give the reviewer the links, without inferring a funding event."""
+    if (not isinstance(snapshot, dict) or snapshot.get('version') != 1
+            or snapshot.get('mode') != 'news'):
+        return {'status': 'unavailable'}
+    observations = snapshot.get('archive_review_leads')
+    if not isinstance(observations, list) or len(observations) > 100:
+        return {'status': 'unavailable'}
+    counts = {'observed': len(observations), 'awaiting_review': 0,
+              'already_recorded': 0, 'duplicate': 0, 'rejected': 0}
+    unique = {}
+    for row in observations:
+        if not isinstance(row, dict) or not isinstance(row.get('source_id'), str):
+            counts['rejected'] += 1
+            continue
+        source = row['source_id']
+        provenance = ARCHIVE_NEWS_PROVENANCE.get(source)
+        url = row.get('url')
+        recorded = row.get('already_recorded')
+        if (not provenance or row.get('acquisition') != provenance[0]
+                or row.get('discovered_from') != provenance[1]
+                or row.get('review_required') is not True or not isinstance(recorded, bool)
+                or not isinstance(url, str) or not provenance[2].fullmatch(url)):
+            counts['rejected'] += 1
+            continue
+        key = (source, url.rstrip('/'))
+        if key in unique:
+            counts['duplicate'] += 1
+            # A recorded observation wins over a conflicting spelling variant.
+            unique[key]['already_recorded'] |= recorded
+            continue
+        unique[key] = {'source_id': source, 'url': url, 'discovered_from': provenance[1],
+                       'acquisition': provenance[0], 'review_required': True,
+                       'already_recorded': recorded}
+    leads = [row for _, row in sorted(unique.items()) if not row['already_recorded']]
+    counts['awaiting_review'] = len(leads)
+    counts['already_recorded'] = len(unique) - len(leads)
+    return {'status': 'measured', 'counts': counts, 'leads': leads}
+
+
 def build_report(graph, *, generated_at, catalogue_revision=None,
-                 research=None, partners=None, finance_scopes=(), review_queue=None):
+                 research=None, partners=None, finance_scopes=(), review_queue=None,
+                 archive_news=None):
     """Structured gap report for one graph snapshot.
 
     ``research`` (startup-research.json) and ``partners``
@@ -249,6 +305,8 @@ def build_report(graph, *, generated_at, catalogue_revision=None,
         'scopes': scopes,
         **({'approved_funding_reconciliation': approved_funding_reconciliation(graph, review_queue)}
            if review_queue is not None else {}),
+        **({'archive_link_review': archive_link_review(archive_news)}
+           if archive_news is not None else {}),
         'totals': {
             'eligible': sum(s['eligible_total'] for s in scopes),
             'covered': sum(s['counts']['covered'] for s in scopes),
@@ -304,6 +362,24 @@ def render_summary(report):
         else:
             lines.append('Review queue unavailable.')
         lines.append('')
+    if archive := report.get('archive_link_review'):
+        lines += ['## Archive funding links for review', '',
+                  'Unfetched links, not verified rounds. URLs marked already recorded '
+                  'are counted separately using the crawl snapshot. An alternate link '
+                  'may refer to a round already in the catalogue.', '']
+        if archive['status'] == 'measured':
+            counts = archive['counts']
+            lines.append(f"{counts['awaiting_review']} awaiting review; "
+                         f"{counts['already_recorded']} already recorded; "
+                         f"{counts['duplicate']} repeated; {counts['rejected']} rejected.")
+            if archive['leads']:
+                lines.extend(f"- {row['source_id']}: <{row['url']}>"
+                             for row in archive['leads'])
+            else:
+                lines.append('None awaiting review in this snapshot.')
+        else:
+            lines.append('No usable archive review section in this news snapshot.')
+        lines.append('')
     return '\n'.join(lines)
 
 
@@ -328,6 +404,8 @@ def main(argv=None):
                              'scopes (skipped when unreadable)')
     parser.add_argument('--review-queue', type=Path, default=ROOT / 'data/review-queue.json',
                         help='Committed review queue for read-only funding reconciliation')
+    parser.add_argument('--news-snapshot', type=Path,
+                        help='Saved news crawl for the read-only archive link handoff')
     parser.add_argument('--out', type=Path, default=None,
                         help='Write the JSON report here (default: stdout)')
     parser.add_argument('--summary-md', type=Path, default=None,
@@ -365,7 +443,9 @@ def main(argv=None):
                           research=_optional_json(args.research),
                           partners=_optional_json(args.partners),
                           finance_scopes=finance_scopes,
-                          review_queue=_optional_json(args.review_queue) or {})
+                          review_queue=_optional_json(args.review_queue) or {},
+                          archive_news=(_optional_json(args.news_snapshot) or {})
+                          if args.news_snapshot else None)
     text = json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
     if args.out is not None:
         _write(args.out, text)
