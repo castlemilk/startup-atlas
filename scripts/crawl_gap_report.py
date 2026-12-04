@@ -242,7 +242,33 @@ ARCHIVE_NEWS_PROVENANCE = {
 }
 
 
-def archive_link_review(snapshot):
+# Human-reviewed alternate issuer publications. Exact URL + current round
+# evidence only; never infer an alias from a slug, title, date or amount.
+# See docs/NEWS-ARCHIVE-REVIEW.md for the primary-source comparison.
+ARCHIVE_ROUND_FIELDS = ('id', 'startup_id', 'source', 'amount', 'currency', 'announced_on')
+REVIEWED_ARCHIVE_ROUND_LINKS = {
+    ('abridge-news',
+     'https://www.abridge.com/blog/abridge-secures-12-5m-of-funding-to-improve-physician-burnout-and-help-patients-stay-on-top-of-their-health'): (
+        'abridge-2022-series-a-1', 'startup:abridge',
+        'https://www.abridge.com/press-release/abridge-secures-12-5m-in-funding-and-launches-enterprise-solution-to-combat-physician-burnout-in-healthcare-and-help-patients-stay-on-top-of-their-health',
+        12500000, 'USD', '2022-08-11',
+    ),
+    ('abridge-news',
+     'https://www.abridge.com/blog/series-d'): (
+        'abridge-2025-series-d', 'startup:abridge',
+        'https://www.abridge.com/press-release/series-d',
+        250000000, 'USD', '2025-02-17',
+    ),
+    ('baraja-news',
+     'https://www.baraja.com/en/blog/baraja-raises-40m-to-enable-autonomous-vehicles-sooner'): (
+        'baraja-2021-series-b', 'startup:baraja',
+        'https://www.baraja.com/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner',
+        40000000, 'AUD', '2021-03-24',
+    ),
+}
+
+
+def archive_link_review(snapshot, rounds):
     """Give the reviewer the links, without inferring a funding event."""
     if (not isinstance(snapshot, dict) or snapshot.get('version') != 1
             or snapshot.get('mode') != 'news'):
@@ -251,7 +277,8 @@ def archive_link_review(snapshot):
     if not isinstance(observations, list) or len(observations) > 100:
         return {'status': 'unavailable'}
     counts = {'observed': len(observations), 'awaiting_review': 0,
-              'already_recorded': 0, 'duplicate': 0, 'rejected': 0}
+              'already_recorded': 0, 'reviewed_alternate': 0,
+              'duplicate': 0, 'rejected': 0}
     unique = {}
     for row in observations:
         if not isinstance(row, dict) or not isinstance(row.get('source_id'), str):
@@ -276,10 +303,28 @@ def archive_link_review(snapshot):
         unique[key] = {'source_id': source, 'url': url, 'discovered_from': provenance[1],
                        'acquisition': provenance[0], 'review_required': True,
                        'already_recorded': recorded}
-    leads = [row for _, row in sorted(unique.items()) if not row['already_recorded']]
+    rounds_by_id = {}
+    for entry in rounds:
+        if isinstance(entry, dict) and isinstance(entry.get('id'), str):
+            rounds_by_id.setdefault(entry['id'], []).append(entry)
+    leads, alternates = [], []
+    for key, row in sorted(unique.items()):
+        if row['already_recorded']:
+            counts['already_recorded'] += 1
+            continue
+        expected = REVIEWED_ARCHIVE_ROUND_LINKS.get(key)
+        if expected:
+            matches = rounds_by_id.get(expected[0], [])
+            if (len(matches) == 1
+                    and tuple(matches[0].get(field) for field in ARCHIVE_ROUND_FIELDS) == expected):
+                alternates.append({**row, 'review_required': False,
+                                   'round_id': expected[0], 'recorded_source': expected[2]})
+                continue
+        leads.append(row)
     counts['awaiting_review'] = len(leads)
-    counts['already_recorded'] = len(unique) - len(leads)
-    return {'status': 'measured', 'counts': counts, 'leads': leads}
+    counts['reviewed_alternate'] = len(alternates)
+    return {'status': 'measured', 'counts': counts, 'leads': leads,
+            'reviewed_alternates': alternates}
 
 
 def build_report(graph, *, generated_at, catalogue_revision=None,
@@ -305,7 +350,7 @@ def build_report(graph, *, generated_at, catalogue_revision=None,
         'scopes': scopes,
         **({'approved_funding_reconciliation': approved_funding_reconciliation(graph, review_queue)}
            if review_queue is not None else {}),
-        **({'archive_link_review': archive_link_review(archive_news)}
+        **({'archive_link_review': archive_link_review(archive_news, graph.get('funding_rounds') or [])}
            if archive_news is not None else {}),
         'totals': {
             'eligible': sum(s['eligible_total'] for s in scopes),
@@ -364,19 +409,23 @@ def render_summary(report):
         lines.append('')
     if archive := report.get('archive_link_review'):
         lines += ['## Archive funding links for review', '',
-                  'Unfetched links, not verified rounds. URLs marked already recorded '
+                  'Archive links retained without article fetches by the crawler. URLs marked already recorded '
                   'are counted separately using the crawl snapshot. An alternate link '
                   'may refer to a round already in the catalogue.', '']
         if archive['status'] == 'measured':
             counts = archive['counts']
             lines.append(f"{counts['awaiting_review']} awaiting review; "
                          f"{counts['already_recorded']} already recorded; "
+                         f"{counts['reviewed_alternate']} reviewed alternate publications; "
                          f"{counts['duplicate']} repeated; {counts['rejected']} rejected.")
             if archive['leads']:
                 lines.extend(f"- {row['source_id']}: <{row['url']}>"
                              for row in archive['leads'])
             else:
                 lines.append('None awaiting review in this snapshot.')
+            for row in archive['reviewed_alternates']:
+                lines.append(f"- Reviewed: <{row['url']}> → {row['round_id']} "
+                             f"(<{row['recorded_source']}>).")
         else:
             lines.append('No usable archive review section in this news snapshot.')
         lines.append('')
