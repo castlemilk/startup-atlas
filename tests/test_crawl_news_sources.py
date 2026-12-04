@@ -700,6 +700,28 @@ ADDED_NEWSROOMS = [
     # frontier via its investor-relations newsroom (uipath-news).
     {'id': 'carbonchain-news', 'name': 'CarbonChain',
      'url': 'https://carbonchain.com/news'},
+    # Thirty-eighth #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): Adora's blog carries a NEWS-tagged listing with its
+    # own funding announcement ("Adora's launches! We raised $7M to
+    # map your entire product experience", 11 Feb 2026), and Blink's
+    # blog carries Newsroom-tagged company announcements, including
+    # "Blink named a Leader in the first Gartner Magic Quadrant for
+    # frontline worker communications" and "Blink Unites Frontline
+    # Communication and Task Management in One App". Also checked
+    # and deliberately not added in this pass: Alpic (blog is
+    # industry content on MCP/ChatGPT apps with no company
+    # announcements), Tendor (blog is tender/procurement industry
+    # content only), Black.ai (/blog returns 404), Guin (/news
+    # returns 404), Deeligence (no news or blog listing; homepage
+    # nav offers Platform/Customers/Resources only), Board
+    # (Shopify storefront with no news listing), Totex Energy (no
+    # news listing; newsletter signup only) and Alts (newsletter and
+    # investor-community content, not company announcements).
+    {'id': 'adora-news', 'name': 'Adora',
+     'url': 'https://www.adora.ai/blog'},
+    {'id': 'blink-news', 'name': 'Blink',
+     'url': 'https://www.joinblink.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
