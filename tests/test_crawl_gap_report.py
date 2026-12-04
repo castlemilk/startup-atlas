@@ -256,5 +256,44 @@ class FieldScopeTests(unittest.TestCase):
         self.assertIn('partner:gap-capital', summary)
 
 
+class ApprovedFundingReconciliationTests(unittest.TestCase):
+    def test_cyble_replay_distinguishes_approved_from_indexed_and_exact_source(self):
+        source = 'https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/'
+        draft = {'stage': 'Series B', 'amount': 30200000, 'currency': 'USD', 'source_url': source}
+        item = {'kind': 'fact', 'id': 'fact:cyble:series-b:30200000', 'status': 'approved',
+                'subject': 'startup:cyble', 'draft_round': draft}
+        queue = {'entries': [item, {**item, 'id': 'unapproved', 'status': 'deferred'},
+                             {**item, 'id': 'no-target', 'subject': 'startup:elsewhere'}]}
+        graph = {'entities': [{'kind': 'startup', 'id': 'startup:cyble'}]}
+        audit = lambda: gap_report.build_report(
+            graph, generated_at=GENERATED, review_queue=queue)['approved_funding_reconciliation']
+        self.assertEqual([x['status'] for x in audit()['rows']],
+                         ['no_indexed_rounds', 'startup_not_indexed'])
+        row = {'startup_id': 'startup:cyble', 'id': 'cyble-2023-series-b',
+               'stage': 'Series B', 'amount': 30200000, 'currency': 'USD',
+               'announced_on': '2023-11-14', 'source': source}
+        graph['funding_rounds'] = [row]
+        self.assertEqual(audit()['rows'][0]['round_id'], 'cyble-2023-series-b')
+        for update in ({'amount': 24000000}, {'currency': 'AUD'},
+                       {'stage': 'Series B extension'}, {'source': source + 'other'}):
+            graph['funding_rounds'] = [{**row, **update}]
+            self.assertEqual(audit()['rows'][0]['status'], 'rounds_need_reconciliation')
+        graph['funding_rounds'] = [row, {**row, 'id': 'ambiguous-duplicate'}]
+        self.assertEqual(audit()['rows'][0]['status'], 'rounds_need_reconciliation')
+        graph['funding_rounds'] = [row]
+        draft['date'] = '2023-11-14'
+        self.assertEqual(audit()['rows'][0]['status'], 'rounds_need_reconciliation')
+        draft['date_basis'] = 'article-publication'
+        self.assertEqual(audit()['rows'][0]['status'], 'exact_evidence_match')
+
+    def test_reconciliation_is_not_a_collecting_scope(self):
+        graph = gappy_graph()
+        original = gap_report.build_report(graph, generated_at=GENERATED)
+        audited = gap_report.build_report(graph, generated_at=GENERATED, review_queue={})
+        self.assertEqual(audited['scopes'], original['scopes'])
+        self.assertEqual(audited['totals'], original['totals'])
+        self.assertIn('Review queue unavailable.', gap_report.render_summary(audited))
+
+
 if __name__ == '__main__':
     unittest.main()
