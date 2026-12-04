@@ -928,6 +928,39 @@ ADDED_NEWSROOMS = [
     # Neuralindex, Thermal Dawn and Vixia.
     {'id': 'kimia-news', 'name': 'Kimia',
      'url': 'https://kimia.ai/blog'},
+    # Forty-seventh #82 pass, verified live on 2026-12-04: a
+    # re-check sweep of the single-path pins the forty-fifth pass
+    # left open, probing the alternate listing paths earlier
+    # passes had not tried. No new source qualified, so the
+    # frontier stays at 95 sources. Checked and deliberately not
+    # added: Checkmate's /blog ("The Checkmate Edit") is shopping
+    # guides and promo-code roundups with no company or funding
+    # announcements; Blixt's /blog and /newsroom both return 404
+    # (its /news was pinned in the thirty-fourth pass); Aaru's
+    # /blog ("Publications") is a research-publications listing
+    # with a single post and its /press returns 404; Daylight's
+    # /news returns 404 (its /blog was pinned in the
+    # thirty-fourth pass); Evatto's /blog serves its own 404
+    # page (its /news was pinned in the twenty-ninth pass);
+    # Applied's /blog is hiring and behavioural-science
+    # thought leadership with no funding announcements (its
+    # /news was pinned in the twenty-ninth pass); David Energy's
+    # /news returns 404 and its /blog ("Powering Your
+    # Business") is energy-cost tips and product updates with
+    # no funding announcements (its /press and /newsroom were
+    # pinned in the thirty-fourth pass); Beacon Power Services'
+    # /blog returns 404 (its /news was pinned in the
+    # thirty-fourth pass); Thermal Dawn's /blog carries a
+    # single product guide post with no announcements (its
+    # /news was pinned in the thirty-fourth pass); and Bower's
+    # /blog and /newsroom both return 404 (its /news was pinned
+    # in an earlier pass). With this sweep the single-path-pin
+    # re-check pool is closed: every remaining unpinned indexed
+    # startup is either pinned on multiple paths, on a #213 /
+    # #926 source-use hold, or has no website recorded in
+    # data/startup-research.json. Future frontier growth
+    # depends on new startups entering the research file, as
+    # the forty-fifth pass concluded.
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
