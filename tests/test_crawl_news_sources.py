@@ -786,6 +786,40 @@ ADDED_NEWSROOMS = [
     # domain).
     {'id': 'astronautx-news', 'name': 'AstronauTx',
      'url': 'https://astronautx.bio/news'},
+    # Forty-first #82 expansion, verified live on 2026-12-04 on the
+    # company's own domain (matching data/startup-research.json
+    # website): Breaker's Newsroom listing carries its own dated
+    # first-party releases, including its US$6M seed round led by
+    # Bessemer Venture Partners (17 Feb 2026) and its AU$1.7M
+    # Australian Government CRC Projects grant with Rheinmetall and
+    # UNSW (25 Nov 2026), current to Nov 2026. Also checked and
+    # deliberately not added in this pass: Carepatron (blog is
+    # practice-management content with no company announcements),
+    # Checkmate (blog is shopping-deals content), Carbonaught
+    # (/news serves the Kallion homepage with no listing), and
+    # Breedr, Beacon Power Services, Blixt, Borne, Bower and
+    # Chuffed (each /blog or /news returns 404 on its own domain).
+    {'id': 'breaker-news', 'name': 'Breaker',
+     'url': 'https://breakerindustries.com/news'},
+    # Forty-second #82 expansion, verified live on 2026-12-04 on
+    # the company's own domain (matching
+    # data/startup-research.json website): Consensus's Blog
+    # listing carries a dated first-party "Company news" stream,
+    # including its US$30M Series B announcement led by
+    # GreatPoint Ventures and its AAAS partnership release
+    # (21 Sep 2026), current to 1 Dec 2026. Also checked and
+    # deliberately not added in this pass: Chirp (blog is
+    # sales-insights thought leadership with no company
+    # announcements), Cotiss (blog is commercial-intelligence
+    # thought leadership with no company announcements),
+    # Cuttable (/blog serves its homepage with no listing),
+    # Brosa (an e-commerce storefront with no newsroom listing),
+    # Build Club, Caligra and Care GP (no newsroom or blog
+    # listing on their own domains), and Causal Labs, Circular
+    # Sourcing and Constantinople (each /blog or /news returns
+    # 404 on its own domain).
+    {'id': 'consensus-news', 'name': 'Consensus',
+     'url': 'https://consensus.app/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
@@ -1130,6 +1164,81 @@ class RecordedDedupeTests(unittest.TestCase):
         self.assertNotIn('already_recorded_as', candidate)
         self.assertEqual(out['already_recorded_candidates'], 0)
 
+
+
+class AidocWebPageDateReplayTests(unittest.TestCase):
+    # Reduced evidence from run 47202935179, latest-news.json. The issuer
+    # publishes datePublished on WebPage rather than NewsArticle. Its
+    # matching newsroom card also displays April 29, 2026.
+    home = 'https://www.aidoc.com/about/news/'
+    article = home + 'aidoc-raises-150-million-series-e-led-by-goldman-sachs-to-scale-clinical-ai-for-earlier-safer-diagnoses/'
+
+    def packet(self, *, page_url=None, canonical=None, final=None,
+               structured_day='2026-04-29T13:01:44+00:00', meta_day=None,
+               og_type='article', startup_url='https://www.aidoc.com/',
+               source_id='aidoc-news'):
+        page_url = page_url or self.article
+        canonical = canonical or self.article
+        final = final or self.article
+        structured = json.dumps({'@context': 'https://schema.org',
+                                 '@type': 'WebPage', '@id': page_url,
+                                 'url': page_url, 'datePublished': structured_day})
+        om = (f'<meta property="article:published_time" content="{meta_day}">'
+              if meta_day else '')
+        body = (f'<html><head><title>Aidoc raises $150 million in Series E</title>'
+                f'<link rel="canonical" href="{canonical}">'
+                f'<meta property="og:type" content="{og_type}">'
+                f'<meta property="og:url" content="{self.article}">'
+                f'{om}<meta property="article:modified_time" content="2026-10-10">'
+                f'<script type="application/ld+json">{structured}</script></head></html>').encode()
+        listing = (f'<a href="{self.article}">news April 29, 2026 '
+                   'Aidoc Raises $150 Million Series E</a>').encode()
+        calls = []
+        home = self.home
+
+        class Offline:
+            def request(self, url, allowed_host=None, **kwargs):
+                calls.append(url)
+                if url == home:
+                    return 200, {'Content-Type': 'text/html'}, listing, url
+                return 200, {'Content-Type': 'text/html'}, body, final
+
+        out = crawl.crawl_startup_news(
+            {'sources': [{'id': source_id, 'name': 'Aidoc', 'url': home}]},
+            types.SimpleNamespace(only=[], limit=0, follow=2), Offline(),
+            startups=[{'name': 'Aidoc', 'website': startup_url,
+                       'funding_rounds': [{'id': 'aidoc-e', 'source': self.article}]}])
+        self.assertEqual(calls, [self.home, self.article])
+        [item] = out['candidates']
+        self.assertTrue(item['review_required'])
+        return item
+
+    def test_reads_exact_issuer_article_webpage_date(self):
+        item = self.packet()
+        self.assertEqual(item['published_hint'], '2026-04-29')
+        self.assertEqual(item['publication_date_state'], 'reported')
+        self.assertTrue(item['already_recorded'])
+
+    def test_other_sources_and_unbound_or_invalid_markup_remain_missing(self):
+        for kwargs in ({'page_url': self.home}, {'canonical': self.home},
+                       {'og_type': 'website'}, {'startup_url': 'https://example.com/'},
+                       {'source_id': 'another-news-source'},
+                       {'final': self.home + 'a-different-article/'},
+                       {'structured_day': '2026-02-30'}):
+            with self.subTest(kwargs=kwargs):
+                item = self.packet(**kwargs)
+                self.assertEqual((item['published_hint'], item['publication_date_state']),
+                                 ('', 'missing'))
+
+    def test_conflicting_bound_assertions_withhold_date(self):
+        item = self.packet(meta_day='2026-04-30')
+        self.assertEqual((item['published_hint'], item['publication_date_state']),
+                         ('', 'conflict'))
+
+    def test_valid_explicit_date_remains_available(self):
+        item = self.packet(meta_day='2026-04-29', page_url=self.home)
+        self.assertEqual((item['published_hint'], item['publication_date_state']),
+                         ('2026-04-29', 'reported'))
 
 
 class UluuNewswireReplayTests(unittest.TestCase):
