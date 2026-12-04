@@ -762,6 +762,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.authsignal.com/blog'},
     {'id': 'atopile-news', 'name': 'atopile',
      'url': 'https://atopile.io/blog'},
+    # Fortieth #82 expansion, verified live on 2026-12-04 on the
+    # company's own domain (matching data/startup-research.json
+    # website): AstronauTx's News & Events listing carries its own
+    # dated first-party releases, including its MJFF grant
+    # announcement for prodromal Parkinson's research (22 Sep 2026)
+    # and its Saniona development-candidate release (10 Aug 2026),
+    # current to Sep 2026. The twenty-eighth expansion recorded
+    # AstronauTx as syndicated-only with no first-party listing; a
+    # direct live read of /news shows a single first-party listing,
+    # so it is added here — the same kind of re-check reversal as
+    # Avarni/Strongroom AI (twenty-sixth) and Akridata (thirty-
+    # ninth). Also checked and deliberately not added in this pass:
+    # Anthro Energy (/news is a press-clippings listing linking
+    # exclusively to third-party publishers and PRWeb), Levur
+    # (/news is a media-coverage roundup dormant since Jan 2025
+    # with no funding announcement), David Energy (blog is energy-
+    # tips content with no company announcements), Accordance
+    # (/blog serves its homepage with no listing), and Blackbird
+    # Labs, Arinex Live, AURA, BioticsAI, Anitron, Common Fabric,
+    # Agave Games, 1001 AI, DHI-AI and Appear Here (each /blog or
+    # /news returns 404 or a page-not-found page on its own
+    # domain).
+    {'id': 'astronautx-news', 'name': 'AstronauTx',
+     'url': 'https://astronautx.bio/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
