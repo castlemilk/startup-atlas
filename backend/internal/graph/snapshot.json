@@ -18271,6 +18271,15 @@
       "website": "https://cyble.com",
       "source": "https://www.blackbird.vc/portfolio/cyble",
       "founded_year": 2019,
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Cupertino, California, United States",
+          "source": "https://cyble.com/about-us/",
+          "reviewed_at": "2026-12-04"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -25014,6 +25023,58 @@
     {
       "from": "partner:blackbird-ventures",
       "to": "startup:cyble",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://cyble.com/press/darkweb-and-cybercrime-monitoring-startup-cyble-announces-us-10-million-in-series-a-funding/",
+      "round_id": "cyble-2022-series-a",
+      "validity": {
+        "valid_from": "2022-02-22",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:cyble",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://via.tt.se/pressmeddelande/3296502/cyble-announces-4-million-in-seed-funding?publisherId=259167",
+      "round_id": "cyble-2021-seed",
+      "validity": {
+        "valid_from": "2021-04-05",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:cyble",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.blackbird.vc/portfolio/cyble",
@@ -25035,6 +25096,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:cyble",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/",
+      "round_id": "cyble-2023-series-b",
+      "validity": {
+        "valid_from": "2023-11-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:blackbird-ventures",
@@ -63777,6 +63864,65 @@
       ]
     },
     {
+      "startup_id": "startup:cyble",
+      "id": "cyble-2021-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2021-04-05",
+      "amount": 4000000,
+      "currency": "USD",
+      "amount_text": "US$4 million",
+      "source": "https://via.tt.se/pressmeddelande/3296502/cyble-announces-4-million-in-seed-funding?publisherId=259167",
+      "lead_investors": [
+        "Blackbird Ventures",
+        "Spider Capital"
+      ],
+      "participants": [
+        "Xoogler Ventures",
+        "Picus Capital",
+        "Cathexis Ventures"
+      ],
+      "note": "Date is the published Business Wire release (April 5 CEST), not a close date. The company-site copy is datelined March 2021 without a day; the company’s later Series A release places the seed announcement in April. The issuer also mentions prior Y Combinator pre-seed funding in January without stating an amount; it is not included as a priced event."
+    },
+    {
+      "startup_id": "startup:cyble",
+      "id": "cyble-2022-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2022-02-22",
+      "amount": 10000000,
+      "currency": "USD",
+      "amount_text": "US$10 million",
+      "source": "https://cyble.com/press/darkweb-and-cybercrime-monitoring-startup-cyble-announces-us-10-million-in-series-a-funding/",
+      "lead_investor": "Blackbird Ventures",
+      "participants": [
+        "Spider Capital",
+        "January Capital",
+        "Cendana Capital",
+        "VentureSouq"
+      ],
+      "note": "Issuer announcement dated February 22, 2022; the release does not identify a separate close date."
+    },
+    {
+      "startup_id": "startup:cyble",
+      "id": "cyble-2023-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2023-11-14",
+      "amount": 30200000,
+      "currency": "USD",
+      "amount_text": "US$30.2 million",
+      "source": "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/",
+      "lead_investors": [
+        "Summit Peak Ventures",
+        "King River Capital"
+      ],
+      "participants": [
+        "Blackbird Ventures"
+      ],
+      "note": "Full Series B as reported at completion: US$24 million initial tranche in July plus US$6.2 million additional, both included in US$30.2 million. Investor roles here describe the completion release. The earlier tranche announcement named Blackbird Ventures and King River Capital as co-leads; it is not a separate priced event."
+    },
+    {
       "startup_id": "startup:deeligence",
       "id": "deeligence-2024-funding",
       "stage": "Funding round",
@@ -66653,6 +66799,27 @@
       "kind": "funding announcement"
     },
     {
+      "startup_id": "startup:cyble",
+      "title": "Cyble completes US$30.2 million Series B",
+      "url": "https://cyble.com/press/cyble-raises-30mn-in-series-b-funding/",
+      "published_on": "2023-11-14",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:cyble",
+      "title": "Cyble announces US$10 million Series A",
+      "url": "https://cyble.com/press/darkweb-and-cybercrime-monitoring-startup-cyble-announces-us-10-million-in-series-a-funding/",
+      "published_on": "2022-02-22",
+      "kind": "news"
+    },
+    {
+      "startup_id": "startup:cyble",
+      "title": "Cyble announces US$4 million in seed funding",
+      "url": "https://via.tt.se/pressmeddelande/3296502/cyble-announces-4-million-in-seed-funding?publisherId=259167",
+      "published_on": "2021-04-05",
+      "kind": "news"
+    },
+    {
       "startup_id": "startup:deeligence",
       "title": "Deeligence — Funding round",
       "url": "https://launchvic.org/case-studies/the-legaltech-startup-revolutionising-due-diligence-with-ai/",
@@ -68097,6 +68264,7 @@
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
     "lead_investor 'KKR' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'King River Capital' for round cyble-2023-series-b (Cyble) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lead Edge Capital' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lowercarbon Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Main Sequence Ventures' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; led_round edge skipped",
@@ -68130,9 +68298,11 @@
     "lead_investor 'SoftBank Vision Fund 2' for round go1-2021-series-d (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Spider Capital' for round cyble-2021-seed (Cyble) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round a-cloud-guru-2019-growth-equity (A Cloud Guru) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round akeneo-2019-series-c (Akeneo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round akeneo-2022-series-d (Akeneo) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Summit Peak Ventures' for round cyble-2023-series-b (Cyble) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sway Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
@@ -68232,6 +68402,8 @@
     "participant 'California Health Care Foundation' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'CapitalG' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Catalio Capital Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Cathexis Ventures' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
+    "participant 'Cendana Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -68358,6 +68530,7 @@
     "participant 'Innovation Victoria' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'JTel Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'January Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -68430,6 +68603,7 @@
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Perennial Value Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
+    "participant 'Picus Capital' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Pillar Venture Capital' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Pillar Venture Capital' for round abridge-seed (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Piper Heartland' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -68510,6 +68684,7 @@
     "participant 'Smash Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Spider Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Sprint Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Sprints Capital' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -68574,6 +68749,7 @@
     "participant 'Velosity Capital' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'VentureSouq' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Vetamer Capital' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Virescent Ventures' for round amber-electric-2025-international-investment (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Visa Ventures' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -68589,6 +68765,7 @@
     "participant 'Wittington Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital Group' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Xoogler Ventures' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Yoshua Bengio' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Yu Liu' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped"
   ]
