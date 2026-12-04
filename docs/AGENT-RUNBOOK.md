@@ -211,6 +211,17 @@ downloads or publication approvals. The three-company sample from
 2 December 2026 had 41 generic image observations and no bound portrait rows;
 the structured-bio undercount did not change that specific outcome.
 
+The portraits report now separates explicit image captions that match one
+reviewed founder name on the company's own website from other or unresolved
+named people. It also counts matching captions whose founder has no recorded
+photo reference. In an offline replay of [crawl 59](https://github.com/castlemilk/startup-atlas/actions/runs/47202935179),
+20 PsiQuantum image captions yielded four founder name matches and 16 other
+or unresolved captions. All four matches already had photo references; that
+does not verify the current image. Shared-label conflicts and ambiguous
+roster names do not count as matches. This is caption-based triage only, not
+image binding, a request for bytes, reuse approval, or a publication.
+
+
 ### Founder professional profile URLs
 
 Structured founder bios and visible founder cards recognise the same strict

@@ -4303,8 +4303,45 @@ def load_reusable_company_profiles(args):
     return snapshot
 
 
+def portrait_alt_roster_coverage(candidates, startups):
+    """Count caption leads against a company's roster, not confirmed portraits.
+
+    Caption and roster only: no image binding, source permission, or I/O.
+    Preserve other named people as review evidence without counting them as
+    founders. A known photo reference is not proof that its bytes are current.
+    """
+    def key(name):
+        name = _normalise_profile_name(name).replace('’', "'")
+        return re.sub(r'^(?:(?:prof|dr)\.?\s+)+', '', name)
+
+    companies = {row['name']: row for row in startups}
+    names = {name: {} for name in companies}
+    for name, company in companies.items():
+        for founder in company.get('founders', []):
+            if match := key(founder.get('name')):
+                names[name].setdefault(match, []).append(founder)
+    counts = dict.fromkeys(('founder_caption_matches', 'founder_caption_without_photo_reference',
+                            'other_or_unresolved_person_captions'), 0)
+    for row in candidates:
+        if row.get('kind') != 'image' or not row.get('headshot'):
+            continue
+        company = companies.get(row.get('company'))
+        source = evidence_url(row.get('source_url'), row.get('source_url') or '')
+        roster = names.get(row.get('company'), {}).get(key(row.get('person_name')), [])
+        if (not company or not source or
+                urlsplit(source).netloc != urlsplit(company.get('website') or '').netloc or
+                len(roster) != 1 or row.get('label_distinct_image_paths', 0) > 1):
+            counts['other_or_unresolved_person_captions'] += 1
+            continue
+        counts['founder_caption_matches'] += 1
+        if not roster[0].get('photo_url') and not roster[0].get('photo'):
+            counts['founder_caption_without_photo_reference'] += 1
+    return counts
+
+
 def crawl_portraits(args, transport, progress=None):
     """Company-profile crawl plus portrait-byte staging for its bio candidates."""
+    startups = json.loads((ROOT / 'data/startup-research.json').read_text(encoding='utf-8'))['startups']
     result = load_reusable_company_profiles(args)
     if result is not None:
         # F4: consume the pages company-profiles already fetched in this
@@ -4316,7 +4353,6 @@ def crawl_portraits(args, transport, progress=None):
             'generated_at': result.get('generated_at'),
         }
     else:
-        startups = json.loads((ROOT / 'data/startup-research.json').read_text(encoding='utf-8'))['startups']
         result = crawl_company_profiles(startups, args, transport, progress=progress)
     result['mode'] = 'portraits'
     result.pop('company_logo_candidates', None)  # Remain in the company-profiles artifact.
@@ -4332,6 +4368,7 @@ def crawl_portraits(args, transport, progress=None):
                for status in ('captured', 'not_fetched', 'skipped')}
     result['coverage']['portraits'] = {
         'alt_label_leads': headshots,
+        **portrait_alt_roster_coverage(kept, startups),
         'excluded_image_observations': excluded,
         'professional_bio_rows': len(bios),
         'press_kit_portrait_leads': sum(row.get('kind') == 'press-kit-portrait-lead' for row in kept),

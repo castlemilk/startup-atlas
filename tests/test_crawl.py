@@ -1655,6 +1655,8 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(result['coverage']['unreviewed_candidates'], 12)
         self.assertEqual(result['coverage']['portraits'], {
             'alt_label_leads': 1, 'excluded_image_observations': 1,
+            'founder_caption_matches': 0, 'founder_caption_without_photo_reference': 0,
+            'other_or_unresolved_person_captions': 1,
             'professional_bio_rows': 5, 'bio_headshot_candidates': 4, 'press_kit_portrait_leads': 1,
             'staging_rows': 4, 'staging_attempted': 2, 'captured': 1,
             'not_fetched': 2, 'skipped': 1, 'staged_bytes': len(body),
@@ -1671,10 +1673,47 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(result['coverage']['unreviewed_candidates'], 2)
         self.assertEqual(result['coverage']['portraits'], {
             'alt_label_leads': 1, 'excluded_image_observations': 0,
+            'founder_caption_matches': 0, 'founder_caption_without_photo_reference': 0,
+            'other_or_unresolved_person_captions': 1,
             'professional_bio_rows': 0, 'bio_headshot_candidates': 0, 'press_kit_portrait_leads': 0,
             'staging_rows': 0, 'staging_attempted': 0, 'captured': 0,
             'not_fetched': 0, 'skipped': 0, 'staged_bytes': 0,
         })
+
+    def test_saved_portrait_captions_separate_founders_from_other_people(self):
+        fixture = Path(__file__).parent / 'fixtures' / 'portrait-caption-roster-crawl-59.json'
+        raw = json.loads(fixture.read_text())['rows']
+        kept, excluded = crawl.filter_portrait_headshots(raw)
+        roster = [
+            {'name': name, 'photo_url': 'recorded'}
+            for name in ('Jeremy O’Brien', 'Terry Rudolph', 'Pete Shadbolt', 'Mark Thompson')
+        ]
+        issuer = {'name': 'PsiQuantum', 'website': 'https://www.psiquantum.com/', 'founders': roster}
+        self.assertEqual(excluded, 0)
+        self.assertEqual(crawl.portrait_alt_roster_coverage(kept, [issuer]), {
+            'founder_caption_matches': 4, 'founder_caption_without_photo_reference': 0,
+            'other_or_unresolved_person_captions': 16,
+        })
+        self.assertTrue(all('headshot_candidate' not in row for row in kept))
+
+    def test_roster_caption_counts_only_unique_same_issuer_nonconflicting_names(self):
+        founder = {'name': 'Ada Example'}
+        issuer = {'name': 'Example', 'website': 'https://example.com/', 'founders': [founder]}
+        ada = {'company': 'Example', 'kind': 'image', 'name': 'Photo of Dr. Ada Example',
+               'source_url': 'https://example.com/team'}
+        rows = [ada, {**ada, 'source_url': 'https://elsewhere.example/team'},
+                {**ada, 'label_distinct_image_paths': 2}, {**ada, 'company': 'Other'},
+                {**ada, 'name': 'Photo of Ada E. Example'}, {**ada, 'kind': 'social'}]
+        kept, _ = crawl.filter_portrait_headshots(rows)
+        counts = crawl.portrait_alt_roster_coverage(kept, [issuer])
+        self.assertEqual(counts, {'founder_caption_matches': 1,
+                                  'founder_caption_without_photo_reference': 1,
+                                  'other_or_unresolved_person_captions': 4})
+        issuer['founders'].append({'name': 'Prof. Ada Example'})
+        counts = crawl.portrait_alt_roster_coverage(kept, [issuer])
+        self.assertEqual(counts, {'founder_caption_matches': 0,
+                                  'founder_caption_without_photo_reference': 0,
+                                  'other_or_unresolved_person_captions': 5})
 
     def test_headshot_person_name_accepts_photo_of_a_person(self):
         self.assertEqual(crawl.headshot_person_name('Photo of Jane Smith'), 'Jane Smith')
