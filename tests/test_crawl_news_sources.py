@@ -825,10 +825,7 @@ ADDED_NEWSROOMS = [
     # data/startup-research.json websites): Axelia Oncology's
     # News Archive carries its own first-patient dosing release
     # under its Regeneron Clinical Supply Agreement (14 Feb 2025),
-    # and FlowGo's Blog carries a dated first-party Company
-    # stream, including joining the Startmate Summer '26
-    # accelerator (Mar 2026) and its AUD 1.2M raise pitched at
-    # Startmate Demo Day (May 2026), current to Aug 2026. Also
+    # FlowGo was removed under its existing automated collection hold. Also
     # checked and deliberately not added in this pass: DDLoop,
     # Daybreak Health, Deeligence, Draper, Evatto, Antares
     # Aerospace, Neuralindex, Vixia and Lockii (each /blog or
@@ -842,8 +839,56 @@ ADDED_NEWSROOMS = [
     # "Company news" but serves no listing items).
     {'id': 'axelia-oncology-news', 'name': 'Axelia Oncology',
      'url': 'https://axeliaoncology.com/news'},
-    {'id': 'flowgo-news', 'name': 'FlowGo',
-     'url': 'https://flowgoai.com/blog'},
+    # Forty-fourth #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching
+    # data/startup-research.json websites): Byron's Blog listing
+    # carries a dated first-party Insights stream, including
+    # "Byron Opens 1040 Preparation to All CPA Firms" (3 Dec 2026)
+    # and "Byron Ranks #1 in Tax Preparation Software for Firms
+    # and AI Tax Assistants" (1 Dec 2026), alongside a separate
+    # "In the News" third-party section; and T:0's Blog carries a
+    # dated first-party Company News stream, including its launch
+    # release "T:0 has Arrived: Real-Time Accounting and Financial
+    # Intelligence for Startups" (1 Sep 2026) and its Product
+    # Launch post "T:0 MCP: Connect Your Accounting to Claude,
+    # ChatGPT, or Cursor" (9 Nov 2026). Also checked and
+    # deliberately not added in this pass: Brainwaves, iBnkVault,
+    # Superstat, Unseen, AMI Labs, Aigentsphere, Amblea, Ao Air,
+    # Beam Checkout, Aatmunn, Co Connect App and Boosters (each
+    # /news, /blog, /press and /newsroom returns 404 on its own
+    # domain), Fusion Books (its recorded domain now redirects to
+    # canva.com, so no newsroom on its own domain), AI-NC (its
+    # recorded domain redirects to designonce.ai, where each path
+    # returns 404), AI Hay (each path serves the homepage SPA
+    # shell), alqem (each path serves the same unrendered template
+    # shell with no article links, the #356 pattern), Alassio (its
+    # pages are JS-rendered with no extractable listing), Zabidou
+    # (/news carries its "News from Zabidou" heading but no
+    # listing items; its WordPress posts feed is empty),
+    # Blackbird Labs (/news serves a bare page with no listing
+    # items), Clausifai (each path redirects to a login page),
+    # ApolloShield (blog is counter-drone guides), cascayd (blog
+    # is Shopify A/B-testing guides), CheckGen (blog is skincare
+    # evidence guides), Blunge (blog is customer stories and
+    # tutorials), Atrium (blog is VC relationship-management
+    # thought leadership), ablefy (blog is creator-business
+    # content), BrandViz.AI (blog is AI-visibility research and
+    # guides), CrossCourtAI (its /insights listing is a property-
+    # market newsletter), RossOps (blog is manufacturing thought
+    # leadership mixed with Press-tagged third-party roundups),
+    # PI.EXCHANGE (Mentana's blog is thought leadership whose
+    # newest dated item is 30 Jan 2024), Alt. Leather (its
+    # /press-and-blog listing mixes third-party coverage with
+    # blog essays and its newest item is 9 Oct 2025), Merchmix
+    # (/press mixes its own headlines with third-party coverage
+    # and carries no dates on the listing) and Clove (its blog
+    # carries News-tagged first-party announcements, including a
+    # Hardie Grant Books partnership post, but the listing
+    # carries no dates for its posts).
+    {'id': 'byron-news', 'name': 'Byron',
+     'url': 'https://www.usebyron.com/blog'},
+    {'id': 't0-news', 'name': 'T:0',
+     'url': 'https://t0.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
@@ -911,6 +956,8 @@ SOURCE_USE_HOLDS = [
     ('Brighte', 'brighte.com.au'),
     ('Beam', 'ridebeam.com'),
     ('Daybreak Health', 'daybreakhealth.com'),
+    # #816 documented the hold before #1139 reintroduced this host in news.
+    ('FlowGo', 'flowgoai.com'),
 ]
 
 
@@ -919,7 +966,7 @@ class SourceUseHoldTests(unittest.TestCase):
         for name, host in SOURCE_USE_HOLDS:
             with self.subTest(company=name):
                 for entry in REGISTRY['sources']:
-                    entry_host = urlsplit(entry['url']).hostname
+                    entry_host = (urlsplit(entry['url']).hostname or '').rstrip('.')
                     self.assertFalse(entry_host == host or entry_host.endswith('.' + host),
                                      entry['url'])
 
@@ -999,6 +1046,19 @@ class TradePressTraversalTests(unittest.TestCase):
         ])
         candidate, = out['candidates']
         self.assertEqual(candidate['source_id'], 'chronicle-news')
+        self.assertTrue(candidate['review_required'])
+
+    def test_flowgo_source_use_hold_keeps_adjacent_axelia(self):
+        transport = FrontierTransport()
+        args = types.SimpleNamespace(only=['flowgo-news', 'axelia-oncology-news'],
+                                     limit=0, follow=1)
+        out = crawl.crawl_startup_news(REGISTRY, args, transport)
+        self.assertEqual(transport.calls, [
+            ('https://axeliaoncology.com/news', 'axeliaoncology.com'),
+            ('https://axeliaoncology.com/article/acme-raises', 'axeliaoncology.com'),
+        ])
+        candidate, = out['candidates']
+        self.assertEqual(candidate['source_id'], 'axelia-oncology-news')
         self.assertTrue(candidate['review_required'])
 
     def test_trade_press_listings_yield_unreviewed_candidates(self):
