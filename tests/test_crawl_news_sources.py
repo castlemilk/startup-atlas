@@ -909,6 +909,25 @@ ADDED_NEWSROOMS = [
     # growth therefore depends on new startups entering
     # data/startup-research.json, on bot-walled hosts becoming
     # verifiable, or on re-check reversals of earlier pins.
+    # Forty-sixth #82 expansion, verified live on 2026-12-04 on
+    # the company's own domain (matching
+    # data/startup-research.json website): Kimia's Blog listing
+    # carries a dated first-party Company News stream, including
+    # its press release "Prospector Delivers Advanced AI Powered
+    # Ingredient Search" (21 May 2026), "Univar Solutions Deploys
+    # Kimia to Accelerate Sales" (21 Jul 2026) and "Kimia Expands
+    # to Germany" (30 Sep 2026), current to 30 Nov 2026. This is
+    # a re-check reversal of the kind the forty-fifth pass
+    # anticipated: the thirty-fourth pass pinned only Kimia's
+    # /news (404) and never probed /blog, so the forty-fifth
+    # pass's pool-closure note was premature for this company.
+    # Also re-checked in this pass and deliberately not added,
+    # each already pinned in an earlier pass: BioticsAI, Blixt,
+    # Borne, Caligra, Checkmate, Coherence Neuro, Cotiss,
+    # Clausifai, David Energy, Daybreak Health, Evatto, Gheorg,
+    # Neuralindex, Thermal Dawn and Vixia.
+    {'id': 'kimia-news', 'name': 'Kimia',
+     'url': 'https://kimia.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
