@@ -184,6 +184,7 @@ jobs:
           # are filed.
           python3 scripts/crawl_gap_report.py \
             --graph data/graph.json \
+            --news-snapshot research/crawl/latest-news.json \
             --out research/crawl/crawl-gap-report.json \
             --summary-md research/crawl/crawl-gap-report.md \
             --catalogue-revision ${{ github.sha }}

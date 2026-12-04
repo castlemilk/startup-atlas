@@ -414,6 +414,14 @@ Baraja’s approved archive is a different case: older releases are listed in th
 
 Abridge’s approved filtered news listing returned 200 but provided no historical financing targets. Its same-host XML sitemap lists the five already-reviewed round sources and two alternate announcements. When the exact listing has no eligible article and at least one follow slot remains, the crawler uses one slot for the exact sitemap URL; it does not fetch any sitemap entry. The separate `archive_sitemap` observation records success or failure, and `archive_review_leads` records bounded same-host funding slug leads and known URLs. Sitemap `lastmod`, slugs, and alternate URLs are not prices, dates, company claims, or distinct rounds. This fallback does not change other newsrooms or the meaning of normal article counts.
 
+The run artifact's crawl gap report also lists these saved archive links in a
+separate **Archive funding links for review** section. It shows links not
+marked recorded in that snapshot and counts known, repeated and invalid URLs.
+A missing archive section is unavailable, not an observed zero. These leads
+do not change coverage KPIs, enter the actionable review queue, trigger
+fetches, or become funding events. Check alternate URLs against existing
+rounds before reviewing for any publication.
+
 
 
 A saved Diraq newsroom run (46850370801) contained the signed CHIPS research award link but did not select it: its headline had a monetary amount and “R&D Award”, but no conventional financing term. On a tracked company's own approved newsroom, an exact same-host link whose headline names that company as the recipient and explicitly describes a priced R&D award may fill a spare follow slot behind every existing financing lead. Nearby fellowship, medal and letter-of-intent links did not qualify. Offline replay kept the existing CTCP lead and recovered one award target; it did not fetch the new article or classify the amount as received, equity or a separate award. The page/host budgets and evidence review are unchanged.

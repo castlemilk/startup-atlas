@@ -77,6 +77,58 @@ def scope(report, scope_id):
 
 class GapReportTests(unittest.TestCase):
 
+    def test_archive_links_are_a_separate_review_only_handoff(self):
+        base = gap_report.build_report(gappy_graph(), generated_at=GENERATED)
+        baraja = {
+            'source_id': 'baraja-news',
+            'acquisition': 'issuer-embedded-archive-link',
+            'discovered_from': 'https://www.baraja.com/en/blog',
+            'url': 'https://www.baraja.com/en/blog/baraja-raises-40m-to-enable-autonomous-vehicles-sooner',
+            'review_required': True,
+            'already_recorded': False,
+            'title': 'A quoted title is untrusted Markdown',
+        }
+        abridge = {
+            'source_id': 'abridge-news',
+            'acquisition': 'issuer-sitemap-funding-slug',
+            'discovered_from': 'https://www.abridge.com/sitemap.xml',
+            'url': 'https://www.abridge.com/blog/series-d',
+            'review_required': True,
+            'already_recorded': False,
+        }
+        snapshot = {'version': 1, 'mode': 'news', 'archive_review_leads': [
+            baraja, abridge, {**abridge, 'url': abridge['url'] + '/'},
+            {**abridge, 'url': 'https://www.abridge.com/blog/series-e', 'already_recorded': True},
+            {**baraja, 'url': 'https://flowgoai.com/blog/series-d'},
+            {**baraja, 'review_required': False},
+            {**baraja, 'url': 'https://www.baraja.com/en/blog/series-d?token=private'},
+        ]}
+        report = gap_report.build_report(gappy_graph(), generated_at=GENERATED,
+                                         archive_news=snapshot)
+        self.assertEqual(report['scopes'], base['scopes'])
+        self.assertEqual(report['totals'], base['totals'])
+        self.assertNotIn('archive_link_review', base)
+        archive = report['archive_link_review']
+        self.assertEqual(archive['status'], 'measured')
+        self.assertEqual(archive['counts'], {'observed': 7, 'awaiting_review': 2,
+                                           'already_recorded': 1, 'duplicate': 1, 'rejected': 3})
+        self.assertEqual({row['url'] for row in archive['leads']}, {baraja['url'], abridge['url']})
+        self.assertTrue(all(row['review_required'] for row in archive['leads']))
+        summary = gap_report.render_summary(report)
+        self.assertIn('Archive funding links for review', summary)
+        self.assertIn(abridge['url'], summary)
+        self.assertNotIn('flowgoai', summary)
+        self.assertNotIn('token=private', summary)
+        self.assertNotIn(baraja['title'], summary)
+
+    def test_missing_archive_snapshot_is_not_measured_zero(self):
+        report = gap_report.build_report({}, generated_at=GENERATED, archive_news={})
+        self.assertEqual(report['archive_link_review'], {'status': 'unavailable'})
+        report = gap_report.build_report({}, generated_at=GENERATED, archive_news={
+            'version': 1, 'mode': 'news', 'archive_review_leads': []})
+        self.assertEqual(report['archive_link_review']['counts']['observed'], 0)
+        self.assertIn('None awaiting review', gap_report.render_summary(report))
+
     def test_planted_gaps_are_flagged_per_scope(self):
         report = gap_report.build_report(gappy_graph(), generated_at=GENERATED)
         self.assertEqual(scope(report, 'cohort-rounds')['uncovered_ids'],
