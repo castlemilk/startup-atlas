@@ -456,10 +456,8 @@ ADDED_NEWSROOMS = [
     # websites): Archistar's News category listing ("News articles |
     # Archistar", 62 articles) carries its own dated announcements,
     # including "The Australian Financial Review Ranks Archistar on
-    # its 2026 AFR Fast 100 List" (11 Nov 2026); Daybreak Health's
-    # "In the News" listing carries its own announcements, including
-    # "Daybreak Health Named Statewide Partner in California" and
-    # its $13M Series B raise coverage. Brighte and Blinq were
+    # its 2026 AFR Fast 100 List" (11 Nov 2026). Daybreak Health was
+    # removed after source-use review (see the hold below). Brighte and Blinq were
     # checked and deliberately not added: both are on the #926
     # source-use hold list pinned below. Avarni, Ascenda, Chope,
     # Eyes of AI and Strongroom AI were also checked and not added:
@@ -470,8 +468,6 @@ ADDED_NEWSROOMS = [
     # AI publishes a first-party news listing.
     {'id': 'archistar-news', 'name': 'Archistar',
      'url': 'https://www.archistar.ai/blog/category/news/'},
-    {'id': 'daybreak-health-news', 'name': 'Daybreak Health',
-     'url': 'https://www.daybreakhealth.com/in-the-news'},
     # Twenty-sixth #82 expansion, verified live on 2026-12-03 on
     # the companies' own domains (matching data/startup-research.json
     # websites): Atticus's blog ("News, insights and more") carries
@@ -832,6 +828,7 @@ SOURCE_USE_HOLDS = [
     ('Blinq', 'blinq.me'),
     ('Brighte', 'brighte.com.au'),
     ('Beam', 'ridebeam.com'),
+    ('Daybreak Health', 'daybreakhealth.com'),
 ]
 
 
@@ -897,6 +894,18 @@ class TradePressTraversalTests(unittest.TestCase):
                          [entry['url'] for entry in REGISTRY['sources']])
         for url, allowed_host in transport.calls:
             self.assertEqual(allowed_host, urlsplit(url).hostname)
+
+    def test_daybreak_source_use_hold_keeps_adjacent_issuer(self):
+        transport = FrontierTransport()
+        args = types.SimpleNamespace(only=['daybreak-health-news', 'atticus-news'], limit=0, follow=1)
+        out = crawl.crawl_startup_news(REGISTRY, args, transport)
+        self.assertEqual(transport.calls, [
+            ('https://www.atticus.tech/blog', 'www.atticus.tech'),
+            ('https://www.atticus.tech/article/acme-raises', 'www.atticus.tech'),
+        ])
+        candidate, = out['candidates']
+        self.assertEqual(candidate['source_id'], 'atticus-news')
+        self.assertTrue(candidate['review_required'])
 
     def test_beam_source_use_hold_blocks_requests_but_keeps_chronicle(self):
         transport = FrontierTransport()
