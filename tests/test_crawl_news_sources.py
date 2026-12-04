@@ -656,6 +656,31 @@ ADDED_NEWSROOMS = [
     # blog is course content with no funding announcements.
     {'id': 'currus-biologics-news', 'name': 'Currus Biologics',
      'url': 'https://currusbio.com/news'},
+    # Thirty-fifth #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching data/startup-research.json
+    # websites): ai-coustics' blog listing is titled "Blog |
+    # ai-coustics | Audio intelligence" and carries a Company
+    # updates category alongside its product and research posts;
+    # OriginsNext publishes its own announcements under /news/,
+    # including its 20 Nov 2026 CRC-P AgriGuard grant award
+    # ($2.58M grant towards a $7.2M project with CSIRO) and the
+    # 4 Nov 2026 Australian Wildlife Traceability System launch
+    # release; Eyes of AI publishes its own press releases under
+    # /news/ (labelled "Press Release" / "Latest News"), including
+    # its national iAwards release. Also checked and deliberately
+    # not added in this pass: Goterra, Rainstick, Ascenda, Cuttable
+    # and Akridata publish no first-party newsroom listing on their
+    # own domains (releases distributed via PR Newswire or covered
+    # only by third-party press); 90 Seconds publishes only a blog;
+    # alphin's only release sits under its blog with no news
+    # listing; and Abyss Solutions has rebranded to ABYSS with
+    # releases via PR Newswire only.
+    {'id': 'ai-coustics-news', 'name': 'ai-coustics',
+     'url': 'https://ai-coustics.com/blog'},
+    {'id': 'originsnext-news', 'name': 'OriginsNext',
+     'url': 'https://www.originsnext.com/news'},
+    {'id': 'eyes-of-ai-news', 'name': 'Eyes of AI',
+     'url': 'https://eyesofai.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
