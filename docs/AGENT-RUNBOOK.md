@@ -47,6 +47,17 @@ Resource hints, hidden markup, personal LinkedIn paths and mismatched hosts
 do not earn a lead through this rule. The transport does not visit the
 social sites. A product account is not automatically a company account.
 
+Go1's [homepage footer](https://www.go1.com/) has two SVG-only anchors
+with no accessible label and no platform-specific class. [Saved company-profile
+run 60](https://github.com/castlemilk/startup-atlas/actions/runs/47425254323)
+recorded three successful pages but zero Go1 social observations. A separate
+homepage read on 4 December 2026 reproduced the two missing footer
+observations; it was not the raw HTML of run 60. The exact homepage/footer
+rule admits only the two observed URLs and never follows them. The offline
+replay preserved already-labelled anchors and excluded near matches,
+non-footer placements, other pages and hidden markup. This is pending
+source evidence, not an account verification or a change to published data.
+
 ### Issuer founder social cards
 
 A company-profile crawl can now emit `founder-social-card` review leads when

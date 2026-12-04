@@ -295,6 +295,41 @@ class ExtractionTests(unittest.TestCase):
                     **extracted, 'final_url': url, 'checked_at': '2026-11-30',
                 }).get('organization_social_claims', []), [])
 
+    def test_go1_homepage_footer_icons_are_exact_review_leads(self):
+        # Reduced from the public homepage inspected after run 60. The saved
+        # run contains extracted metadata, not the raw HTML from that run.
+        source = 'https://www.go1.com/'
+        linkedin = 'https://www.linkedin.com/company/go1/'
+        youtube = 'https://www.youtube.com/channel/UCL0rzER3FHXQMjAziF31wgA'
+
+        def anchor(url, *, extra='', css='flex h-5 items-center'):
+            return (f'<a target="_blank" class="{css}" rel="noreferrer" href="{url}" {extra}>'
+                    '<svg viewBox="0 0 24 24"><path d="M0 0"/></svg></a>')
+
+        html = (
+            f'<link rel="preload" href="{linkedin}"><nav>{anchor(linkedin)}</nav><footer>'
+            + anchor(linkedin) + anchor(youtube) + anchor(youtube)
+            + anchor('https://www.linkedin.com/in/somebody/')
+            + anchor('https://www.youtube.com/@somebody')
+            + anchor(youtube + '?v=1') + '</footer>'
+        )
+        for url, company, page, expected in (
+            (source, 'Go1', html, [linkedin, youtube]),
+            (source, 'Go1', f'<footer>{anchor(linkedin, extra="hidden")}</footer>', []),
+            (source, 'Go1', f'<footer>{anchor(youtube, css="unrelated")}</footer>', []),
+            (source + 'about-us', 'Go1', html, []),
+            ('https://example.com/', 'Example', html, []),
+            (source, None, html, []),
+        ):
+            with self.subTest(url=url, company=company, expected=expected):
+                extracted = crawl.extract_page(page.encode(), url, company_name=company)
+                rows = crawl.extract_profile_media_leads('Go1', {
+                    **extracted, 'final_url': url, 'checked_at': '2026-12-04',
+                }, 'homepage')
+                self.assertEqual([r['candidate_url'] for r in rows], expected)
+                self.assertTrue(all(r['kind'] == 'social' and r['review_required']
+                                    and r['source_url'] == url for r in rows))
+
     def test_terria_visible_author_card_stages_only_the_scoped_http_profile(self):
         # Reduced 30 November capture: ba1eb1bd6d1fcf4c5ba99eca20f44b8b817661753252327572adc24589f3cbea.
         source = crawl.TERRIA_AUTHOR_ARTICLE
