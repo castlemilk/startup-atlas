@@ -820,6 +820,30 @@ ADDED_NEWSROOMS = [
     # 404 on its own domain).
     {'id': 'consensus-news', 'name': 'Consensus',
      'url': 'https://consensus.app/blog'},
+    # Forty-third #82 expansion, verified live on 2026-12-04 on
+    # the companies' own domains (matching
+    # data/startup-research.json websites): Axelia Oncology's
+    # News Archive carries its own first-patient dosing release
+    # under its Regeneron Clinical Supply Agreement (14 Feb 2025),
+    # and FlowGo's Blog carries a dated first-party Company
+    # stream, including joining the Startmate Summer '26
+    # accelerator (Mar 2026) and its AUD 1.2M raise pitched at
+    # Startmate Demo Day (May 2026), current to Aug 2026. Also
+    # checked and deliberately not added in this pass: DDLoop,
+    # Daybreak Health, Deeligence, Draper, Evatto, Antares
+    # Aerospace, Neuralindex, Vixia and Lockii (each /blog or
+    # /news returns 404, or no newsroom listing on the company's
+    # own domain), Daylight (site now serves only a rebrand
+    # notice for Clicker, with no newsroom), Astrix Astronautics
+    # (/news is a third-party press roundup), Facere AI (news
+    # listing's newest dated item is 26 Mar 2024), Ansight
+    # (/articles is product guides and thought leadership with
+    # no company announcements) and Azonic (/blog is titled
+    # "Company news" but serves no listing items).
+    {'id': 'axelia-oncology-news', 'name': 'Axelia Oncology',
+     'url': 'https://axeliaoncology.com/news'},
+    {'id': 'flowgo-news', 'name': 'FlowGo',
+     'url': 'https://flowgoai.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
