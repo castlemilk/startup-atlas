@@ -303,6 +303,81 @@ def lead_name_for_row(name, url):
     return name
 
 
+# Harvest artifacts rejected in agent review on 4 Dec 2026 (#1083)
+# that the #460/#462/#501 guards do not catch:
+#
+# 1. A subdomain token became the company name: the StartX companies
+#    listing lives on app.finvoice.co (Finvoice's app subdomain) and
+#    the lead was queued as "app". A single-token name that is a
+#    generic subdomain word, or that equals a non-registrable label
+#    of the row's own host, is a URL fragment, not a company.
+SUBDOMAIN_NAME_TOKENS = frozenset({
+    "app", "www", "mail", "blog", "shop", "store", "portal", "login",
+    "go", "get", "try", "join", "my", "m", "api", "dev", "beta",
+})
+
+
+def is_subdomain_token_name(name, urls):
+    """True when ``name`` is a lone subdomain/host token (#1083).
+
+    Fires only for single-token names: either a generic subdomain
+    word (``app``, ``portal``, ...) or a token equal to a host label
+    of one of ``urls`` other than the registrable (second-level)
+    label — the label that actually names the company.
+    """
+    tokens = slug(name).split("-") if name else []
+    if len(tokens) != 1 or not tokens[0]:
+        return False
+    token = tokens[0]
+    if token in SUBDOMAIN_NAME_TOKENS:
+        return True
+    for url in urls:
+        host = normalise_host(url)
+        labels = [label for label in host.split(".") if label]
+        if len(labels) >= 2 and token in labels[:-2] + labels[-1:]:
+            return True
+    return False
+
+
+# 2. OCR-confusable names: SV Angel's portfolio logo alt-text
+#    "ApoIIo.io" slug-mangled Apollo into a second lead
+#    (``apoiio-io``) alongside the real ``apollo`` lead. Canonicalise
+#    a slug by folding the classic OCR confusables (0/o, 1/l, i/l)
+#    and dropping a trailing TLD token, so two keys that differ only
+#    by those confusions are the same lead. The fold is applied to
+#    both sides of every comparison, so it can only merge names that
+#    differ solely by an OCR-confusable character.
+_OCR_CONFUSABLES = str.maketrans({"0": "o", "1": "l", "i": "l"})
+_TLD_TOKENS = frozenset({"io", "com", "net", "org"})
+
+
+def confusable_key(key):
+    """OCR-canonical form of a slug, for dedupe comparisons (#1083)."""
+    tokens = str(key).split("-")
+    if len(tokens) > 1 and tokens[-1] in _TLD_TOKENS:
+        tokens = tokens[:-1]
+    return "-".join(tokens).translate(_OCR_CONFUSABLES)
+
+
+# 3. Known public/legacy mega-cap names scraped from investor
+#    portfolio walls (Kleiner Perkins' legacy wall yielded AOL,
+#    Netscape and Compaq; Matrix's historic holdings yielded Apple).
+#    These are established companies, never startup leads. The list
+#    is deliberately limited to unambiguous public/legacy names.
+LEGACY_MEGACAP_SLUGS = frozenset({
+    "apple", "aol", "netscape", "compaq", "yahoo", "microsoft",
+    "google", "alphabet", "amazon", "meta", "facebook", "ibm",
+    "oracle", "cisco", "intel", "dell", "hp", "hewlett-packard",
+    "adobe", "salesforce", "netflix", "sap", "samsung", "sony",
+    "nokia", "motorola", "xerox", "kodak", "myspace", "lycos",
+})
+
+
+def is_legacy_megacap(name):
+    """True when ``name`` is a known public/legacy mega-cap (#1083)."""
+    return slug(name) in LEGACY_MEGACAP_SLUGS
+
+
 # One partner contributes at most a couple of candidate URLs for one
 # company (URL variants of its profile page). A "lead" aggregating
 # many distinct candidate URLs per mentioning partner is a listing
@@ -1521,6 +1596,9 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
     research = load_json(Path(data_dir) / "startup-research.json", {}) or {}
     known = {slug(s["name"]) for s in research.get("startups", [])}
     known |= set(exclude_slugs)
+    # OCR-canonical forms of the known slugs (#1083): a mangled
+    # variant of an indexed company is that company, not a new lead.
+    known_confusable = {confusable_key(k) for k in known}
     rows_by_name = defaultdict(list)
     for row in profiles:
         if row.get("kind") != "companies":
@@ -1533,6 +1611,18 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
         # fresh crawl slug-derives the real name at extraction.
         name = lead_name_for_row(name, row.get("candidate_url") or "")
         if not name or slug(name) in known:
+            continue
+        # Harvest artifacts (#1083): a lone subdomain token is a URL
+        # fragment, a known mega-cap on a legacy portfolio wall is
+        # not a startup, and an OCR-mangled variant of an indexed
+        # company is that company.
+        if is_subdomain_token_name(name, [row.get("candidate_url") or "",
+                                          row.get("website") or "",
+                                          row.get("source_url") or ""]):
+            continue
+        if is_legacy_megacap(name):
+            continue
+        if confusable_key(slug(name)) in known_confusable:
             continue
         # Theme/category pages are not companies (#460): a name made
         # only of taxonomy words labels a page profiling other firms.
@@ -1571,6 +1661,27 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
             parts.setdefault(slug(name), []).extend(unidentified)
         for key, part_rows in parts.items():
             grouped[key] = _lead_bucket(part_rows)
+    # OCR-mangled duplicates within one run (#1083): two grouped keys
+    # with the same confusable-canonical form are one company (the
+    # "ApoIIo.io" lead duplicates the Apollo lead). Merge them into
+    # the key that is already in canonical form when there is one,
+    # else the first key in sorted order.
+    by_confusable = defaultdict(list)
+    for key in grouped:
+        by_confusable[confusable_key(key)].append(key)
+    for canon, keys in by_confusable.items():
+        if len(keys) <= 1:
+            continue
+        keep = canon if canon in keys else sorted(keys)[0]
+        for other in keys:
+            if other == keep:
+                continue
+            bucket = grouped.pop(other)
+            target = grouped[keep]
+            target["partners"] |= bucket["partners"]
+            target["urls"] |= bucket["urls"]
+            target["evidence"] |= bucket["evidence"]
+            target["website"] = target["website"] or bucket["website"]
     # Listing-page artifacts (#460): a subject whose evidence spans
     # many distinct candidate URLs per mentioning partner is a
     # portfolio listing scraped as one "company", not a company.
