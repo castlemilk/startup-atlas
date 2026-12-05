@@ -714,6 +714,13 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:airbnb']['website_history'],
             ['airbedandbreakfast.com'])
+        # Aave's former name (#68): ETHLend's own 18 Sep 2018 press
+        # release announces the launch of Aave as its new parent
+        # company, with ETHLend becoming a subsidiary brand — no
+        # former website is asserted.
+        self.assertEqual(
+            entities['startup:aave']['former_names'], ['ETHLend'])
+        self.assertNotIn('website_history', entities['startup:aave'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
