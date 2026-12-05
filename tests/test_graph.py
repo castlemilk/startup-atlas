@@ -356,6 +356,32 @@ class GraphTests(unittest.TestCase):
         ]:
             self.assertIn(alias, nodes[partner]['aliases'])
 
+    def test_1password_funding_and_sourced_canada_headquarters(self):
+        graph = json.loads((ROOT / 'data' / 'graph.json').read_text())
+        company = next(item for item in graph['entities'] if item['id'] == 'startup:1password')
+        headquarters = next(
+            (fact for fact in company['profile_facts'] if fact['key'] == 'headquarters'), None,
+        )
+        self.assertIsNotNone(headquarters)
+        self.assertEqual(headquarters['value'], 'Toronto, Ontario, Canada')
+        self.assertEqual(headquarters['source'], 'https://1password.com/press')
+        rounds = {
+            row['id']: row for row in graph['funding_rounds']
+            if row['startup_id'] == company['id']
+        }
+        self.assertEqual(set(rounds), {
+            '1password-2019-series-a', '1password-2021-series-b', '1password-2022-series-c',
+        })
+        self.assertEqual((rounds['1password-2019-series-a']['amount'],
+                          rounds['1password-2019-series-a']['currency']), (200_000_000, 'USD'))
+        self.assertEqual((rounds['1password-2022-series-c']['amount'],
+                          rounds['1password-2022-series-c']['currency']), (620_000_000, 'USD'))
+        b = rounds['1password-2021-series-b']
+        self.assertEqual((b['stage'], b['announced_on'], b['lead_investor']),
+                         ('Series B', '2021-07-27', 'Accel'))
+        self.assertIsNone(b.get('currency'))
+        self.assertIsNone(b.get('amount'))
+
     def test_event_on_round_edges_are_historical_without_an_invented_date(self):
         # A round dated only at year or year-month precision in the
         # separately sourced event_on is still a completed event once

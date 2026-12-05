@@ -16599,7 +16599,15 @@
       "founded_year": 2005,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Toronto, Ontario, Canada",
+          "source": "https://1password.com/press",
+          "reviewed_at": "2026-12-05"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -24766,6 +24774,84 @@
     },
     {
       "from": "partner:accel",
+      "to": "startup:1password",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://1password.com/blog/accel-partnership",
+      "round_id": "1password-2019-series-a",
+      "validity": {
+        "valid_from": "2019-11-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
+      "to": "startup:1password",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://1password.com/blog/investing-in-our-future-again",
+      "round_id": "1password-2021-series-b",
+      "validity": {
+        "valid_from": "2021-07-27",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
+      "to": "startup:1password",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.prnewswire.com/news-releases/1password-closes-620m-at-6-8b-valuation-to-bring-human-centric-security-to-all-301463885.html",
+      "round_id": "1password-2022-series-c",
+      "validity": {
+        "valid_from": "2022-01-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
       "to": "startup:fluency",
       "kind": "led_round",
       "description": "Led Seed round",
@@ -30487,6 +30573,32 @@
     },
     {
       "from": "partner:lightspeed",
+      "to": "startup:1password",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.prnewswire.com/news-releases/1password-closes-620m-at-6-8b-valuation-to-bring-human-centric-security-to-all-301463885.html",
+      "round_id": "1password-2022-series-c",
+      "validity": {
+        "valid_from": "2022-01-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
       "to": "startup:abridge",
       "kind": "led_round",
       "description": "Led Series C round",
@@ -33720,6 +33832,32 @@
     },
     {
       "from": "partner:salesforce-ventures",
+      "to": "startup:1password",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.prnewswire.com/news-releases/1password-closes-620m-at-6-8b-valuation-to-bring-human-centric-security-to-all-301463885.html",
+      "round_id": "1password-2022-series-c",
+      "validity": {
+        "valid_from": "2022-01-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
       "to": "startup:airwallex",
       "kind": "participated_in",
       "description": "Participated in Series D round",
@@ -34425,6 +34563,32 @@
       "round_id": "puralink-2025-pre-seed",
       "validity": {
         "valid_from": "2025-09-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sound-ventures",
+      "to": "startup:1password",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://1password.com/blog/investing-in-our-future-again",
+      "round_id": "1password-2021-series-b",
+      "validity": {
+        "valid_from": "2021-07-27",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -70077,6 +70241,57 @@
   ],
   "funding_rounds": [
     {
+      "startup_id": "startup:1password",
+      "id": "1password-2019-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2019-11-14",
+      "amount": 200000000,
+      "currency": "USD",
+      "amount_text": "US$200 million",
+      "source": "https://1password.com/blog/accel-partnership",
+      "lead_investor": "Accel",
+      "participants": [
+        "Slack Fund"
+      ],
+      "note": "The founder identifies this as the first outside investment, after 14 years of bootstrapping. The issuer’s contemporaneous release calls it Series A (https://www.prnewswire.com/news-releases/1password-closes-200m-series-a-led-by-accel-to-bring-enterprise-password-managers-to-every-business-300958321.html) and names Slack Fund. This is the announced minority investment; no inferred close date or capital split."
+    },
+    {
+      "startup_id": "startup:1password",
+      "id": "1password-2021-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2021-07-27",
+      "amount_text": "$100 million (currency not specified by issuer)",
+      "source": "https://1password.com/blog/investing-in-our-future-again",
+      "lead_investor": "Accel",
+      "participants": [
+        "Sound Ventures"
+      ],
+      "note": "Issuer describes the second round and names Accel and Sound Ventures. The issuer’s COO bio identifies it as Series B (https://1password.com/company/meet-the-team/jeannie-de-guzman). Contemporaneous company materials use an unqualified dollar sign; the amount is shown as reported, not charted or added to any total. The reported valuation is not financing."
+    },
+    {
+      "startup_id": "startup:1password",
+      "id": "1password-2022-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2022-01-19",
+      "amount": 620000000,
+      "currency": "USD",
+      "amount_text": "US$620 million",
+      "source": "https://www.prnewswire.com/news-releases/1password-closes-620m-at-6-8b-valuation-to-bring-human-centric-security-to-all-301463885.html",
+      "lead_investor": "ICONIQ Growth",
+      "participants": [
+        "Accel",
+        "Tiger Global",
+        "Lightspeed Venture Partners",
+        "Salesforce Ventures",
+        "Slack Fund",
+        "Backbone Angels"
+      ],
+      "note": "Issuer release specifies USD and Series C. The dated company post (https://1password.com/blog/future-of-1password) names the institutional participants; their allocations are undisclosed. No closing day or proceeds inferred from the valuation."
+    },
+    {
       "startup_id": "startup:90-seconds",
       "id": "90-seconds-bombora-announcement",
       "stage": "Investment announcement (stage undisclosed)",
@@ -74280,6 +74495,27 @@
   ],
   "articles": [
     {
+      "startup_id": "startup:1password",
+      "title": "1Password — Series A",
+      "url": "https://1password.com/blog/accel-partnership",
+      "published_on": "2019-11-14",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:1password",
+      "title": "1Password — Series B",
+      "url": "https://1password.com/blog/investing-in-our-future-again",
+      "published_on": "2021-07-27",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:1password",
+      "title": "1Password — Series C",
+      "url": "https://www.prnewswire.com/news-releases/1password-closes-620m-at-6-8b-valuation-to-bring-human-centric-security-to-all-301463885.html",
+      "published_on": "2022-01-19",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:90-seconds",
       "title": "90 Seconds — Series B",
       "url": "https://90seconds.com/about/media/press-release/",
@@ -77046,6 +77282,7 @@
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hostplus' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'ICONIQ Growth' for round 1password-2022-series-c (1Password) has no matching partner lead; led_round edge skipped",
     "lead_investor 'IP Group Australia' for round mga-thermal-2026-03-financing (MGA Thermal) has no matching partner lead; led_round edge skipped",
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
@@ -77169,6 +77406,7 @@
     "participant 'Aura Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
+    "participant 'Backbone Angels' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Tech Opportunities' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Bayern Kapital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -77521,6 +77759,8 @@
     "participant 'Skip Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Skip Capital' for round kimia-2026-seed-announcement (Kimia) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Slack Fund' for round 1password-2019-series-a (1Password) has no matching partner lead; participated_in edge skipped",
+    "participant 'Slack Fund' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Smash Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round aidoc-2026-series-e (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
@@ -77568,6 +77808,7 @@
     "participant 'Thistledown Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2024-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tiger Global' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Time BioVentures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
