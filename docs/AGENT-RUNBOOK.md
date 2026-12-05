@@ -363,7 +363,12 @@ Record the exact reviewed alias rather than creating a second partner or
 matching a substring. Rebuild the identity registry before generating the
 graph. Compare exact round IDs, roles and source URLs before and after; do
 not treat a restored relationship as a new round or permission to crawl an
-otherwise held source.
+otherwise held source. Compare the canonical partner IDs of the lead and
+participant edges for each affected round. When two labels describe the same
+role, keep the one supported role in the reviewed input rather than dropping
+every co-investor with a generic rule. For [Q-CTRL's Seed announcement](https://q-ctrl.com/blog/sydneys-q-ctrl-wins-backing-from-global-technology-funds),
+Main Sequence initiated the round; the completion investors are listed
+separately. Keep the existing lead edge and do not add a duplicate participant.
 
 ### Branded artwork in company navigation
 

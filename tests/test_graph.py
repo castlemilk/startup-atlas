@@ -317,6 +317,45 @@ class GraphTests(unittest.TestCase):
             and e['kind'] == 'listed_in_portfolio' for e in snapshot['edges']
         ))
 
+    def test_reviewed_investor_aliases_restore_round_links_without_duplicate_seed_role(self):
+        graph = json.loads((ROOT / 'data' / 'graph.json').read_text())
+        nodes = {item['id']: item for item in graph['entities']}
+        canonical = 'partner:main-sequence'
+        aliases = nodes[canonical]['aliases']
+        self.assertIn('Main Sequence Ventures', aliases)
+        self.assertNotIn('CSIRO Innovation Fund', aliases)
+        self.assertNotIn('partner:main-sequence-ventures', nodes)
+        rounds = {item['id']: item for item in graph['funding_rounds']}
+        expected = {
+            'baraja-2021-series-b': ('startup:baraja', 'participated_in'),
+            'cauldron-2026-series-a2': ('startup:cauldron', 'led_round'),
+            'q-ctrl-2018-seed': ('startup:q-ctrl', 'led_round'),
+            'akeneo-2017-series-b': ('startup:akeneo', 'led_round', 'partner:partech'),
+            'catalym-2024-series-d': ('startup:catalym', 'participated_in', 'partner:brandon-capital'),
+            'catalym-2026-series-e': ('startup:catalym', 'participated_in', 'partner:brandon-capital'),
+            'q-ctrl-2019-series-a': ('startup:q-ctrl', 'participated_in'),
+            'sundrive-2022-series-a': ('startup:sundrive', 'led_round'),
+            'cauldron-2024-series-a': ('startup:cauldron', 'participated_in'),
+        }
+        for round_id, (startup_id, kind, *partner) in expected.items():
+            with self.subTest(round_id=round_id):
+                matches = [
+                    edge for edge in graph['edges']
+                    if edge['from'] == (partner[0] if partner else canonical) and edge['to'] == startup_id
+                    and edge['kind'] == kind and edge.get('round_id') == round_id
+                ]
+                self.assertEqual(len(matches), 1)
+                self.assertEqual(matches[0]['source'], rounds[round_id]['source'])
+        self.assertFalse(any(
+            e['from'] == canonical and e.get('round_id') == 'q-ctrl-2018-seed'
+            and e['kind'] == 'participated_in' for e in graph['edges']
+        ))
+        for partner, alias in [
+            ('partner:partech', 'Partech Ventures'),
+            ('partner:brandon-capital', 'Brandon Capital Partners'),
+        ]:
+            self.assertIn(alias, nodes[partner]['aliases'])
+
     def test_event_on_round_edges_are_historical_without_an_invented_date(self):
         # A round dated only at year or year-month precision in the
         # separately sourced event_on is still a completed event once
