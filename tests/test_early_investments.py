@@ -98,6 +98,53 @@ class EarlyInvestmentTests(unittest.TestCase):
             {'announced': {'value': '2020-04', 'precision': 'month'}},
         ])
 
+    def test_aifi_separates_announced_round_from_sold_and_offering_figures(self):
+        manifest = ROOT / 'research/funding/2026-12-05-aifi/manifest.json'
+        with patch('socket.socket', side_effect=AssertionError('Network access from offline adapter')):
+            report = intake.stage(manifest)
+        self.assertEqual(report['publication_state'], 'review_only')
+        self.assertEqual(report['startup_id'], 'startup:aifi')
+        self.assertEqual(report['observations'], [])
+        f22, f24 = report['filings']
+        self.assertEqual([(f['accession'], f['issuer_state'], f['entity'], f['lineage_state']) for f in (f22, f24)], [
+            ('0001925443-22-000001', 'resolved_issuer', 'aifi-us', 'original'),
+            ('0001925443-24-000001', 'resolved_issuer', 'aifi-us', 'original'),
+        ])
+        self.assertEqual(
+            [(f['offered']['number'], f['sold']['number'], f['sold']['currency']) for f in (f22, f24)],
+            [('73010166', '68010167', 'USD'), ('19999969', '6700302', 'USD')],
+        )
+        self.assertEqual([o['accessions'] for o in report['offerings']],
+                         [[f22['accession']], [f24['accession']]])
+        self.assertTrue(all(f['named_round_id'] is None and f['stage'] is None for f in (f22, f24)))
+
+        graph = json.loads((ROOT / 'data/graph.json').read_bytes())
+        rows = [row for row in graph['funding_rounds'] if row['startup_id'] == 'startup:aifi']
+        announced, = [row for row in rows if row['announced_on'] == '2022-03-11'
+                      and row['stage'] == 'Series B']
+        self.assertEqual((announced['amount'], announced['currency']), (65000000, 'USD'))
+        self.assertFalse(any(
+            row.get('source', '').startswith('https://www.sec.gov/Archives/edgar/data/1925443/')
+            for row in rows if row.get('amount') in (73010166, 68010167, 19999969, 6700302)
+        ))
+
+    def test_short_sec_index_suffix_does_not_relax_identity_or_path_checks(self):
+        entry = self.save(statement())
+        canonical = entry['filing_index_url'].removesuffix('.html') + '.htm'
+        entry['filing_index_url'] = canonical
+        self.assertEqual(self.report()['filings'][0]['issuer_state'], 'resolved_issuer')
+        for url in (
+            canonical.replace('/2070804/', '/123/'),
+            canonical.replace(FIRST + '-index', SECOND + '-index'),
+            canonical.replace('www.sec.gov', 'sec.example.com'),
+            canonical + '?download=1',
+            canonical + '.bak',
+        ):
+            with self.subTest(url=url):
+                entry['filing_index_url'] = url
+                with self.assertRaises(ValueError):
+                    self.report()
+
     def test_aliases_remain_leads_without_an_exact_primary_issuer(self):
         self.save(statement(primary_issuer={'name': 'PsiQuantum'}))
         self.save(statement(primary_issuer={'name': 'PsiQuantum', 'cik': '123'}), AMENDMENT, cik='123')

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "catalogue_revision": "99a4c49958d3369d09106a0ac703470759118cf5",
+  "startup_id": "startup:aifi",
+  "legal_entities": [
+    {
+      "id": "aifi-us",
+      "name": "AiFi Inc.",
+      "aliases": [
+        "AiFi"
+      ],
+      "jurisdiction": "US-DE",
+      "registry": {
+        "system": "sec_cik",
+        "id": "0001925443"
+      },
+      "role": "operating_company",
+      "evidence": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1925443/000192544324000001/0001925443-24-000001-index.htm",
+          "basis": "EDGAR indexes AiFi Inc. as the Delaware filer with this CIK."
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "file": "form-d-2022.json",
+      "format": "sec_form_d_json",
+      "url": "https://www.sec.gov/Archives/edgar/data/1925443/000192544322000001/xslFormDX01/primary_doc.xml",
+      "acquisition": "reviewed_public_excerpt",
+      "acquired_on": "2026-12-05",
+      "sha256": "ed4c50c44b9251e16660524a9979176c77510bef0e3064d7b166454cc28b38cc",
+      "accession": "0001925443-22-000001",
+      "filed_on": "2022-04-29",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1925443/000192544322000001/0001925443-22-000001-index.htm"
+    },
+    {
+      "file": "form-d-2024.json",
+      "format": "sec_form_d_json",
+      "url": "https://www.sec.gov/Archives/edgar/data/1925443/000192544324000001/xslFormDX01/primary_doc.xml",
+      "acquisition": "reviewed_public_excerpt",
+      "acquired_on": "2026-12-05",
+      "sha256": "69017b0868214ed8bf959df4454838f11ca4a8234f78c982bdd0127648b7fbe7",
+      "accession": "0001925443-24-000001",
+      "filed_on": "2024-08-07",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1925443/000192544324000001/0001925443-24-000001-index.htm"
+    }
+  ]
+}
