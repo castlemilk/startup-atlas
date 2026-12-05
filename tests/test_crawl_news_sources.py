@@ -995,6 +995,37 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.15five.com/blog/tag/announcements'},
     {'id': '6sense-news', 'name': '6sense',
      'url': 'https://6sense.com/news'},
+    # Forty-ninth #82 expansion, verified live on 2026-12-05
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Aiven's Press Room
+    # carries its own dated press releases, current to
+    # "Aiven launches Runtime and DataHub" (23 Sep 2026) and
+    # including its funding releases "Aiven raises $210M"
+    # (11 May 2022) and "Aiven raises $100M Series C"
+    # (28 Sep 2021); and Alchemy's Blog carries a dated
+    # first-party Announcements stream, including "This month
+    # at Alchemy: November edition" (3 Dec 2026), "Pay with
+    # crypto on Alchemy" (1 Dec 2026) and "Introducing
+    # organizations and RBAC for enterprise teams"
+    # (17 Nov 2026). Both companies entered the research file
+    # in the December intake batches after the forty-fifth
+    # pass closed the first-party pool, and neither was pinned
+    # before — the same gap shape as 15Five/6sense in the
+    # forty-eighth pass. Also checked in this pass and
+    # deliberately not added: Adyen (its /press-and-media page
+    # is a press kit plus third-party "In the media" links,
+    # with no dated first-party release listing, and
+    # /newsroom returns 404), 1Password (its /press page is a
+    # media kit whose Press releases listing carries no dates
+    # for its posts, the Clove pattern) and Affirm (its /press
+    # redirects off its recorded domain to its
+    # investors.affirm.com IR news listing, which is
+    # bot-walled — 403 — for scripted fetches, the Relay
+    # pattern).
+    {'id': 'aiven-news', 'name': 'Aiven',
+     'url': 'https://aiven.io/press'},
+    {'id': 'alchemy-news', 'name': 'Alchemy',
+     'url': 'https://www.alchemy.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
