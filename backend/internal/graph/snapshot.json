@@ -483,7 +483,9 @@
     {
       "id": "partner:brandon-capital",
       "canonical_id": "partner:brandon-capital",
-      "aliases": [],
+      "aliases": [
+        "Brandon Capital Partners"
+      ],
       "kind": "partner",
       "name": "Brandon Capital",
       "summary": "Brandon Capital invests in the most promising biomedical opportunities that have the potential to improve the lives of patients.",
@@ -1765,7 +1767,9 @@
     {
       "id": "partner:main-sequence",
       "canonical_id": "partner:main-sequence",
-      "aliases": [],
+      "aliases": [
+        "Main Sequence Ventures"
+      ],
       "kind": "partner",
       "name": "Main Sequence",
       "summary": "Australia's deep tech venture capital firm. We back founders rebuilding the systems the world depends on: energy, food, health, industry, space and intelligence.",
@@ -2094,7 +2098,9 @@
     {
       "id": "partner:partech",
       "canonical_id": "partner:partech",
-      "aliases": [],
+      "aliases": [
+        "Partech Ventures"
+      ],
       "kind": "partner",
       "name": "Partech",
       "summary": "Paris-headquartered global investment platform investing from seed to growth since 1982, with ~€2.7B under management and offices across Europe, Africa and the US. Its inaugural Impact Fund closed Mar 2026 at €300M to scale European B2B impact-tech companies.",
@@ -28836,6 +28842,58 @@
     },
     {
       "from": "partner:brandon-capital",
+      "to": "startup:catalym",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.catalym.com/press-release/catalym-announces-new-financing-of-150m-to-support-broad-phase-2b-development-program-for-visugromab/",
+      "round_id": "catalym-2024-series-d",
+      "validity": {
+        "valid_from": "2024-07-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:brandon-capital",
+      "to": "startup:catalym",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.catalym.com/press-release/catalym-raises-e140-8-million-in-series-e-financing-to-advance-visugromabs-late-stage-clinical-development-in-solid-tumors-and-cancer-associated-cachexia/",
+      "round_id": "catalym-2026-series-e",
+      "validity": {
+        "valid_from": "2026-12-02",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:brandon-capital",
       "to": "startup:currus-biologics",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -31189,6 +31247,32 @@
     },
     {
       "from": "partner:main-sequence",
+      "to": "startup:baraja",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.baraja.com/en/blog/lidar-innovator-baraja-raises-audusd40m-to-enable-autonomous-vehicles-sooner",
+      "round_id": "baraja-2021-series-b",
+      "validity": {
+        "valid_from": "2021-03-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
       "to": "startup:breaker",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -31211,6 +31295,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:cauldron",
+      "kind": "led_round",
+      "description": "Led Series A extension round",
+      "source": "https://www.businesswire.com/news/home/20260324502299/en/Biomanufacturing-Pioneer-Cauldron-Raises-$13.25M-and-Earns-Spot-on-Fast-Companys-Most-Innovative-Companies-List",
+      "round_id": "cauldron-2026-series-a2",
+      "validity": {
+        "valid_from": "2026-03-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:main-sequence",
@@ -31601,6 +31711,32 @@
       "from": "partner:main-sequence",
       "to": "startup:q-ctrl",
       "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://q-ctrl.com/blog/global-vc-bets-on-sydney-quantum-computing-start-up-q-ctrl-in-us15m-series-a",
+      "round_id": "q-ctrl-2019-series-a",
+      "validity": {
+        "valid_from": "2019-09-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:q-ctrl",
+      "kind": "participated_in",
       "description": "Participated in Series C round",
       "source": "https://q-ctrl.com/blog/q-ctrl-secures-us-290-million-series-c-funding-led-by-salesforce-ventures-to-accelerate-the-convergence-of-quantum-and-ai",
       "round_id": "q-ctrl-2026-series-c",
@@ -31747,6 +31883,32 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:main-sequence",
+      "to": "startup:sundrive",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.cefc.com.au/media/media-release/cefc-invests-in-sundrive-to-supercharge-solar-panel-efficiency-and-drive-down-costs/",
+      "round_id": "sundrive-2022-series-a",
+      "validity": {
+        "valid_from": "2022-10-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -32396,6 +32558,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:partech",
+      "to": "startup:akeneo",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.akeneo.com/fr/press-release/akeneo-leve-11-millions-deuros-democratiser-lexperience-produit/",
+      "round_id": "akeneo-2017-series-b",
+      "validity": {
+        "valid_from": "2017-03-20",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:partech",
@@ -73128,8 +73316,7 @@
       "participants": [
         "Sequoia Capital China",
         "DCVC",
-        "Horizons Ventures",
-        "Main Sequence Ventures"
+        "Horizons Ventures"
       ]
     },
     {
@@ -76851,8 +77038,6 @@
     "lead_investor 'King River Capital' for round cyble-2023-series-b (Cyble) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lead Edge Capital' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lowercarbon Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Main Sequence Ventures' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Main Sequence Ventures' for round sundrive-2022-series-a (SunDrive) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Maven Ventures' for round daybreak-health-2021-seed (Daybreak Health) has no matching partner lead; led_round edge skipped",
     "lead_investor 'MegaChips' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Morgan Stanley 1GT' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; led_round edge skipped",
@@ -76864,7 +77049,6 @@
     "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Pacific Bridge NY' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Partech Ventures' for round akeneo-2017-series-b (Akeneo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
@@ -76986,8 +77170,6 @@
     "participant 'BlackRock' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'Bombora Investment Management' for round 90-seconds-bombora-announcement (90 Seconds) has no matching partner lead; participated_in edge skipped",
-    "participant 'Brandon Capital Partners' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
-    "participant 'Brandon Capital Partners' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -77180,9 +77362,6 @@
     "participant 'MPower Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Bank' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
-    "participant 'Main Sequence Ventures' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
-    "participant 'Main Sequence Ventures' for round q-ctrl-2018-seed (Q-CTRL) has no matching partner lead; participated_in edge skipped",
-    "participant 'Main Sequence Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Malcolm Turnbull' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Mass General Brigham Artificial Intelligence and Digital Innovation Fund (AIDIF)' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'MassMutual Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
