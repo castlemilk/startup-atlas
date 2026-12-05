@@ -1268,6 +1268,16 @@
       "logo_source": "https://greylock.com/"
     },
     {
+      "id": "partner:grok-ventures",
+      "canonical_id": "partner:grok-ventures",
+      "aliases": [],
+      "kind": "partner",
+      "name": "Grok Ventures",
+      "summary": "Australia-based investment firm backing climate technology and infrastructure.",
+      "website": "https://grok.ventures/",
+      "source": "https://au.linkedin.com/company/grokventures"
+    },
+    {
       "id": "partner:ground-up",
       "canonical_id": "partner:ground-up",
       "aliases": [
@@ -2354,6 +2364,16 @@
       "source": "https://www.sidestage.vc/",
       "logo": "https://cdn.prod.website-files.com/67581c457aa592370052ee5d/6785b337c25b4a453d8949c8_Webclip%20Pink.png",
       "logo_source": "https://www.sidestage.vc/"
+    },
+    {
+      "id": "partner:skip-capital",
+      "canonical_id": "partner:skip-capital",
+      "aliases": [],
+      "kind": "partner",
+      "name": "Skip Capital",
+      "summary": "Private investment fund focused on technology and infrastructure.",
+      "website": "https://www.skipcapital.com/",
+      "source": "https://www.skipcapital.com/"
     },
     {
       "id": "partner:slow",
@@ -25349,6 +25369,32 @@
       "from": "partner:airtree",
       "to": "startup:archistar",
       "kind": "led_round",
+      "description": "Led Funding round (stage undisclosed) round",
+      "source": "https://www.archistar.ai/blog/archistar-raises-6m-after-record-year-of-growth/",
+      "round_id": "archistar-2021-april-financing",
+      "validity": {
+        "valid_from": "2021-04-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:archistar",
+      "kind": "led_round",
       "description": "Led Series A round",
       "source": "https://www.archistar.ai/blog/archistar-secures-6m-series-a-investment-led-by-airtree-ventures/",
       "round_id": "archistar-2020-series-a",
@@ -25405,32 +25451,6 @@
       "round_id": "archistar-2022-june-financing",
       "validity": {
         "valid_from": "2022-06-06",
-        "valid_to": null,
-        "status": "historical",
-        "superseded_by": null
-      },
-      "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "confidence": 0.6,
-      "confidence_basis": {
-        "sources": 1,
-        "source_types": [
-          "primary"
-        ],
-        "agreement": false,
-        "inferred": false
-      },
-      "stale": false
-    },
-    {
-      "from": "partner:airtree",
-      "to": "startup:archistar",
-      "kind": "participated_in",
-      "description": "Participated in Funding round (stage undisclosed) round",
-      "source": "https://www.archistar.ai/blog/archistar-raises-6m-after-record-year-of-growth/",
-      "round_id": "archistar-2021-april-financing",
-      "validity": {
-        "valid_from": "2021-04-19",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -29817,6 +29837,344 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:airwallex",
+      "kind": "participated_in",
+      "description": "Participated in Series D extension round",
+      "source": "https://www.airwallex.com/global/newsroom/airwallexs-latest-capital-puts-valuation-at-usd-2-6-billion",
+      "round_id": "airwallex-2021-series-d-extension",
+      "validity": {
+        "valid_from": "2021-03-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:brighte",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.hsfkramer.com/news/2020-12/herbert-smith-freehills-advises-grok-ventures-on-its-investment-in-brighte%E2%80%99s-a100-million",
+      "round_id": "brighte-2020-series-c",
+      "validity": {
+        "valid_from": "2020-12-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:brighte",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.legal-monitor.com/news/ashurst-advises-brighte-capital-fundraising-led-mike-cannon-brookes-grok-ventures",
+      "round_id": "brighte-2017-series-a",
+      "validity": {
+        "valid_from": "2017-09-05",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:brighte",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://medium.com/airtree-venture/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte-3837cfe25fe6",
+      "round_id": "brighte-2018-series-b",
+      "validity": {
+        "valid_from": "2018-05-31",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:culture-amp",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.cultureamp.com/blog/series-d-funding-announcement",
+      "round_id": "culture-amp-2018-series-d",
+      "validity": {
+        "valid_from": "2018-07-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:culture-amp",
+      "kind": "participated_in",
+      "description": "Participated in Series F round",
+      "source": "https://www.cultureamp.com/company/announcements/global-employee-experience-leader-culture-amp-raises-100-million",
+      "round_id": "culture-amp-2021-series-f",
+      "validity": {
+        "valid_from": "2021-07-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:goterra",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://tenacious.ventures/insights/investment-notes-goterra",
+      "round_id": "goterra-2020-series-a",
+      "validity": {
+        "valid_from": "2020-04-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:goterra",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://img.legalvision.com.au/wp-content/uploads/2022/09/01194909/Capital-Raising-Capability-Statement.pdf",
+      "round_id": "goterra-2018-seed",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:goterra",
+      "kind": "participated_in",
+      "description": "Participated in Bridge round",
+      "source": "https://www.startupdaily.net/topic/funding/cannon-brookes-backed-food-waste-recycling-startup-banks-10-million-bridging-round/",
+      "round_id": "goterra-2023-bridge",
+      "validity": {
+        "valid_from": "2023-08-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:loam-bio",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.cefc.com.au/media/media-release/cefc-backs-biotech-start-up-to-lift-soil-organic-carbon-and-boost-farm-productivity/",
+      "round_id": "loam-bio-2020-seed",
+      "validity": {
+        "valid_from": "2020-06-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:loam-bio",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.cefc.com.au/media/media-release/cefc-increases-investment-in-loam-bio-through-a-105-million-series-b-round/",
+      "round_id": "loam-bio-2023-series-b",
+      "validity": {
+        "valid_from": "2023-02-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:loam-bio",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.cefc.com.au/media/media-release/using-microbes-to-accelerate-carbon-removal-loam-bio-raises-aud-40m-series-a/",
+      "round_id": "loam-bio-2021-series-a",
+      "validity": {
+        "valid_from": "2021-10-28",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:sundrive",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.cefc.com.au/media/media-release/cefc-invests-in-sundrive-to-supercharge-solar-panel-efficiency-and-drive-down-costs/",
+      "round_id": "sundrive-2022-series-a",
+      "validity": {
+        "valid_from": "2022-10-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -34710,6 +35068,292 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:adora",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.blackbird.vc/blog/investment-notes-adora-seed",
+      "round_id": "adora-2026-seed",
+      "validity": {
+        "valid_from": "2026-02-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:airwallex",
+      "kind": "participated_in",
+      "description": "Participated in Series D extension round",
+      "source": "https://www.airwallex.com/global/newsroom/airwallexs-extended-series-d-fundraising-brings-total-round-to-usd200m",
+      "round_id": "airwallex-2020-series-d-extension",
+      "validity": {
+        "valid_from": "2020-09-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:airwallex",
+      "kind": "participated_in",
+      "description": "Participated in Series D extension round",
+      "source": "https://www.airwallex.com/global/newsroom/airwallexs-latest-capital-puts-valuation-at-usd-2-6-billion",
+      "round_id": "airwallex-2021-series-d-extension",
+      "validity": {
+        "valid_from": "2021-03-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:archistar",
+      "kind": "led_round",
+      "description": "Led Funding round (stage undisclosed) round",
+      "source": "https://www.archistar.ai/blog/archistar-raises-6m-after-record-year-of-growth/",
+      "round_id": "archistar-2021-april-financing",
+      "validity": {
+        "valid_from": "2021-04-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:archistar",
+      "kind": "participated_in",
+      "description": "Participated in Funding round (stage undisclosed) round",
+      "source": "https://www.archistar.ai/blog/archistar-raises-11m-to-expand-internationally-and-acquires-snaploader/",
+      "round_id": "archistar-2022-june-financing",
+      "validity": {
+        "valid_from": "2022-06-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:atticus",
+      "kind": "led_round",
+      "description": "Led Funding round (stage not stated) round",
+      "source": "https://www.atticus.tech/blog/skip-capital-and-blackbird-invest-in-atticus",
+      "round_id": "atticus-2024-funding",
+      "validity": {
+        "valid_from": "2024-06-10",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:brighte",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://medium.com/airtree-venture/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte-3837cfe25fe6",
+      "round_id": "brighte-2018-series-b",
+      "validity": {
+        "valid_from": "2018-05-31",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:brighte",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.hsfkramer.com/news/2020-12/herbert-smith-freehills-advises-grok-ventures-on-its-investment-in-brighte%E2%80%99s-a100-million",
+      "round_id": "brighte-2020-series-c",
+      "validity": {
+        "valid_from": "2020-12-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:culture-amp",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.cultureamp.com/blog/series-d-funding-announcement",
+      "round_id": "culture-amp-2018-series-d",
+      "validity": {
+        "valid_from": "2018-07-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:culture-amp",
+      "kind": "participated_in",
+      "description": "Participated in Series F round",
+      "source": "https://www.cultureamp.com/company/announcements/global-employee-experience-leader-culture-amp-raises-100-million",
+      "round_id": "culture-amp-2021-series-f",
+      "validity": {
+        "valid_from": "2021-07-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:kimia",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.prweb.com/releases/kimia-launches-the-first-chemical-intelligence-platform-turning-institutional-expertise-into-revenue-302735108.html",
+      "round_id": "kimia-2026-seed-announcement",
+      "validity": {
+        "valid_from": "2026-04-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -71655,12 +72299,12 @@
       "currency": "AUD",
       "amount_text": "A$6 million",
       "source": "https://www.archistar.ai/blog/archistar-raises-6m-after-record-year-of-growth/",
-      "note": "Distinct from the 2020 Series A, as the issuer describes AirTree returning. The issuer names the two participants but does not designate a numbered stage in the funding release. Contemporary currency cross-check: https://www.vcbay.news/2021/04/19/ai-powered-proptech-startup-archistar-ai-secures-au-6-million-to-disrupt-the-property-industry/.",
-      "participants": [
+      "note": "Distinct from the 2020 Series A. The issuer’s summary names both investors as participating, while the announcement body and the issuer’s later recap name Skip Capital and AirTree as leads. No numbered stage is disclosed. Contemporary currency cross-check: https://www.vcbay.news/2021/04/19/ai-powered-proptech-startup-archistar-ai-secures-au-6-million-to-disrupt-the-property-industry/.",
+      "stage_normalised": "Unknown",
+      "lead_investors": [
         "Skip Capital",
         "Airtree"
-      ],
-      "stage_normalised": "Unknown"
+      ]
     },
     {
       "startup_id": "startup:archistar",
@@ -73301,15 +73945,17 @@
       "announced_on": "2020-04-14",
       "amount": 8000000,
       "currency": "AUD",
-      "note": "Dated Tenacious investment note names Tenacious Ventures and Grok Ventures as co-leads. Transaction counsel corroborates AUD and names Rampersand, Giant Leap and Eleanor Ventures. Date is public investor reporting, not legal close. The single lead_investor field records Tenacious Ventures; co-lead Grok Ventures is listed first among participants.",
+      "note": "Dated Tenacious investment note names Tenacious Ventures and Grok Ventures as co-leads; Rampersand independently confirms (https://rampersand.vc/portfolio/goterra). Transaction counsel corroborates AUD and names Rampersand, Giant Leap and Eleanor Ventures. Date is public investor reporting, not legal close.",
       "source": "https://tenacious.ventures/insights/investment-notes-goterra",
       "stage_normalised": "Series A",
-      "lead_investor": "Tenacious Ventures",
       "participants": [
-        "Grok Ventures",
         "Rampersand",
         "Giant Leap",
         "Eleanor Ventures"
+      ],
+      "lead_investors": [
+        "Tenacious Ventures",
+        "Grok Ventures"
       ]
     },
     {
@@ -77411,8 +78057,6 @@
     "lead_investor 'Gobi Partners' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks Capital' for round agicap-2021-series-b (Agicap) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Grok Ventures' for round brighte-2017-series-a (Brighte) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Grok Ventures' for round brighte-2020-series-c (Brighte) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Growth Equity at Goldman Sachs Alternatives' for round aidoc-2026-series-e (Aidoc) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hana Ventures' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
@@ -77458,7 +78102,6 @@
     "lead_investor 'Sequoia India' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia India' for round beam-2018-seed (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia India' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Skip Capital' for round atticus-2024-funding (Atticus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Group' for round wayve-2024-series-c (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round go1-2021-series-d (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
@@ -77669,17 +78312,6 @@
     "participant 'Great Southern Bank' for round constantinople-2023-seed (Constantinople) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks Capital' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round brighte-2018-series-b (Brighte) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round goterra-2018-seed (Goterra) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round goterra-2023-bridge (Goterra) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
-    "participant 'Grok Ventures' for round sundrive-2022-series-a (SunDrive) has no matching partner lead; participated_in edge skipped",
     "participant 'HESTA' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'HESTA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Hana Ventures' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
@@ -77884,16 +78516,6 @@
     "participant 'Sequoia India' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Sierra Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round airwallex-2020-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round archistar-2021-april-financing (Archistar) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round brighte-2018-series-b (Brighte) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round brighte-2020-series-c (Brighte) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
-    "participant 'Skip Capital' for round kimia-2026-seed-announcement (Kimia) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2019-series-a (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
