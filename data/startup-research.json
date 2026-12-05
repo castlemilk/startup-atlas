@@ -29329,35 +29329,167 @@
       "founders": [
         {
           "name": "Jeremy Johnson",
-          "source": "https://en.wikipedia.org/wiki/Andela"
+          "source": "https://www.andela.com/newsroom/how-andela-transformed-tech-hiring-in-10-years"
         },
         {
           "name": "Iyinoluwa Aboyeji",
-          "source": "https://en.wikipedia.org/wiki/Andela"
+          "source": "https://www.andela.com/newsroom/how-andela-transformed-tech-hiring-in-10-years"
         },
         {
           "name": "Nadayar Enegesi",
-          "source": "https://en.wikipedia.org/wiki/Andela"
+          "source": "https://www.andela.com/newsroom/how-andela-transformed-tech-hiring-in-10-years"
         },
         {
           "name": "Brice Nkengsa",
-          "source": "https://en.wikipedia.org/wiki/Andela"
+          "source": "https://www.andela.com/newsroom/how-andela-transformed-tech-hiring-in-10-years"
         },
         {
           "name": "Ian Carnevale",
-          "source": "https://en.wikipedia.org/wiki/Andela"
+          "source": "https://www.andela.com/newsroom/how-andela-transformed-tech-hiring-in-10-years"
         },
         {
           "name": "Christina Sass",
-          "source": "https://en.wikipedia.org/wiki/Andela"
+          "source": "https://www.andela.com/newsroom/how-andela-transformed-tech-hiring-in-10-years"
         }
       ],
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Andela",
       "reviewed_at": "2026-12-05",
-      "source": "https://en.wikipedia.org/wiki/Andela",
-      "website": "https://www.andela.com"
+      "source": "https://www.andela.com/newsroom/how-andela-transformed-tech-hiring-in-10-years",
+      "website": "https://www.andela.com",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Andela)",
+          "url": "https://www.linkedin.com/company/andela/",
+          "source": "https://www.andela.com/",
+          "reviewed_at": "2026-12-05"
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-location",
+          "label": "Founding location",
+          "value": "Founded in Lagos, Nigeria, in 2014. The company subsequently adopted a fully remote operating model.",
+          "source": "https://www.andela.com/newsroom/notes-from-the-road-strengthening-partnerships-and-connecting-with-talent-in-kenya-and-egypt",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "historic-headquarters",
+          "label": "Historical headquarters",
+          "value": "IFC’s 2015 disclosure identifies New York City as the headquarters and Lagos as an operating location. The current company describes a distributed organisation; this does not establish a current operating headquarters.",
+          "source": "https://disclosures.ifc.org/project-detail/SII/37243/esip-learn-capital-coinvestment-fund",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "seed-financing-disclosure",
+          "label": "2014 seed financing disclosure",
+          "value": "IFC’s later investment disclosure reports a $3.5 million seed equity round in 2014. An exact announcement date has not been verified.",
+          "source": "https://disclosures.ifc.org/project-detail/SII/37243/esip-learn-capital-coinvestment-fund",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "seed-filing",
+          "label": "September 2014 US offering filing",
+          "value": "Form D reported US$307,500 sold out of a US$3.5 million offering as of filing. It is neither the final seed proceeds nor an additional round.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1615306/000161910114000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "series-a-financing-disclosure",
+          "label": "June 2015 Series A financing disclosure",
+          "value": "Andela’s history describes a $10 million Series A led by Spark Capital. A June 2015 Form D separately reports US$14,671,750 sold on an offering of US$15,822,000. The scopes have not been reconciled, so neither number is counted as charted Series A proceeds.",
+          "source": "https://www.andela.com/about",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "series-a-filing",
+          "label": "June 2015 US offering filing",
+          "value": "Form D is a notice of an offering, not an independent second funding round; its sold figure is a filing-date disclosure.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1615306/000161530615000001/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-05"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "andela-2016-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-06-16",
+          "amount": 24000000,
+          "currency": "USD",
+          "amount_text": "US$24 million",
+          "source": "https://www.prnewswire.com/news-releases/andela-raises-24-million-led-by-chan-zuckerberg-initiative-to-mobilize-africas-top-engineering-talent-300285656.html",
+          "note": "Rounded issuer-announced round amount and date. Form D filed on the same day reports US$23,920,152 sold; it is not added to the announced amount.",
+          "lead_investor": "Chan Zuckerberg Initiative",
+          "participants": [
+            "GV",
+            "Spark Capital",
+            "Omidyar Network",
+            "Learn Capital",
+            "CRE Ventures"
+          ]
+        },
+        {
+          "id": "andela-2017-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-10-10",
+          "amount": 40000000,
+          "currency": "USD",
+          "amount_text": "US$40 million",
+          "source": "https://www.prnewswire.com/news-releases/andela-raises-40m-to-connect-africas-engineering-talent-with-global-technology-companies-300533747.html",
+          "note": "Rounded issuer-announced round amount and date. October 2017 Form D/A reports US$39,999,996 sold; it is not an additional round. The $80 million figure in the corporate timeline is cumulative.",
+          "lead_investor": "CRE Venture Capital",
+          "participants": [
+            "DBL Partners",
+            "Amplo",
+            "Salesforce Ventures",
+            "TLcom Capital",
+            "Chan Zuckerberg Initiative",
+            "GV",
+            "Spark Capital"
+          ]
+        },
+        {
+          "id": "andela-2019-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2019-01-23",
+          "amount": 100000000,
+          "currency": "USD",
+          "amount_text": "US$100 million",
+          "source": "https://www.generationim.com/media/oaffuo0q/press-release-andela230119pdf.pdf#page=1",
+          "note": "Rounded contemporaneous announcement, not the September reference in the later marketing timeline. January 2019 Form D reports US$99,759,925 sold; it is not added to the US$100 million round.",
+          "lead_investor": "Generation Investment Management",
+          "participants": [
+            "Chan Zuckerberg Initiative",
+            "GV",
+            "Spark Capital",
+            "CRE Venture Capital"
+          ]
+        },
+        {
+          "id": "andela-2021-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2021-09-29",
+          "amount": 200000000,
+          "currency": "USD",
+          "amount_text": "US$200 million",
+          "valuation": 1500000000,
+          "valuation_currency": "USD",
+          "source": "https://www.andela.com/newsroom/andela-announces-200m-investment-led-by-softbank",
+          "note": "Issuer-announced amount and date; Preqin corroborates USD. US$1.5 billion is the valuation reported at this round, not proceeds or a current valuation.",
+          "lead_investor": "SoftBank Vision Fund 2",
+          "participants": [
+            "Whale Rock",
+            "Generation Investment Management",
+            "Chan Zuckerberg Initiative",
+            "Spark Capital"
+          ]
+        }
+      ]
     },
     {
       "description": "Andera is an AI-native internal audit platform whose AI agents automate SOX and controls testing end to end — fetching evidence from spreadsheets, PDFs, emails and other sources, running control tests and producing audit-ready workpapers — for internal audit teams and public accounting firms, including Fortune 500 companies; accounting firm RSM US has built Andera into its internal audit platform. It later expanded into Andera GRC, a connected system of record for risks, controls and evidence. Andera raised a $37M Series A led by Lightspeed Venture Partners, with Bain Capital Ventures, A* and Pear VC participating, following an A*-led seed.",
