@@ -27000,6 +27000,13 @@
           "value": "9fin disclosed its first employee secondary in July 2026, offering employees liquidity in vested shares. The amount of the secondary and the fresh-capital split were not disclosed in the sources reviewed; this is not an additional funding round.",
           "source": "https://9fin.com/insights/9fins-first-secondary-share-sale",
           "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "series-c-primary-allotment-2026-03-20",
+          "label": "Series C primary cash allotment",
+          "value": "The SH01 filed 2 April records 2,372,086 new Series C preferred shares allotted for cash on 20 March 2026 at £53.38309 paid per share. This implies £126,629,280.43 gross for this allotment only, before costs. It is not a second round or a reconciliation of the announced Series C amount or employee secondary.",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/10451957/filing-history/MzUxNDEzNjY3MGFkaXF6a2N4/document#page=1",
+          "reviewed_at": "2026-12-05"
         }
       ],
       "socials": [],
@@ -129038,9 +129045,8 @@
       "id": "9fin-2024-series-b",
       "stage": "Series B",
       "announced_on": "2024-12-02",
-      "amount_text": "$50 million reported in the issuer announcement",
       "source": "https://9fin.com/insights/9fin-raises-50m-build-generation-debt-capital-markets-technology",
-      "note": "The explicit currency code was not established in the cited sources; excluded from comparable funding totals.",
+      "note": "The issuer announced the round on 2 December 2024. Highland Europe's deal counsel confirmed US dollars and described it as new funding on 3 December 2024: https://www.osborneclarke.com/news/highland-europe-leads-series-b-funding-round-raising-us50m-9fin.",
       "stage_normalised": "Series B",
       "lead_investor": "Highland Europe",
       "participants": [
@@ -129049,7 +129055,9 @@
         "Seedcamp",
         "500 Startups",
         "Ilavska Vuillermoz Capital"
-      ]
+      ],
+      "amount": 50000000,
+      "currency": "USD"
     },
     {
       "startup_id": "startup:9fin",
@@ -129058,7 +129066,7 @@
       "announced_on": "2026-03-31",
       "amount_text": "$170 million reported in the issuer announcement",
       "source": "https://9fin.com/insights/9fin-raises-170m-to-lead-ai-transformation-of-debt-markets",
-      "note": "The company reported a separate $1.3 billion valuation. Its later employee-secondary disclosure does not establish a fresh-capital split: https://9fin.com/insights/9fins-first-secondary-share-sale. Excluded from comparable funding totals.",
+      "note": "The company reported a separate $1.3 billion valuation. Its later employee-secondary disclosure does not establish a fresh-capital split: https://9fin.com/insights/9fins-first-secondary-share-sale. Excluded from comparable funding totals. A separate Companies House return documents a cash allotment of Series C preferred shares on 20 March; its proceeds are not presented as the total announced round.",
       "stage_normalised": "Series C",
       "lead_investor": "HarbourVest",
       "participants": [
