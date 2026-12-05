@@ -160,9 +160,19 @@ class DraperRealDataTests(unittest.TestCase):
                  if e['kind'] == 'member_of_network']
         self.assertEqual({(e['from'], e['to']) for e in edges},
                          {(entity_id, DVN) for entity_id in DRAPERS})
+        # Edge last_verified tracks each member's own reviewed_at: the F4
+        # sweep of 2026-12-05 re-stamped Associates and B1, while Draper
+        # Startup House's domain is a parked lander and could not be
+        # re-verified, so its edge keeps the 2026-12-02 date.
+        expected_verified = {
+            'partner:draper-associates': '2026-12-05',
+            'partner:draper-b1': '2026-12-05',
+            'partner:draper-startup-house': '2026-12-02',
+        }
         for edge in edges:
             self.assertTrue(edge['source'].startswith('https://'))
-            self.assertEqual(edge['last_verified'], '2026-12-02')
+            self.assertEqual(edge['last_verified'],
+                             expected_verified[edge['from']])
 
     def test_queue_proposals_rejected(self):
         queue = data('review-queue.json')
