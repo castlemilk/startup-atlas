@@ -672,6 +672,13 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:alphin']['former_names'], ['Freachly'])
         self.assertNotIn('website_history', entities['startup:alphin'])
+        # Attio's former name (#68): GTM Unpacked's source-backed case
+        # states 'Attio began as Fundstack' and records Fundstack's
+        # customers moving across to Attio — no former website is
+        # asserted.
+        self.assertEqual(
+            entities['startup:attio']['former_names'], ['Fundstack'])
+        self.assertNotIn('website_history', entities['startup:attio'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
