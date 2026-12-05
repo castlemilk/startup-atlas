@@ -26979,7 +26979,29 @@
       "founded_year": 2016,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "global-headquarters",
+          "label": "Global headquarters",
+          "value": "London, United Kingdom",
+          "source": "https://www.9fin.com/insights/9fin-appoints-amit-lalwani-as-chief-revenue-officer",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "seed-share-allotment-2019",
+          "label": "2019 seed share allotment",
+          "value": "A Companies House return records 488,231 Seed Ordinary shares allotted for cash between 9 and 23 July 2019. This filing is not a full round total or a round announcement date.",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/10451957/filing-history/MzI0NzgzNDc4M2FkaXF6a2N4/document#page=1",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "employee-secondary-2026",
+          "label": "Employee secondary share sale",
+          "value": "9fin disclosed its first employee secondary in July 2026, offering employees liquidity in vested shares. The amount of the secondary and the fresh-capital split were not disclosed in the sources reviewed; this is not an additional funding round.",
+          "source": "https://9fin.com/insights/9fins-first-secondary-share-sale",
+          "reviewed_at": "2026-12-05"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -52286,6 +52308,110 @@
     },
     {
       "from": "partner:seedcamp",
+      "to": "startup:9fin",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://9fin.com/insights/9fin-raises-170m-to-lead-ai-transformation-of-debt-markets",
+      "round_id": "9fin-2026-series-c",
+      "validity": {
+        "valid_from": "2026-03-31",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:seedcamp",
+      "to": "startup:9fin",
+      "kind": "participated_in",
+      "description": "Participated in Series A+ round",
+      "source": "https://9fin.com/insights/9fin-raises-23-million-series-a",
+      "round_id": "9fin-2022-series-a-plus",
+      "validity": {
+        "valid_from": "2022-12-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:seedcamp",
+      "to": "startup:9fin",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://9fin.com/insights/9fin-raises-50m-build-generation-debt-capital-markets-technology",
+      "round_id": "9fin-2024-series-b",
+      "validity": {
+        "valid_from": "2024-12-02",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:seedcamp",
+      "to": "startup:9fin",
+      "kind": "participated_in",
+      "description": "Participated in Pre-seed round",
+      "source": "https://seedcamp.com/views/on-the-journey-with-9fin-from-day-one-to-their-50m-series-b/",
+      "round_id": "9fin-2017-pre-seed",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:seedcamp",
       "to": "startup:revolut",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -52887,6 +53013,84 @@
       "round_id": "1password-2021-series-b",
       "validity": {
         "valid_from": "2021-07-27",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:9fin",
+      "kind": "led_round",
+      "description": "Led Series A+ round",
+      "source": "https://9fin.com/insights/9fin-raises-23-million-series-a",
+      "round_id": "9fin-2022-series-a-plus",
+      "validity": {
+        "valid_from": "2022-12-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:9fin",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://9fin.com/insights/9fin-raises-170m-to-lead-ai-transformation-of-debt-markets",
+      "round_id": "9fin-2026-series-c",
+      "validity": {
+        "valid_from": "2026-03-31",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:9fin",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://9fin.com/insights/9fin-raises-50m-build-generation-debt-capital-markets-technology",
+      "round_id": "9fin-2024-series-b",
+      "validity": {
+        "valid_from": "2024-12-02",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -128781,6 +128985,83 @@
       "stage_normalised": "Series B"
     },
     {
+      "startup_id": "startup:9fin",
+      "id": "9fin-2017-pre-seed",
+      "stage": "Pre-seed",
+      "source": "https://seedcamp.com/views/on-the-journey-with-9fin-from-day-one-to-their-50m-series-b/",
+      "note": "Seedcamp retrospectively reports writing its pre-seed cheque in March 2017. The amount, close and contemporaneous announcement date were not established.",
+      "stage_normalised": "Pre-Seed",
+      "participants": [
+        "Seedcamp"
+      ]
+    },
+    {
+      "startup_id": "startup:9fin",
+      "id": "9fin-2021-series-a",
+      "stage": "Series A",
+      "announced_on": "2021-10-13",
+      "amount": 8000000,
+      "currency": "GBP",
+      "source": "https://www.redalpine.com/post/redalpine-kicks-off-new-fund-and-leads-8m-series-a-in-9fin",
+      "note": "Announcement by the lead investor; a round amount, not lifetime funding.",
+      "stage_normalised": "Series A",
+      "lead_investor": "Redalpine"
+    },
+    {
+      "startup_id": "startup:9fin",
+      "id": "9fin-2022-series-a-plus",
+      "stage": "Series A+",
+      "announced_on": "2022-12-09",
+      "amount_text": "$23 million reported in the issuer announcement",
+      "source": "https://9fin.com/insights/9fin-raises-23-million-series-a",
+      "note": "Preserve the separately announced Series A+ and the issuer label. Explicit currency and overlap with prior financing were not established; excluded from comparable funding totals.",
+      "stage_normalised": "Series A",
+      "lead_investor": "Spark Capital",
+      "participants": [
+        "Redalpine",
+        "AI Seed",
+        "Seedcamp",
+        "500 Startups",
+        "Ilavska Vuillermoz Capital"
+      ]
+    },
+    {
+      "startup_id": "startup:9fin",
+      "id": "9fin-2024-series-b",
+      "stage": "Series B",
+      "announced_on": "2024-12-02",
+      "amount_text": "$50 million reported in the issuer announcement",
+      "source": "https://9fin.com/insights/9fin-raises-50m-build-generation-debt-capital-markets-technology",
+      "note": "The explicit currency code was not established in the cited sources; excluded from comparable funding totals.",
+      "stage_normalised": "Series B",
+      "lead_investor": "Highland Europe",
+      "participants": [
+        "Spark Capital",
+        "Redalpine",
+        "Seedcamp",
+        "500 Startups",
+        "Ilavska Vuillermoz Capital"
+      ]
+    },
+    {
+      "startup_id": "startup:9fin",
+      "id": "9fin-2026-series-c",
+      "stage": "Series C",
+      "announced_on": "2026-03-31",
+      "amount_text": "$170 million reported in the issuer announcement",
+      "source": "https://9fin.com/insights/9fin-raises-170m-to-lead-ai-transformation-of-debt-markets",
+      "note": "The company reported a separate $1.3 billion valuation. Its later employee-secondary disclosure does not establish a fresh-capital split: https://9fin.com/insights/9fins-first-secondary-share-sale. Excluded from comparable funding totals.",
+      "stage_normalised": "Series C",
+      "lead_investor": "HarbourVest",
+      "participants": [
+        "CPP Investments",
+        "Highland Europe",
+        "Spark Capital",
+        "Redalpine",
+        "Seedcamp"
+      ]
+    },
+    {
       "startup_id": "startup:a-cloud-guru",
       "id": "a-cloud-guru-2017-series-a",
       "stage": "Series A",
@@ -133175,6 +133456,41 @@
       "kind": "funding"
     },
     {
+      "startup_id": "startup:9fin",
+      "title": "9fin — Series C",
+      "url": "https://9fin.com/insights/9fin-raises-170m-to-lead-ai-transformation-of-debt-markets",
+      "published_on": "2026-03-31",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:9fin",
+      "title": "9fin — Series A+",
+      "url": "https://9fin.com/insights/9fin-raises-23-million-series-a",
+      "published_on": "2022-12-09",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:9fin",
+      "title": "9fin — Series B",
+      "url": "https://9fin.com/insights/9fin-raises-50m-build-generation-debt-capital-markets-technology",
+      "published_on": "2024-12-02",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:9fin",
+      "title": "9fin — Pre-seed",
+      "url": "https://seedcamp.com/views/on-the-journey-with-9fin-from-day-one-to-their-50m-series-b/",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:9fin",
+      "title": "9fin — Series A",
+      "url": "https://www.redalpine.com/post/redalpine-kicks-off-new-fund-and-leads-8m-series-a-in-9fin",
+      "published_on": "2021-10-13",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:a-cloud-guru",
       "title": "Pluralsight announces agreement to acquire A Cloud Guru",
       "url": "https://www.pluralsight.com/newsroom/press-releases/pluralsight-and-a-cloud-guru",
@@ -135998,6 +136314,8 @@
     "lead_investor 'Greenoaks' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Growth Equity at Goldman Sachs Alternatives' for round aidoc-2026-series-e (Aidoc) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hana Ventures' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'HarbourVest' for round 9fin-2026-series-c (9fin) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Highland Europe' for round 9fin-2024-series-b (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hostplus' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; led_round edge skipped",
@@ -136030,6 +136348,7 @@
     "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Redalpine' for round 9fin-2021-series-a (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2023-series-a (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
@@ -136077,9 +136396,12 @@
     "participant '1835i Ventures' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2021-series-e1 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant '500 Startups' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
+    "participant '500 Startups' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'AC Ventures' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'AI Seed' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'ALDI South Group' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -136167,6 +136489,7 @@
     "participant 'CM Equity' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'CP Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'CPP Investments' for round 9fin-2026-series-c (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'CRE Venture Capital' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'CRE Ventures' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'CVS Health Ventures' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
@@ -136283,6 +136606,7 @@
     "participant 'Hermitage Capital' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'High-Tech Gründerfonds' for round aignostics-2020-seed (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'High-Tech Gründerfonds' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
+    "participant 'Highland Europe' for round 9fin-2026-series-c (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse Capital' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse Capital' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -136309,6 +136633,8 @@
     "participant 'Hyundai Motor Group' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'ICT Capital' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ilavska Vuillermoz Capital' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ilavska Vuillermoz Capital' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
@@ -136437,6 +136763,9 @@
     "participant 'RTP Global' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Rando Ventures Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'Redalpine' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
+    "participant 'Redalpine' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
+    "participant 'Redalpine' for round 9fin-2026-series-c (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round attio-2025-series-b (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Redpoint Ventures' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",

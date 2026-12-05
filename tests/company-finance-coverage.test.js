@@ -381,3 +381,21 @@ test('location review rejects invalid overlay shape and duplicate startup IDs', 
   assert.throws(() => locationReview({entities:[entity]},{}), /research overlay/);
   assert.throws(() => locationReview({entities:[entity,entity]},{startups:[]}), /Duplicate startup ID/);
 });
+
+test('9fin keeps verified London HQ, priced Series A, and early/secondary evidence distinct', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:9fin';
+  const record = graph.entities.find(entity => entity.id === id);
+  const rounds = graph.funding_rounds.filter(event => event.startup_id === id);
+  const coverage = inventory(graph).get(id);
+  assert.equal(coverage.country, 'GB');
+  assert.deepEqual(coverage.currencies, ['GBP']);
+  assert.deepEqual(rounds.filter(event => comparableEvent(event, 'funding')).map(
+    ({id, amount, currency, announced_on}) => [id, amount, currency, announced_on]
+  ), [['9fin-2021-series-a', 8_000_000, 'GBP', '2021-10-13']]);
+  assert.equal(rounds.length, 5);
+  assert.ok(!rounds[0].announced_on);
+  assert.ok(rounds.slice(2).every(event => event.amount_text && !event.amount && !event.currency));
+  assert.ok(record.profile_facts.some(fact => fact.key === 'seed-share-allotment-2019'));
+  assert.ok(record.profile_facts.some(fact => fact.key === 'employee-secondary-2026'));
+});
