@@ -351,6 +351,20 @@ as a fallback. The already-reviewed funding records and source links
 remain intact. Use independently permitted issuer distribution or investor
 sources for future review; do not infer that district awards are company funding.
 
+### Funding investor name reconciliation
+
+A verified round can be visible on a profile while its investor is absent
+from the graph. Check the generated unmatched-funder warnings against existing
+canonical partner records before creating a new lead. For example, the
+[firm's own website](https://www.usv.com/) identifies USV as Union Square
+Ventures, and its [Daybreak Health portfolio record](https://www.usv.com/portfolio/company/daybreakhealth)
+confirms the investor relationship independently of the held company domain.
+Record the exact reviewed alias rather than creating a second partner or
+matching a substring. Rebuild the identity registry before generating the
+graph. Compare exact round IDs, roles and source URLs before and after; do
+not treat a restored relationship as a new round or permission to crawl an
+otherwise held source.
+
 ### Branded artwork in company navigation
 
 With explicitly enabled company logo capture, placement in a header or nav is

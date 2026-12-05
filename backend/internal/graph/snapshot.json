@@ -2732,7 +2732,9 @@
     {
       "id": "partner:usv",
       "canonical_id": "partner:usv",
-      "aliases": [],
+      "aliases": [
+        "Union Square Ventures"
+      ],
       "kind": "partner",
       "name": "USV",
       "summary": "New York venture capital firm investing from the earliest stages and supporting founders across markets. Raised a $900M fund cycle in October 2026.",
@@ -37206,6 +37208,84 @@
     },
     {
       "from": "partner:usv",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series A-1 round",
+      "source": "https://www.abridge.com/press-release/abridge-secures-12-5m-in-funding-and-launches-enterprise-solution-to-combat-physician-burnout-in-healthcare-and-help-patients-stay-on-top-of-their-health",
+      "round_id": "abridge-2022-series-a-1",
+      "validity": {
+        "valid_from": "2022-08-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:usv",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.abridge.com/press-release/series-c-150",
+      "round_id": "abridge-2024-series-c",
+      "validity": {
+        "valid_from": "2024-02-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:usv",
+      "to": "startup:abridge",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.usv.com/writing/announcing-abridge",
+      "round_id": "abridge-seed",
+      "validity": {
+        "valid_from": "2019-07-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:usv",
       "to": "startup:alqem",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -37382,6 +37462,32 @@
     {
       "from": "partner:usv",
       "to": "startup:cactos",
+      "kind": "led_round",
+      "description": "Led Funding round (stage undisclosed) round",
+      "source": "https://tesi.fi/en/news-item/cactos-growth-funding/",
+      "round_id": "cactos-2026-expansion-round",
+      "validity": {
+        "valid_from": "2026-06-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:usv",
+      "to": "startup:cactos",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.usv.com/portfolio/company/cactos",
@@ -37403,6 +37509,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:usv",
+      "to": "startup:cactos",
+      "kind": "participated_in",
+      "description": "Participated in Funding round (stage undisclosed) round",
+      "source": "https://cactos.com/news/renowned-us-fund-invests-in-finland-for-the-first-time",
+      "round_id": "cactos-2025-equity-round",
+      "validity": {
+        "valid_from": "2025-01-31",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:usv",
@@ -37632,6 +37764,32 @@
     {
       "from": "partner:usv",
       "to": "startup:daybreak-health",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
+      "round_id": "daybreak-health-2023-series-b",
+      "validity": {
+        "valid_from": "2023-08-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:usv",
+      "to": "startup:daybreak-health",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.usv.com/portfolio/company/daybreakhealth",
@@ -37678,6 +37836,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:usv",
+      "to": "startup:floodmapp",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.floodmapp.com/post/union-square-ventures-leads-floodmapp-s-6m-seed-round",
+      "round_id": "floodmapp-2022-02-seed",
+      "validity": {
+        "valid_from": "2022-02-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:usv",
@@ -76684,9 +76868,6 @@
     "lead_investor 'Tencent' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Touring Capital' for round blinq-2025-series-a (Blinq) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Union Square Ventures' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Union Square Ventures' for round daybreak-health-2023-series-b (Daybreak Health) has no matching partner lead; led_round edge skipped",
-    "lead_investor 'Union Square Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vesalius Biocapital III' for round catalym-2020-series-b (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vitruvian Partners' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
@@ -77166,10 +77347,6 @@
     "participant 'Ultratech Capital Partners' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Ultratech Capital Partners' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'UniSuper' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
-    "participant 'Union Square Ventures' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
-    "participant 'Union Square Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
-    "participant 'Union Square Ventures' for round abridge-seed (Abridge) has no matching partner lead; participated_in edge skipped",
-    "participant 'Union Square Ventures' for round cactos-2025-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'University of New South Wales' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",

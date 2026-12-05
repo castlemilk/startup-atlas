@@ -283,6 +283,40 @@ class GraphTests(unittest.TestCase):
             edge=next(edge for edge in result['edges'] if edge['kind']==kind)
             self.assertEqual(edge['validity'],{'valid_from':'2025-03-04','valid_to':None,
                                                'status':'historical','superseded_by':None})
+    def test_reviewed_usv_alias_keeps_funding_edges_on_canonical_partner(self):
+        snapshot = json.loads((ROOT / 'data' / 'graph.json').read_text())
+        by_id = {item['id']: item for item in snapshot['entities']}
+        self.assertNotIn('partner:union-square-ventures', by_id)
+        self.assertIn('Union Square Ventures', by_id['partner:usv']['aliases'])
+        rounds = {item['id']: item for item in snapshot['funding_rounds']}
+        expected = {
+            'abridge-2022-series-a-1': ('startup:abridge', 'participated_in'),
+            'abridge-2024-series-c': ('startup:abridge', 'participated_in'),
+            'abridge-seed': ('startup:abridge', 'participated_in'),
+            'cactos-2026-expansion-round': ('startup:cactos', 'led_round'),
+            'cactos-2025-equity-round': ('startup:cactos', 'participated_in'),
+            'daybreak-health-2023-series-b': ('startup:daybreak-health', 'led_round'),
+            'floodmapp-2022-02-seed': ('startup:floodmapp', 'led_round'),
+        }
+        for round_id, (startup_id, kind) in expected.items():
+            with self.subTest(round_id=round_id):
+                matches = [
+                    e for e in snapshot['edges']
+                    if e['from'] == 'partner:usv' and e['to'] == startup_id
+                    and e['kind'] == kind and e.get('round_id') == round_id
+                ]
+                self.assertEqual(len(matches), 1)
+                self.assertEqual(matches[0]['source'], rounds[round_id]['source'])
+        self.assertTrue(any(
+            e['from'] == 'partner:lightspeed' and e['to'] == 'startup:daybreak-health'
+            and e['kind'] == 'led_round' and e.get('round_id') == 'daybreak-health-2022-series-a'
+            for e in snapshot['edges']
+        ))
+        self.assertTrue(any(
+            e['from'] == 'partner:usv' and e['to'] == 'startup:daybreak-health'
+            and e['kind'] == 'listed_in_portfolio' for e in snapshot['edges']
+        ))
+
     def test_event_on_round_edges_are_historical_without_an_invented_date(self):
         # A round dated only at year or year-month precision in the
         # separately sourced event_on is still a completed event once
