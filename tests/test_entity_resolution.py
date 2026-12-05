@@ -653,6 +653,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:loam-bio']['former_names'], ['Soil Carbon Co'])
         self.assertNotIn('website_history', entities['startup:loam-bio'])
+        # ablefy's former name (#68): the company's own press release
+        # 'Aus elopage wird ablefy' states elopage is now ablefy —
+        # no former website is asserted.
+        self.assertEqual(
+            entities['startup:ablefy']['former_names'], ['elopage'])
+        self.assertNotIn('website_history', entities['startup:ablefy'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
