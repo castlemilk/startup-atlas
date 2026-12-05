@@ -4433,15 +4433,17 @@
           "announced_on": "2020-04-14",
           "amount": 8000000,
           "currency": "AUD",
-          "note": "Dated Tenacious investment note names Tenacious Ventures and Grok Ventures as co-leads. Transaction counsel corroborates AUD and names Rampersand, Giant Leap and Eleanor Ventures. Date is public investor reporting, not legal close. The single lead_investor field records Tenacious Ventures; co-lead Grok Ventures is listed first among participants.",
+          "note": "Dated Tenacious investment note names Tenacious Ventures and Grok Ventures as co-leads; Rampersand independently confirms (https://rampersand.vc/portfolio/goterra). Transaction counsel corroborates AUD and names Rampersand, Giant Leap and Eleanor Ventures. Date is public investor reporting, not legal close.",
           "source": "https://tenacious.ventures/insights/investment-notes-goterra",
           "stage_normalised": "Series A",
-          "lead_investor": "Tenacious Ventures",
           "participants": [
-            "Grok Ventures",
             "Rampersand",
             "Giant Leap",
             "Eleanor Ventures"
+          ],
+          "lead_investors": [
+            "Tenacious Ventures",
+            "Grok Ventures"
           ]
         },
         {
@@ -14815,12 +14817,12 @@
           "currency": "AUD",
           "amount_text": "A$6 million",
           "source": "https://www.archistar.ai/blog/archistar-raises-6m-after-record-year-of-growth/",
-          "note": "Distinct from the 2020 Series A, as the issuer describes AirTree returning. The issuer names the two participants but does not designate a numbered stage in the funding release. Contemporary currency cross-check: https://www.vcbay.news/2021/04/19/ai-powered-proptech-startup-archistar-ai-secures-au-6-million-to-disrupt-the-property-industry/.",
-          "participants": [
+          "note": "Distinct from the 2020 Series A. The issuer’s summary names both investors as participating, while the announcement body and the issuer’s later recap name Skip Capital and AirTree as leads. No numbered stage is disclosed. Contemporary currency cross-check: https://www.vcbay.news/2021/04/19/ai-powered-proptech-startup-archistar-ai-secures-au-6-million-to-disrupt-the-property-industry/.",
+          "stage_normalised": "Unknown",
+          "lead_investors": [
             "Skip Capital",
             "Airtree"
-          ],
-          "stage_normalised": "Unknown"
+          ]
         },
         {
           "id": "archistar-2022-june-financing",
