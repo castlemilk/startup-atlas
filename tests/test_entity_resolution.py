@@ -721,6 +721,14 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:aave']['former_names'], ['ETHLend'])
         self.assertNotIn('website_history', entities['startup:aave'])
+        # airSlate's former name (#68): the Florida Division of
+        # Corporations name history for Airslate, Inc. records a
+        # name-change amendment filed 23 Jan 2019 whose old name was
+        # PDFFILLER, INC. — no former website is asserted, as
+        # pdffiller.com remains the pdfFiller product site.
+        self.assertEqual(
+            entities['startup:airslate']['former_names'], ['pdfFiller'])
+        self.assertNotIn('website_history', entities['startup:airslate'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
