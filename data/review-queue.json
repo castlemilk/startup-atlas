@@ -18709,10 +18709,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T20:39:39Z",
+      "decision_note": "Checked both evidence pages live: the SV Angel portfolio (full A-Z company list) contains no company named Approach - only an 'Our approach' navigation link - and the UpWest portfolio contains no Approach either. Generic-word false positive from the portfolio harvester - reject.",
       "evidence_fingerprint": "5e58bbbb0e26acf118ffcc11a43d6f2b371257a75832d9e90b141036020bf131",
       "mentions": {
         "partners": [
