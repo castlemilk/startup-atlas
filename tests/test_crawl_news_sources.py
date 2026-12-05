@@ -961,6 +961,40 @@ ADDED_NEWSROOMS = [
     # data/startup-research.json. Future frontier growth
     # depends on new startups entering the research file, as
     # the forty-fifth pass concluded.
+    # Forty-eighth #82 expansion, verified live on 2026-12-05
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): 15Five's blog
+    # Announcements listing carries dated first-party
+    # announcements, including "Dr. Jeff Smith Named 15Five CEO"
+    # (18 May 2026), "15Five Acquires Kona, the AI-Powered
+    # Manager Effectiveness Coach for Remote Managers" and
+    # "15Five Launches Kona, the AI-powered Manager Effectiveness
+    # Coach". 15Five entered the research file after the
+    # forty-fifth pass closed the first-party pool and was never
+    # pinned — the same gap shape as Kimia in the forty-sixth
+    # pass. Its /press Press Center was checked and not used: it
+    # links its press releases off-host (Business Wire), so the
+    # Announcements listing is the crawlable first-party listing.
+    # 6sense's Newsroom ("6sense Newsroom: Press Releases &
+    # Company News") carries its own dated releases, including
+    # "6sense Raises $125 Million in Series D Funding, Increases
+    # Valuation to $2.1 Billion", "6sense Secures $100 Million
+    # Revolving Debt Facility with Silicon Valley Bank" and its
+    # Breakthrough 2026 repositioning release (3 Nov 2026).
+    # Also checked in this pass and deliberately not added:
+    # Brighte (its media centre carries its funding releases but
+    # brighte.com.au sits on the #926 source-use hold pinned
+    # below), Athena Home Loans and Ascenda (both already pinned
+    # in earlier passes — Athena's /learn hub, Ascenda's
+    # PR-Newswire-only distribution), Goterra (no first-party
+    # newsroom found; the company entered voluntary
+    # administration in 2026 and creditors voted to place it in
+    # liquidation) and Appear Here (no first-party newsroom or
+    # press listing found on its own domain).
+    {'id': '15five-news', 'name': '15Five',
+     'url': 'https://www.15five.com/blog/tag/announcements'},
+    {'id': '6sense-news', 'name': '6sense',
+     'url': 'https://6sense.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
