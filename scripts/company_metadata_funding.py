@@ -832,6 +832,45 @@ def opening_issuer_round(statements, names, reviewed_round):
     return not (headline_only or corrected), corrected
 
 
+# A reported facility limit is debt context, not an equity round or a draw.
+REVOLVING_FACILITY = re.compile(
+    rf'(?P<borrower>{ISSUER_NAME})(?:, the leading platform to '
+    r'[^,.!?;]{1,100}, [^,.!?;]{1,100} and [^,.!?;]{1,100},)?'
+    r' (?:today )?announced (?:that )?it (?:has )?secured '
+    rf'(?:an? {STATED_RAISE_AMOUNT}|new debt financing totaling {STATED_RAISE_AMOUNT} comprising a)'
+    r' (?:senior secured )?revolving credit facility from '
+    r"[\w&'-]+(?: [\w&'-]+){0,9}(?: \([A-Z]{2,12}\))?"
+    r"(?:, a division of [\w&'-]+(?: [\w&'-]+){0,9})?\.",
+    re.I,
+)
+
+
+REVOLVING_FACILITY_RETRACTION = re.compile(
+    rf'(?P<borrower>{ISSUER_NAME}) (?:later )?(?:said|stated|confirmed) (?:that )?it '
+    r'(?:(?:had|has) not secured|did not secure) (?:the|that) '
+    r'(?:(?:revolving (?:credit|debt) )?facility)\.',
+    re.I,
+)
+
+
+def borrower_revolving_facility(excerpt, names):
+    """Recognize a bounded, asserted borrower statement in saved evidence."""
+    statements = [
+        ISSUER_FINANCIAL_DATELINE.sub('', ' '.join(statement.split()))
+        for statement in ISSUER_FINANCIAL_BREAK.split(excerpt)
+    ]
+    for i, wording in enumerate(statements):
+        match = REVOLVING_FACILITY.fullmatch(wording)
+        if (not match or name_key(match['borrower']) not in names
+                or prospective_clause(wording) or SEED_WIRE_CONDITION.search(wording)):
+            continue
+        following = statements[i + 1] if i + 1 < len(statements) else ''
+        correction = REVOLVING_FACILITY_RETRACTION.fullmatch(following)
+        if not correction or name_key(correction['borrower']) != name_key(match['borrower']):
+            return True
+    return False
+
+
 def issuer_financial_signals(excerpt, names):
     """Keep explicit operating and investment statements as review context."""
     signals = set()
@@ -1023,6 +1062,9 @@ def classify(excerpt, names, *, reviewed_round=None, reviewed_article=None, sear
         for pattern in (SERIES, FINANCING_ROUND) for match in pattern.finditer(clause)
     ) or opening_round or report_round
     context = [label for label, pattern in CONTEXT.items() if pattern.search(excerpt)]
+    if (not search_result and 'debt_or_secondary' not in context
+            and borrower_revolving_facility(excerpt, names)):
+        context.append('debt_or_secondary')
     if not search_result and cohort_capital_commitment(excerpt, names):
         context.append('programme_capital_commitment')
     if support:
