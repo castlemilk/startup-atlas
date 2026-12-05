@@ -7027,6 +7027,25 @@
       ]
     },
     {
+      "id": "person:iain-stewart",
+      "canonical_id": "person:iain-stewart",
+      "aliases": [],
+      "kind": "person",
+      "name": "Iain Stewart",
+      "source": "https://www.exergenics.com/about",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/iain-stewart-ex",
+          "source": "https://www.exergenics.com/about",
+          "reviewed_at": "2026-12-04"
+        }
+      ]
+    },
+    {
       "id": "person:ian-proulx",
       "canonical_id": "person:ian-proulx",
       "aliases": [],
@@ -12739,6 +12758,25 @@
           "url": "https://www.linkedin.com/in/timnorton",
           "source": "https://90seconds.com/about/",
           "reviewed_at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "person:tim-stewart",
+      "canonical_id": "person:tim-stewart",
+      "aliases": [],
+      "kind": "person",
+      "name": "Tim Stewart",
+      "source": "https://www.exergenics.com/about",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/tim-stewart-ex",
+          "source": "https://www.exergenics.com/about",
+          "reviewed_at": "2026-12-04"
         }
       ]
     },
@@ -20449,6 +20487,67 @@
       }
     },
     {
+      "id": "startup:exergenics",
+      "canonical_id": "startup:exergenics",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Exergenics",
+      "summary": "Melbourne software company that models chilled-water plants from operating data and recommends equipment staging and setpoints for data centres, hospitals and district cooling.",
+      "website": "https://www.exergenics.com/",
+      "source": "https://www.exergenics.com/about",
+      "founded_year": 2019,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://view.news.eu.nasdaq.com/view?id=bbc0bb076ffa397bfcc145515d4da612a&lang=en&src=listed",
+          "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "us-office",
+          "label": "United States office",
+          "value": "The company also lists a Los Angeles office.",
+          "source": "https://www.exergenics.com/contact",
+          "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "founding-team",
+          "label": "Founders",
+          "value": "Iain Stewart founded Exergenics in 2019 and is CEO. The issuer says Tim Stewart joined as co-founder in 2020 and is COO.",
+          "source": "https://www.exergenics.com/about",
+          "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "accelerating-commercialisation-contract",
+          "label": "Australian commercialisation grant contract",
+          "value": "The Commonwealth lists one Accelerating Commercialisation grant contract with Exergenics Trading Pty Ltd for A$721,820 including GST, which is A$656,200 excluding GST. The contract start is 21 December 2022, not an announcement or a payment date. The issuer’s footer names the same trading company; it is not the entity named in the later Munters acquisition announcement.",
+          "source": "https://www.industry.gov.au/sites/default/files/2026-02/senate-order-13-2025-calendar-year.pdf#page=36",
+          "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "munters-acquisition-agreement",
+          "label": "Pending Munters acquisition",
+          "value": "Munters announced an agreement on 2 December 2026 to acquire Exergenics Pty Ltd, subject to regulatory approval. The announcement gives no purchase price. Completion and the acquisition perimeter have not been verified; Exergenics Trading Pty Ltd is separately named in the Commonwealth grant register.",
+          "source": "https://view.news.eu.nasdaq.com/view?id=bbc0bb076ffa397bfcc145515d4da612a&lang=en&src=listed",
+          "reviewed_at": "2026-12-04"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://au.linkedin.com/company/exergenics",
+          "source": "https://www.exergenics.com/contact",
+          "reviewed_at": "2026-12-04"
+        }
+      ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
       "id": "startup:eyes-of-ai",
       "canonical_id": "startup:eyes-of-ai",
       "aliases": [],
@@ -24890,6 +24989,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:artesian",
+      "to": "startup:exergenics",
+      "kind": "participated_in",
+      "description": "Participated in Early seed backing (round stage undisclosed) round",
+      "source": "https://www.artesianinvest.com/post/exergenics-acquired-by-munters",
+      "round_id": "exergenics-artesian-early-seed-backing",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -49165,6 +49290,57 @@
       }
     },
     {
+      "from": "person:iain-stewart",
+      "to": "person:tim-stewart",
+      "kind": "co_founder",
+      "description": "Co-founder of Exergenics",
+      "source": "https://www.exergenics.com/about",
+      "startup_id": "startup:exergenics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:iain-stewart",
+      "to": "startup:exergenics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.exergenics.com/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:ian-proulx",
       "to": "person:nicholas-bagamian",
       "kind": "co_founder",
@@ -61213,6 +61389,31 @@
       }
     },
     {
+      "from": "person:tim-stewart",
+      "to": "startup:exergenics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.exergenics.com/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:timothee-peter",
       "to": "startup:atopile",
       "kind": "founded",
@@ -69501,6 +69702,29 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:exergenics",
+      "id": "exergenics-2026-vic-energytech-market-ready-support-grant",
+      "stage": "Grant award (non-equity)",
+      "stage_normalised": "Grant",
+      "announced_on": "2026-11-02",
+      "amount": 50000,
+      "currency": "AUD",
+      "amount_text": "A$50,000 excluding GST",
+      "source": "https://www.energy.vic.gov.au/about-energy/news/news-stories/energytech-sector-grants-power-victorian-innovation",
+      "note": "Victoria named Exergenics among six recipients, each awarded A$50,000 equity-free. The publication date comes from the Victorian Energy news index, not a decision or payment date. The programme briefing specifies the amount excluding GST (https://www.energy.vic.gov.au/grants/energytech-market-ready-support-2026/transcript-energytech-market-ready-support-emrs-2026-online-information-session)."
+    },
+    {
+      "startup_id": "startup:exergenics",
+      "id": "exergenics-artesian-early-seed-backing",
+      "stage": "Early seed backing (round stage undisclosed)",
+      "stage_normalised": "Unknown",
+      "source": "https://www.artesianinvest.com/post/exergenics-acquired-by-munters",
+      "participants": [
+        "Artesian"
+      ],
+      "note": "Artesian says it invested through its Clean Energy Seed Fund soon after first meeting the founder in September 2019. The first meeting is not the investment date. No exact date, amount, currency, instrument or full round was disclosed."
+    },
+    {
       "startup_id": "startup:floodmapp",
       "id": "floodmapp-2019-09-seed",
       "stage": "Seed",
@@ -72459,6 +72683,27 @@
       "title": "Evatto — Accelerator",
       "url": "https://www.startmate.com/writing/startmate-accelerator-investment-terms-101",
       "published_on": "2026-02-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:exergenics",
+      "title": "Munters announces agreement to acquire Exergenics",
+      "url": "https://view.news.eu.nasdaq.com/view?id=bbc0bb076ffa397bfcc145515d4da612a&lang=en&src=listed",
+      "published_on": "2026-12-02",
+      "kind": "acquisition"
+    },
+    {
+      "startup_id": "startup:exergenics",
+      "title": "Exergenics — Early seed backing (round stage undisclosed)",
+      "url": "https://www.artesianinvest.com/post/exergenics-acquired-by-munters",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:exergenics",
+      "title": "Exergenics — Grant award (non-equity)",
+      "url": "https://www.energy.vic.gov.au/about-energy/news/news-stories/energytech-sector-grants-power-victorian-innovation",
+      "published_on": "2026-11-02",
       "kind": "funding source"
     },
     {

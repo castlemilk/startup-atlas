@@ -70,6 +70,9 @@ STAGE_LESS_SPELLINGS = {
         'Strategic investment (stage undisclosed)',
     'Investment announcement (stage undisclosed)',
     'Acquisition-related investment (stage undisclosed)',
+    # Exergenics round added by PR #1172 (5 Dec 2026): the source states
+    # early seed backing without disclosing a stage.
+    'Early seed backing (round stage undisclosed)',
 }
 
 
