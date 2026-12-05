@@ -1790,3 +1790,130 @@ class IssuerRDAwardReplayTests(unittest.TestCase):
         self.assertTrue(all(r['review_required'] for r in candidates))
         self.assertEqual(replay(20)[0],[listing,prior,award])
         self.assertEqual(replay(2,official=False)[0],[listing,prior])
+
+
+SAMPLING_SPEC = importlib.util.spec_from_file_location(
+    'crawl_sampling_for_news_tests', ROOT / 'scripts/crawl_sampling.py')
+sampling = importlib.util.module_from_spec(SAMPLING_SPEC)
+SAMPLING_SPEC.loader.exec_module(sampling)
+
+
+class RevalidatingTransport:
+    """A Startup Daily listing that answers 304 to its stored ETag.
+
+    Records (url, kwargs) per call so tests can prove the listing was
+    revalidated conditionally and that no article request followed.
+    """
+
+    LISTING = 'https://www.startupdaily.net/topic/funding/'
+    ARTICLE = 'https://www.startupdaily.net/article/alloovium-raises'
+    ETAG = '"listing-v1"'
+    LAST_MODIFIED = 'Wed, 03 Dec 2026 00:00:00 GMT'
+
+    def __init__(self):
+        self.calls = []
+
+    def request(self, url, allowed_host=None, **kwargs):
+        self.calls.append((url, kwargs))
+        if url == self.ARTICLE:
+            body = (b'<title>Alloovium raises $500,000 seed round</title>'
+                    b'<p>Alloovium will use the funds to grow its team.</p>')
+            return 200, {'Content-Type': 'text/html'}, body, url
+        validators = kwargs.get('validators') or {}
+        if validators.get('etag') == self.ETAG:
+            return 304, {'ETag': self.ETAG}, b'', url
+        body = (f'<a href="{self.ARTICLE}">'
+                'Alloovium raises $500,000 seed round</a>').encode()
+        return (200, {'Content-Type': 'text/html', 'ETag': self.ETAG,
+                      'Last-Modified': self.LAST_MODIFIED}, body, url)
+
+
+class AlwaysNotModifiedTransport:
+    """Answers 304 even to unconditional requests (a broken server)."""
+
+    def request(self, url, allowed_host=None, **kwargs):
+        return 304, {}, b'', url
+
+
+class NewsRevalidationTests(unittest.TestCase):
+    """Issue #77: news listings revalidate with the HTTP validators
+    the sampler recorded, instead of re-downloading unchanged pages
+    and re-fetching the articles they name on every run."""
+
+    def run_news(self, transport, source_state=None):
+        args = types.SimpleNamespace(only=[], limit=0, follow=2)
+        return crawl.crawl_startup_news(
+            TRADE_REGISTRY, args, transport, startups=TRACKED,
+            source_state=source_state)
+
+    def stored_state(self):
+        return {'version': 1, 'sources': {RevalidatingTransport.LISTING: {
+            'etag': RevalidatingTransport.ETAG,
+            'last_modified': RevalidatingTransport.LAST_MODIFIED}}}
+
+    def test_unchanged_listing_is_revalidated_not_refetched(self):
+        transport = RevalidatingTransport()
+        out = self.run_news(transport, source_state=self.stored_state())
+        # One conditional request carrying both stored validators, and
+        # no article fetch at all: the unchanged listing's articles
+        # were extracted and queued by the run that recorded them.
+        self.assertEqual(transport.calls, [(
+            RevalidatingTransport.LISTING,
+            {'validators': {'etag': RevalidatingTransport.ETAG,
+                            'last_modified':
+                                RevalidatingTransport.LAST_MODIFIED}})])
+        self.assertEqual(out['candidates'], [])
+        page = out['results'][0]['pages'][0]
+        self.assertEqual(page['status'], 'ok')
+        self.assertEqual(page['http_status'], 304)
+        self.assertTrue(page['not_modified'])
+        coverage = {row['source']: row for row in out['coverage']['sources']}
+        self.assertEqual(coverage['Startup Daily']['status'], 'ok')
+
+    def test_first_run_records_validators_and_the_state_loop_closes(self):
+        transport = RevalidatingTransport()
+        out = self.run_news(transport)
+        # No state on record: the listing is fetched unconditionally
+        # (no validators kwarg) and its article is followed as before.
+        self.assertEqual(transport.calls[0],
+                         (RevalidatingTransport.LISTING, {}))
+        self.assertEqual([url for url, _ in transport.calls],
+                         [RevalidatingTransport.LISTING,
+                          RevalidatingTransport.ARTICLE])
+        self.assertEqual(len(out['candidates']), 1)
+        page = out['results'][0]['pages'][0]
+        self.assertEqual(page['http_status'], 200)
+        self.assertEqual(page['etag'], RevalidatingTransport.ETAG)
+        self.assertEqual(page['last_modified'],
+                         RevalidatingTransport.LAST_MODIFIED)
+        # The sampler folds the run into state keyed by the seed URL —
+        # the write side that makes the next run's revalidation possible.
+        state = {'version': 1, 'sources': {}}
+        sampling.record_run_outcomes(state, out['results'], out['candidates'])
+        record = state['sources'][RevalidatingTransport.LISTING]
+        self.assertEqual(record['etag'], RevalidatingTransport.ETAG)
+        self.assertEqual(record['last_modified'],
+                         RevalidatingTransport.LAST_MODIFIED)
+        # Second run with that state: one conditional request, and the
+        # sampler records it as a zero-change success, not a failure.
+        transport2 = RevalidatingTransport()
+        out2 = self.run_news(transport2, source_state=state)
+        self.assertEqual(len(transport2.calls), 1)
+        self.assertEqual(out2['candidates'], [])
+        sampling.record_run_outcomes(state, out2['results'],
+                                     out2['candidates'])
+        record = state['sources'][RevalidatingTransport.LISTING]
+        self.assertEqual(record['last_status'], 304)
+        self.assertEqual(record['consecutive_failures'], 0)
+        self.assertEqual(record['new_changed_rows_last_run'], 0)
+        self.assertEqual(record['etag'], RevalidatingTransport.ETAG)
+
+    def test_304_without_validators_is_still_an_error(self):
+        # A 304 the crawl never asked for is a server error, not a
+        # not-modified page: there are no stored validators it could
+        # be answering, and no body exists to extract.
+        out = self.run_news(AlwaysNotModifiedTransport())
+        page = out['results'][0]['pages'][0]
+        self.assertEqual(page['status'], 'skipped')
+        self.assertIn('HTTP 304', page['reason'])
+        self.assertEqual(out['candidates'], [])

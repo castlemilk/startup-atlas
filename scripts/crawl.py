@@ -2223,6 +2223,24 @@ def _coverage_ledger():
     _LEDGER=module
     return _LEDGER
 
+def _stored_validators(source_state, url):
+    """Stored HTTP validators for one source's seed URL, or None.
+
+    The read side of issue #77's revalidation pair: the sampler's
+    record_run_outcomes stores the seed page's ETag / Last-Modified in
+    the source state keyed by the seed URL, and the transport turns the
+    dict returned here into If-None-Match / If-Modified-Since. None
+    means no validators are on record, so the caller must fetch
+    unconditionally.
+    """
+    record=((source_state or {}).get('sources') or {}).get(url) or {}
+    validators={}
+    etag=record.get('etag'); last_modified=record.get('last_modified')
+    if isinstance(etag,str) and etag.strip(): validators['etag']=etag.strip()
+    if isinstance(last_modified,str) and last_modified.strip(): validators['last_modified']=last_modified.strip()
+    return validators or None
+
+
 def _apply_sampling(entries, state, key='url'):
     """Order source entries by sampler priority; returns (ordered, skipped).
 
@@ -3591,8 +3609,17 @@ def issuer_news_publication_hint(entry, startup_index, listing, article):
     return news_publication_hint(article, issuer_webpage=bool(aidoc_webpage))
 
 
-def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None):
-    """Discover dated, source-attributed candidates; never publish extracted claims."""
+def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None,source_state=None):
+    """Discover dated, source-attributed candidates; never publish extracted claims.
+
+    When ``source_state`` carries the listing's stored HTTP validators
+    (issue #77) the listing is revalidated conditionally: a 304 means
+    the listing is unchanged since the run that recorded the
+    validators, so the source yields no candidates this run — that run
+    already extracted and queued everything the listing names, and the
+    review-queue build is additive, so nothing is lost by skipping the
+    re-download and the article fetches it would have selected.
+    """
     sources=registry['sources']
     if args.only: sources=[s for s in sources if s['id'] in set(args.only)]
     if args.limit: sources=sources[:args.limit]
@@ -3603,13 +3630,28 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
     recorded_urls=_recorded_news_urls(startups)
     if progress: progress.set_total(args.mode,len(sources))
     results=[]; candidates=[]; archive_review_leads=[]
-    def fetch(url,host,*,archive=False):
+    def fetch(url,host,*,archive=False,validators=None):
         try:
-            status,headers,body,final=transport.request(url,host)
+            extra={'validators':validators} if validators else {}
+            status,headers,body,final=transport.request(url,host,**extra)
+            if status==304 and validators:
+                # Revalidation hit: report a successful not-modified
+                # fetch (no body exists to extract) so the sampler
+                # records a zero-change success and keeps the stored
+                # validators fresh for the next run.
+                page={'url':url,'final_url':final,'checked_at':utc_now(),
+                      'status':'ok','http_status':304,'not_modified':True}
+                etag,last_modified=_response_validators(headers)
+                if etag: page['etag']=etag
+                if last_modified: page['last_modified']=last_modified
+                return page
             if status!=200: raise CrawlError(f'HTTP {status}')
             ctype=headers.get('Content-Type','').lower()
             if ctype and 'html' not in ctype: raise CrawlError(f'not HTML: {ctype[:100]}')
-            page = {'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok',**extract_page(body,final)}
+            page = {'url':url,'final_url':final,'checked_at':utc_now(),'status':'ok','http_status':status,**extract_page(body,final)}
+            etag,last_modified=_response_validators(headers)
+            if etag: page['etag']=etag
+            if last_modified: page['last_modified']=last_modified
             if archive and url == final == BARAJA_NEWS_ARCHIVE:
                 page['archive_review_links'] = _baraja_archive_links(body, page)
             return page
@@ -3617,7 +3659,8 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
             return {'url':url,'checked_at':utc_now(),'status':'skipped','reason':str(exc)}
     for entry in sources:
         host=urlsplit(entry['url']).hostname
-        page=fetch(entry['url'],host,archive=entry['id']=='baraja-news'); pages=[page]; selected=[]
+        page=fetch(entry['url'],host,archive=entry['id']=='baraja-news',
+                   validators=_stored_validators(source_state,entry['url'])); pages=[page]; selected=[]
         sitemap = None
         for lead in page.pop('archive_review_links', []):
             recorded = recorded_urls.get(_canonical_recorded_url(lead['url']))
@@ -3625,7 +3668,7 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
                 'discovered_from': page['final_url'], 'checked_at': page['checked_at'],
                 'acquisition': 'issuer-embedded-archive-link', 'review_required': True,
                 'already_recorded': recorded is not None})
-        if page['status']=='ok':
+        if page['status']=='ok' and not page.get('not_modified'):
             ranked=[];seen_links=set()
             source_identity = startup_index.get(entry['name'].casefold())
             own_newsroom = (source_identity is not None
@@ -4955,7 +4998,7 @@ def main(argv=None):
                 if previous_path.exists():
                     try: previous=json.loads(previous_path.read_text(encoding='utf-8'))
                     except (OSError,ValueError): previous=None
-                data=crawl_startup_news(json.loads(STARTUP_NEWS_SOURCES.read_text(encoding='utf-8')),args,transport,progress=reporter,startups=json.loads((ROOT/'data/startup-research.json').read_text(encoding='utf-8'))['startups'],previous=previous)
+                data=crawl_startup_news(json.loads(STARTUP_NEWS_SOURCES.read_text(encoding='utf-8')),args,transport,progress=reporter,startups=json.loads((ROOT/'data/startup-research.json').read_text(encoding='utf-8'))['startups'],previous=previous,source_state=source_state)
             elif args.mode=='profiles': data=crawl_profiles(catalogue,args,transport,source_state=source_state,progress=reporter)
             elif args.mode=='company-profiles': data=crawl_company_profiles(json.loads((ROOT/'data/startup-research.json').read_text(encoding='utf-8'))['startups'],args,transport)
             elif args.mode=='portraits': data=crawl_portraits(args,transport,progress=reporter)
