@@ -693,6 +693,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:accelo']['former_names'], ['AffinityLive'])
         self.assertNotIn('website_history', entities['startup:accelo'])
+        # AMBOSS's former name (#68): AMBOSS's own blog states the
+        # platform 'was launched in 2012 under Miamed GmbH in
+        # Germany' — no former website is asserted.
+        self.assertEqual(
+            entities['startup:amboss']['former_names'], ['Miamed'])
+        self.assertNotIn('website_history', entities['startup:amboss'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
