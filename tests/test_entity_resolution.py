@@ -699,6 +699,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:amboss']['former_names'], ['Miamed'])
         self.assertNotIn('website_history', entities['startup:amboss'])
+        # Aaptiv's former name (#68): the company's own 3 Nov 2016
+        # press release announces the company-wide rebrand from
+        # Skyfit to Aaptiv — no former website is asserted.
+        self.assertEqual(
+            entities['startup:aaptiv']['former_names'], ['Skyfit'])
+        self.assertNotIn('website_history', entities['startup:aaptiv'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
