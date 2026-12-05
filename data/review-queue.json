@@ -2,6 +2,97 @@
   "version": 1,
   "entries": [
     {
+      "id": "fact:100:series-c:15000000",
+      "kind": "fact",
+      "subject": "startup:100",
+      "subject_key": "100:series-c:15000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.startupdaily.net/topic/funding/",
+        "https://www.startupdaily.net/topic/funding/online-estate-planner-safewill-raises-15-million-series-c/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-05T21:15:58Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "fc6f8b4acb0f3148578b265dc406ad920bcfcf746069be2335adb6f9480d50aa",
+      "draft_round": {
+        "startup": "100",
+        "amount": 15000000,
+        "currency": null,
+        "stage": "Series C",
+        "date": "2026-11-25",
+        "date_basis": "article-publication",
+        "source_url": "https://www.startupdaily.net/topic/funding/online-estate-planner-safewill-raises-15-million-series-c/"
+      }
+    },
+    {
+      "id": "fact:100:series-c:183000000",
+      "kind": "fact",
+      "subject": "startup:100",
+      "subject_key": "100:series-c:183000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.startupdaily.net/topic/funding/",
+        "https://www.startupdaily.net/topic/funding/kiwi-proptech-builds-record-a183-million-series-c/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-05T21:15:58Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "eb904a839273398bb90d8376c752dabccad21a508177d374b8b2261addc1203b",
+      "draft_round": {
+        "startup": "100",
+        "amount": 183000000,
+        "currency": "AUD",
+        "stage": "Series C",
+        "date": "2026-12-02",
+        "date_basis": "article-publication",
+        "source_url": "https://www.startupdaily.net/topic/funding/kiwi-proptech-builds-record-a183-million-series-c/"
+      }
+    },
+    {
+      "id": "fact:100:unknown:75000000",
+      "kind": "fact",
+      "subject": "startup:100",
+      "subject_key": "100:unknown:75000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.procore.com/press",
+        "https://www.procore.com/press/procore-closes-75m-funding"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-05T21:15:58Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "bda825f2e38e34f1d07ccbc14c271ecb374499eee4438b30ba70f353263e7e15",
+      "draft_round": {
+        "startup": "100",
+        "amount": 75000000,
+        "currency": null,
+        "stage": null,
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.procore.com/press/procore-closes-75m-funding",
+        "lead_investor": "Tiger Global Management",
+        "lead_investors": [
+          "Tiger Global Management",
+          "Tiger Global"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
       "id": "fact:advanced-navigation:series-c:110000000",
       "kind": "fact",
       "subject": "startup:advanced-navigation",
@@ -473,6 +564,68 @@
         "stage": "Series H",
         "date": "2026-11-23",
         "source_url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion"
+      }
+    },
+    {
+      "id": "fact:aiven:series-c:100000000",
+      "kind": "fact",
+      "subject": "startup:aiven",
+      "subject_key": "aiven:series-c:100000000",
+      "candidates": [],
+      "evidence": [
+        "https://aiven.io/press",
+        "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-05T21:15:58Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "91e09435288ee84e24a932fd650414406e72c30737765510eacf88581cbbc579",
+      "draft_round": {
+        "startup": "Aiven",
+        "amount": 100000000,
+        "currency": null,
+        "stage": "Series C",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+        "lead_investor": "Atomico",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:aiven:value:last-round-post-money:2000000000:undated",
+      "kind": "fact",
+      "subject": "startup:aiven",
+      "subject_key": "aiven:value:last-round-post-money:2000000000:undated",
+      "candidates": [],
+      "evidence": [
+        "https://aiven.io/press",
+        "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-05T21:15:58Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "39c5ce67685ad1813534447b2147c0360c28433804d3f64ab203f80f48c0d3ef",
+      "draft_value": {
+        "startup": "Aiven",
+        "amount": 2000000000,
+        "currency": null,
+        "date": null,
+        "event": "last_round_post_money",
+        "stage": "Series C",
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension"
       }
     },
     {
@@ -2857,6 +3010,31 @@
       "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
     },
     {
+      "id": "merge:startup:ai-intelligent-apps",
+      "kind": "merge",
+      "subject": "startup:ai-intelligent-apps",
+      "subject_key": "ai-intelligent-apps",
+      "candidates": [
+        {
+          "id": "startup:aim-intelligent-machines",
+          "score": 0.67,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.madrona.com/companies/",
+        "https://www.madrona.com/companies/ai-intelligent-apps/"
+      ],
+      "confidence": 0.67,
+      "created_at": "2026-12-05T21:15:54Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "3a7eaa31ce05df2404d9d6ae077c238c4b47ee308be1c4368390e83d200ef8a4"
+    },
+    {
       "id": "merge:startup:alloy-robotics",
       "kind": "merge",
       "subject": "startup:alloy-robotics",
@@ -2880,6 +3058,31 @@
       "decided_at": "2026-12-01T23:39:25Z",
       "decision_note": "Both evidence sources checked: Blackbird page 'Alloy Robotics' (Joe, founder; data infrastructure for robotics teams, founded via Alloy Technologies notes) and Airtree listing 'Alloy — Joe is building data infrastructure for modern robotics teams'. Same founder, same description — same company.",
       "evidence_fingerprint": "f179252582e57728a32e882066bbe7dde808035da2edaef2b05315326f324a9c"
+    },
+    {
+      "id": "merge:startup:alt-leather",
+      "kind": "merge",
+      "subject": "startup:alt-leather",
+      "subject_key": "alt-leather",
+      "candidates": [
+        {
+          "id": "startup:alt",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/alt-leather"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-05T21:15:53Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "43bddec1c4db173be0ecb4b195a99118455e734814770f10c55f0f6d57ad9718"
     },
     {
       "id": "merge:startup:amber",
@@ -3105,6 +3308,31 @@
       "evidence_fingerprint": "6496ece315fe29bb5bded12f0b8500d0281d8da348abb3f2dde99ec5e42a3bf5"
     },
     {
+      "id": "merge:startup:certa-therapeutics",
+      "kind": "merge",
+      "subject": "startup:certa-therapeutics",
+      "subject_key": "certa-therapeutics",
+      "candidates": [
+        {
+          "id": "startup:aera-therapeutics",
+          "score": 0.78,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/certa-therapeutics/"
+      ],
+      "confidence": 0.78,
+      "created_at": "2026-12-05T21:15:56Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4505db4534334bdd6cc7aa92924ff129049a1050379019774771b790f31e3fc4"
+    },
+    {
       "id": "merge:startup:chope-acquired",
       "kind": "merge",
       "subject": "startup:chope-acquired",
@@ -3128,6 +3356,31 @@
       "decided_at": "2026-12-01T23:39:25Z",
       "decision_note": "Square Peg evidence page checked: titled 'Chope (Acquired)', chope.co, SE Asia dining platform acquired by Grab in 2024 — the '-acquired' subject is the same Chope record with a status suffix, not a separate company.",
       "evidence_fingerprint": "0fb0d8c7f50ba0f8ced963a99b53d09b326ae2b14fd9bd5b7bc39e9ec20f5ecb"
+    },
+    {
+      "id": "merge:startup:cincera-therapeutics",
+      "kind": "merge",
+      "subject": "startup:cincera-therapeutics",
+      "subject_key": "cincera-therapeutics",
+      "candidates": [
+        {
+          "id": "startup:aera-therapeutics",
+          "score": 0.74,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/cincera-therapeutics/"
+      ],
+      "confidence": 0.74,
+      "created_at": "2026-12-05T21:15:56Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "62b3b332db0d901e7b5f8747f8759c6f58489c5322cf847544d2572c700f315f"
     },
     {
       "id": "merge:startup:circular",
@@ -3254,6 +3507,31 @@
       "evidence_fingerprint": "38ae58943d4cf484099fb9990bae459c85b8552ce52c849bb305c3f1811765d3"
     },
     {
+      "id": "merge:startup:general-intelligence",
+      "kind": "merge",
+      "subject": "startup:general-intelligence",
+      "subject_key": "general-intelligence",
+      "candidates": [
+        {
+          "id": "startup:airteam-aerial-intelligence",
+          "score": 0.65,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/generalintelligence"
+      ],
+      "confidence": 0.65,
+      "created_at": "2026-12-05T21:15:54Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9be5884ab4755a9392c9ef30c31122eff2def0c2b7be55b71979e57cfed05a64"
+    },
+    {
       "id": "merge:startup:gilmour-space-2",
       "kind": "merge",
       "subject": "startup:gilmour-space-2",
@@ -3302,6 +3580,56 @@
       "decided_at": "2026-11-23T10:45:38Z",
       "decision_note": "Same company: evidence page blackbird.vc/portfolio/gilmour-space-technologies is this company's portfolio listing; 'Gilmour Space Technologies' is the legal name of Gilmour Space (gspace.com).",
       "evidence_fingerprint": "e6bde730dceebfe8ffb7dbdb8c09863d2cc0c6a0391d41755409bd429fe7c592"
+    },
+    {
+      "id": "merge:startup:halter",
+      "kind": "merge",
+      "subject": "startup:halter",
+      "subject_key": "halter",
+      "candidates": [
+        {
+          "id": "startup:altera",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/halter"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-12-05T21:15:56Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "5584041112c88657ad5d9ed76d266fd720c5fe52842eaae422f9c628b8f0ea93"
+    },
+    {
+      "id": "merge:startup:kinoxis-therapeutics",
+      "kind": "merge",
+      "subject": "startup:kinoxis-therapeutics",
+      "subject_key": "kinoxis-therapeutics",
+      "candidates": [
+        {
+          "id": "startup:affinia-therapeutics",
+          "score": 0.68,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/kinoxis-therapeutics"
+      ],
+      "confidence": 0.68,
+      "created_at": "2026-12-05T21:15:55Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "f12824114aa0e8f04b9d2be55a1b935091b04fc3f985f29578fa09319aa25e73"
     },
     {
       "id": "merge:startup:lounge",
@@ -3379,6 +3707,81 @@
       "evidence_fingerprint": "b7b585ff68656a4e2c2e3088d055ca5ea8f6e5fc9991b705e1d1f96fd34634c6"
     },
     {
+      "id": "merge:startup:nrg-therapeutics",
+      "kind": "merge",
+      "subject": "startup:nrg-therapeutics",
+      "subject_key": "nrg-therapeutics",
+      "candidates": [
+        {
+          "id": "startup:aera-therapeutics",
+          "score": 0.72,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/nrg-therapeutics/"
+      ],
+      "confidence": 0.72,
+      "created_at": "2026-12-05T21:15:56Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "89b743a628373487e3d536be55e2a2fde33041e18497927888561dc64f501182"
+    },
+    {
+      "id": "merge:startup:pathios-therapeutics",
+      "kind": "merge",
+      "subject": "startup:pathios-therapeutics",
+      "subject_key": "pathios-therapeutics",
+      "candidates": [
+        {
+          "id": "startup:alethio-therapeutics",
+          "score": 0.77,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/pathios-therapeutics/"
+      ],
+      "confidence": 0.77,
+      "created_at": "2026-12-05T21:15:56Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "42b165cc7a28facd73a4fd0d87bf9544dfabe47f10a6b843281876845a7d44fa"
+    },
+    {
+      "id": "merge:startup:pheon-therapeutics",
+      "kind": "merge",
+      "subject": "startup:pheon-therapeutics",
+      "subject_key": "pheon-therapeutics",
+      "candidates": [
+        {
+          "id": "startup:aizen-therapeutics",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/pheon-therapeutics/"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-12-05T21:15:56Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b6e6ade4f6edd0168fb0a3ba4c6bef5e03445398d3f8a524776b50677e96e9b5"
+    },
+    {
       "id": "merge:startup:secure-code-warrior",
       "kind": "merge",
       "subject": "startup:secure-code-warrior",
@@ -3401,6 +3804,31 @@
       "decided_at": "2026-12-01T23:39:25Z",
       "decision_note": "Airtree evidence page checked: lists 'Secure Code Warrior' in full (Pieter, Matias and Fatemah, secure coding, Series A 2018). No evidence any company named 'Code' is the same entity — this is a substring name-similarity match only, so the merge is rejected.",
       "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
+      "id": "merge:startup:security",
+      "kind": "merge",
+      "subject": "startup:security",
+      "subject_key": "security",
+      "candidates": [
+        {
+          "id": "startup:act-security",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.madrona.com/companies/",
+        "https://www.madrona.com/companies/security/"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-05T21:15:55Z",
+      "run": "61",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9bdbe6ffec824fb522e7fbe0865ecb5f3d5247e34e171a8394bf55643c3701c9"
     },
     {
       "id": "merge:startup:totex",
@@ -23224,10 +23652,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Haatch portfolio page: 'Astral Systems' listed, founded 2021, Haatch invested 2026, MSF fusion reactor company - matches lead evidence source.",
       "evidence_fingerprint": "8b24e1848b6b73e372f0f6b2218135da0a7575ad0ff96c5fc744fef448c49a40",
       "mentions": {
         "partners": [
@@ -24632,10 +25060,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on True Ventures portfolio page: 'Audos - audos.com - AI tools for building and launching startups' listed as a portfolio company - matches lead evidence source.",
       "evidence_fingerprint": "03465b2f99fe115402288174141355f01770fc36c626b7fe79b3908e64bbfb7c",
       "mentions": {
         "partners": [
@@ -25139,10 +25567,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Lux Capital companies page (luxcapital.com/companies): 'Auris Health' listed with Lux investment 2012, founder Fred Moll, acquired by J&J 2019 - matches lead evidence source.",
       "evidence_fingerprint": "cacf24fded1c6785cd9dd472ffb110c63aaa03476b6839b4305f5739d12ac73d",
       "mentions": {
         "partners": [
@@ -25602,10 +26030,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Haatch portfolio page: 'Autonomous Minds' listed, founded 2025, Haatch invested 2026 (Seed EIS) - matches lead evidence source.",
       "evidence_fingerprint": "8b24e1848b6b73e372f0f6b2218135da0a7575ad0ff96c5fc744fef448c49a40",
       "mentions": {
         "partners": [
@@ -25910,10 +26338,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-04T23:40:55Z",
       "run": "portfolio-harvest-slice-d-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on VCinfo Founders Fund portfolio page: 'Avalanche - avalanchefusion.com - Avalanche Energy develops compact fusion machines' with a Founders Fund funding round - matches lead name and evidence source.",
       "evidence_fingerprint": "c7832514dfcee8bc49d9cef1bc70b5d207bc8aaeb74f613cadcd82c8ace67e2d",
       "mentions": {
         "partners": [
@@ -26081,10 +26509,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Lightspeed portfolio page (lsvp.com/portfolio): 'Avarra' listed, 2024 Seed, founded 2023, Private - matches lead evidence source.",
       "evidence_fingerprint": "1f84a3b3545b240dc753a7e2a81b905427e4dd5efa1a880772879d669a6a1207",
       "mentions": {
         "partners": [
@@ -26249,10 +26677,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Balderton companies page: 'Avi Medical' listed, Munich, Series B in 2022, patient-experience healthcare company - matches lead evidence source.",
       "evidence_fingerprint": "b8bdb273ccbdc3541cfd2b7181aae8d53d8c87dfda7ac6c4bda242b8c2a1b4fc",
       "mentions": {
         "partners": [
@@ -26273,10 +26701,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Lightspeed portfolio page (lsvp.com/portfolio): 'AVI Networks' listed, 2012 Series A, Acquired - matches lead evidence source.",
       "evidence_fingerprint": "1f84a3b3545b240dc753a7e2a81b905427e4dd5efa1a880772879d669a6a1207",
       "mentions": {
         "partners": [
@@ -26297,10 +26725,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Pear VC companies page: 'Aviary - Virtual cardiac and pulmonary rehab platform for health systems' listed as a portfolio company - matches lead evidence source.",
       "evidence_fingerprint": "09eea86a3303fd326cc3bbf1b82dde9bb8e88f8b966d57fac707aab4fc893636",
       "mentions": {
         "partners": [
@@ -26371,10 +26799,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-05T21:40:40Z",
+      "decision_note": "Verified on Sapphire Ventures companies page: 'AvidXchange' listed as IPO company, 'Automates invoice and payment processes for mid-market businesses' - matches lead evidence source.",
       "evidence_fingerprint": "05f7bd4661797b6f700ea5177ae57c101e7cb52a5d9379ee154f3fb4673e5389",
       "mentions": {
         "partners": [
@@ -219501,434 +219929,6 @@
         ],
         "website": null
       }
-    },
-    {
-      "id": "fact:100:series-c:15000000",
-      "kind": "fact",
-      "subject": "startup:100",
-      "subject_key": "100:series-c:15000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.startupdaily.net/topic/funding/",
-        "https://www.startupdaily.net/topic/funding/online-estate-planner-safewill-raises-15-million-series-c/"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-05T21:15:58Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "fc6f8b4acb0f3148578b265dc406ad920bcfcf746069be2335adb6f9480d50aa",
-      "draft_round": {
-        "startup": "100",
-        "amount": 15000000.0,
-        "currency": null,
-        "stage": "Series C",
-        "date": "2026-11-25",
-        "date_basis": "article-publication",
-        "source_url": "https://www.startupdaily.net/topic/funding/online-estate-planner-safewill-raises-15-million-series-c/"
-      }
-    },
-    {
-      "id": "fact:100:series-c:183000000",
-      "kind": "fact",
-      "subject": "startup:100",
-      "subject_key": "100:series-c:183000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.startupdaily.net/topic/funding/",
-        "https://www.startupdaily.net/topic/funding/kiwi-proptech-builds-record-a183-million-series-c/"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-05T21:15:58Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "eb904a839273398bb90d8376c752dabccad21a508177d374b8b2261addc1203b",
-      "draft_round": {
-        "startup": "100",
-        "amount": 183000000.0,
-        "currency": "AUD",
-        "stage": "Series C",
-        "date": "2026-12-02",
-        "date_basis": "article-publication",
-        "source_url": "https://www.startupdaily.net/topic/funding/kiwi-proptech-builds-record-a183-million-series-c/"
-      }
-    },
-    {
-      "id": "fact:100:unknown:75000000",
-      "kind": "fact",
-      "subject": "startup:100",
-      "subject_key": "100:unknown:75000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.procore.com/press",
-        "https://www.procore.com/press/procore-closes-75m-funding"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-05T21:15:58Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "bda825f2e38e34f1d07ccbc14c271ecb374499eee4438b30ba70f353263e7e15",
-      "draft_round": {
-        "startup": "100",
-        "amount": 75000000.0,
-        "currency": null,
-        "stage": null,
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.procore.com/press/procore-closes-75m-funding",
-        "lead_investor": "Tiger Global Management",
-        "lead_investors": [
-          "Tiger Global Management",
-          "Tiger Global"
-        ],
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:aiven:series-c:100000000",
-      "kind": "fact",
-      "subject": "startup:aiven",
-      "subject_key": "aiven:series-c:100000000",
-      "candidates": [],
-      "evidence": [
-        "https://aiven.io/press",
-        "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-05T21:15:58Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "91e09435288ee84e24a932fd650414406e72c30737765510eacf88581cbbc579",
-      "draft_round": {
-        "startup": "Aiven",
-        "amount": 100000000.0,
-        "currency": null,
-        "stage": "Series C",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
-        "lead_investor": "Atomico",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:aiven:value:last-round-post-money:2000000000:undated",
-      "kind": "fact",
-      "subject": "startup:aiven",
-      "subject_key": "aiven:value:last-round-post-money:2000000000:undated",
-      "candidates": [],
-      "evidence": [
-        "https://aiven.io/press",
-        "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension"
-      ],
-      "confidence": 0.5,
-      "created_at": "2026-12-05T21:15:58Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "39c5ce67685ad1813534447b2147c0360c28433804d3f64ab203f80f48c0d3ef",
-      "draft_value": {
-        "startup": "Aiven",
-        "amount": 2000000000.0,
-        "currency": null,
-        "date": null,
-        "event": "last_round_post_money",
-        "stage": "Series C",
-        "exchange": null,
-        "ticker": null,
-        "approximate": false,
-        "source_url": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension"
-      }
-    },
-    {
-      "id": "merge:startup:ai-intelligent-apps",
-      "kind": "merge",
-      "subject": "startup:ai-intelligent-apps",
-      "subject_key": "ai-intelligent-apps",
-      "candidates": [
-        {
-          "id": "startup:aim-intelligent-machines",
-          "score": 0.67,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.madrona.com/companies/",
-        "https://www.madrona.com/companies/ai-intelligent-apps/"
-      ],
-      "confidence": 0.67,
-      "created_at": "2026-12-05T21:15:54Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "3a7eaa31ce05df2404d9d6ae077c238c4b47ee308be1c4368390e83d200ef8a4"
-    },
-    {
-      "id": "merge:startup:alt-leather",
-      "kind": "merge",
-      "subject": "startup:alt-leather",
-      "subject_key": "alt-leather",
-      "candidates": [
-        {
-          "id": "startup:alt",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.startmate.com/portfolio",
-        "https://www.startmate.com/portfolio-companies/alt-leather"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-05T21:15:53Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "43bddec1c4db173be0ecb4b195a99118455e734814770f10c55f0f6d57ad9718"
-    },
-    {
-      "id": "merge:startup:certa-therapeutics",
-      "kind": "merge",
-      "subject": "startup:certa-therapeutics",
-      "subject_key": "certa-therapeutics",
-      "candidates": [
-        {
-          "id": "startup:aera-therapeutics",
-          "score": 0.78,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://brandoncapital.vc/investment-portfolio/",
-        "https://brandoncapital.vc/portfolio/certa-therapeutics/"
-      ],
-      "confidence": 0.78,
-      "created_at": "2026-12-05T21:15:56Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "4505db4534334bdd6cc7aa92924ff129049a1050379019774771b790f31e3fc4"
-    },
-    {
-      "id": "merge:startup:cincera-therapeutics",
-      "kind": "merge",
-      "subject": "startup:cincera-therapeutics",
-      "subject_key": "cincera-therapeutics",
-      "candidates": [
-        {
-          "id": "startup:aera-therapeutics",
-          "score": 0.74,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://brandoncapital.vc/investment-portfolio/",
-        "https://brandoncapital.vc/portfolio/cincera-therapeutics/"
-      ],
-      "confidence": 0.74,
-      "created_at": "2026-12-05T21:15:56Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "62b3b332db0d901e7b5f8747f8759c6f58489c5322cf847544d2572c700f315f"
-    },
-    {
-      "id": "merge:startup:general-intelligence",
-      "kind": "merge",
-      "subject": "startup:general-intelligence",
-      "subject_key": "general-intelligence",
-      "candidates": [
-        {
-          "id": "startup:airteam-aerial-intelligence",
-          "score": 0.65,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.usv.com/portfolio",
-        "https://www.usv.com/portfolio/company/generalintelligence"
-      ],
-      "confidence": 0.65,
-      "created_at": "2026-12-05T21:15:54Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "9be5884ab4755a9392c9ef30c31122eff2def0c2b7be55b71979e57cfed05a64"
-    },
-    {
-      "id": "merge:startup:halter",
-      "kind": "merge",
-      "subject": "startup:halter",
-      "subject_key": "halter",
-      "candidates": [
-        {
-          "id": "startup:altera",
-          "score": 0.71,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.blackbird.vc/portfolio",
-        "https://www.blackbird.vc/portfolio/halter"
-      ],
-      "confidence": 0.71,
-      "created_at": "2026-12-05T21:15:56Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "5584041112c88657ad5d9ed76d266fd720c5fe52842eaae422f9c628b8f0ea93"
-    },
-    {
-      "id": "merge:startup:kinoxis-therapeutics",
-      "kind": "merge",
-      "subject": "startup:kinoxis-therapeutics",
-      "subject_key": "kinoxis-therapeutics",
-      "candidates": [
-        {
-          "id": "startup:affinia-therapeutics",
-          "score": 0.68,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.mseq.vc/portfolio",
-        "https://www.mseq.vc/portfolio/kinoxis-therapeutics"
-      ],
-      "confidence": 0.68,
-      "created_at": "2026-12-05T21:15:55Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "f12824114aa0e8f04b9d2be55a1b935091b04fc3f985f29578fa09319aa25e73"
-    },
-    {
-      "id": "merge:startup:nrg-therapeutics",
-      "kind": "merge",
-      "subject": "startup:nrg-therapeutics",
-      "subject_key": "nrg-therapeutics",
-      "candidates": [
-        {
-          "id": "startup:aera-therapeutics",
-          "score": 0.72,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://brandoncapital.vc/investment-portfolio/",
-        "https://brandoncapital.vc/portfolio/nrg-therapeutics/"
-      ],
-      "confidence": 0.72,
-      "created_at": "2026-12-05T21:15:56Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "89b743a628373487e3d536be55e2a2fde33041e18497927888561dc64f501182"
-    },
-    {
-      "id": "merge:startup:pathios-therapeutics",
-      "kind": "merge",
-      "subject": "startup:pathios-therapeutics",
-      "subject_key": "pathios-therapeutics",
-      "candidates": [
-        {
-          "id": "startup:alethio-therapeutics",
-          "score": 0.77,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://brandoncapital.vc/investment-portfolio/",
-        "https://brandoncapital.vc/portfolio/pathios-therapeutics/"
-      ],
-      "confidence": 0.77,
-      "created_at": "2026-12-05T21:15:56Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "42b165cc7a28facd73a4fd0d87bf9544dfabe47f10a6b843281876845a7d44fa"
-    },
-    {
-      "id": "merge:startup:pheon-therapeutics",
-      "kind": "merge",
-      "subject": "startup:pheon-therapeutics",
-      "subject_key": "pheon-therapeutics",
-      "candidates": [
-        {
-          "id": "startup:aizen-therapeutics",
-          "score": 0.71,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://brandoncapital.vc/investment-portfolio/",
-        "https://brandoncapital.vc/portfolio/pheon-therapeutics/"
-      ],
-      "confidence": 0.71,
-      "created_at": "2026-12-05T21:15:56Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "b6e6ade4f6edd0168fb0a3ba4c6bef5e03445398d3f8a524776b50677e96e9b5"
-    },
-    {
-      "id": "merge:startup:security",
-      "kind": "merge",
-      "subject": "startup:security",
-      "subject_key": "security",
-      "candidates": [
-        {
-          "id": "startup:act-security",
-          "score": 0.89,
-          "basis": "name-similarity"
-        }
-      ],
-      "evidence": [
-        "https://www.madrona.com/companies/",
-        "https://www.madrona.com/companies/security/"
-      ],
-      "confidence": 0.89,
-      "created_at": "2026-12-05T21:15:55Z",
-      "run": "61",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "9bdbe6ffec824fb522e7fbe0865ecb5f3d5247e34e171a8394bf55643c3701c9"
     }
   ]
 }
