@@ -1026,6 +1026,37 @@ ADDED_NEWSROOMS = [
      'url': 'https://aiven.io/press'},
     {'id': 'alchemy-news', 'name': 'Alchemy',
      'url': 'https://www.alchemy.com/blog'},
+    # Fiftieth #82 expansion, verified live on 2026-12-05 (UTC)
+    # on the companies' own domains (matching
+    # data/startup-research.json websites): Anduril's Newsroom
+    # listing carries its own dated releases, current to
+    # "Anduril to Deliver Mesh Network for Space C2"
+    # (3 Dec 2026) and including its funding releases
+    # "Anduril Raises $1.5 Billion to Rebuild the Arsenal of
+    # Democracy" (7 Aug 2024) and "Anduril Raises $1.48 Billion
+    # in Series E Funding" (1 Dec 2022); and Addepar's Newsroom
+    # press-releases listing carries "Addepar Raises $230
+    # Million at $3.25 Billion Valuation in Series G Investment
+    # Round" (13 May 2025) alongside dated company releases
+    # current to 6 Oct 2026. Both companies entered the
+    # research file in the December intake batches and were
+    # never pinned before — the same gap shape as Aiven/Alchemy
+    # in the forty-ninth pass. Also checked in this pass and
+    # deliberately not added: Amplitude (its /press listing,
+    # "Amplitude in the News", carries dated financial-results
+    # releases for the now-listed company and no funding-round
+    # announcement), Airtable (its Newsroom mixes product and
+    # company posts; no funding release on the listing),
+    # Aircall (its Press Room's own releases are leadership
+    # and acquisition posts; its funding coverage sits in the
+    # external "Aircall in the News" section) and Algorand
+    # (its /newsroom-1 page is undated external media coverage;
+    # its dated first-party listing is a blog tag page carrying
+    # no funding announcement).
+    {'id': 'anduril-news', 'name': 'Anduril Industries',
+     'url': 'https://www.anduril.com/news'},
+    {'id': 'addepar-news', 'name': 'Addepar',
+     'url': 'https://addepar.com/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
