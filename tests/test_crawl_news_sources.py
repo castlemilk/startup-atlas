@@ -1057,6 +1057,35 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.anduril.com/news'},
     {'id': 'addepar-news', 'name': 'Addepar',
      'url': 'https://addepar.com/newsroom'},
+    # Fifty-first #82 expansion, verified live on 2026-12-05 (UTC)
+    # on the companies' own domains (matching
+    # data/startup-research.json websites): Ably's blog listing
+    # carries dated company posts current to "AI Transport 1.0:
+    # keep agent experiences live on every device" (20 Nov 2026),
+    # and its Ably-news filtered listing carries its funding
+    # announcements "Ably announces $70 million Series B funding
+    # from Insight Partners and Dawn Capital" (30 Jun 2021) and
+    # "Ably raises $1m to deliver next generation realtime
+    # digital experiences" (13 Jul 2017); and Alation's News and
+    # Press Releases listing carries dated first-party releases
+    # current to "Alation Named a Six-Time Leader in the 2026
+    # Gartner Magic Quadrant for Metadata Management Solutions"
+    # (2 Dec 2026), including its funding release "Alation
+    # Raises $123M Series E to Meet Surging Global Demand for
+    # Data Intelligence Platforms" (2 Nov 2022). Both companies
+    # were already in the research file and were never pinned
+    # before — the same gap shape as Anduril/Addepar in the
+    # fiftieth pass. Also checked in this pass and verified but
+    # held for the next pass to keep this slice at two:
+    # Amperity (its Newsroom/Announcements archive carries
+    # "Amperity Closes $100 Million Series D Funding",
+    # 14 Jul 2021) and Andela (its Newsroom press-releases
+    # filter carries "Andela announces $200M investment led by
+    # SoftBank", 29 Sep 2021).
+    {'id': 'ably-news', 'name': 'Ably',
+     'url': 'https://ably.com/blog'},
+    {'id': 'alation-news', 'name': 'Alation',
+     'url': 'https://www.alation.com/news-and-press/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
