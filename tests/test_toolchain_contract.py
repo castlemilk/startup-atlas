@@ -69,6 +69,24 @@ class ToolchainContractTests(unittest.TestCase):
         self.assertIn(f"CHROME_BIN: {self.contract['chrome']['binary']}", workflow("signal-motion.yml"))
 
 
+class PagesConcurrencyTests(unittest.TestCase):
+    def test_prs_cancel_running_builds_but_main_publisher_keeps_its_slot(self):
+        text = workflow("pages.yml")
+        match = re.search(r"^concurrency:\n((?:[ \t]+[^\n]+\n)+)", text, re.M)
+        self.assertIsNotNone(match, "keep one concurrency group across build and deploy")
+        config = {}
+        for line in match.group(1).splitlines():
+            if not line.strip().startswith("#"):
+                key, value = line.split(":", 1)
+                config[key.strip()] = value.strip()
+        self.assertEqual(config, {
+            "group": "pages-${{ github.ref }}",
+            "cancel-in-progress": "${{ github.event_name == 'pull_request' }}",
+        })
+        self.assertIn("test_seeded_registry_file_loads_and_matches_builder", text)
+        self.assertIn("scripts/verify-published-graph.py", text)
+
+
 class CommittedCoverageGateTests(unittest.TestCase):
     def test_pages_checks_committed_and_generated_graph_in_order(self):
         text = workflow("pages.yml")

@@ -9,7 +9,9 @@ permissions:
   contents: read
 concurrency:
   group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  # Keep the running main build and deploy. GitHub still replaces the pending
+  # run with a newer one; frequent queue updates must not cancel publication.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   build:
     runs-on: ubuntu-latest
