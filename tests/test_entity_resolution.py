@@ -705,6 +705,15 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:aaptiv']['former_names'], ['Skyfit'])
         self.assertNotIn('website_history', entities['startup:aaptiv'])
+        # Airbnb's former name (#68): Airbnb's own About page records
+        # that it launched as Airbed & Breakfast and officially changed
+        # its name to Airbnb in March 2009.
+        self.assertEqual(
+            entities['startup:airbnb']['former_names'],
+            ['Airbed & Breakfast'])
+        self.assertEqual(
+            entities['startup:airbnb']['website_history'],
+            ['airbedandbreakfast.com'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
