@@ -24423,6 +24423,10 @@
         {
           "name": "Ying Zheng",
           "source": "https://www.verizon.com/about/news/verizon-ventures-invests-aifi-bolster-autonomous-retail-experiences"
+        },
+        {
+          "name": "João Diogo Falcão",
+          "source": "https://www.aifi.com/newsroom/aifi-announces-planned-ceo-transition-as-cto-joao-diogo-jd-falcao-becomes-chief-executive-officer"
         }
       ],
       "hq_city": "Santa Clara",
@@ -24430,7 +24434,62 @@
       "name": "AiFi",
       "reviewed_at": "2026-12-05",
       "source": "https://www.verizon.com/about/news/verizon-ventures-invests-aifi-bolster-autonomous-retail-experiences",
-      "website": "https://www.aifi.com"
+      "website": "https://www.aifi.com",
+      "profile_facts": [
+        {
+          "key": "funding-2020-context",
+          "label": "2020 financing disclosure",
+          "value": "AiFi announced additional backing from Qualcomm Ventures and others on 19 October 2020. The issuer gave cumulative funding of $30 million, not a standalone round amount.",
+          "source": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/qualcomm-ventures-invests-in-aifi-to-speed-deployment-of-contactle-610878",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "funding-2022-offering",
+          "label": "2022 regulatory filing",
+          "value": "The April Form D identifies Series B preferred equity and lists US$68,010,167 sold of US$73,010,166 offered. These are filing figures, not a second round or additions to the March announcement.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1925443/000192544322000001/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "funding-2024-offering",
+          "label": "2024 Series BB filing",
+          "value": "The August Form D reports US$6,700,302 sold of US$19,999,969 offered as of filing, not a completed round total. The first sale was recorded on 26 July 2024.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1925443/000192544324000001/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-05"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "aifi-2022-series-b",
+          "stage": "Series B",
+          "announced_on": "2022-03-11",
+          "amount": 65000000,
+          "currency": "USD",
+          "amount_text": "US$65 million announced",
+          "source": "https://www.prnewswire.com/news-releases/aifi-raises-65-million-in-series-b-funding-to-strengthen-leadership-position-in-autonomous-retail-301500724.html",
+          "participants": [
+            "ALDI South Group",
+            "Żabka Group",
+            "REWE",
+            "Verizon Ventures",
+            "Qualcomm Ventures LLC"
+          ],
+          "note": "AiFi’s 11 March announcement is the plotted event. Its later Form D identifies the Series B offering in USD and reports different offering and sold figures; these are kept separately as regulatory context, not added to the announcement amount. There is no disclosed lead investor in the announcement.",
+          "stage_normalised": "Series B"
+        }
+      ],
+      "articles": [
+        {
+          "title": "AiFi announces $65 million Series B",
+          "url": "https://www.prnewswire.com/news-releases/aifi-raises-65-million-in-series-b-funding-to-strengthen-leadership-position-in-autonomous-retail-301500724.html",
+          "published_on": "2022-03-11"
+        },
+        {
+          "title": "AiFi announces additional backing from Qualcomm Ventures and others",
+          "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/qualcomm-ventures-invests-in-aifi-to-speed-deployment-of-contactle-610878",
+          "published_on": "2020-10-19"
+        }
+      ]
     },
     {
       "description": "Computational pathology company developing AI models and biomarker analysis from tissue data to support precision medicine and clinical trials.",
