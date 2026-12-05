@@ -7364,10 +7364,18 @@
       "aliases": [],
       "kind": "person",
       "name": "Dan Schlosser",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Ambrook on its founder card)",
+          "url": "https://www.linkedin.com/in/danrschlosser/",
+          "source": "https://ambrook.com/press",
+          "reviewed_at": "2026-12-05"
+        }
+      ]
     },
     {
       "id": "person:dana-l-klein",
@@ -11566,10 +11574,18 @@
       "aliases": [],
       "kind": "person",
       "name": "Jeff Anders",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Ambrook on its founder card)",
+          "url": "https://www.linkedin.com/in/jeff-anders/",
+          "source": "https://ambrook.com/press",
+          "reviewed_at": "2026-12-05"
+        }
+      ]
     },
     {
       "id": "person:jeff-shi",
@@ -14117,10 +14133,18 @@
       "aliases": [],
       "kind": "person",
       "name": "Mackenzie Burnett",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Ambrook on its founder card)",
+          "url": "https://www.linkedin.com/in/mackenzieburnett/",
+          "source": "https://ambrook.com/press",
+          "reviewed_at": "2026-12-05"
+        }
+      ]
     },
     {
       "id": "person:madhusudhan-anand",
@@ -33473,12 +33497,34 @@
       "name": "Ambrook",
       "summary": "Ambrook is financial management software for farms, ranches and family businesses, covering bookkeeping, accounting, invoicing and spend management for agricultural operations.",
       "website": "https://ambrook.com",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "founded_year": 2020,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, United States (identified as company HQ when Ambrook opened its New York office).",
+          "source": "https://ambrook.com/blog/inside-ambrook/touching-grass",
+          "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "series-a-financing-disclosure",
+          "label": "July 2025 financing disclosure",
+          "value": "The detailed announcement distinguishes a $26.1 million Series A from $29 million raised as of that announcement. The headline total is not a separate round and does not verify an earlier round’s size, date or stage.",
+          "source": "https://ambrook.com/blog/announcements/america-the-beautiful",
+          "reviewed_at": "2026-12-05"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Ambrook)",
+          "url": "https://www.linkedin.com/company/ambrook/",
+          "source": "https://ambrook.com/press",
+          "reviewed_at": "2026-12-05"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -44173,6 +44219,32 @@
       }
     },
     {
+      "from": "partner:boxgroup",
+      "to": "startup:ambrook",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://ambrook.com/blog/announcements/america-the-beautiful",
+      "round_id": "ambrook-2025-series-a",
+      "validity": {
+        "valid_from": "2025-07-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:brandon-capital",
       "to": "startup:advancell",
       "kind": "listed_in_portfolio",
@@ -44626,6 +44698,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:designer-fund",
+      "to": "startup:ambrook",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://ambrook.com/blog/announcements/america-the-beautiful",
+      "round_id": "ambrook-2025-series-a",
+      "validity": {
+        "valid_from": "2025-07-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -53639,6 +53737,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:thrive-capital",
+      "to": "startup:ambrook",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://ambrook.com/blog/announcements/america-the-beautiful",
+      "round_id": "ambrook-2025-series-a",
+      "validity": {
+        "valid_from": "2025-07-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -72082,7 +72206,7 @@
       "to": "person:jeff-anders",
       "kind": "co_founder",
       "description": "Co-founder of Ambrook",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "startup_id": "startup:ambrook",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -72108,7 +72232,7 @@
       "to": "person:mackenzie-burnett",
       "kind": "co_founder",
       "description": "Co-founder of Ambrook",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "startup_id": "startup:ambrook",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -72134,14 +72258,14 @@
       "to": "startup:ambrook",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -87782,7 +87906,7 @@
       "to": "person:mackenzie-burnett",
       "kind": "co_founder",
       "description": "Co-founder of Ambrook",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "startup_id": "startup:ambrook",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -87808,14 +87932,14 @@
       "to": "startup:ambrook",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -96337,14 +96461,14 @@
       "to": "startup:ambrook",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://research.contrary.com/company/ambrook",
+      "source": "https://ambrook.com/press",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -122963,6 +123087,42 @@
       "stage_normalised": "Series C"
     },
     {
+      "startup_id": "startup:ambrook",
+      "id": "ambrook-2025-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2025-07-01",
+      "amount": 26100000,
+      "currency": "USD",
+      "amount_text": "US$26.1 million",
+      "source": "https://ambrook.com/blog/announcements/america-the-beautiful",
+      "note": "Announcement date, not a closing date. The detailed issuer announcement itemises this round within $29 million raised; its shorter press listing uses the headline figure. Homebrew, a participating investor, independently corroborates the US$26.1 million Series A.",
+      "lead_investors": [
+        "Thrive Capital",
+        "Field Ventures"
+      ],
+      "participants": [
+        "Homebrew Capital",
+        "Designer Fund",
+        "BoxGroup",
+        "Mischief",
+        "Not Boring"
+      ]
+    },
+    {
+      "startup_id": "startup:ambrook",
+      "id": "ambrook-2026-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2026-08-03",
+      "amount": 30000000,
+      "currency": "USD",
+      "amount_text": "US$30 million",
+      "source": "https://ambrook.com/series-b",
+      "note": "Date from Ambrook’s press newsroom. The issuer’s Series B announcement names the amount and lead; Preqin independently specifies USD. Neither the amount nor the date is an estimate or a closing-date claim.",
+      "lead_investor": "Lachy Groom"
+    },
+    {
       "startup_id": "startup:andromeda-robotics",
       "id": "andromeda-2023-12-pre-seed",
       "stage": "Pre-seed",
@@ -126593,6 +126753,20 @@
       "kind": "funding"
     },
     {
+      "startup_id": "startup:ambrook",
+      "title": "Ambrook — Series A",
+      "url": "https://ambrook.com/blog/announcements/america-the-beautiful",
+      "published_on": "2025-07-01",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:ambrook",
+      "title": "Ambrook — Series B",
+      "url": "https://ambrook.com/series-b",
+      "published_on": "2026-08-03",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:andromeda-robotics",
       "title": "Eskaton announces Abi pilot at one California memory-care site with a UC Davis study",
       "url": "https://discover.eskaton.org/blog/eskaton-introduces-companion-robot-pilot-at-eskaton-village-carmichael-in-partnership-with-uc-davis-school-of-nursing/",
@@ -128819,6 +128993,7 @@
     "lead_investor 'Eclipse' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Elephant Venture Capital' for round a-cloud-guru-2017-series-a (A Cloud Guru) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Felicis Ventures' for round culture-amp-2015-series-a (Culture Amp) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Field Ventures' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Forbion' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'GV' for round attio-2025-series-b (Attio) has no matching partner lead; led_round edge skipped",
@@ -128841,6 +129016,7 @@
     "lead_investor 'Jeito Capital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'KKR' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; led_round edge skipped",
     "lead_investor 'King River Capital' for round cyble-2023-series-b (Cyble) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Lachy Groom' for round ambrook-2026-series-b (Ambrook) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lead Edge Capital' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lowercarbon Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Maven Ventures' for round daybreak-health-2021-seed (Daybreak Health) has no matching partner lead; led_round edge skipped",
@@ -129107,6 +129283,7 @@
     "participant 'Hillhouse Capital' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hitachi Construction Machinery' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
+    "participant 'Homebrew Capital' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -129180,6 +129357,7 @@
     "participant 'Mercy' for round aidoc-2025-growth-equity-component (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mischief' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Mistletoe, Inc.' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Momentum Venture Capital' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Moonshot' for round arlula-2026-march-financing (Arlula) has no matching partner lead; participated_in edge skipped",
@@ -129204,6 +129382,7 @@
     "participant 'NextGen Ventures' for round blunge-2025-nextgen-investment (Blunge) has no matching partner lead; participated_in edge skipped",
     "participant 'Nextrans' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
     "participant 'Nissan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Not Boring' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
