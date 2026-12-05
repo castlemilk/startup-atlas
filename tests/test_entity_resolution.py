@@ -686,6 +686,13 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:1password']['former_names'], ['1Passwd'])
         self.assertNotIn('website_history', entities['startup:1password'])
+        # Accelo's former name (#68): Accelo's own About page states
+        # its MVP was 'originally AffinityLive' and that in June 2015
+        # it 'rebranded and renamed the company Accelo' — no former
+        # website is asserted.
+        self.assertEqual(
+            entities['startup:accelo']['former_names'], ['AffinityLive'])
+        self.assertNotIn('website_history', entities['startup:accelo'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
