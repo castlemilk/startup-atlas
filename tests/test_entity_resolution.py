@@ -665,6 +665,13 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:7-cups']['former_names'], ['7 Cups of Tea'])
         self.assertNotIn('website_history', entities['startup:7-cups'])
+        # alphin's former name (#68): the company's own GTC state
+        # 'alphin GmbH (formerly Freachly GmbH)' and 'alphin
+        # technologies Ltd. (formerly Freachly Ltd.)' — no former
+        # website is asserted.
+        self.assertEqual(
+            entities['startup:alphin']['former_names'], ['Freachly'])
+        self.assertNotIn('website_history', entities['startup:alphin'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
