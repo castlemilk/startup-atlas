@@ -971,6 +971,96 @@ class TerriaAuthorMarkup:
         return None
 
 
+AMBROOK_PRESS = 'https://ambrook.com/press'
+AMBROOK_PRESS_ROLE = frozenset({'Co-Founder & CEO', 'Co-Founder & Head of Design', 'Co-Founder & Head of Product'})
+
+
+def ambrook_press_profile(raw):
+    """Only remove the exact issuer ref marker from this known link shape."""
+    if not isinstance(raw, str) or not re.fullmatch(
+            r'https://www[.]linkedin[.]com/in/[A-Za-z0-9-]+/\?ref=ambrook', raw):
+        return None
+    return founder_card_profile(raw.removesuffix('?ref=ambrook'))
+
+
+class AmbrookPressMarkup(HTMLParser):
+    """Read an exact visible press card: linked H3, then its sibling role P."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.frames = []
+        self.cards = []
+        self.invalid = False
+
+    def handle_starttag(self, tag, attributes):
+        if self.invalid or tag in VOID_TAGS:
+            return
+        if len(self.frames) >= 128:
+            self.invalid = True
+            return
+        attrs = dict(attributes)
+        parent = self.frames[-1] if self.frames else {}
+        hidden = (parent.get('hidden') or tag in CompanyLocationMarkup.excluded | {'header', 'footer', 'aside', 'nav'}
+                  or 'hidden' in attrs or (attrs.get('aria-hidden') or '').lower() == 'true'
+                  or LOCATION_HIDDEN_STYLE.search(attrs.get('style') or ''))
+        frame = {'tag': tag, 'hidden': hidden}
+        if not hidden:
+            if 'fields' in parent and len(parent['fields']) < 3:
+                parent['fields'].append(frame)
+            if tag == 'div':
+                frame['fields'] = []
+            elif tag == 'h3' and parent.get('tag') == 'div':
+                frame['links'] = []
+            elif tag == 'a' and 'links' in parent and len(parent['links']) < 2:
+                hrefs = [value for key, value in attributes if key == 'href']
+                frame.update(href=(hrefs[0] or '') if len(hrefs) == 1 else '', content='')
+                parent['links'].append(frame)
+            elif tag == 'p' and parent.get('tag') == 'div':
+                frame['content'] = ''
+        self.frames.append(frame)
+
+    def handle_data(self, value):
+        if self.invalid or not self.frames or self.frames[-1]['hidden']:
+            return
+        for frame in reversed(self.frames):
+            if 'content' in frame:
+                frame['content'] += value[:max(0, 241 - len(frame['content']))]
+                break
+
+    def handle_endtag(self, tag):
+        if self.invalid or tag in VOID_TAGS:
+            return
+        for i in range(len(self.frames) - 1, -1, -1):
+            frame = self.frames[i]
+            if frame['tag'] == tag:
+                break
+        else:
+            return
+        if i != len(self.frames) - 1:
+            # Do not bind a name/role across an unclosed child.
+            for ancestor in self.frames:
+                ancestor['malformed'] = True
+            del self.frames[i:]
+            return
+        self.frames.pop()
+        fields = frame.get('fields', ())
+        if (frame.get('malformed') or len(fields) != 2
+                or [child['tag'] for child in fields] != ['h3', 'p']):
+            return
+        links = fields[0].get('links', ())
+        role = ' '.join(fields[1].get('content', '').split())
+        if len(links) != 1 or role not in AMBROOK_PRESS_ROLE:
+            return
+        raw = links[0]['href']
+        label = ' '.join(links[0]['content'].split()) + ' Co-Founder'
+        if ambrook_press_profile(raw) and FOUNDER_CARD_LABEL.fullmatch(label):
+            if len(self.cards) >= FOUNDER_CARD_LIMIT:
+                self.invalid = True
+            else:
+                self.cards.append({'url': raw, 'text': label, 'observed_role': role,
+                                   'binding': 'ambrook-press-card'})
+
+
 _SRCSET_SPACE = ' \t\n\f\r'
 _SRCSET_URL = re.compile(r'[^ \t\n\f\r]+')
 _SRCSET_DESCRIPTOR = re.compile(r'(?:[0-9]+w|(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?x)')
@@ -1929,6 +2019,12 @@ def extract_page(body,url,*,company_name=None):
         author = parser.terria_author.observation()
         if author:
             parser.founder_cards.append(author)
+    if company_name == 'Ambrook' and url == canonical == AMBROOK_PRESS:
+        press = AmbrookPressMarkup()
+        press.feed(html)
+        press.close()
+        if not press.invalid and not press.frames:
+            parser.founder_cards.extend(press.cards)
     issuer_logos = (google_anz_logo_candidates(html, _load_tracked_startups())
                     if url == canonical == GOOGLE_ANZ_ROSTER else [])
     if url == CRCP_RESULTS and canonical == CRCP_RESULTS:
@@ -3123,33 +3219,44 @@ def observed_founder_social_cards(company, page):
         return
     by_name, owners = {}, {}
     for card in cards:
-        byline = card.get('binding') == 'terria-author-byline'
-        if byline:
+        binding = card.get('binding')
+        raw = card['url']
+        evidence = {}
+        if binding == 'terria-author-byline':
             if (company['name'] != 'Terria' or site != 'https://terria.com/'
                     or source != TERRIA_AUTHOR_ARTICLE or card['text'] != 'Ana Belgun Co-Founder'):
                 continue
-            profile = terria_author_profile(card['url'])
+            profile = terria_author_profile(raw)
+        elif binding == 'ambrook-press-card':
+            role = card.get('observed_role')
+            if (company['name'] != 'Ambrook' or site != 'https://ambrook.com/'
+                    or source != AMBROOK_PRESS or not isinstance(role, str) or role not in AMBROOK_PRESS_ROLE):
+                continue
+            profile = ambrook_press_profile(raw)
+            evidence['observed_role'] = role
         else:
-            profile = founder_card_profile(card['url'])
+            profile = founder_card_profile(raw)
+        if binding in ('terria-author-byline', 'ambrook-press-card'):
+            evidence.update(observed_url=raw, binding=binding)
         label = FOUNDER_CARD_LABEL.fullmatch(card['text'])
         if not profile or not label:
             continue
         url, slug = profile
         name = label['name'].casefold()
-        by_name.setdefault(name, {}).setdefault(slug, (url, card['text'], card['url'] if byline else None))
+        by_name.setdefault(name, {}).setdefault(slug, (url, card['text'], evidence))
         owners.setdefault(slug, set()).add(name)
     for founder in company.get('founders', []):
         name = founder['name']
         matches = by_name.get(name.casefold(), {})
         if len(matches) != 1:
             continue
-        slug, (url, label, raw) = next(iter(matches.items()))
+        slug, (url, label, evidence) = next(iter(matches.items()))
         if len(owners[slug]) == 1:
             yield {'company': company['name'], 'kind': 'founder-social-card',
                    'name': name, 'candidate_url': url, 'source_url': source,
                    'checked_at': page['checked_at'], 'platform': 'LinkedIn', 'link_text': label,
                    'status': 'not_fetched', 'review_required': True,
-                   **({'observed_url': raw, 'binding': 'terria-author-byline'} if raw else {})}
+                   **evidence}
 
 
 def observed_founder_profile_leads(company, pages):
