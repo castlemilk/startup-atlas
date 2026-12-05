@@ -679,6 +679,13 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:attio']['former_names'], ['Fundstack'])
         self.assertNotIn('website_history', entities['startup:attio'])
+        # 1Password's former name (#68): 1Password's own blog records
+        # that the app launched in 2006 known as 1Passwd (TidBITS
+        # reported '1Passwd 2.0' that November) — no former website
+        # is asserted.
+        self.assertEqual(
+            entities['startup:1password']['former_names'], ['1Passwd'])
+        self.assertNotIn('website_history', entities['startup:1password'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
