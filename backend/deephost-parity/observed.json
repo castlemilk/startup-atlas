@@ -1,0 +1,84 @@
+{
+  "candidateRevision": "e83c10b3be98c17498ac94c559913aafe326b507",
+  "baseline": "Sites v10 d270d55f710823aabe55a48b8845e7ad836ca415 deployed successfully; 14 client-exposed tools.",
+  "checks": {},
+  "tools": {
+    "atlas_get_coverage_kpis": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_search_startup_records": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_get_startup_record": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_validate_startup_edit": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_apply_startup_edit": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_search_partners": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_get_partner": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_validate_partner": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_upsert_partner": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_get_catalogue_info": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_search_opportunities": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_get_opportunity": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_validate_opportunity": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_add_opportunity": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs",
+      "effect": "local-checkout"
+    },
+    "atlas_list_crawl_runs": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_get_crawl_run": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_get_crawl_claims": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_crawl_status": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    },
+    "atlas_create_issue": {
+      "status": "source-only",
+      "evidence": "Atlas main backend/mcp/server.mjs"
+    }
+  }
+}

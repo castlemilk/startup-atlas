@@ -58,7 +58,7 @@ RULES = {
     # reads): data changes MUST run the hosted lane. Before Nov 2026
     # 'hosted' only fired on backend/hosted/*, so data merges landed
     # without ever running those tests and main went red invisibly.
-    'hosted': ('backend/hosted/*', 'scripts/catalogue-entries.mjs', 'data/*'),
+    'hosted': ('backend/hosted/*', 'backend/deephost-parity/*', 'scripts/catalogue-entries.mjs', 'data/*'),
     'go': ('*.go', 'go.mod', 'go.sum', 'api/*', 'backend/internal/*'),
 }
 
