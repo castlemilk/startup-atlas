@@ -291,8 +291,9 @@ def capture(root, raw_entry, revision):
     accession = matching(entry.get('accession'), ACCESSION, 'accession')
     archive_cik = form_archive(entry['url'], accession)
     index = entry.get('filing_index_url')
-    if (form_archive(index, accession) != archive_cik
-            or Path(urlsplit(index).path).name != accession + '-index.html'):
+    # EDGAR uses both index suffixes; issuer, accession and basename still match exactly.
+    index_names = {f'{accession}-index.htm', f'{accession}-index.html'}
+    if form_archive(index, accession) != archive_cik or Path(urlsplit(index).path).name not in index_names:
         raise ValueError('Expected the matching SEC filing index URL')
     filed = date_observation(entry.get('filed_on'), full_day=True)
     if filed['value'] > acquired:
