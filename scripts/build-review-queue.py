@@ -262,6 +262,39 @@ def is_theme_label(name):
     return len(tokens) >= 2 and all(t in THEME_LABEL_TOKENS
                                     for t in tokens)
 
+
+def is_theme_or_category_label(name):
+    """``is_theme_label``, plus a lone taxonomy word (#1254).
+
+    ``is_theme_label`` needs at least two tokens, so a single-token
+    category page — Madrona's "Security" — escaped it and queued as a
+    merge. A lone token counts only when it is itself a word in
+    ``THEME_LABEL_TOKENS``; real single-word companies ("Clerk",
+    "Cohesity") are not in that set and still survive.
+    """
+    if is_theme_label(name):
+        return True
+    tokens = re.findall(r"[a-z0-9]+", str(name).casefold())
+    return len(tokens) == 1 and tokens[0] in THEME_LABEL_TOKENS
+
+
+def is_numeric_only_name(name):
+    """True for a startup name made only of digits, e.g. "100" (#1254)."""
+    return bool(name) and str(name).strip().isdigit()
+
+
+def numeric_name_without_newsroom(item):
+    """True for a numeric-named fact item not from its own newsroom (#1254).
+
+    A tracked startup literally named "100" matches any "$100M" /
+    "100 companies" text, so a fact may only be queued for it when
+    the crawl attributed the article via the source-newsroom basis
+    (its own site). A missing attribution is treated conservatively:
+    it is not a newsroom basis, so the item is skipped.
+    """
+    return is_numeric_only_name(item.get("startup")) \
+        and item.get("attribution") != "source-newsroom"
+
 # Link text that is a call-to-action, not a company name (#501).
 # crawl.py's PROFILE_GENERIC_TEXT slug-derives these at extraction
 # time, but — like the #462 polluted names above — an artifact can
@@ -925,6 +958,9 @@ def produce_merges(artifact_dir, data_dir, run):
         name = (row.get("name") or "").strip()
         if not name or name in reviewed_names or name in lead_names:
             continue
+        # A theme/category label is not a partner either (#1254).
+        if is_theme_or_category_label(name):
+            continue
         propose(name, "partner", normalise_host(row.get("website_candidate")),
                 [row.get("source_url")])
 
@@ -936,6 +972,13 @@ def produce_merges(artifact_dir, data_dir, run):
             continue
         name = (row.get("name") or "").strip()
         if not name or name in known_startups:
+            continue
+        # Theme/category pages are not companies (#1254): Madrona's
+        # category rows ("Security", "AI & Intelligent Apps") profile
+        # other firms, so they must never propose a merge — unlike
+        # produce_startup_leads, this loop had no theme guard at all,
+        # and the two-token is_theme_label misses a lone "Security".
+        if is_theme_or_category_label(name):
             continue
         # The candidate URL is a portfolio page on the partner's site,
         # not the company's own website, so it is not an identity key.
@@ -1292,6 +1335,10 @@ def produce_facts(artifact_dir, data_dir, run):
     for item in news:
         if not item.get("startup"):
             continue
+        # Queue-side defence for numeric names (#1254): only the
+        # company's own newsroom may attribute a fact to it.
+        if numeric_name_without_newsroom(item):
+            continue
         draft = _draft_round(item, investors)
         if draft is None:
             continue
@@ -1483,6 +1530,10 @@ def produce_value_facts(artifact_dir, data_dir, run):
         if not item.get("startup"):
             # Unattributed (F6): a valuation cannot be recorded against
             # an unknown company either.
+            continue
+        # Queue-side defence for numeric names (#1254): only the
+        # company's own newsroom may attribute a fact to it.
+        if numeric_name_without_newsroom(item):
             continue
         seen = set()
         for mention in item.get("amount_mentions", []):
