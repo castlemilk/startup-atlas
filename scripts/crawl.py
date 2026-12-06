@@ -3042,7 +3042,7 @@ def reported_article_day(value):
         return None
 
 
-def news_publication_hint(article, *, issuer_webpage=False):
+def news_publication_hint(article, *, issuer_webpage=False, additional_days=()):
     """Surface bound publication evidence, including disagreement, for review."""
     markup = article.get('article_markup') or {}
     source = article.get('final_url')
@@ -3056,7 +3056,7 @@ def news_publication_hint(article, *, issuer_webpage=False):
         if (source_key and (types & ARTICLE_TYPES or aidoc_webpage)
                 and structured_article_binding(subject, source, documents) is True):
             hints.append(evidence_text(subject.get('datePublished'), 100))
-    dates = {day for hint in hints if (day := reported_article_day(hint))}
+    dates = set(additional_days) | {day for hint in hints if (day := reported_article_day(hint))}
     if len(dates) > 1:
         return '', 'conflict'
     if markup.get('truncated'):
@@ -3711,6 +3711,60 @@ def _abridge_sitemap_observation(transport, host):
 AIDOC_NEWS_LISTING = 'https://www.aidoc.com/about/news/'
 
 
+AIVEN_NEWS_LISTING = 'https://aiven.io/press'
+_AIVEN_DISPLAY_DATE = r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{1,2}), ([0-9]{4})'
+_AIVEN_MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+
+
+def _aiven_display_day(match):
+    try:
+        month, day, year = match.groups()
+        return dt.date(int(year), _AIVEN_MONTHS.index(month) + 1, int(day)).isoformat()
+    except ValueError:
+        return None
+
+
+def _aiven_news_days(entry, startup_index, listing, article):
+    """Corroborate the issuer's visible page date, not the date of the round."""
+    url = article.get('final_url') or ''
+    markup = article.get('article_markup') or {}
+    if not (
+        entry['id'] == 'aiven-news' and entry['name'] == 'Aiven'
+        and startup_index.get('aiven') == ('Aiven', 'aiven.io')
+        and entry['url'] == listing.get('url') == listing.get('final_url') == AIVEN_NEWS_LISTING
+        and listing.get('status') == article.get('status') == 'ok'
+        and listing.get('http_status') == article.get('http_status') == 200
+        and article.get('url') == markup.get('canonical_hint') == url
+        and not markup.get('truncated')
+        and re.fullmatch(re.escape(AIVEN_NEWS_LISTING) + r'/[a-z0-9]+(?:-[a-z0-9]+)*', url)
+    ):
+        return set()
+    headings = [h['text'] for h in article.get('headings', []) if h.get('level') == 'h1']
+    if len(headings) != 1 or not headings[0]:
+        return set()
+    heading = headings[0]
+    page_days = set()
+    for observation in article.get('evidence', {}).get('funding_stage', []):
+        if observation.get('source') != url:
+            continue
+        match = re.fullmatch(_AIVEN_DISPLAY_DATE + ' — ' + re.escape(heading), observation['text'])
+        if match:
+            page_days.add(_aiven_display_day(match))
+    listing_days = set()
+    for link in listing.get('links', []):
+        label = link.get('text', '')
+        if link.get('url') != url or not (label == heading or label.startswith(heading + ' ')):
+            continue
+        match = re.fullmatch(_AIVEN_DISPLAY_DATE + ' ' + re.escape(label), link.get('context', ''))
+        if match:
+            listing_days.add(_aiven_display_day(match))
+    if not page_days or not listing_days or None in page_days | listing_days:
+        return set()
+    # Retain disagreements when both sides have evidence, including with
+    # standard structured/markup dates. Never silently choose a winner.
+    return page_days | listing_days
+
+
 def issuer_news_publication_hint(entry, startup_index, listing, article):
     # Two saved Aidoc crawls have no NewsArticle or article:published_time,
     # but the self-canonical WordPress WebPage asserts datePublished. Keep
@@ -3726,7 +3780,10 @@ def issuer_news_publication_hint(entry, startup_index, listing, article):
         and article.get('article_markup', {}).get('canonical_hint') == url
         and metadata.get('og:type') == 'article' and metadata.get('og:url') == url
     )
-    return news_publication_hint(article, issuer_webpage=bool(aidoc_webpage))
+    return news_publication_hint(
+        article, issuer_webpage=bool(aidoc_webpage),
+        additional_days=_aiven_news_days(entry, startup_index, listing, article),
+    )
 
 
 def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None,source_state=None):

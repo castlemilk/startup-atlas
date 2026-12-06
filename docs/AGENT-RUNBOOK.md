@@ -115,6 +115,22 @@ both digest-matched snapshots changes only that existing review candidate in
 each snapshot (144 other candidate date outcomes unchanged). A hint is not a
 transaction close or approval, and this rule does not fetch additional URLs.
 
+### Aiven visible press-room dates
+
+When the exact Aiven press article has no standard date markup, the crawler
+cross-checks its display date next to the matching H1 with the exact
+same-URL card in Aiven's press listing. Redirects, canonical mismatches,
+ambiguous headings and invalid dates do not qualify; disagreeing valid
+assertions withhold the date for review. This is article metadata, not a
+financing date. The 28 September 2021 press-room page is separate from
+Aiven's original 23 March Series C announcement.
+
+Offline replay of saved run `crawl-20261205-news-61` (SHA-256
+`f29708a2cf1724f4e88010ff65894c8543cd9f458995ab735d3afe07f17c3758`)
+recovers two page dates, leaves 109 other candidates unchanged and produces
+an identical persisted funding review queue. No requests or publication are
+added by the rule.
+
 ### Currency normalisation
 
 Every amount mention the crawler captures carries a `normalised` record (see `docs/CURRENCY.md`): the original figure and currency, its USD conversion, the FX rate, rate date and rate source. USD is the standard reporting currency. Live rates come from Frankfurter when the network is available; otherwise the committed table `data/fx-rates.json` (dated 2026-11-21) is used, so offline runs still convert. A bare `$` with no known HQ country is `ambiguous` and is left unconverted — never guessed. When drafting a reviewed description, keep the original figure with the USD equivalent in parentheses and attach the structured `amounts` array from `python3 scripts/currency.py "<mention>" --country <HQ>`.
