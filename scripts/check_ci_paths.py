@@ -22,6 +22,7 @@ RULES = {
            '.github/workflows/live-index.yml',
            'scripts/check_ci_paths.py', 'tests/test_ci_paths.py'),
     'data': ('data/*', 'scripts/make-data.py', 'scripts/make-graph.py', 'scripts/build-graph-db.py',
+             'scripts/backfill_structured_fields.py',
              'scripts/build-loom-atlas.py',
              'scripts/build-query-parquet.py', 'scripts/atlas_corpus.py',
              'scripts/build_live_index.py', 'scripts/atlas_gcp.py', 'scripts/publish_reviewed_corpus.py',

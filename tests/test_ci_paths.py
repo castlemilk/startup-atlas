@@ -70,6 +70,10 @@ class CiPathTests(unittest.TestCase):
                          {'collection'})
         self.assertNotIn('collection', self.selected('data/catalogue.json'))
 
+    def test_structured_backfill_runs_data_checks(self):
+        self.assertEqual(self.selected('scripts/backfill_structured_fields.py'), {'data'})
+        self.assertEqual(self.selected('tests/test_graph.py'), {'data'})
+
     def test_identity_registry_builder_runs_data_checks(self):
         # Issue #516: the identity-drift test lives in
         # test_entity_resolution.py and runs in the data lane, so the

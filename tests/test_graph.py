@@ -17,6 +17,38 @@ crawl=load('atlas_crawl_news','scripts/crawl.py')
 database=load('atlas_graph_db','scripts/build-graph-db.py')
 identity=load('atlas_identity','scripts/entity_resolution.py')
 
+backfill=load('atlas_structured_backfill','scripts/backfill_structured_fields.py')
+
+class HeadquartersBackfillTests(unittest.TestCase):
+    def test_hq_parse_does_not_mistake_reviewed_regions_for_cities(self):
+        cases = {
+            'San Francisco, California, United States': ('San Francisco', 'United States'),
+            'Cupertino, California, US': ('Cupertino', 'United States'),
+            'Sydney, New South Wales, Australia': ('Sydney', 'Australia'),
+            'Toronto, Ontario, Canada': ('Toronto', 'Canada'),
+            'Lyon, Auvergne-Rhône-Alpes, France': ('Lyon', 'France'),
+        }
+        for source, expected in cases.items():
+            with self.subTest(source=source):
+                self.assertEqual(backfill.parse_hq(source), expected)
+
+    def test_hq_parse_withholds_unrecognized_or_conflicting_regions(self):
+        for source in (
+                'Springfield, Some Region, United States',
+                'San Francisco, Ontario, United States',
+                'California, United States',
+                'Lyon, Auvergne-Rhône-Alpes, France (reported in 2024)',
+                'San Francisco, California, United States and Sydney, Australia'):
+            with self.subTest(source=source):
+                self.assertIsNone(backfill.parse_hq(source))
+
+    def test_hq_parse_retains_simple_pair_and_existing_prose(self):
+        self.assertEqual(backfill.parse_hq('Sydney, Australia'), ('Sydney', 'Australia'))
+        self.assertEqual(backfill.parse_hq(
+            'Q-CTRL announced Sydney, Australia, as the location of its global headquarters in June 2023.'),
+            ('Sydney', 'Australia'))
+
+
 class GraphTests(unittest.TestCase):
     def test_missing_founding_year_stays_absent_in_graph_and_sqlite(self):
         for portfolio in (False, True):
