@@ -22514,6 +22514,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:tom-wallace",
+      "canonical_id": "person:tom-wallace",
+      "aliases": [],
+      "kind": "person",
+      "name": "Tom Wallace",
+      "source": "https://aapnews.aap.com.au/aapreleases/cision20261201AE09533",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:tomas-gazmuri",
       "canonical_id": "person:tomas-gazmuri",
       "aliases": [],
@@ -26293,7 +26304,9 @@
     {
       "id": "startup:100",
       "canonical_id": "startup:100",
-      "aliases": [],
+      "aliases": [
+        "Hi Cavalry, Inc."
+      ],
       "kind": "startup",
       "name": "100",
       "summary": "Verified Renter Network for multifamily renting: CLEAR-powered identity verification plus income and employment checks to stop rental fraud before leasing.",
@@ -26301,7 +26314,15 @@
       "source": "https://www.metaprop.com/portfolio",
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "legal-name",
+          "label": "Legal operator",
+          "value": "Hi Cavalry, Inc., doing business as 100.",
+          "source": "https://www.get100.com/privacy-policy",
+          "reviewed_at": "2026-12-06"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -41154,6 +41175,39 @@
           "reviewed_at": "2026-12-02"
         }
       ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:re-leased",
+      "canonical_id": "startup:re-leased",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Re-Leased",
+      "summary": "Commercial property management software for leases, operations and financial workflows, with embedded AI.",
+      "website": "https://www.re-leased.com",
+      "source": "https://www.re-leased.com/blog/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate",
+      "founded_year": 2013,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "founding-location",
+          "label": "Founded in",
+          "value": "Napier, New Zealand (2013). This is not a current headquarters claim.",
+          "source": "https://aapnews.aap.com.au/aapreleases/cision20261201AE09533",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "key": "ftv-portfolio-location",
+          "label": "Investor-listed location",
+          "value": "Auckland, New Zealand, as listed by FTV Capital. The company lists several offices and does not name a global headquarters in its round announcement.",
+          "source": "https://ftvcapital.com/portfolio-item/re-leased/",
+          "reviewed_at": "2026-12-06"
+        }
+      ],
+      "socials": [],
       "listing": {
         "status": "unknown"
       }
@@ -121614,6 +121668,31 @@
       }
     },
     {
+      "from": "person:tom-wallace",
+      "to": "startup:re-leased",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://aapnews.aap.com.au/aapreleases/cision20261201AE09533",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:tomas-gazmuri",
       "to": "startup:andesml",
       "kind": "founded",
@@ -132818,6 +132897,27 @@
       "note": "Founders Factory publicly announced Rainstick among the investments in its joint programme with Rio Tinto on 23 April 2025. Rainstick’s industry profile (https://www.fertilizer.org/innovation/rainstick-pty-ltd/) attributes a US$315,000 SAFE to Rio Tinto Ventures in March 2025. The announcement is not the closing date; the exact day, legal recipient, financing stage and any separate Founders Factory cheque are unspecified."
     },
     {
+      "startup_id": "startup:re-leased",
+      "id": "re-leased-2024-investment",
+      "stage": "Undisclosed",
+      "announced_on": "2024-09-03",
+      "amount_text": "US$12.5 million announced; earlier-investor liquidity included",
+      "source": "https://www.re-leased.com/blog/re-leased-raises-us12.5m-to-expand-the-use-of-its-ai-powered-commercial-real-estate-software",
+      "note": "The issuer says proceeds also provided liquidity to early investors. The primary/secondary amounts and stage were not disclosed; excluded from comparable funding totals.",
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:re-leased",
+      "id": "re-leased-2026-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2026-12-01",
+      "amount_text": "US$120 million announced; closing not confirmed",
+      "source": "https://www.re-leased.com/blog/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate",
+      "note": "Issuer expected closing by year-end 2026 subject to New Zealand Overseas Investment Office consent and customary conditions. The Australian wire describes the same Series C as A$183 million equivalent, not an additional round: https://aapnews.aap.com.au/aapreleases/cision20261201AE09533. Excluded from raised totals pending closing evidence.",
+      "lead_investor": "FTV Capital"
+    },
+    {
       "startup_id": "startup:remi-ai",
       "id": "remi-ai-2021-boab-accelerator",
       "stage": "Accelerator",
@@ -135894,6 +135994,20 @@
       "kind": "research programme"
     },
     {
+      "startup_id": "startup:re-leased",
+      "title": "Re-Leased — Undisclosed",
+      "url": "https://www.re-leased.com/blog/re-leased-raises-us12.5m-to-expand-the-use-of-its-ai-powered-commercial-real-estate-software",
+      "published_on": "2024-09-03",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:re-leased",
+      "title": "Re-Leased — Series C",
+      "url": "https://www.re-leased.com/blog/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate",
+      "published_on": "2026-12-01",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:remi-ai",
       "title": "BetaList features the Australian Remi AI venture",
       "url": "https://betalist.com/startups/remi",
@@ -136483,6 +136597,7 @@
     "lead_investor 'ETF Partners' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Eclipse' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Elephant Venture Capital' for round a-cloud-guru-2017-series-a (A Cloud Guru) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'FTV Capital' for round re-leased-2026-series-c (Re-Leased) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Felicis Ventures' for round culture-amp-2015-series-a (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Field Ventures' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; led_round edge skipped",
