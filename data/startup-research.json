@@ -25912,7 +25912,110 @@
       "name": "Aiven",
       "reviewed_at": "2026-12-05",
       "source": "https://cloud.google.com/customers/aiven",
-      "website": "https://aiven.io"
+      "website": "https://aiven.io",
+      "funding_rounds": [
+        {
+          "id": "aiven-2017-seed",
+          "stage": "Seed",
+          "source": "https://www.lifelineventures.com/companies/",
+          "note": "Lifeline identifies its 2017 investment as seed. Exact announcement date and total are unverified.",
+          "stage_normalised": "Seed",
+          "participants": [
+            "Lifeline Ventures"
+          ]
+        },
+        {
+          "id": "aiven-2019-series-a",
+          "stage": "Series A",
+          "source": "https://aiven.io/press/aiven-closes-8-million-series-a-round",
+          "note": "Issuer announcement; round amount in original currency.",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-05-03",
+          "amount": 8000000,
+          "currency": "EUR",
+          "lead_investor": "Earlybird Venture Capital",
+          "participants": [
+            "Lifeline Ventures",
+            "Risto Siilasmaa"
+          ]
+        },
+        {
+          "id": "aiven-2020-series-b",
+          "stage": "Series B",
+          "source": "https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform",
+          "note": "USD confirmed by lead investor counsel: https://www.krogerus.com/articles/our-work/krogerus-advises-the-lead-investor-in-aivens-usd-40-million-series-b-round. The issuer’s stated cumulative funding is not another round.",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-02-05",
+          "amount": 40000000,
+          "currency": "USD",
+          "lead_investor": "IVP",
+          "participants": [
+            "Earlybird Venture Capital",
+            "Lifeline Ventures"
+          ]
+        },
+        {
+          "id": "aiven-2021-series-c",
+          "stage": "Series C",
+          "source": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+          "note": "Date of the issuer announcement, not a closing date. The exact issuer URL labels the amount USD; the later extension is separate and incremental.",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-09-28",
+          "amount": 100000000,
+          "currency": "USD",
+          "lead_investor": "Atomico",
+          "participants": [
+            "Salesforce Ventures",
+            "World Innovation Lab",
+            "Earlybird Venture Capital",
+            "IVP"
+          ]
+        },
+        {
+          "id": "aiven-2021-series-c-extension",
+          "stage": "Series C extension",
+          "source": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
+          "note": "The issuer separately disclosed the incremental extension; do not count the $160 million combined Series C or the $210 million then-cumulative funding as rounds. Explicit transaction currency was not independently verified for this extension.",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-10-19",
+          "amount_text": "$60 million incremental extension (issuer wording)",
+          "lead_investors": [
+            "World Innovation Lab",
+            "IVP"
+          ],
+          "participants": [
+            "Atomico"
+          ]
+        },
+        {
+          "id": "aiven-2022-series-d",
+          "stage": "Series D",
+          "source": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+          "note": "USD confirmed by lead investor counsel: https://www.whitecase.com/news/press-release/white-case-advises-eurazeo-investment-finnish-software-startup-aiven. This is a distinct Series D, not the identical 2021 cumulative-funding figure. The pre-money valuation is not financing.",
+          "stage_normalised": "Series D",
+          "announced_on": "2022-05-11",
+          "amount": 210000000,
+          "currency": "USD",
+          "lead_investor": "Eurazeo",
+          "participants": [
+            "Funds and accounts managed by BlackRock",
+            "IVP",
+            "Atomico",
+            "Earlybird Venture Capital",
+            "World Innovation Lab",
+            "Salesforce Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "global-headquarters",
+          "label": "Global headquarters",
+          "value": "Helsinki, Finland",
+          "source": "https://aiven.io/aiven-modern-slavery-statement",
+          "reviewed_at": "2026-12-06"
+        }
+      ]
     },
     {
       "description": "Aizen Therapeutics is an AI-native biotechnology company using its DaX foundation model to design oral peptide therapeutics, including mirror-image D-peptides, for chronic immune disorders.",
