@@ -46121,6 +46121,58 @@
       "stale": false
     },
     {
+      "from": "partner:bain-capital-ventures",
+      "to": "startup:ankorstore",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.manager.one/fr/journal/nicolas-d-audiffret-ankorstore/",
+      "round_id": "ankorstore-2021-series-b",
+      "validity": {
+        "valid_from": "2021-05-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:bain-capital-ventures",
+      "to": "startup:ankorstore",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://assets.website-files.com/601a76c91df8845eca394f2e/61dc0f772edd1c315528a753_Global%20Fundraising%20announcement.pdf",
+      "round_id": "ankorstore-2022-series-c",
+      "validity": {
+        "valid_from": "2022-01-10",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:balderton",
       "to": "startup:01health",
       "kind": "listed_in_portfolio",
@@ -49718,6 +49770,84 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:ankorstore",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://alven.co/news/ankorstore-raises-e25m-in-a-series-a-round-to-boost-independent-retail-across-europe",
+      "round_id": "ankorstore-2020-series-a",
+      "validity": {
+        "valid_from": "2020-12-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:ankorstore",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://assets.website-files.com/601a76c91df8845eca394f2e/61dc0f772edd1c315528a753_Global%20Fundraising%20announcement.pdf",
+      "round_id": "ankorstore-2022-series-c",
+      "validity": {
+        "valid_from": "2022-01-10",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:ankorstore",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.manager.one/fr/journal/nicolas-d-audiffret-ankorstore/",
+      "round_id": "ankorstore-2021-series-b",
+      "validity": {
+        "valid_from": "2021-05-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -136864,6 +136994,87 @@
       ]
     },
     {
+      "startup_id": "startup:ankorstore",
+      "id": "ankorstore-2019-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2019-12-09",
+      "amount": 6000000,
+      "currency": "EUR",
+      "source": "https://alven.co/news/ankorstore-closes-e6m-seed-round-co-led-alven-help-local-shops-reinvent",
+      "lead_investor": "Alven",
+      "lead_investors": [
+        "Alven",
+        "Global Founders Capital"
+      ],
+      "participants": [],
+      "note": "Alven’s original announcement dates the €6 million seed. Its later account explicitly names both co-leads: https://alven.co/news/ankorstore-reaches-unicorn-status-in-only-two-years-with-its-last-e250-million-series-c-funding-round. No other investor role was independently resolved for this event."
+    },
+    {
+      "startup_id": "startup:ankorstore",
+      "id": "ankorstore-2020-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2020-12-01",
+      "amount": 25000000,
+      "currency": "EUR",
+      "source": "https://alven.co/news/ankorstore-raises-e25m-in-a-series-a-round-to-boost-independent-retail-across-europe",
+      "lead_investor": "Index Ventures",
+      "participants": [
+        "Alven",
+        "Global Founders Capital",
+        "Aglaé Ventures"
+      ],
+      "note": "Alven’s contemporaneous announcement reports €25 million and names the lead and participating existing investors."
+    },
+    {
+      "startup_id": "startup:ankorstore",
+      "id": "ankorstore-2021-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2021-05-17",
+      "amount": 84000000,
+      "currency": "EUR",
+      "source": "https://www.manager.one/fr/journal/nicolas-d-audiffret-ankorstore/",
+      "lead_investor": "Tiger Global",
+      "lead_investors": [
+        "Tiger Global",
+        "Bain Capital Ventures"
+      ],
+      "participants": [
+        "Index Ventures",
+        "Global Founders Capital",
+        "Alven",
+        "Aglaé Ventures"
+      ],
+      "note": "Co-founder Nicolas d’Audiffret reports €84 million for this Series B. Alven’s 17 May announcement provides the date and investor roles, describing the same event in dollars: https://alven.co/news/ankorstore-raises-100m-in-series-b-funding-to-support-retail-reopening-across-europe. Not a second financing or a separately counted currency conversion."
+    },
+    {
+      "startup_id": "startup:ankorstore",
+      "id": "ankorstore-2022-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2022-01-10",
+      "amount": 250000000,
+      "currency": "EUR",
+      "source": "https://assets.website-files.com/601a76c91df8845eca394f2e/61dc0f772edd1c315528a753_Global%20Fundraising%20announcement.pdf",
+      "lead_investor": "BOND",
+      "lead_investors": [
+        "BOND",
+        "Tiger Global"
+      ],
+      "participants": [
+        "Eurazeo",
+        "Coatue",
+        "Index Ventures",
+        "Bain Capital Ventures",
+        "Global Founders Capital",
+        "Alven",
+        "Aglaé Ventures"
+      ],
+      "note": "The issuer’s 10 January announcement distinguishes the €250 million Series C from its €1.75 billion post-round valuation. The founder’s €365 million aggregate across Seed through Series C is not a separate round."
+    },
+    {
       "startup_id": "startup:archistar",
       "id": "archistar-2020-series-a",
       "stage": "Series A",
@@ -140682,6 +140893,34 @@
       "kind": "funding reporting"
     },
     {
+      "startup_id": "startup:ankorstore",
+      "title": "Ankorstore — Seed",
+      "url": "https://alven.co/news/ankorstore-closes-e6m-seed-round-co-led-alven-help-local-shops-reinvent",
+      "published_on": "2019-12-09",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:ankorstore",
+      "title": "Ankorstore — Series A",
+      "url": "https://alven.co/news/ankorstore-raises-e25m-in-a-series-a-round-to-boost-independent-retail-across-europe",
+      "published_on": "2020-12-01",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:ankorstore",
+      "title": "Ankorstore — Series C",
+      "url": "https://assets.website-files.com/601a76c91df8845eca394f2e/61dc0f772edd1c315528a753_Global%20Fundraising%20announcement.pdf",
+      "published_on": "2022-01-10",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:ankorstore",
+      "title": "Ankorstore — Series B",
+      "url": "https://www.manager.one/fr/journal/nicolas-d-audiffret-ankorstore/",
+      "published_on": "2021-05-17",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:archistar",
       "title": "Archistar announces $11 million funding and the Snaploader acquisition",
       "url": "https://www.archistar.ai/blog/archistar-raises-11m-to-expand-internationally-and-acquires-snaploader/",
@@ -142855,10 +143094,12 @@
     "lead_investor 'Alpha Intelligence Capital' for round aidoc-2022-series-d (Aidoc) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Alven Capital' for round akeneo-2014-seed (Akeneo) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Alven' for round ankorstore-2019-seed (Ankorstore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Archangel Ventures' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round aiven-2021-series-c (Aiven) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round akasa-2021-series-b (AKASA) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'BOND' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Bioqube Ventures' for round catalym-2024-series-d (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BlackFin Capital Partners' for round agicap-2019-seed (Agicap) has no matching partner lead; led_round edge skipped",
@@ -142896,6 +143137,7 @@
     "lead_investor 'Gentrack' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Gilde Healthcare' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Glade Brook Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Global Founders Capital' for round ankorstore-2019-seed (Ankorstore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Gobi Partners' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks Capital' for round agicap-2021-series-b (Agicap) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Greenoaks' for round airwallex-2021-series-d-extension (Airwallex) has no matching partner lead; led_round edge skipped",
@@ -142972,6 +143214,8 @@
     "lead_investor 'Tencent Holdings' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tencent' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Tiger Global' for round ankorstore-2021-series-b (Ankorstore) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Tiger Global' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Touring Capital' for round blinq-2025-series-a (Blinq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vesalius Biocapital III' for round catalym-2020-series-b (CatalYm) has no matching partner lead; led_round edge skipped",
@@ -143009,6 +143253,9 @@
     "participant 'Advance Venture Partners' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Affinity Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'AfterWork Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
+    "participant 'Aglaé Ventures' for round ankorstore-2020-series-a (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Aglaé Ventures' for round ankorstore-2021-series-b (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Aglaé Ventures' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Air Street Capital' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Capital' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Ventures' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
@@ -143027,6 +143274,9 @@
     "participant 'Alven Capital' for round akeneo-2017-series-b (Akeneo) has no matching partner lead; participated_in edge skipped",
     "participant 'Alven' for round akeneo-2019-series-c (Akeneo) has no matching partner lead; participated_in edge skipped",
     "participant 'Alven' for round akeneo-2022-series-d (Akeneo) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alven' for round ankorstore-2020-series-a (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alven' for round ankorstore-2021-series-b (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Alven' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'American College of Cardiology' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Amex Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Amplo' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
@@ -143101,6 +143351,7 @@
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Club Investible' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Co Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
+    "participant 'Coatue' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Common Sense Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
@@ -143141,6 +143392,7 @@
     "participant 'Eli Lilly and Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
+    "participant 'Eurazeo' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Eventide Asset Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'FJ Labs' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
@@ -143185,6 +143437,9 @@
     "participant 'Gilde Healthcare' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Glenn Butcher' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Glitch Capital' for round cuttable-2026-series-a (Cuttable) has no matching partner lead; participated_in edge skipped",
+    "participant 'Global Founders Capital' for round ankorstore-2020-series-a (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Global Founders Capital' for round ankorstore-2021-series-b (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Global Founders Capital' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Global Founders Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi Partners' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
