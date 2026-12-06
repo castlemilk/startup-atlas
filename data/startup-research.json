@@ -25957,10 +25957,10 @@
         {
           "id": "aiven-2021-series-c",
           "stage": "Series C",
-          "source": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
-          "note": "Date of the issuer announcement, not a closing date. The exact issuer URL labels the amount USD; the later extension is separate and incremental.",
+          "source": "https://www.sttinfo.fi/tiedote/69904357/aiven-kerasi-100-miljoonan-dollarin-rahoituksen-avoimen-lahdekoodin-tietokantapalveluiden-kehitykseen",
+          "note": "Aiven Oy announced the US$100 million Series C on 23 March 2021. Participating investor Earlybird independently reported the same amount, date and Atomico-led round: https://earlybird.com/wp-content/uploads/2021/03/210323_Earlybird-PR_Series-C-Aiven_EN_final.pdf. The issuer press-room copy is dated 28 September, but describes the same original financing and is retained only as later source coverage.",
           "stage_normalised": "Series C",
-          "announced_on": "2021-09-28",
+          "announced_on": "2021-03-23",
           "amount": 100000000,
           "currency": "USD",
           "lead_investor": "Atomico",
@@ -25975,17 +25975,18 @@
           "id": "aiven-2021-series-c-extension",
           "stage": "Series C extension",
           "source": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
-          "note": "The issuer separately disclosed the incremental extension; do not count the $160 million combined Series C or the $210 million then-cumulative funding as rounds. Explicit transaction currency was not independently verified for this extension.",
+          "note": "Issuer announced US$60 million incremental financing. Molten Ventures FY2022 annual report, printed p. 36, confirms the October extension took the Series C from US$100 million to US$160 million: https://investors.moltenventures.com/storage/uploads/PLC/Placing-Documents/Scheme%20Document%20and%20Supporting%20Materials/Molten%20Ventures%20plc%20-%20FY2022%20Annual%20Report.pdf#page=20. Neither the combined Series C nor 2021 cumulative funding is a separate round.",
           "stage_normalised": "Series C",
           "announced_on": "2021-10-19",
-          "amount_text": "$60 million incremental extension (issuer wording)",
           "lead_investors": [
             "World Innovation Lab",
             "IVP"
           ],
           "participants": [
             "Atomico"
-          ]
+          ],
+          "amount": 60000000,
+          "currency": "USD"
         },
         {
           "id": "aiven-2022-series-d",
@@ -26014,6 +26015,14 @@
           "value": "Helsinki, Finland",
           "source": "https://aiven.io/aiven-modern-slavery-statement",
           "reviewed_at": "2026-12-06"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Aiven’s original Series C — later press-room copy",
+          "url": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+          "published_on": "2021-09-28",
+          "kind": "later coverage of existing funding round"
         }
       ]
     },
