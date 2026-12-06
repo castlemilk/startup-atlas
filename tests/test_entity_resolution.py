@@ -736,6 +736,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:amplitude']['former_names'], ['Sonalight'])
         self.assertNotIn('website_history', entities['startup:amplitude'])
+        # Qventus's former name (#68): the company's own PRNewswire
+        # announcement of 1 March 2017 states analyticsMD changed its
+        # name to Qventus — no former website is asserted.
+        self.assertEqual(
+            entities['startup:qventus']['former_names'], ['AnalyticsMD'])
+        self.assertNotIn('website_history', entities['startup:qventus'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)

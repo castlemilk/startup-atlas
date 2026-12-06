@@ -73,6 +73,11 @@ STAGE_LESS_SPELLINGS = {
     # Exergenics round added by PR #1172 (5 Dec 2026): the source states
     # early seed backing without disclosing a stage.
     'Early seed backing (round stage undisclosed)',
+    # Re-Leased's September 2024 investment round: the round's own note
+    # records that the primary/secondary amounts and stage were not
+    # disclosed — the spelling itself states no stage was disclosed,
+    # exactly like "Funding round (stage undisclosed)".
+    'Undisclosed',
 }
 
 
