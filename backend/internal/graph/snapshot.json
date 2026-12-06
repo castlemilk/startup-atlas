@@ -32066,7 +32066,15 @@
       "founded_year": 2016,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "global-headquarters",
+          "label": "Global headquarters",
+          "value": "Helsinki, Finland",
+          "source": "https://aiven.io/aiven-modern-slavery-statement",
+          "reviewed_at": "2026-12-06"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -48692,6 +48700,110 @@
     },
     {
       "from": "partner:ivp",
+      "to": "startup:aiven",
+      "kind": "led_round",
+      "description": "Led Series C extension round",
+      "source": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
+      "round_id": "aiven-2021-series-c-extension",
+      "validity": {
+        "valid_from": "2021-10-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
+      "to": "startup:aiven",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform",
+      "round_id": "aiven-2020-series-b",
+      "validity": {
+        "valid_from": "2020-02-05",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
+      "to": "startup:aiven",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+      "round_id": "aiven-2022-series-d",
+      "validity": {
+        "valid_from": "2022-05-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
+      "to": "startup:aiven",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+      "round_id": "aiven-2021-series-c",
+      "validity": {
+        "valid_from": "2021-09-28",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
       "to": "startup:uipath",
       "kind": "participated_in",
       "description": "Participated in Series F round",
@@ -52244,6 +52356,58 @@
       "round_id": "airwallex-2022-series-e2",
       "validity": {
         "valid_from": "2022-10-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:aiven",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+      "round_id": "aiven-2022-series-d",
+      "validity": {
+        "valid_from": "2022-05-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:aiven",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+      "round_id": "aiven-2021-series-c",
+      "validity": {
+        "valid_from": "2021-09-28",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -57318,6 +57482,84 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:world-innovation-lab",
+      "to": "startup:aiven",
+      "kind": "led_round",
+      "description": "Led Series C extension round",
+      "source": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
+      "round_id": "aiven-2021-series-c-extension",
+      "validity": {
+        "valid_from": "2021-10-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:world-innovation-lab",
+      "to": "startup:aiven",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+      "round_id": "aiven-2022-series-d",
+      "validity": {
+        "valid_from": "2022-05-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:world-innovation-lab",
+      "to": "startup:aiven",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+      "round_id": "aiven-2021-series-c",
+      "validity": {
+        "valid_from": "2021-09-28",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -130300,6 +130542,104 @@
       ]
     },
     {
+      "startup_id": "startup:aiven",
+      "id": "aiven-2017-seed",
+      "stage": "Seed",
+      "source": "https://www.lifelineventures.com/companies/",
+      "note": "Lifeline identifies its 2017 investment as seed. Exact announcement date and total are unverified.",
+      "stage_normalised": "Seed",
+      "participants": [
+        "Lifeline Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:aiven",
+      "id": "aiven-2019-series-a",
+      "stage": "Series A",
+      "source": "https://aiven.io/press/aiven-closes-8-million-series-a-round",
+      "note": "Issuer announcement; round amount in original currency.",
+      "stage_normalised": "Series A",
+      "announced_on": "2019-05-03",
+      "amount": 8000000,
+      "currency": "EUR",
+      "lead_investor": "Earlybird Venture Capital",
+      "participants": [
+        "Lifeline Ventures",
+        "Risto Siilasmaa"
+      ]
+    },
+    {
+      "startup_id": "startup:aiven",
+      "id": "aiven-2020-series-b",
+      "stage": "Series B",
+      "source": "https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform",
+      "note": "USD confirmed by lead investor counsel: https://www.krogerus.com/articles/our-work/krogerus-advises-the-lead-investor-in-aivens-usd-40-million-series-b-round. The issuer’s stated cumulative funding is not another round.",
+      "stage_normalised": "Series B",
+      "announced_on": "2020-02-05",
+      "amount": 40000000,
+      "currency": "USD",
+      "lead_investor": "IVP",
+      "participants": [
+        "Earlybird Venture Capital",
+        "Lifeline Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:aiven",
+      "id": "aiven-2021-series-c",
+      "stage": "Series C",
+      "source": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+      "note": "Date of the issuer announcement, not a closing date. The exact issuer URL labels the amount USD; the later extension is separate and incremental.",
+      "stage_normalised": "Series C",
+      "announced_on": "2021-09-28",
+      "amount": 100000000,
+      "currency": "USD",
+      "lead_investor": "Atomico",
+      "participants": [
+        "Salesforce Ventures",
+        "World Innovation Lab",
+        "Earlybird Venture Capital",
+        "IVP"
+      ]
+    },
+    {
+      "startup_id": "startup:aiven",
+      "id": "aiven-2021-series-c-extension",
+      "stage": "Series C extension",
+      "source": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
+      "note": "The issuer separately disclosed the incremental extension; do not count the $160 million combined Series C or the $210 million then-cumulative funding as rounds. Explicit transaction currency was not independently verified for this extension.",
+      "stage_normalised": "Series C",
+      "announced_on": "2021-10-19",
+      "amount_text": "$60 million incremental extension (issuer wording)",
+      "lead_investors": [
+        "World Innovation Lab",
+        "IVP"
+      ],
+      "participants": [
+        "Atomico"
+      ]
+    },
+    {
+      "startup_id": "startup:aiven",
+      "id": "aiven-2022-series-d",
+      "stage": "Series D",
+      "source": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+      "note": "USD confirmed by lead investor counsel: https://www.whitecase.com/news/press-release/white-case-advises-eurazeo-investment-finnish-software-startup-aiven. This is a distinct Series D, not the identical 2021 cumulative-funding figure. The pre-money valuation is not financing.",
+      "stage_normalised": "Series D",
+      "announced_on": "2022-05-11",
+      "amount": 210000000,
+      "currency": "USD",
+      "lead_investor": "Eurazeo",
+      "participants": [
+        "Funds and accounts managed by BlackRock",
+        "IVP",
+        "Atomico",
+        "Earlybird Venture Capital",
+        "World Innovation Lab",
+        "Salesforce Ventures"
+      ]
+    },
+    {
       "startup_id": "startup:akeneo",
       "id": "akeneo-2014-seed",
       "stage": "Seed",
@@ -134237,6 +134577,48 @@
       "kind": "company announcement"
     },
     {
+      "startup_id": "startup:aiven",
+      "title": "Aiven — Series D",
+      "url": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+      "published_on": "2022-05-11",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:aiven",
+      "title": "Aiven — Series C extension",
+      "url": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
+      "published_on": "2021-10-19",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:aiven",
+      "title": "Aiven — Series A",
+      "url": "https://aiven.io/press/aiven-closes-8-million-series-a-round",
+      "published_on": "2019-05-03",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:aiven",
+      "title": "Aiven — Series B",
+      "url": "https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform",
+      "published_on": "2020-02-05",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:aiven",
+      "title": "Aiven — Series C",
+      "url": "https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation",
+      "published_on": "2021-09-28",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:aiven",
+      "title": "Aiven — Seed",
+      "url": "https://www.lifelineventures.com/companies/",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:akeneo",
       "title": "Alven reports Akeneo’s seed financing",
       "url": "https://alven.co/news/akeneo-leve-18-million-deuros-aupres-dalven-capital-pour-accelerer-son-developpement-international-et-renforcer-ses-equipes-techniques",
@@ -136628,6 +137010,7 @@
     "lead_investor 'Alpha Wave' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Alven Capital' for round akeneo-2014-seed (Akeneo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Archangel Ventures' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Atomico' for round aiven-2021-series-c (Aiven) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Bioqube Ventures' for round catalym-2024-series-d (CatalYm) has no matching partner lead; led_round edge skipped",
@@ -136651,8 +137034,10 @@
     "lead_investor 'DST Global' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round revolut-2018-series-c (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ETF Partners' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Earlybird Venture Capital' for round aiven-2019-series-a (Aiven) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Eclipse' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Elephant Venture Capital' for round a-cloud-guru-2017-series-a (A Cloud Guru) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Eurazeo' for round aiven-2022-series-d (Aiven) has no matching partner lead; led_round edge skipped",
     "lead_investor 'FTV Capital' for round re-leased-2026-series-c (Re-Leased) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Felicis Ventures' for round culture-amp-2015-series-a (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Field Ventures' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; led_round edge skipped",
@@ -136802,6 +137187,8 @@
     "participant 'Arm' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Atami Capital' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'Athletic Ventures' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Atomico' for round aiven-2021-series-c-extension (Aiven) has no matching partner lead; participated_in edge skipped",
+    "participant 'Atomico' for round aiven-2022-series-d (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Aura Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
@@ -136890,6 +137277,9 @@
     "participant 'EDBI' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'EDGE Group' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'ETF Partners' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Earlybird Venture Capital' for round aiven-2020-series-b (Aiven) has no matching partner lead; participated_in edge skipped",
+    "participant 'Earlybird Venture Capital' for round aiven-2021-series-c (Aiven) has no matching partner lead; participated_in edge skipped",
+    "participant 'Earlybird Venture Capital' for round aiven-2022-series-d (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Edale Capital' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Venture' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
@@ -136923,6 +137313,7 @@
     "participant 'Frist Cressey Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds SA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds and accounts advised by T. Rowe Price Associates, Inc.' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Funds and accounts managed by BlackRock' for round aiven-2022-series-d (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds managed by BlackRock' for round wise-2019-secondary (Wise) has no matching partner lead; participated_in edge skipped",
     "participant 'Future Capital' for round aignostics-2020-seed (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Future Fund' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
@@ -137017,6 +137408,9 @@
     "participant 'Kos Biotechnology Partners' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Lars Dalgaard' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Learn Capital' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lifeline Ventures' for round aiven-2017-seed (Aiven) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lifeline Ventures' for round aiven-2019-series-a (Aiven) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lifeline Ventures' for round aiven-2020-series-b (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifepoint Health' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round arlula-2023-lockheed-strategic (Arlula) has no matching partner lead; participated_in edge skipped",
@@ -137135,6 +137529,7 @@
     "participant 'Ridgeline Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Right Click Capital' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'Rio Tinto Ventures' for round rainstick-2025-rio-tinto-safe (Rainstick) has no matching partner lead; participated_in edge skipped",
+    "participant 'Risto Siilasmaa' for round aiven-2019-series-a (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Robinhood Ventures' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Roger Allen AM' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Rubio Impact Ventures' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
