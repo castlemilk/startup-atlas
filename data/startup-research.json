@@ -27820,11 +27820,15 @@
       "website": "https://alluvial.xyz"
     },
     {
-      "description": "Alluxio, founded as Tachyon, provides a data orchestration platform that virtualises data across storage systems so AI and analytics workloads can access it at memory speed.",
+      "description": "Alluxio provides a data orchestration platform that virtualises data across storage systems. The company was announced as Tachyon Nexus, building on the UC Berkeley open-source project Tachyon.",
       "founded_year": 2015,
       "founders": [
         {
           "name": "Haoyuan Li",
+          "source": "https://www.alluxio.io/about"
+        },
+        {
+          "name": "Amelia Wong",
           "source": "https://www.alluxio.io/about"
         }
       ],
@@ -27833,16 +27837,86 @@
       "name": "Alluxio",
       "profile_facts": [
         {
-          "key": "former-name-tachyon",
-          "label": "Former name",
-          "value": "Alluxio was founded as Tachyon; the company's own press release of 23 February 2016, announcing the open-source 1.0 release, describes Alluxio as formerly known as Tachyon and states the community changed the project name from Tachyon to Alluxio.",
+          "key": "former-name-tachyon-nexus",
+          "label": "Former company name",
+          "value": "UC Berkeley AMPLab announced the company as Tachyon Nexus on 17 March 2015; this was separate from the open-source project Tachyon.",
+          "source": "https://amplab.cs.berkeley.edu/news/tachyon-nexus-is-the-latest-bdas-spinout-from-the-amplab/",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "key": "project-former-name-tachyon",
+          "label": "Former open-source project name",
+          "value": "The open-source storage project was renamed from Tachyon to Alluxio. The company’s February 2016 release explicitly describes this as a project rename.",
           "source": "https://www.alluxio.io/news-press/alluxio-virtualizes-distributed-storage-for-petabyte-scale-computing-at-in-memory-speeds",
           "reviewed_at": "2026-12-06"
         }
       ],
       "reviewed_at": "2026-12-05",
       "source": "https://www.alluxio.io/about",
-      "website": "https://www.alluxio.io"
+      "website": "https://www.alluxio.io",
+      "funding_rounds": [
+        {
+          "id": "alluxio-2015-series-a",
+          "stage": "Series A",
+          "source": "https://a16z.com/tachyon-a-file-and-storage-system-for-the-future-of-computing/",
+          "note": "Investor announcement and UC Berkeley spinout announcement date, not the transaction close. The founder’s SNIA presentation confirms the Series A and amount (https://www.snia.org/sites/default/files/SDC15_presentations/dist_sys/HauyuanLi_Real_World_Use_Cases.pdf#page=2); the issuer’s later release also confirms the 2015 investment (https://www.alluxio.io/news-press/alluxio-virtualizes-distributed-storage-for-petabyte-scale-computing-at-in-memory-speeds).",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-03-17",
+          "amount": 7500000,
+          "currency": "USD",
+          "lead_investor": "Andreessen Horowitz"
+        },
+        {
+          "id": "alluxio-2019-series-b",
+          "stage": "Series B",
+          "source": "https://www.globenewswire.com/news-release/2019/01/17/1701341/0/en/alluxio-closes-series-b-round-to-increase-investment-in-unifying-data-at-memory-speed.html",
+          "note": "Original issuer wire announcement date. The issuer’s current press-room heading is 15 January, but the syndicated release and dateline are 17 January. US$16 million is cumulative funding, not a new tranche.",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-01-17",
+          "amount": 8500000,
+          "currency": "USD",
+          "lead_investor": "Seven Seas Partners",
+          "participants": [
+            "Andreessen Horowitz",
+            "Mark Leslie"
+          ]
+        },
+        {
+          "id": "alluxio-2020-series-b-extension",
+          "stage": "Series B extension",
+          "source": "https://www.globenewswire.com/news-release/2020/04/16/2017253/0/en/alluxio-expands-funding-to-23m-to-increase-investment-in-hybrid-cloud-data-orchestration.html",
+          "note": "Incremental US$7 million: the issuer reported Series B grew from US$8.5 million to US$15.5 million. The US$15.5 million combined Series B and US$23 million cumulative funding are not separate rounds.",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-04-16",
+          "amount": 7000000,
+          "currency": "USD",
+          "lead_investors": [
+            "Volcanics Ventures",
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Sujal Patel",
+            "Tony Zhao",
+            "Seven Seas Partners"
+          ]
+        },
+        {
+          "id": "alluxio-2021-series-c",
+          "stage": "Series C",
+          "source": "https://www.globenewswire.com/news-release/2021/11/16/2335267/0/en/Alluxio-Announces-50-Million-in-New-Funding.html",
+          "note": "The original issuer release left the lead unnamed. The issuer’s February 2022 results release identifies Hillhouse Capital: https://www.globenewswire.com/news-release/2022/02/09/2381796/0/en/alluxio-achieves-3x-year-over-year-revenue-growth-in-fy22-alluxio-data-orchestration-platform-now-powering-seven-of-the-ten-largest-companies-by-market-cap-in-the-world.html. This is one round, not separate 2021 and 2022 financings.",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-11-16",
+          "amount": 50000000,
+          "currency": "USD",
+          "lead_investor": "Hillhouse Capital",
+          "participants": [
+            "Andreessen Horowitz",
+            "Seven Seas Partners",
+            "Volcanics Ventures"
+          ]
+        }
+      ]
     },
     {
       "description": "Ally.io was an objectives and key results (OKR) platform that connected company goals to everyday work; Microsoft acquired it in October 2021 and folded it into Viva Goals.",

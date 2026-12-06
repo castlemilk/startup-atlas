@@ -742,12 +742,9 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:qventus']['former_names'], ['AnalyticsMD'])
         self.assertNotIn('website_history', entities['startup:qventus'])
-        # Alluxio's former name (#68): the company's own press release
-        # of 23 Feb 2016 describes Alluxio as formerly known as Tachyon
-        # and states the project name was changed from Tachyon to
-        # Alluxio — no former website is asserted.
+        # Distinguish the company (Tachyon Nexus) from the project (Tachyon).
         self.assertEqual(
-            entities['startup:alluxio']['former_names'], ['Tachyon'])
+            entities['startup:alluxio']['former_names'], ['Tachyon Nexus'])
         self.assertNotIn('website_history', entities['startup:alluxio'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]

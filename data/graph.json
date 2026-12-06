@@ -3995,6 +3995,17 @@
       }
     },
     {
+      "id": "person:amelia-wong",
+      "canonical_id": "person:amelia-wong",
+      "aliases": [],
+      "kind": "person",
+      "name": "Amelia Wong",
+      "source": "https://www.alluxio.io/about",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:amir-bandeali",
       "canonical_id": "person:amir-bandeali",
       "aliases": [],
@@ -33830,7 +33841,7 @@
       "aliases": [],
       "kind": "startup",
       "name": "Alluxio",
-      "summary": "Alluxio, founded as Tachyon, provides a data orchestration platform that virtualises data across storage systems so AI and analytics workloads can access it at memory speed.",
+      "summary": "Alluxio provides a data orchestration platform that virtualises data across storage systems. The company was announced as Tachyon Nexus, building on the UC Berkeley open-source project Tachyon.",
       "website": "https://www.alluxio.io",
       "source": "https://www.alluxio.io/about",
       "founded_year": 2015,
@@ -33838,9 +33849,16 @@
       "logo_source": "",
       "profile_facts": [
         {
-          "key": "former-name-tachyon",
-          "label": "Former name",
-          "value": "Alluxio was founded as Tachyon; the company's own press release of 23 February 2016, announcing the open-source 1.0 release, describes Alluxio as formerly known as Tachyon and states the community changed the project name from Tachyon to Alluxio.",
+          "key": "former-name-tachyon-nexus",
+          "label": "Former company name",
+          "value": "UC Berkeley AMPLab announced the company as Tachyon Nexus on 17 March 2015; this was separate from the open-source project Tachyon.",
+          "source": "https://amplab.cs.berkeley.edu/news/tachyon-nexus-is-the-latest-bdas-spinout-from-the-amplab/",
+          "reviewed_at": "2026-12-06"
+        },
+        {
+          "key": "project-former-name-tachyon",
+          "label": "Former open-source project name",
+          "value": "The open-source storage project was renamed from Tachyon to Alluxio. The company’s February 2016 release explicitly describes this as a project rename.",
           "source": "https://www.alluxio.io/news-press/alluxio-virtualizes-distributed-storage-for-petabyte-scale-computing-at-in-memory-speeds",
           "reviewed_at": "2026-12-06"
         }
@@ -43970,6 +43988,110 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:alluxio",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://a16z.com/tachyon-a-file-and-storage-system-for-the-future-of-computing/",
+      "round_id": "alluxio-2015-series-a",
+      "validity": {
+        "valid_from": "2015-03-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:alluxio",
+      "kind": "led_round",
+      "description": "Led Series B extension round",
+      "source": "https://www.globenewswire.com/news-release/2020/04/16/2017253/0/en/alluxio-expands-funding-to-23m-to-increase-investment-in-hybrid-cloud-data-orchestration.html",
+      "round_id": "alluxio-2020-series-b-extension",
+      "validity": {
+        "valid_from": "2020-04-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:alluxio",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.globenewswire.com/news-release/2019/01/17/1701341/0/en/alluxio-closes-series-b-round-to-increase-investment-in-unifying-data-at-memory-speed.html",
+      "round_id": "alluxio-2019-series-b",
+      "validity": {
+        "valid_from": "2019-01-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:alluxio",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.globenewswire.com/news-release/2021/11/16/2335267/0/en/Alluxio-Announces-50-Million-in-New-Funding.html",
+      "round_id": "alluxio-2021-series-c",
+      "validity": {
+        "valid_from": "2021-11-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -62413,6 +62535,57 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://terria.com/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:amelia-wong",
+      "to": "person:haoyuan-li",
+      "kind": "co_founder",
+      "description": "Co-founder of Alluxio",
+      "source": "https://www.alluxio.io/about",
+      "startup_id": "startup:alluxio",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:amelia-wong",
+      "to": "startup:alluxio",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.alluxio.io/about",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.6,
@@ -130847,6 +131020,71 @@
       "lead_investor": "Y Combinator"
     },
     {
+      "startup_id": "startup:alluxio",
+      "id": "alluxio-2015-series-a",
+      "stage": "Series A",
+      "source": "https://a16z.com/tachyon-a-file-and-storage-system-for-the-future-of-computing/",
+      "note": "Investor announcement and UC Berkeley spinout announcement date, not the transaction close. The founder’s SNIA presentation confirms the Series A and amount (https://www.snia.org/sites/default/files/SDC15_presentations/dist_sys/HauyuanLi_Real_World_Use_Cases.pdf#page=2); the issuer’s later release also confirms the 2015 investment (https://www.alluxio.io/news-press/alluxio-virtualizes-distributed-storage-for-petabyte-scale-computing-at-in-memory-speeds).",
+      "stage_normalised": "Series A",
+      "announced_on": "2015-03-17",
+      "amount": 7500000,
+      "currency": "USD",
+      "lead_investor": "Andreessen Horowitz"
+    },
+    {
+      "startup_id": "startup:alluxio",
+      "id": "alluxio-2019-series-b",
+      "stage": "Series B",
+      "source": "https://www.globenewswire.com/news-release/2019/01/17/1701341/0/en/alluxio-closes-series-b-round-to-increase-investment-in-unifying-data-at-memory-speed.html",
+      "note": "Original issuer wire announcement date. The issuer’s current press-room heading is 15 January, but the syndicated release and dateline are 17 January. US$16 million is cumulative funding, not a new tranche.",
+      "stage_normalised": "Series B",
+      "announced_on": "2019-01-17",
+      "amount": 8500000,
+      "currency": "USD",
+      "lead_investor": "Seven Seas Partners",
+      "participants": [
+        "Andreessen Horowitz",
+        "Mark Leslie"
+      ]
+    },
+    {
+      "startup_id": "startup:alluxio",
+      "id": "alluxio-2020-series-b-extension",
+      "stage": "Series B extension",
+      "source": "https://www.globenewswire.com/news-release/2020/04/16/2017253/0/en/alluxio-expands-funding-to-23m-to-increase-investment-in-hybrid-cloud-data-orchestration.html",
+      "note": "Incremental US$7 million: the issuer reported Series B grew from US$8.5 million to US$15.5 million. The US$15.5 million combined Series B and US$23 million cumulative funding are not separate rounds.",
+      "stage_normalised": "Series B",
+      "announced_on": "2020-04-16",
+      "amount": 7000000,
+      "currency": "USD",
+      "lead_investors": [
+        "Volcanics Ventures",
+        "Andreessen Horowitz"
+      ],
+      "participants": [
+        "Sujal Patel",
+        "Tony Zhao",
+        "Seven Seas Partners"
+      ]
+    },
+    {
+      "startup_id": "startup:alluxio",
+      "id": "alluxio-2021-series-c",
+      "stage": "Series C",
+      "source": "https://www.globenewswire.com/news-release/2021/11/16/2335267/0/en/Alluxio-Announces-50-Million-in-New-Funding.html",
+      "note": "The original issuer release left the lead unnamed. The issuer’s February 2022 results release identifies Hillhouse Capital: https://www.globenewswire.com/news-release/2022/02/09/2381796/0/en/alluxio-achieves-3x-year-over-year-revenue-growth-in-fy22-alluxio-data-orchestration-platform-now-powering-seven-of-the-ten-largest-companies-by-market-cap-in-the-world.html. This is one round, not separate 2021 and 2022 financings.",
+      "stage_normalised": "Series C",
+      "announced_on": "2021-11-16",
+      "amount": 50000000,
+      "currency": "USD",
+      "lead_investor": "Hillhouse Capital",
+      "participants": [
+        "Andreessen Horowitz",
+        "Seven Seas Partners",
+        "Volcanics Ventures"
+      ]
+    },
+    {
       "startup_id": "startup:amber-electric",
       "id": "amber-electric-2019-seed",
       "event_on": "2019-09",
@@ -134801,6 +135039,34 @@
       "kind": "company announcement"
     },
     {
+      "startup_id": "startup:alluxio",
+      "title": "Alluxio — Series A",
+      "url": "https://a16z.com/tachyon-a-file-and-storage-system-for-the-future-of-computing/",
+      "published_on": "2015-03-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:alluxio",
+      "title": "Alluxio — Series B",
+      "url": "https://www.globenewswire.com/news-release/2019/01/17/1701341/0/en/alluxio-closes-series-b-round-to-increase-investment-in-unifying-data-at-memory-speed.html",
+      "published_on": "2019-01-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:alluxio",
+      "title": "Alluxio — Series B extension",
+      "url": "https://www.globenewswire.com/news-release/2020/04/16/2017253/0/en/alluxio-expands-funding-to-23m-to-increase-investment-in-hybrid-cloud-data-orchestration.html",
+      "published_on": "2020-04-16",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:alluxio",
+      "title": "Alluxio — Series C",
+      "url": "https://www.globenewswire.com/news-release/2021/11/16/2335267/0/en/Alluxio-Announces-50-Million-in-New-Funding.html",
+      "published_on": "2021-11-16",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:amber-electric",
       "title": "Amber Electric — Series A",
       "url": "https://help.amber.com.au/hc/en-us/articles/360061804431-Who-are-Amber-s-investors",
@@ -137168,6 +137434,7 @@
     "lead_investor 'Hana Ventures' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'HarbourVest' for round 9fin-2026-series-c (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Highland Europe' for round 9fin-2024-series-b (9fin) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Hillhouse Capital' for round alluxio-2021-series-c (Alluxio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hostplus' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; led_round edge skipped",
@@ -137213,6 +137480,7 @@
     "lead_investor 'Sequoia India' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia India' for round beam-2018-seed (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia India' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Seven Seas Partners' for round alluxio-2019-series-b (Alluxio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Group' for round wayve-2024-series-c (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round andela-2021-series-e (Andela) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round go1-2021-series-d (Go1) has no matching partner lead; led_round edge skipped",
@@ -137239,6 +137507,7 @@
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vesalius Biocapital III' for round catalym-2020-series-b (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vitruvian Partners' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Volcanics Ventures' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Wellington Partners' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Wittington Ventures' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ZhenFund' for round beam-2018-seed (Beam) has no matching partner lead; led_round edge skipped",
@@ -137535,6 +137804,7 @@
     "participant 'Macquarie Bank' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Malcolm Turnbull' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mark Leslie' for round alluxio-2019-series-b (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Mass General Brigham Artificial Intelligence and Digital Innovation Fund (AIDIF)' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'MassMutual Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'MassMutual Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
@@ -137674,6 +137944,8 @@
     "participant 'Sequoia China' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia India' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia India' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Seven Seas Partners' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Seven Seas Partners' for round alluxio-2021-series-c (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Sierra Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
@@ -137690,6 +137962,7 @@
     "participant 'Stephan Dietrich' for round akeneo-2018-strategic-investment (Akeneo) has no matching partner lead; participated_in edge skipped",
     "participant 'Stephan Dietrich' for round akeneo-2019-series-c (Akeneo) has no matching partner lead; participated_in edge skipped",
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sujal Patel' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Summit Partners' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Sunsuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Superhero Capital' for round cactos-2022-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
@@ -137731,6 +138004,7 @@
     "participant 'Tiger Global' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Time BioVentures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tony Zhao' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Town Hall Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Trampoline' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Transition Level Investments' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -137762,6 +138036,7 @@
     "participant 'Visa Ventures' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Visible Ventures' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Vision Creator' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
+    "participant 'Volcanics Ventures' for round alluxio-2021-series-c (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes Investment Management' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
