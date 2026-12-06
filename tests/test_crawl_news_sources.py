@@ -1712,6 +1712,109 @@ class AugustRoboticsVisibleNewsReplayTests(unittest.TestCase):
                          (self.browser_title, '2026-05-22', 'reported'))
 
 
+class CardlessPublicationDateReplayTests(unittest.TestCase):
+    # Reduced parsed evidence from archived startup news runs 60 and 61.
+    home = 'https://www.cardless.com/blog'
+    url = home + '/series-c'
+    headline = 'Announcing our Series C'
+    title = 'Cardless Blog - ' + headline
+    label = headline + ' Announcement · Sep 22, 2025'
+
+    def packets(self):
+        entry = {'id': 'cardless-news', 'name': 'Cardless', 'url': self.home}
+        idx = {'cardless': ('Cardless', 'cardless.com')}
+        listing = {'url': self.home, 'final_url': self.home, 'status': 'ok',
+                   'article_markup': {'canonical_hint': self.home},
+                   'profile_links': [{'url': self.url, 'text': self.label}]}
+        article = {'url': self.url, 'final_url': self.url, 'status': 'ok', 'title': self.title,
+                   'article_markup': {'canonical_hint': self.url},
+                   'headings': [{'level': 'h1', 'text': self.headline}]}
+        return entry, idx, listing, article
+
+    def test_issuer_index_repairs_missing_publication_date_only(self):
+        self.assertEqual(crawl.issuer_news_fields(*self.packets()),
+                         (self.title, '2025-09-22', 'reported'))
+
+    def test_unbound_malformed_and_unrelated_cards_stay_missing(self):
+        for case in ('source id', 'issuer website', 'index redirect', 'index canonical',
+                     'index truncated', 'article redirect', 'article partial', 'article canonical',
+                     'article heading', 'multiple headings', 'article title', 'link URL', 'link stage',
+                     'wrong date', 'fetch date only', 'index unchanged', 'product launch'):
+            with self.subTest(case=case):
+                entry, idx, listing, article = self.packets()
+                card = listing['profile_links'][0]
+                if case == 'source id': entry['id'] = 'unregistered-cardless'
+                if case == 'issuer website': idx['cardless'] = ('Cardless', 'elsewhere.example')
+                if case == 'index redirect': listing['final_url'] += '/'
+                if case == 'index canonical': listing['article_markup']['canonical_hint'] = None
+                if case == 'index truncated': listing['article_markup']['truncated'] = True
+                if case == 'article redirect': article['url'] += '-neighbor'
+                if case == 'article partial': article['http_status'] = 206
+                if case == 'article canonical': article['article_markup']['canonical_hint'] = self.home
+                if case == 'article heading': article['headings'][0]['text'] = 'Announcing our Series B'
+                if case == 'multiple headings': article['headings'].append(article['headings'][0])
+                if case == 'article title': article['title'] += ' and other news'
+                if case == 'link URL': card['url'] += '?campaign=next'
+                if case == 'link stage': card['text'] = self.label.replace('Series C', 'Series B')
+                if case == 'wrong date': card['text'] = self.label.replace('Sep 22', 'Feb 30')
+                if case == 'fetch date only':
+                    card['text'] = self.headline
+                    article['checked_at'] = '2026-12-06T00:00:00Z'
+                if case == 'index unchanged':
+                    listing.update(http_status=304, not_modified=True)
+                if case == 'product launch':
+                    url = self.home + '/cardless-and-simon-launch-premium-retail-credit-card-on-american-express-network'
+                    article.update(url=url, final_url=url, title='Cardless Blog - Cardless and Simon® Launch Premium Retail Credit Card on American Express Network')
+                    article['article_markup']['canonical_hint'] = card['url'] = url
+                    card['text'] = 'Cardless and Simon® Launch Premium Retail Credit Card on American Express Network Announcement · Jul 30, 2025'
+                    article['headings'][0]['text'] = card['text'].split(' Announcement · ')[0]
+                self.assertEqual(crawl.issuer_news_fields(entry, idx, listing, article),
+                                 (article['title'], '', 'missing'))
+
+    def test_offline_crawl_preserves_recorded_round_and_follow_budget(self):
+        calls = []
+        product = self.home + '/cardless-and-simon-launch-premium-retail-credit-card-on-american-express-network'
+        # Reduced HTML equivalent of the saved listing and primary article.
+        bodies = {
+            self.home: f'<head><link rel="canonical" href="{self.home}"></head><a href="{self.url}">{self.label}</a>'
+                       f'<a href="{product}">Cardless and Simon launch a credit card</a>',
+            self.url: f'<head><link rel="canonical" href="{self.url}"><title>{self.title}</title></head>'
+                      f'<h1>{self.headline}</h1><p>Cardless announces its $60 million Series C.</p>',
+        }
+
+        class Offline:
+            def request(self, url, host, **kwargs):
+                calls.append((url, host))
+                return 200, {'Content-Type': 'text/html'}, bodies[url].encode(), url
+
+        result = crawl.crawl_startup_news(
+            {'sources': [self.packets()[0]]},
+            types.SimpleNamespace(only=[], limit=1, follow=1), Offline(),
+            startups=[{'name': 'Cardless', 'website': 'https://www.cardless.com',
+                       'funding_rounds': [{'source': self.url}]}])
+        self.assertEqual(calls, [(self.home, 'www.cardless.com'), (self.url, 'www.cardless.com')])
+        [candidate] = result['candidates']
+        self.assertEqual(candidate['startup'], 'Cardless')
+        self.assertEqual(candidate['published_hint'], '2025-09-22')
+        self.assertEqual(candidate['publication_date_state'], 'reported')
+        self.assertTrue(candidate['review_required'])
+        self.assertTrue(candidate['already_recorded'])
+        self.assertEqual(candidate['already_recorded_as'], 'funding-round-source')
+
+    def test_standard_markup_can_agree_conflict_or_work_without_index_card(self):
+        for card_date, markup_date, outcome in (
+            (self.label, '2025-09-22', ('2025-09-22', 'reported')),
+            (self.label, '2025-09-23', ('', 'conflict')),
+            (self.headline, '2025-09-23', ('2025-09-23', 'reported')),
+        ):
+            with self.subTest(card_date=card_date, markup_date=markup_date):
+                entry, idx, listing, article = self.packets()
+                article['article_markup']['date_evidence'] = [{'value': markup_date}]
+                listing['profile_links'][0]['text'] = card_date
+                self.assertEqual(crawl.issuer_news_fields(entry, idx, listing, article),
+                                 (self.title, *outcome))
+
+
 class UluuNewswireReplayTests(unittest.TestCase):
     def test_exact_series_link_keeps_a_slot_under_normal_two_article_budget(self):
         # Reduced replay of the issuer's press archive (2026-12-01).

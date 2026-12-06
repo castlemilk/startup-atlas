@@ -3831,6 +3831,45 @@ def _august_news_observation(entry, startup_index, listing, article):
     return heading, {day} | listing_days
 
 
+CARDLESS_NEWS_LISTING = 'https://www.cardless.com/blog'
+
+
+def _cardless_news_days(entry, startup_index, listing, article):
+    """Use the visible date of a same-issuer, self-canonical round announcement."""
+    url = article.get('final_url') or ''
+    markup = article.get('article_markup') or {}
+    listing_markup = listing.get('article_markup') or {}
+    if not (
+        entry['id'] == 'cardless-news' and entry['name'] == 'Cardless'
+        and startup_index.get('cardless') == ('Cardless', 'cardless.com')
+        and entry['url'] == listing.get('url') == listing.get('final_url')
+            == listing_markup.get('canonical_hint') == CARDLESS_NEWS_LISTING
+        and listing.get('status') == article.get('status') == 'ok'
+        and not listing.get('not_modified') and not article.get('not_modified')
+        and listing.get('http_status', 200) == article.get('http_status', 200) == 200
+        and article.get('url') == markup.get('canonical_hint') == url
+        and not (markup.get('truncated') or listing_markup.get('truncated'))
+        and (stage := re.fullmatch(re.escape(CARDLESS_NEWS_LISTING) + r'/series-([a-z])', url))
+    ):
+        return set()
+    heading = f'Announcing our Series {stage[1].upper()}'
+    h1s = [h.get('text') for h in article.get('headings', []) if h.get('level') == 'h1']
+    if h1s != [heading] or article.get('title') != f'Cardless Blog - {heading}':
+        return set()
+    days = set()
+    for link in listing.get('profile_links', []):
+        if link.get('url') != url:
+            continue
+        card = re.fullmatch(re.escape(heading) + r' Announcement · ' + _AIVEN_DISPLAY_DATE,
+                            link.get('text', ''))
+        if card:
+            day = _aiven_display_day(card)
+            if day is None:
+                return set()
+            days.add(day)
+    return days
+
+
 def issuer_news_publication_hint(entry, startup_index, listing, article, *, additional_days=()):
     # Two saved Aidoc crawls have no NewsArticle or article:published_time,
     # but the self-canonical WordPress WebPage asserts datePublished. Keep
@@ -3848,7 +3887,8 @@ def issuer_news_publication_hint(entry, startup_index, listing, article, *, addi
     )
     return news_publication_hint(
         article, issuer_webpage=bool(aidoc_webpage),
-        additional_days=set(additional_days) | _aiven_news_days(entry, startup_index, listing, article),
+        additional_days=(set(additional_days) | _aiven_news_days(entry, startup_index, listing, article)
+                         | _cardless_news_days(entry, startup_index, listing, article)),
     )
 
 

@@ -131,6 +131,23 @@ recovers two page dates, leaves 109 other candidates unchanged and produces
 an identical persisted funding review queue. No requests or publication are
 added by the rule.
 
+### Cardless Series announcements dated only on the listing
+
+An exact, self-canonical Cardless blog index and its direct Series article
+can supply a publication-date hint when the card links to that exact URL
+and its title, Series stage and visible “Announcement · Mon D, YYYY” date
+match the article's sole H1 and browser title. No separate requests. A
+different article metadata date produces a conflict, not a guessed winner.
+Unrelated product news and broken or partial bindings are excluded.
+
+In offline replay of [crawl 60](https://github.com/castlemilk/startup-atlas/actions/runs/47425254323)
+and [crawl 61](https://github.com/castlemilk/startup-atlas/actions/runs/47569116067),
+one candidate in each snapshot gains the same 2025-09-22 hint (110 and
+111 candidates respectively); all other candidate fields and all funding
+and valuation drafts are unchanged. This rule does not infer a round date,
+body amount or currency. The reviewed Series C is already recorded; its
+candidate remains review-required and flagged as already recorded.
+
 ### Currency normalisation
 
 Every amount mention the crawler captures carries a `normalised` record (see `docs/CURRENCY.md`): the original figure and currency, its USD conversion, the FX rate, rate date and rate source. USD is the standard reporting currency. Live rates come from Frankfurter when the network is available; otherwise the committed table `data/fx-rates.json` (dated 2026-11-21) is used, so offline runs still convert. A bare `$` with no known HQ country is `ambiguous` and is left unconverted — never guessed. When drafting a reviewed description, keep the original figure with the USD equivalent in parentheses and attach the structured `amounts` array from `python3 scripts/currency.py "<mention>" --country <HQ>`.
