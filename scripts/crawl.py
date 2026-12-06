@@ -1636,7 +1636,16 @@ def extract_amount_mentions(parts,url,context_country=None,rate_bundle=None):
     than guessed. Rates are fetched at most once per process (live
     Frankfurter, else the committed fallback table) and never fail the crawl.
     """
-    pattern=re.compile(r'(?<!\w)(?:USD\$|US\$|AU\$|A\$|NZ\$|CA\$|C\$|HK\$|SG\$|S\$|(?:USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD)\s*|[$£€])\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|[kmb]\b))?(?:\s+(?:USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD)\b)?', re.I)
+    spaced_us = ('(?P<spaced_us>' + _currency.SPACED_US_DOLLAR_MARKER + ')|'
+                 if _currency is not None else '')
+    common_codes = r'USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD'
+    suffix_codes = (rf'(?(spaced_us)(?:{common_codes}|JPY|CNY|INR)|(?:{common_codes}))'
+                    if spaced_us else rf'(?:{common_codes})')
+    pattern = re.compile(
+        r'(?<!\w)(?:' + spaced_us
+        + rf'USD\$|US\$|AU\$|A\$|NZ\$|CA\$|C\$|HK\$|SG\$|S\$|(?:{common_codes})\s*|[$£€])'
+        + rf'\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|[kmb]\b))?(?:\s+{suffix_codes}\b)?',
+        re.I)
     found=[]; seen=set()
     for raw in parts:
         line=clean_capture_line(raw)
