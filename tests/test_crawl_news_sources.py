@@ -1292,10 +1292,15 @@ TRADE_REGISTRY = {'sources': [
 NEWSROOM_REGISTRY = {'sources': [
     {'id': 'canva-news', 'name': 'Canva',
      'url': 'https://www.canva.com/newsroom/news/'}]}
+NUMERIC_NEWSROOM_REGISTRY = {'sources': [
+    {'id': '100-news', 'name': '100',
+     'url': 'https://www.get100.com/newsroom/'}]}
 TRACKED = [
     {'name': 'Alloovium', 'website': 'https://alloovium.com/'},
     {'name': 'Canva', 'website': 'https://www.canva.com/'},
 ]
+TRACKED_WITH_NUMERIC = TRACKED + [
+    {'name': '100', 'website': 'https://www.get100.com/'}]
 
 
 class ArticleTransport:
@@ -1371,6 +1376,49 @@ class AttributionTests(unittest.TestCase):
         candidate = out['candidates'][0]
         self.assertIsNone(candidate['startup'])
         self.assertEqual(candidate['attribution'], 'unattributed')
+
+    def test_numeric_name_is_not_attributed_by_title_or_evidence(self):
+        # #1254: "100" is a real tracked startup (get100.com), but the
+        # number in "$100 million" / "100 companies" is not that
+        # company — a trade-press article naming no other tracked
+        # startup stays unattributed instead of going to "100".
+        out = self.run_news(TRADE_REGISTRY, {
+            'procore-raises': (
+                'Procore raises $100 million in new funding',
+                'Procore raised $100 million; 100 companies joined '
+                'the roundtable announcing the raise.')},
+            startups=TRACKED_WITH_NUMERIC)
+        candidate = out['candidates'][0]
+        self.assertIsNone(candidate['startup'])
+        self.assertEqual(candidate['attribution'], 'unattributed')
+
+    def test_numeric_name_in_evidence_does_not_steal_attribution(self):
+        # #1254: evidence mentioning the number 100 alongside another
+        # tracked company attributes to that company, never to "100".
+        out = self.run_news(TRADE_REGISTRY, {
+            'sydney-startup-raises': (
+                'Sydney startup raises $2 million seed round',
+                'Alloovium was named among 100 companies raising '
+                'this week and has raised $2 million in seed '
+                'funding.')},
+            startups=TRACKED_WITH_NUMERIC)
+        candidate = out['candidates'][0]
+        self.assertEqual(candidate['startup'], 'Alloovium')
+        self.assertEqual(candidate['attribution'], 'article-evidence')
+
+    def test_numeric_name_attributes_via_its_own_newsroom(self):
+        # #1254: the numeric name is excluded only from text
+        # matching; its own site's newsroom (name + host match for
+        # get100.com) still attributes to the company.
+        out = self.run_news(NUMERIC_NEWSROOM_REGISTRY, {
+            'renter-network-funding': (
+                'Renter network announces $5 million in seed funding',
+                'The verified renter network will support renters '
+                'in more cities.')},
+            startups=TRACKED_WITH_NUMERIC)
+        candidate = out['candidates'][0]
+        self.assertEqual(candidate['startup'], '100')
+        self.assertEqual(candidate['attribution'], 'source-newsroom')
 
     def test_company_newsroom_attributes_to_the_company(self):
         # The article names no tracked startup at all; the source IS

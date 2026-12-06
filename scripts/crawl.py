@@ -3401,15 +3401,26 @@ def _load_tracked_startups():
     except (OSError,ValueError,KeyError):
         return []
 
+def _is_numeric_only_name(name):
+    """True for a tracked name made only of digits, e.g. "100" (#1254)."""
+    return bool(name) and str(name).strip().isdigit()
+
+
 def _startup_name_patterns(index):
     """(canonical name, literal pattern) pairs for attribution matching.
 
     Matching is literal and case-insensitive with non-word boundaries,
     so a name counts only when it appears as itself, never as a
-    substring of a longer word.
+    substring of a longer word. Purely numeric names are excluded
+    (#1254): a tracked startup literally named "100" would otherwise
+    match every "$100M" / "100 companies" mention in trade press and
+    steal the article's attribution. Such names stay in the index, so
+    the source-newsroom basis in ``attribute_news_candidate`` (the
+    company's own site) can still attribute its own articles.
     """
     return [(name,re.compile(r'(?<!\w)'+re.escape(name)+r'(?!\w)',re.I))
-            for name,_ in index.values()]
+            for name,_ in index.values()
+            if not _is_numeric_only_name(name)]
 
 def _startups_named_in(text,patterns):
     """Distinct tracked startups named in text, in registry order."""
@@ -3427,7 +3438,9 @@ def attribute_news_candidate(entry,index,patterns,title,evidence):
     across its evidence excerpts (basis 'article-title' /
     'article-evidence'). Zero or several matches stay unattributed:
     a wrong attribution is worse than none, and the candidate still
-    queues with the publication recorded as its source.
+    queues with the publication recorded as its source. Purely
+    numeric names never match via title/evidence text (#1254, see
+    ``_startup_name_patterns``); they attribute only as a newsroom.
     """
     source_host=urlsplit(entry['url']).hostname or ''
     if source_host.startswith('www.'): source_host=source_host[4:]
