@@ -3713,13 +3713,13 @@ AIDOC_NEWS_LISTING = 'https://www.aidoc.com/about/news/'
 
 AIVEN_NEWS_LISTING = 'https://aiven.io/press'
 _AIVEN_DISPLAY_DATE = r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{1,2}), ([0-9]{4})'
-_AIVEN_MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+_DISPLAY_MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 
 
 def _aiven_display_day(match):
     try:
         month, day, year = match.groups()
-        return dt.date(int(year), _AIVEN_MONTHS.index(month) + 1, int(day)).isoformat()
+        return dt.date(int(year), _DISPLAY_MONTHS.index(month) + 1, int(day)).isoformat()
     except ValueError:
         return None
 
@@ -3765,7 +3765,64 @@ def _aiven_news_days(entry, startup_index, listing, article):
     return page_days | listing_days
 
 
-def issuer_news_publication_hint(entry, startup_index, listing, article):
+AUGUST_NEWS_LISTING = 'https://augustrobotics.com/news'
+_AUGUST_DAY = r'([0-9]{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{4})'
+_AUGUST_STAGE = r'Series [A-Z][0-9]?'
+_AUGUST_CARD = re.compile(
+    _AUGUST_DAY + r' August Robotics has raised .+? (' + _AUGUST_STAGE + r') (?:equity financing )?round(?=[ ,.:]|$)')
+
+
+def _august_display_day(match):
+    try:
+        day, month, year = match.groups()[:3]
+        return dt.date(int(year), _DISPLAY_MONTHS.index(month) + 1, int(day)).isoformat()
+    except ValueError:
+        return None
+
+
+def _august_news_observation(entry, startup_index, listing, article):
+    """Bind a generic browser title and visible date to the same issuer card."""
+    url = article.get('final_url') or ''
+    markup = article.get('article_markup') or {}
+    if not (
+        entry['id'] == 'august-robotics-news' and entry['name'] == 'August Robotics'
+        and startup_index.get('august robotics') == ('August Robotics', 'augustrobotics.com')
+        and entry['url'] == listing.get('url') == listing.get('final_url') == AUGUST_NEWS_LISTING
+        and listing.get('status') == article.get('status') == 'ok'
+        and not listing.get('not_modified') and not article.get('not_modified')
+        and listing.get('http_status', 200) == article.get('http_status', 200) == 200
+        and article.get('url') == url and markup.get('canonical_hint') in (None, url)
+        and not markup.get('truncated')
+        and re.fullmatch(re.escape(AUGUST_NEWS_LISTING) + r'/august-robotics-raises-[a-z0-9]+(?:-[a-z0-9]+)*', url)
+    ):
+        return '', set()
+    # The archived page also has generic CMS headings below its article.
+    # Use only the leading H1/H3 pair and require the extracted evidence
+    # that binds that same heading and day to the requested document.
+    headings = article.get('headings', [])
+    if [h.get('level') for h in headings[:2]] != ['h1', 'h3']:
+        return '', set()
+    heading, displayed = (h.get('text', '') for h in headings[:2])
+    headline = re.fullmatch(r'August Robotics raises .+? (' + _AUGUST_STAGE + r') (?:to .+)', heading)
+    date_match = re.fullmatch(_AUGUST_DAY, displayed)
+    if not headline or not date_match:
+        return '', set()
+    paragraph = f'{heading} — {displayed}'
+    if not any(item.get('source') == url and item.get('text') == paragraph
+               for item in article.get('evidence', {}).get('funding_stage', [])):
+        return '', set()
+    cards = [match for link in listing.get('profile_links', []) if link.get('url') == url
+             if (match := _AUGUST_CARD.match(link.get('text', '')))]
+    day = _august_display_day(date_match)
+    if not day or not cards or any(match[4] != headline[1] for match in cards):
+        return '', set()
+    listing_days = {_august_display_day(match) for match in cards}
+    if None in listing_days:
+        return '', set()
+    return heading, {day} | listing_days
+
+
+def issuer_news_publication_hint(entry, startup_index, listing, article, *, additional_days=()):
     # Two saved Aidoc crawls have no NewsArticle or article:published_time,
     # but the self-canonical WordPress WebPage asserts datePublished. Keep
     # this exception at the exact tracked issuer and its direct news pages.
@@ -3782,8 +3839,18 @@ def issuer_news_publication_hint(entry, startup_index, listing, article):
     )
     return news_publication_hint(
         article, issuer_webpage=bool(aidoc_webpage),
-        additional_days=_aiven_news_days(entry, startup_index, listing, article),
+        additional_days=set(additional_days) | _aiven_news_days(entry, startup_index, listing, article),
     )
+
+
+def issuer_news_fields(entry, startup_index, listing, article, link_title=''):
+    title = article.get('title') or link_title
+    august_heading, august_days = _august_news_observation(entry, startup_index, listing, article)
+    if title == 'August Robotics | News' and august_heading:
+        title = august_heading
+    day, state = issuer_news_publication_hint(
+        entry, startup_index, listing, article, additional_days=august_days)
+    return title, day, state
 
 
 def crawl_startup_news(registry,args,transport,progress=None,startups=None,previous=None,source_state=None):
@@ -3884,11 +3951,11 @@ def crawl_startup_news(registry,args,transport,progress=None,startups=None,previ
             for target in selected:
                 article=fetch(target['url'],host); pages.append(article)
                 if article['status']!='ok': continue
-                title=article.get('title') or target['title']
+                title, published_hint, date_state = issuer_news_fields(
+                    entry, startup_index, page, article, target['title'])
                 startup,basis=attribute_news_candidate(
                     entry,startup_index,name_patterns,title,
                     article.get('evidence',{}))
-                published_hint, date_state = issuer_news_publication_hint(entry, startup_index, page, article)
                 recorded=recorded_urls.get(
                     _canonical_recorded_url(article.get('final_url')))
                 candidate={'startup':startup,'attribution':basis,

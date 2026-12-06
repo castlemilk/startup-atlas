@@ -1635,6 +1635,83 @@ class AivenVisibleNewsDateReplayTests(unittest.TestCase):
         self.assertEqual(hint(entry, index, listing, article), ('2021-09-29', 'reported'))
 
 
+class AugustRoboticsVisibleNewsReplayTests(unittest.TestCase):
+    # Reduced parsed evidence from startup news archives 60 and 61.
+    home = 'https://augustrobotics.com/news'
+    url = home + '/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics'
+    heading = 'August Robotics raises $30m Series B to accelerate autonomous construction robotics'
+    browser_title = 'August Robotics | News'
+    card = '21 May 2026 August Robotics has raised a US$30 million Series B round led by Big Pi Ventures'
+
+    def packets(self):
+        entry = {'id': 'august-robotics-news', 'name': 'August Robotics', 'url': self.home}
+        idx = {'august robotics': ('August Robotics', 'augustrobotics.com')}
+        listing = {'url': self.home, 'final_url': self.home, 'status': 'ok',
+                   'profile_links': [{'url': self.url, 'text': self.card}]}
+        article = {'url': self.url, 'final_url': self.url, 'status': 'ok', 'title': self.browser_title,
+                   'article_markup': {'canonical_hint': None, 'date_evidence': [], 'truncated': False},
+                   'headings': [{'level': 'h1', 'text': self.heading}, {'level': 'h3', 'text': '21 May 2026'},
+                                {'level': 'h1', 'text': 'Heading 1'}],
+                   'evidence': {'funding_stage': [{'text': self.heading + ' — 21 May 2026', 'source': self.url}]}}
+        return entry, idx, listing, article
+
+    def test_generic_title_and_missing_date_use_same_issuer_card(self):
+        self.assertEqual(crawl.issuer_news_fields(*self.packets()), (self.heading, '2026-05-21', 'reported'))
+
+    def test_unbound_or_unrelated_evidence_does_not_change_fields(self):
+        for case in ('issuer', 'identity', 'listing redirect', 'article redirect', 'partial status',
+                     'listing unchanged', 'canonical', 'truncated', 'heading order', 'card URL',
+                     'card stage', 'foreign observation', 'wrong paragraph', 'invalid date', 'DEWALT'):
+            with self.subTest(case=case):
+                entry, idx, listing, article = self.packets()
+                card = listing['profile_links'][0]
+                evidence = article['evidence']['funding_stage'][0]
+                if case == 'issuer': entry['id'] = 'other-news'
+                if case == 'identity': idx['august robotics'] = ('August Robotics', 'other.example')
+                if case == 'listing redirect': listing['final_url'] += '/'
+                if case == 'article redirect': article['url'] += '-redirect'
+                if case == 'partial status': article['http_status'] = 206
+                if case == 'listing unchanged': listing['not_modified'] = True
+                if case == 'canonical': article['article_markup']['canonical_hint'] = self.home
+                if case == 'truncated': article['article_markup']['truncated'] = True
+                if case == 'heading order': article['headings'] = article['headings'][::-1]
+                if case == 'card URL': card['url'] += '-neighbor'
+                if case == 'card stage': card['text'] = self.card.replace('Series B', 'Series C')
+                if case == 'foreign observation': evidence['source'] += '-neighbor'
+                if case == 'wrong paragraph': evidence['text'] = 'A different heading — 21 May 2026'
+                if case == 'invalid date': card['text'] = self.card.replace('21 May', '30 Feb')
+                if case == 'DEWALT':
+                    url = self.home + '/dewalt-r-unveils-the-worlds-first-downward-drilling-fleet-capable-robot'
+                    article['url'] = article['final_url'] = card['url'] = url
+                    article['headings'][0]['text'] = 'DEWALT unveils fleet-capable drilling robot'
+                    article['headings'][1]['text'] = '20 January 2026'
+                    card['text'] = '20 January 2026 DEWALT in collaboration with August Robotics announces a new robot'
+                state = 'incomplete' if case == 'truncated' else 'missing'
+                self.assertEqual(crawl.issuer_news_fields(entry, idx, listing, article),
+                                 (self.browser_title, '', state))
+
+    def test_title_and_date_provenance_respects_standard_metadata(self):
+        for case in ('dated card disagrees', 'second dated card disagrees', 'structured date disagrees', 'agrees'):
+            with self.subTest(case=case):
+                entry, idx, listing, article = self.packets()
+                if case == 'dated card disagrees':
+                    listing['profile_links'][0]['text'] = self.card.replace('21 May', '22 May')
+                if case == 'second dated card disagrees':
+                    listing['profile_links'].append({'url': self.url, 'text': self.card.replace('21 May', '22 May')})
+                if case in ('structured date disagrees', 'agrees'):
+                    article['article_markup']['date_evidence'] = [
+                        {'value': '2026-05-21' if case == 'agrees' else '2026-05-22'}]
+                article['title'] = 'Already a substantive headline'
+                fields = crawl.issuer_news_fields(entry, idx, listing, article)
+                self.assertEqual(fields, (article['title'], '2026-05-21', 'reported')
+                                 if case == 'agrees' else (article['title'], '', 'conflict'))
+        entry, idx, listing, article = self.packets()
+        listing['profile_links'] = []
+        article['article_markup']['date_evidence'] = [{'value': '2026-05-22'}]
+        self.assertEqual(crawl.issuer_news_fields(entry, idx, listing, article),
+                         (self.browser_title, '2026-05-22', 'reported'))
+
+
 class UluuNewswireReplayTests(unittest.TestCase):
     def test_exact_series_link_keeps_a_slot_under_normal_two_article_budget(self):
         # Reduced replay of the issuer's press archive (2026-12-01).
