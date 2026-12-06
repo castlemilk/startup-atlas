@@ -422,3 +422,23 @@ test('Aiven press-room date is not a second Series C and the extension is increm
   assert.equal(rounds.filter(round => round.amount === 210000000).length, 1);
   assert.equal(inventory(graph).get(id).country, 'FI');
 });
+
+test('Alluxio separates its old company and project names and only charts new capital', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:alluxio';
+  const startup = graph.entities.find(entity => entity.id === id);
+  assert.deepEqual(startup.profile_facts.map(fact => fact.key), [
+    'former-name-tachyon-nexus', 'project-former-name-tachyon',
+  ]);
+  assert.deepEqual(graph.edges.filter(edge => edge.to === id && edge.kind === 'founded')
+    .map(edge => edge.from).sort(), ['person:amelia-wong', 'person:haoyuan-li']);
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.deepEqual(rounds.map(round => [round.id, round.announced_on, round.amount, round.currency]), [
+    ['alluxio-2015-series-a', '2015-03-17', 7500000, 'USD'],
+    ['alluxio-2019-series-b', '2019-01-17', 8500000, 'USD'],
+    ['alluxio-2020-series-b-extension', '2020-04-16', 7000000, 'USD'],
+    ['alluxio-2021-series-c', '2021-11-16', 50000000, 'USD'],
+  ]);
+  assert.equal(rounds.at(-1).lead_investor, 'Hillhouse Capital');
+  assert.deepEqual(inventory(graph).get(id).currencies, ['USD']);
+});
