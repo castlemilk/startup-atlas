@@ -754,6 +754,13 @@ class SeedTests(unittest.TestCase):
             entities['startup:ancestry']['former_names'],
             ['The Generations Network'])
         self.assertNotIn('website_history', entities['startup:ancestry'])
+        # AKASA's former name (#68): the company's own press release
+        # of 23 Mar 2021 (PRNewswire, Series B announcement) introduces
+        # it as "AKASA (formerly known as Alpha Health)" — no former
+        # website asserted.
+        self.assertEqual(
+            entities['startup:akasa']['former_names'], ['Alpha Health'])
+        self.assertNotIn('website_history', entities['startup:akasa'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
