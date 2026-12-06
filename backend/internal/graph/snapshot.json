@@ -57725,6 +57725,32 @@
       "stale": false
     },
     {
+      "from": "partner:spark-capital",
+      "to": "startup:cardless",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.cardless.com/blog/series-c",
+      "round_id": "cardless-2025-series-c",
+      "validity": {
+        "valid_from": "2025-09-22",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:square-peg",
       "to": "startup:agridigital",
       "kind": "led_round",
@@ -144631,6 +144657,82 @@
       ]
     },
     {
+      "startup_id": "startup:cardless",
+      "id": "cardless-2019-form-d",
+      "stage": "Form D offering",
+      "stage_normalised": "Unknown",
+      "announced_on": "2019-11-12",
+      "amount": 2880771,
+      "currency": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/1793421/000089706919000509/xslFormDX01/primary_doc.xml",
+      "participants": [],
+      "note": "Guild Technology Inc. reported US$2,880,771 sold as of filing, not the US$2,905,771 offered. The notice lists several security types without a proceeds allocation or a named round; first sale was 22 May 2019, not a closing date. The later notice links the previous name to Cardless, Inc. under the same SEC CIK 1793421. Pear’s separate pre-seed account is not used to label or add to this offering."
+    },
+    {
+      "startup_id": "startup:cardless",
+      "id": "cardless-2021-form-d-february",
+      "stage": "Form D offering",
+      "stage_normalised": "Unknown",
+      "announced_on": "2021-02-05",
+      "amount": 7174981,
+      "currency": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/1793421/000089706921000050/xslFormDX01/primary_doc.xml",
+      "participants": [],
+      "note": "Issuer filing reports US$7,174,981 sold in a mixed offering of equity and SAFEs, including US$175,000 in SAFEs. The first sale was 15 January 2020; 5 February 2021 is the filing date (https://www.sec.gov/Archives/edgar/data/1793421/0000897069-21-000050-index.htm). No named round or standalone SAFE amount is inferred."
+    },
+    {
+      "startup_id": "startup:cardless",
+      "id": "cardless-2021-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2021-07-14",
+      "amount": 40000000,
+      "currency": "USD",
+      "source": "https://www.lw.com/en/news/latham-watkins-advises-activant-capital-cardless-series-b",
+      "lead_investor": "Activant Capital",
+      "participants": [
+        "Owners and management of the Phoenix Suns",
+        "Owners and management of the Boston Celtics"
+      ],
+      "note": "Counsel to the lead investor explicitly reports the US$40 million Series B announcement. The issuer later confirms the $40 million round and distinguishes subsequent strategic investments: https://www.cardless.com/blog/cardless-and-simon-launch-premium-retail-credit-card-on-american-express-network. The August 2021 Form D’s US$38,399,876 sold is a separate filing measure, not added as another round or substituted for the announced figure."
+    },
+    {
+      "startup_id": "startup:cardless",
+      "id": "cardless-2024-growth",
+      "stage": "Growth",
+      "stage_normalised": "Growth",
+      "announced_on": "2024-11-26",
+      "amount": 30000000,
+      "currency": "USD",
+      "source": "https://www.prnewswire.com/news-releases/cardless-raises-30-million-in-latest-funding-round-backed-by-leading-fintech-vcs-302316015.html",
+      "lead_investor": "Activant Capital",
+      "participants": [
+        "Mischief",
+        "Industry Ventures",
+        "Thayer Ventures",
+        "Assurant",
+        "Amex Ventures"
+      ],
+      "note": "The issuer announced a growth round, not a Series C. Trade reporting on that exact release explicitly states USD: https://thepaypers.com/payments/news/cardless-raises-usd-30-million-to-continue-its-development-process. No lifetime total is counted as a round."
+    },
+    {
+      "startup_id": "startup:cardless",
+      "id": "cardless-2025-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2025-09-22",
+      "amount": 60000000,
+      "currency": "USD",
+      "source": "https://www.cardless.com/blog/series-c",
+      "lead_investor": "Spark Capital",
+      "participants": [
+        "Activant Capital",
+        "Industry Ventures",
+        "Pear VC"
+      ],
+      "note": "The issuer’s blog index dates the announcement on 22 September (https://www.cardless.com/blog); the company wire confirms the same release (https://www.businesswire.com/news/home/20250922076214/en/). Trade reporting explicitly states USD (https://thepaypers.com/payments/news/cardless-raises-usd-60-million-series-c-funding). More than $170 million is its stated lifetime total, not this round."
+    },
+    {
       "startup_id": "startup:cascayd",
       "id": "cascayd-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -148282,6 +148384,41 @@
       "kind": "company workforce announcement"
     },
     {
+      "startup_id": "startup:cardless",
+      "title": "Cardless — Series C",
+      "url": "https://www.cardless.com/blog/series-c",
+      "published_on": "2025-09-22",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cardless",
+      "title": "Cardless — Series B",
+      "url": "https://www.lw.com/en/news/latham-watkins-advises-activant-capital-cardless-series-b",
+      "published_on": "2021-07-14",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cardless",
+      "title": "Cardless — Growth",
+      "url": "https://www.prnewswire.com/news-releases/cardless-raises-30-million-in-latest-funding-round-backed-by-leading-fintech-vcs-302316015.html",
+      "published_on": "2024-11-26",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cardless",
+      "title": "Cardless — Form D offering",
+      "url": "https://www.sec.gov/Archives/edgar/data/1793421/000089706919000509/xslFormDX01/primary_doc.xml",
+      "published_on": "2019-11-12",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cardless",
+      "title": "Cardless — Form D offering",
+      "url": "https://www.sec.gov/Archives/edgar/data/1793421/000089706921000050/xslFormDX01/primary_doc.xml",
+      "published_on": "2021-02-05",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:cascayd",
       "title": "Meet our Summer’26 Accelerator Cohort",
       "url": "https://www.startmate.com/writing/meet-our-summer26-accelerator-cohort",
@@ -150059,6 +150196,8 @@
     "lead_investor 'ATHOS' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'AVP' for round agicap-2024-series-c (Agicap) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Abingworth' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Activant Capital' for round cardless-2021-series-b (Cardless) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Activant Capital' for round cardless-2024-growth (Cardless) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Addition' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Advance Venture Partners' for round affinity-2019-series-b (Affinity) has no matching partner lead; led_round edge skipped",
@@ -150225,6 +150364,7 @@
     "participant 'Accounts advised by T. Rowe Price Associates, Inc.' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Activant Capital' for round cardless-2025-series-c (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Activant' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Adage Capital Management' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Adcock Private Equity' for round skykraft-2021-december-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
@@ -150260,12 +150400,14 @@
     "participant 'Alven' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'American College of Cardiology' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Amex Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Amex Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Amplo' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Apex Capital' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Arbor' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Archangel Ventures' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Arm' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Assurant' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Atami Capital' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'Athletic Ventures' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Atomico' for round aiven-2021-series-c-extension (Aiven) has no matching partner lead; participated_in edge skipped",
@@ -150484,6 +150626,8 @@
     "participant 'In-Q-Tel' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'Industry Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
+    "participant 'Industry Ventures' for round cardless-2025-series-c (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Innovation Victoria' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Insignia' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
@@ -150539,6 +150683,7 @@
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Mischief' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mischief' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Mistletoe, Inc.' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Momentum Venture Capital' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Moonshot' for round arlula-2026-march-financing (Arlula) has no matching partner lead; participated_in edge skipped",
@@ -150581,10 +150726,13 @@
     "participant 'Optum Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Orion Resource Partners' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
+    "participant 'Owners and management of the Boston Celtics' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
+    "participant 'Owners and management of the Phoenix Suns' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Passion Capital' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Paul Forster' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
+    "participant 'Pear VC' for round cardless-2025-series-c (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Perennial Value Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Peter Beck' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Peter Beck' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
@@ -150720,6 +150868,7 @@
     "participant 'Tenmile' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Tenmile' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Tesi' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'Thayer Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'The Melt' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Third Point Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
