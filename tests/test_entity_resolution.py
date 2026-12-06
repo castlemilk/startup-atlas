@@ -729,6 +729,13 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:airslate']['former_names'], ['pdfFiller'])
         self.assertNotIn('website_history', entities['startup:airslate'])
+        # Amplitude's former name (#68): its SEC Form S-1 states the
+        # company was incorporated in Delaware in November 2011 as
+        # Sonalight, Inc. and changed its name to Amplitude, Inc. in
+        # December 2014 — no former website is asserted.
+        self.assertEqual(
+            entities['startup:amplitude']['former_names'], ['Sonalight'])
+        self.assertNotIn('website_history', entities['startup:amplitude'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
