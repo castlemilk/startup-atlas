@@ -1,3 +1,4 @@
+from contextlib import closing
 import hashlib
 import importlib.util
 import io
@@ -137,7 +138,7 @@ def design_catalogue():
 def fixture_sqlite(graph, catalogue, documents):
     with tempfile.TemporaryDirectory() as temp:
         path = Path(temp) / 'atlas.sqlite'
-        with sqlite3.connect(path) as db:
+        with closing(sqlite3.connect(path)) as db, db:
             db.execute("CREATE TABLE metadata (key TEXT, value TEXT)")
             db.execute("INSERT INTO metadata VALUES ('source_revision', ?)", (FIXTURE_REVISION,))
             db.execute("CREATE TABLE source_documents (path TEXT, content TEXT)")
@@ -277,6 +278,44 @@ class PublishedFixtureTests(unittest.TestCase):
         self.assertEqual(sorted(self.calls), sorted(set(self.calls)))
         self.assertTrue(all(count == 1 for count in fetcher.fetch_counts.values()))
         self.assertIn('data/graph.json', fetcher.fetch_counts)
+
+    def test_growing_sqlite_and_graph_verify_with_exact_build_bytes(self):
+        files = dict(self.files)
+        graph = files['data/graph.json']
+        files['data/graph.json'] = graph + b' ' * (5_000_001 - len(graph))
+        with tempfile.TemporaryDirectory() as temp:
+            dist = Path(temp)
+            (dist / 'data').mkdir()
+            sqlite_path = dist / 'data/atlas.sqlite'
+            sqlite_path.write_bytes(files['data/atlas.sqlite'])
+            with closing(sqlite3.connect(sqlite_path)) as db, db:
+                db.execute('CREATE TABLE realistic_growth (payload BLOB)')
+                db.execute('INSERT INTO realistic_growth VALUES (zeroblob(15000000))')
+            files['data/atlas.sqlite'] = sqlite_path.read_bytes()
+            self.assertGreater(len(files['data/atlas.sqlite']), 15_000_000)
+            (dist / 'data/graph.json').write_bytes(files['data/graph.json'])
+            receipt = pages.parse_data_receipt(json.dumps(pages.build_data_receipt(dist)))
+
+        self.files = files
+        pages.verify(pages.Fetcher(transport=self.transport), receipt=receipt)
+        # Same-sized, valid JSON with an identical revision still cannot pass the receipt gate.
+        files['data/graph.json'] = files['data/graph.json'][:-1] + b'\n'
+        with self.assertRaisesRegex(ValueError, r'graph.json differs from the exact Pages build'):
+            pages.verify(pages.Fetcher(transport=self.transport), receipt=receipt)
+        files['data/graph.json'] = graph
+        with self.assertRaisesRegex(ValueError, r'graph.json differs from the exact Pages build'):
+            pages.verify(pages.Fetcher(transport=self.transport), receipt=receipt)
+        files['data/graph.json'] = graph + b' ' * (5_000_002 - len(graph))
+        with self.assertRaisesRegex(ValueError, 'exceeds the expected verification size'):
+            pages.verify(pages.Fetcher(transport=self.transport), receipt=receipt)
+
+    def test_untrusted_or_missing_receipt_cannot_expand_limits(self):
+        valid = {path: {'bytes': 1, 'sha256': '0'*64} for path in pages.DATA_LIMITS}
+        for raw in (None, '', 'null', '{}',
+                    json.dumps({**valid, 'data/atlas.sqlite': {'bytes': 2**50, 'sha256': '0'*64}}),
+                    json.dumps({**valid, 'data/atlas.sqlite': {'bytes': True, 'sha256': '0'*64}})):
+            with self.subTest(raw=raw), self.assertRaisesRegex(RuntimeError, 'Invalid Pages build data receipt'):
+                pages.parse_data_receipt(raw)
 
     def test_stale_graph_revision_fails(self):
         files = dict(self.files)
