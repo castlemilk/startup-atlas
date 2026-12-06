@@ -746,6 +746,14 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:alluxio']['former_names'], ['Tachyon Nexus'])
         self.assertNotIn('website_history', entities['startup:alluxio'])
+        # Ancestry's former name (#68): the company's SEC Form S-1
+        # (filed 3 Aug 2009) records the name was changed to The
+        # Generations Network, Inc. in November 2006 and then to
+        # Ancestry.com Inc. in July 2009 — no former website asserted.
+        self.assertEqual(
+            entities['startup:ancestry']['former_names'],
+            ['The Generations Network'])
+        self.assertNotIn('website_history', entities['startup:ancestry'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
