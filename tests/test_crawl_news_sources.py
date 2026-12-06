@@ -1570,6 +1570,71 @@ class AidocWebPageDateReplayTests(unittest.TestCase):
                          ('2026-04-29', 'reported'))
 
 
+class AivenVisibleNewsDateReplayTests(unittest.TestCase):
+    # Reduced parsed observations from saved startup news run 61. The
+    # September date belongs to the issuer page, not the March financing.
+    home = 'https://aiven.io/press'
+    url = home + '/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation'
+    heading = 'Aiven raises $100M Series C to expand global open source innovation'
+    display = 'Sep 28, 2021'
+
+    def packets(self):
+        entry = {'id': 'aiven-news', 'name': 'Aiven', 'url': self.home}
+        index = {'aiven': ('Aiven', 'aiven.io')}
+        listing = {'url': self.home, 'final_url': self.home, 'status': 'ok', 'http_status': 200,
+                   'links': [{'url': self.url, 'text': self.heading + ' Read more',
+                              'context': f'{self.display} {self.heading} Read more'}]}
+        article = {'url': self.url, 'final_url': self.url, 'status': 'ok', 'http_status': 200,
+                   'headings': [{'level': 'h1', 'text': self.heading}],
+                   'article_markup': {'canonical_hint': self.url, 'date_evidence': []},
+                   'evidence': {'funding_stage': [{'source': self.url,
+                                                   'text': f'{self.display} — {self.heading}'}]}}
+        return entry, index, listing, article
+
+    def test_visible_day_requires_exact_issuer_and_matching_article_and_list_card(self):
+        hint = crawl.issuer_news_publication_hint
+        self.assertEqual(hint(*self.packets()), ('2021-09-28', 'reported'))
+        for name in ('issuer', 'website', 'listing redirect', 'article redirect', 'canonical',
+                     'related link', 'related article', 'foreign observation', 'invalid calendar',
+                     'ambiguous heading', 'truncated'):
+            with self.subTest(name=name):
+                entry, index, listing, article = self.packets()
+                observation = article['evidence']['funding_stage'][0]
+                if name == 'issuer': entry['id'] = 'other-news'
+                if name == 'website': index['aiven'] = ('Aiven', 'example.com')
+                if name == 'listing redirect': listing['url'] += '/'
+                if name == 'article redirect': article['url'] += '-old'
+                if name == 'canonical': article['article_markup']['canonical_hint'] = self.home
+                if name == 'related link': listing['links'][0]['url'] += '-other'
+                if name == 'related article': observation['text'] += ' extension'
+                if name == 'foreign observation': observation['source'] += '-other'
+                if name == 'invalid calendar': observation['text'] = f'Feb 29, 2021 — {self.heading}'
+                if name == 'ambiguous heading': article['headings'].append({'level': 'h1', 'text': 'Other'})
+                if name == 'truncated': article['article_markup']['truncated'] = True
+                expected = 'incomplete' if name == 'truncated' else 'missing'
+                self.assertEqual(hint(entry, index, listing, article), ('', expected))
+
+    def test_date_disagreement_and_standard_metadata_control(self):
+        hint = crawl.issuer_news_publication_hint
+        for name in ('card differs', 'two article dates', 'standard metadata differs', 'standard agrees'):
+            with self.subTest(name=name):
+                entry, index, listing, article = self.packets()
+                if name == 'card differs':
+                    listing['links'][0]['context'] = f'Sep 29, 2021 {self.heading} Read more'
+                if name == 'two article dates':
+                    article['evidence']['funding_stage'].append(
+                        {'source': self.url, 'text': f'Sep 29, 2021 — {self.heading}'})
+                if name.startswith('standard'):
+                    article['article_markup']['date_evidence'].append(
+                        {'value': '2021-09-29' if name.endswith('differs') else '2021-09-28'})
+                result = ('2021-09-28', 'reported') if name == 'standard agrees' else ('', 'conflict')
+                self.assertEqual(hint(entry, index, listing, article), result)
+        entry, index, listing, article = self.packets()
+        listing['links'] = []
+        article['article_markup']['date_evidence'] = [{'value': '2021-09-29'}]
+        self.assertEqual(hint(entry, index, listing, article), ('2021-09-29', 'reported'))
+
+
 class UluuNewswireReplayTests(unittest.TestCase):
     def test_exact_series_link_keeps_a_slot_under_normal_two_article_budget(self):
         # Reduced replay of the issuer's press archive (2026-12-01).
