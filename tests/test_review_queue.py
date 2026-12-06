@@ -436,6 +436,60 @@ class BuildTests(FixtureCase):
                  if e["kind"] == "startup-lead"}
         self.assertEqual(leads, {"vilya"})
 
+    def test_theme_category_pages_are_not_merges(self):
+        # #1254: produce_merges had no theme guard at all, so
+        # Madrona's category rows queued as merges — "AI & Intelligent
+        # Apps" (a #460 theme label) and the single token "Security",
+        # which is_theme_label misses because it needs two tokens.
+        # Registry names the matcher would otherwise propose against
+        # are added so the guard, not a lack of candidates, is what
+        # keeps the category rows out.
+        research = json.loads(
+            (self.data_dir / "startup-research.json").read_text())
+        research["startups"] += [
+            {"name": "Security First",
+             "website": "https://www.securityfirst.example/"},
+            {"name": "AI Apps",
+             "website": "https://www.ai-apps.example/"},
+        ]
+        write_json(self.data_dir / "startup-research.json", research)
+        rows = [
+            {"partner": "Madrona", "kind": "companies",
+             "name": "Security",
+             "candidate_url": "https://www.madrona.com/companies/security/",
+             "source_url": "https://www.madrona.com/companies/"},
+            {"partner": "Madrona", "kind": "companies",
+             "name": "AI & Intelligent Apps",
+             "candidate_url":
+                 "https://www.madrona.com/companies/ai-intelligent-apps/",
+             "source_url": "https://www.madrona.com/companies/"},
+            # A real company row on the same listing still proposes.
+            {"partner": "Airtree", "kind": "companies",
+             "name": "Gilmour Space Technologies",
+             "candidate_url": "https://www.airtree.vc/portfolio/gilmour",
+             "source_url": "https://www.airtree.vc/portfolio"},
+        ]
+        write_json(self.artifact / "latest-profiles.json",
+                   {"candidates": rows})
+        entries = queue_mod.produce_merges(
+            self.artifact, self.data_dir, "44")
+        subjects = {e["subject"] for e in entries}
+        self.assertNotIn("startup:security", subjects)
+        self.assertNotIn("startup:ai-intelligent-apps", subjects)
+        self.assertIn("startup:gilmour-space-technologies", subjects)
+
+    def test_is_theme_or_category_label_unit(self):
+        guard = queue_mod.is_theme_or_category_label
+        self.assertTrue(guard("Security"))
+        self.assertTrue(guard("AI & Intelligent Apps"))
+        self.assertTrue(guard("Data & Infrastructure"))
+        # Real single-word companies are not taxonomy words.
+        self.assertFalse(guard("Clerk"))
+        self.assertFalse(guard("Cohesity"))
+        self.assertFalse(guard("Vilya"))
+        # The two-token guard used for leads is unchanged (#460).
+        self.assertFalse(queue_mod.is_theme_label("Security"))
+
     def test_listing_page_subject_is_not_a_startup_lead(self):
         # #460: the Partech "Full Profile" lead aggregated ~30
         # different companies' profile URLs as one subject's evidence.
@@ -792,6 +846,85 @@ class NewsDraftTests(FixtureCase):
         amounts = [d["amount"] for d in self._drafts(added)]
         self.assertNotIn(3000000.0, amounts)
         self.assertTrue(all(d["startup"] for d in self._drafts(added)))
+
+    def _numeric_candidate(self, attribution="article-evidence"):
+        # #1254: a Procore article whose "$100 million" the crawl
+        # attributed to the tracked startup literally named "100".
+        candidate = {
+            "startup": "100",
+            "title": "Procore raises $100 million in Series D funding",
+            "url": "https://example.com/news/procore-series-d",
+            "discovered_from": "https://example.com/trade-press",
+            "published_hint": "2026-11-21",
+            "checked_at": "2026-11-23T07:16:00+00:00",
+            "amount_mentions": [
+                {"mention": "$100 million",
+                 "normalised": {"value": 100000000.0, "currency": None}}],
+            "evidence": {"funding_stage": [
+                {"text": "Procore has raised $100 million in a "
+                         "Series D round joined by 100 companies.",
+                 "source": "https://example.com/news/procore-series-d"}]}}
+        if attribution is not None:
+            candidate["attribution"] = attribution
+        return candidate
+
+    def _value_drafts(self, added):
+        return [e["draft_value"] for e in added
+                if e["kind"] == "fact" and "draft_value" in e]
+
+    def test_numeric_startup_fact_skipped_without_newsroom_basis(self):
+        # #1254: article-title/article-evidence attribution — and a
+        # missing attribution, treated conservatively — never queue
+        # a funding fact for a purely numeric startup name.
+        for attribution in ("article-evidence", "article-title", None):
+            with self.subTest(attribution=attribution):
+                self._append_news(self._numeric_candidate(attribution))
+                _, added, _ = self.build()
+                self.assertEqual(
+                    [d for d in self._drafts(added)
+                     if d["startup"] == "100"], [])
+                # Reset the artifact for the next attribution variant.
+                news = json.loads(
+                    (self.artifact / "latest-news.json").read_text())
+                news["candidates"] = [
+                    c for c in news["candidates"]
+                    if c.get("startup") != "100"]
+                write_json(self.artifact / "latest-news.json", news)
+
+    def test_numeric_startup_fact_kept_from_own_newsroom(self):
+        # #1254: the company's own newsroom is the one basis that may
+        # attribute a fact to a purely numeric startup name.
+        self._append_news(self._numeric_candidate("source-newsroom"))
+        _, added, _ = self.build()
+        drafts = [d for d in self._drafts(added) if d["startup"] == "100"]
+        self.assertEqual(len(drafts), 1)
+        self.assertEqual(drafts[0]["amount"], 100000000.0)
+
+    def test_numeric_startup_value_fact_skipped_without_newsroom_basis(self):
+        # #1254: the same defence in produce_value_facts.
+        candidate = self._numeric_candidate("article-evidence")
+        candidate["title"] = "Procore hits $2 billion valuation"
+        candidate["amount_mentions"] = [
+            {"mention": "$2 billion",
+             "normalised": {"value": 2000000000.0, "currency": None}}]
+        self._append_news(candidate)
+        _, added, _ = self.build()
+        self.assertEqual(
+            [d for d in self._value_drafts(added)
+             if d["startup"] == "100"], [])
+
+    def test_numeric_startup_value_fact_kept_from_own_newsroom(self):
+        candidate = self._numeric_candidate("source-newsroom")
+        candidate["title"] = "Procore hits $2 billion valuation"
+        candidate["amount_mentions"] = [
+            {"mention": "$2 billion",
+             "normalised": {"value": 2000000000.0, "currency": None}}]
+        self._append_news(candidate)
+        _, added, _ = self.build()
+        drafts = [d for d in self._value_drafts(added)
+                  if d["startup"] == "100"]
+        self.assertEqual(len(drafts), 1)
+        self.assertEqual(drafts[0]["amount"], 2000000000.0)
 
     def test_named_lead_and_participants_are_extracted(self):
         # "Square Peg" and "Airtree" are recorded investors in the
