@@ -83,7 +83,11 @@ QUALIFIERS = {
 }
 
 _NUMBER = r"(?:[0-9]{1,3}(?:,[0-9]{3})+(?:\.[0-9]+)?|[0-9]+(?:\.[0-9]+)?)"
-_MARKER = r"(?:A\$|AU\$|US\$|USD\$|S\$|SG\$|NZ\$|C\$|CA\$|HK\$|[€£¥₹\$]|USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)"
+# Printed as "US $30m" on some issuers' sites. Require uppercase US
+# across the gap so "gave us $30m" remains a bare-dollar amount.
+SPACED_US_DOLLAR_MARKER = r"(?-i:US) +\$"
+_MARKER = rf"(?:{SPACED_US_DOLLAR_MARKER}|A\$|AU\$|US\$|USD\$|S\$|SG\$|NZ\$|C\$|CA\$|HK\$|[€£¥₹\$]|USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)"
+_TRAILING_CODE = re.compile(r"^\s+(USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)\b", re.I)
 _QUAL = r"(?:~|approx(?:imately)?|about|around|roughly|over|more than|at least|above|exceeding|up to|less than|under|below|at most)"
 _MAG = r"(?:thousand|million|billion|[kKmMbB])"
 _WORDCUR = r"(?:dollars?|euros?|pounds?|yen|yuan|renminbi|rupees?)"
@@ -113,20 +117,30 @@ def _magnitude_factor(mag):
 
 def _parse_single(text):
     """Parse one amount string; returns a partial record or None."""
-    match = _SINGLE.match(_clean(text))
+    cleaned = _clean(text)
+    match = _SINGLE.match(cleaned)
     if not match:
         return None
     marker = match.group("marker")
+    spaced_us = bool(marker and re.fullmatch(SPACED_US_DOLLAR_MARKER, marker))
+    marker = marker.replace(" ", "") if spaced_us else marker
     currency = MARKERS.get(marker.upper(), MARKERS.get(marker)) if marker else None
     wordcur = match.group("wordcur")
     if currency is None and wordcur:
         currency = WORD_CURRENCIES[wordcur.lower()]
+    conflict = False
+    if spaced_us:
+        suffix = _TRAILING_CODE.match(cleaned[match.end():])
+        if (suffix and suffix[1].upper() != "USD") or (wordcur and WORD_CURRENCIES[wordcur.lower()] != "USD"):
+            # An explicit contradiction is not a bare dollar to resolve from HQ.
+            currency = None
+            conflict = True
     number = float(match.group("num").replace(",", ""))
     value = number * _magnitude_factor(match.group("mag"))
     qual = match.group("qual")
     qualifier = QUALIFIERS[qual.lower().rstrip(".")] if qual else None
     return {"currency": currency, "value": value, "qualifier": qualifier,
-            "bare_dollar": marker == "$"}
+            "bare_dollar": marker == "$", "spaced_us": spaced_us, "conflict": conflict}
 
 
 def _resolve_bare_dollar(parsed, context_country):
@@ -155,16 +169,20 @@ def parse_amount(text, context_country=None):
         low = _parse_single(parts[0])
         high = _parse_single(parts[1])
         if low and high:
-            if low["currency"] is None and high["currency"] is not None:
-                low["currency"] = high["currency"]
-                low["bare_dollar"] = low["bare_dollar"] and high["bare_dollar"]
-            if high["currency"] is None and low["currency"] is not None:
-                high["currency"] = low["currency"]
-            currency = low["currency"] or high["currency"]
             qualifier = low["qualifier"] or high["qualifier"]
-            low_cur, assumption = _resolve_bare_dollar(
-                {"bare_dollar": low["bare_dollar"], "currency": currency}, context_country)
-            currency = low_cur
+            mixed_spaced_us = ((low["spaced_us"] or high["spaced_us"]) and low["currency"]
+                               and high["currency"] and low["currency"] != high["currency"])
+            if low["conflict"] or high["conflict"] or mixed_spaced_us:
+                currency, assumption = None, None
+            else:
+                if low["currency"] is None and high["currency"] is not None:
+                    low["currency"] = high["currency"]
+                    low["bare_dollar"] = low["bare_dollar"] and high["bare_dollar"]
+                if high["currency"] is None and low["currency"] is not None:
+                    high["currency"] = low["currency"]
+                currency, assumption = _resolve_bare_dollar(
+                    {"bare_dollar": low["bare_dollar"], "currency": low["currency"] or high["currency"]},
+                    context_country)
             status = "parsed" if currency else "ambiguous"
             return {"original": original, "currency": currency,
                     "value": {"low": low["value"], "high": high["value"]},

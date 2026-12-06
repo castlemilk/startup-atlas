@@ -45,6 +45,21 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(currency.parse_amount("82 million dollars")["currency"], "USD")
         self.assertEqual(currency.parse_amount("82 million dollars")["value"], 82000000.0)
 
+    def test_spaced_us_dollar_normalises_without_hq_assumption(self):
+        for token in ("US $30 million", "US\u00a0$30m", "US  $30M", "US $30m USD"):
+            with self.subTest(token=token):
+                result = currency.parse_amount(token, context_country="AU")
+                self.assertEqual((result["currency"], result["value"], result["assumption"]),
+                                 ("USD", 30_000_000, None))
+
+    def test_spaced_us_dollar_cannot_override_conflicting_currency(self):
+        for token in ("US $30m AUD", "US $30 million euros", "US $30m JPY",
+                      "US $10m AUD–USD 20m", "US $10m–CAD 20m"):
+            with self.subTest(token=token):
+                result = currency.parse_amount(token, context_country="US")
+                self.assertEqual((result["currency"], result["status"], result["assumption"]),
+                                 (None, "ambiguous", None))
+
     def test_qualifiers_are_preserved_not_flattened(self):
         self.assertEqual(currency.parse_amount("~US$740M")["qualifier"], "approximate")
         self.assertEqual(currency.parse_amount("over A$12B")["qualifier"], "minimum")
@@ -177,6 +192,18 @@ class CrawlWiringTests(unittest.TestCase):
                          ["$10 million AUD", "$78.5 million", "€49 million"])
         self.assertEqual([row["normalised"].get("currency") for row in rows],
                          ["AUD", None, "EUR"])
+
+    def test_issuer_spaced_us_marker_and_lowercase_pronoun(self):
+        crawl = _load_crawl()
+        url = "https://augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics"
+        rows = crawl.extract_amount_mentions(
+            ["August Robotics raises $30m Series B", "it has raised a US $30 million Series B equity financing round",
+             "they gave us $10 million", "ambiguous report: US $8m JPY", "US fixed investment: $1.2m",
+             "the unchanged release states US$05m"], url, rate_bundle=PINNED)
+        self.assertEqual([(r["mention"], r["normalised"]["currency"]) for r in rows],
+                         [("$30m", None), ("US $30 million", "USD"),
+                          ("$10 million", None), ("US $8m JPY", None), ("$1.2m", None), ("US$05m", "USD")])
+        self.assertTrue(all(r["normalised"]["assumption"] is None and r["source"] == url for r in rows))
 
     def test_amount_mentions_carry_a_normalised_record(self):
         crawl = _load_crawl()

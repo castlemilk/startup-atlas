@@ -32,7 +32,8 @@ reviewed description keeps the original wording — for example,
 
 | Situation | Rule |
 |---|---|
-| Explicit marker (`A$`, `US$`, `€`, `£`, `¥`, `USD`, `EUR`, …) | That currency. No guessing. |
+| Explicit marker (`A$`, `US$`, uppercase `US $`, `€`, `£`, `¥`, `USD`, `EUR`, …) | That currency. No guessing. |
+| Uppercase `US $` with conflicting trailing currency | Leave unresolved; do not assume from HQ. Lowercase prose such as “gave us $30m” is a bare dollar, not USD. |
 | Bare `$` with a known HQ country | Resolved from the country — AU → AUD, NZ → NZD, SG → SGD, CA → CAD, US → USD — and recorded as `status: assumed` with the assumption written on the record. |
 | Bare `$` with no context | `status: ambiguous`, left unconverted. Never guessed silently. |
 | Qualifiers (`~`, `about`, `over`, `up to`, …) | Preserved as `qualifier`: `approximate`, `minimum` or `maximum`. The USD figure inherits it. |
