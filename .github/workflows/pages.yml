@@ -15,6 +15,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      data_receipt: ${{ steps.snapshot.outputs.data_receipt }}
     env:
       ATLAS_SOURCE_REVISION: ${{ github.sha }}
     steps:
@@ -55,6 +57,7 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p 'test_ci_paths.py'
           python3 -m unittest discover -s tests -p 'test_toolchain_contract.py'
+          python3 -m unittest tests.test_verify_published_graph
       - name: Record shadow test selection
         # Issue #150 (A4): inside this existing full run, record what the
         # dependency-aware selector would have executed for the pushed
@@ -176,10 +179,12 @@ jobs:
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: python3 -m unittest tests.test_entity_resolution.SeedTests.test_seeded_registry_file_loads_and_matches_builder
       - name: Build the Pages snapshot
+        id: snapshot
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           npm run build
           node scripts/company-finance-coverage.mjs check data/graph.json "$(git rev-parse HEAD^1)"
+          python3 scripts/verify-published-graph.py --emit-build-receipt >> "$GITHUB_OUTPUT"
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
@@ -217,4 +222,6 @@ jobs:
       - name: Verify Node toolchain version
         run: python3 scripts/toolchain.py check --only node
       - name: Verify published graph and design microsite
-        run: python3 scripts/verify-published-graph.py
+        env:
+          ATLAS_PAGES_DATA_RECEIPT: ${{ needs.build.outputs.data_receipt }}
+        run: python3 scripts/verify-published-graph.py --require-build-receipt

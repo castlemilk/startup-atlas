@@ -9,7 +9,8 @@ Verification runs in two stages per attempt (issue #148):
   never refetch it.
 * Validation stage — the byte/hash, ZIP, SQLite, source-document and
   revision assertions run against the cached bytes, in the same order
-  and with the same size limits as the original serial verifier.
+  with bounded reads. CI binds the growing graph and SQLite files to
+  the exact bytes produced by the build job.
 
 Each retry starts from a fresh fetcher, so no fetched state survives
 across attempts and revision boundaries are always verified against
@@ -23,7 +24,10 @@ import json
 import hashlib
 import io
 import os
+import re
+import sys
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import closing
 from http.client import HTTPException
 from pathlib import Path
 import sqlite3
@@ -38,6 +42,9 @@ from zipfile import ZipFile
 BASE='https://castlemilk.github.io/startup-atlas/'
 REVISION=os.environ.get('GITHUB_SHA')
 MAX_FETCH_WORKERS=8
+# Absolute safety ceilings independent of HTTP headers or CI outputs.
+DATA_LIMITS={'data/graph.json': 12 * 1024**2, 'data/atlas.sqlite': 32 * 1024**2}
+RECEIPT_ENV='ATLAS_PAGES_DATA_RECEIPT'
 STYLESHEETS=('design-tokens.css','atlas-ui.css','landing.css','directory.css','treemap.css','graph.css','entity.css','profile.css','design-workbench.css','design-token-reference.css','design-recipes.css','design-aesthetic-tokens.css','design-aesthetic.css','signal-controls.css','atlas-sdk.css')
 KIT_DOCS=('DESIGN.md','UX-CONTRACT.md','EXPLORER-VIEWS.md','DESIGN-LAB.md','DESIGN-DIRECTION.md','COMPONENTS.md','TOKENS.md','IMPLEMENTATION-RECIPES.md','VIEW-DIRECTION-STUDIES.md','AESTHETIC-DIRECTION.md','SIGNAL-COMPONENTS.md','REFERENCE-EXTRACTION.md','UI-SDK.md')
 KIT_SIGNAL_FILES=('design-aesthetic.html','design-aesthetic.css','design-aesthetic.js','design-aesthetic-tokens.css','design-aesthetic-data.js','atlas-feature-symbols.js','signal-controls.js','signal-controls.css')
@@ -106,6 +113,34 @@ class Fetcher:
                 future.result()
 
 
+
+def build_data_receipt(dist):
+    receipt={}
+    for path, limit in DATA_LIMITS.items():
+        with (dist / path).open('rb') as stream:
+            data=stream.read(limit+1)
+        if not 0 < len(data) <= limit:
+            raise RuntimeError(f'Built {path} is empty or exceeds the hard verification ceiling ({limit} bytes)')
+        receipt[path]={'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()}
+    return receipt
+
+
+def parse_data_receipt(raw):
+    try:
+        receipt=json.loads(raw)
+        if not isinstance(receipt, dict) or receipt.keys()!=DATA_LIMITS.keys():
+            raise ValueError('expected exact graph and SQLite entries')
+        for path, entry in receipt.items():
+            if (not isinstance(entry, dict) or entry.keys()!={'bytes','sha256'}
+                    or type(entry['bytes']) is not int or not 0 < entry['bytes'] <= DATA_LIMITS[path]
+                    or not isinstance(entry['sha256'], str) or not re.fullmatch(r'[0-9a-f]{64}', entry['sha256'])):
+                raise ValueError(f'invalid receipt entry for {path}')
+    except (TypeError, ValueError) as error:
+        # Misconfigured or missing build evidence is deterministic, not propagation.
+        raise RuntimeError(f'Invalid Pages build data receipt: {error}') from error
+    return receipt
+
+
 def verify_icon_exports(registry, exports, manifest, archive_paths=None):
     """Compare the published kit to the exact registry, not a fixed count."""
     ids = [icon['id'] for icon in registry]
@@ -121,7 +156,7 @@ def verify_icon_exports(registry, exports, manifest, archive_paths=None):
             raise ValueError('Design kit icon files differ from this revision')
 
 
-def _fetch_requests(design_catalogue, concept_assets, fonts, reference_snapshots):
+def _fetch_requests(design_catalogue, concept_assets, fonts, reference_snapshots, data_limits):
     """Every published path the validation stage reads, with its size limit."""
     requests=[]
     def want(path, limit):
@@ -155,16 +190,25 @@ def _fetch_requests(design_catalogue, concept_assets, fonts, reference_snapshots
         want(filename, 200000)
     for name in KIT_DOCS:
         want('docs/'+name, 100000)
-    for name in ('graph.json','catalogue.json','treemap-evidence.json','partners-reviewed.json','partner-profiles.json','map-locations.json','land.geojson'):
+    for name in ('catalogue.json','treemap-evidence.json','partners-reviewed.json','partner-profiles.json','map-locations.json','land.geojson'):
         want('data/'+name, 5000000)
-    want('data/atlas.sqlite', 15000000)
+    requests.extend(data_limits.items())
     want('vendor/sql.js/sql-wasm.wasm', 2000000)
     return requests
 
 
-def verify(fetcher=None):
+def verify(fetcher=None, receipt=None):
     if fetcher is None: fetcher=Fetcher()
     get=fetcher.fetch
+    data_limits=DATA_LIMITS if receipt is None else {path: entry['bytes'] for path, entry in receipt.items()}
+
+    def get_data(path):
+        data=get(path,data_limits[path])
+        if receipt is not None:
+            expected=receipt[path]
+            if len(data)!=expected['bytes'] or hashlib.sha256(data).hexdigest()!=expected['sha256']:
+                raise ValueError(f'Published {path} differs from the exact Pages build')
+        return data
     # Local preparation: deterministic inputs, computed before any fetch.
     dependencies=json.loads(Path('package.json').read_text())['dependencies']
     design_catalogue=json.loads(subprocess.check_output(['node','--input-type=module','-e',
@@ -176,7 +220,7 @@ def verify(fetcher=None):
     reference_snapshots={path.as_posix():path.read_bytes() for path in Path('docs/reference-extraction').rglob('*') if path.is_file()}
     reference_snapshots['docs/reference-extraction-audit.json']=Path('docs/reference-extraction-audit.json').read_bytes()
     # Fetch stage: each path once, through the bounded pool.
-    fetcher.prefetch(_fetch_requests(design_catalogue, concept_assets, fonts, reference_snapshots))
+    fetcher.prefetch(_fetch_requests(design_catalogue, concept_assets, fonts, reference_snapshots, data_limits))
     # Validation stage: the original assertions, in the original order.
     page=get('graph.html',100000).decode('utf-8')
     if 'sql-wasm.js' not in page or 'graph.js' not in page: raise ValueError('Published explorer is missing its SQLite runtime')
@@ -290,18 +334,18 @@ def verify(fetcher=None):
             published_doc=get('docs/'+name,100000)
             if not published_doc or kit.read('docs/'+name)!=published_doc:
                 raise ValueError(f'Design kit has missing or stale guidance: {name}')
-    graph=json.loads(get('data/graph.json',5000000))
+    graph=json.loads(get_data('data/graph.json'))
     catalogue=json.loads(get('data/catalogue.json',5000000))
     treemap_evidence=get('data/treemap-evidence.json',5000000)
     if treemap_evidence!=Path('data/treemap-evidence.json').read_bytes():
         raise ValueError('Published treemap evidence differs from this revision')
     if graph.get('source_revision')!=REVISION: raise ValueError('Published graph revision has not caught up')
-    binary=get('data/atlas.sqlite',15000000)
+    binary=get_data('data/atlas.sqlite')
     if not binary.startswith(b'SQLite format 3\x00'): raise ValueError('Published graph database is not SQLite')
     if not get('vendor/sql.js/sql-wasm.wasm',2000000).startswith(b'\x00asm'): raise ValueError('Published SQLite WASM is missing')
     with tempfile.TemporaryDirectory() as temp:
         path=Path(temp)/'atlas.sqlite';path.write_bytes(binary)
-        with sqlite3.connect(f'file:{path}?mode=ro',uri=True) as db:
+        with closing(sqlite3.connect(f'file:{path}?mode=ro',uri=True)) as db:
             if db.execute('PRAGMA quick_check').fetchone()[0]!='ok':raise ValueError('Published SQLite integrity check failed')
             revision=db.execute("SELECT value FROM metadata WHERE key='source_revision'").fetchone()
             if not revision or revision[0]!=REVISION:raise ValueError('Published SQLite revision differs from the graph')
@@ -314,7 +358,7 @@ def verify(fetcher=None):
             if rows!=sorted(catalogue['opportunities'],key=lambda item:item['id']):raise ValueError('Published opportunities differ from the catalogue')
             for name in ('catalogue.json','graph.json','partners-reviewed.json','partner-profiles.json','map-locations.json','land.geojson'):
                 row=db.execute('SELECT content FROM source_documents WHERE path=?',(name,)).fetchone()
-                if not row or json.loads(row[0])!=json.loads(get('data/'+name,5000000)):
+                if not row or json.loads(row[0])!=(graph if name=='graph.json' else json.loads(get('data/'+name,5000000))):
                     raise ValueError(f'Published {name} differs from the database')
             for table in ('partner_records','locations','logo_mappings','provider_relationships'):
                 if not db.execute(f'SELECT 1 FROM {table} LIMIT 1').fetchone():raise ValueError(f'Published {table} is empty')
@@ -344,6 +388,13 @@ def run_verification(verify_once=None, attempts=12, delay=5, sleep=time.sleep):
 
 
 if __name__=='__main__':
+    if sys.argv[1:]==['--emit-build-receipt']:
+        print('data_receipt='+json.dumps(build_data_receipt(Path('dist')),separators=(',',':')))
+        raise SystemExit(0)
+    if sys.argv[1:] not in ([], ['--require-build-receipt']):
+        raise SystemExit('Expected --emit-build-receipt or --require-build-receipt')
     if not REVISION:
         raise SystemExit('GITHUB_SHA is required')
-    run_verification()
+    raw=os.environ.get(RECEIPT_ENV)
+    receipt=parse_data_receipt(raw) if raw is not None or sys.argv[1:] else None
+    run_verification(lambda: verify(receipt=receipt))
