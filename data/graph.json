@@ -47927,6 +47927,32 @@
     {
       "from": "partner:blackbird-ventures",
       "to": "startup:august-robotics",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.hkstp.org/park-life/news-and-events/news/hkstp-incubatee-august-robotics-prepares-to-launch-its-first-commercial-robot",
+      "round_id": "august-robotics-2018-seed",
+      "validity": {
+        "valid_from": "2018-08-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:august-robotics",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.blackbird.vc/portfolio/august-robotics",
@@ -47948,6 +47974,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:august-robotics",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics",
+      "round_id": "august-robotics-2026-series-b",
+      "validity": {
+        "valid_from": "2026-05-21",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:blackbird-ventures",
@@ -50445,6 +50497,32 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:august-robotics",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.hkstp.org/park-life/news-and-events/news/hkstp-incubatee-august-robotics-prepares-to-launch-its-first-commercial-robot",
+      "round_id": "august-robotics-2018-seed",
+      "validity": {
+        "valid_from": "2018-08-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -56159,6 +56237,32 @@
       "round_id": "atticus-2024-funding",
       "validity": {
         "valid_from": "2024-06-10",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:skip-capital",
+      "to": "startup:august-robotics",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics",
+      "round_id": "august-robotics-2026-series-b",
+      "validity": {
+        "valid_from": "2026-05-21",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -140518,6 +140622,41 @@
       "note": "Balderton corroborates the issuer’s announcement and round roles. The $116 million figure is cumulative and is not a fifth round. USD is corroborated independently: https://technologymagazine.com/news/attio-raises-52m-series-b"
     },
     {
+      "startup_id": "startup:august-robotics",
+      "id": "august-robotics-2018-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2018-08-07",
+      "amount": 3700000,
+      "currency": "USD",
+      "source": "https://www.hkstp.org/park-life/news-and-events/news/hkstp-incubatee-august-robotics-prepares-to-launch-its-first-commercial-robot",
+      "lead_investor": "Blackbird Ventures",
+      "participants": [
+        "Grok Ventures",
+        "John Wylie"
+      ],
+      "note": "HKSTP’s dated report confirms US$3.7 million raised in June and names the lead and participants; 7 August is that report’s publication date, not the legal close. A founder interview covered the same round on 20 June: https://www.smartcompany.com.au/startupsmart/august-robotics-5-million-seed-funding-mike-cannon-brookes/. The interview and Blackbird’s 2018 retrospective (https://www.blackbird.vc/blog/blackbird-in-2018-a-look-back) report an unqualified $5 million for the same seed; neither is a second financing. One angel’s surname varies between sources and is left unlinked."
+    },
+    {
+      "startup_id": "startup:august-robotics",
+      "id": "august-robotics-2026-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2026-05-21",
+      "amount": 30000000,
+      "currency": "USD",
+      "source": "https://augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics",
+      "lead_investor": "Big Pi Ventures",
+      "participants": [
+        "Blackbird Ventures",
+        "Skip Capital",
+        "Tanarra",
+        "Future Family Office",
+        "GS Futures"
+      ],
+      "note": "The dated issuer release specifies US$30 million of Series B equity. Big Pi independently confirms it led the same round and separately names Grok Ventures, which the issuer’s participant list does not include: https://bigpi.vc/blog/big-pi-growth-leads-series-b-investment-into-august-robotics/. No share allocation, valuation, closing date or second Series B inferred."
+    },
+    {
       "startup_id": "startup:avarni",
       "id": "avarni-2022-financing",
       "stage": "Funding round (stage undisclosed)",
@@ -144277,6 +144416,20 @@
       "kind": "news"
     },
     {
+      "startup_id": "startup:august-robotics",
+      "title": "August Robotics — Series B",
+      "url": "https://augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics",
+      "published_on": "2026-05-21",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:august-robotics",
+      "title": "August Robotics — Seed",
+      "url": "https://www.hkstp.org/park-life/news-and-events/news/hkstp-incubatee-august-robotics-prepares-to-launch-its-first-commercial-robot",
+      "published_on": "2018-08-07",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:avarni",
       "title": "AfterWork Ventures confirms pre-seed participation and interviews two Avarni founders",
       "url": "https://www.afterwork.vc/articles/spotlight-on-misha-cajic-and-anuj-paudel-founders-of-decarbonisation-platform-avarni",
@@ -146324,6 +146477,7 @@
     "lead_investor 'BOND' for round akasa-2021-series-b (AKASA) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Big Pi Ventures' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Bioqube Ventures' for round catalym-2024-series-d (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BlackFin Capital Partners' for round agicap-2019-seed (Agicap) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BlackRock' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; led_round edge skipped",
@@ -146651,8 +146805,10 @@
     "participant 'Funds and accounts managed by BlackRock' for round aiven-2022-series-d (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds managed by BlackRock' for round wise-2019-secondary (Wise) has no matching partner lead; participated_in edge skipped",
     "participant 'Future Capital' for round aignostics-2020-seed (Aignostics) has no matching partner lead; participated_in edge skipped",
+    "participant 'Future Family Office' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Future Fund' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'G Squared' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'GS Futures' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
@@ -146741,6 +146897,7 @@
     "participant 'Jelix Ventures' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
+    "participant 'John Wylie' for round august-robotics-2018-seed (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'K2 Global' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'K5 Ventures' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Kaiser Permanente Ventures' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
@@ -146950,6 +147107,7 @@
     "participant 'TRaCE' for round countercurrent-2026-02-pre-seed (CounterCurrent) has no matching partner lead; participated_in edge skipped",
     "participant 'TSG Consumer Partners' for round revolut-2020-series-d (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'TaiAx Life Science Fund' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tanarra' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Teamworthy Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
