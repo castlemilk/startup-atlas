@@ -5,6 +5,7 @@ pattern). All fixtures are built in tempfile dirs; nothing reads the live
 crawl artifact or the repo data dir.
 """
 
+from copy import deepcopy
 import importlib.util
 import json
 import unittest
@@ -879,6 +880,92 @@ class NewsDraftTests(FixtureCase):
             "currency": None, "date": "2026-04-29",
             "date_basis": "article-publication", "source_url": positive["url"],
         })
+
+    def _partly_news_candidate(self):
+        # Reduced from the issuer candidate in saved news runs 60 and 61.
+        url = ("https://www.partly.com/us/articles/"
+               "partly-raises-series-b-to-bring-frontier-ai-to-the-repair-industry")
+        source = {"id": "partly-news", "name": "Partly",
+                  "url": "https://www.partly.com/blog"}
+        write_json(self.data_dir / "startup-news-sources.json", {"sources": [source]})
+        return {
+            "startup": "Partly", "title": "Partly raises Series B for frontier AI in repair",
+            "source_id": source["id"], "attribution": "source-newsroom",
+            "url": url, "discovered_from": "https://www.partly.com/us/articles",
+            "published_hint": "2026-06-15", "publication_date_state": "reported",
+            "amount_mentions": [
+                {"mention": "$50M", "source": url,
+                 "normalised": {"value": 50000000, "currency": None}},
+                {"mention": "$48 billion", "source": url,
+                 "normalised": {"value": 48000000000, "currency": None}},
+            ],
+            "evidence": {"funding_stage": [
+                {"source": url, "text": "Austin, TX, 15 June 2026. Partly today announced "
+                 "the close of a $50M Series B funding round led by DST Global Partners."},
+                {"source": url, "text": "A $48 billion US market."},
+            ]},
+        }
+
+    def test_dated_issuer_body_amount_queues_only_one_pending_fact(self):
+        candidate = self._partly_news_candidate()
+        self.assertIsNone(queue_mod._draft_round(candidate))  # old headline lane
+        self._append_news(candidate)
+        # Even if a future config enables automatic funding fact approval.
+        write_json(self.data_dir / "review-gating.json", {
+            "enabled": True, "kinds": {"fact": {
+                "auto_approve_at": 0.40, "require_complete_draft": False,
+            }},
+        })
+        _, added, _ = self.build()
+        drafts = [e for e in added if e.get("subject") == "startup:partly"]
+        self.assertEqual(len(drafts), 1)
+        self.assertEqual(drafts[0]["status"], "pending")
+        self.assertEqual(drafts[0]["draft_round"], {
+            "startup": "Partly", "amount": 50000000, "currency": None,
+            "stage": "Series B", "date": "2026-06-15",
+            "date_basis": "article-publication", "source_url": candidate["url"],
+            "amount_basis": "dated-issuer-lead",
+        })
+        _, repeated, _ = self.build("45")
+        self.assertFalse(any(e.get("subject") == "startup:partly" for e in repeated))
+
+    def test_dated_issuer_body_amount_rejects_ambiguous_or_unbound_evidence(self):
+        candidate = self._partly_news_candidate()
+        cases = []
+        for field, value in (
+            ("source_id", "unknown"), ("startup", "Different Co"),
+            ("attribution", "article-title"), ("publication_date_state", "conflict"),
+            ("published_hint", "2026-06-14"),
+            ("url", "https://example.com/round"), ("url", candidate["url"].replace("https:", "http:")),
+            ("title", "Partly closes Series C"), ("title", "Partly closes Series B extension"),
+            ("title", "Partly recalls Series B"), ("title", "Partly raises Series B after Series A"),
+        ):
+            cases.append(((field, value), dict(candidate, **{field: value})))
+        for needle, replacement in (
+            ("announced the close of", "did not announce"),
+            ("announced the close of", "announced lifetime funding of"),
+            ("15 June 2026", "15 June 2025"),
+            ("round led by", "round extension led by"),
+            ("$50M Series B", "$50M Series A"),
+        ):
+            changed = deepcopy(candidate)
+            excerpts = changed["evidence"]["funding_stage"]
+            excerpts[0]["text"] = excerpts[0]["text"].replace(needle, replacement)
+            cases.append((replacement, changed))
+        for key in ("amount_mentions", "evidence"):
+            changed = deepcopy(candidate)
+            items = changed[key] if key == "amount_mentions" else changed[key]["funding_stage"]
+            items[0]["source"] = "https://example.com/misattributed"
+            cases.append((key, changed))
+        conflict = deepcopy(candidate)
+        conflicting = deepcopy(conflict["evidence"]["funding_stage"][0])
+        conflicting["text"] = conflicting["text"].replace("$50M", "$48 billion")
+        conflict["evidence"]["funding_stage"].append(conflicting)
+        cases.append(("conflicting amount", conflict))
+        for label, item in cases:
+            with self.subTest(label=label):
+                write_json(self.artifact / "latest-news.json", {"candidates": [item]})
+                self.assertEqual(queue_mod.produce_facts(self.artifact, self.data_dir, "44"), [])
 
     def test_unattributed_news_item_produces_no_draft(self):
         # The crawl leaves startup empty when no tracked startup can be

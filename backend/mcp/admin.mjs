@@ -259,6 +259,9 @@ export function gatingVerdict(entry, gating) {
   const rule = (gating.kinds ?? {})[entry?.kind];
   if (!rule) return { auto: false, threshold: null, reason: `no gating rule for kind ${entry?.kind}` };
   const threshold = rule.auto_approve_at ?? null;
+  if (entry.kind === 'fact' && entry.draft_round?.amount_basis === 'dated-issuer-lead') {
+    return { auto: false, threshold, reason: 'amount from dated issuer article body requires human review' };
+  }
   if (threshold === null) return { auto: false, threshold: null, reason: `${entry.kind} entries never auto-proceed in this config` };
   const confidence = Number(entry?.confidence);
   if (!Number.isFinite(confidence) || confidence < threshold) {
@@ -500,6 +503,9 @@ function card(e) {
   if (e.kind === 'fact' && e.draft_round) {
     const d = e.draft_round;
     c.append(el('p', [d.startup, d.stage, d.amount, d.currency, d.date].filter(Boolean).join(' · ')));
+    if (d.amount_basis === 'dated-issuer-lead') {
+      c.append(el('p', 'Amount from issuer article body · publication date' + (d.currency ? '' : ' · currency unconfirmed'), 'meta'));
+    }
   }
   if (e.kind === 'fact' && e.draft_value) {
     const d = e.draft_value;

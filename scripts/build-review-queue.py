@@ -26,8 +26,9 @@ Entry kinds
 - ``fact`` — draft funding fact from a news item: a draft-round shape
   (startup, amount, currency, stage, date, source URL). Only news whose
   title signals a funding round and whose amount mention appears in the
-  title is proposed, so valuations and product prices are not mistaken
-  for rounds. The startup is the crawl's per-article attribution (F6):
+  title normally qualifies. A dated issuer lead for the same Series round
+  can supply a missing headline amount, for human review only. The
+  startup is the crawl's per-article attribution (F6):
   items the crawl could not attribute to a tracked startup never
   become drafts. When the article itself names investors for the
   round, the draft also carries them (lead/participants) marked
@@ -1320,6 +1321,68 @@ def _draft_round(item, investors=None):
     return draft
 
 
+def _dated_issuer_round(item, sources):
+    """Human-review fallback when an approved issuer omits price from its headline."""
+    title, name = item.get("title") or "", item.get("startup") or ""
+    day = _reported_publication_day(item)
+    source = sources.get(item.get("source_id"))
+    if not day or item.get("publication_date_state") != "reported" or not (
+            source and name and source.get("name") == name
+            and item.get("attribution") == "source-newsroom"):
+        return None
+    url = item.get("url") or ""
+    try:
+        article, newsroom = urlparse(url), urlparse(source.get("url") or "")
+        if article.scheme != "https" or not article.hostname or (
+                article.netloc.lower() != newsroom.netloc.lower()):
+            return None
+    except ValueError:
+        return None
+
+    stages = list(STAGE_RE.finditer(title))
+    if len(stages) != 1 or not stages[0].group(1).lower().startswith("series "):
+        return None
+    stage = stages[0].group(1)
+    issuer = re.escape(name)
+    if not re.match(
+            rf"^{issuer}\s+(?:raises|raised|closes|closed|secures|secured|announces|announced)"
+            rf"\s+(?:its\s+)?{re.escape(stage)}\b", title, re.I):
+        return None
+    if re.search(r"[$€£¥]|\b(?:extension|tranche|valuation|secondary|debt|total|cumulative)\b",
+                 title, re.I):
+        return None
+
+    date = calendar_date.fromisoformat(day)
+    # English spellings on the release, independent of the worker locale.
+    month = ("January February March April May June July August September October "
+             "November December").split()[date.month - 1]
+    written_date = rf"(?:0?{date.day} {month} {date.year}|{month} 0?{date.day},? {date.year})"
+    lead = (rf"^\s*(?:[A-Za-z][A-Za-z .,-]{{0,55}},\s*)?{written_date}\s*[.\u2013\u2014:-]\s*"
+            rf"{issuer}\s+(?:today\s+)?announced\s+(?:the close of\s+)?(?:an?\s+)?")
+    excerpts = [quote["text"] for quotes in (item.get("evidence") or {}).values()
+                for quote in quotes if quote.get("source") == url and quote.get("text")]
+    matches = set()
+    for mention in item.get("amount_mentions", []):
+        raw, norm = mention.get("mention"), mention.get("normalised") or {}
+        value = norm.get("value")
+        if (not raw or mention.get("source") != url or norm.get("qualifier")
+                or type(value) not in (int, float) or not 0 < value < float("inf")):
+            continue
+        pattern = (rf"{lead}{re.escape(raw)}\s+{re.escape(stage)}\s+"
+                   r"(?:equity\s+)?(?:funding|financing)\s+round"
+                   r"(?=\s*(?:[.,;]|$|led by\b|with participation from\b))")
+        if any(re.match(pattern, quote, re.I) for quote in excerpts):
+            matches.add((value, None if norm.get("assumption") else norm.get("currency")))
+    if len(matches) != 1:
+        return None
+    amount, currency = next(iter(matches))
+    return {
+        "startup": name, "amount": amount, "currency": currency,
+        "stage": stage.title(), "date": day, "date_basis": "article-publication",
+        "source_url": url, "amount_basis": "dated-issuer-lead",
+    }
+
+
 def produce_facts(artifact_dir, data_dir, run):
     """Fact entries: draft funding rounds from news items.
 
@@ -1331,6 +1394,8 @@ def produce_facts(artifact_dir, data_dir, run):
     """
     news = load_artifact(artifact_dir, "news").get("candidates", [])
     investors = _known_investors(data_dir)
+    registry = load_json(Path(data_dir) / "startup-news-sources.json", {}) or {}
+    sources = {source["id"]: source for source in registry.get("sources", [])}
     entries = []
     for item in news:
         if not item.get("startup"):
@@ -1341,8 +1406,12 @@ def produce_facts(artifact_dir, data_dir, run):
             continue
         draft = _draft_round(item, investors)
         if draft is None:
+            draft = _dated_issuer_round(item, sources)
+        if draft is None:
             continue
         confidence = 0.55 if draft["stage"] else 0.40
+        if draft.get("amount_basis") == "dated-issuer-lead":
+            confidence = 0.50
         key = f"{slug(draft['startup'])}:{slug(draft['stage'] or 'unknown')}" \
               f":{int(draft['amount'])}"
         entry = _new_entry(
