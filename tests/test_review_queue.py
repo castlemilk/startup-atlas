@@ -828,6 +828,58 @@ class NewsDraftTests(FixtureCase):
         draft["title"] = "Airwallex Series F funding follows $200 million valuation"
         self.assertIsNone(queue_mod._draft_round(draft))
 
+    def test_alluxio_cumulative_financing_is_not_a_new_round(self):
+        # Reduced from the issuer's April 16, 2020 announcement (#1269).
+        # $23M is lifetime funding and $15.5M is the combined Series B.
+        # The reviewed $7M increment requires the prior $8.5M round; a
+        # headline candidate must not invent it or draft either total.
+        url = (
+            "https://www.globenewswire.com/news-release/2020/04/16/2017253/0/en/"
+            "alluxio-expands-funding-to-23m-to-increase-investment-in-"
+            "hybrid-cloud-data-orchestration.html"
+        )
+        candidate = {
+            "startup": "Alluxio",
+            "title": (
+                "Alluxio Expands Funding to $23M to Increase Investment in "
+                "Hybrid Cloud Data Orchestration"
+            ),
+            "url": url,
+            "published_hint": "2020-04-16",
+            "amount_mentions": [
+                {"mention": "$23M",
+                 "normalised": {"value": 23000000, "currency": None}},
+                {"mention": "$15.5 million",
+                 "normalised": {"value": 15500000, "currency": None}},
+            ],
+        }
+        self.assertIsNone(queue_mod._draft_round(candidate))
+
+        # Nearby positive from the saved Aidoc newsroom candidate. An
+        # explicitly announced round is still reviewable; the body-only
+        # amount and ambiguous bare dollar do not supply extra facts.
+        positive = dict(
+            candidate,
+            startup="Aidoc",
+            title=("Aidoc Raises $150 Million Series E Led by Goldman Sachs "
+                   "to Scale Clinical AI for Earlier, Safer Diagnoses"),
+            url="https://www.aidoc.com/about/news/"
+                "aidoc-raises-150-million-series-e-led-by-goldman-sachs-to-"
+                "scale-clinical-ai-for-earlier-safer-diagnoses/",
+            published_hint="2026-04-29",
+            amount_mentions=[
+                {"mention": "$500 million",
+                 "normalised": {"value": 500000000, "currency": None}},
+                {"mention": "$150 Million",
+                 "normalised": {"value": 150000000, "currency": None}},
+            ],
+        )
+        self.assertEqual(queue_mod._draft_round(positive), {
+            "startup": "Aidoc", "stage": "Series E", "amount": 150000000,
+            "currency": None, "date": "2026-04-29",
+            "date_basis": "article-publication", "source_url": positive["url"],
+        })
+
     def test_unattributed_news_item_produces_no_draft(self):
         # The crawl leaves startup empty when no tracked startup can be
         # named; a round without a company is not a fact.
