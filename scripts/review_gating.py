@@ -85,8 +85,10 @@ def _merge_rule(entry, rule):
 
 
 def _fact_rule(entry, rule):
+    draft = entry.get("draft_round") or {}
+    if draft.get("amount_basis") == "dated-issuer-lead":
+        return None
     if rule.get("require_complete_draft"):
-        draft = entry.get("draft_round") or {}
         missing = [field for field in ("stage", "amount", "date", "source_url")
                    if not draft.get(field)]
         if missing:

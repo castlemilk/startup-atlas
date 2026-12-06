@@ -281,6 +281,26 @@ Use `--review-queue` paired with `--graph` and `--catalogue-revision` for an
 explicit replay. Cyble's A and B were approved before publication and match
 against the sourced graph added by #1098.
 
+### Funding amounts missing from issuer headlines
+
+The queue keeps the normal headline path first. If it finds no round, an
+approved company newsroom can supply one pending lead for a Series round:
+the headline must announce its own named Series, and the issuer's dated
+opening statement must explicitly announce one amount for that same Series.
+The statement and amount mention must both be bound to the article URL.
+Missing or conflicting dates and distinct competing amounts stay out.
+No currency is guessed from a bare dollar sign, and the date remains
+article-publication evidence. This fallback cannot auto-approve, and
+does not publish a round or infer investor roles.
+
+Offline replay of archived [crawl 60](https://github.com/castlemilk/startup-atlas/actions/runs/47425254323)
+and [crawl 61](https://github.com/castlemilk/startup-atlas/actions/runs/47569116067):
+110 and 111 news candidates, 18 and 19 existing funding drafts unchanged,
+one new pending Partly Series B lead in each run (same article, not two
+rounds); valuation drafts unchanged. The issuer states $50M but the
+currency remains unconfirmed. The $48 billion market estimate was not
+queued. These two overlapping runs are not a site-wide accuracy estimate.
+
 ### Founder professional profile URLs
 
 Structured founder bios and visible founder cards recognise the same strict

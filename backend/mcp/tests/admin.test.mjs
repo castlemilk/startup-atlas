@@ -292,6 +292,15 @@ test('without a GitHub token the panel serves the bundled queue read-only', asyn
   assert.equal((await decideRes.json()).code, 'GITHUB_TOKEN_MISSING');
 });
 
+test('gatingVerdict: dated issuer body amounts never auto-proceed', async () => {
+  const { gatingVerdict } = await import('../admin.mjs');
+  const gating = { enabled: true, kinds: { fact: { auto_approve_at: 0.4 } } };
+  const fact = { kind: 'fact', confidence: 0.5, draft_round: { amount_basis: 'dated-issuer-lead' } };
+  assert.equal(gatingVerdict(fact, gating).auto, false);
+  assert.match(gatingVerdict(fact, gating).reason, /requires human review/);
+  assert.equal(gatingVerdict({ ...fact, draft_round: {} }, gating).auto, true);
+});
+
 test('gatingVerdict: startup-lead with an unrelated website never auto-proceeds (#1069)', async () => {
   const { gatingVerdict, websiteRelatesToName } = await import('../admin.mjs');
   const gating = { version: 1, enabled: true, kinds: { 'startup-lead': { auto_approve_at: 0.65, require_website_name_match: true } } };
