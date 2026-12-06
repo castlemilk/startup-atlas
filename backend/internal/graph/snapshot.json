@@ -48083,6 +48083,58 @@
     {
       "from": "partner:blackbird-ventures",
       "to": "startup:partly",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.blackbird.vc/blog/investment-notes-partly",
+      "round_id": "partly-2020-seed",
+      "validity": {
+        "valid_from": "2020-10-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:partly",
+      "kind": "led_round",
+      "description": "Led Pre-Series A round",
+      "source": "https://www.startupdaily.net/topic/funding/new-zealand-car-parts-data-startup-partly-raises-nz3-7-million-pre-series-a-to-go-global/",
+      "round_id": "partly-2021-pre-series-a",
+      "validity": {
+        "valid_from": "2021-10-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:partly",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.blackbird.vc/portfolio/partly",
@@ -48104,6 +48156,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:partly",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-partly-us-21m-series-a",
+      "round_id": "partly-2022-series-a",
+      "validity": {
+        "valid_from": "2022-12-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:blackbird-ventures",
@@ -56652,6 +56730,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:partly",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-partly-us-21m-series-a",
+      "round_id": "partly-2022-series-a",
+      "validity": {
+        "valid_from": "2022-12-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:square-peg",
@@ -139017,6 +139121,78 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:partly",
+      "id": "partly-2020-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2020-10-13",
+      "amount": 1700000,
+      "currency": "NZD",
+      "source": "https://www.blackbird.vc/blog/investment-notes-partly",
+      "lead_investor": "Blackbird Ventures",
+      "participants": [],
+      "note": "Date and stage are Blackbird's public Series Seed announcement, not a legal close date. The subsequent founder interview reports NZ$1.7 million, describes it as pre-seed and places it in July: https://www.forbes.com.au/news/entrepreneurs/this-company-just-raised-34-million-and-became-new-zealands-fastest-growing-startup/"
+    },
+    {
+      "startup_id": "startup:partly",
+      "id": "partly-2021-pre-series-a",
+      "stage": "Pre-Series A",
+      "stage_normalised": "Pre-Series A",
+      "announced_on": "2021-10-12",
+      "amount": 3700000,
+      "currency": "NZD",
+      "source": "https://www.startupdaily.net/topic/funding/new-zealand-car-parts-data-startup-partly-raises-nz3-7-million-pre-series-a-to-go-global/",
+      "lead_investor": "Blackbird Ventures",
+      "participants": [
+        "Peter Beck",
+        "Dylan Field",
+        "Akshay Kothari",
+        "Connor Theilmann",
+        "I2BF Global Ventures",
+        "K5 Ventures"
+      ],
+      "note": "The contemporaneous report names NZ$3.7 million and quotes the lead confirming a new round after its earlier investment. The founder interview independently separates the amount from the earlier NZ$1.7 million: https://www.forbes.com.au/news/entrepreneurs/this-company-just-raised-34-million-and-became-new-zealands-fastest-growing-startup/"
+    },
+    {
+      "startup_id": "startup:partly",
+      "id": "partly-2022-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2022-12-13",
+      "amount": 21000000,
+      "currency": "USD",
+      "source": "https://www.squarepeg.vc/blog/investment-notes-partly-us-21m-series-a",
+      "lead_investor": "Octopus Ventures",
+      "participants": [
+        "TEN13",
+        "Square Peg",
+        "Blackbird Ventures",
+        "Shasta Ventures",
+        "Hillfarrance",
+        "I2BF Global Ventures",
+        "Randy Reddig",
+        "Dylan Field",
+        "Akshay Kothari",
+        "Peter Beck"
+      ],
+      "note": "US$21 million is the participating investors' reported figure. Date is Square Peg's public investment note; TEN13 confirms the lead and named participants: https://www.ten13.vc/post/flight-plan-18-our-investment-in-partly-nz. New Zealand dollar reporting describes the same Series A, not another round."
+    },
+    {
+      "startup_id": "startup:partly",
+      "id": "partly-2026-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2026-06-15",
+      "amount": 50000000,
+      "currency": "USD",
+      "source": "https://www.partly.com/us/articles/partly-raises-series-b-to-bring-frontier-ai-to-the-repair-industry",
+      "lead_investor": "DST Global Partners",
+      "participants": [
+        "Icehouse Ventures"
+      ],
+      "note": "Date is Partly's dated company announcement naming the lead; participating investor Icehouse explicitly confirms US$50 million: https://www.icehouseventures.co.nz/companies/partly. Partly's June 23 wire is the same round, not a second event: https://www.prnewswire.com/news-releases/partly-closes-historic-series-b-raise-at-500m-valuation-and-announces-immediate-us-market-expansion-302807008.html. The US$500 million valuation is not financing."
+    },
+    {
       "startup_id": "startup:pi-exchange",
       "id": "pi-exchange-2021-pre-series-a",
       "stage": "Pre-Series A",
@@ -142293,6 +142469,34 @@
       "kind": "company announcement"
     },
     {
+      "startup_id": "startup:partly",
+      "title": "Partly — Seed",
+      "url": "https://www.blackbird.vc/blog/investment-notes-partly",
+      "published_on": "2020-10-13",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:partly",
+      "title": "Partly — Series B",
+      "url": "https://www.partly.com/us/articles/partly-raises-series-b-to-bring-frontier-ai-to-the-repair-industry",
+      "published_on": "2026-06-15",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:partly",
+      "title": "Partly — Series A",
+      "url": "https://www.squarepeg.vc/blog/investment-notes-partly-us-21m-series-a",
+      "published_on": "2022-12-13",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:partly",
+      "title": "Partly — Pre-Series A",
+      "url": "https://www.startupdaily.net/topic/funding/new-zealand-car-parts-data-startup-partly-raises-nz3-7-million-pre-series-a-to-go-global/",
+      "published_on": "2021-10-12",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:pi-exchange",
       "title": "Google selects Mentana for its 2026 Australia and New Zealand AI accelerator",
       "url": "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/",
@@ -143119,6 +143323,7 @@
     "lead_investor 'Coatue' for round revolut-2024-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round revolut-2025-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'DST Global Partners' for round partly-2026-series-b (Partly) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round revolut-2018-series-c (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ETF Partners' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; led_round edge skipped",
@@ -143168,6 +143373,7 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Octopus Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; led_round edge skipped",
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Pacific Bridge NY' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
@@ -143257,6 +143463,8 @@
     "participant 'Aglaé Ventures' for round ankorstore-2021-series-b (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Aglaé Ventures' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Air Street Capital' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'Akshay Kothari' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
+    "participant 'Akshay Kothari' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Capital' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts Impact Ventures' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Alberts' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
@@ -143356,6 +143564,7 @@
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Common Sense Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Commonwealth Bank of Australia' for round amber-electric-2021-series-b (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Connor Theilmann' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Cornell University' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-2020-series-a (AKASA) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-2021-series-b (AKASA) has no matching partner lead; participated_in edge skipped",
@@ -143376,6 +143585,8 @@
     "participant 'Dragoneer Investments' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Durable Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Dylan Field' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
+    "participant 'Dylan Field' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'E.ON Next UK' for round amber-electric-2025-international-investment (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'E.ON' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'EDBI' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
@@ -143461,6 +143672,7 @@
     "participant 'High-Tech Gründerfonds' for round aignostics-2020-seed (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'High-Tech Gründerfonds' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Highland Europe' for round 9fin-2026-series-c (9fin) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hillfarrance' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse Capital' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse Capital' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -143485,7 +143697,10 @@
     "participant 'HubSpot Ventures' for round blinq-2025-series-a (Blinq) has no matching partner lead; participated_in edge skipped",
     "participant 'Hummingbird' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hyundai Motor Group' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'I2BF Global Ventures' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
+    "participant 'I2BF Global Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'ICT Capital' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Icehouse Ventures' for round partly-2026-series-b (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Ilavska Vuillermoz Capital' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Ilavska Vuillermoz Capital' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
@@ -143508,6 +143723,7 @@
     "participant 'Jelix Ventures' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
     "participant 'K2 Global' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'K5 Ventures' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Kaiser Permanente Ventures' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Kaiser Permanente Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round agicap-2019-seed (Agicap) has no matching partner lead; participated_in edge skipped",
@@ -143594,6 +143810,8 @@
     "participant 'Paul Forster' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Perennial Value Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
+    "participant 'Peter Beck' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
+    "participant 'Peter Beck' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Picus Capital' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Pillar Venture Capital' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Pillar Venture Capital' for round abridge-seed (Abridge) has no matching partner lead; participated_in edge skipped",
@@ -143621,6 +143839,7 @@
     "participant 'RTP Global' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Rando Ventures Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'Randy Reddig' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Redalpine' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Redalpine' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Redalpine' for round 9fin-2026-series-c (9fin) has no matching partner lead; participated_in edge skipped",
@@ -143673,6 +143892,7 @@
     "participant 'Sequoia India' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Seven Seas Partners' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Seven Seas Partners' for round alluxio-2021-series-c (Alluxio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Shasta Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Sierra Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
@@ -143705,6 +143925,7 @@
     "participant 'T. Rowe Price Associates, Inc.' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'TELUS Ventures' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
+    "participant 'TEN13' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'TIAA Ventures' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'TLcom Capital' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'TRaCE' for round countercurrent-2026-02-pre-seed (CounterCurrent) has no matching partner lead; participated_in edge skipped",
