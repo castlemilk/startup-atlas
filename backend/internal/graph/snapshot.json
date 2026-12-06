@@ -40604,7 +40604,15 @@
       "founded_year": 2019,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://apromore.com/about-us",
+          "reviewed_at": "2026-12-06"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -147554,6 +147562,52 @@
       "note": "The issuer’s 10 January announcement distinguishes the €250 million Series C from its €1.75 billion post-round valuation. The founder’s €365 million aggregate across Seed through Series C is not a separate round."
     },
     {
+      "startup_id": "startup:apromore",
+      "id": "apromore-2020-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2020-07-06",
+      "amount": 6840000,
+      "currency": "AUD",
+      "source": "https://apromore.com/apromore-raises-au6-84-million-in-series-a-funding",
+      "lead_investor": "GBTEC",
+      "participants": [
+        "Leonardo",
+        "University of Melbourne"
+      ],
+      "note": "Use the Melbourne-datelined issuer announcement and its original A$ amount. The EUR equivalent is not another round."
+    },
+    {
+      "startup_id": "startup:apromore",
+      "id": "apromore-2022-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2022-12-06",
+      "amount": 10300000,
+      "currency": "USD",
+      "source": "https://main.nl/press-release/apromore-announces-funding-salesforce-gbtec/",
+      "lead_investor": "Salesforce",
+      "participants": [
+        "GBTEC"
+      ],
+      "note": "Dated release names both investors and describes Main Capital Partners as GBTEC’s backer, not a direct participant. Apromore identifies Salesforce as lead: https://apromore.com/about-us"
+    },
+    {
+      "startup_id": "startup:apromore",
+      "id": "apromore-2024-series-b-1",
+      "stage": "Series B-1 extension",
+      "stage_normalised": "Series B",
+      "announced_on": "2024-08-06",
+      "amount": 15000000,
+      "currency": "USD",
+      "source": "https://markets.financialcontent.com/stocks/article/bizwire-2024-8-6-apromore-receives-15-million-in-series-b-1-round-to-accelerate-ai-driven-process-mining",
+      "lead_investor": "Salesforce",
+      "participants": [
+        "Tin Alley Ventures"
+      ],
+      "note": "Issuer release specifies US$15 million incremental and US$25.3 million combined with the 2022 Series B. The combined figure is not an additional round. The dated release names Tin Alley Ventures; the issuer’s funding history identifies Salesforce as a lead: https://apromore.com/about-us"
+    },
+    {
       "startup_id": "startup:archistar",
       "id": "archistar-2020-series-a",
       "stage": "Series A",
@@ -151583,6 +151637,27 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:apromore",
+      "title": "Apromore — Series A",
+      "url": "https://apromore.com/apromore-raises-au6-84-million-in-series-a-funding",
+      "published_on": "2020-07-06",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:apromore",
+      "title": "Apromore — Series B",
+      "url": "https://main.nl/press-release/apromore-announces-funding-salesforce-gbtec/",
+      "published_on": "2022-12-06",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:apromore",
+      "title": "Apromore — Series B-1 extension",
+      "url": "https://markets.financialcontent.com/stocks/article/bizwire-2024-8-6-apromore-receives-15-million-in-series-b-1-round-to-accelerate-ai-driven-process-mining",
+      "published_on": "2024-08-06",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:archistar",
       "title": "Archistar announces $11 million funding and the Snaploader acquisition",
       "url": "https://www.archistar.ai/blog/archistar-raises-11m-to-expand-internationally-and-acquires-snaploader/",
@@ -153881,6 +153956,7 @@
     "lead_investor 'Field Ventures' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Forbion' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'GBTEC' for round apromore-2020-series-a (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'GV' for round attio-2025-series-b (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Galileo Ventures' for round andromeda-2023-12-pre-seed (Andromeda Robotics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Generation Investment Management' for round andela-2019-series-d (Andela) has no matching partner lead; led_round edge skipped",
@@ -153934,6 +154010,8 @@
     "lead_investor 'Redpoint Ventures' for round attio-2023-series-a (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Salesforce' for round apromore-2022-series-b (Apromore) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Salesforce' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2019-series-e (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; led_round edge skipped",
@@ -154183,6 +154261,7 @@
     "participant 'Future Family Office' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Future Fund' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'G Squared' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'GBTEC' for round apromore-2022-series-b (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'GS Futures' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
@@ -154285,6 +154364,7 @@
     "participant 'Kos Biotechnology Partners' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Lars Dalgaard' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Learn Capital' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
+    "participant 'Leonardo' for round apromore-2020-series-a (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifeline Ventures' for round aiven-2017-seed (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifeline Ventures' for round aiven-2019-series-a (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifeline Ventures' for round aiven-2020-series-b (Aiven) has no matching partner lead; participated_in edge skipped",
@@ -154512,6 +154592,7 @@
     "participant 'Tiger Global' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Time BioVentures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tin Alley Ventures' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'Tony Zhao' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Town Hall Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Trampoline' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
@@ -154526,6 +154607,7 @@
     "participant 'UniSuper' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Uniseed' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
+    "participant 'University of Melbourne' for round apromore-2020-series-a (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'University of New South Wales' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
     "participant 'VC Fonds Technologie (IBB Ventures)' for round aignostics-2020-seed (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'VC Fonds Technologie (IBB Ventures)' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
