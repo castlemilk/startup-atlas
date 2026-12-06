@@ -404,3 +404,21 @@ test('9fin keeps verified London HQ, priced Series A and B, and primary/secondar
   const primary = record.profile_facts.find(fact => fact.key === 'series-c-primary-allotment-2026-03-20');
   assert.match(primary.value, /£126,629,280\.43 gross for this allotment only/);
 });
+
+test('Aiven press-room date is not a second Series C and the extension is incremental', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:aiven';
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.equal(rounds.length, 6);
+  assert.deepEqual(rounds.filter(round => round.stage_normalised === 'Series C')
+    .map(round => [round.id, round.announced_on, round.amount, round.currency]), [
+    ['aiven-2021-series-c', '2021-03-23', 100000000, 'USD'],
+    ['aiven-2021-series-c-extension', '2021-10-19', 60000000, 'USD'],
+  ]);
+  const later = graph.articles.find(article => article.startup_id === id &&
+    article.url === 'https://aiven.io/press/aiven-raises-usd100m-series-c-to-expand-global-open-source-innovation');
+  assert.equal(later?.published_on, '2021-09-28');
+  assert.notEqual(later.kind, 'funding source');
+  assert.equal(rounds.filter(round => round.amount === 210000000).length, 1);
+  assert.equal(inventory(graph).get(id).country, 'FI');
+});
