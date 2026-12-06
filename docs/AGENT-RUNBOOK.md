@@ -131,6 +131,17 @@ recovers two page dates, leaves 109 other candidates unchanged and produces
 an identical persisted funding review queue. No requests or publication are
 added by the rule.
 
+### Headquarters with a named region
+
+For an exact city, region, country HQ fact, the structured backfill uses
+the city when the region-country pair has been reviewed. It does not
+promote the region to city or pick one of multiple headquarters. In an
+offline replay of 104 published HQ facts with stored scalars ignored,
+seven parsed cities now match their reviewed scalars (including Sydney,
+San Francisco and Lyon); the other 97 parsed results were unchanged.
+This repair affects future backfills. It does not reclassify an existing
+company or rewrite an existing structured location.
+
 ### Cardless Series announcements dated only on the listing
 
 An exact, self-canonical Cardless blog index and its direct Series article

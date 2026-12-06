@@ -4,8 +4,9 @@
 - Startup ``hq_country`` / ``hq_city``: parsed from existing HQ profile
   facts (``headquarters``, ``business-base``, ``co-headquarters``,
   ``sydney-headquarters`` keys). A value parses only when it contains
-  exactly one unambiguous ``City, Country`` pair; anything else leaves
-  the fields absent and lists the startup in the report as ambiguous.
+  exactly one unambiguous ``City, Country`` pair, or is an exact
+  ``City, Region, Country`` value with a reviewed region for that country.
+  Other ambiguous values leave the fields absent.
 - Round ``stage_normalised``: the controlled vocabulary (Pre-Seed, Seed,
   Pre-Series A, Series A-H, Bridge, Grant, Debt, Crowdfunding, IPO,
   Acquisition, Accelerator, Growth, Secondary, SAFE, Unknown) mapped from the
@@ -83,9 +84,27 @@ _COUNTRIES = (
     'Denmark', 'Finland', 'Spain', 'Italy', 'Austria', 'Belgium',
 )
 
+# Reviewed region labels seen in current HQ facts. Unknown triple formats
+# remain pending evidence instead of putting the middle field in hq_city.
+_HQ_REGIONS = {
+    'California': 'United States',
+    'New South Wales': 'Australia',
+    'Ontario': 'Canada',
+    'Auvergne-Rhône-Alpes': 'France',
+}
+_COUNTRY_PATTERN = '|'.join(re.escape(country) for country in _COUNTRIES)
+_HQ_NAME = r"[^\W\d_]+(?:[ '’\-][^\W\d_]+)*"
+_HQ_TRIPLE_RE = re.compile(
+    r'(' + _HQ_NAME + r'),[ \t]*(' + _HQ_NAME + r'),[ \t]*(' + _COUNTRY_PATTERN + r')'
+)
+_HQ_REGION_MENTION_RE = re.compile(
+    r'(?<![\w\-])(?:' + '|'.join(re.escape(region) for region in _HQ_REGIONS)
+    + r'),[ \t]*(?:' + _COUNTRY_PATTERN + r')(?!\w)'
+)
+
 _CITY_COUNTRY_RE = re.compile(
     r"([A-Z][A-Za-z'\u2019\-]+(?:\s+[A-Z][A-Za-z'\u2019\-]+)*),\s*("
-    + '|'.join(re.escape(country) for country in _COUNTRIES) + r")\b")
+    + _COUNTRY_PATTERN + r")\b")
 
 # "X and Y, Country" names two cities for one country: ambiguous, not a pick.
 _TWO_CITIES_RE = re.compile(
@@ -123,15 +142,23 @@ _LIMITS_CLOSING_RES = (
 
 
 def parse_hq(value):
-    """Parse "City, Country" from an HQ profile-fact value.
+    """Parse one HQ from a sourced fact; do not promote a region to a city.
 
-    Returns (city, country) when exactly one unambiguous pair is present,
-    else None. Never guesses: parentheticals, trailing clauses and
-    multi-city values do not produce a pick.
+    Keep legacy city/country mentions, including supported prose. Interpret a
+    standalone three-part location only for reviewed region-country pairs.
     """
     if not value or not isinstance(value, str):
         return None
     if _TWO_CITIES_RE.search(value):
+        return None
+    triple = _HQ_TRIPLE_RE.fullmatch(value.strip())
+    if triple:
+        city, region, country = triple.groups()
+        country = _COUNTRY_ALIASES.get(country, country)
+        if not city[0].isupper() or city in _HQ_REGIONS or _HQ_REGIONS.get(region) != country:
+            return None
+        return city, country
+    if _HQ_REGION_MENTION_RE.search(value):
         return None
     matches = {(city, _COUNTRY_ALIASES.get(country, country))
                for city, country in _CITY_COUNTRY_RE.findall(value)}
