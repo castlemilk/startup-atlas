@@ -1301,6 +1301,28 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:ai-intelligent-apps",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:ai-intelligent-apps",
+    "kind": "startup",
+    "name": "ai intelligent apps",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:aim-intelligent-machines",
+    "kind": "startup",
+    "name": "AIM Intelligent Machines",
+    "identity_key": "aim.vision",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.67,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
    "queue_id": "merge:startup:alloy-robotics",
    "label": "same",
    "subject": {
@@ -1521,6 +1543,28 @@
    "decided_at": "2026-12-01T23:39:25Z"
   },
   {
+   "queue_id": "merge:startup:certa-therapeutics",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:certa-therapeutics",
+    "kind": "startup",
+    "name": "certa therapeutics",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:aera-therapeutics",
+    "kind": "startup",
+    "name": "Aera Therapeutics",
+    "identity_key": "aeratx.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.78,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
    "queue_id": "merge:startup:chope-acquired",
    "label": "same",
    "subject": {
@@ -1541,6 +1585,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:cincera-therapeutics",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:cincera-therapeutics",
+    "kind": "startup",
+    "name": "cincera therapeutics",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:aera-therapeutics",
+    "kind": "startup",
+    "name": "Aera Therapeutics",
+    "identity_key": "aeratx.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.74,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
   },
   {
    "queue_id": "merge:startup:circular",
@@ -1653,6 +1719,28 @@
    "decided_at": "2026-11-26T21:38:42Z"
   },
   {
+   "queue_id": "merge:startup:general-intelligence",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:general-intelligence",
+    "kind": "startup",
+    "name": "general intelligence",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:airteam-aerial-intelligence",
+    "kind": "startup",
+    "name": "AIRTEAM Aerial Intelligence",
+    "identity_key": "airteam.ai",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.65,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
    "queue_id": "merge:startup:gilmour-space-2",
    "label": "same",
    "subject": {
@@ -1695,6 +1783,50 @@
    "proposed_basis": "name-similarity",
    "decided_by": "dogbox-review-loop",
    "decided_at": "2026-11-23T10:45:38Z"
+  },
+  {
+   "queue_id": "merge:startup:halter",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:halter",
+    "kind": "startup",
+    "name": "halter",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:altera",
+    "kind": "startup",
+    "name": "Altera",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.71,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
+   "queue_id": "merge:startup:kinoxis-therapeutics",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:kinoxis-therapeutics",
+    "kind": "startup",
+    "name": "kinoxis therapeutics",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:affinia-therapeutics",
+    "kind": "startup",
+    "name": "Affinia Therapeutics",
+    "identity_key": "affiniatx.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.68,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
   },
   {
    "queue_id": "merge:startup:lounge",
@@ -1763,6 +1895,72 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:nrg-therapeutics",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:nrg-therapeutics",
+    "kind": "startup",
+    "name": "nrg therapeutics",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:aera-therapeutics",
+    "kind": "startup",
+    "name": "Aera Therapeutics",
+    "identity_key": "aeratx.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.72,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
+   "queue_id": "merge:startup:pathios-therapeutics",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:pathios-therapeutics",
+    "kind": "startup",
+    "name": "pathios therapeutics",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:alethio-therapeutics",
+    "kind": "startup",
+    "name": "Alethio Therapeutics",
+    "identity_key": "alethiotherapeutics.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.77,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
+   "queue_id": "merge:startup:pheon-therapeutics",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:pheon-therapeutics",
+    "kind": "startup",
+    "name": "pheon therapeutics",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:aizen-therapeutics",
+    "kind": "startup",
+    "name": "Aizen Therapeutics",
+    "identity_key": "aizentx.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.71,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
    "queue_id": "merge:startup:secure-code-warrior",
    "label": "distinct",
    "subject": {
@@ -1783,6 +1981,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-01T23:39:25Z"
+  },
+  {
+   "queue_id": "merge:startup:security",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:security",
+    "kind": "startup",
+    "name": "security",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:act-security",
+    "kind": "startup",
+    "name": "Act Security",
+    "identity_key": "act.security",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-05T23:43:31Z"
   },
   {
    "queue_id": "merge:startup:totex",
