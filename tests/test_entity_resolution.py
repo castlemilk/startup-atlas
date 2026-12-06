@@ -761,6 +761,13 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:akasa']['former_names'], ['Alpha Health'])
         self.assertNotIn('website_history', entities['startup:akasa'])
+        # Alteryx's former name (#68): founded in 1997 as SRC, LLC;
+        # the company's own press release of 24 Mar 2010 ("SRC, LLC is
+        # now Alteryx") announces the change to its core product's
+        # name — no former website asserted.
+        self.assertEqual(
+            entities['startup:alteryx']['former_names'], ['SRC, LLC'])
+        self.assertNotIn('website_history', entities['startup:alteryx'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
