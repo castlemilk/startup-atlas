@@ -1142,6 +1142,28 @@ ADDED_NEWSROOMS = [
      'url': 'https://boomsupersonic.com/newsroom'},
     {'id': 'boku-news', 'name': 'Boku',
      'url': 'https://www.boku.com/press'},
+    # Fifty-fifth #82 expansion, verified live on 2026-12-07
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Babbel's press room
+    # (/press/en-us, "Welcome to the Babbel press room") is a
+    # single first-party listing of dated releases, current to
+    # its 15 Aug 2026 ambassadors release. BetterUp's News and
+    # Press page (/about-us/news-and-press, "News and Press")
+    # is a single first-party listing of dated announcements,
+    # current to its 12 Nov 2026 Microsoft collaboration
+    # release. Benchling, Bitso, BitPay and BigCommerce were
+    # checked and deliberately not added: Benchling and Bitso
+    # publish releases only via PR Newswire with no first-party
+    # listing, BitPay's own press page omits its newest
+    # releases, and BigCommerce's own press listing is stale
+    # (top release 29 Jan 2026) after its parent brand moved to
+    # Commerce. Candidates from these sources stay review-only
+    # and unattributed until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'babbel-news', 'name': 'Babbel',
+     'url': 'https://www.babbel.com/press/en-us'},
+    {'id': 'betterup-news', 'name': 'BetterUp',
+     'url': 'https://www.betterup.com/about-us/news-and-press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
