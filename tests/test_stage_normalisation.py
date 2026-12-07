@@ -95,6 +95,10 @@ STAGE_LESS_SPELLINGS = {
     # the stage was undisclosed, exactly like
     # "Funding round (stage undisclosed)".
     'First financing (stage undisclosed)',
+    # Arctic Wolf round added by PR #1311: convertible notes are a
+    # debt instrument, not an equity stage; the 2022 notes issuance
+    # names no round stage.
+    'Convertible notes (debt)',
 }
 
 
