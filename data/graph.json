@@ -76533,7 +76533,7 @@
       "from": "partner:accel",
       "to": "startup:blablacar",
       "kind": "participated_in",
-      "description": "Participated in Early investment round",
+      "description": "Participated in Series B round",
       "source": "https://www.accel.com/news/it-was-all-about-being-practical-and-preserving-culture-blablacarsnicolas-brusson-discusses",
       "round_id": "blablacar-2012-accel-investment",
       "validity": {
@@ -244147,7 +244147,7 @@
     {
       "startup_id": "startup:blablacar",
       "id": "blablacar-2010-investment",
-      "stage": "Early investment",
+      "stage": "Series A",
       "source": "https://newsroom.blablacar.com/inside-story/vanity-sanity-reality",
       "amount": 1250000,
       "currency": "EUR",
@@ -244156,20 +244156,20 @@
         "ISAI",
         "Cabiedes Partners"
       ],
-      "note": "The issuer states the round closed in June 2010 and identifies ISAI and Cabiedes Partners. It does not state a round letter or exact announcement day.",
-      "stage_normalised": "Unknown"
+      "note": "The issuer retrospective and later ISAI comments place the close in June 2010. The 2015 issuer release calls the €1.25m ISAI round Series A but lists 2011: https://newsroom.blablacar.fr/news/levee-fonds-200-millions-dollars. The participant report corroborates June 2010 for its original investment: https://www.isai.fr/news/codingame-leve-15-m-pour-devenir-la-premiere-plate-forme-de-jeux-dediee-aux-developpeurs. No exact announcement day is verified.",
+      "stage_normalised": "Series A"
     },
     {
       "startup_id": "startup:blablacar",
       "id": "blablacar-2012-accel-investment",
-      "stage": "Early investment",
+      "stage": "Series B",
       "source": "https://www.accel.com/news/it-was-all-about-being-practical-and-preserving-culture-blablacarsnicolas-brusson-discusses",
       "amount_text": "$10 million as reported",
       "participants": [
         "Accel"
       ],
-      "note": "Accel’s interview with co-founder Nicolas Brusson places the investment in 2012; it does not establish the original day, currency code or a round letter. The interview date is not the financing date.",
-      "stage_normalised": "Unknown"
+      "note": "The issuer’s 2015 release identifies the $10 million Accel investment as Series B and places it in 2012: https://newsroom.blablacar.fr/news/levee-fonds-200-millions-dollars. Accel’s retrospective interview supports the event but does not establish its first announcement date or original currency code. Not priced in the chart.",
+      "stage_normalised": "Series B"
     },
     {
       "startup_id": "startup:blablacar",
@@ -244202,6 +244202,35 @@
       ],
       "note": "Insight and Lead Edge co-led. Vostok states its EUR 30 million purchase within the USD 200 million round included both primary and secondary shares; the verified aggregate is not a verified issuer proceeds figure: https://www.vostoknewventures.com/netcat_files/12/13/vnv_ar15_eng.pdf.",
       "stage_normalised": "Series D"
+    },
+    {
+      "startup_id": "startup:blablacar",
+      "id": "blablacar-2016-july-secondary",
+      "stage": "Secondary",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b560b607c70398ebd1feb98f56cd126a6&lang=en",
+      "announced_on": "2016-07-21",
+      "amount_text": "Approximately €40 million (secondary, paid in Vostok shares)",
+      "participants": [
+        "Vostok New Ventures",
+        "Lead Edge Capital",
+        "Luxor Capital"
+      ],
+      "note": "Vostok New Ventures announced an agreement to buy existing BlaBlaCar shares from Lead Edge Capital and Luxor Capital. The buyer confirmed completion August 11: https://www.globenewswire.com/news-release/2016/08/11/863404/0/en/vostok-new-ventures-ltd-completes-acquisition-of-shares-blablacar.html. The consideration went to selling shareholders, not BlaBlaCar.",
+      "stage_normalised": "Secondary"
+    },
+    {
+      "startup_id": "startup:blablacar",
+      "id": "blablacar-2016-october-secondary",
+      "stage": "Secondary",
+      "source": "https://attachment.news.eu.nasdaq.com/a9e39365a72ac363428cf4f0d1488b24a",
+      "announced_on": "2016-10-28",
+      "amount_text": "Approximately €32 million (secondary, paid in Vostok shares)",
+      "participants": [
+        "Vostok New Ventures",
+        "Lead Edge Capital"
+      ],
+      "note": "Vostok New Ventures announced a separate purchase of existing BlaBlaCar shares from Lead Edge Capital. It confirmed completion November 25: https://www.globenewswire.com/news-release/2016/11/25/892698/0/en/Vostok-New-Ventures-Ltd-completes-acquisition-of-shares-in-BlaBlaCar.html. Not new issuer proceeds or a Series D extension.",
+      "stage_normalised": "Secondary"
     },
     {
       "startup_id": "startup:blablacar",
@@ -248320,7 +248349,14 @@
     },
     {
       "startup_id": "startup:blablacar",
-      "title": "BlaBlaCar — Early investment",
+      "title": "BlaBlaCar — Secondary",
+      "url": "https://attachment.news.eu.nasdaq.com/a9e39365a72ac363428cf4f0d1488b24a",
+      "published_on": "2016-10-28",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:blablacar",
+      "title": "BlaBlaCar — Series A",
       "url": "https://newsroom.blablacar.com/inside-story/vanity-sanity-reality",
       "published_on": "",
       "kind": "funding source"
@@ -248355,7 +248391,14 @@
     },
     {
       "startup_id": "startup:blablacar",
-      "title": "BlaBlaCar — Early investment",
+      "title": "BlaBlaCar — Secondary",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b560b607c70398ebd1feb98f56cd126a6&lang=en",
+      "published_on": "2016-07-21",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:blablacar",
+      "title": "BlaBlaCar — Series B",
       "url": "https://www.accel.com/news/it-was-all-about-being-practical-and-preserving-culture-blablacarsnicolas-brusson-discusses",
       "published_on": "",
       "kind": "funding source"
@@ -250925,6 +250968,8 @@
     "participant 'Lars Dalgaard' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Lead Edge Capital' for round blablacar-2014-series-c (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Lead Edge Capital' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lead Edge Capital' for round blablacar-2016-july-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lead Edge Capital' for round blablacar-2016-october-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Learn Capital' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Leonardo' for round apromore-2020-series-a (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'Liberty Global' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; participated_in edge skipped",
@@ -250938,6 +250983,7 @@
     "participant 'Lockheed Martin Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Luis Martin Cabiedes' for round blablacar-2009-seed (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Luxor Capital' for round blablacar-2016-july-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Luxor' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'MA Financial Growth Ventures Fund' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'MA Financial' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -251231,6 +251277,8 @@
     "participant 'Vision Creator' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
     "participant 'Volcanics Ventures' for round alluxio-2021-series-c (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Vostok New Ventures' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Vostok New Ventures' for round blablacar-2016-july-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Vostok New Ventures' for round blablacar-2016-october-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes Investment Management' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
