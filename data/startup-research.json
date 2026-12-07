@@ -20068,6 +20068,25 @@
       ],
       "funding_rounds": [
         {
+          "id": "15five-2013-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-01-15",
+          "amount_text": "$1 million (currency not specified by issuer)",
+          "source": "https://www.prnewswire.com/news-releases/15five-secures-1m-in-seed-funding-to-fuel-marketing-and-product-development-efforts-186997831.html",
+          "participants": [
+            "Richmond Global",
+            "500 Startups",
+            "David Sacks",
+            "John Ham",
+            "Jason Calacanis",
+            "Ben Parr",
+            "Matt Brezina",
+            "Ben Ling"
+          ],
+          "note": "Issuer press release dated January 15, 2013 names Richmond Global and seven additional participants. The announcement does not explicitly designate a lead, specify the currency, or establish individual commitments. This is separate from the undated Matrix Partners and Point Nine Capital backing mentioned in the Series A materials."
+        },
+        {
           "id": "15five-2018-series-a",
           "stage": "Series A",
           "stage_normalised": "Series A",
@@ -20081,7 +20100,7 @@
             "LAUNCH Fund",
             "Matrix Partners"
           ],
-          "note": "Company founder confirms this amount, stage and parties: https://www.15five.com/blog/funding-series-a . The same post confirms earlier seed co-leads Matrix Partners and Point Nine Capital, but not a specific series of seed dates or amounts. The earlier SEC filing is not a second Series A, and the cumulative amount in the press release is not an individual seed round. Amount shown as reported; currency and individual allocations not established."
+          "note": "Company founder confirms this amount, stage and parties: https://www.15five.com/blog/funding-series-a . The same post confirms earlier seed co-leads Matrix Partners and Point Nine Capital without dates or amounts for that backing. Their backing is not attributed to the separately announced January 2013 seed. The earlier SEC filing is not a second Series A, and the cumulative amount in the press release is not an individual seed round. Amount shown as reported; currency and individual allocations not established."
         },
         {
           "id": "15five-2019-series-b",
@@ -20607,8 +20626,8 @@
         },
         {
           "id": "360learning-2021-growth",
-          "stage": "Growth investment (numbered stage not stated)",
-          "stage_normalised": "Growth",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
           "announced_on": "2021-10-21",
           "amount_text": "$200 million (currency not specified in issuer or lead announcement)",
           "source": "https://360learning.com/blog/not-a-fundraising-announcement/",
@@ -20620,7 +20639,7 @@
             "XAnge",
             "Educapital"
           ],
-          "note": "Sumeru calls this a growth investment and identifies Sumeru, SoftBank Vision Fund 2 and Silver Lake Waterman as co-leads: https://sumeruequity.com/360learning-raises-200-million-from-sumeru-softbank-vision-fund/ . Dates the issuer’s public post, not Sumeru’s internal investment date or a closing date. The issuer and lead use an unqualified dollar sign; retained as reported, without structured currency or a numbered round."
+          "note": "The issuer retrospective expressly identifies its 2021 $200 million financing as Series C: https://website.360learning.com/blog/360learning-looop-acquisition/ . Sumeru calls the same event a growth investment and identifies Sumeru, SoftBank Vision Fund 2 and Silver Lake Waterman as co-leads: https://sumeruequity.com/360learning-raises-200-million-from-sumeru-softbank-vision-fund/ . Keep the October 21 issuer announcement date and stable event ID, not the later retrospective publication date. No reviewed source explicitly establishes the currency."
         }
       ]
     },

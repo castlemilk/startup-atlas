@@ -148684,6 +148684,26 @@
   "funding_rounds": [
     {
       "startup_id": "startup:15five",
+      "id": "15five-2013-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2013-01-15",
+      "amount_text": "$1 million (currency not specified by issuer)",
+      "source": "https://www.prnewswire.com/news-releases/15five-secures-1m-in-seed-funding-to-fuel-marketing-and-product-development-efforts-186997831.html",
+      "participants": [
+        "Richmond Global",
+        "500 Startups",
+        "David Sacks",
+        "John Ham",
+        "Jason Calacanis",
+        "Ben Parr",
+        "Matt Brezina",
+        "Ben Ling"
+      ],
+      "note": "Issuer press release dated January 15, 2013 names Richmond Global and seven additional participants. The announcement does not explicitly designate a lead, specify the currency, or establish individual commitments. This is separate from the undated Matrix Partners and Point Nine Capital backing mentioned in the Series A materials."
+    },
+    {
+      "startup_id": "startup:15five",
       "id": "15five-2018-series-a",
       "stage": "Series A",
       "stage_normalised": "Series A",
@@ -148697,7 +148717,7 @@
         "LAUNCH Fund",
         "Matrix Partners"
       ],
-      "note": "Company founder confirms this amount, stage and parties: https://www.15five.com/blog/funding-series-a . The same post confirms earlier seed co-leads Matrix Partners and Point Nine Capital, but not a specific series of seed dates or amounts. The earlier SEC filing is not a second Series A, and the cumulative amount in the press release is not an individual seed round. Amount shown as reported; currency and individual allocations not established."
+      "note": "Company founder confirms this amount, stage and parties: https://www.15five.com/blog/funding-series-a . The same post confirms earlier seed co-leads Matrix Partners and Point Nine Capital without dates or amounts for that backing. Their backing is not attributed to the separately announced January 2013 seed. The earlier SEC filing is not a second Series A, and the cumulative amount in the press release is not an individual seed round. Amount shown as reported; currency and individual allocations not established."
     },
     {
       "startup_id": "startup:15five",
@@ -148829,8 +148849,8 @@
     {
       "startup_id": "startup:360learning",
       "id": "360learning-2021-growth",
-      "stage": "Growth investment (numbered stage not stated)",
-      "stage_normalised": "Growth",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
       "announced_on": "2021-10-21",
       "amount_text": "$200 million (currency not specified in issuer or lead announcement)",
       "source": "https://360learning.com/blog/not-a-fundraising-announcement/",
@@ -148842,7 +148862,7 @@
         "XAnge",
         "Educapital"
       ],
-      "note": "Sumeru calls this a growth investment and identifies Sumeru, SoftBank Vision Fund 2 and Silver Lake Waterman as co-leads: https://sumeruequity.com/360learning-raises-200-million-from-sumeru-softbank-vision-fund/ . Dates the issuer’s public post, not Sumeru’s internal investment date or a closing date. The issuer and lead use an unqualified dollar sign; retained as reported, without structured currency or a numbered round."
+      "note": "The issuer retrospective expressly identifies its 2021 $200 million financing as Series C: https://website.360learning.com/blog/360learning-looop-acquisition/ . Sumeru calls the same event a growth investment and identifies Sumeru, SoftBank Vision Fund 2 and Silver Lake Waterman as co-leads: https://sumeruequity.com/360learning-raises-200-million-from-sumeru-softbank-vision-fund/ . Keep the October 21 issuer announcement date and stable event ID, not the later retrospective publication date. No reviewed source explicitly establishes the currency."
     },
     {
       "startup_id": "startup:90-seconds",
@@ -153869,6 +153889,13 @@
     },
     {
       "startup_id": "startup:15five",
+      "title": "15Five — Seed",
+      "url": "https://www.prnewswire.com/news-releases/15five-secures-1m-in-seed-funding-to-fuel-marketing-and-product-development-efforts-186997831.html",
+      "published_on": "2013-01-15",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:15five",
       "title": "15Five — Series A",
       "url": "https://www.prweb.com/releases/15Five_Raises_8_2_Million_in_Series_A_Funding_to_Unleash_the_Potential_of_the_Global_Workforce/prweb15964824.htm",
       "published_on": "2018-12-04",
@@ -153911,7 +153938,7 @@
     },
     {
       "startup_id": "startup:360learning",
-      "title": "360Learning — Growth investment (numbered stage not stated)",
+      "title": "360Learning — Series C",
       "url": "https://360learning.com/blog/not-a-fundraising-announcement/",
       "published_on": "2021-10-21",
       "kind": "funding source"
@@ -157156,6 +157183,7 @@
     "participant '1835i Ventures' for round airwallex-2021-series-e1 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '3T Capital' for round 360learning-2013-first-financing (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant '500 Startups' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
@@ -157231,6 +157259,8 @@
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beenext' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ben Ling' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ben Parr' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'BioGeneration Ventures' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'BioGeneration Ventures' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'BioGeneration Ventures' for round catalym-early-series-a (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -157307,6 +157337,7 @@
     "participant 'DST Global' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'DST Global' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'DYNE Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'David Sacks' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Dean Kelly' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Deborah Quazzo' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer Investment Group' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
@@ -157453,6 +157484,7 @@
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'JTel Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'January Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
+    "participant 'Jason Calacanis' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Jeito Capital' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Jeito Capital' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -157460,6 +157492,7 @@
     "participant 'Jelix Ventures' for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2023-funding (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
+    "participant 'John Ham' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
     "participant 'John Wylie' for round august-robotics-2018-seed (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'K2 Global' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
@@ -157496,6 +157529,7 @@
     "participant 'MassMutual Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Mastercard' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Mathilde Collin' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Matt Brezina' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Maven Ventures' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Maven Ventures' for round daybreak-health-2023-series-b (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Mayo Clinic' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
@@ -157608,6 +157642,7 @@
     "participant 'Ribbit Capital' for round revolut-2017-series-b (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Ribbit Capital' for round revolut-2018-series-c (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Richard Branson' for round wise-2015-series-c (Wise) has no matching partner lead; participated_in edge skipped",
+    "participant 'Richmond Global' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Ridgeline Partners' for round q-ctrl-2021-series-b (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Ridgeline Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Right Click Capital' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
