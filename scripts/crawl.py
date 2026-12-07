@@ -1104,7 +1104,7 @@ def logo_srcset_urls(value):
 
 
 class PageParser(HTMLParser):
-    def __init__(self,base,*,company_locations=False):
+    def __init__(self,base,*,company_locations=False,company_name=None):
         super().__init__(convert_charrefs=True); self.base=base; self.meta={}; self.links=[]; self.headings=[]
         self.title=''; self.lang=''; self._captures=[]; self._contexts=[]; self._heading_links=[]; self._hidden=0
         self._inactive=[]
@@ -1115,6 +1115,8 @@ class PageParser(HTMLParser):
         self._founder_hidden = []
         self._brand_regions=[]; self._anchor_homes=[]; self._footer_depth=0
         self.company_social_icons=[]
+        self._issuer_social_footer = (base == LEARNING360_SOCIAL_HOME and isinstance(company_name, str)
+                                      and company_name.casefold() == '360learning')
         self.tables=[]; self._table_depth=0; self._table=None; self._row=None; self._cell=None
         self.article_markup=ArticleMarkup(base)
         self.terria_author = TerriaAuthorMarkup() if base == TERRIA_AUTHOR_ARTICLE and company_locations else None
@@ -1376,6 +1378,14 @@ class PageParser(HTMLParser):
                         icon = go1_footer_social_icon(a)
                     if icon is not None:
                         self.company_social_icons.append(icon)
+        if (self._issuer_social_footer and self._footer_depth and tag == 'img'
+                and not self._hidden and not self._founder_hidden and 'hidden' not in a
+                and a.get('aria-hidden', '').lower() != 'true'):
+            anchor = next((c for c in reversed(self._captures) if c['tag'] == 'a'), {})
+            labels = anchor.get('issuer_footer_icon')
+            if labels is not None and len(labels) < 2:
+                # More than one visible image is ambiguous.
+                labels.append(a.get('alt', '')[:160])
         if (self.press_portrait_events is not None and not self._hidden and not self._founder_hidden
                 and not self._brand_regions and not self._footer_depth and tag == 'img'
                 and 'hidden' not in a and a.get('aria-hidden', '').lower() != 'true'):
@@ -1423,6 +1433,9 @@ class PageParser(HTMLParser):
         if not self._hidden and tag in ('title','h1','h2','h3','h4','a','p'):
             self._captures.append({'tag':tag,'text':[],'href':a.get('href') if tag=='a' else None,'link_start':len(self.links),'label':(a.get('aria-label') or a.get('title') or '')[:160]})
             capture = self._captures[-1]
+            if (tag == 'a' and self._issuer_social_footer and self._footer_depth
+                    and not self._founder_hidden and a.get('href') in LEARNING360_FOOTER_ICON_ALTS):
+                capture['issuer_footer_icon'] = []
             if tag == 'a' and self._company_page and not self._founder_hidden and a.get('href'):
                 capture['founder_label'] = []
             if (self.press_portrait_events is not None and tag in ('h1','h2','h3','h4')
@@ -1510,6 +1523,10 @@ class PageParser(HTMLParser):
                 if FOUNDER_CARD_LABEL.fullmatch(founder_label) and (ref := founder_card_profile(capture['href'])):
                     self.founder_cards.append({'url': ref[0], 'text': founder_label})
             if tag=='a' and not value: value=capture.get('label','')
+            if not value and capture.get('issuer_footer_icon') and self._footer_depth:
+                expected = LEARNING360_FOOTER_ICON_ALTS[capture['href']]
+                if capture['issuer_footer_icon'] == [expected] and len(self.company_social_icons) < PROFILE_SOCIAL_LINK_LIMIT:
+                    self.company_social_icons.append({'url':capture['href'],'text':expected})
             if tag=='title' and not self.title: self.title=value
             elif tag in ('h1','h2','h3','h4') and value:
                 if len(self.headings)<40: self.headings.append({'level':tag,'text':value})
@@ -1814,6 +1831,15 @@ PROFILE_SOCIAL_HOSTS = ('linkedin.com','instagram.com','facebook.com','youtube.c
 PROFILE_SOCIAL_LINK_LIMIT = 250
 BARE_LINKEDIN_COMPANY_PROFILE = re.compile(r'https://(?:www[.])?linkedin[.]com/company/[A-Za-z0-9-]+/?')
 
+# An image can be the entire accessible name of a link. The reviewed
+# issuer footer pairs each exact destination with a company-naming alt.
+LEARNING360_SOCIAL_HOME = 'https://360learning.com/'
+LEARNING360_FOOTER_ICON_ALTS = {
+    'https://www.linkedin.com/company/360learning/': 'Linkedin logo to access 360Learning Linkedin page',
+    'https://www.instagram.com/360learningsuite/': 'Instagram logo to access 360Learning Instagram channel',
+    'https://www.youtube.com/channel/UCFnvDYsEPBZjEnYEm4Er72w': 'YouTube logo to access 360Learning YouTube channel',
+}
+
 GO1_SOCIAL_HOME = 'https://www.go1.com/'
 GO1_FOOTER_SOCIAL_LINKS = {
     'https://www.linkedin.com/company/go1/': 'LinkedIn (footer icon)',
@@ -2018,7 +2044,7 @@ def google_anz_logo_candidates(html, startups):
 
 def extract_page(body,url,*,company_name=None):
     html=body.decode('utf-8','replace')
-    parser=PageParser(url, company_locations=company_name is not None); parser.feed(html)
+    parser=PageParser(url, company_locations=company_name is not None, company_name=company_name); parser.feed(html)
     press_portrait = (extract_press_portrait(parser.press_portrait_events, url)
                       if company_name == 'Advanced Navigation' else None)
     grant_selections=[]

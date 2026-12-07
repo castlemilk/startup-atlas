@@ -333,6 +333,43 @@ class ExtractionTests(unittest.TestCase):
                 self.assertTrue(all(r['kind'] == 'social' and r['review_required']
                                     and r['source_url'] == url for r in rows))
 
+    def test_360learning_footer_image_alts_are_scoped_review_leads(self):
+        source = 'https://360learning.com/'
+        linkedin = 'https://www.linkedin.com/company/360learning/'
+        instagram = 'https://www.instagram.com/360learningsuite/'
+        youtube = 'https://www.youtube.com/channel/UCFnvDYsEPBZjEnYEm4Er72w'
+        def icon(url, alt, extra=''):
+            return f'<a href="{url}" {extra}><img alt="{alt}" src="/icon.svg"></a>'
+        li = icon(linkedin, 'Linkedin logo to access 360Learning Linkedin page')
+        ig = icon(instagram, 'Instagram logo to access 360Learning Instagram channel')
+        yt = icon(youtube, 'YouTube logo to access 360Learning YouTube channel')
+        good = f'<footer>{li}{ig}{yt}{ig}</footer>'
+        bad = ('<footer><section aria-hidden="true">' + li + '</section>'
+               + ig.replace('<img', '<img hidden')
+               + yt.replace('<a ', '<a hidden ')
+               + li.replace('</a>', '<img alt="Different platform"></a>')
+               + ig.replace('360Learning Instagram channel', 'Another company Instagram channel')
+               + yt.replace(youtube, youtube + '?share=1')
+               + li.replace('www.linkedin.com', 'www.linkedin.com.example.org')
+               + '<template>' + li + '</template></footer><main>' + yt + '</main>')
+        for url, company, markup, expected in (
+            (source, '360Learning', good, [linkedin, instagram, youtube]),
+            (source, '360Learning', bad, []),
+            (source, 'Another firm', good, []),
+            (source, None, good, []),
+            (source + 'about', '360Learning', good, []),
+            ('https://www.360learning.com/', '360Learning', good, []),
+        ):
+            with self.subTest(url=url, company=company, expected=expected):
+                page = {'final_url':url, 'checked_at':'2026-12-07',
+                        **crawl.extract_page(markup.encode(), url, company_name=company)}
+                leads = [r for r in crawl.extract_profile_media_leads('360Learning', page, 'homepage')
+                         if r['kind'] == 'social']
+                self.assertEqual([r['candidate_url'] for r in leads], expected)
+                self.assertTrue(all(r['review_required'] and r['source_url']==url for r in leads))
+                self.assertFalse(set(expected) & {r['url'] for r in page['links']})
+                self.assertNotIn('founder_card_links', page)
+
     def test_terria_visible_author_card_stages_only_the_scoped_http_profile(self):
         # Reduced 30 November capture: ba1eb1bd6d1fcf4c5ba99eca20f44b8b817661753252327572adc24589f3cbea.
         source = crawl.TERRIA_AUTHOR_ARTICLE
