@@ -58484,8 +58484,23 @@
       "founded_year": 2023,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Paris, France",
+          "source": "https://sofinnovapartners.com/news/bioptimus-strengthens-commercial-and-scientific-leadership-with-key-hires",
+          "reviewed_at": "2026-12-07"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/bioptimus/",
+          "source": "https://www.bioptimus.com/",
+          "reviewed_at": "2026-12-07"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -206135,6 +206150,51 @@
       "note": "Issuer announcement date. The release calls Sequoia India “Sequoia Capital India” and notes additional unnamed participants. No separate closing date is stated."
     },
     {
+      "startup_id": "startup:bioptimus",
+      "id": "bioptimus-2024-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "source": "https://www.bioptimus.com/news/ex-google-deepmind-and-owkin-scientists-team-up-to-create-bioptimus-to-build-the-first-universal-ai-foundation-model-for-biology",
+      "announced_on": "2024-02-20",
+      "amount_text": "$35 million as announced",
+      "lead_investor": "Sofinnova Partners",
+      "participants": [
+        "Bpifrance Large Venture",
+        "Frst",
+        "Cathay Innovation",
+        "Headline",
+        "Hummingbird",
+        "NJF Capital",
+        "Owkin",
+        "Top Harvest Capital",
+        "Xavier Niel"
+      ],
+      "note": "Bpifrance’s press release confirms its co-lead role alongside Sofinnova. The issuer and co-lead report dollars without an explicit ISO currency, so the amount is not charted."
+    },
+    {
+      "startup_id": "startup:bioptimus",
+      "id": "bioptimus-2025-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "source": "https://www.bioptimus.com/news/bioptimus-hits-76m-funding",
+      "announced_on": "2025-01-14",
+      "amount": 41000000,
+      "currency": "USD",
+      "amount_text": "US$41 million",
+      "lead_investor": "Cathay Innovation",
+      "participants": [
+        "Sofinnova Partners",
+        "Bpifrance Large Venture",
+        "Andera Partners",
+        "Hitachi Ventures",
+        "Boom Capital Ventures",
+        "Sunrise",
+        "Emmanuel Cassimatis",
+        "Thomas Wolf"
+      ],
+      "note": "The issuer distinguishes the new $41 million from its $76 million cumulative milestone. Lead investor Cathay names the Series A at https://cathayinnovation.com/behind-the-term-sheet-bioptimus-41m-series-a/ and Owkin transaction counsel explicitly confirms US$41 million at https://www.mondaq.com/pressrelease/198876/mcdermott-will-schulte-named-france-firm-of-the-year-at-lmg-life-sciences-emea-awards-2026. January 14 is the announcement, not a closing date."
+    },
+    {
       "startup_id": "startup:blinq",
       "id": "blinq-2022-seed",
       "stage": "Seed",
@@ -210117,6 +210177,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:bioptimus",
+      "title": "Bioptimus — Series A",
+      "url": "https://www.bioptimus.com/news/bioptimus-hits-76m-funding",
+      "published_on": "2025-01-14",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:bioptimus",
+      "title": "Bioptimus — Seed",
+      "url": "https://www.bioptimus.com/news/ex-google-deepmind-and-owkin-scientists-team-up-to-create-bioptimus-to-build-the-first-universal-ai-foundation-model-for-biology",
+      "published_on": "2024-02-20",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:blinq",
       "title": "Blinq — Series A",
       "url": "https://blinq.me/blog/blinq-raises-us-25m-series-a-to-reimagine-the-start-of-every-professional-relationship",
@@ -212138,6 +212212,7 @@
     "lead_investor 'CRE Venture Capital' for round andela-2017-series-c (Andela) has no matching partner lead; led_round edge skipped",
     "lead_investor 'CSIRO Innovation Fund' for round baraja-2019-series-a (Baraja) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Canaan Partners' for round catalym-2024-series-d (CatalYm) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Cathay Innovation' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Chan Zuckerberg Initiative' for round andela-2016-series-b (Andela) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Class 5 Global' for round beam-2018-seed (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Clean Energy Finance Corporation' for round sundrive-2022-series-a (SunDrive) has no matching partner lead; led_round edge skipped",
@@ -212229,6 +212304,7 @@
     "lead_investor 'Sequoia India' for round beam-2018-seed (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia India' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Seven Seas Partners' for round alluxio-2019-series-b (Alluxio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Sofinnova Partners' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Group' for round wayve-2024-series-c (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round andela-2021-series-e (Andela) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round go1-2021-series-d (Go1) has no matching partner lead; led_round edge skipped",
@@ -212329,6 +212405,7 @@
     "participant 'Amex Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Amex Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Amplo' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
+    "participant 'Andera Partners' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Apex Capital' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Arbor' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
@@ -212366,8 +212443,11 @@
     "participant 'Boehringer Ingelheim Venture Fund' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Boehringer Ingelheim Venture Fund' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Bombora Investment Management' for round 90-seconds-bombora-announcement (90 Seconds) has no matching partner lead; participated_in edge skipped",
+    "participant 'Boom Capital Ventures' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Bpifrance Large Venture' for round 360learning-2019-series-b (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'Bpifrance Large Venture' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bpifrance Large Venture' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bpifrance Large Venture' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -212398,6 +212478,7 @@
     "participant 'Canaan' for round attotude-2026-series-c (AttoTude) has no matching partner lead; participated_in edge skipped",
     "participant 'CapitalG' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Catalio Capital Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Cathay Innovation' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Cathexis Ventures' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Cendana Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -212466,6 +212547,7 @@
     "participant 'Eli Lilly and Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
+    "participant 'Emmanuel Cassimatis' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Eurazeo' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Eventide Asset Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -212490,6 +212572,7 @@
     "participant 'Franklin Templeton' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Frist Cressey Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Frst' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds SA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds advised by Neuberger Berman' for round arctic-wolf-2022-convertible-notes (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds and accounts advised by T. Rowe Price Associates, Inc.' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -212533,6 +212616,7 @@
     "participant 'Hartford HealthCare' for round aidoc-2025-growth-equity-component (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'Haun Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Headline' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Headline' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Hermitage Capital' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -212547,6 +212631,7 @@
     "participant 'Hitachi Construction Machinery' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Hitachi Ventures' for round arrcus-2023-series-d-additional (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Hitachi Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hitachi Ventures' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Homebrew Capital' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -212566,6 +212651,7 @@
     "participant 'Huashan Capital One' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'HubSpot Ventures' for round blinq-2025-series-a (Blinq) has no matching partner lead; participated_in edge skipped",
     "participant 'Hummingbird' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hummingbird' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Hyundai Motor Group' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'I2BF Global Ventures' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'I2BF Global Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
@@ -212663,6 +212749,7 @@
     "participant 'NGS Super' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
+    "participant 'NJF Capital' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'NRFC' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'NZVC' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Naomi Milgrom’s family office' for round brighte-2018-series-b (Brighte) has no matching partner lead; participated_in edge skipped",
@@ -212701,6 +212788,7 @@
     "participant 'Origin Ventures' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Orion Resource Partners' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
+    "participant 'Owkin' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Owl Rock (Blue Owl Capital)' for round arctic-wolf-2021-series-f (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Owners and management of the Boston Celtics' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Owners and management of the Phoenix Suns' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
@@ -212807,6 +212895,7 @@
     "participant 'Slack Fund' for round 1password-2019-series-a (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Smash Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sofinnova Partners' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round aidoc-2026-series-e (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
@@ -212822,6 +212911,7 @@
     "participant 'Stoic Venture Capital' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Sujal Patel' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Summit Partners' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sunrise' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Sunsuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Superhero Capital' for round cactos-2022-equity-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Susquehanna International Group (SIG)' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
@@ -212861,6 +212951,7 @@
     "participant 'The Westly Group' for round attotude-2025-series-b (AttoTude) has no matching partner lead; participated_in edge skipped",
     "participant 'Third Point Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Thistledown Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Thomas Wolf' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2024-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
@@ -212869,6 +212960,7 @@
     "participant 'Time BioVentures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Tin Alley Ventures' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'Tony Zhao' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Top Harvest Capital' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Town Hall Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Trampoline' for round andromeda-2025-09-aud-series-a (Andromeda Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'Transition Level Investments' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -212922,6 +213014,7 @@
     "participant 'Wollemi Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'XAnge' for round 360learning-2019-series-b (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'XAnge' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'Xavier Niel' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Xoogler Ventures' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Yoshua Bengio' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Yu Liu' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
