@@ -148792,6 +148792,59 @@
       "note": "Issuer release specifies USD and Series C. The dated company post (https://1password.com/blog/future-of-1password) names the institutional participants; their allocations are undisclosed. No closing day or proceeds inferred from the valuation."
     },
     {
+      "startup_id": "startup:360learning",
+      "id": "360learning-2013-first-financing",
+      "stage": "First financing (stage undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2013-09-30",
+      "amount": 1200000,
+      "currency": "EUR",
+      "amount_text": "€1.2 million reported",
+      "source": "https://www.isai.fr/news/360learning-leve-1-2-millions-deuros-aupres-disai-et-3t-capital",
+      "participants": [
+        "ISAI",
+        "3T Capital"
+      ],
+      "note": "ISAI reports €1.2 million with 3T Capital. Date is contemporaneous public reporting, not a verified closing date: https://www.journaldunet.com/actualites/2013-9-1/ . A 2019 founder retrospective describes the same investor pair as a €1 million first round in 2014: https://www.rhmatin.com/formation/lms/360learning-boucle-une-levee-de-fonds-de-41-millions-de-dollars.html . Prefer the contemporaneous amount and do not add a separate 2014 round."
+    },
+    {
+      "startup_id": "startup:360learning",
+      "id": "360learning-2019-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2019-04-17",
+      "amount": 41000000,
+      "currency": "USD",
+      "amount_text": "US$41 million announced",
+      "source": "https://360learning.com/blog/41m-series-b/",
+      "participants": [
+        "Bpifrance Large Venture",
+        "Hi Inov – Dentressangle",
+        "XAnge",
+        "Educapital",
+        "ISAI"
+      ],
+      "note": "The issuer and Bpifrance both published this amount and participant group on April 17: https://presse.bpifrance.fr/360learning-leader-des-learning-engagement-platforms-realise-un-tour-de-table-de-41m-pour-reinventer-la-formation-digitale-en-entreprise/?lang=fra . Transaction counsel explicitly pairs US$41 million with €36 million for the matched financing: https://www.jonesday.com/en/practices/experience/2019/02/educapital-hi-inov-isai-gestion-and-siparex-proxim . Do not count the alternate denomination separately or treat the counsel page date as the public announcement."
+    },
+    {
+      "startup_id": "startup:360learning",
+      "id": "360learning-2021-growth",
+      "stage": "Growth investment (numbered stage not stated)",
+      "stage_normalised": "Growth",
+      "announced_on": "2021-10-21",
+      "amount_text": "$200 million (currency not specified in issuer or lead announcement)",
+      "source": "https://360learning.com/blog/not-a-fundraising-announcement/",
+      "lead_investor": "Sumeru Equity Partners",
+      "participants": [
+        "SoftBank Vision Fund 2",
+        "Silver Lake Waterman",
+        "Bpifrance Large Venture",
+        "XAnge",
+        "Educapital"
+      ],
+      "note": "Sumeru calls this a growth investment and identifies Sumeru, SoftBank Vision Fund 2 and Silver Lake Waterman as co-leads: https://sumeruequity.com/360learning-raises-200-million-from-sumeru-softbank-vision-fund/ . Dates the issuer’s public post, not Sumeru’s internal investment date or a closing date. The issuer and lead use an unqualified dollar sign; retained as reported, without structured currency or a numbered round."
+    },
+    {
       "startup_id": "startup:90-seconds",
       "id": "90-seconds-bombora-announcement",
       "stage": "Investment announcement (stage undisclosed)",
@@ -153850,6 +153903,27 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:360learning",
+      "title": "360Learning — Series B",
+      "url": "https://360learning.com/blog/41m-series-b/",
+      "published_on": "2019-04-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:360learning",
+      "title": "360Learning — Growth investment (numbered stage not stated)",
+      "url": "https://360learning.com/blog/not-a-fundraising-announcement/",
+      "published_on": "2021-10-21",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:360learning",
+      "title": "360Learning — First financing (stage undisclosed)",
+      "url": "https://www.isai.fr/news/360learning-leve-1-2-millions-deuros-aupres-disai-et-3t-capital",
+      "published_on": "2013-09-30",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:90-seconds",
       "title": "90 Seconds — Series B",
       "url": "https://90seconds.com/about/media/press-release/",
@@ -157048,6 +157122,7 @@
     "lead_investor 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Spider Capital' for round cyble-2021-seed (Cyble) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Sumeru Equity Partners' for round 360learning-2021-growth (360Learning) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round a-cloud-guru-2019-growth-equity (A Cloud Guru) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round akeneo-2019-series-c (Akeneo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Summit Partners' for round akeneo-2022-series-d (Akeneo) has no matching partner lead; led_round edge skipped",
@@ -157080,6 +157155,7 @@
     "participant '1835i Ventures' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2021-series-e1 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant '3T Capital' for round 360learning-2013-first-financing (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
@@ -157169,6 +157245,8 @@
     "participant 'Boehringer Ingelheim Venture Fund' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Boehringer Ingelheim Venture Fund' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Bombora Investment Management' for round 90-seconds-bombora-announcement (90 Seconds) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bpifrance Large Venture' for round 360learning-2019-series-b (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bpifrance Large Venture' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
@@ -157247,6 +157325,8 @@
     "participant 'Earlybird Venture Capital' for round aiven-2022-series-d (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Edale Capital' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Edison Partners' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'Educapital' for round 360learning-2019-series-b (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'Educapital' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Venture' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Elephant' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
@@ -157323,6 +157403,7 @@
     "participant 'Hedosophia' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Hermitage Capital' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hi Inov – Dentressangle' for round 360learning-2019-series-b (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'High-Tech Gründerfonds' for round aignostics-2020-seed (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'High-Tech Gründerfonds' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Highland Europe' for round 9fin-2026-series-c (9fin) has no matching partner lead; participated_in edge skipped",
@@ -157354,6 +157435,8 @@
     "participant 'I2BF Global Ventures' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'I2BF Global Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'ICT Capital' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'ISAI' for round 360learning-2013-first-financing (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'ISAI' for round 360learning-2019-series-b (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round partly-2026-series-b (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Ilavska Vuillermoz Capital' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
@@ -157567,10 +157650,12 @@
     "participant 'Shasta Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Sierra Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'Silver Lake Waterman' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2019-series-a (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Smash Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'SoftBank Vision Fund 2' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round aidoc-2026-series-e (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
@@ -157676,6 +157761,8 @@
     "participant 'Wittington Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital Group' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Wollemi Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
+    "participant 'XAnge' for round 360learning-2019-series-b (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'XAnge' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'Xoogler Ventures' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Yoshua Bengio' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Yu Liu' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
