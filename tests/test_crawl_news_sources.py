@@ -1086,6 +1086,19 @@ ADDED_NEWSROOMS = [
      'url': 'https://ably.com/blog'},
     {'id': 'alation-news', 'name': 'Alation',
      'url': 'https://www.alation.com/news-and-press/'},
+    # Fifty-second #82 expansion, verified live on 2026-12-07
+    # (UTC) on the company's own domain (matching
+    # data/startup-research.json website): Arctic Wolf's Press
+    # Releases listing (/resources/press-releases/, "Press
+    # Releases - Arctic Wolf") is a single first-party listing of
+    # dated releases, current to its 18 Nov 2026 releases and
+    # carrying its acquisition release "Arctic Wolf and
+    # BlackBerry Announce Closing of Acquisition for Cylance"
+    # (3 Feb 2025). Candidates from this source stay review-only
+    # and unattributed until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'arctic-wolf-news', 'name': 'Arctic Wolf',
+     'url': 'https://arcticwolf.com/resources/press-releases/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
