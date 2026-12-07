@@ -99,6 +99,10 @@ STAGE_LESS_SPELLINGS = {
     # debt instrument, not an equity stage; the 2022 notes issuance
     # names no round stage.
     'Convertible notes (debt)',
+    # Boom Supersonic round added by PR #1355 (8 Dec 2026): a strategic
+    # investment is a corporate participation, not a priced equity
+    # stage; the backfill records no named round stage.
+    'Strategic investment',
 }
 
 
