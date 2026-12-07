@@ -219929,6 +219929,377 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:aiven:value:last-round-post-money:2000000000:2021-10",
+      "kind": "fact",
+      "subject": "startup:aiven",
+      "subject_key": "aiven:value:last-round-post-money:2000000000:2021-10",
+      "candidates": [],
+      "evidence": [
+        "https://aiven.io/press",
+        "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-07T21:17:31Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "39c5ce67685ad1813534447b2147c0360c28433804d3f64ab203f80f48c0d3ef",
+      "draft_value": {
+        "startup": "Aiven",
+        "amount": 2000000000.0,
+        "currency": null,
+        "date": "2021-10-19",
+        "event": "last_round_post_money",
+        "stage": "Series C",
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension"
+      }
+    },
+    {
+      "id": "fact:august-robotics:series-b:30000000",
+      "kind": "fact",
+      "subject": "startup:august-robotics",
+      "subject_key": "august-robotics:series-b:30000000",
+      "candidates": [],
+      "evidence": [
+        "https://augustrobotics.com/news",
+        "https://augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-07T21:17:30Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "7f57b3a8f6cfabd3262098e9f3334a25a4edb369671dc0f41b09aa08261494c7",
+      "draft_round": {
+        "startup": "August Robotics",
+        "amount": 30000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": "2026-05-21",
+        "date_basis": "article-publication",
+        "source_url": "https://augustrobotics.com/news/august-robotics-raises-30m-series-b-to-accelerate-autonomous-construction-robotics",
+        "lead_investor": "Big Pi Ventures",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:partly:series-b:50000000",
+      "kind": "fact",
+      "subject": "startup:partly",
+      "subject_key": "partly:series-b:50000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.partly.com/us/articles",
+        "https://www.partly.com/us/articles/partly-raises-series-b-to-bring-frontier-ai-to-the-repair-industry"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-07T21:17:31Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "06acc5b0db6adbed96f9978d93677fc51a0213447f609f9bbb006841c547a09b",
+      "draft_round": {
+        "startup": "Partly",
+        "amount": 50000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": "2026-06-15",
+        "date_basis": "article-publication",
+        "source_url": "https://www.partly.com/us/articles/partly-raises-series-b-to-bring-frontier-ai-to-the-repair-industry",
+        "amount_basis": "dated-issuer-lead"
+      }
+    },
+    {
+      "id": "merge:startup:aura",
+      "kind": "merge",
+      "subject": "startup:aura",
+      "subject_key": "aura",
+      "candidates": [
+        {
+          "id": "startup:aura-aero",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/aura"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-07T21:17:23Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "5d25eabcdd0b51ef53cff863334ec1004fec016be5fa7be94aa5b77d19888b0e"
+    },
+    {
+      "id": "merge:startup:ebr-systems",
+      "kind": "merge",
+      "subject": "startup:ebr-systems",
+      "subject_key": "ebr-systems",
+      "candidates": [
+        {
+          "id": "startup:avere-systems",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/ebr-systems/"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-12-07T21:17:28Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "ccb4ad8cda9d0a4e50726c9e9ea4d9f6aedf9f31f09443e8ab92224c24075d02"
+    },
+    {
+      "id": "merge:startup:factor",
+      "kind": "merge",
+      "subject": "startup:factor",
+      "subject_key": "factor",
+      "candidates": [
+        {
+          "id": "startup:auctor",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/factor"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-12-07T21:17:29Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "d0c5613bb544a255cfe3e4bca5ffbc7a15a160f2f1b8f222456f328f7ac67682"
+    },
+    {
+      "id": "merge:startup:fibrotech-therapeutics",
+      "kind": "merge",
+      "subject": "startup:fibrotech-therapeutics",
+      "subject_key": "fibrotech-therapeutics",
+      "candidates": [
+        {
+          "id": "startup:beam-therapeutics",
+          "score": 0.65,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/fibrotech/"
+      ],
+      "confidence": 0.65,
+      "created_at": "2026-12-07T21:17:28Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b76457553560c6f5391dc2600b7ff75555271ca96b07423e1484b1fe09acb6c6"
+    },
+    {
+      "id": "merge:startup:mp-space",
+      "kind": "merge",
+      "subject": "startup:mp-space",
+      "subject_key": "mp-space",
+      "candidates": [
+        {
+          "id": "startup:apex-space",
+          "score": 0.66,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/mp-space"
+      ],
+      "confidence": 0.66,
+      "created_at": "2026-12-07T21:17:29Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "f87ee923abb547a4e61c0a0cc0afa2a3e1b7512c27af0ec398cb59d757bbce0c"
+    },
+    {
+      "id": "merge:startup:rave",
+      "kind": "merge",
+      "subject": "startup:rave",
+      "subject_key": "rave",
+      "candidates": [
+        {
+          "id": "startup:brave",
+          "score": 0.76,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/rave"
+      ],
+      "confidence": 0.76,
+      "created_at": "2026-12-07T21:17:22Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "81f34d4e57c551fc57e994cce89d5c917f09525b3211b2de01602b857744b5ca"
+    },
+    {
+      "id": "social:anthropic:jack-clark:linkedin",
+      "kind": "social",
+      "subject": "person:jack-clark",
+      "subject_key": "anthropic:jack-clark:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/",
+        "https://www.linkedin.com/in/jack-clark-5a320317/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-07T21:17:31Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "d68900328d10810f34dcf1ce471f3430c96f2a72082942071e4851454a6436ac",
+      "social": {
+        "person_name": "Jack Clark",
+        "context": "Anthropic",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/jack-clark-5a320317/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/jack-clark-5a320317/": "https://www.joinef.com/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "social:aztec-network:arnaud-schenk:linkedin",
+      "kind": "social",
+      "subject": "person:arnaud-schenk",
+      "subject_key": "aztec-network:arnaud-schenk:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/portfolio/",
+        "https://www.linkedin.com/in/arnaud-schenk-788238161/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-07T21:17:31Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b1eee0e7a875bb255aeed12f68a0c9beeb4b1ea2763221b4d007de46d9c63447",
+      "social": {
+        "person_name": "Arnaud Schenk",
+        "context": "Aztec Network",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/arnaud-schenk-788238161/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/arnaud-schenk-788238161/": "https://www.joinef.com/portfolio/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "social:aztec-network:joe-andrews:linkedin",
+      "kind": "social",
+      "subject": "person:joe-andrews",
+      "subject_key": "aztec-network:joe-andrews:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/portfolio/",
+        "https://www.linkedin.com/in/joe-andrews-2783918a/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-07T21:17:31Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9e856778fe287d5e4cd5066c65a3b909f23da8443c21069fca31694d799013ba",
+      "social": {
+        "person_name": "Joe Andrews",
+        "context": "Aztec Network",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/joe-andrews-2783918a/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/joe-andrews-2783918a/": "https://www.joinef.com/portfolio/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "startup-lead:general-inference",
+      "kind": "startup-lead",
+      "subject": "startup:general-inference",
+      "subject_key": "general-inference",
+      "candidates": [],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/general-inference"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-07T21:17:31Z",
+      "run": "62",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "592cad82d96604d953383792f30772bc8242b95f2450a12ad1c32c33ee1c0281",
+      "mentions": {
+        "partners": [
+          "Blackbird Ventures"
+        ],
+        "website": null
+      }
     }
   ]
 }
