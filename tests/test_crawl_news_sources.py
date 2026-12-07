@@ -1118,6 +1118,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://amperity.com/newsroom'},
     {'id': 'andela-news', 'name': 'Andela',
      'url': 'https://www.andela.com/newsroom'},
+    # Fifty-fourth #82 expansion, verified live on 2026-12-07
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Boom Supersonic's
+    # Newsroom (/newsroom, "Newsroom - Boom Supersonic") is a
+    # single first-party listing of dated press releases,
+    # current to its 22 Oct 2026 turbine-core release and
+    # carrying its funding release "Boom Supersonic to Power AI
+    # Data Centers with Superpower Natural Gas Turbines; Adds
+    # $300 Million in New Funding" (9 Dec 2025). Boku's
+    # Pressroom (/press, "Pressroom - Boku") is a single
+    # first-party listing of dated releases, current to its
+    # 18 Nov 2026 YouTube Premium bundling release. Askable,
+    # Athena Home Loans and 90 Seconds were checked and
+    # deliberately not added: Askable publishes only a
+    # thought-leadership blog with no news or release listing,
+    # and neither Athena nor 90 Seconds publishes a press or
+    # newsroom listing on its own domain. Candidates from
+    # these sources stay review-only and unattributed until
+    # article evidence matches, per the existing frontier
+    # tests.
+    {'id': 'boom-supersonic-news', 'name': 'Boom Supersonic',
+     'url': 'https://boomsupersonic.com/newsroom'},
+    {'id': 'boku-news', 'name': 'Boku',
+     'url': 'https://www.boku.com/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
