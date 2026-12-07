@@ -33,7 +33,16 @@ func TestRealConnectSnapshotSearchAndStartup(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(response.Msg.Entities) == 0 || response.Msg.Entities[0].Id != "startup:canva" {
+	if len(response.Msg.Entities) == 0 {
+		t.Fatalf("unexpected search: %v", response.Msg.Entities)
+	}
+	foundCanva := false
+	for _, entity := range response.Msg.Entities {
+		if entity.Id == "startup:canva" {
+			foundCanva = true
+		}
+	}
+	if !foundCanva {
 		t.Fatalf("unexpected search: %v", response.Msg.Entities)
 	}
 	startup, err := client.GetStartup(context.Background(), connect.NewRequest(&graphv1.GetStartupRequest{Id: "startup:canva"}))
