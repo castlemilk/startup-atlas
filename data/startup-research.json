@@ -37237,7 +37237,78 @@
       "name": "AttoTude",
       "reviewed_at": "2026-12-07",
       "source": "https://www.businesswire.com/news/home/20260615627340/en/AttoTude-Secures-$52M-in-Series-C-Funding-Round-to-Accelerate-Interconnect-Technology-for-Hyperscale-Infrastructure",
-      "website": "https://attotude.com"
+      "website": "https://attotude.com",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Menlo Park, California, United States",
+          "source": "https://www.attotude.com/news-updates-posts/seriesc",
+          "reviewed_at": "2026-12-07"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/attotude/",
+          "source": "https://www.attotude.com/about-us",
+          "reviewed_at": "2026-12-07"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "attotude-2024-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "source": "https://www.attotude.com/news-updates-posts/attotude-introduces-29m-in-series-a-to-revolutionize-high-speed-networking-for-ai-and-hyperscale-data-center-applications",
+          "note": "Issuer retrospectively reports March 2024 and $11 million, but no exact public announcement day or explicit currency. Its Series A release lists three firms across both rounds without allocating them individually.",
+          "amount_text": "$11 million as reported"
+        },
+        {
+          "id": "attotude-2024-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "source": "https://www.attotude.com/news-updates-posts/attotude-introduces-29m-in-series-a-to-revolutionize-high-speed-networking-for-ai-and-hyperscale-data-center-applications",
+          "note": "Issuer Series A release reports $29 million; its Series B release (https://www.attotude.com/news-updates-posts/attotude-secures-50m-series-b-funding-to-accelerate-deployment-of-revolutionary-thz-interconnect-technology) retrospectively gives $30 million and states 2024. Neither confirms the reason for the discrepancy. The Series A web page itself shows April 3, 2025; original announcement chronology, amount and currency remain unresolved."
+        },
+        {
+          "id": "attotude-2025-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "source": "https://www.attotude.com/news-updates-posts/attotude-secures-50m-series-b-funding-to-accelerate-deployment-of-revolutionary-thz-interconnect-technology",
+          "note": "Issuer release dateline is March 31, 2025; the site's June 16, 2026 page date is not the original announcement. The issuer does not specify currency. Its $91 million total is not a separate round.",
+          "announced_on": "2025-03-31",
+          "amount_text": "$50 million as announced",
+          "lead_investor": "Mayfield",
+          "participants": [
+            "The Westly Group",
+            "Sutter Hill Ventures",
+            "Canaan Partners",
+            "Wing Venture Capital"
+          ]
+        },
+        {
+          "id": "attotude-2026-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "source": "https://www.sec.gov/Archives/edgar/data/2038578/000203857826000001/xslFormDX01/primary_doc.xml",
+          "note": "Issuer Form D explicitly identifies Series C preferred stock and US$49,749,802 sold by the filing on June 8 (https://www.sec.gov/Archives/edgar/data/2038578/000203857826000001/0002038578-26-000001-index.html). May 22 is first sale; US$69,999,786 is the offering size, not proceeds. A later issuer release (https://www.attotude.com/news-updates-posts/seriesc) reports $52 million and supplies participants. Keep those two dated reports on one series, not two rounds, and do not add the $143 million cumulative figure.",
+          "announced_on": "2026-06-08",
+          "amount": 49749802,
+          "currency": "USD",
+          "amount_text": "US$49,749,802 sold as of Form D; $52 million later reported by issuer",
+          "lead_investor": "The Westly Group",
+          "participants": [
+            "Keysight",
+            "Allegis Capital",
+            "DNX",
+            "Sutter Hill Ventures",
+            "Mayfield",
+            "Canaan",
+            "Wing Venture Capital"
+          ]
+        }
+      ]
     },
     {
       "description": "Auctor is the AI-native system of action for the entire enterprise software implementation lifecycle. It enables professional services teams and system integrators to deliver implementations faster and more consistently, from discovery and scoping through delivery and go-live.",
