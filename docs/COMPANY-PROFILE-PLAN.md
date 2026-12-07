@@ -32,7 +32,10 @@ An exhausted inventory page is not an exhausted collection pass.
   approval validation, matches its reviewed website host and passes URL source
   policy. This is readiness for a separate review/run, not authorization to bypass
   current identity, access, DNS/public-address, rate, byte or time checks.
-- `seed_review_required`: no approved row. Unapproved rows remain unapproved.
+- `seed_review_required`: reviewed website but no named seed row yet.
+- `seed_not_approved`: a named CSV row exists but none is approved. Keep it out of
+  the new-source queue and do not emit its URL or infer why it is unapproved.
+  Existing website-missing and invalid-website diagnostics still take precedence.
 - `missing_reviewed_website` / `invalid_reviewed_website`: repair/review identity
   evidence first. No website is guessed from a source URL or company name.
 - `seed_host_mismatch` / `seed_url_blocked`: an existing approved seed no longer

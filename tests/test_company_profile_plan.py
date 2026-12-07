@@ -37,7 +37,8 @@ class PlanTests(unittest.TestCase):
         result = self.result()
         self.assertEqual(result['population']['source_records'], 3)
         self.assertEqual(result['population']['seed_states']['approved_seed_ready'], 1)
-        self.assertEqual(result['population']['seed_states']['seed_review_required'], 1)
+        self.assertEqual(result['population']['seed_states']['seed_review_required'], 0)
+        self.assertEqual(result['population']['seed_states']['seed_not_approved'], 1)
         self.assertEqual(result['population']['seed_states']['missing_reviewed_website'], 1)
         self.assertEqual(result['field_presence_totals']['founders'], 1)
         self.assertTrue(all(row['collection_state'] == 'not_assessed' for row in result['items']))
@@ -96,6 +97,23 @@ class PlanTests(unittest.TestCase):
     def test_unapproved_rows_never_become_ready(self):
         self.seeds.write_text('partner,official_website,approved\nBeta,https://beta.test/,false\n')
         self.assertEqual(self.result()['population']['seed_states']['approved_seed_ready'], 0)
+
+    def test_named_unapproved_row_stays_out_of_new_source_queue(self):
+        self.write([{'name': 'Blunge', 'website': 'https://www.blunge.ai/'},
+                    {'name': 'Unseeded', 'website': 'https://unseeded.test/'},
+                    {'name': 'Beta', 'website': 'https://beta.test/'}])
+        self.seeds.write_text('partner,official_website,approved\n'
+                              'Blunge,https://www.blunge.ai/,no\n'
+                              'Beta,https://beta.test/,true\n'
+                              'unseeded,https://unseeded.test/,no\n')
+        with patch.object(crawl.Transport, 'request', side_effect=AssertionError('network forbidden')), \
+                patch.object(crawl.socket, 'getaddrinfo', side_effect=AssertionError('DNS forbidden')):
+            result = self.result()
+        got = {row['source_record_name']: (row['seed_state'], row['approved_url'])
+               for row in result['items']}
+        self.assertEqual(got, {'Blunge': ('seed_not_approved', None),
+                               'Unseeded': ('seed_review_required', None),
+                               'Beta': ('approved_seed_ready', 'https://beta.test/')})
 
     def test_duplicate_unknown_invalid_approved_rows_fail_like_collector(self):
         for rows in ['Beta,https://beta.test/,yes\nBeta,https://beta.test/,yes\n',
