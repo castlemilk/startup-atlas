@@ -1164,6 +1164,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.babbel.com/press/en-us'},
     {'id': 'betterup-news', 'name': 'BetterUp',
      'url': 'https://www.betterup.com/about-us/news-and-press'},
+    # Fifty-sixth #82 expansion, verified live on 2026-12-07
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): BlaBlaCar's
+    # Newsroom (newsroom.blablacar.com, "Latest news") is a
+    # single first-party listing of dated releases, current to
+    # its 30 Jun 2026 global-expansion announcement.
+    # Blockdaemon's Press page (/press, "Blockdaemon Press")
+    # is a single first-party listing of dated press items,
+    # current to its 9 Oct 2026 DTCC tokenization item. Back
+    # Market, BharatPe and Beam Therapeutics were checked and
+    # deliberately not added: Back Market publishes releases
+    # as individual pages with no first-party listing found,
+    # BharatPe's releases surface only via PR Newswire and
+    # trade press with no first-party listing found, and Beam
+    # Therapeutics distributes releases via wire and SEC
+    # filings with no first-party listing found. Candidates
+    # from these sources stay review-only and unattributed
+    # until article evidence matches, per the existing
+    # frontier tests.
+    {'id': 'blablacar-news', 'name': 'BlaBlaCar',
+     'url': 'https://newsroom.blablacar.com/'},
+    {'id': 'blockdaemon-news', 'name': 'Blockdaemon',
+     'url': 'https://www.blockdaemon.com/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
