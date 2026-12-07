@@ -905,6 +905,40 @@ def issuer_latest_round_and_total(excerpt, names):
     return bool(total and name_key(total['issuer']) == name_key(first['issuer']))
 
 
+# Some issuers open with a lifetime milestone and then report an included
+# cash injection without naming a stage. Keep the pair as review context,
+# not a round lead: neither the headline total nor the inclusion names one.
+ISSUER_MILESTONE_TOTAL = re.compile(
+    rf'(?P<issuer>{ISSUER_NAME})(?:, (?:a|an|the) [^,.!?;:]{{1,150}},)?'
+    r' announced(?: today)? that it has reached a (?:significant )?funding milestone of '
+    rf'{STATED_RAISE_AMOUNT}\.',
+    re.I,
+)
+ISSUER_MILESTONE_INJECTION = re.compile(
+    rf'This total includes a {STATED_RAISE_AMOUNT} cash injection, led by '
+    r"[\w &'’\-]{1,100}(?: with participation from [^.!?;:]{1,400})?\.",
+    re.I,
+)
+
+
+def issuer_milestone_includes_injection(excerpt, names):
+    text = ' '.join(excerpt.split())
+    body = ISSUER_CUMULATIVE_DATELINE.sub('', ISSUER_FINANCIAL_DATELINE.sub('', text))
+    statements = ISSUER_FINANCIAL_BREAK.split(body, maxsplit=3)
+    if len(statements) < 2:
+        return False
+    first = ISSUER_MILESTONE_TOTAL.fullmatch(statements[0])
+    if first is None or name_key(first['issuer']) not in names:
+        return False
+    if not ISSUER_MILESTONE_INJECTION.fullmatch(statements[1]):
+        return False
+    return not any(
+        prospective_clause(part) or RETROSPECTIVE_QUALIFIER.search(part)
+        or SEED_WIRE_CONDITION.search(part) or QUOTATION_MARK.search(part)
+        for part in statements[:2]
+    )
+
+
 # A reported facility limit is debt context, not an equity round or a draw.
 REVOLVING_FACILITY = re.compile(
     rf'(?P<borrower>{ISSUER_NAME})(?:, the leading platform to '
@@ -1304,6 +1338,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 bucket, signals = classify(excerpt, names, reviewed_round=reviewed_round, reviewed_article=reviewed_article,
                                            search_result=acquisition == 'search_result',
                                            issuer_source=website_host(url) == host)
+                if (issuer_excerpt and bucket == 'unmatched'
+                        and issuer_milestone_includes_injection(excerpt, names)):
+                    bucket, signals = 'context', [
+                        'cumulative_capital_context', 'included_cash_injection_context',
+                    ]
                 archive = ARCHIVED_SEED_RETROSPECTIVES.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and archive and archive[0] in names and archive[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == archive[2]):

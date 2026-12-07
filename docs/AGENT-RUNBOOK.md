@@ -58,6 +58,18 @@ replay preserved already-labelled anchors and excluded near matches,
 non-footer placements, other pages and hidden markup. This is pending
 source evidence, not an account verification or a change to published data.
 
+### Cumulative funding milestones with an included injection
+
+The [Bioptimus issuer announcement](https://www.bioptimus.com/news/bioptimus-hits-76m-funding)
+leads with a $76 million milestone, followed immediately by a $41 million
+injection included in that total. An offline replay of the issuer's saved
+opening previously returned unmatched. The funding evidence review now
+retains the two statements as context when the named issuer and saved page
+host agree and the wording is affirmative. Search results, paraphrases,
+unrelated intervening statements, and conditional wording do not qualify.
+This path does not extract dates, currency or amounts and does not propose a
+new round; confirm the stage and financial terms independently.
+
 ### Issuer founder social cards
 
 A company-profile crawl can now emit `founder-social-card` review leads when
