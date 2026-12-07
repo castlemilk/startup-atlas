@@ -1499,6 +1499,28 @@
    "decided_at": "2026-12-01T23:39:25Z"
   },
   {
+   "queue_id": "merge:startup:aura",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:aura",
+    "kind": "startup",
+    "name": "AURA",
+    "identity_key": "aurasos.com",
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:aura-aero",
+    "kind": "startup",
+    "name": "AURA AERO",
+    "identity_key": "aura-aero.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-07T21:39:39Z"
+  },
+  {
    "queue_id": "merge:startup:bridge-the-gap-to-space-gilmour-space-australian-sovereign-rocket-and-satellite-company",
    "label": "same",
    "subject": {
