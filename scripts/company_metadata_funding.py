@@ -832,6 +832,33 @@ def opening_issuer_round(statements, names, reviewed_round):
     return not (headline_only or corrected), corrected
 
 
+# A total since the previous financing is not necessarily the new round's
+# proceeds. This cue changes review routing, never extracts an amount.
+ISSUER_CUMULATIVE_DATELINE = re.compile(
+    r'^[A-Z][A-Z -]{1,40}, [A-Za-z]{2,16}\.? [—–-] [A-Z][a-z]{2,8} [0-9]{1,2}, '
+    r'(?:19|20)[0-9]{2} [—–-] '
+)
+ISSUER_CUMULATIVE_CAPITAL = re.compile(
+    rf'(?P<issuer>{ISSUER_NAME})(?:, (?:a|an|the) [^.!?;:]{{1,210}},)?'
+    r' (?:today )?announced (?:the close of )?'
+    r'(?:a|its) (?:fresh |new )?(?:financing|funding) round that brings '
+    rf'{STATED_RAISE_AMOUNT} in total capital raised since the (?:last|previous) '
+    r'(?:venture )?(?:financing|funding) round[.!]',
+    re.I,
+)
+
+
+def issuer_cumulative_capital(excerpt, names):
+    # Bind to the opening issuer and to the stated interval, rather than a
+    # headline's amount, a portfolio mention or the release's later history.
+    text = ' '.join(excerpt.split())
+    dateline_free = ISSUER_CUMULATIVE_DATELINE.sub('', text)
+    opening = ISSUER_FINANCIAL_BREAK.split(ISSUER_FINANCIAL_DATELINE.sub('', dateline_free), maxsplit=1)[0]
+    match = ISSUER_CUMULATIVE_CAPITAL.fullmatch(opening)
+    return bool(match and name_key(match['issuer']) in names
+                and not prospective_clause(opening) and not SEED_WIRE_CONDITION.search(opening))
+
+
 # A reported facility limit is debt context, not an equity round or a draw.
 REVOLVING_FACILITY = re.compile(
     rf'(?P<borrower>{ISSUER_NAME})(?:, the leading platform to '
@@ -1062,6 +1089,8 @@ def classify(excerpt, names, *, reviewed_round=None, reviewed_article=None, sear
         for pattern in (SERIES, FINANCING_ROUND) for match in pattern.finditer(clause)
     ) or opening_round or report_round
     context = [label for label, pattern in CONTEXT.items() if pattern.search(excerpt)]
+    if issuer_source and not search_result and issuer_cumulative_capital(excerpt, names):
+        context.append('cumulative_capital_context')
     if (not search_result and 'debt_or_secondary' not in context
             and borrower_revolving_facility(excerpt, names)):
         context.append('debt_or_secondary')
