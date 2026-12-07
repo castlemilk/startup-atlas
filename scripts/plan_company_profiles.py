@@ -74,8 +74,10 @@ def build_plan(overlay_path, seeds_path, revision, limit=10, cursor=None):
         names.append(name)
     if len(set(names)) != len(names):
         raise ValueError('Duplicate source-record names require identity review')
-    approved = approved_from_bytes(seed_bytes, set(names))
-    binding = {'version': 1, 'revision': revision, 'overlay_sha256': digest(overlay_bytes),
+    seed_rows = seed_rows_from_bytes(seed_bytes)
+    approved = approved_from_rows(seed_rows, set(names))
+    named_seed_rows = {row['partner'].strip() for row in seed_rows}
+    binding = {'version': 2, 'revision': revision, 'overlay_sha256': digest(overlay_bytes),
                'seeds_sha256': digest(seed_bytes), 'order': 'exact-source-name-codepoint', 'limit': limit}
     if any('crawl_scope' in seed for seed in approved.values()):
         binding['scope_contract_version'] = 1
@@ -101,7 +103,7 @@ def build_plan(overlay_path, seeds_path, revision, limit=10, cursor=None):
         elif host is None:
             state = 'invalid_reviewed_website'
         elif seed is None:
-            state = 'seed_review_required'
+            state = 'seed_not_approved' if name in named_seed_rows else 'seed_review_required'
         elif website_host(seed['url']) is None:
             state = 'seed_url_blocked'
         elif website_host(seed['url']) != host:
@@ -115,7 +117,7 @@ def build_plan(overlay_path, seeds_path, revision, limit=10, cursor=None):
                       'field_presence': {key: 'present' if row.get(key) not in (None, '', [], {}) else 'absent'
                                          for key in DIMENSIONS}})
     counts = {state: sum(item['seed_state'] == state for item in items) for state in (
-        'approved_seed_ready', 'seed_review_required', 'missing_reviewed_website',
+        'approved_seed_ready', 'seed_review_required', 'seed_not_approved', 'missing_reviewed_website',
         'invalid_reviewed_website', 'seed_url_blocked', 'seed_host_mismatch')}
     end = min(offset + limit, len(items))
     return {**binding, 'plan_id': plan_id, 'snapshot_kind': 'input_files',
@@ -132,7 +134,7 @@ def build_plan(overlay_path, seeds_path, revision, limit=10, cursor=None):
                        'Ready seeds still require current identity/access review and the existing collector transport guards.'}
 
 
-def approved_from_bytes(data, names):
+def seed_rows_from_bytes(data):
     reader = csv.DictReader(io.StringIO(data.decode('utf-8-sig'), newline=''))
     if not {'partner', 'official_website', 'approved'}.issubset(reader.fieldnames or []):
         raise ValueError('Seed CSV requires partner, official_website and approved columns')
@@ -141,7 +143,15 @@ def approved_from_bytes(data, names):
     rows = list(reader)
     if any(None in row or any(value is None for value in row.values()) for row in rows):
         raise ValueError('Seed CSV row width does not match header')
+    return rows
+
+
+def approved_from_rows(rows, names):
     return {seed['name']: seed for seed in parse_approved_rows(rows, names, require_qid=False)}
+
+
+def approved_from_bytes(data, names):
+    return approved_from_rows(seed_rows_from_bytes(data), names)
 
 
 def main(argv=None):
