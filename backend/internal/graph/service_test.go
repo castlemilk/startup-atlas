@@ -5,6 +5,7 @@ import (
 	"io"
 	"net/http"
 	"net/http/httptest"
+	"slices"
 	"strings"
 	"testing"
 
@@ -59,6 +60,43 @@ func TestRealConnectSnapshotSearchAndStartup(t *testing.T) {
 	_, err = client.GetStartup(context.Background(), connect.NewRequest(&graphv1.GetStartupRequest{Id: "startup:missing"}))
 	if connect.CodeOf(err) != connect.CodeNotFound {
 		t.Fatalf("missing startup: %v", err)
+	}
+}
+
+func TestMemorySearchRanksExactNameBeforeLimit(t *testing.T) {
+	store := &Memory{Data: Snapshot{Entities: []*graphv1.Entity{
+		{Id: "startup:arcol", Kind: "startup", Name: "Arcol", Summary: "A Canva-inspired design tool"},
+		{Id: "startup:canvas", Kind: "startup", Name: "Canvas"},
+		{Id: "partner:arcol", Kind: "partner", Name: "Arcol", Summary: "An investor in Canva"},
+		{Id: "startup:canva", Kind: "startup", Name: "Canva", Summary: "A design tool"},
+		{Id: "startup:fusion-books", Kind: "startup", Name: "Fusion Books", Summary: "A predecessor to Canva"},
+	}}}
+	for _, tt := range []struct {
+		name  string
+		query string
+		kinds []string
+		limit int
+		want  []string
+	}{
+		{"exact before limit", "  CaNvA ", []string{"startup"}, 1, []string{"startup:canva"}},
+		{"other matches retain sort order", "canva", []string{"startup"}, 10, []string{"startup:canva", "startup:arcol", "startup:canvas", "startup:fusion-books"}},
+		{"partial matches retain sort order", "canv", []string{"startup"}, 10, []string{"startup:arcol", "startup:canva", "startup:canvas", "startup:fusion-books"}},
+		{"kind filter still applies", "canva", []string{"partner"}, 1, []string{"partner:arcol"}},
+		{"empty query does not boost names", " ", []string{"startup"}, 2, []string{"startup:arcol", "startup:canva"}},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			rows, err := store.Search(context.Background(), tt.query, tt.kinds, tt.limit)
+			if err != nil {
+				t.Fatal(err)
+			}
+			got := make([]string, 0, len(rows))
+			for _, row := range rows {
+				got = append(got, row.Id)
+			}
+			if !slices.Equal(got, tt.want) {
+				t.Fatalf("got %v, want %v", got, tt.want)
+			}
+		})
 	}
 }
 

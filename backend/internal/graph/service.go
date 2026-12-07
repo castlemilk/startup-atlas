@@ -56,10 +56,15 @@ func (m *Memory) Search(_ context.Context, q string, kinds []string, limit int) 
 		out = append(out, e)
 	}
 	sort.SliceStable(out, func(i, j int) bool {
+		left, right := strings.ToLower(out[i].Name), strings.ToLower(out[j].Name)
+		if q != "" && (left == q) != (right == q) {
+			// Rank an exact name ahead of incidental summary mentions before limiting.
+			return left == q
+		}
 		if out[i].Kind != out[j].Kind {
 			return out[i].Kind > out[j].Kind
 		}
-		return strings.ToLower(out[i].Name) < strings.ToLower(out[j].Name)
+		return left < right
 	})
 	if len(out) > limit {
 		out = out[:limit]
