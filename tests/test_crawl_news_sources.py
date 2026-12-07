@@ -1099,6 +1099,25 @@ ADDED_NEWSROOMS = [
     # existing frontier tests.
     {'id': 'arctic-wolf-news', 'name': 'Arctic Wolf',
      'url': 'https://arcticwolf.com/resources/press-releases/'},
+    # Fifty-third #82 expansion, verified live on 2026-12-07
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): the two newsrooms
+    # held for this pass by the fifty-first pass. Amperity's
+    # Newsroom (/newsroom, "Amperity Newsroom") leads with its
+    # dated Latest Announcements, current to 27 Oct 2026, and
+    # its announcements archive carries "Amperity Closes $100
+    # Million Series D Funding" (14 Jul 2021). Andela's
+    # Newsroom (/newsroom, "Andela Newsroom") carries a dated
+    # Press releases stream, current to 1 Dec 2026, and its
+    # press-releases archive carries "Andela announces $200M
+    # investment led by SoftBank" (29 Sep 2021). Candidates
+    # from these sources stay review-only and unattributed
+    # until article evidence matches, per the existing
+    # frontier tests.
+    {'id': 'amperity-news', 'name': 'Amperity',
+     'url': 'https://amperity.com/newsroom'},
+    {'id': 'andela-news', 'name': 'Andela',
+     'url': 'https://www.andela.com/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
