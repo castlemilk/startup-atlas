@@ -9755,7 +9755,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Derek Yeung",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -9777,7 +9777,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Devesh Garg",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -16624,7 +16624,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Keyur Patel",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -45184,14 +45184,35 @@
       "aliases": [],
       "kind": "startup",
       "name": "Arrcus",
-      "summary": "Arrcus is a hyperscale networking software company whose Arrcus Connected Edge (ACE) platform and ArcOS network operating system provide hardware-agnostic routing, switching, visibility and analytics across data centre, edge and multi-cloud networks. It raised a $30 million Series B round in 2019, bringing its total raised at the time to $49 million.",
+      "summary": "Arrcus is a hyperscale networking software company whose Arrcus Connected Edge (ACE) platform and ArcOS network operating system provide hardware-agnostic routing, switching, visibility and analytics across data centre, edge and multi-cloud networks.",
       "website": "https://arrcus.com/",
       "source": "https://arrcus.com/",
       "founded_year": 2016,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Jose, California, United States",
+          "source": "https://arrcus.com/about-us",
+          "reviewed_at": "2026-12-07"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/arrcus-inc/",
+          "source": "https://arrcus.com/news/arrcus-introduces-arrcus-inference-network-fabric",
+          "reviewed_at": "2026-12-07"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/arrcusinc",
+          "source": "https://arrcus.com/news/arrcus-introduces-arrcus-inference-network-fabric",
+          "reviewed_at": "2026-12-07"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -57436,6 +57457,110 @@
     },
     {
       "from": "partner:general-catalyst",
+      "to": "startup:arrcus",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.globenewswire.com/news-release/2018/07/16/1537744/0/en/Arrcus-Raises-15-Million-to-Transform-Network-Infrastructure.html",
+      "round_id": "arrcus-2018-series-a",
+      "validity": {
+        "valid_from": "2018-07-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:general-catalyst",
+      "to": "startup:arrcus",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://arrcus.com/news/arrcus-continues-100-cagr-business-growth-raises-50m-led-by-prosperity7-ventures",
+      "round_id": "arrcus-2023-series-d",
+      "validity": {
+        "valid_from": "2023-02-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:general-catalyst",
+      "to": "startup:arrcus",
+      "kind": "participated_in",
+      "description": "Participated in Strategic investment (stage undisclosed) round",
+      "source": "https://arrcus.com/news/arrcus-continues-networking-innovation-fueled-by-new-30m-investment",
+      "round_id": "arrcus-2024-new-investment",
+      "validity": {
+        "valid_from": "2024-07-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:general-catalyst",
+      "to": "startup:arrcus",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
+      "round_id": "arrcus-2019-series-b",
+      "validity": {
+        "valid_from": "2019-07-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:general-catalyst",
       "to": "startup:bugcrowd",
       "kind": "led_round",
       "description": "Led Strategic growth financing round",
@@ -59083,6 +59208,84 @@
         "valid_from": null,
         "valid_to": null,
         "status": "unknown",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:arrcus",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
+      "round_id": "arrcus-2019-series-b",
+      "validity": {
+        "valid_from": "2019-07-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:arrcus",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://arrcus.com/news/arrcus-continues-100-cagr-business-growth-raises-50m-led-by-prosperity7-ventures",
+      "round_id": "arrcus-2023-series-d",
+      "validity": {
+        "valid_from": "2023-02-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:arrcus",
+      "kind": "participated_in",
+      "description": "Participated in Strategic investment (stage undisclosed) round",
+      "source": "https://arrcus.com/news/arrcus-continues-networking-innovation-fueled-by-new-30m-investment",
+      "round_id": "arrcus-2024-new-investment",
+      "validity": {
+        "valid_from": "2024-07-18",
+        "valid_to": null,
+        "status": "historical",
         "superseded_by": null
       },
       "first_seen": "2026-11-23",
@@ -60889,6 +61092,32 @@
       "round_id": "aidoc-2025-growth-equity-component",
       "validity": {
         "valid_from": "2025-07-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:nvidia",
+      "to": "startup:arrcus",
+      "kind": "participated_in",
+      "description": "Participated in Strategic investment (stage undisclosed) round",
+      "source": "https://arrcus.com/news/arrcus-continues-networking-innovation-fueled-by-new-30m-investment",
+      "round_id": "arrcus-2024-new-investment",
+      "validity": {
+        "valid_from": "2024-07-18",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -97927,7 +98156,7 @@
       "to": "person:devesh-garg",
       "kind": "co_founder",
       "description": "Co-founder of Arrcus",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "startup_id": "startup:arrcus",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -97953,7 +98182,7 @@
       "to": "person:keyur-patel",
       "kind": "co_founder",
       "description": "Co-founder of Arrcus",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "startup_id": "startup:arrcus",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -97979,14 +98208,14 @@
       "to": "startup:arrcus",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -98081,7 +98310,7 @@
       "to": "person:keyur-patel",
       "kind": "co_founder",
       "description": "Co-founder of Arrcus",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "startup_id": "startup:arrcus",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -98107,14 +98336,14 @@
       "to": "startup:arrcus",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -123340,14 +123569,14 @@
       "to": "startup:arrcus",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://www.finsmes.com/2019/07/arrcus-secures-30m-in-series-b-funding.html",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -163578,6 +163807,106 @@
       "stage_normalised": "Unknown"
     },
     {
+      "startup_id": "startup:arrcus",
+      "id": "arrcus-2018-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "source": "https://www.globenewswire.com/news-release/2018/07/16/1537744/0/en/Arrcus-Raises-15-Million-to-Transform-Network-Infrastructure.html",
+      "note": "Issuer release names the lead and the returning seed investor. Amount retained as reported because the release does not specify currency.",
+      "announced_on": "2018-07-16",
+      "amount_text": "$15 million as announced",
+      "lead_investor": "General Catalyst",
+      "participants": [
+        "Clear Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "id": "arrcus-2019-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "source": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
+      "note": "Issuer release reports $30 million for this round and $49 million cumulatively; they are not two transactions. The release does not specify currency.",
+      "announced_on": "2019-07-23",
+      "amount_text": "$30 million as announced",
+      "lead_investor": "Lightspeed Venture Partners",
+      "participants": [
+        "General Catalyst",
+        "Clear Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "id": "arrcus-2021-form-d-equity",
+      "stage": "Form D offering",
+      "stage_normalised": "Unknown",
+      "source": "https://www.sec.gov/Archives/edgar/data/1863110/000186311021000002/xslFormDX01/primary_doc.xml",
+      "note": "Arrcus Inc. (CIK 1863110) reports US$28,442,901 sold in an equity offering by its October 21 amendment, not another round in addition to the May notice (https://www.sec.gov/Archives/edgar/data/1863110/000186311021000001/0001863110-21-000001-index.htm). May 6 is first sale, not final close. October 21 is the public filing date. The filing does not name a series or participants.",
+      "announced_on": "2021-10-21",
+      "amount": 28442901,
+      "currency": "USD",
+      "amount_text": "US$28,442,901 sold as of amended filing"
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "id": "arrcus-2023-series-d",
+      "stage": "Series D",
+      "stage_normalised": "Series D",
+      "source": "https://arrcus.com/news/arrcus-continues-100-cagr-business-growth-raises-50m-led-by-prosperity7-ventures",
+      "note": "Prosperity7 led the Series D equity round. The $50 million headline describes total capital raised since the preceding venture round; the same release names Silicon Valley Bank credit facilities without allocating equity and credit proceeds. Do not chart the headline as equity or count the bank as an equity investor.",
+      "announced_on": "2023-02-09",
+      "amount_text": "$50 million in total capital since the prior venture round; Series D equity amount not separately disclosed",
+      "lead_investor": "Prosperity7 Ventures",
+      "participants": [
+        "Clear Ventures",
+        "General Catalyst",
+        "Liberty Global",
+        "Lightspeed Venture Partners"
+      ]
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "id": "arrcus-2023-series-d-additional",
+      "stage": "Series D (additional closing)",
+      "stage_normalised": "Series D",
+      "source": "https://arrcus.com/news/hitachi-ventures-is-latest-to-join-arrcus-series-d",
+      "note": "Issuer describes an additional closing with Hitachi Ventures, not an independent new series. The incremental amount is not disclosed.",
+      "announced_on": "2023-07-10",
+      "participants": [
+        "Hitachi Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "id": "arrcus-2024-new-investment",
+      "stage": "Strategic investment (stage undisclosed)",
+      "stage_normalised": "Unknown",
+      "source": "https://arrcus.com/news/arrcus-continues-networking-innovation-fueled-by-new-30m-investment",
+      "note": "Issuer and participating investor distinguish the new investment from their earlier Series D. No named series, allocation by investor, explicit currency or designated lead was established.",
+      "announced_on": "2024-07-18",
+      "amount_text": "$30 million as announced",
+      "participants": [
+        "Prosperity7 Ventures",
+        "NVIDIA",
+        "Lightspeed Venture Partners",
+        "Hitachi Ventures",
+        "Liberty Global",
+        "Clear Ventures",
+        "General Catalyst"
+      ]
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "id": "arrcus-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "source": "https://www.globenewswire.com/news-release/2018/07/16/1537744/0/en/Arrcus-Raises-15-Million-to-Transform-Network-Infrastructure.html",
+      "note": "Arrcus identifies Clear Ventures as a prior seed investor. No announcement date or round amount was verified; the gap between later cumulative totals and disclosed rounds does not establish a seed amount.",
+      "participants": [
+        "Clear Ventures"
+      ]
+    },
+    {
       "startup_id": "startup:ascenda",
       "id": "ascenda-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -167661,6 +167990,48 @@
       "kind": "company funding announcement"
     },
     {
+      "startup_id": "startup:arrcus",
+      "title": "Arrcus — Series D",
+      "url": "https://arrcus.com/news/arrcus-continues-100-cagr-business-growth-raises-50m-led-by-prosperity7-ventures",
+      "published_on": "2023-02-09",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "title": "Arrcus — Strategic investment (stage undisclosed)",
+      "url": "https://arrcus.com/news/arrcus-continues-networking-innovation-fueled-by-new-30m-investment",
+      "published_on": "2024-07-18",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "title": "Arrcus — Series B",
+      "url": "https://arrcus.com/news/arrcus-raises-30m-series-b-funding-led-by-lightspeed-venture-partners",
+      "published_on": "2019-07-23",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "title": "Arrcus — Series D (additional closing)",
+      "url": "https://arrcus.com/news/hitachi-ventures-is-latest-to-join-arrcus-series-d",
+      "published_on": "2023-07-10",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "title": "Arrcus — Series A",
+      "url": "https://www.globenewswire.com/news-release/2018/07/16/1537744/0/en/Arrcus-Raises-15-Million-to-Transform-Network-Infrastructure.html",
+      "published_on": "2018-07-16",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:arrcus",
+      "title": "Arrcus — Form D offering",
+      "url": "https://www.sec.gov/Archives/edgar/data/1863110/000186311021000002/xslFormDX01/primary_doc.xml",
+      "published_on": "2021-10-21",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:ascenda",
       "title": "Meet our Summer’26 Accelerator Cohort",
       "url": "https://www.startmate.com/writing/meet-our-summer26-accelerator-cohort",
@@ -169933,6 +170304,7 @@
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Point Nine' for round attio-2021-seed (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Point Nine' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Prosperity7 Ventures' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quad Partners' for round 15five-2022-series-c (15Five) has no matching partner lead; led_round edge skipped",
@@ -170127,6 +170499,11 @@
     "participant 'Chan Zuckerberg Initiative' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chan Zuckerberg Initiative' for round andela-2021-series-e (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
+    "participant 'Clear Ventures' for round arrcus-2018-series-a (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Clear Ventures' for round arrcus-2019-series-b (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Clear Ventures' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Clear Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Clear Ventures' for round arrcus-seed (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Club Investible' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Co Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
@@ -170259,6 +170636,8 @@
     "participant 'Hillhouse Capital' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hitachi Construction Machinery' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hitachi Ventures' for round arrcus-2023-series-d-additional (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hitachi Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Homebrew Capital' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Horizons Ventures' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -170326,6 +170705,8 @@
     "participant 'Lars Dalgaard' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Learn Capital' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Leonardo' for round apromore-2020-series-a (Apromore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Liberty Global' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Liberty Global' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifeline Ventures' for round aiven-2017-seed (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifeline Ventures' for round aiven-2019-series-a (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Lifeline Ventures' for round aiven-2020-series-b (Aiven) has no matching partner lead; participated_in edge skipped",
@@ -170433,6 +170814,7 @@
     "participant 'Point Nine' for round attio-2025-series-b (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Possible Ventures' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Previously Unavailable' for round cuttable-2025-seed-extension (Cuttable) has no matching partner lead; participated_in edge skipped",
+    "participant 'Prosperity7 Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Proto Axiom' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'QED Investors' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC Ventures' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
