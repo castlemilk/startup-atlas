@@ -859,6 +859,52 @@ def issuer_cumulative_capital(excerpt, names):
                 and not prospective_clause(opening) and not SEED_WIRE_CONDITION.search(opening))
 
 
+# A named round and an explicitly attributed lifetime total are distinct.
+# Ignore a press-template date only when routing prose, never as date evidence.
+ISSUER_LATEST_TEMPLATE_DATELINE = re.compile(
+    r'^[A-Z][A-Za-z -]{1,40}, [A-Z]{2} [—–-] \[Date\], (?:19|20)[0-9]{2} [—–-] '
+)
+ISSUER_LATEST_ROUND = re.compile(
+    rf'(?P<issuer>{ISSUER_NAME})(?:™)?(?: Inc\.)?(?:, (?:a|an|the) [^.!?;:]{{1,280}},)?'
+    rf' (?:today )?announced (?:that )?it has raised {STATED_RAISE_AMOUNT} in '
+    rf"{SERIES.pattern} (?:funding|financing)(?: led by [\w &'’.-]{{1,100}})?\.",
+    re.I,
+)
+ISSUER_LATEST_INVESTORS = re.compile(
+    r"[\w &'’.-]{1,100} was joined in this funding round by "
+    r'(?:new |existing )?(?:strategic )?investors [^.!?;:]{1,260}\.',
+    re.I,
+)
+ISSUER_LATEST_TOTAL = re.compile(
+    rf'This latest investment brings (?P<issuer>{ISSUER_NAME})[\'’]s '
+    rf'total funding to {STATED_RAISE_AMOUNT}\.',
+    re.I,
+)
+
+
+def issuer_latest_round_and_total(excerpt, names):
+    body = ' '.join(excerpt.split())
+    if 'this latest investment brings ' not in body.casefold():
+        return False
+    body = ISSUER_LATEST_TEMPLATE_DATELINE.sub('', body)
+    body = ISSUER_CUMULATIVE_DATELINE.sub('', ISSUER_FINANCIAL_DATELINE.sub('', body))
+    # Keep a parenthetical explanatory abbreviation inside its sentence.
+    body = body.replace('(i.e. ', '(that is, ')
+    statements = ISSUER_FINANCIAL_BREAK.split(body, maxsplit=3)
+    first = ISSUER_LATEST_ROUND.fullmatch(statements[0])
+    if first is None or name_key(first['issuer']) not in names:
+        return False
+    next_index = 1
+    if len(statements) > 2 and ISSUER_LATEST_INVESTORS.fullmatch(statements[1]):
+        next_index = 2
+    if len(statements) <= next_index or any(
+            prospective_clause(part) or SEED_WIRE_CONDITION.search(part)
+            for part in statements[:next_index + 1]):
+        return False
+    total = ISSUER_LATEST_TOTAL.fullmatch(statements[next_index])
+    return bool(total and name_key(total['issuer']) == name_key(first['issuer']))
+
+
 # A reported facility limit is debt context, not an equity round or a draw.
 REVOLVING_FACILITY = re.compile(
     rf'(?P<borrower>{ISSUER_NAME})(?:, the leading platform to '
@@ -1089,8 +1135,11 @@ def classify(excerpt, names, *, reviewed_round=None, reviewed_article=None, sear
         for pattern in (SERIES, FINANCING_ROUND) for match in pattern.finditer(clause)
     ) or opening_round or report_round
     context = [label for label, pattern in CONTEXT.items() if pattern.search(excerpt)]
-    if issuer_source and not search_result and issuer_cumulative_capital(excerpt, names):
-        context.append('cumulative_capital_context')
+    if issuer_source and not search_result:
+        paired_total = issuer_latest_round_and_total(excerpt, names)
+        if paired_total or issuer_cumulative_capital(excerpt, names):
+            context.append('cumulative_capital_context')
+        round_mention |= paired_total
     if (not search_result and 'debt_or_secondary' not in context
             and borrower_revolving_facility(excerpt, names)):
         context.append('debt_or_secondary')
