@@ -1345,6 +1345,28 @@
    "decided_at": "2026-12-01T23:39:25Z"
   },
   {
+   "queue_id": "merge:startup:alt-leather",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:alt-leather",
+    "kind": "startup",
+    "name": "Alt. Leather",
+    "identity_key": "alt-leather.com",
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:alt",
+    "kind": "startup",
+    "name": "Alt",
+    "identity_key": "alt.xyz",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-07T09:39:44Z"
+  },
+  {
    "queue_id": "merge:startup:amber",
    "label": "same",
    "subject": {
