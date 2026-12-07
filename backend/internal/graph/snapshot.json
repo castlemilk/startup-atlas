@@ -55713,6 +55713,84 @@
     },
     {
       "from": "partner:matrix",
+      "to": "startup:15five",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.15five.com/blog/series-c-funding-empower-hr",
+      "round_id": "15five-2022-series-c",
+      "validity": {
+        "valid_from": "2022-07-21",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:matrix",
+      "to": "startup:15five",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.prweb.com/releases/15Five_Raises_8_2_Million_in_Series_A_Funding_to_Unleash_the_Potential_of_the_Global_Workforce/prweb15964824.htm",
+      "round_id": "15five-2018-series-a",
+      "validity": {
+        "valid_from": "2018-12-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:matrix",
+      "to": "startup:15five",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.prweb.com/releases/15five-raises-over-30-million-in-series-b-funding-to-meet-growing-demand-for-employee-development-software-802386210.html",
+      "round_id": "15five-2019-series-b",
+      "validity": {
+        "valid_from": "2019-07-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:matrix",
       "to": "startup:canva",
       "kind": "participated_in",
       "description": "Participated in Seed round round",
@@ -145779,6 +145857,64 @@
   ],
   "funding_rounds": [
     {
+      "startup_id": "startup:15five",
+      "id": "15five-2018-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2018-12-04",
+      "amount_text": "$8.2 million (currency not specified by issuer)",
+      "source": "https://www.prweb.com/releases/15Five_Raises_8_2_Million_in_Series_A_Funding_to_Unleash_the_Potential_of_the_Global_Workforce/prweb15964824.htm",
+      "lead_investor": "Origin Ventures",
+      "participants": [
+        "New Ground Ventures",
+        "Chaifetz Group",
+        "LAUNCH Fund",
+        "Matrix Partners"
+      ],
+      "note": "Company founder confirms this amount, stage and parties: https://www.15five.com/blog/funding-series-a . The same post confirms earlier seed co-leads Matrix Partners and Point Nine Capital, but not a specific series of seed dates or amounts. The earlier SEC filing is not a second Series A, and the cumulative amount in the press release is not an individual seed round. Amount shown as reported; currency and individual allocations not established."
+    },
+    {
+      "startup_id": "startup:15five",
+      "id": "15five-2019-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2019-07-08",
+      "amount": 30700000,
+      "currency": "USD",
+      "amount_text": "US$30.7 million announced",
+      "source": "https://www.prweb.com/releases/15five-raises-over-30-million-in-series-b-funding-to-meet-growing-demand-for-employee-development-software-802386210.html",
+      "lead_investor": "Next47",
+      "participants": [
+        "Matrix Partners",
+        "Point Nine Capital",
+        "LAUNCH Fund",
+        "New Ground Ventures",
+        "Bling Capital",
+        "Chaifetz Group",
+        "Origin Ventures"
+      ],
+      "note": "This is the amount announced by 15Five, not a verified final cash proceeds total. The same issuer’s July Form D lists US$30,700,007 offered, US$30,180,976 sold to date, and US$519,031 remaining: https://www.sec.gov/Archives/edgar/data/1756071/000175607119000002/primary_doc.xml . Those amounts describe the same financing, not two additional rounds. The release’s cumulative total is not a round."
+    },
+    {
+      "startup_id": "startup:15five",
+      "id": "15five-2022-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2022-07-21",
+      "amount_text": "$52 million (currency not specified by issuer)",
+      "source": "https://www.15five.com/blog/series-c-funding-empower-hr",
+      "lead_investor": "Quad Partners",
+      "participants": [
+        "Next47",
+        "Origin Ventures",
+        "Edison Partners",
+        "Matrix Partners",
+        "Point Nine Capital",
+        "New Ground Ventures"
+      ],
+      "note": "Dated participant announcement corroborates the stage, reported amount, lead and participants: https://www.edisonpartners.com/blog/15five-raises-52-million-series-c . Issuer and investor use an unqualified dollar sign; not converted or counted as a structured amount. No additional December 2022 event was verified."
+    },
+    {
       "startup_id": "startup:1password",
       "id": "1password-2019-series-a",
       "stage": "Series A",
@@ -150846,6 +150982,27 @@
   ],
   "articles": [
     {
+      "startup_id": "startup:15five",
+      "title": "15Five — Series C",
+      "url": "https://www.15five.com/blog/series-c-funding-empower-hr",
+      "published_on": "2022-07-21",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:15five",
+      "title": "15Five — Series A",
+      "url": "https://www.prweb.com/releases/15Five_Raises_8_2_Million_in_Series_A_Funding_to_Unleash_the_Potential_of_the_Global_Workforce/prweb15964824.htm",
+      "published_on": "2018-12-04",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:15five",
+      "title": "15Five — Series B",
+      "url": "https://www.prweb.com/releases/15five-raises-over-30-million-in-series-b-funding-to-meet-growing-demand-for-employee-development-software-802386210.html",
+      "published_on": "2019-07-08",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:1password",
       "title": "1Password — Series A",
       "url": "https://1password.com/blog/accel-partnership",
@@ -154028,9 +154185,11 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round emesent-2026-venture-debt (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Next47' for round 15five-2019-series-b (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Octopus Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; led_round edge skipped",
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Origin Ventures' for round 15five-2018-series-a (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Pacific Bridge NY' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
@@ -154039,6 +154198,7 @@
     "lead_investor 'Point Nine' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Quad Partners' for round 15five-2022-series-c (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redalpine' for round 9fin-2021-series-a (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; led_round edge skipped",
@@ -154178,6 +154338,7 @@
     "participant 'BlackFin Capital Partners' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackFin Capital Partners' for round agicap-2021-series-b (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackRock' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bling Capital' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'Boehringer Ingelheim Venture Fund' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Boehringer Ingelheim Venture Fund' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; participated_in edge skipped",
@@ -154213,6 +154374,8 @@
     "participant 'Cathexis Ventures' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Cendana Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Chaifetz Group' for round 15five-2018-series-a (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'Chaifetz Group' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Chan Zuckerberg Initiative' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chan Zuckerberg Initiative' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chan Zuckerberg Initiative' for round andela-2021-series-e (Andela) has no matching partner lead; participated_in edge skipped",
@@ -154257,6 +154420,7 @@
     "participant 'Earlybird Venture Capital' for round aiven-2021-series-c (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Earlybird Venture Capital' for round aiven-2022-series-d (Aiven) has no matching partner lead; participated_in edge skipped",
     "participant 'Edale Capital' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
+    "participant 'Edison Partners' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Venture' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Eleanor Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Elephant' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
@@ -154397,6 +154561,8 @@
     "participant 'Kima Ventures' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round wise-2012-seed (Wise) has no matching partner lead; participated_in edge skipped",
     "participant 'Kos Biotechnology Partners' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
+    "participant 'LAUNCH Fund' for round 15five-2018-series-a (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'LAUNCH Fund' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Lars Dalgaard' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Learn Capital' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Leonardo' for round apromore-2020-series-a (Apromore) has no matching partner lead; participated_in edge skipped",
@@ -154451,8 +154617,12 @@
     "participant 'National Reconstruction Fund Corporation' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'New Enterprise Associates' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'New Ground Ventures' for round 15five-2018-series-a (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'New Ground Ventures' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'New Ground Ventures' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'New Zealand’s Climate Venture Capital Fund' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'NewView' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Next47' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'NextGen Ventures' for round blunge-2025-nextgen-investment (Blunge) has no matching partner lead; participated_in edge skipped",
     "participant 'Nextrans' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
     "participant 'Nissan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
@@ -154472,6 +154642,8 @@
     "participant 'OpenAI Startup Fund' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Optum Ventures' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Optum Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Origin Ventures' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'Origin Ventures' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Orion Resource Partners' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Our Innovation Fund' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Owners and management of the Boston Celtics' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
@@ -154489,6 +154661,8 @@
     "participant 'Pillar Venture Capital' for round abridge-seed (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Piper Heartland' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Playground Global' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Point Nine Capital' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'Point Nine Capital' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine Capital' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine' for round attio-2023-series-a (Attio) has no matching partner lead; participated_in edge skipped",
