@@ -34068,7 +34068,7 @@
       "website": "https://www.arcprime.com"
     },
     {
-      "description": "Arctic Wolf is a cybersecurity company providing security operations as a service, including managed detection and response (MDR) and extended detection and response (XDR), with 24x7 monitoring by a concierge security team. Founded in 2012, it grew from serving small and mid-market businesses that could not field their own security operations centres to a global provider. Lightspeed led its $7.2 million Series A with Redpoint Ventures and continued to invest in later rounds, including a $20 million Series B.",
+      "description": "Arctic Wolf is a cybersecurity company providing security operations as a service, including managed detection and response (MDR) and extended detection and response (XDR), with 24x7 monitoring by a concierge security team. Founded in 2012, it grew from serving small and mid-market businesses that could not field their own security operations centres to a global provider.",
       "founded_year": 2012,
       "founders": [
         {
@@ -34093,7 +34093,156 @@
       "name": "Arctic Wolf",
       "reviewed_at": "2026-12-07",
       "source": "https://www.lsvp.com/stories/how-arctic-wolf-became-leader-of-the-pack-cyber-60.md",
-      "website": "https://arcticwolf.com/"
+      "website": "https://arcticwolf.com/",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Global headquarters",
+          "value": "Eden Prairie, Minnesota, United States",
+          "source": "https://arcticwolf.com/de/impressum/",
+          "reviewed_at": "2026-12-07"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "arctic-wolf-early-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "$7.2 million as reported by Lightspeed",
+          "source": "https://lsvp.com/stories/how-arctic-wolf-became-leader-of-the-pack-cyber-60/",
+          "lead_investor": "Lightspeed Venture Partners",
+          "note": "Lightspeed dates its Series A investment to 2012 on https://lsvp.com/company/arctic-wolf/ but no exact public announcement day was established. Its retrospective describes Redpoint as co-lead; founder Brian NeSmith specifically recalls that Redpoint was not selected for Series A and came in at Series B: https://www.unusual.vc/how-arctic-wolf-found-product-market-fit-brian-nesmith-on-getting-to-the-tipping-point/ . Redpoint is not assigned Series A participation. The retrospective does not specify a currency."
+        },
+        {
+          "id": "arctic-wolf-early-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount_text": "$20 million as reported by Lightspeed",
+          "source": "https://lsvp.com/stories/how-arctic-wolf-became-leader-of-the-pack-cyber-60/",
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Redpoint Ventures"
+          ],
+          "note": "Lightspeed describes a Series B seven months after Series A; Brian NeSmith confirms Redpoint entered at B: https://www.unusual.vc/how-arctic-wolf-found-product-market-fit-brian-nesmith-on-getting-to-the-tipping-point/ . Exact date and currency are not established, and this is distinct from the later Sonae-led financing."
+        },
+        {
+          "id": "arctic-wolf-2018-series-b-additional",
+          "stage": "Series B (additional financing)",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-01-10",
+          "amount_text": "$16 million announced (currency not specified by issuer)",
+          "source": "https://arcticwolf.com/resources/press-releases/arctic-wolf-secures-16m-in-new-funding/",
+          "lead_investor": "Sonae Investment Management",
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Redpoint Ventures",
+            "Knollwood Investment Advisory"
+          ],
+          "note": "Issuer title supplies the public date and reported amount. The contemporaneous distributed issuer release names the investors: https://www.darkreading.com/threat-intelligence/arctic-wolf-secures-16m-in-new-funding . The investor describes Bright Pixel/Sonae entering in 2017 during Series B: https://live.euronext.com/sites/default/files/company_press_releases/attachments/2022/11/28/Connect_rc-sonaecom-set22.pdf#page=35 . Do not add a duplicate 2017 round or infer an exact close date."
+        },
+        {
+          "id": "arctic-wolf-2018-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-10-25",
+          "amount": 45000000,
+          "currency": "USD",
+          "amount_text": "US$45 million announced",
+          "source": "https://arcticwolf.com/resources/press-releases/arctic-wolf-lands-45-million-in-new-funding-to-accelerate-company-growth/",
+          "lead_investor": "Future Fund",
+          "participants": [
+            "Adams Street",
+            "Unusual Ventures",
+            "Lightspeed Venture Partners",
+            "Redpoint Ventures",
+            "Sonae Investment Management",
+            "Knollwood Investment Advisory"
+          ],
+          "note": "Issuer announcement names the stage and participants; an investor filing explicitly confirms USD for the matched event: https://live.euronext.com/sites/default/files/company_press_releases/attachments/2022/11/28/Connect_rc-sonaecom-set22.pdf#page=35 . Cumulative funds raised are not a round."
+        },
+        {
+          "id": "arctic-wolf-2020-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2020-03-11",
+          "amount": 60000000,
+          "currency": "USD",
+          "amount_text": "US$60 million announced",
+          "source": "https://arcticwolf.com/resources/press-releases/arctic-wolf-raises-60-million-to-further-fuel-the-companys-exponential-growth/",
+          "lead_investor": "Blue Cloud Ventures",
+          "participants": [
+            "Stereo Capital",
+            "Delta-v Capital",
+            "NextEquity Partners"
+          ],
+          "note": "Issuer names Blue Cloud Ventures and Stereo Capital as co-leads. March 11 is the issuer announcement, not the exact closing date. The investor filing confirms USD and describes the same Series D in late 2019: https://live.euronext.com/sites/default/files/company_press_releases/attachments/2022/11/28/Connect_rc-sonaecom-set22.pdf#page=35 . Do not double count it."
+        },
+        {
+          "id": "arctic-wolf-2020-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2020-10-22",
+          "amount": 200000000,
+          "currency": "USD",
+          "amount_text": "US$200 million announced",
+          "source": "https://arcticwolf.com/resources/press-releases/arctic-wolf-secures-200m-in-series-e-funding-at-a-valuation-of-1-3-billion/",
+          "lead_investor": "Viking Global Investors",
+          "participants": [
+            "DTCP"
+          ],
+          "note": "Issuer reports this event and the related headquarters relocation. Investor filing confirms USD and historical US$1.3 billion valuation: https://live.euronext.com/sites/default/files/company_press_releases/attachments/2022/11/28/Connect_rc-sonaecom-set22.pdf#page=35 . Historical valuation is not a current market cap or round amount."
+        },
+        {
+          "id": "arctic-wolf-2021-series-f",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2021-07-13",
+          "amount": 150000000,
+          "currency": "USD",
+          "amount_text": "US$150 million announced",
+          "source": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-150-million-series-f-financing-round/",
+          "participants": [
+            "Viking Global Investors",
+            "Owl Rock (Blue Owl Capital)"
+          ],
+          "note": "Issuer lists participants without assigning an explicit lead. Investor filing confirms USD and historical US$4.3 billion valuation: https://live.euronext.com/sites/default/files/company_press_releases/attachments/2022/11/28/Connect_rc-sonaecom-set22.pdf#page=35 . Do not treat the valuation as funds raised."
+        },
+        {
+          "id": "arctic-wolf-2022-convertible-notes",
+          "stage": "Convertible notes (debt)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-10-06",
+          "amount_text": "$401 million aggregate principal as reported by issuer",
+          "source": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-the-closing-of-a-401-million-convertible-notes-offering/",
+          "lead_investor": "Owl Rock (Blue Owl Capital)",
+          "participants": [
+            "Viking Global Investors",
+            "Ontario Teachers’ Pension Plan",
+            "Funds advised by Neuberger Berman"
+          ],
+          "note": "The issuer reports a closed convertible notes offering, not a numbered equity round, and does not explicitly denominate currency. Excluded from comparable funding totals; no conversion or later equity issuance is inferred."
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/arctic-wolf-networks",
+          "source": "https://arcticwolf.com/",
+          "reviewed_at": "2026-12-07"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/c/ArcticWolfNetworks",
+          "source": "https://arcticwolf.com/",
+          "reviewed_at": "2026-12-07"
+        },
+        {
+          "label": "X (linked as Twitter)",
+          "url": "https://www.twitter.com/AWNetworks",
+          "source": "https://arcticwolf.com/",
+          "reviewed_at": "2026-12-07"
+        }
+      ]
     },
     {
       "description": "Arctis AI is building a multi-agent system for preconstruction, with specialised agents — Scout, Tender, Source and Evaluate — that automate finding projects, analysing bid packages, sourcing and levelling subcontractor bids, and reviewing contracts. It launched in Munich with an initial focus on AI-driven construction contract management, turning static contract PDFs into structured systems tracking obligations, payment terms and risk. It has raised over $1 million in pre-seed funding in a round led by PT1, with participation from EWOR and Superangels.",
