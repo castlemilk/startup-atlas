@@ -1011,6 +1011,44 @@ REVOLVING_FACILITY_RETRACTION = re.compile(
 )
 
 
+# Some borrowers put "financing round" in the title and identify the
+# instrument only in the lead paragraph. This is a limit, never a draw.
+ISSUER_EURO_FACILITY = re.compile(
+    rf'(?P<borrower>{ISSUER_NAME}) announces that it has secured an? '
+    rf'€{RAISE_AMOUNT_NUMBER} revolving credit facility'
+    r'(?: that will fuel its growth ambitions(?: and affirm its position as '
+    r'[^,.!?;]{1,100})?)?\.',
+    re.I,
+)
+GENERIC_FACILITY_HEADLINE = re.compile(
+    rf'(?P<borrower>{ISSUER_NAME}) closes (?:a )?financing round '
+    r'to fuel its growth ambitions\.',
+    re.I,
+)
+
+
+def issuer_facility_lead(excerpt, names):
+    """Return separately asserted text, or None when the lead is unconfirmed."""
+    statements = ISSUER_FINANCIAL_BREAK.split(excerpt.strip(), maxsplit=3)
+    headline = GENERIC_FACILITY_HEADLINE.fullmatch(' '.join(statements[0].split()))
+    index = int(headline is not None)
+    if len(statements) <= index:
+        return None
+    wording = ' '.join(statements[index].split())
+    match = ISSUER_EURO_FACILITY.fullmatch(wording)
+    if not match or prospective_clause(wording) or SEED_WIRE_CONDITION.search(wording):
+        return None
+    borrower = name_key(match['borrower'])
+    if borrower not in names or (headline and name_key(headline['borrower']) != borrower):
+        return None
+    following = ' '.join(statements[index + 1].split()) if len(statements) > index + 1 else ''
+    correction = REVOLVING_FACILITY_RETRACTION.fullmatch(following)
+    if ((correction and name_key(correction['borrower']) == borrower)
+            or re.match(r'(?:correction|clarification|retraction)\b', following, re.I)):
+        return None
+    return ' '.join(statements[index:])
+
+
 def borrower_revolving_facility(excerpt, names):
     """Recognize a bounded, asserted borrower statement in saved evidence."""
     statements = [
@@ -1386,9 +1424,13 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
             else:
                 reviewed_round = reviewed_rounds.get(url) if reviewed_rounds and acquisition == 'page_excerpt' else None
                 reviewed_article = reviewed_articles.get(url) if reviewed_articles and acquisition == 'page_excerpt' else None
-                bucket, signals = classify(excerpt, names, reviewed_round=reviewed_round, reviewed_article=reviewed_article,
-                                           search_result=acquisition == 'search_result',
+                facility_lead = issuer_facility_lead(excerpt, names) if issuer_excerpt else None
+                bucket, signals = classify(facility_lead or excerpt, names, reviewed_round=reviewed_round,
+                                           reviewed_article=reviewed_article, search_result=acquisition == 'search_result',
                                            issuer_source=website_host(url) == host)
+                if facility_lead is not None and 'debt_or_secondary' not in signals:
+                    signals.append('debt_or_secondary')
+                    bucket = 'mixed_financing_lead' if 'round_mention' in signals else 'context'
                 if (issuer_excerpt and ('round_mention' in signals or signals == ['backing_context'])
                         and 'prospective_or_negated' not in signals
                         and issuer_round_includes_prior_investments(excerpt, names)):
