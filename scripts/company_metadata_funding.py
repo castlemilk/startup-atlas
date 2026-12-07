@@ -939,6 +939,57 @@ def issuer_milestone_includes_injection(excerpt, names):
     )
 
 
+# Reported round size can include already announced money. Flag the
+# explicit mix for review without treating the gross figure, the new money
+# or the separate lifetime total as a verified amount.
+ISSUER_INCLUDED_PRIOR_ROUND = re.compile(
+    rf'(?P<issuer>{ISSUER_NAME})(?:, (?:a|an|the) [^,.!?;:]{{1,150}},)?'
+    rf' announced that it has closed (?:a|its) {STATED_RAISE_AMOUNT} '
+    rf'(?P<series>{SERIES.pattern}) investment round, bringing total funding to '
+    rf'(?:over )?{STATED_RAISE_AMOUNT}\.',
+    re.I,
+)
+ISSUER_INCLUDED_PRIOR_INVESTORS = re.compile(
+    r'Investors, led by [^,.!?;:]{1,90}, include [^.!?;:]{1,300}\.', re.I,
+)
+ISSUER_INCLUDED_PRIOR_PROCEEDS = re.compile(
+    rf"The proceeds of (?P<issuer>{ISSUER_NAME})['’]s (?P<series>{SERIES.pattern}) round, "
+    rf'which include {STATED_RAISE_AMOUNT} in new investment as well as '
+    r'previously[- ]announced strategic investments, allow the company to '
+    r'[^!?;:]{1,180}\.',
+    re.I,
+)
+
+
+def issuer_round_includes_prior_investments(excerpt, names):
+    body = ' '.join(excerpt.split())
+    # Do not interpret an opening dateline as a round date.
+    body = ISSUER_CUMULATIVE_DATELINE.sub('', ISSUER_FINANCIAL_DATELINE.sub('', body))
+    body = re.sub(r'^[A-Z][A-Z -]{1,40}, [A-Z]{2} \([A-Z]+ [0-9]{1,2}, (?:19|20)[0-9]{2}\) [—–-] ',
+                  '', body)
+    statements = ISSUER_FINANCIAL_BREAK.split(body, maxsplit=3)
+    opening = ISSUER_INCLUDED_PRIOR_ROUND.fullmatch(statements[0])
+    if not opening or name_key(opening['issuer']) not in names:
+        return False
+    index = 2 if len(statements) > 2 and ISSUER_INCLUDED_PRIOR_INVESTORS.fullmatch(statements[1]) else 1
+    if (len(statements) <= index
+            or (len(statements) > index + 1 and re.match(
+                r'(?:correction|clarification|retraction)\b', statements[index + 1], re.I))):
+        return False
+    if any(
+        QUOTATION_MARK.search(part) or SEED_WIRE_CONDITION.search(part) or RETROSPECTIVE_QUALIFIER.search(part)
+        for part in statements[:index + 1]
+    ):
+        return False
+    proceeds = ISSUER_INCLUDED_PRIOR_PROCEEDS.fullmatch(statements[index])
+    if not proceeds or name_key(proceeds['series']) != name_key(opening['series']):
+        return False
+    issuer = name_key(opening['issuer'])
+    # Shorten only this already named issuer in the adjacent proceeds
+    # sentence; this does not add a global alias or match another company.
+    return name_key(proceeds['issuer']) in (issuer, issuer.split()[0])
+
+
 # A reported facility limit is debt context, not an equity round or a draw.
 REVOLVING_FACILITY = re.compile(
     rf'(?P<borrower>{ISSUER_NAME})(?:, the leading platform to '
@@ -1338,6 +1389,14 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 bucket, signals = classify(excerpt, names, reviewed_round=reviewed_round, reviewed_article=reviewed_article,
                                            search_result=acquisition == 'search_result',
                                            issuer_source=website_host(url) == host)
+                if (issuer_excerpt and ('round_mention' in signals or signals == ['backing_context'])
+                        and 'prospective_or_negated' not in signals
+                        and issuer_round_includes_prior_investments(excerpt, names)):
+                    bucket = 'mixed_financing_lead'
+                    signals = list(dict.fromkeys([
+                        'round_mention', *(signal for signal in signals if signal != 'backing_context'),
+                        'cumulative_capital_context', 'round_includes_prior_investments',
+                    ]))
                 if (issuer_excerpt and bucket == 'unmatched'
                         and issuer_milestone_includes_injection(excerpt, names)):
                     bucket, signals = 'context', [
