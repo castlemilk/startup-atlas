@@ -89,6 +89,43 @@ try {
   const values=makeView(snapshot,{metric:'company-value',currency:'USD',companyValues});
   const defaultChoices=['company-value','technology','technology'];
   const chartChoices=()=>evaluate("['metric','group','colour'].map(name=>document.querySelector('#treemap-'+name).value)");
+  // The released Crusoe profile has a newer text-only Series F. Its
+  // historical Series E stays the plotted figure and remains sourced.
+  const crusoeSelector = '[data-company="startup:crusoe-energy"]';
+  const comparableLabel = 'Newer announcement not plotted';
+  const rankControl = makeView(snapshot, {metric:'funding',currency:'USD'}).rows.find(row => !row.newerUnplotted);
+  assert.ok(rankControl, 'Need an ordinary comparable event as a control');
+  const crusoeQuery = '?metric=funding&currency=USD&group=company&q=Crusoe';
+  async function verifyCrusoeComparison(width, mobile) {
+    await command('Emulation.setDeviceMetricsOverride',{width,height:mobile?844:1100,deviceScaleFactor:1,mobile});
+    await navigate(crusoeQuery);
+    assert.equal(await text('#treemap-heading'),'Latest comparable funding announcements');
+    const tile = '#treemap-chart '+crusoeSelector;
+    const tileLabel = await evaluate(`document.querySelector(${JSON.stringify(tile)}).getAttribute('aria-label')`);
+    assert.match(tileLabel,/USD 1\.38B.*2025-10-24/);
+    assert.ok(tileLabel.includes(comparableLabel));
+    await evaluate(`document.querySelector(${JSON.stringify(tile)}).focus()`);
+    assert.ok((await text('#treemap-tile-disclosure')).includes(comparableLabel));
+    await screenshot(`comparable-funding-map-${width}.png`,true);
+
+    await navigate(crusoeQuery+'&view=list');
+    const listButton = '#treemap-list '+crusoeSelector;
+    const list = await evaluate(`(() => {
+      const button=document.querySelector(${JSON.stringify(listButton)});
+      const description=document.getElementById(button.getAttribute('aria-describedby'));
+      const item=button.closest('li');
+      return {explanation:description?.textContent?.trim(), visible:description?.getClientRects().length>0,
+        amount:item.querySelector('strong').textContent, source:item.querySelector('.treemap-list-value a').getAttribute('href'),
+        overflow:document.documentElement.scrollWidth>window.innerWidth};
+    })()`);
+    assert.deepEqual(list,{explanation:comparableLabel,visible:true,amount:formatValue(1375000000,'funding',null),
+      source:'https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-e-funding',overflow:false});
+    await screenshot(`comparable-funding-list-${width}.png`,true);
+    await navigate(crusoeQuery+'&view=cards');
+    assert.ok((await text('#treemap-cards '+crusoeSelector+' .treemap-card-note')).includes(comparableLabel));
+    await click('#treemap-cards '+crusoeSelector);
+    assert.match(await text('#treemap-detail'),/newer announcement .*not plotted/i);
+  }
   // Hold snapshot requests to observe the real loading state before data resolves.
   await command('Fetch.enable',{patterns:[{urlPattern:'*atlas.sqlite*'},{urlPattern:'*data/graph.json*'}]});
   await command('Page.navigate',{url:address+'/treemap.html'});
@@ -328,7 +365,7 @@ try {
   assert.equal(await evaluate("document.querySelector('#treemap-cards').hidden"),false);
   assert.equal(await evaluate("new URL(location.href).searchParams.get('view')"),'cards');
   assert.deepEqual(await cardIds(),defaultFunding.rows.map(row=>row.id));
-  assert.equal(await text('#treemap-board-title'),'Latest funding announcements');
+  assert.equal(await text('#treemap-board-title'),'Latest comparable funding announcements');
   assert.match(await text('#treemap-board-summary'),new RegExp(`^${defaultFunding.rows.length} of ${defaultFunding.filteredCount} matching companies shown$`));
   assert.equal(await evaluate("document.querySelector('#treemap-board-heading').getBoundingClientRect().bottom<document.querySelector('#treemap-controls').getBoundingClientRect().top"),true,'The ranking header must precede the toolbar');
   assert.equal(await evaluate("document.querySelector('#treemap-filter-fields').hidden&&document.querySelector('#treemap-filter-toggle').getAttribute('aria-expanded')==='false'"),true,'The default board starts with collapsed filters');
@@ -779,7 +816,15 @@ try {
   assert.equal((await params()).selected,undefined);
   assert.equal(await text('[data-atlas-panel="compare"]'),'Compare');
   assert.deepEqual(await chartChoices(),defaultChoices);
+  markFixture=undefined;
   await command('Network.setBlockedURLs',{urls:[]});
+  await verifyCrusoeComparison(1440,false);
+  await verifyCrusoeComparison(390,true);
+  await navigate('?metric=funding&currency=USD&view=list');
+  assert.equal(await evaluate(`document.querySelector('#treemap-list [data-company="'+${JSON.stringify(rankControl.id)}+'"]').hasAttribute('aria-describedby')`),false);
+  await navigate('?metric=funding&currency=AUD&group=company&q=Crusoe');
+  assert.equal(await evaluate(`document.querySelector('#treemap-chart [data-company="startup:crusoe-energy"]')===null`),true);
+  assert.match(await text('#treemap-missing'),/USD/);
 
   assert.deepEqual(exceptions,[],'Treemap must not raise unhandled JavaScript exceptions');
   assert.deepEqual(unmappedExternalRequests(session,snapshot.entities.map(entity=>entity.logo)),[],'Treemap resources must remain self-hosted apart from sourced entity image URLs');

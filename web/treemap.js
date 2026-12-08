@@ -24,7 +24,7 @@ const defaults = {
   presentation:'map', metric:COMPANY_VALUE, currency:'USD', group:'technology', colour:'technology',
   period:'all', logos:true,
 };
-const titles = {valuation:'Recorded valuations', funding:'Latest funding announcements', 'market-cap':'Public market cap', companies:'Company count', [COMPANY_VALUE]:'Company value'};
+const titles = {valuation:'Recorded valuations', funding:'Latest comparable funding announcements', 'market-cap':'Public market cap', companies:'Company count', [COMPANY_VALUE]:'Company value'};
 const figureNames = {valuation:'Recorded valuation', funding:'Funding announcement', 'market-cap':'Public market cap'};
 const valueBases = {'market-cap':'Market cap', valuation:'Private valuation'};
 const ownershipNames = {public:'Publicly listed', private:'Privately held', subsidiary:'Subsidiary'};
@@ -393,7 +393,7 @@ function tileMarkup(tile, aggregate = false) {
     : entity.summary || (validYear(entity.founded_year) ? `Founded ${entity.founded_year}` : '');
   const description = aggregate
     ? `Explore ${name}, ${money(tile.value)}`
-    : [name, valueBases[basis], figureAmount(tile), event ? meta : '', colour.detail || colour.name].filter(Boolean).join(', ');
+    : [name, valueBases[basis], figureAmount(tile), event ? meta : '', tile.newerUnplotted ? newerFigure(basis || state.metric) : '', colour.detail || colour.name].filter(Boolean).join(', ');
   const target = aggregate ? `data-period="${esc(tile.id)}"`
     : `data-company="${esc(tile.id)}" aria-pressed="${state.selected === tile.id}" aria-controls="treemap-detail"`;
   const markOnly = !valueLayout && (tile.width < 70 || tile.height < 70);
@@ -523,11 +523,12 @@ function drawRankedList() {
   const list = $('treemap-list');
   list.innerHTML = view.rows.length ? `<ol>${view.rows.map((row, index) => `
     <li><span>${String(index + 1).padStart(2,'0')}</span><div>
-      <button type="button" data-company="${esc(row.id)}" aria-pressed="${state.selected === row.id}" aria-controls="treemap-detail">
+      <button type="button" data-company="${esc(row.id)}" aria-pressed="${state.selected === row.id}" aria-controls="treemap-detail"${row.newerUnplotted ? ` aria-describedby="treemap-list-newer-${index + 1}"` : ''}>
         ${state.logos ? mark(row.entity) : ''}<span>${esc(row.entity.name)}</span>
       </button>
       ${figureBadge(row.basis)}
       <small>${row.event ? esc(datedFigure(row.event,row.basis || state.metric)) : state.group !== 'company' ? esc(row.groupName) : ''}</small>
+      ${row.newerUnplotted ? `<small id="treemap-list-newer-${index + 1}">${esc(newerFigure(row.basis || state.metric))}</small>` : ''}
       ${state.colour !== 'decade' ? colourMark(row.entity) : ''}
       <a data-atlas-profile-link href="${esc(entityHref(row.entity))}">Full profile ↗</a>
     </div><div class="treemap-list-value"><strong>${esc(chartAmount(row))}</strong>
@@ -660,7 +661,7 @@ function render() {
       : 'Select a company in the list to read its evidence. Financial figures are ranked by recorded value; company counts use alphabetical order.';
   const latest = state.metric === COMPANY_VALUE ? 'Market caps and private valuations'
     : state.metric === 'market-cap' ? 'Recorded market cap for listed companies.'
-    : state.metric === 'funding' ? 'Latest dated announcement per company in the selected currency, not total funding.'
+    : state.metric === 'funding' ? 'Latest dated amount that can be compared in the selected currency, not total funding.'
     : 'Latest dated valuation per company.';
   $('treemap-subtitle').textContent = isCards ? '' : state.metric !== 'companies' ? latest : isMap
     ? 'Area · One unit per company' : 'Companies in alphabetical order.';
