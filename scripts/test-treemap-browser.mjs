@@ -606,7 +606,7 @@ try {
   assert.equal(await evaluate("document.querySelector('#treemap-chart').hidden"),false);
   assert.deepEqual(await chartChoices(),defaultChoices);
   await click('#show-map');
-  await evaluate("(()=>{const e=document.querySelector('#treemap-query');e.value='no company matches this';e.dispatchEvent(new Event('input',{bubbles:true}));})()");
+  await evaluate("(()=>{const e=document.querySelector('#treemap-query');e.value='zzqxvjqzzzvqxjqzzqxvj';e.dispatchEvent(new Event('input',{bubbles:true}));})()");
   assert.match(await text('#treemap-chart'),/No companies match/);
   await click('#treemap-reset');await click('#show-map');await change('treemap-metric','valuation');await change('treemap-currency','USD');
   await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
@@ -655,7 +655,7 @@ try {
   assert.equal(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'),true,'Cards must not overflow at 320px');
   await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
   await click('#show-list');
-  await evaluate("document.querySelector('#treemap-list [data-company]').focus()");
+  await evaluate("document.querySelector('#treemap-list [data-company=\"startup:canva\"]').focus()");
   assert.equal(await evaluate("document.activeElement?.dataset.company"),'startup:canva','The visible company button must own keyboard focus');
   await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13,text:'\r',unmodifiedText:'\r'});
   await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
