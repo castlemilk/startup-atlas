@@ -484,3 +484,29 @@ test('CloudBees keeps mixed packages and filing differences out of chart totals'
     .some(round => round.amount != null));
   assert.ok(!rounds.some(round => round.id.endsWith('series-d')));
 });
+
+test('Cohere charts sourced proceeds without treating the Series E target as money raised', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:cohere';
+  const index = indexCompanies(graph);
+  const company = filterCompanies(graph.entities, index, {countries:['CA']})
+    .find(entity => entity.id === id);
+  assert.ok(company);
+  assert.ok(!filterCompanies(graph.entities, index, {countries:['DE']}).some(entity => entity.id === id));
+  assert.equal(company.socials.length, 3);
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.equal(rounds.length, 8);
+  assert.deepEqual(rounds.filter(round => comparableEvent(round, 'funding'))
+    .map(round => [round.id, round.amount, round.currency, round.announced_on]), [
+    ['cohere-2021-series-a', 40_000_000, 'USD', '2021-09-07'],
+    ['cohere-2022-series-b', 125_000_000, 'USD', '2022-02-16'],
+    ['cohere-2023-series-c', 270_000_000, 'USD', '2023-06-08'],
+    ['cohere-2024-series-d', 500_000_000, 'USD', '2024-07-22'],
+    ['cohere-2025-august-funding', 500_000_000, 'USD', '2025-08-14'],
+  ]);
+  const seriesE = rounds.find(round => round.stage_normalised === 'Series E');
+  assert.equal(seriesE.announced_on, '2026-10-29');
+  assert.match(seriesE.amount_text, /undisclosed; C\$7 billion target/);
+  assert.ok(!comparableEvent(seriesE, 'funding'));
+  assert.ok(!rounds.some(round => [7_000_000_000, 35_700_000_000].includes(round.amount)));
+});
