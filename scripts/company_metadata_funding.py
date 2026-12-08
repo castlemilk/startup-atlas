@@ -1383,6 +1383,45 @@ def investor_portfolio_backing(excerpt, url, host, names, retrieved_on):
     return f"{match['year']}-{month:02d}" <= retrieved_on[:7]
 
 
+# A buyer's exchange filing can compare a secondary purchase with an
+# earlier valuation without disclosing new issuer proceeds or a new valuation.
+SECONDARY_EXCHANGE_OPENING = re.compile(
+    rf'(?P<buyer>{ISSUER_NAME}) \("(?P<buyer_alias>[\w .-]{{1,36}})" or the "Company"\) '
+    r'today announces that it has entered into an agreement to acquire secondary shares in '
+    rf'(?:(?:[\w-]+ ){{1,5}}service )?(?P<target>{ISSUER_NAME})(?: \([“"](?P<brand>{ISSUER_NAME})[”"]\))? '
+    rf'in the amount of (?:approximately )?(?:EUR|USD) {STATED_AMOUNT_NUMBER} (?:mln|million) '
+    rf'at the same valuation as (?P<earlier_buyer>{ISSUER_NAME})[’\']s (?:initial|previous) investment '
+    rf'in (?P<earlier_target>{ISSUER_NAME}) in [A-Za-z]{{3,9}} (?:19|20)\d{{2}} '
+    r'\(the [“"]Transaction[”"] or the [“"]Acquisition[”"]\)\.',
+    re.I,
+)
+
+
+def exchange_secondary_opening(excerpt, url, names):
+    """Isolate a dated deal *agreement* clause; keep later unrelated cues."""
+    ref = urlsplit(url)
+    if (ref.hostname, ref.path) != ('view.news.eu.nasdaq.com', '/view') and not (
+        ref.hostname == 'attachment.news.eu.nasdaq.com' and re.fullmatch(r'/[a-f0-9]{32,36}', ref.path)
+    ):
+        return None
+    opening, *tail = ISSUER_FINANCIAL_BREAK.split(excerpt.strip(), maxsplit=1)
+    match = SECONDARY_EXCHANGE_OPENING.fullmatch(' '.join(opening.split()))
+    if not match:
+        return None
+    target = name_key(match['brand'] or match['target'])
+    buyer = name_key(match['buyer'])
+    earlier_buyer = name_key(match['earlier_buyer'])
+    # Only strip the buyer's ordinary legal suffix, not a different acquirer.
+    if (target not in names or name_key(match['earlier_target']) != target
+            or earlier_buyer not in (buyer, re.sub(r' (?:ltd|limited|inc)$', '', buyer), name_key(match['buyer_alias']))
+            or buyer in names):
+        return None
+    remainder = tail[0] if tail else ''
+    if re.match(r'\s*(?:correction|clarification|retraction)\b', remainder, re.I):
+        return None
+    return remainder
+
+
 def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_articles=None):
     if not isinstance(captures, list) or len(captures) > 32:
         raise ValueError('Expected at most 32 saved captures per company')
@@ -1425,9 +1464,15 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 reviewed_round = reviewed_rounds.get(url) if reviewed_rounds and acquisition == 'page_excerpt' else None
                 reviewed_article = reviewed_articles.get(url) if reviewed_articles and acquisition == 'page_excerpt' else None
                 facility_lead = issuer_facility_lead(excerpt, names) if issuer_excerpt else None
-                bucket, signals = classify(facility_lead or excerpt, names, reviewed_round=reviewed_round,
-                                           reviewed_article=reviewed_article, search_result=acquisition == 'search_result',
-                                           issuer_source=website_host(url) == host)
+                secondary_remainder = exchange_secondary_opening(excerpt, url, names) if acquisition == 'page_excerpt' else None
+                bucket, signals = classify(
+                    secondary_remainder if secondary_remainder is not None else facility_lead or excerpt,
+                    names, reviewed_round=reviewed_round, reviewed_article=reviewed_article,
+                    search_result=acquisition == 'search_result', issuer_source=website_host(url) == host,
+                )
+                if secondary_remainder is not None:
+                    signals = list(dict.fromkeys([*signals, 'debt_or_secondary', 'secondary_purchase_agreement']))
+                    bucket = 'mixed_financing_lead' if 'round_mention' in signals else 'context'
                 if facility_lead is not None and 'debt_or_secondary' not in signals:
                     signals.append('debt_or_secondary')
                     bucket = 'mixed_financing_lead' if 'round_mention' in signals else 'context'
