@@ -103,6 +103,10 @@ STAGE_LESS_SPELLINGS = {
     # investment is a corporate participation, not a priced equity
     # stage; the backfill records no named round stage.
     'Strategic investment',
+    # CloudBees round added by PR #1389 (8 Dec 2026): "venture
+    # financing" is a generic descriptor of the funding type, not a
+    # priced equity stage; the backfill records no named round stage.
+    'Venture financing',
 }
 
 
