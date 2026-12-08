@@ -4422,10 +4422,10 @@
       "confidence": 0.89,
       "created_at": "2026-12-08T21:14:35Z",
       "run": "63",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T21:40:04Z",
+      "decision_note": "Rejected: USV portfolio lists Lithos Carbon as its own distinct entry (Seed, 2022). Candidate 'carbon' is a separate record matched only because Lithos Carbon contains the word Carbon; gating confirms no shared identity key (website host or LinkedIn).",
       "evidence_fingerprint": "14d252082c295a3ccbf80a645d944258549697896da0fe0cb0a1dd64f7e43250"
     },
     {
