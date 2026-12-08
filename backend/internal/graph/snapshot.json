@@ -118067,13 +118067,28 @@
       "aliases": [],
       "kind": "startup",
       "name": "GoCardless",
-      "summary": "GoCardless is a bank payments company that lets businesses collect recurring and one-off payments directly from customers' bank accounts via Direct Debit and open banking, across more than 30 countries and eight bank debit schemes. Founded in London in 2011 and backed by investors including GV, it raised roughly $529 million in venture funding. In December 2025 Mollie agreed to acquire GoCardless for €1.05 billion in a mostly stock-based deal; the acquisition closed in September 2026 and GoCardless continues to operate under its own brand as a Mollie company.",
+      "summary": "GoCardless is a bank-payments company for businesses collecting recurring and one-off payments through direct debit and open banking. Founded in London in 2011, GoCardless continues to operate under its own brand after Mollie completed the acquisition in September 2026.",
       "website": "https://gocardless.com",
       "source": "https://www.gv.com/portfolio",
       "founded_year": 2011,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "United Kingdom",
+          "source": "https://gocardless.com/legal/gdpr",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "key": "mollie-acquisition",
+          "label": "Mollie acquisition",
+          "value": "Mollie announced on 1 September 2026 that it had completed the GoCardless acquisition. GoCardless continues to operate under its own brand; the cited completion announcement does not disclose a price. The acquisition is separate from venture funding.",
+          "source": "https://gocardless.com/en-au/blog/mollie-and-gocardless-combine",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -121505,6 +121520,32 @@
     },
     {
       "from": "partner:accel",
+      "to": "startup:gocardless",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.balderton.com/news/gocardless-secures-75-million-series-e-investment-to-open-up-access-to-the-first-global-bank-debit-network/",
+      "round_id": "gocardless-2019-series-e",
+      "validity": {
+        "valid_from": "2019-02-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
       "to": "startup:synthesia",
       "kind": "led_round",
       "description": "Led Series C round",
@@ -123491,6 +123532,32 @@
       "stale": false
     },
     {
+      "from": "partner:bain-capital-ventures",
+      "to": "startup:gocardless",
+      "kind": "led_round",
+      "description": "Led Series F round",
+      "source": "https://www.prnewswire.co.uk/news-releases/uk-fintech-gocardless-raises-95m-funding-889157304.html",
+      "round_id": "gocardless-2020-series-f",
+      "validity": {
+        "valid_from": "2020-12-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:balderton",
       "to": "startup:01health",
       "kind": "listed_in_portfolio",
@@ -123727,6 +123794,58 @@
       "round_id": "attio-2021-seed",
       "validity": {
         "valid_from": "2021-11-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:balderton",
+      "to": "startup:gocardless",
+      "kind": "participated_in",
+      "description": "Participated in Series G round",
+      "source": "https://gocardless.com/en-us/blog/gocardless-secures-312m-to-accelerate-growth-in-open-banking",
+      "round_id": "gocardless-2022-series-g",
+      "validity": {
+        "valid_from": "2022-02-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:balderton",
+      "to": "startup:gocardless",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.balderton.com/news/gocardless-secures-75-million-series-e-investment-to-open-up-access-to-the-first-global-bank-debit-network/",
+      "round_id": "gocardless-2019-series-e",
+      "validity": {
+        "valid_from": "2019-02-18",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -133337,6 +133456,32 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:gocardless",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.balderton.com/news/gocardless-secures-75-million-series-e-investment-to-open-up-access-to-the-first-global-bank-debit-network/",
+      "round_id": "gocardless-2019-series-e",
+      "validity": {
+        "valid_from": "2019-02-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -402463,6 +402608,53 @@
       ]
     },
     {
+      "startup_id": "startup:gocardless",
+      "id": "gocardless-2019-series-e",
+      "stage": "Series E",
+      "stage_normalised": "Series E",
+      "announced_on": "2019-02-18",
+      "amount_text": "$75 million reported (currency not explicit in reviewed releases)",
+      "source": "https://www.balderton.com/news/gocardless-secures-75-million-series-e-investment-to-open-up-access-to-the-first-global-bank-debit-network/",
+      "note": "Balderton provides the announcement date. The issuer identifies Adams Street Partners, GV and Salesforce Ventures as leading new investors, and names Accel, Balderton Capital, Notion Capital and Passion Capital. The $123 million mentioned by the issuer is cumulative, not this round: https://gocardless.com/blog/announcing-75m-series-e-investment.",
+      "participants": [
+        "Adams Street Partners",
+        "GV",
+        "Salesforce Ventures",
+        "Accel",
+        "Balderton Capital",
+        "Notion Capital",
+        "Passion Capital"
+      ]
+    },
+    {
+      "startup_id": "startup:gocardless",
+      "id": "gocardless-2020-series-f",
+      "stage": "Series F",
+      "stage_normalised": "Series F",
+      "announced_on": "2020-12-17",
+      "amount": 95000000,
+      "currency": "USD",
+      "amount_text": "US$95 million at announcement",
+      "source": "https://www.prnewswire.co.uk/news-releases/uk-fintech-gocardless-raises-95m-funding-889157304.html",
+      "note": "Issuer-distributed announcement. Groupay’s original equity Form D reports US$95,000,018 sold (first sale 15 December, not the announcement date): https://www.sec.gov/Archives/edgar/data/1560442/000156044220000003/xslFormDX01/primary_doc.xml. A later amendment reports US$105,000,028 for the same offering; it is not a second round and the difference is not added to the announced snapshot: https://www.sec.gov/Archives/edgar/data/1560442/000156044221000001/xslFormDX01/primary_doc.xml.",
+      "lead_investor": "Bain Capital Ventures"
+    },
+    {
+      "startup_id": "startup:gocardless",
+      "id": "gocardless-2022-series-g",
+      "stage": "Series G",
+      "stage_normalised": "Series G",
+      "announced_on": "2022-02-08",
+      "amount_text": "US$312 million announced; US$192 million first close",
+      "source": "https://gocardless.com/en-us/blog/gocardless-secures-312m-to-accelerate-growth-in-open-banking",
+      "note": "The issuer’s release states US$192 million had closed and the remainder was subject to regulatory approvals. The FY2022 GoCardless Ltd strategic report says parent Groupay raised $306.0 million at close (https://find-and-update.company-information.service.gov.uk/company/07495895/filing-history/MzM2ODA2OTAxMmFkaXF6a2N4/document#page=7); the SEC amendment reports US$257,128,283 sold under that filing (https://www.sec.gov/Archives/edgar/data/1560442/000156044222000002/xslFormDX01/primary_doc.xml). The sources do not reconcile those amounts or their scopes, so the event is not comparable. Balderton also confirmed participation: https://www.balderton.com/news/gocardless-joins-tech-unicorns-as-it-secures-312m-to-accelerate-growth-in-open-banking/.",
+      "lead_investor": "Permira",
+      "participants": [
+        "BlackRock Private Equity Partners",
+        "Balderton Capital"
+      ]
+    },
+    {
       "startup_id": "startup:goterra",
       "id": "goterra-2018-seed",
       "stage": "Seed",
@@ -406422,6 +406614,27 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:gocardless",
+      "title": "GoCardless — Series G",
+      "url": "https://gocardless.com/en-us/blog/gocardless-secures-312m-to-accelerate-growth-in-open-banking",
+      "published_on": "2022-02-08",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:gocardless",
+      "title": "GoCardless — Series E",
+      "url": "https://www.balderton.com/news/gocardless-secures-75-million-series-e-investment-to-open-up-access-to-the-first-global-bank-debit-network/",
+      "published_on": "2019-02-18",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:gocardless",
+      "title": "GoCardless — Series F",
+      "url": "https://www.prnewswire.co.uk/news-releases/uk-fintech-gocardless-raises-95m-funding-889157304.html",
+      "published_on": "2020-12-17",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:goterra",
       "title": "LegalVision transaction credentials: Goterra Seed and Series A",
       "url": "https://img.legalvision.com.au/wp-content/uploads/2022/09/01194909/Capital-Raising-Capability-Statement.pdf",
@@ -407613,6 +407826,7 @@
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Perennial Partners' for round emesent-2022-series-a (Emesent) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Permira' for round gocardless-2022-series-g (GoCardless) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Point Nine' for round attio-2021-seed (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Point Nine' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Prosperity7 Ventures' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; led_round edge skipped",
@@ -407716,6 +407930,7 @@
     "participant 'Activant' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Activate Capital' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Adage Capital Management' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Adams Street Partners' for round gocardless-2019-series-e (GoCardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Adams Street' for round arctic-wolf-2018-series-c (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Adcock Private Equity' for round skykraft-2021-december-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
     "participant 'Admiralty Capital Group' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
@@ -407794,6 +408009,7 @@
     "participant 'Black Sheep Capital' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackFin Capital Partners' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackFin Capital Partners' for round agicap-2021-series-b (Agicap) has no matching partner lead; participated_in edge skipped",
+    "participant 'BlackRock Private Equity Partners' for round gocardless-2022-series-g (GoCardless) has no matching partner lead; participated_in edge skipped",
     "participant 'BlackRock' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Bling Capital' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round cloudbees-2014-series-c (CloudBees) has no matching partner lead; participated_in edge skipped",
@@ -407977,6 +408193,7 @@
     "participant 'GV' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
+    "participant 'GV' for round gocardless-2019-series-e (GoCardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Garuda Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
     "participant 'Gates Foundation' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Generation Investment Management' for round andela-2021-series-e (Andela) has no matching partner lead; participated_in edge skipped",
@@ -408193,6 +408410,7 @@
     "participant 'Nexxus Capital Management' for round cohere-2025-september-second-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Nissan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Not Boring' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
+    "participant 'Notion Capital' for round gocardless-2019-series-e (GoCardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -408224,6 +408442,7 @@
     "participant 'PSP Investments' for round cohere-2025-august-funding (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Palm Drive Ventures' for round boom-supersonic-2017-series-a (Boom Supersonic) has no matching partner lead; participated_in edge skipped",
     "participant 'Passion Capital' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Passion Capital' for round gocardless-2019-series-e (GoCardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Paul Forster' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Pear VC' for round cardless-2025-series-c (Cardless) has no matching partner lead; participated_in edge skipped",
