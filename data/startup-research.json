@@ -70521,7 +70521,7 @@
       "website": "https://www.gobble.com"
     },
     {
-      "description": "GoCardless is a bank payments company that lets businesses collect recurring and one-off payments directly from customers' bank accounts via Direct Debit and open banking, across more than 30 countries and eight bank debit schemes. Founded in London in 2011 and backed by investors including GV, it raised roughly $529 million in venture funding. In December 2025 Mollie agreed to acquire GoCardless for €1.05 billion in a mostly stock-based deal; the acquisition closed in September 2026 and GoCardless continues to operate under its own brand as a Mollie company.",
+      "description": "GoCardless is a bank-payments company for businesses collecting recurring and one-off payments through direct debit and open banking. Founded in London in 2011, GoCardless continues to operate under its own brand after Mollie completed the acquisition in September 2026.",
       "founded_year": 2011,
       "founders": [
         {
@@ -70542,7 +70542,69 @@
       "name": "GoCardless",
       "reviewed_at": "2026-12-08",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://gocardless.com"
+      "website": "https://gocardless.com",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "United Kingdom",
+          "source": "https://gocardless.com/legal/gdpr",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "key": "mollie-acquisition",
+          "label": "Mollie acquisition",
+          "value": "Mollie announced on 1 September 2026 that it had completed the GoCardless acquisition. GoCardless continues to operate under its own brand; the cited completion announcement does not disclose a price. The acquisition is separate from venture funding.",
+          "source": "https://gocardless.com/en-au/blog/mollie-and-gocardless-combine",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "gocardless-2019-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2019-02-18",
+          "amount_text": "$75 million reported (currency not explicit in reviewed releases)",
+          "source": "https://www.balderton.com/news/gocardless-secures-75-million-series-e-investment-to-open-up-access-to-the-first-global-bank-debit-network/",
+          "note": "Balderton provides the announcement date. The issuer identifies Adams Street Partners, GV and Salesforce Ventures as leading new investors, and names Accel, Balderton Capital, Notion Capital and Passion Capital. The $123 million mentioned by the issuer is cumulative, not this round: https://gocardless.com/blog/announcing-75m-series-e-investment.",
+          "participants": [
+            "Adams Street Partners",
+            "GV",
+            "Salesforce Ventures",
+            "Accel",
+            "Balderton Capital",
+            "Notion Capital",
+            "Passion Capital"
+          ]
+        },
+        {
+          "id": "gocardless-2020-series-f",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2020-12-17",
+          "amount": 95000000,
+          "currency": "USD",
+          "amount_text": "US$95 million at announcement",
+          "source": "https://www.prnewswire.co.uk/news-releases/uk-fintech-gocardless-raises-95m-funding-889157304.html",
+          "note": "Issuer-distributed announcement. Groupay’s original equity Form D reports US$95,000,018 sold (first sale 15 December, not the announcement date): https://www.sec.gov/Archives/edgar/data/1560442/000156044220000003/xslFormDX01/primary_doc.xml. A later amendment reports US$105,000,028 for the same offering; it is not a second round and the difference is not added to the announced snapshot: https://www.sec.gov/Archives/edgar/data/1560442/000156044221000001/xslFormDX01/primary_doc.xml.",
+          "lead_investor": "Bain Capital Ventures"
+        },
+        {
+          "id": "gocardless-2022-series-g",
+          "stage": "Series G",
+          "stage_normalised": "Series G",
+          "announced_on": "2022-02-08",
+          "amount_text": "US$312 million announced; US$192 million first close",
+          "source": "https://gocardless.com/en-us/blog/gocardless-secures-312m-to-accelerate-growth-in-open-banking",
+          "note": "The issuer’s release states US$192 million had closed and the remainder was subject to regulatory approvals. The FY2022 GoCardless Ltd strategic report says parent Groupay raised $306.0 million at close (https://find-and-update.company-information.service.gov.uk/company/07495895/filing-history/MzM2ODA2OTAxMmFkaXF6a2N4/document#page=7); the SEC amendment reports US$257,128,283 sold under that filing (https://www.sec.gov/Archives/edgar/data/1560442/000156044222000002/xslFormDX01/primary_doc.xml). The sources do not reconcile those amounts or their scopes, so the event is not comparable. Balderton also confirmed participation: https://www.balderton.com/news/gocardless-joins-tech-unicorns-as-it-secures-312m-to-accelerate-growth-in-open-banking/.",
+          "lead_investor": "Permira",
+          "participants": [
+            "BlackRock Private Equity Partners",
+            "Balderton Capital"
+          ]
+        }
+      ]
     },
     {
       "description": "Going Merry was a free financial aid platform that let students match to and apply for scholarships, institutional aid and government grants through a single application, and was used by students at over 50% of US high schools. Earnest, a subsidiary of Navient, acquired Going Merry in September 2021 for an undisclosed price and operated it as Going Merry by Earnest. Earnest shut the platform down in March 2026, ending new applications after 5 March 2026.",
