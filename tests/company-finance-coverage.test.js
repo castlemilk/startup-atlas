@@ -442,3 +442,25 @@ test('Alluxio separates its old company and project names and only charts new ca
   assert.equal(rounds.at(-1).lead_investor, 'Hillhouse Capital');
   assert.deepEqual(inventory(graph).get(id).currencies, ['USD']);
 });
+
+test('Checkr keeps filing-event dates distinct from announcement dates', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const id = 'startup:checkr';
+  const company = filterCompanies(graph.entities, indexCompanies(graph), {countries:['US']})
+    .find(entity => entity.id === id);
+  assert.ok(company);
+  assert.equal(company.socials.length, 4);
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === id);
+  assert.equal(rounds.length, 5);
+  const firstSale = rounds.find(round => round.id === 'checkr-2022-series-e-1');
+  assert.deepEqual([firstSale.amount, firstSale.currency, firstSale.event_on],
+    [119999991, 'USD', '2022-04-01']);
+  assert.match(firstSale.event_on_source, /000192309622000001/);
+  assert.ok(!firstSale.announced_on && !comparableEvent(firstSale, 'funding'));
+  const seriesC = rounds.find(round => round.id === 'checkr-2018-series-c');
+  assert.equal(seriesC.event_on, '2018');
+  assert.ok(!seriesC.announced_on && !comparableEvent(seriesC, 'funding'));
+  assert.deepEqual(rounds.filter(round => comparableEvent(round, 'funding'))
+    .map(round => [round.announced_on, round.amount, round.currency]),
+    [['2019-09-18', 160000000, 'USD'], ['2021-09-01', 250000000, 'USD']]);
+});

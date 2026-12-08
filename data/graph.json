@@ -75683,8 +75683,41 @@
       "founded_year": 2014,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://checkr.com/resources/articles/checkr-launches-profiles",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/checkr-com/",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/checkrio/",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/checkrinc",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCwu9nbqKG-KH7mRdblq4e3g",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -81824,6 +81857,110 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://checkr.com/blog/checkr-raises-160-million-in-series-d-funding",
+      "round_id": "checkr-2019-series-d",
+      "validity": {
+        "valid_from": "2019-09-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+      "round_id": "checkr-2021-series-e",
+      "validity": {
+        "valid_from": "2021-09-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://checkr.com/blog/weve-raised-100-million-to-help-more-companies-accelerate-hiring",
+      "round_id": "checkr-2018-series-c",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.accel.com/companies/checkr",
+      "round_id": "checkr-2014-series-a",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -88541,6 +88678,58 @@
     },
     {
       "from": "partner:ivp",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://checkr.com/blog/checkr-raises-160-million-in-series-d-funding",
+      "round_id": "checkr-2019-series-d",
+      "validity": {
+        "valid_from": "2019-09-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+      "round_id": "checkr-2021-series-e",
+      "validity": {
+        "valid_from": "2021-09-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:ivp",
       "to": "startup:uipath",
       "kind": "participated_in",
       "description": "Participated in Series F round",
@@ -88626,6 +88815,32 @@
       "round_id": "abridge-2025-series-e",
       "validity": {
         "valid_from": "2025-06-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:khosla",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+      "round_id": "checkr-2021-series-e",
+      "validity": {
+        "valid_from": "2021-09-01",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -97832,6 +98047,84 @@
       "round_id": "boom-supersonic-2025-darsana-series-b",
       "validity": {
         "valid_from": "2025-12-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:y-combinator",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://checkr.com/blog/checkr-raises-160-million-in-series-d-funding",
+      "round_id": "checkr-2019-series-d",
+      "validity": {
+        "valid_from": "2019-09-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:y-combinator",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+      "round_id": "checkr-2021-series-e",
+      "validity": {
+        "valid_from": "2021-09-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:y-combinator",
+      "to": "startup:checkr",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://checkr.com/blog/weve-raised-100-million-to-help-more-companies-accelerate-hiring",
+      "round_id": "checkr-2018-series-c",
+      "validity": {
+        "valid_from": null,
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -263881,6 +264174,93 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:checkr",
+      "id": "checkr-2014-series-a",
+      "event_on": "2014",
+      "event_on_source": "https://www.accel.com/companies/checkr",
+      "stage": "Series A",
+      "source": "https://www.accel.com/companies/checkr",
+      "note": "Accel confirms its initial investment was the 2014 Series A. The Stanford case summary reports $9 million (https://www.gsb.stanford.edu/faculty-research/case-studies/checkr); no exact announcement day or explicit original currency was verified.",
+      "amount_text": "$9 million as reported in Stanford case summary",
+      "participants": [
+        "Accel"
+      ],
+      "stage_normalised": "Series A"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "id": "checkr-2018-series-c",
+      "event_on": "2018",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1738486/000173848618000002/xslFormDX01/primary_doc.xml",
+      "stage": "Series C",
+      "source": "https://checkr.com/blog/weve-raised-100-million-to-help-more-companies-accelerate-hiring",
+      "note": "The issuer announced the $100 million Series C; its republished article carries a 2020 metadata date. The 2018 Form D records an April 10 first sale and $99,999,996 USD offered, with $77,981,464 sold at filing. No original announcement day or final proceeds verified. https://www.sec.gov/Archives/edgar/data/1738486/000173848618000002/xslFormDX01/primary_doc.xml",
+      "amount_text": "US$100 million announced; US$77,981,464 sold as of the 2018 Form D",
+      "lead_investor": "T. Rowe Price Associates",
+      "participants": [
+        "Accel",
+        "Y Combinator"
+      ],
+      "stage_normalised": "Series C"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "id": "checkr-2019-series-d",
+      "stage": "Series D",
+      "source": "https://checkr.com/blog/checkr-raises-160-million-in-series-d-funding",
+      "note": "Amount is the issuer's headline, dated September 18 in its page metadata. The Form D corroborates USD and reports $160,624,734 sold of $174,999,999 offered at filing. The remaining offer is not separately counted. https://www.sec.gov/Archives/edgar/data/1738486/000173848619000001/xslFormDX01/primary_doc.xml",
+      "announced_on": "2019-09-18",
+      "amount": 160000000,
+      "currency": "USD",
+      "amount_text": "US$160 million as announced",
+      "lead_investor": "T. Rowe Price Associates",
+      "participants": [
+        "BOND",
+        "Coatue",
+        "Accel",
+        "Y Combinator",
+        "IVP"
+      ],
+      "stage_normalised": "Series D"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "id": "checkr-2021-series-e",
+      "stage": "Series E",
+      "source": "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+      "note": "Issuer's rounded round amount, excluding the reported $4.6 billion valuation and $550 million cumulative figure. Its Form D records $249,999,966 USD sold and none remaining. https://www.sec.gov/Archives/edgar/data/1738486/000173848621000002/xslFormDX01/primary_doc.xml",
+      "announced_on": "2021-09-01",
+      "amount": 250000000,
+      "currency": "USD",
+      "amount_text": "US$250 million as announced",
+      "lead_investor": "Durable Capital Partners",
+      "participants": [
+        "Fidelity Management & Research Company LLC",
+        "Franklin Templeton",
+        "BOND",
+        "Khosla Ventures",
+        "IVP",
+        "T. Rowe Price",
+        "Coatue",
+        "Accel",
+        "Y Combinator"
+      ],
+      "stage_normalised": "Series E"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "id": "checkr-2022-series-e-1",
+      "event_on": "2022-04-01",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/xslFormDX01/primary_doc.xml",
+      "stage": "Series E extension",
+      "source": "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/xslFormDX01/primary_doc.xml",
+      "note": "Checkr Group's Form D explicitly identifies Series E-1 preferred and reports US$119,999,991 sold and none remaining. April 1 is first sale and April 14 filing, not a verified announcement day. Investor identities and valuation not stated.",
+      "amount": 119999991,
+      "currency": "USD",
+      "amount_text": "US$119,999,991 in Series E-1 preferred sold",
+      "stage_normalised": "Series E"
+    },
+    {
       "startup_id": "startup:co-connect-app",
       "id": "co-connect-app-2022-wa-innovation-booster-grant",
       "stage": "Grant award (non-equity)",
@@ -267783,6 +268163,41 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:checkr",
+      "title": "Checkr — Series D",
+      "url": "https://checkr.com/blog/checkr-raises-160-million-in-series-d-funding",
+      "published_on": "2019-09-18",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "title": "Checkr — Series E",
+      "url": "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+      "published_on": "2021-09-01",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "title": "Checkr — Series C",
+      "url": "https://checkr.com/blog/weve-raised-100-million-to-help-more-companies-accelerate-hiring",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "title": "Checkr — Series A",
+      "url": "https://www.accel.com/companies/checkr",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:checkr",
+      "title": "Checkr — Series E extension",
+      "url": "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/xslFormDX01/primary_doc.xml",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:co-connect-app",
       "title": "Google selects Co Connect App for its 2026 Australia and New Zealand AI accelerator",
       "url": "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/",
@@ -269514,6 +269929,7 @@
     "lead_investor 'DST Global' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round revolut-2018-series-c (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Darsana Capital Partners' for round boom-supersonic-2025-darsana-series-b (Boom Supersonic) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Durable Capital Partners' for round checkr-2021-series-e (Checkr) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ETF Partners' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Earlybird Venture Capital' for round aiven-2019-series-a (Aiven) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Eclipse' for round wayve-2026-series-d (Wayve) has no matching partner lead; led_round edge skipped",
@@ -269613,6 +270029,8 @@
     "lead_investor 'Summit Peak Ventures' for round cyble-2023-series-b (Cyble) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sway Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'T. Rowe Price Associates' for round checkr-2018-series-c (Checkr) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'T. Rowe Price Associates' for round checkr-2019-series-d (Checkr) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round aidoc-2022-series-d (Aidoc) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round revolut-2020-series-d (Revolut) has no matching partner lead; led_round edge skipped",
@@ -269718,6 +270136,8 @@
     "participant 'Aura Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
+    "participant 'BOND' for round checkr-2019-series-d (Checkr) has no matching partner lead; participated_in edge skipped",
+    "participant 'BOND' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Backbone Angels' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Tech Opportunities' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
@@ -269796,6 +270216,8 @@
     "participant 'Club Investible' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Co Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'Coatue' for round checkr-2019-series-d (Checkr) has no matching partner lead; participated_in edge skipped",
+    "participant 'Coatue' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Common Sense Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
@@ -269858,6 +270280,7 @@
     "participant 'Felicis Ventures' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
+    "participant 'Fidelity Management & Research Company LLC' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
@@ -269870,6 +270293,7 @@
     "participant 'Foresight Australia' for round skykraft-2023-october-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
     "participant 'Founders Circle Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
+    "participant 'Franklin Templeton' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Frist Cressey Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Frst' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
@@ -270241,6 +270665,7 @@
     "participant 'T. Rowe Price Associates' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price Associates, Inc.' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'T. Rowe Price' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'T. Rowe Price' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'TELUS Ventures' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'TEN13' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'TIAA Ventures' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
