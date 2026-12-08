@@ -1,7 +1,7 @@
 // Browser-level treemap and ranked-card checks. Uses the Chrome already installed
 // on the GitHub Actions runner and Node's built-in CDP WebSocket client.
 import assert from 'node:assert/strict';
-import {makeView,formatValue,groupedTreemap,indexCompanyValues,indexTreemapEvidence,tileTicker} from '../dist/treemap-model.js';
+import {makeView,formatValue,groupedTreemap,indexCompanyValues,indexFounders,indexTreemapEvidence,tileTicker} from '../dist/treemap-model.js';
 import {indexCompanies} from '../dist/atlas-exploration.js';
 import {logoFor} from '../dist/logos.js';
 import {readFile} from 'node:fs/promises';
@@ -167,10 +167,15 @@ try {
   assert.equal(await evaluate("new URL(location.href).searchParams.get('view')"),'map');
   assert.equal(await evaluate("document.querySelector('#treemap-chart [data-company=\"startup:psiquantum\"]').closest('.treemap-plot-group').getAttribute('aria-label')"),'Quantum technology');
   assert.match(await text('#treemap-legend'),/Technology type/);
-  assert.deepEqual(await evaluate(`(() => {
-    const mark=document.querySelector('[data-company="startup:cauldron"] .treemap-logo');
-    return [mark.dataset.logoCanvas,getComputedStyle(mark).backgroundColor,getComputedStyle(mark.querySelector('img')).mixBlendMode];
-  })()`),['white','rgba(0, 0, 0, 0)','darken'],'White logo canvases must blend with the tile');
+  const logoCanvasState = slug => evaluate(`(() => {
+    const mark=document.querySelector('#treemap-workspace [data-company="startup:'+ ${JSON.stringify(slug)} +'"] .treemap-logo');
+    const image=mark.querySelector('img'), style=getComputedStyle(image);
+    return [mark.dataset.logoCanvas??null,image.getAttribute('src'),getComputedStyle(mark).backgroundColor,style.mixBlendMode,style.filter];
+  })()`);
+  const transparentMark=await logoCanvasState('cauldron');
+  assert.equal(transparentMark[0],null,'Reviewed transparent logos must not use the opaque canvas treatment');
+  assert.match(transparentMark[1],/\/assets\/logos\/cauldron\.png$/);
+  assert.deepEqual(transparentMark.slice(3),['normal','none']);
   const clippedGroupHeadings=await evaluate(`Array.from(document.querySelectorAll('.treemap-plot-heading')).filter(heading=>{
     const bounds=heading.getBoundingClientRect();
     return Array.from(heading.querySelectorAll('.treemap-group-title > *')).some(label=>{
@@ -272,18 +277,17 @@ try {
   assert.deepEqual(await chartChoices(),['company-value','technology','technology']);
   assert.match(await text('#treemap-summary'),new RegExp(`${values.rows.length} of ${values.filteredCount} matching companies plotted`));
   await verifyAreas(values,true);
-  assert.deepEqual(await evaluate(`(() => {
-    const mark=document.querySelector('#treemap-chart [data-company="startup:canva"] .treemap-logo');
-    const image=getComputedStyle(mark.querySelector('img'));
-    return [mark.dataset.logoCanvas,getComputedStyle(mark).backgroundColor,image.mixBlendMode,image.filter];
-  })()`),['cream','rgba(0, 0, 0, 0)','darken','brightness(1.13)'],'Cream logo canvases must blend with the tile');
+  const reviewedCanva=await logoCanvasState('canva');
+  assert.equal(reviewedCanva[0],null,'The reviewed Canva PNG is not the legacy cream canvas');
+  assert.match(reviewedCanva[1],/\/assets\/logos\/canva\.png$/);
+  assert.deepEqual(reviewedCanva.slice(3),['normal','none']);
   await until(()=>evaluate("document.querySelector('#treemap-chart [data-company=\"startup:revolut\"] .treemap-logo img').getBoundingClientRect().height>100"),'The leading treemap mark should use the available height');
   await screenshot('company-value-desktop.png');
   await click('#treemap-chart [data-company="startup:wise"]');
   assert.match(await text('#treemap-figure-panel'),/Recorded public market cap.*Shares used/s);
   await click('#treemap-chart [data-company="startup:revolut"]');
   const revolut=companyValues.get('startup:revolut');
-  assert.match(await text('#treemap-figure-panel'),/Private valuation.*Completed secondary share sale/s);
+  assert.match(await text('#treemap-figure-panel'),/Private valuation.*Event\s*Secondary/s);
   assert.ok((await text('#treemap-figure-panel')).includes(formatValue(revolut.value,'valuation','USD',false)));
   assert.ok(await evaluate(`Array.from(document.querySelectorAll('#treemap-figure-panel a')).some(a=>a.href===${JSON.stringify(revolut.event.source)})`));
   await command('Emulation.setDeviceMetricsOverride',{width:901,height:680,deviceScaleFactor:1,mobile:false});
@@ -365,7 +369,7 @@ try {
   await navigate('?view=cards&metric=funding');
   assert.equal(await evaluate("['metric','currency','group'].every(name=>!document.querySelector('#treemap-'+name).disabled)"),true,'Loaded funding controls must be available');
   assert.equal(await evaluate("document.querySelector('#treemap-metric').value"),'funding');
-  assert.match(await text('#treemap-board-context'),/event amount/);
+  assert.match(await text('#treemap-board-context'),/amount that can be compared.*not total funding/);
   assert.doesNotMatch(await text('#treemap-board-context'),/USD/);
   assert.ok(await evaluate("document.querySelector('#treemap-currency-field').getClientRects().length"),'Currency selector stays visible when filters collapse');
   const defaultFunding=makeView(snapshot,{metric:'funding',currency:'USD'});
@@ -382,13 +386,6 @@ try {
     ['startup:synthesia','./assets/logos/synthesia.svg'],
     ['startup:culture-amp','./assets/logos/culture-amp.svg'],
     ['startup:quantum-brilliance','./assets/logos/quantum-brilliance.svg'],
-    // Founder portraits are the reviewed card mark for startups with no
-    // logo: indexFounders serves the bundled portrait (own-origin asset
-    // URLs are relativized in web/treemap-model.js, as in graph-artwork).
-    ['startup:q-ctrl','./assets/portraits/michael-j-biercuk.png'],
-    ['startup:canva','./assets/portraits/cameron-adams.png'],
-    ['startup:bugcrowd','./assets/portraits/casey-ellis.png'],
-    ['startup:alloovium','./assets/portraits/cielo-nicolosi.png'],
   ]);
   const expectedFundingCards = defaultFunding.rows.map((row,index)=>({
     id:row.id, rank:String(index+1), amount:formatValue(row.value,'funding',null),
@@ -396,10 +393,15 @@ try {
   }));
   const fundingCards=()=>evaluate(`Array.from(document.querySelectorAll('#treemap-cards [data-company]'), card=>({
     id:card.dataset.company, rank:card.querySelector('.treemap-card-rank').textContent,
-    amount:card.querySelector('.treemap-card-value').textContent, mark:card.querySelector('img')?.getAttribute('src') ?? null
+    amount:card.querySelector('.treemap-card-value').textContent, mark:card.querySelector('.treemap-card-media img')?.getAttribute('src') ?? null
   }))`);
   assert.deepEqual(await fundingCards(),expectedFundingCards);
-  const markSelector = id => `#treemap-cards [data-company="${id}"] img`;
+  const foundersByCompany=indexFounders(snapshot);
+  const photos=[...(foundersByCompany.get('startup:canva')??[])].map(founder=>founder.photo).filter(Boolean);
+  assert.ok(photos.length>0,'The seed company must have reviewed portraits');
+  assert.deepEqual(await evaluate(`[...document.querySelectorAll('#treemap-cards [data-company="startup:canva"] .treemap-founder-circle img')].map(img=>img.getAttribute('src'))`),photos,
+    'Reviewed founder portraits remain distinct from company marks');
+  const markSelector = id => `#treemap-cards [data-company="${id}"] .treemap-card-media img`;
   const loadFundingMarks = async()=>{
     for (const [id,path] of reviewedFundingMarks) {
       await until(()=>evaluate(`(()=>{const img=document.querySelector(${JSON.stringify(markSelector(id))});
@@ -408,7 +410,7 @@ try {
     }
   };
   await loadFundingMarks();
-  const textOnlyCards = await evaluate(`[...document.querySelectorAll('#treemap-cards [data-company]')].filter(card=>!card.querySelector('img')).map(card=>({
+  const textOnlyCards = await evaluate(`[...document.querySelectorAll('#treemap-cards [data-company]')].filter(card=>!card.querySelector('.treemap-card-media img')).map(card=>({
     id:card.dataset.company, name:card.querySelector('.treemap-card-word').textContent,
     repeatedName:card.querySelector('.treemap-card-name').getClientRects().length>0,
     initials:!!card.querySelector('.treemap-logo')
@@ -472,7 +474,8 @@ try {
   assert.equal(await evaluate("document.querySelector('#treemap-chart').hidden"),false);
   await navigate('?metric=companies&view=cards');
   assert.equal(await evaluate("document.querySelector('#treemap-cards').hidden"),false);
-  assert.doesNotMatch(await text('#treemap-cards'),/(USD|AUD) \d/);
+  assert.equal(await evaluate("document.querySelectorAll('#treemap-cards .treemap-card-value').length"),0,
+    'Count cards must not show plotted currency amounts; company descriptions may mention money');
   assert.equal(await evaluate("document.querySelectorAll('#treemap-cards .treemap-card-rank').length"),0);
   await evaluate("globalThis.cardLogoUnderTest=document.querySelector('#treemap-cards img[src*=revolut]')");
   await until(()=>evaluate("cardLogoUnderTest?.naturalWidth>0&&!cardLogoUnderTest.hidden&&cardLogoUnderTest.getBoundingClientRect().height>=100"),'Cards must display available bundled logos at card scale');
@@ -551,8 +554,8 @@ try {
   assert.equal(await text('#treemap-detail h2'),'PsiQuantum');
   await click('#treemap-share');
   await until(()=>evaluate("document.querySelector('#treemap-share-status').textContent.trim().length>0"),'Sharing did not report copy success or its browser-address fallback');
-  await evaluate("(()=>{const e=document.querySelector('#treemap-query');e.value='no company matches this';e.dispatchEvent(new Event('input',{bubbles:true}));})()");
-  assert.equal((await cardIds()).length,0);
+  await evaluate("(()=>{const e=document.querySelector('#treemap-query');e.value='zzqxvjqzzzvqxjqzzqxvj';e.dispatchEvent(new Event('input',{bubbles:true}));})()");
+  await until(async()=>!(await cardIds()).length,'An unmatched synthetic query must show the empty state');
   assert.match(await text('#treemap-cards'),/No (?:comparable )?companies/);
   await evaluate("(()=>{const e=document.querySelector('#treemap-query');e.value='';e.dispatchEvent(new Event('input',{bubbles:true}));})()");
   assert.deepEqual(await cardIds(),funding.rows.map(row=>row.id));
@@ -824,12 +827,27 @@ try {
   assert.equal((await params()).selected,undefined);
   assert.equal(await text('[data-atlas-panel="compare"]'),'Compare');
   assert.deepEqual(await chartChoices(),defaultChoices);
+  // Exercise the old opaque-logo branch against a hermetic graph fixture.
+  // It no longer describes the reviewed transparent Cauldron image in production.
+  const opaqueLogoFixtures=[
+    ['cauldron','https://cdn.prod.website-files.com/606fb05b65b92b81e55c6d25/64257e22d4819ad5c47dfe76_Portfolio-Cauldron-Logo-Lrg.jpg','white','none'],
+    ['canva','https://cdn.prod.website-files.com/65dd072aa7402b211d7d6ccf/65deeccca712cb796025a2bd_Canva.png','cream','brightness(1.13)'],
+  ];
+  const fixtureUrls=new Map(opaqueLogoFixtures.map(([slug,url])=>['startup:'+slug,url]));
+  markFixture=JSON.stringify({...snapshot,entities:snapshot.entities.map(entity=>fixtureUrls.has(entity.id)
+    ? {...entity,logo:fixtureUrls.get(entity.id)} : entity)});
+  await command('Network.setBlockedURLs',{urls:['*atlas.sqlite*',...fixtureUrls.values()]});
+  for(const [slug,url,canvas,filter] of opaqueLogoFixtures){
+    await navigate('?metric=company-value&q='+slug);
+    assert.deepEqual(await logoCanvasState(slug),[canvas,url,'rgba(0, 0, 0, 0)','darken',filter],
+      'Opaque '+canvas+' logo fallback must retain its blend mode');
+  }
   markFixture=undefined;
   await command('Network.setBlockedURLs',{urls:[]});
 
 
   assert.deepEqual(exceptions,[],'Treemap must not raise unhandled JavaScript exceptions');
-  assert.deepEqual(unmappedExternalRequests(session,snapshot.entities.map(entity=>entity.logo)),[],'Treemap resources must remain self-hosted apart from sourced entity image URLs');
+  assert.deepEqual(unmappedExternalRequests(session,[...snapshot.entities.map(entity=>entity.logo),...fixtureUrls.values()]),[],'Treemap resources must remain self-hosted apart from sourced entity image URLs');
   console.log('Treemap phase timings:',JSON.stringify(transport.timings.summary()));
   console.log('Treemap browser checks passed: proportional views, Company value basis and evidence, public market cap, technology grouping, ranked cards, currencies, source caveats, country and city drilldown, independent colour, excluded selection and comparison, keyboard/profile navigation, desktop/mobile, SQLite/JSON fallback and unavailable state.');
 } catch(error) {
