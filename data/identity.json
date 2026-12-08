@@ -71529,14 +71529,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
-    "startup:dgraph-labs": {
-      "name": "Dgraph Labs",
+    "startup:dgraph": {
+      "name": "Dgraph",
       "kind": "startup",
       "aliases": [],
       "identity_key": null,
       "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "updated_at": "2026-12-08T22:39:20Z",
+      "merged_into": "startup:dgraph-labs"
+    },
+    "startup:dgraph-labs": {
+      "name": "Dgraph Labs",
+      "kind": "startup",
+      "aliases": [
+        "Dgraph"
+      ],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [
+        "startup:dgraph"
+      ],
+      "updated_at": "2026-12-08T22:39:20Z"
     },
     "startup:dharma": {
       "name": "Dharma",
@@ -72789,14 +72803,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:eesel": {
+      "name": "Eesel",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T22:39:20Z",
+      "merged_into": "startup:eesel-ai"
+    },
     "startup:eesel-ai": {
       "name": "eesel AI",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Eesel"
+      ],
       "identity_key": "eesel.ai",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:eesel"
+      ],
+      "updated_at": "2026-12-08T22:39:20Z"
     },
     "startup:effectiv": {
       "name": "Effectiv",
@@ -74418,14 +74446,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
-    "startup:farcaster-merkle-manufactory": {
-      "name": "Farcaster (Merkle Manufactory)",
+    "startup:farcaster": {
+      "name": "Farcaster",
       "kind": "startup",
       "aliases": [],
       "identity_key": null,
       "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "updated_at": "2026-12-08T22:39:20Z",
+      "merged_into": "startup:farcaster-merkle-manufactory"
+    },
+    "startup:farcaster-merkle-manufactory": {
+      "name": "Farcaster (Merkle Manufactory)",
+      "kind": "startup",
+      "aliases": [
+        "Farcaster"
+      ],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [
+        "startup:farcaster"
+      ],
+      "updated_at": "2026-12-08T22:39:20Z"
     },
     "startup:farmraise": {
       "name": "FarmRaise",
@@ -74989,11 +75031,25 @@
     "startup:fiverr": {
       "name": "Fiverr",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Fiverr Ipo"
+      ],
       "identity_key": "fiverr.com",
       "identity_basis": "website-host",
+      "merged_from": [
+        "startup:fiverr-ipo"
+      ],
+      "updated_at": "2026-12-08T22:39:20Z"
+    },
+    "startup:fiverr-ipo": {
+      "name": "Fiverr Ipo",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "updated_at": "2026-12-08T22:39:20Z",
+      "merged_into": "startup:fiverr"
     },
     "startup:fivestars": {
       "name": "Fivestars",
@@ -75559,14 +75615,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
-    "startup:forage-formerly-insidesherpa": {
-      "name": "Forage (formerly InsideSherpa)",
+    "startup:forage": {
+      "name": "Forage",
       "kind": "startup",
       "aliases": [],
       "identity_key": null,
       "identity_basis": "name-only",
       "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "updated_at": "2026-12-08T22:39:20Z",
+      "merged_into": "startup:forage-formerly-insidesherpa"
+    },
+    "startup:forage-formerly-insidesherpa": {
+      "name": "Forage (formerly InsideSherpa)",
+      "kind": "startup",
+      "aliases": [
+        "Forage"
+      ],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [
+        "startup:forage"
+      ],
+      "updated_at": "2026-12-08T22:39:20Z"
     },
     "startup:fordefi": {
       "name": "Fordefi",
@@ -78697,6 +78767,26 @@
       ]
     },
     {
+      "from": "startup:dgraph",
+      "to": "startup:dgraph-labs",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T22:39:20Z",
+      "aliases_added": [
+        "Dgraph"
+      ]
+    },
+    {
+      "from": "startup:eesel",
+      "to": "startup:eesel-ai",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T22:39:20Z",
+      "aliases_added": [
+        "Eesel"
+      ]
+    },
+    {
       "from": "startup:enable-the-next-intelligence-leap-zabidou-the-ultra-vision-ai-platform-for-heavy-industries",
       "to": "startup:zabidou",
       "basis": "name-similarity",
@@ -78707,6 +78797,16 @@
       ]
     },
     {
+      "from": "startup:farcaster",
+      "to": "startup:farcaster-merkle-manufactory",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T22:39:20Z",
+      "aliases_added": [
+        "Farcaster"
+      ]
+    },
+    {
       "from": "startup:feed-10-billion-people-cauldron-industrial-scale-bio-manufacturing-unlocked",
       "to": "startup:cauldron",
       "basis": "name-similarity",
@@ -78714,6 +78814,26 @@
       "decided_at": "2026-11-23T10:45:38Z",
       "aliases_added": [
         "Feed 10 Billion People Cauldron Industrial Scale Bio Manufacturing Unlocked"
+      ]
+    },
+    {
+      "from": "startup:fiverr-ipo",
+      "to": "startup:fiverr",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T22:39:20Z",
+      "aliases_added": [
+        "Fiverr Ipo"
+      ]
+    },
+    {
+      "from": "startup:forage",
+      "to": "startup:forage-formerly-insidesherpa",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T22:39:20Z",
+      "aliases_added": [
+        "Forage"
       ]
     },
     {
