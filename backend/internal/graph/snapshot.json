@@ -81925,7 +81925,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       },
       "first_seen": "2026-11-23",
@@ -81951,7 +81951,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       },
       "first_seen": "2026-11-23",
@@ -98126,7 +98126,7 @@
       "validity": {
         "valid_from": null,
         "valid_to": null,
-        "status": "unknown",
+        "status": "historical",
         "superseded_by": null
       },
       "first_seen": "2026-11-23",
@@ -264176,6 +264176,8 @@
     {
       "startup_id": "startup:checkr",
       "id": "checkr-2014-series-a",
+      "event_on": "2014",
+      "event_on_source": "https://www.accel.com/companies/checkr",
       "stage": "Series A",
       "source": "https://www.accel.com/companies/checkr",
       "note": "Accel confirms its initial investment was the 2014 Series A. The Stanford case summary reports $9 million (https://www.gsb.stanford.edu/faculty-research/case-studies/checkr); no exact announcement day or explicit original currency was verified.",
@@ -264188,6 +264190,8 @@
     {
       "startup_id": "startup:checkr",
       "id": "checkr-2018-series-c",
+      "event_on": "2018",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1738486/000173848618000002/xslFormDX01/primary_doc.xml",
       "stage": "Series C",
       "source": "https://checkr.com/blog/weve-raised-100-million-to-help-more-companies-accelerate-hiring",
       "note": "The issuer announced the $100 million Series C; its republished article carries a 2020 metadata date. The 2018 Form D records an April 10 first sale and $99,999,996 USD offered, with $77,981,464 sold at filing. No original announcement day or final proceeds verified. https://www.sec.gov/Archives/edgar/data/1738486/000173848618000002/xslFormDX01/primary_doc.xml",
@@ -264246,6 +264250,8 @@
     {
       "startup_id": "startup:checkr",
       "id": "checkr-2022-series-e-1",
+      "event_on": "2022-04-01",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/xslFormDX01/primary_doc.xml",
       "stage": "Series E extension",
       "source": "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/xslFormDX01/primary_doc.xml",
       "note": "Checkr Group's Form D explicitly identifies Series E-1 preferred and reports US$119,999,991 sold and none remaining. April 1 is first sale and April 14 filing, not a verified announcement day. Investor identities and valuation not stated.",
