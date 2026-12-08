@@ -29,6 +29,8 @@ The batch uses an exact `identity_snapshot` for deduplication against the overla
 | --- | --- |
 | `company_profile_packet` | One ready company's saved crawler packet. The existing replay validates page scope and timestamps. Supported observations stage candidates and preserve references to the original packet. |
 | `early_investment_manifest` | A manifest for the existing SEC and attributed-observation adapter with its original digest-bound captures. The startup ID must match the current hosted readback for that company. |
+
+The offline Form D report preserves Item 13's optional `sales_amount_clarification` beside `offered` and `sold` (including for reviewed JSON excerpts). Read it before treating a total as new financing: it can describe previously issued instruments or other amounts already included. An absent note does not establish fresh proceeds. These inputs remain review-only; the adapter does not derive new cash, a named round, or a currency from a clarification.
 | `published_readback` | The current hosted startup-tool response with both revisions matching the batch, including the exact startup and its relationships, related entities, funding rows and articles. Capture it separately from the graph identity snapshot. |
 | `identity_alias` | One reviewed alternate name and website for the same canonical ID. Supply `version`, `name`, `revision`, `startup_id`, `alias_name`, `alias_website`, `source_url`, `retrieved_at`, and `support`. Use an official source that attests the names and any alternate website. |
 | `publication_claim` | A typed receipt tying an interpreted hosted value to its exact field and cited subject. |

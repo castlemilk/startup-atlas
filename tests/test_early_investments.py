@@ -251,6 +251,54 @@ class EarlyInvestmentTests(unittest.TestCase):
         self.assertEqual(filed['offered'], {'as_stated': 'Indefinite', 'number': None, 'currency': None})
         self.assertEqual(filed['sold'], {'as_stated': '0', 'number': '0', 'currency': None})
 
+    def test_crusoe_shaped_xml_keeps_disclosed_prior_safe_amount_qualification(self):
+        # Reconstructed parser fixture from the reviewed Series F record:
+        # https://www.sec.gov/Archives/edgar/data/1924674/000192467426000002/xslFormDX01/primary_doc.xml
+        # This is not the actual filing; issuer and date use the test defaults.
+        raw = b'''<edgarSubmission xmlns="http://www.sec.gov/edgar/formd">
+          <submissionType>D</submissionType><testOrLive>LIVE</testOrLive>
+          <primaryIssuer><cik>2070804</cik><entityName>PsiQuantum, Corp.</entityName></primaryIssuer>
+          <offeringData>
+            <typeOfFiling><dateOfFirstSale><value>2025-05-15</value></dateOfFirstSale></typeOfFiling>
+            <typesOfSecuritiesOffered><isEquityType>true</isEquityType></typesOfSecuritiesOffered>
+            <offeringSalesAmounts><totalOfferingAmount>3901017922</totalOfferingAmount>
+              <totalAmountSold>3108543889</totalAmountSold>
+              <clarificationOfResponse>Offered and sold amounts include
+                previously issued SAFEs.</clarificationOfResponse>
+            </offeringSalesAmounts>
+          </offeringData></edgarSubmission>'''
+        self.save(raw, xml=True)
+        report = self.report()
+        filed, = report['filings']
+        self.assertEqual(filed['sales_amount_clarification'],
+                         'Offered and sold amounts include previously issued SAFEs.')
+        self.assertEqual(filed['offered']['number'], '3901017922')
+        self.assertEqual(filed['sold']['number'], '3108543889')
+        self.assertIsNone(filed['sold']['currency'])
+        self.assertIsNone(filed['named_round_id'])
+        self.assertNotIn('fresh_proceeds', filed)
+        self.assertEqual(report['publication_state'], 'review_only')
+
+    def test_reviewed_excerpt_preserves_qualifier_without_classifying_no_safe_control(self):
+        self.save(statement(sales_amount_clarification='Does not include previously issued SAFEs.'))
+        self.save(statement(), SECOND)
+        filed, clean = self.report()['filings']
+        self.assertEqual(filed['sales_amount_clarification'],
+                         'Does not include previously issued SAFEs.')
+        self.assertIsNone(clean['sales_amount_clarification'])
+        self.assertEqual(clean['sold'], statement()['sold'])
+
+    def test_xml_rejects_ambiguous_sales_amount_clarification(self):
+        raw = b'''<edgarSubmission><submissionType>D</submissionType>
+          <primaryIssuer><cik>2070804</cik><entityName>PsiQuantum, Corp.</entityName></primaryIssuer>
+          <offeringData><offeringSalesAmounts>
+            <clarificationOfResponse>Includes existing instruments.</clarificationOfResponse>
+            <clarificationOfResponse>Excludes existing instruments.</clarificationOfResponse>
+          </offeringSalesAmounts></offeringData></edgarSubmission>'''
+        self.save(raw, xml=True)
+        with self.assertRaisesRegex(ValueError, 'Ambiguous Form D XML element'):
+            self.report()
+
     def test_xml_amendment_preserves_the_explicit_predecessor(self):
         self.save(statement())
         raw = f'''<edgarSubmission>
