@@ -75,13 +75,9 @@ function hasLabelRoom(box, width, height, occupied, placed) {
     !placed.some(label => overlaps(box, label));
 }
 
-function placeLabel(item, width, height, occupied, placed, textWidth, fitFullName = false) {
+function placeLabel(item, width, height, occupied, placed, textWidth) {
   const { x, y, radius } = item;
-  const widthLimit = Math.max(72, Math.min(fitFullName ? 272 : 176, width * .48));
-  // The company map prioritizes readable, non-overlapping labels. If the
-  // full label cannot fit, the marker still has its full accessible name.
-  if (fitFullName && textWidth > widthLimit) return null;
-  const labelWidth = Math.min(textWidth, widthLimit);
+  const labelWidth = Math.min(textWidth, Math.max(72, Math.min(176, width * .48)));
   const centeredX = x - labelWidth / 2;
   const centeredY = y - labelHeight / 2;
   const bottom = y + radius + labelGap;
@@ -421,7 +417,7 @@ export function mountCompanyLoom({ canvas, controls, boundaries, groups, edges, 
       const { item, offsetX, offsetY } = point;
       item.textWidth ||= measureText(item.node.name);
       const box = readingFit ? { x: point.x - layout.labelWidth / 2, y: point.y + point.radius + 6, width: layout.labelWidth, height: 46 }
-        : placeLabel(point, width, height, occupied, placed, item.textWidth, true);
+        : placeLabel(point, width, height, occupied, placed, item.textWidth);
       if (!box) continue;
       item.label.toggleAttribute('data-reading-label', readingFit);
       Object.assign(item.label.style, { left: `${box.x - offsetX}px`, top: `${box.y - offsetY}px`, width: `${box.width}px`, height: `${box.height}px` });

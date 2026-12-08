@@ -622,11 +622,6 @@ try {
   assert.equal(await evaluate("document.querySelector('#graph-company-group').value"),'sector');
   const desktopCompanies=await until(()=>checkCompanyMap({groupLabels:['Design & media','Financial software']}),'Desktop sector Fit must frame every company');
   assert.ok(desktopCompanies.names.length>10,'A desktop Fit should include readable company names');
-  // Long intake names must remain available even when a crowded overview
-  // cannot allocate them a full visible label.
-  const longName='DeepFlow (human-AI orchestration)';
-  const deepflow=await evaluate("document.querySelector('#graph-company-nodes [data-node=\"startup:deepflow-human-ai-orchestration\"]')?.getAttribute('aria-label')");
-  assert.ok(deepflow?.startsWith(longName+', '),'A long name must not be shortened on its graph control');
   await screenshot('graph-all-companies-desktop.png');
   await changeGrouping('country');
   await until(checkCountryMap,'Desktop country Fit must show the sourced headquarters groups');

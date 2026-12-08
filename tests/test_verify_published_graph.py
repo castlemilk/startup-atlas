@@ -282,7 +282,8 @@ class PublishedFixtureTests(unittest.TestCase):
     def test_growing_sqlite_and_graph_verify_with_exact_build_bytes(self):
         files = dict(self.files)
         graph = files['data/graph.json']
-        files['data/graph.json'] = graph + b' ' * (5_000_001 - len(graph))
+        grown_graph_bytes = 12 * 1024**2 + 1
+        files['data/graph.json'] = graph + b' ' * (grown_graph_bytes - len(graph))
         with tempfile.TemporaryDirectory() as temp:
             dist = Path(temp)
             (dist / 'data').mkdir()
@@ -290,9 +291,9 @@ class PublishedFixtureTests(unittest.TestCase):
             sqlite_path.write_bytes(files['data/atlas.sqlite'])
             with closing(sqlite3.connect(sqlite_path)) as db, db:
                 db.execute('CREATE TABLE realistic_growth (payload BLOB)')
-                db.execute('INSERT INTO realistic_growth VALUES (zeroblob(15000000))')
+                db.execute('INSERT INTO realistic_growth VALUES (zeroblob(33554432))')
             files['data/atlas.sqlite'] = sqlite_path.read_bytes()
-            self.assertGreater(len(files['data/atlas.sqlite']), 15_000_000)
+            self.assertGreater(len(files['data/atlas.sqlite']), 32 * 1024**2)
             (dist / 'data/graph.json').write_bytes(files['data/graph.json'])
             receipt = pages.parse_data_receipt(json.dumps(pages.build_data_receipt(dist)))
 
@@ -305,9 +306,37 @@ class PublishedFixtureTests(unittest.TestCase):
         files['data/graph.json'] = graph
         with self.assertRaisesRegex(ValueError, r'graph.json differs from the exact Pages build'):
             pages.verify(pages.Fetcher(transport=self.transport), receipt=receipt)
-        files['data/graph.json'] = graph + b' ' * (5_000_002 - len(graph))
+        files['data/graph.json'] = graph + b' ' * (grown_graph_bytes + 1 - len(graph))
         with self.assertRaisesRegex(ValueError, 'exceeds the expected verification size'):
             pages.verify(pages.Fetcher(transport=self.transport), receipt=receipt)
+
+    def test_graph_headroom_still_has_an_absolute_cap(self):
+        path = 'data/graph.json'
+        ceiling = 16 * 1024**2
+        valid = {name: {'bytes': 1, 'sha256': '0'*64} for name in pages.DATA_LIMITS}
+        exact = {**valid, path: {'bytes': ceiling, 'sha256': '0'*64}}
+        self.assertEqual(pages.parse_data_receipt(json.dumps(exact))[path]['bytes'], ceiling)
+        exact[path]['bytes'] += 1
+        with self.assertRaisesRegex(RuntimeError, 'Invalid Pages build data receipt'):
+            pages.parse_data_receipt(json.dumps(exact))
+
+    def test_sqlite_headroom_still_has_an_absolute_cap(self):
+        path = 'data/atlas.sqlite'
+        ceiling = 48 * 1024**2
+        valid = {name: {'bytes': 1, 'sha256': '0'*64} for name in pages.DATA_LIMITS}
+        exact = {**valid, path: {'bytes': ceiling, 'sha256': '0'*64}}
+        self.assertEqual(pages.parse_data_receipt(json.dumps(exact))[path]['bytes'], ceiling)
+        too_large = {**exact, path: {'bytes': ceiling + 1, 'sha256': '0'*64}}
+        with self.assertRaisesRegex(RuntimeError, 'Invalid Pages build data receipt'):
+            pages.parse_data_receipt(json.dumps(too_large))
+        with tempfile.TemporaryDirectory() as temp:
+            dist = Path(temp)
+            (dist / 'data').mkdir()
+            (dist / 'data/graph.json').write_bytes(b'{}')
+            with (dist / path).open('wb') as sql:
+                sql.truncate(ceiling + 1)
+            with self.assertRaisesRegex(RuntimeError, r'Built data/atlas.sqlite .* exceeds'):
+                pages.build_data_receipt(dist)
 
     def test_untrusted_or_missing_receipt_cannot_expand_limits(self):
         valid = {path: {'bytes': 1, 'sha256': '0'*64} for path in pages.DATA_LIMITS}

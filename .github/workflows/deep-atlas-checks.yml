@@ -78,15 +78,9 @@ jobs:
           node scripts/smoke-entity-ui.mjs programme
           node scripts/smoke-entity-ui.mjs programme-fallback
       - name: Exercise the graph in Chrome
-        id: graph_browser
-        run: node scripts/test-graph-browser.mjs
-        env:
-          ATLAS_SCREENSHOTS_DIR: ${{ runner.temp }}/startup-atlas-graph
-      - name: Exercise the treemap in Chrome
-        # Capture independent evidence even if the graph asserts; either failure
-        # still fails this job. Do not run if setup failed or the run was cancelled.
-        if: ${{ !cancelled() && (steps.graph_browser.outcome == 'success' || steps.graph_browser.outcome == 'failure') }}
-        run: node scripts/test-treemap-browser.mjs
+        run: |
+          node scripts/test-graph-browser.mjs
+          node scripts/test-treemap-browser.mjs
         env:
           ATLAS_SCREENSHOTS_DIR: ${{ runner.temp }}/startup-atlas-graph
       - name: Exercise design-system and profile views in Chrome

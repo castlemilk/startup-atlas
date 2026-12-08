@@ -167,7 +167,7 @@ def filing_issuer(value):
 
 def form_values(value):
     fields(value, ('form', 'primary_issuer', 'co_issuers', 'instruments', 'offered', 'sold'),
-           ('first_sale', 'first_sale_pending', 'previous_accession'))
+           ('first_sale', 'first_sale_pending', 'previous_accession', 'sales_amount_clarification'))
     form = value['form']
     if form not in ('D', 'D/A'):
         raise ValueError('Only Form D and D/A are supported')
@@ -180,6 +180,7 @@ def form_values(value):
     observed = value.get('first_sale')
     if type(pending) is not bool or (pending and observed is not None):
         raise ValueError('Conflicting first sale fields')
+    clarification = value.get('sales_amount_clarification')
     return {
         'form': form, 'previous_accession': previous,
         'primary_issuer': filing_issuer(value['primary_issuer']),
@@ -188,6 +189,8 @@ def form_values(value):
         'first_sale_state': 'reported' if observed is not None else 'pending' if pending else 'unknown',
         'instruments': [text(x, 'instrument') for x in items(value['instruments'], 'instruments')],
         'offered': amount(value['offered']), 'sold': amount(value['sold']),
+        'sales_amount_clarification': (text(clarification, 'sales amount clarification', 1000)
+                                       if clarification is not None else None),
     }
 
 
@@ -246,11 +249,14 @@ def form_xml(raw):
     if description:
         instruments.append(description)
     filing_type = 'offeringData/typeOfFiling/'
+    # Item 13 describes the regulatory statement, not inferred new cash.
+    clarification = xml_text(root, 'offeringData/offeringSalesAmounts/clarificationOfResponse')
     return form_values({
         'form': xml_text(root, 'submissionType'),
         'primary_issuer': read_issuer(issuer[0]), 'co_issuers': co_issuers,
         'instruments': instruments,
         'offered': read_amount('totalOfferingAmount'), 'sold': read_amount('totalAmountSold'),
+        'sales_amount_clarification': ' '.join(clarification.split()) if clarification else None,
         'previous_accession': xml_text(root, filing_type + 'newOrAmendment/previousAccessionNumber'),
         'first_sale': xml_text(root, filing_type + 'dateOfFirstSale/value'),
         'first_sale_pending': xml_flag(root, filing_type + 'dateOfFirstSale/yetToOccur'),
