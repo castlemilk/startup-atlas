@@ -35,6 +35,12 @@ class CiPathTests(unittest.TestCase):
     def test_ci_workflow_changes_run_routing_fixtures(self):
         self.assertEqual(self.selected('.github/workflows/pages.yml', 'tests/test_ci_paths.py'), {'ci'})
 
+    def test_pages_verifier_changes_select_its_receipt_checks(self):
+        for path in ('scripts/verify-published-graph.py', 'tests/test_verify_published_graph.py'):
+            with self.subTest(path=path):
+                self.assertEqual(self.selected(path), {'ci'})
+                self.assertEqual(shadow_report([path])['unknown_paths'], [])
+
     def test_service_changes_have_focused_checks(self):
         self.assertEqual(self.selected('backend/hosted/package-lock.json'), {'hosted'})
         self.assertEqual(self.selected('backend/mcp/server.mjs'), {'mcp'})
