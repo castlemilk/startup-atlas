@@ -220300,6 +220300,1402 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:around:unknown:75000000",
+      "kind": "fact",
+      "subject": "startup:around",
+      "subject_key": "around:unknown:75000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.procore.com/press",
+        "https://www.procore.com/press/procore-closes-75m-funding"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "bda825f2e38e34f1d07ccbc14c271ecb374499eee4438b30ba70f353263e7e15",
+      "draft_round": {
+        "startup": "Around",
+        "amount": 75000000.0,
+        "currency": null,
+        "stage": null,
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.procore.com/press/procore-closes-75m-funding",
+        "lead_investor": "Tiger Global Management",
+        "lead_investors": [
+          "Tiger Global Management",
+          "Tiger Global"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "merge:startup:ami-labs",
+      "kind": "merge",
+      "subject": "startup:ami-labs",
+      "subject_key": "ami-labs",
+      "candidates": [
+        {
+          "id": "startup:dynamic-labs",
+          "score": 0.68,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://partechpartners.com/companies",
+        "https://partechpartners.com/companies/ami-labs"
+      ],
+      "confidence": 0.68,
+      "created_at": "2026-12-08T21:14:32Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "8ca2ee1be9dddbc72b33fd70cef6cf9cb080b6465de32114ac28cd7828f88235"
+    },
+    {
+      "id": "merge:startup:catalym",
+      "kind": "merge",
+      "subject": "startup:catalym",
+      "subject_key": "catalym",
+      "candidates": [
+        {
+          "id": "startup:catalys",
+          "score": 0.73,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/catalym/"
+      ],
+      "confidence": 0.73,
+      "created_at": "2026-12-08T21:14:38Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "30ab9436d3113be81ff37f84f99dd8fd9742073bbfde4413f2c964fecd279078"
+    },
+    {
+      "id": "merge:startup:develpr",
+      "kind": "merge",
+      "subject": "startup:develpr",
+      "subject_key": "develpr",
+      "candidates": [
+        {
+          "id": "startup:deepr",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/develpr"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-12-08T21:14:29Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "1c1f59fa705ff404434e30636c8399b791cd4f850d97b8f94537398cf6c1d1a6"
+    },
+    {
+      "id": "merge:startup:dgraph",
+      "kind": "merge",
+      "subject": "startup:dgraph",
+      "subject_key": "dgraph",
+      "candidates": [
+        {
+          "id": "startup:dgraph-labs",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:26Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
+      "id": "merge:startup:earth-ai",
+      "kind": "merge",
+      "subject": "startup:earth-ai",
+      "subject_key": "earth-ai",
+      "candidates": [
+        {
+          "id": "startup:earthflow-ai",
+          "score": 0.68,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/earth-ai"
+      ],
+      "confidence": 0.68,
+      "created_at": "2026-12-08T21:14:40Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6fc245b91a22d3db37c544d60038f8643b4fddb1e55e200c40c0738de2c120ae"
+    },
+    {
+      "id": "merge:startup:eesel",
+      "kind": "merge",
+      "subject": "startup:eesel",
+      "subject_key": "eesel",
+      "candidates": [
+        {
+          "id": "startup:eesel-ai",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:26Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
+      "id": "merge:startup:estimate",
+      "kind": "merge",
+      "subject": "startup:estimate",
+      "subject_key": "estimate",
+      "candidates": [
+        {
+          "id": "startup:estimote",
+          "score": 0.74,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/estimate"
+      ],
+      "confidence": 0.74,
+      "created_at": "2026-12-08T21:14:29Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "61419f65350bd59d3e833720c6820617a245a33cff397cd1773f10bda4cb599d"
+    },
+    {
+      "id": "merge:startup:fable",
+      "kind": "merge",
+      "subject": "startup:fable",
+      "subject_key": "fable",
+      "candidates": [
+        {
+          "id": "startup:fable-food",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/fable"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:40Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "8c171bba78dd7808902fbd091b5ae001e5a6ec795e4835b5224d38d5ca5633b3"
+    },
+    {
+      "id": "merge:startup:farcaster",
+      "kind": "merge",
+      "subject": "startup:farcaster",
+      "subject_key": "farcaster",
+      "candidates": [
+        {
+          "id": "startup:farcaster-merkle-manufactory",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/farcaster"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:35Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b4dd155b80896a33727dce2a4ac48bf35a884b3e83e697e2cd3f5e0128171302"
+    },
+    {
+      "id": "merge:startup:fetch",
+      "kind": "merge",
+      "subject": "startup:fetch",
+      "subject_key": "fetch",
+      "candidates": [
+        {
+          "id": "startup:fetch-pet-insurance",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:26Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
+      "id": "merge:startup:fiverr-ipo",
+      "kind": "merge",
+      "subject": "startup:fiverr-ipo",
+      "subject_key": "fiverr-ipo",
+      "candidates": [
+        {
+          "id": "startup:fiverr",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/fiverr"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:27Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "d5c13b75592cc1047a6bdbfa91dcb0dfe6885d9d6ba531c0c1c2bb3aa5ec1459"
+    },
+    {
+      "id": "merge:startup:fomo",
+      "kind": "merge",
+      "subject": "startup:fomo",
+      "subject_key": "fomo",
+      "candidates": [
+        {
+          "id": "startup:fomo-fomo-family",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/fomo"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:33Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "7bc25f0685065c40c4d5dc51532f396591a5ca0988c41bd64ba215a519d7ea68"
+    },
+    {
+      "id": "merge:startup:forage",
+      "kind": "merge",
+      "subject": "startup:forage",
+      "subject_key": "forage",
+      "candidates": [
+        {
+          "id": "startup:forage-formerly-insidesherpa",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/forage"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:40Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0e1ea5f20bda231cb1824e99834cfd45d35a1c7073c9b124eeb50a08b06545da"
+    },
+    {
+      "id": "merge:startup:foremark",
+      "kind": "merge",
+      "subject": "startup:foremark",
+      "subject_key": "foremark",
+      "candidates": [
+        {
+          "id": "startup:foremark-legal",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.airtree.vc/companies"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:26Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6906daa41f196cef2637004dd4c81fcf506e43653486c79902d8d8ba5a581217"
+    },
+    {
+      "id": "merge:startup:forte",
+      "kind": "merge",
+      "subject": "startup:forte",
+      "subject_key": "forte",
+      "candidates": [
+        {
+          "id": "startup:forte-global",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/forte"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:40Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "bc1bbf3c665eff8b541d9453f2ce29500d51ad342e70c63472113a74a222463c"
+    },
+    {
+      "id": "merge:startup:forus",
+      "kind": "merge",
+      "subject": "startup:forus",
+      "subject_key": "forus",
+      "candidates": [
+        {
+          "id": "startup:forus-formerly-tandem",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://pear.vc/companies/",
+        "https://pear.vc/companies/forus/"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:36Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4ce3838ff6f1dd47ce777f144879e344d2194153bc1ec7ff5039c0101a61d635"
+    },
+    {
+      "id": "merge:startup:forward",
+      "kind": "merge",
+      "subject": "startup:forward",
+      "subject_key": "forward",
+      "candidates": [
+        {
+          "id": "startup:superorder-formerly-forward-kitchens",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/forward"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:29Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "c2abada0ecbffb875bf39ed25a621165a9f327c7d750b2889062411d187f4483"
+    },
+    {
+      "id": "merge:startup:generalist",
+      "kind": "merge",
+      "subject": "startup:generalist",
+      "subject_key": "generalist",
+      "candidates": [
+        {
+          "id": "startup:generalist-ai",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/generalist"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:33Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "1876cbfeb9d52d37623f584148674efa5f42f30a02359f4d955aefc2a627e49c"
+    },
+    {
+      "id": "merge:startup:ghost",
+      "kind": "merge",
+      "subject": "startup:ghost",
+      "subject_key": "ghost",
+      "candidates": [
+        {
+          "id": "startup:ghost-inventory-marketplace",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/ghost"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:35Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "5ea5346682ec0edf758ee38b8c83bf5d97f92ef41415acb186443525af75c17b"
+    },
+    {
+      "id": "merge:startup:guardant-health",
+      "kind": "merge",
+      "subject": "startup:guardant-health",
+      "subject_key": "guardant-health",
+      "candidates": [
+        {
+          "id": "startup:carda-health",
+          "score": 0.69,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://pear.vc/companies/",
+        "https://pear.vc/companies/guardant-health/"
+      ],
+      "confidence": 0.69,
+      "created_at": "2026-12-08T21:14:36Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "f9adf7baeaa5792833568bc1d99b809c7057385098091e2417cda53399b6d994"
+    },
+    {
+      "id": "merge:startup:karbon",
+      "kind": "merge",
+      "subject": "startup:karbon",
+      "subject_key": "karbon",
+      "candidates": [
+        {
+          "id": "startup:carbon",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.blackbird.vc/portfolio",
+        "https://www.blackbird.vc/portfolio/karbon"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-12-08T21:14:41Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "e6dd1131fcb43a22b26aebefced5ae3699d7f5a8d1059f2d623a67512c522462"
+    },
+    {
+      "id": "merge:startup:kradle",
+      "kind": "merge",
+      "subject": "startup:kradle",
+      "subject_key": "kradle",
+      "candidates": [
+        {
+          "id": "startup:cradle",
+          "score": 0.71,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/kradle"
+      ],
+      "confidence": 0.71,
+      "created_at": "2026-12-08T21:14:34Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "d3ac16966ca368f4162b83691174ce71375d340c212a1177dd11d91471225eff"
+    },
+    {
+      "id": "merge:startup:lithos-carbon",
+      "kind": "merge",
+      "subject": "startup:lithos-carbon",
+      "subject_key": "lithos-carbon",
+      "candidates": [
+        {
+          "id": "startup:carbon",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/lithoscarbon"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:35Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "14d252082c295a3ccbf80a645d944258549697896da0fe0cb0a1dd64f7e43250"
+    },
+    {
+      "id": "merge:startup:ne-tech",
+      "kind": "merge",
+      "subject": "startup:ne-tech",
+      "subject_key": "ne-tech",
+      "candidates": [
+        {
+          "id": "startup:e-3-tech",
+          "score": 0.68,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/ne-tech"
+      ],
+      "confidence": 0.68,
+      "created_at": "2026-12-08T21:14:31Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6317d201ec276657e149979598da844006eecfc83fef39656b5763186f00e1dc"
+    },
+    {
+      "id": "merge:startup:samsara-eco",
+      "kind": "merge",
+      "subject": "startup:samsara-eco",
+      "subject_key": "samsara-eco",
+      "candidates": [
+        {
+          "id": "startup:eco",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.mseq.vc/portfolio",
+        "https://www.mseq.vc/portfolio/samsara-eco"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:37Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0c35fcb5605b3c24d240f9a06735c9f20369f9b91c75c822988ce18a8da01d2e"
+    },
+    {
+      "id": "merge:startup:source",
+      "kind": "merge",
+      "subject": "startup:source",
+      "subject_key": "source",
+      "candidates": [
+        {
+          "id": "startup:datum-source",
+          "score": 0.89,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/source"
+      ],
+      "confidence": 0.89,
+      "created_at": "2026-12-08T21:14:28Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "05dfc96fbbfe14f751633eeac28f3f306e5f63e550f6d2cdf6b1ff00ca43fdae"
+    },
+    {
+      "id": "merge:startup:tutor-intelligence",
+      "kind": "merge",
+      "subject": "startup:tutor-intelligence",
+      "subject_key": "tutor-intelligence",
+      "candidates": [
+        {
+          "id": "startup:factory-intelligence",
+          "score": 0.72,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/tutorintelligence"
+      ],
+      "confidence": 0.72,
+      "created_at": "2026-12-08T21:14:33Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0a8f09be17101ccce18cca0a3723b1cb8fd7348f914b8f67e974a6acba75677e"
+    },
+    {
+      "id": "merge:startup:venu",
+      "kind": "merge",
+      "subject": "startup:venu",
+      "subject_key": "venu",
+      "candidates": [
+        {
+          "id": "startup:evenup",
+          "score": 0.68,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/venu"
+      ],
+      "confidence": 0.68,
+      "created_at": "2026-12-08T21:14:32Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "a7917cce78076c3a2e377eeacabd5fb279df1a0c3a6f2eb8990205c82b6cac8b"
+    },
+    {
+      "id": "merge:startup:xflow",
+      "kind": "merge",
+      "subject": "startup:xflow",
+      "subject_key": "xflow",
+      "candidates": [
+        {
+          "id": "startup:flow",
+          "score": 0.76,
+          "basis": "name-similarity"
+        }
+      ],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/xflow"
+      ],
+      "confidence": 0.76,
+      "created_at": "2026-12-08T21:14:29Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "2d454e7f00254f0ba31b1fe4073497ece50a39953697724ad9505777545f3677"
+    },
+    {
+      "id": "social:cue-formerly-greplin:daniel-gross:twitter",
+      "kind": "social",
+      "subject": "person:daniel-gross",
+      "subject_key": "cue-formerly-greplin:daniel-gross:twitter",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/",
+        "https://x.com/danielgross?lang=en"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9ead7df9b1d459980b758bb0d3cb0d1d89e6595a402289edf978337a3b4e91b8",
+      "social": {
+        "person_name": "Daniel Gross",
+        "context": "Cue (formerly Greplin)",
+        "context_kind": "startup",
+        "platform": "twitter",
+        "candidate_urls": [
+          "https://x.com/danielgross?lang=en"
+        ],
+        "sources": {
+          "https://x.com/danielgross?lang=en": "https://www.joinef.com/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "social:eventbrite:kevin-hartz:linkedin",
+      "kind": "social",
+      "subject": "person:kevin-hartz",
+      "subject_key": "eventbrite:kevin-hartz:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/",
+        "https://www.linkedin.com/in/hartz/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6d84294655de5f99540095f126a9d60981a263f6924aca832b81571e8eab9192",
+      "social": {
+        "person_name": "Kevin Hartz",
+        "context": "Eventbrite",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/hartz/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/hartz/": "https://www.joinef.com/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "social:gensyn:ben-fielding:linkedin",
+      "kind": "social",
+      "subject": "person:ben-fielding",
+      "subject_key": "gensyn:ben-fielding:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/portfolio/",
+        "https://www.linkedin.com/in/ben-fielding/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4455c43f2126d4e422771d0c656e4559e75ce96d9b4c4ba4b3a8d0d08973ba3c",
+      "social": {
+        "person_name": "Ben Fielding",
+        "context": "Gensyn",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/ben-fielding/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/ben-fielding/": "https://www.joinef.com/portfolio/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "social:gensyn:harry-grieve:linkedin",
+      "kind": "social",
+      "subject": "person:harry-grieve",
+      "subject_key": "gensyn:harry-grieve:linkedin",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/portfolio/",
+        "https://www.linkedin.com/in/harry-grieve-81427771/"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "291c263c7e35907244d67a3e8a39d3100046700870d96113d09ab727ee77ed3a",
+      "social": {
+        "person_name": "Harry Grieve",
+        "context": "Gensyn",
+        "context_kind": "startup",
+        "platform": "linkedin",
+        "candidate_urls": [
+          "https://www.linkedin.com/in/harry-grieve-81427771/"
+        ],
+        "sources": {
+          "https://www.linkedin.com/in/harry-grieve-81427771/": "https://www.joinef.com/portfolio/"
+        },
+        "via": [
+          "labelled-link"
+        ],
+        "conflict": null
+      }
+    },
+    {
+      "id": "startup-lead:gloss-guide",
+      "kind": "startup-lead",
+      "subject": "startup:gloss-guide",
+      "subject_key": "gloss-guide",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/gloss-guide"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "82d28cc397041b29613115ec53ac8fa7e84d187f7d5da46f87dd5202947073bc",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:graphics-et-al",
+      "kind": "startup-lead",
+      "subject": "startup:graphics-et-al",
+      "subject_key": "graphics-et-al",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/graphics-et-al"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4a25453c87ae1cbe2a5dd7e16d7c36f51e2281b405f61daebab8f80ebf40d4d3",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:heystu",
+      "kind": "startup-lead",
+      "subject": "startup:heystu",
+      "subject_key": "heystu",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/heystu"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "f846fb6ea30a206cd947cc93b511edd1081005a3f61908595d49df0cd194e132",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:hugo-o-reilly",
+      "kind": "startup-lead",
+      "subject": "startup:hugo-o-reilly",
+      "subject_key": "hugo-o-reilly",
+      "candidates": [],
+      "evidence": [
+        "https://www.joinef.com/portfolio/",
+        "https://www.joinef.com/portfolio/linkedin.com/in/hugo-o-876652bb"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "584c6e9acf03332121511d59ffa690e00e7955fc4d8946da434e8a6a9cc3ad3a",
+      "mentions": {
+        "partners": [
+          "Entrepreneur First"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:hurtec",
+      "kind": "startup-lead",
+      "subject": "startup:hurtec",
+      "subject_key": "hurtec",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/hurtec"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "81567c9fde36d0c7164b533b9fde480d04745ed861326bd868cef93c642acb30",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:ibnk",
+      "kind": "startup-lead",
+      "subject": "startup:ibnk",
+      "subject_key": "ibnk",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/ibnk"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b323ef2721ce415d532d602c8e0cbe85fdb614cc7de93aef327ae203074749f9",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:inboxagents-ai",
+      "kind": "startup-lead",
+      "subject": "startup:inboxagents-ai",
+      "subject_key": "inboxagents-ai",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/inbox-agents"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "65dd044cf5c673f01606b575f634edd3cbd3de09d4ae4313944bdccc5f8067c3",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:integuide",
+      "kind": "startup-lead",
+      "subject": "startup:integuide",
+      "subject_key": "integuide",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/integuide"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0e222eca52a87f219b94f712b3b62cceb5691bb7e1dc877a3d5c58295482609e",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:keeyu",
+      "kind": "startup-lead",
+      "subject": "startup:keeyu",
+      "subject_key": "keeyu",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/keeyu"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0cc488ae71405aa72a5c9b00127675b6d21dd27d8e7b2a2cdbfae0d6838d98fd",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:kite-therapy",
+      "kind": "startup-lead",
+      "subject": "startup:kite-therapy",
+      "subject_key": "kite-therapy",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/kite-therapy"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "dde2f2d3e52aba224cd3b38ee4d241e1a9086dd63c7cc8e08f2c0c2f01d5c41e",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:kiwifibre",
+      "kind": "startup-lead",
+      "subject": "startup:kiwifibre",
+      "subject_key": "kiwifibre",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/kiwifibre"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "8f590c76362f0742d9310b55c4c876007e501dcc57d8a3a6d3de85ddeeef30ff",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:landid",
+      "kind": "startup-lead",
+      "subject": "startup:landid",
+      "subject_key": "landid",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/landid"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "08b91e838fee65c2e3fbac244f43034bb096f0f4e6d438e7d70b5eb5467abcdd",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:leakster",
+      "kind": "startup-lead",
+      "subject": "startup:leakster",
+      "subject_key": "leakster",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/leakster"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "5b9f001aae54f83d68d2869252bd1cce27efcdba0e822af3a05bc6d53a967e50",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:learna",
+      "kind": "startup-lead",
+      "subject": "startup:learna",
+      "subject_key": "learna",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/learna"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "cafa307d77377f8847fc91192d823d80a7ae6ea6b27d756f8ac792d663da30a7",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:lightbits-labs",
+      "kind": "startup-lead",
+      "subject": "startup:lightbits-labs",
+      "subject_key": "lightbits-labs",
+      "candidates": [],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/lightbits-labs"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "53456a34616e7ffbd719079703e465423b58626d63e548ab2e1b0cde9077b722",
+      "mentions": {
+        "partners": [
+          "Square Peg"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:limitless-labs",
+      "kind": "startup-lead",
+      "subject": "startup:limitless-labs",
+      "subject_key": "limitless-labs",
+      "candidates": [],
+      "evidence": [
+        "https://www.squarepeg.vc/portfolio",
+        "https://www.squarepeg.vc/portfolio/limitless-labs"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "70a71a82ba9fff3399ddd39be48394c5695f299703c7d200eebfb277a7143f4e",
+      "mentions": {
+        "partners": [
+          "Square Peg"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:longas",
+      "kind": "startup-lead",
+      "subject": "startup:longas",
+      "subject_key": "longas",
+      "candidates": [],
+      "evidence": [
+        "https://brandoncapital.vc/investment-portfolio/",
+        "https://brandoncapital.vc/portfolio/longas/"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "3cd167f0bebd3d899c5e8fe96f52d25bb8dd6d76722180f27dfa4d38d06990cb",
+      "mentions": {
+        "partners": [
+          "Brandon Capital"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:luck-ai",
+      "kind": "startup-lead",
+      "subject": "startup:luck-ai",
+      "subject_key": "luck-ai",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/luck-ai"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "bda76239ae20431d7af737a925c5c0f8b352095d30974f27bea39de7dd090738",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:luniate",
+      "kind": "startup-lead",
+      "subject": "startup:luniate",
+      "subject_key": "luniate",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/luniate"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "a93e3ed15e2d000fc3ffd2948f207112ea9b042205e04f498d01c8798723b553",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
+    },
+    {
+      "id": "startup-lead:lydian-labs",
+      "kind": "startup-lead",
+      "subject": "startup:lydian-labs",
+      "subject_key": "lydian-labs",
+      "candidates": [],
+      "evidence": [
+        "https://www.usv.com/portfolio",
+        "https://www.usv.com/portfolio/company/lydianlabs"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-08T21:14:42Z",
+      "run": "63",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "45e40fb495b7e6e1353531a90c1fb099daabd65abd5e416791490cae53d4cc49",
+      "mentions": {
+        "partners": [
+          "USV"
+        ],
+        "website": null
+      }
     }
   ]
 }
