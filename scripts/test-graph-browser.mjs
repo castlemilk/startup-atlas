@@ -615,16 +615,34 @@ try {
     assert.deepEqual(rendered,countryGroups);
     return map;
   }
+  async function withFitDiagnostics(check, message) {
+    let lastError;
+    try {
+      return await until(async () => {
+        try { return await check(); }
+        catch (error) {
+          lastError = error;
+          return false;
+        }
+      }, message);
+    } catch (error) {
+      if (lastError) {
+        console.error('Last Fit assertion:', lastError.message.slice(0, 2000));
+        console.error('Last Fit values:', JSON.stringify({actual:lastError.actual,expected:lastError.expected})?.slice(0, 2400));
+      }
+      throw error;
+    }
+  }
   await command('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
   await command('Page.navigate',{url:`${address}/graph.html`});
   await until(()=>evaluate(companyMapReady),'Default Graph must mount the company Loom canvas');
   await evaluate('document.fonts.ready.then(()=>true)');
   assert.equal(await evaluate("document.querySelector('#graph-company-group').value"),'sector');
-  const desktopCompanies=await until(()=>checkCompanyMap({groupLabels:['Design & media','Financial software']}),'Desktop sector Fit must frame every company');
+  const desktopCompanies=await withFitDiagnostics(()=>checkCompanyMap({groupLabels:['Design & media','Financial software']}),'Desktop sector Fit must frame every company');
   assert.ok(desktopCompanies.names.length>10,'A desktop Fit should include readable company names');
   await screenshot('graph-all-companies-desktop.png');
   await changeGrouping('country');
-  await until(checkCountryMap,'Desktop country Fit must show the sourced headquarters groups');
+  await withFitDiagnostics(checkCountryMap,'Desktop country Fit must show the sourced headquarters groups');
   await screenshot('graph-company-countries-desktop.png');
   await changeGrouping('sector');
 
