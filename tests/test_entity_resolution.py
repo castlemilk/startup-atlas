@@ -806,12 +806,13 @@ class SeedTests(unittest.TestCase):
         # two startup merges approved on 26 Nov 2026 — Andromeda and
         # Gilmour Space 2 — plus the Totex startup merge approved on
         # 29 Nov 2026, eight startup aliases approved on 1 Dec 2026,
-        # and the Tenity and Arinex aliases approved on 2 Dec 2026);
+        # the Tenity and Arinex aliases approved on 2 Dec 2026, and the
+        # five startup aliases approved on 8 Dec 2026);
         # rejected and pending proposals record no merge.
         replayed = [m for m in registry['merges']
                     if m['decided_by'] != 'seed:reviewed-data']
-        self.assertEqual(len(registry['merges']), 84)
-        self.assertEqual(len(replayed), 63)
+        self.assertEqual(len(registry['merges']), 89)
+        self.assertEqual(len(replayed), 68)
         self.assertIn(('startup:totex', 'startup:totex-energy'),
                       {(m['from'], m['to']) for m in replayed})
         self.assertIn(('startup:amber', 'startup:amber-electric'),
@@ -819,6 +820,16 @@ class SeedTests(unittest.TestCase):
         pairs = {(m['from'], m['to']) for m in replayed}
         self.assertIn(('partner:tenity-singapore-pte-ltd', 'partner:tenity'), pairs)
         self.assertIn(('startup:arinex', 'startup:arinex-live'), pairs)
+        self.assertTrue({
+            ('startup:dgraph', 'startup:dgraph-labs'),
+            ('startup:eesel', 'startup:eesel-ai'),
+            ('startup:farcaster', 'startup:farcaster-merkle-manufactory'),
+            ('startup:fiverr-ipo', 'startup:fiverr'),
+            ('startup:forage', 'startup:forage-formerly-insidesherpa'),
+        } <= pairs)
+        self.assertTrue({'startup:earth-ai', 'startup:kradle',
+                         'startup:tutor-intelligence'}.isdisjoint(
+                             source for source, _ in pairs))
         self.assertNotIn('startup:circular', {m['from'] for m in replayed})
         self.assertNotIn('startup:secure-code-warrior',
                          {m['from'] for m in replayed})
