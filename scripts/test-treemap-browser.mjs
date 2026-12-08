@@ -126,6 +126,14 @@ try {
     await click('#treemap-cards '+crusoeSelector);
     assert.match(await text('#treemap-detail'),/newer announcement .*not plotted/i);
   }
+  await verifyCrusoeComparison(1440,false);
+  await verifyCrusoeComparison(390,true);
+  await navigate('?metric=funding&currency=USD&view=list');
+  assert.equal(await evaluate(`document.querySelector('#treemap-list [data-company="'+${JSON.stringify(rankControl.id)}+'"]').hasAttribute('aria-describedby')`),false);
+  await navigate('?metric=funding&currency=AUD&group=company&q=Crusoe');
+  assert.equal(await evaluate(`document.querySelector('#treemap-chart [data-company="startup:crusoe-energy"]')===null`),true);
+  assert.match(await text('#treemap-missing'),/USD/);
+  await command('Emulation.setDeviceMetricsOverride',{width:1440,height:1100,deviceScaleFactor:1,mobile:false});
   // Hold snapshot requests to observe the real loading state before data resolves.
   await command('Fetch.enable',{patterns:[{urlPattern:'*atlas.sqlite*'},{urlPattern:'*data/graph.json*'}]});
   await command('Page.navigate',{url:address+'/treemap.html'});
@@ -818,13 +826,7 @@ try {
   assert.deepEqual(await chartChoices(),defaultChoices);
   markFixture=undefined;
   await command('Network.setBlockedURLs',{urls:[]});
-  await verifyCrusoeComparison(1440,false);
-  await verifyCrusoeComparison(390,true);
-  await navigate('?metric=funding&currency=USD&view=list');
-  assert.equal(await evaluate(`document.querySelector('#treemap-list [data-company="'+${JSON.stringify(rankControl.id)}+'"]').hasAttribute('aria-describedby')`),false);
-  await navigate('?metric=funding&currency=AUD&group=company&q=Crusoe');
-  assert.equal(await evaluate(`document.querySelector('#treemap-chart [data-company="startup:crusoe-energy"]')===null`),true);
-  assert.match(await text('#treemap-missing'),/USD/);
+
 
   assert.deepEqual(exceptions,[],'Treemap must not raise unhandled JavaScript exceptions');
   assert.deepEqual(unmappedExternalRequests(session,snapshot.entities.map(entity=>entity.logo)),[],'Treemap resources must remain self-hosted apart from sourced entity image URLs');
