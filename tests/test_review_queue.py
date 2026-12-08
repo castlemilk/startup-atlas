@@ -938,6 +938,30 @@ class NewsDraftTests(FixtureCase):
         draft["title"] = "Airwallex Series F funding follows $200 million valuation"
         self.assertIsNone(queue_mod._draft_round(draft))
 
+    def test_round_draft_does_not_price_a_fundraise_target(self):
+        # Reduced from the 29 October 2026 issuer release; it announces
+        # an initial close without a price, not CAD 7B already raised.
+        candidate = dict(self._series_f_candidate(""), startup="Cohere")
+        target = {"mention": "$7 Billion", "normalised": {"value": 7000000000}}
+        close = {"mention": "US$500 Million",
+                 "normalised": {"value": 500000000, "currency": "USD"}}
+        for words in ("Targeting CAD ", "with a target of CAD ",
+                      "with a maximum of ", "up to "):
+            with self.subTest(words=words):
+                row = dict(candidate, title="Cohere Announces Series E Fundraise "
+                           + words + "$7 Billion", amount_mentions=[target])
+                self.assertIsNone(queue_mod._draft_round(row))
+        row = dict(candidate, title="Cohere Targets Series E: up to $7 Billion; "
+                   "Closes US$500 Million First Tranche", amount_mentions=[target, close])
+        self.assertEqual(queue_mod._draft_round(row)["amount"], 500000000)
+        self.assertEqual(queue_mod._draft_round(row)["currency"], "USD")
+        # A target market elsewhere does not govern the closing amount.
+        row["title"] = ("Cohere Closes US$500 Million in Series E Funding, "
+                        "Targeting a New Market")
+        self.assertEqual(queue_mod._draft_round(row)["amount"], 500000000)
+        row["startup"] = "Unrelated Publisher"
+        self.assertIsNone(queue_mod._draft_round(row))
+
     def test_alluxio_cumulative_financing_is_not_a_new_round(self):
         # Reduced from the issuer's April 16, 2020 announcement (#1269).
         # $23M is lifetime funding and $15.5M is the combined Series B.
