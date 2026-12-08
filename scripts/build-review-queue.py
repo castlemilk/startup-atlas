@@ -1296,6 +1296,20 @@ def _is_split_growth_total(item, headline):
     return False
 
 
+def _is_fundraise_target(title, money):
+    """An amount governed by an explicit target or ceiling is not proceeds."""
+    positions = list(re.finditer(re.escape(money), title))
+    if not positions:
+        return False
+    # The same literal can describe a target and an actual close in one
+    # headline. A mention alone cannot tell which occurrence was extracted.
+    return any(re.search(
+        r"\b(?:targeting|(?:with )?(?:a |an )?(?:fundraising )?target of|"
+        r"(?:a |an )?(?:maximum|ceiling) of|up to)\s+"
+        r"(?:(?:CAD|USD|AUD|NZD|GBP|EUR|HKD|SGD)\s*)?$", title[:match.start()], re.I)
+        for match in positions)
+
+
 def _draft_round(item, investors=None):
     """Draft funding round from a news item, or None when not a round.
 
@@ -1321,7 +1335,8 @@ def _draft_round(item, investors=None):
         if type(value) not in (int, float) or not (0 < value < float("inf")) or not text or text not in title:
             continue
         before = title.lower().split(text.lower(), 1)[0]
-        if "valuation" in before[-30:] or _value_event_for_mention(title, text):
+        if ("valuation" in before[-30:] or _value_event_for_mention(title, text)
+                or _is_fundraise_target(title, text)):
             continue
         amount = {"value": value, "currency": normalised.get("currency"),
                   "mention": text}
