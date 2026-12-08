@@ -798,6 +798,58 @@ class NewsDraftTests(FixtureCase):
         return [e["draft_round"] for e in added
                 if e["kind"] == "fact" and "draft_round" in e]
 
+    def test_saved_checkr_announcement_does_not_repeat_a_reviewed_round(self):
+        # Reduced from the issuer HTML saved 2026-12-08:
+        # SHA256 0265b2365437505ff0a027412232bcaba42df262258076bef47713f8fec1aab0.
+        # The same release is the catalogue source for Checkr's Series D.
+        url = "https://checkr.com/blog/checkr-raises-160-million-in-series-d-funding"
+        item = {
+            "startup": "Checkr", "source_name": "Checkr",
+            "attribution": "source-newsroom",
+            "title": "Checkr Raises $160 Million in Series D Funding | Checkr Blog",
+            "url": url, "published_hint": "2019-09-18",
+            "publication_date_state": "reported",
+            "amount_mentions": [{"mention": "$160 Million",
+                                 "normalised": {"value": 160000000, "currency": None}}],
+        }
+        stored = {"source": url, "stage": "Series D", "amount": 160000000,
+                  "currency": "USD", "announced_on": "2019-09-18"}
+        def drafts(candidate, rows):
+            write_json(self.artifact / "latest-news.json", {"candidates": [candidate]})
+            write_json(self.data_dir / "startup-research.json", {"startups": rows})
+            return queue_mod.produce_facts(self.artifact, self.data_dir, "checkr-replay")
+
+        def company(rounds, **fields):
+            return [{"name": "Checkr", "funding_rounds": rounds, **fields}]
+
+        self.assertEqual(drafts(item, company([stored])), [])
+        self.assertEqual(drafts(dict(item, already_recorded=False), company([stored])), [])
+        for label, candidate, rows in (
+            ("new catalogue round", item, company([])),
+            ("article only", dict(item, already_recorded=True,
+                                  already_recorded_as="article"),
+             company([], articles=[{"url": url}])),
+            ("stale flag", dict(item, already_recorded=True,
+                                already_recorded_as="funding-round-source"), []),
+            ("other company", item, [{"name": "Other", "funding_rounds": [stored]}]),
+            ("other URL", dict(item, url=url + "-correction"), company([stored])),
+            ("changed date", dict(item, published_hint="2019-09-19"), company([stored])),
+            ("missing announcement", item, company([dict(stored, announced_on=None,
+                                                         event_on="2019-09-18")])),
+            ("changed amount", item, company([dict(stored, amount=159000000)])),
+            ("changed stage", item, company([dict(stored, stage="Series C")])),
+            ("changed currency", dict(item, amount_mentions=[{
+                "mention": "$160 Million", "normalised": {
+                    "value": 160000000, "currency": "AUD"}}]), company([stored])),
+        ):
+            with self.subTest(label=label):
+                self.assertEqual(len(drafts(candidate, rows)), 1)
+
+        # A novel participant is still a review lead for the existing round.
+        draft = queue_mod._draft_round(item)
+        self.assertFalse(queue_mod._repeats_reviewed_series(
+            dict(draft, participants=["New Investor"]), {"Checkr": [stored]}))
+
     def _series_f_candidate(self, evidence_text):
         return {
             "startup": "Airwallex",

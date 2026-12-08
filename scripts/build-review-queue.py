@@ -1383,6 +1383,42 @@ def _dated_issuer_round(item, sources):
     }
 
 
+def _reviewed_rounds_by_company(data_dir):
+    """Exact catalogue evidence, not a stale crawler's already-recorded flag."""
+    rows = load_json(Path(data_dir) / "startup-research.json", {}) or {}
+    rounds = {}
+    for row in rows.get("startups", []):
+        rounds.setdefault(row["name"], []).extend(row.get("funding_rounds") or [])
+    return rounds
+
+
+def _repeats_reviewed_series(draft, recorded):
+    """Drop only a dated, exact-article repeat of a reviewed priced series.
+
+    An unstated headline currency adds no contradiction. A changed price,
+    day, stage, currency, article, or newly named investor stays reviewable.
+    Never use an event date as an announcement date.
+    """
+    stage, day, source = draft["stage"], draft["date"], draft["source_url"]
+    if not (stage and re.fullmatch(r"Series [A-Z]", stage) and day and source):
+        return False
+    names = set(draft.get("lead_investors") or []) | set(draft.get("participants") or [])
+    if draft.get("lead_investor"):
+        names.add(draft["lead_investor"])
+    for row in recorded.get(draft["startup"], []):
+        if not (row.get("source") == source and row.get("stage") == stage
+                and row.get("announced_on") == day and row.get("amount") == draft["amount"]
+                and row.get("currency")
+                and draft["currency"] in (None, row["currency"])):
+            continue
+        known = set(row.get("lead_investors") or []) | set(row.get("participants") or [])
+        if row.get("lead_investor"):
+            known.add(row["lead_investor"])
+        if names <= known:
+            return True
+    return False
+
+
 def produce_facts(artifact_dir, data_dir, run):
     """Fact entries: draft funding rounds from news items.
 
@@ -1396,6 +1432,7 @@ def produce_facts(artifact_dir, data_dir, run):
     investors = _known_investors(data_dir)
     registry = load_json(Path(data_dir) / "startup-news-sources.json", {}) or {}
     sources = {source["id"]: source for source in registry.get("sources", [])}
+    recorded = _reviewed_rounds_by_company(data_dir)
     entries = []
     for item in news:
         if not item.get("startup"):
@@ -1407,7 +1444,7 @@ def produce_facts(artifact_dir, data_dir, run):
         draft = _draft_round(item, investors)
         if draft is None:
             draft = _dated_issuer_round(item, sources)
-        if draft is None:
+        if draft is None or _repeats_reviewed_series(draft, recorded):
             continue
         confidence = 0.55 if draft["stage"] else 0.40
         if draft.get("amount_basis") == "dated-issuer-lead":
