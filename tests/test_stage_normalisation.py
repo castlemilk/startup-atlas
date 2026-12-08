@@ -107,6 +107,13 @@ STAGE_LESS_SPELLINGS = {
     # financing" is a generic descriptor of the funding type, not a
     # priced equity stage; the backfill records no named round stage.
     'Venture financing',
+    # Cohere rounds added by PR #1394 (8 Dec 2026): the founding
+    # investment names no round, and the two 2025 tranches are closes
+    # of one financing whose stage the sources do not name; none of
+    # the three spellings states a priced equity stage.
+    'Founding investment',
+    '2025 financing (first close)',
+    '2025 financing (second close)',
 }
 
 
