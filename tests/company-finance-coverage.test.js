@@ -464,3 +464,23 @@ test('Checkr keeps filing-event dates distinct from announcement dates', () => {
     .map(round => [round.announced_on, round.amount, round.currency]),
     [['2019-09-18', 160000000, 'USD'], ['2021-09-01', 250000000, 'USD']]);
 });
+
+test('CloudBees keeps mixed packages and filing differences out of chart totals', () => {
+  const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.url)));
+  const company = graph.entities.find(entity => entity.id === 'startup:cloudbees');
+  assert.equal(company.socials.length, 4);
+  const founder = graph.entities.find(entity => entity.id === 'person:francois-dechery');
+  assert.ok(founder.socials.some(link => link.url === 'https://www.linkedin.com/in/francoisdechery/'));
+  const rounds = graph.funding_rounds.filter(round => round.startup_id === company.id);
+  assert.equal(rounds.length, 9);
+  assert.deepEqual(rounds.filter(round => comparableEvent(round, 'funding'))
+    .map(round => [round.stage, round.announced_on, round.amount, round.currency]), [
+    ['Series B', '2011-07-25', 10500000, 'USD'],
+    ['Series C', '2014-03-05', 11200000, 'USD'],
+    ['Series F', '2021-12-09', 150000000, 'USD'],
+  ]);
+  assert.equal(rounds.filter(round => round.stage_normalised === 'Debt').length, 2);
+  assert.ok(!rounds.filter(round => round.stage_normalised === 'Debt')
+    .some(round => round.amount != null));
+  assert.ok(!rounds.some(round => round.id.endsWith('series-d')));
+});
