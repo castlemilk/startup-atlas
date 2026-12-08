@@ -49599,9 +49599,122 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Checkr",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-08",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://checkr.com"
+      "website": "https://checkr.com",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://checkr.com/resources/articles/checkr-launches-profiles",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/checkr-com/",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/checkrio/",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/checkrinc",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCwu9nbqKG-KH7mRdblq4e3g",
+          "source": "https://checkr.com/",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "checkr-2014-series-a",
+          "stage": "Series A",
+          "source": "https://www.accel.com/companies/checkr",
+          "note": "Accel confirms its initial investment was the 2014 Series A. The Stanford case summary reports $9 million (https://www.gsb.stanford.edu/faculty-research/case-studies/checkr); no exact announcement day or explicit original currency was verified.",
+          "amount_text": "$9 million as reported in Stanford case summary",
+          "participants": [
+            "Accel"
+          ],
+          "stage_normalised": "Series A"
+        },
+        {
+          "id": "checkr-2018-series-c",
+          "stage": "Series C",
+          "source": "https://checkr.com/blog/weve-raised-100-million-to-help-more-companies-accelerate-hiring",
+          "note": "The issuer announced the $100 million Series C; its republished article carries a 2020 metadata date. The 2018 Form D records an April 10 first sale and $99,999,996 USD offered, with $77,981,464 sold at filing. No original announcement day or final proceeds verified. https://www.sec.gov/Archives/edgar/data/1738486/000173848618000002/xslFormDX01/primary_doc.xml",
+          "amount_text": "US$100 million announced; US$77,981,464 sold as of the 2018 Form D",
+          "lead_investor": "T. Rowe Price Associates",
+          "participants": [
+            "Accel",
+            "Y Combinator"
+          ],
+          "stage_normalised": "Series C"
+        },
+        {
+          "id": "checkr-2019-series-d",
+          "stage": "Series D",
+          "source": "https://checkr.com/blog/checkr-raises-160-million-in-series-d-funding",
+          "note": "Amount is the issuer's headline, dated September 18 in its page metadata. The Form D corroborates USD and reports $160,624,734 sold of $174,999,999 offered at filing. The remaining offer is not separately counted. https://www.sec.gov/Archives/edgar/data/1738486/000173848619000001/xslFormDX01/primary_doc.xml",
+          "announced_on": "2019-09-18",
+          "amount": 160000000,
+          "currency": "USD",
+          "amount_text": "US$160 million as announced",
+          "lead_investor": "T. Rowe Price Associates",
+          "participants": [
+            "BOND",
+            "Coatue",
+            "Accel",
+            "Y Combinator",
+            "IVP"
+          ],
+          "stage_normalised": "Series D"
+        },
+        {
+          "id": "checkr-2021-series-e",
+          "stage": "Series E",
+          "source": "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+          "note": "Issuer's rounded round amount, excluding the reported $4.6 billion valuation and $550 million cumulative figure. Its Form D records $249,999,966 USD sold and none remaining. https://www.sec.gov/Archives/edgar/data/1738486/000173848621000002/xslFormDX01/primary_doc.xml",
+          "announced_on": "2021-09-01",
+          "amount": 250000000,
+          "currency": "USD",
+          "amount_text": "US$250 million as announced",
+          "lead_investor": "Durable Capital Partners",
+          "participants": [
+            "Fidelity Management & Research Company LLC",
+            "Franklin Templeton",
+            "BOND",
+            "Khosla Ventures",
+            "IVP",
+            "T. Rowe Price",
+            "Coatue",
+            "Accel",
+            "Y Combinator"
+          ],
+          "stage_normalised": "Series E"
+        },
+        {
+          "id": "checkr-2022-series-e-1",
+          "stage": "Series E extension",
+          "source": "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/xslFormDX01/primary_doc.xml",
+          "note": "Checkr Group's Form D explicitly identifies Series E-1 preferred and reports US$119,999,991 sold and none remaining. April 1 is first sale and April 14 filing, not a verified announcement day. Investor identities and valuation not stated.",
+          "amount": 119999991,
+          "currency": "USD",
+          "amount_text": "US$119,999,991 in Series E-1 preferred sold",
+          "stage_normalised": "Series E"
+        }
+      ]
     },
     {
       "description": "Cheddar is an American live-streaming financial and business news network founded in 2016, broadcasting live from the floor of the New York Stock Exchange and aimed at younger, streaming-first viewers. Lightspeed backed it from its first financing round in 2016. Altice USA acquired Cheddar in 2019, and in December 2023 Altice sold it to Archetype, the media company owned by private equity firm Regent LP; the network continues to operate.",
