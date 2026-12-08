@@ -798,6 +798,63 @@ class NewsDraftTests(FixtureCase):
         return [e["draft_round"] for e in added
                 if e["kind"] == "fact" and "draft_round" in e]
 
+    def test_saved_growth_funding_package_does_not_become_one_round(self):
+        # Exact reduced observations from the 2018 CloudBees newsroom HTML:
+        # SHA256 0a7ae196a7f2af060be4f7632214279175212a980561f8c7a90c5b544f5af555.
+        # The lead and the financing continuation are split by investor links.
+        url = ("https://www.cloudbees.com/newsroom/"
+               "cloudbees-raises-62-million-growth-funding-devops-market-soars")
+        first = (", the enterprise DevOps leader, today announced it has successfully "
+                 "closed $62 million in growth funding. The funding round was made up "
+                 "of $37 million of equity led by")
+        second = "and $25 million of growth financing from"
+
+        def mention(text, value, context, source=url, currency=None):
+            return {"mention": text, "context": context, "source": source,
+                    "normalised": {"value": value, "currency": currency}}
+
+        item = {"startup": "CloudBees", "attribution": "source-newsroom",
+                "url": url, "title": "CloudBees Raises $62 Million in Growth Funding "
+                "as DevOps Market Soars",
+                "evidence": {"benefits": [{"text": "CloudBees — " + first, "source": url}]},
+                "amount_mentions": [mention("$62 Million", 62e6, ""),
+                                    mention("$37 million", 37e6, first),
+                                    mention("$25 million", 25e6, second)]}
+
+        def drafts(candidate):
+            write_json(self.artifact / "latest-news.json", {"candidates": [candidate]})
+            return queue_mod.produce_facts(self.artifact, self.data_dir, "saved-split")
+
+        self.assertEqual(drafts(item), [])
+        for label, modify in (
+            ("distinct equity headline", lambda x: x.update(title=(
+                "CloudBees Raises $37 million in Series D Funding"))),
+            ("unrelated amount cannot complete a split",
+             lambda x: x["amount_mentions"][2].update(context=(
+                 "and $25 million of equity from other investors"))),
+            ("unreconciled amounts stay reviewable",
+             lambda x: x["amount_mentions"][2]["normalised"].update(value=24e6)),
+            ("unrelated intervening amount breaks the continuation",
+             lambda x: x["amount_mentions"].insert(2, mention("$90 million", 90e6,
+                                                             "A separate $90 million deal."))),
+            ("foreign excerpt cannot suppress",
+             lambda x: x["amount_mentions"][2].update(source=url + "-other")),
+            ("different denominations cannot reconcile",
+             lambda x: x["amount_mentions"][2]["normalised"].update(currency="AUD")),
+            ("corrected claim is not a confirmed split",
+             lambda x: x["evidence"]["benefits"][0].update(
+                 text="CloudBees — " + first.replace("was made up", "was not made up"))),
+            ("third-party source remains in the ordinary review lane",
+             lambda x: x.update(attribution="name-in-title")),
+        ):
+            with self.subTest(label=label):
+                candidate = deepcopy(item)
+                modify(candidate)
+                entries = drafts(candidate)
+                self.assertEqual(len(entries), 1)
+                self.assertEqual(entries[0]["draft_round"]["amount"],
+                                 37e6 if label == "distinct equity headline" else 62e6)
+
     def test_saved_checkr_announcement_does_not_repeat_a_reviewed_round(self):
         # Reduced from the issuer HTML saved 2026-12-08:
         # SHA256 0265b2365437505ff0a027412232bcaba42df262258076bef47713f8fec1aab0.

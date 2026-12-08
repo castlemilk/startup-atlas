@@ -1247,6 +1247,55 @@ def _reported_publication_day(item):
     return None
 
 
+def _is_split_growth_total(item, headline):
+    """Keep an issuer's reconciled package headline out of the round lane.
+
+    Match the issuer's explicit breakdown, not mentions of a lender or an
+    independent deal elsewhere on the page. The source and amounts remain in
+    the raw news artifact for review; never generate tranche facts here.
+    """
+    name, url = item.get("startup"), item.get("url")
+    if not name or not url or item.get("attribution") != "source-newsroom":
+        return False
+    total = re.escape(headline["mention"])
+    title = item.get("title") or ""
+    if STAGE_RE.search(title) or not re.match(
+            rf"^{re.escape(name)} raises {total} in growth funding\b", title, re.I):
+        return False
+    # Use only exact positive amounts bearing the same written dollar marker
+    # and parsed currency as the headline (including bare, ambiguous "$").
+    marker = re.match(r"^(?:US\$|AU\$|A\$|\$)", headline["mention"], re.I)
+    if not marker:
+        return False
+    amounts = []
+    for position, mention in enumerate(item.get("amount_mentions", [])):
+        raw, norm = mention.get("mention") or "", mention.get("normalised") or {}
+        value = norm.get("value")
+        if (mention.get("source") == url
+                and re.match(re.escape(marker[0]) + r"\s*\d", raw, re.I)
+                and norm.get("currency") == headline["currency"]
+                and not norm.get("qualifier") and not norm.get("assumption")
+                and type(value) in (float, int) and 0 < value < headline["value"]):
+            amounts.append((position, raw, value, mention.get("context") or ""))
+    for position, equity_raw, equity, equity_context in amounts:
+        lead = (
+            rf"^{re.escape(name)}(?: — , [^,]{{1,80}},)? today announced it has "
+            rf"successfully closed {total} in growth funding\. The funding round "
+            rf"was made up of {re.escape(equity_raw)} of equity led by\s*$"
+        )
+        if not re.match(lead, name + " — " + equity_context, re.I):
+            continue
+        if not any(re.match(lead, quote["text"], re.I)
+                   for quotes in (item.get("evidence") or {}).values()
+                   for quote in quotes if quote.get("source") == url and quote.get("text")):
+            continue
+        if any(next_position == position + 1 and equity + financing == headline["value"]
+               and re.fullmatch(rf"and {re.escape(raw)} of growth financing from", context, re.I)
+               for next_position, raw, financing, context in amounts):
+            return True
+    return False
+
+
 def _draft_round(item, investors=None):
     """Draft funding round from a news item, or None when not a round.
 
@@ -1276,6 +1325,9 @@ def _draft_round(item, investors=None):
             continue
         amount = {"value": value, "currency": normalised.get("currency"),
                   "mention": text}
+        if (not normalised.get("qualifier") and not normalised.get("assumption")
+                and _is_split_growth_total(item, amount)):
+            return None
         break
     if amount is None:
         return None
