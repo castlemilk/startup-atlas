@@ -1308,7 +1308,14 @@ SOURCE_USE_HOLDS = [
     ('Daybreak Health', 'daybreakhealth.com'),
     # #816 documented the hold before #1139 reintroduced this host in news.
     ('FlowGo', 'flowgoai.com'),
+    # Public website Terms of Use §3(ix) forbids automated extraction.
+    ('Coram AI', 'coram.ai'),
 ]
+
+
+def _matches_held_host(candidate, held):
+    host = (candidate or '').rstrip('.').lower()
+    return host == held or host.endswith('.' + held)
 
 
 class SourceUseHoldTests(unittest.TestCase):
@@ -1316,19 +1323,30 @@ class SourceUseHoldTests(unittest.TestCase):
         for name, host in SOURCE_USE_HOLDS:
             with self.subTest(company=name):
                 for entry in REGISTRY['sources']:
-                    entry_host = (urlsplit(entry['url']).hostname or '').rstrip('.')
-                    self.assertFalse(entry_host == host or entry_host.endswith('.' + host),
+                    self.assertFalse(_matches_held_host(urlsplit(entry['url']).hostname, host),
                                      entry['url'])
 
     def test_held_companies_are_not_approved_profile_seeds(self):
         import csv
-        with open(ROOT / 'data/company-profile-seeds.csv',
-                  newline='') as handle:
-            seeds = {row['partner']: row['approved']
-                     for row in csv.DictReader(handle)}
-        for name, _host in SOURCE_USE_HOLDS:
+        with open(ROOT / 'data/company-profile-seeds.csv', newline='') as handle:
+            rows = list(csv.DictReader(handle))
+        active = [r for r in rows if (r['approved'] or '').strip().lower() in ('yes', 'true', '1')]
+        for name, host in SOURCE_USE_HOLDS:
             with self.subTest(company=name):
-                self.assertEqual(seeds.get(name), 'no')
+                self.assertEqual([r['approved'] for r in rows if r['partner'] == name], ['no'])
+                # Catch a quiet re-entry through an alias, alternate
+                # subdomain or asset host, not just the canonical name.
+                for row in active:
+                    hosts = [urlsplit(row['official_website']).hostname]
+                    hosts.extend(h.strip() for h in (row.get('asset_hosts') or '').split('|'))
+                    self.assertFalse(any(_matches_held_host(candidate, host) for candidate in hosts),
+                                     row['partner'])
+
+    def test_domain_hold_matches_alias_hosts_without_matching_unrelated_sites(self):
+        for candidate in ('WWW.CORAM.AI.', 'cdn.coram.ai', 'coram.ai'):
+            self.assertTrue(_matches_held_host(candidate, 'coram.ai'))
+        for candidate in ('notcoram.ai', 'coram.ai.example', 'chroniclehq.com'):
+            self.assertFalse(_matches_held_host(candidate, 'coram.ai'))
 
 
 class FrontierTransport:
@@ -1409,6 +1427,18 @@ class TradePressTraversalTests(unittest.TestCase):
         ])
         candidate, = out['candidates']
         self.assertEqual(candidate['source_id'], 'axelia-oncology-news')
+        self.assertTrue(candidate['review_required'])
+
+    def test_coram_source_use_hold_keeps_adjacent_cedar(self):
+        transport = FrontierTransport()
+        args = types.SimpleNamespace(only=['coram-ai-news', 'cedar-news'], limit=0, follow=1)
+        out = crawl.crawl_startup_news(REGISTRY, args, transport)
+        self.assertEqual(transport.calls, [
+            ('https://www.cedar.com/press', 'www.cedar.com'),
+            ('https://www.cedar.com/article/acme-raises', 'www.cedar.com'),
+        ])
+        candidate, = out['candidates']
+        self.assertEqual(candidate['source_id'], 'cedar-news')
         self.assertTrue(candidate['review_required'])
 
     def test_trade_press_listings_yield_unreviewed_candidates(self):

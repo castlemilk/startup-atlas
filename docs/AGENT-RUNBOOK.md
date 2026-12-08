@@ -467,6 +467,16 @@ not change its published profile, or prevent separately reviewing a permitted
 alternative publisher. Saved FlowGo social observations remain unpublished
 leads and do not justify a fresh automated fetch.
 
+### Coram AI automated collection hold
+
+[Coram AI’s public Website Terms of Use §3(ix)](https://www.coram.ai/terms-of-use)
+prohibits scraping, harvesting or extracting website data. Keep the website
+seed disabled and the domain out of automated news, company-profile and asset
+collection. Do not activate it through an alias or subdomain. The existing
+funding history is not a crawl permission. Prefer separately reviewed
+regulatory filings and permitted issuer-distributed releases for any follow-up.
+The source-hold test and nearby Cedar traversal replay make no network requests.
+
 ### Issuer roster logo leads
 
 For a saved [Google ANZ accelerator roster](https://startup.google.com/programs/accelerator/australia-new-zealand/)
