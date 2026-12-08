@@ -81,8 +81,17 @@ jobs:
           ATLAS_PR_BASE: ${{ steps.changes.outputs.base }}
         run: node scripts/company-finance-coverage.mjs check data/graph.json "$ATLAS_PR_BASE"
       - name: Generate catalogue and graph for selected checks
-        if: steps.changes.outputs.data == 'true' || steps.changes.outputs.web == 'true'
+        if: steps.changes.outputs.data == 'true' || steps.changes.outputs.web == 'true' || steps.changes.outputs.ci == 'true'
         run: npm run data:generate
+      - name: Check Pages data size before merge
+        # Use the same SQLite builder and receipt ceilings as publication.
+        # No site build, browser, dependency install, or upload is needed.
+        if: steps.changes.outputs.data == 'true' || steps.changes.outputs.ci == 'true'
+        run: |
+          mkdir -p dist/data
+          cp data/graph.json dist/data/graph.json
+          python3 scripts/build-graph-db.py
+          python3 scripts/verify-published-graph.py --emit-build-receipt
       - name: Check country and funding coverage against PR base
         if: steps.changes.outputs.data == 'true' || steps.changes.outputs.web == 'true'
         env:
