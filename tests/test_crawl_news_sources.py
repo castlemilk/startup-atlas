@@ -1187,6 +1187,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://newsroom.blablacar.com/'},
     {'id': 'blockdaemon-news', 'name': 'Blockdaemon',
      'url': 'https://www.blockdaemon.com/press'},
+    # Fifty-seventh #82 expansion, verified live on 2026-12-08
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Cerebras Systems'
+    # Press Releases listing (/company/press-release, titled
+    # "Press Releases") is a single first-party listing of dated
+    # releases, current to its 7 Dec 2026 Scala Data Centers
+    # Brazil deployment release. Cato Networks' Press releases
+    # listing (/resources/press-release/, "Press releases |
+    # Resources | Cato Networks") is a single first-party listing
+    # of 106 press-release resources, current to its SMB FlexPool
+    # release. Brex, Checkr, Braze and Chime were checked and
+    # deliberately not added: Brex and Checkr publish releases
+    # only via PR Newswire with no first-party listing found,
+    # Braze publishes individual release pages with no
+    # first-party listing verified, and Chime's newsroom listing
+    # mixes third-party press coverage with its own posts.
+    # Candidates from these sources stay review-only and
+    # unattributed until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'cerebras-news', 'name': 'Cerebras Systems',
+     'url': 'https://www.cerebras.ai/company/press-release'},
+    {'id': 'cato-networks-news', 'name': 'Cato Networks',
+     'url': 'https://www.catonetworks.com/resources/press-release/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
