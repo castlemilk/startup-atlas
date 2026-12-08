@@ -1210,6 +1210,35 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.cerebras.ai/company/press-release'},
     {'id': 'cato-networks-news', 'name': 'Cato Networks',
      'url': 'https://www.catonetworks.com/resources/press-release/'},
+    # Fifty-eighth #82 expansion, verified live on 2026-12-08
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Cedar's Press
+    # listing (/press, titled "Press | Cedar", described in its
+    # own schema as "Latest news, announcements, and press
+    # releases from Cedar") is a single first-party listing of
+    # Cedar announcements, current to its 18 Nov 2026 Deloitte
+    # Technology Fast 500 release. CircleCI's Newsroom listing
+    # (/newsroom/, "Newsroom: Press Releases and Updates -
+    # CircleCI") is a single first-party listing of dated press
+    # releases, current to its 19 Nov 2026 smarter-testing
+    # release. Censys, CertiK, Chainalysis, Chainguard,
+    # Chronosphere and Clay were checked and deliberately not
+    # added: Censys' newsroom and Chainguard's newsroom mix
+    # third-party press coverage (NPR, TechCrunch and similar)
+    # in with their own posts, Chainalysis' /press/ page is a
+    # media-resources page of featured third-party coverage and
+    # company-news blog posts rather than a press-release
+    # listing, CertiK has no first-party listing (/press/
+    # returns 404), Chronosphere's /newsroom/ redirects to its
+    # acquirer Palo Alto Networks' newsroom, and Clay's /press
+    # is a brand-kit/media-assets page with no release listing.
+    # Candidates from these sources stay review-only and
+    # unattributed until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'cedar-news', 'name': 'Cedar',
+     'url': 'https://www.cedar.com/press'},
+    {'id': 'circleci-news', 'name': 'CircleCI',
+     'url': 'https://circleci.com/newsroom/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
