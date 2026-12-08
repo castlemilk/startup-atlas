@@ -80418,8 +80418,42 @@
       "founded_year": 2019,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Toronto, Ontario, Canada",
+          "source": "https://www.osler.com/en/about-us/representative-work/cohere-10/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "key": "business-combination",
+          "label": "Aleph Alpha agreement",
+          "value": "Signed 16 Sep 2026. The parties said final regulatory approvals were still required. Toronto and Berlin are planned co-headquarters for the combined company, not a verified present-day HQ change.",
+          "source": "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/cohere-ai/",
+          "source": "https://cohere.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/cohere",
+          "source": "https://cohere.com/",
+          "reviewed_at": "2026-12-08"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@CohereAI",
+          "source": "https://cohere.com/",
+          "reviewed_at": "2026-12-08"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -92080,6 +92114,84 @@
     },
     {
       "from": "partner:index-ventures",
+      "to": "startup:cohere",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere/",
+      "round_id": "cohere-2021-series-a",
+      "validity": {
+        "valid_from": "2021-09-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.globenewswire.com/news-release/2022/2/16/2386297/0/en/cohere-raises-125m-series-b-to-fuel-rapid-platform-development-and-scale-international-footprint.html",
+      "round_id": "cohere-2022-series-b",
+      "validity": {
+        "valid_from": "2022-02-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere-1/",
+      "round_id": "cohere-2023-series-c",
+      "validity": {
+        "valid_from": "2023-06-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
       "to": "startup:culture-amp",
       "kind": "led_round",
       "description": "Led Series B round",
@@ -95422,6 +95534,110 @@
     },
     {
       "from": "partner:nvidia",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in 2025 financing (first close) round",
+      "source": "https://cohere.com/blog/august-2025-funding-round",
+      "round_id": "cohere-2025-august-funding",
+      "validity": {
+        "valid_from": "2025-08-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:nvidia",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in Series E (initial close) round",
+      "source": "https://cohere.com/blog/who-gets-to-build-the-frontier-for-ai",
+      "round_id": "cohere-2026-series-e-initial-close",
+      "validity": {
+        "valid_from": "2026-10-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:nvidia",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere-1/",
+      "round_id": "cohere-2023-series-c",
+      "validity": {
+        "valid_from": "2023-06-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:nvidia",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere-2/",
+      "round_id": "cohere-2024-series-d",
+      "validity": {
+        "valid_from": "2024-07-22",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:nvidia",
       "to": "startup:psiquantum",
       "kind": "participated_in",
       "description": "Participated in Series E round",
@@ -97177,6 +97393,58 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in 2025 financing (first close) round",
+      "source": "https://cohere.com/blog/august-2025-funding-round",
+      "round_id": "cohere-2025-august-funding",
+      "validity": {
+        "valid_from": "2025-08-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:cohere",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere-1/",
+      "round_id": "cohere-2023-series-c",
+      "validity": {
+        "valid_from": "2023-06-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -278093,6 +278361,158 @@
       "stage_normalised": "Grant"
     },
     {
+      "startup_id": "startup:cohere",
+      "id": "cohere-2021-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere/",
+      "note": "Issuer announced on September 7. Transaction counsel corroborates the announcement day, amount and USD denomination; its close-date field is distinct.",
+      "announced_on": "2021-09-07",
+      "amount": 40000000,
+      "currency": "USD",
+      "amount_text": "US$40 million",
+      "lead_investor": "Index Ventures",
+      "participants": [
+        "Section 32",
+        "Radical Ventures",
+        "Geoffrey Hinton",
+        "Fei-Fei Li",
+        "Pieter Abbeel",
+        "Raquel Urtasun"
+      ]
+    },
+    {
+      "startup_id": "startup:cohere",
+      "id": "cohere-2022-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "source": "https://www.globenewswire.com/news-release/2022/2/16/2386297/0/en/cohere-raises-125m-series-b-to-fuel-rapid-platform-development-and-scale-international-footprint.html",
+      "note": "Issuer release explicitly denominates the Series B in USD. No aggregate since founding is counted.",
+      "announced_on": "2022-02-16",
+      "amount": 125000000,
+      "currency": "USD",
+      "amount_text": "US$125 million",
+      "lead_investor": "Tiger Global",
+      "participants": [
+        "Radical Ventures",
+        "Index Ventures",
+        "Section 32"
+      ]
+    },
+    {
+      "startup_id": "startup:cohere",
+      "id": "cohere-2023-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere-1/",
+      "note": "Issuer announced Series C on June 8 (https://cohere.com/blog/announcement); transaction counsel confirms amount, original currency and participants.",
+      "announced_on": "2023-06-08",
+      "amount": 270000000,
+      "currency": "USD",
+      "amount_text": "US$270 million",
+      "lead_investor": "Inovia Capital",
+      "participants": [
+        "NVIDIA",
+        "Oracle",
+        "Salesforce Ventures",
+        "DTCP",
+        "Mirae Asset",
+        "Schroders Capital",
+        "SentinelOne",
+        "Thomvest Ventures",
+        "Index Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:cohere",
+      "id": "cohere-2024-series-d",
+      "stage": "Series D",
+      "stage_normalised": "Series D",
+      "source": "https://www.osler.com/en/about-us/representative-work/cohere-2/",
+      "note": "Transaction counsel reports the closed amount. Its US$5.5 billion valuation is not funding.",
+      "announced_on": "2024-07-22",
+      "amount": 500000000,
+      "currency": "USD",
+      "amount_text": "US$500 million",
+      "lead_investor": "PSP Investments",
+      "participants": [
+        "NVIDIA",
+        "Fujitsu",
+        "Cisco",
+        "AMD Ventures",
+        "Export Development Canada"
+      ]
+    },
+    {
+      "startup_id": "startup:cohere",
+      "id": "cohere-2025-august-funding",
+      "stage": "2025 financing (first close)",
+      "stage_normalised": "Unknown",
+      "source": "https://cohere.com/blog/august-2025-funding-round",
+      "note": "Issuer names the first-close amount and both lead investors without publishing a series label. Investor counsel verifies USD (https://www.torys.com/en/work/2025/08/4e762eb5-37a5-4e34-8245-c611c4f323e1). The September follow-on is separate; no valuation entered as funding.",
+      "announced_on": "2025-08-14",
+      "amount": 500000000,
+      "currency": "USD",
+      "amount_text": "US$500 million",
+      "lead_investor": "Radical Ventures",
+      "lead_investors": [
+        "Radical Ventures",
+        "Inovia Capital"
+      ],
+      "participants": [
+        "AMD Ventures",
+        "NVIDIA",
+        "PSP Investments",
+        "Salesforce Ventures",
+        "Healthcare of Ontario Pension Plan"
+      ]
+    },
+    {
+      "startup_id": "startup:cohere",
+      "id": "cohere-2025-september-second-close",
+      "stage": "2025 financing (second close)",
+      "stage_normalised": "Unknown",
+      "source": "https://cohere.com/blog/september-2025-funding-round",
+      "note": "Issuer explicitly says $100 million was incremental to August and identifies BDC and Nexxus as newly disclosed participants. The second-close announcement does not expressly name the dollar denomination or repeat a series label. Do not treat the $7 billion valuation as funding.",
+      "announced_on": "2025-09-24",
+      "amount_text": "$100 million additional as announced; denomination not stated",
+      "participants": [
+        "Business Development Bank of Canada",
+        "Nexxus Capital Management"
+      ]
+    },
+    {
+      "startup_id": "startup:cohere",
+      "id": "cohere-2026-series-e-initial-close",
+      "stage": "Series E (initial close)",
+      "stage_normalised": "Series E",
+      "source": "https://cohere.com/blog/who-gets-to-build-the-frontier-for-ai",
+      "note": "Issuer confirmed an initial close and a target up to C$7 billion, not the amount already closed. Government equity is part of the round, not a separate grant or added funding. The earlier Schwarz structured commitment is not counted again. The proposed C$35.7 billion at target is not a verified current valuation.",
+      "announced_on": "2026-10-29",
+      "amount_text": "Initial close amount undisclosed; C$7 billion target",
+      "lead_investor": "Schwarz Group",
+      "participants": [
+        "Bell Ventures",
+        "Bullhound Capital",
+        "Inovia Capital",
+        "NVIDIA",
+        "Prosperity7 Ventures",
+        "Government of Canada"
+      ]
+    },
+    {
+      "startup_id": "startup:cohere",
+      "id": "cohere-founding-backing",
+      "stage": "Founding investment",
+      "stage_normalised": "Unknown",
+      "source": "https://www.utoronto.ca/news/jordan-jacobs-ai-s-profound-implications-responsible-development-and-why-he-backed-cohere",
+      "note": "Radical co-founder Jordan Jacobs told the University of Toronto that Radical wrote the first cheque in 2019. Its portfolio labels its investment year 2020 (https://radical.vc/portfolio/cohere/). No exact date, instrument or amount is established for the founding investment.",
+      "participants": [
+        "Radical Ventures"
+      ],
+      "amount_text": "Not disclosed"
+    },
+    {
       "startup_id": "startup:constantinople",
       "id": "constantinople-2023-seed",
       "stage": "Seed",
@@ -282086,6 +282506,62 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — 2025 financing (first close)",
+      "url": "https://cohere.com/blog/august-2025-funding-round",
+      "published_on": "2025-08-14",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — 2025 financing (second close)",
+      "url": "https://cohere.com/blog/september-2025-funding-round",
+      "published_on": "2025-09-24",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — Series E (initial close)",
+      "url": "https://cohere.com/blog/who-gets-to-build-the-frontier-for-ai",
+      "published_on": "2026-10-29",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — Series B",
+      "url": "https://www.globenewswire.com/news-release/2022/2/16/2386297/0/en/cohere-raises-125m-series-b-to-fuel-rapid-platform-development-and-scale-international-footprint.html",
+      "published_on": "2022-02-16",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — Series C",
+      "url": "https://www.osler.com/en/about-us/representative-work/cohere-1/",
+      "published_on": "2023-06-08",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — Series D",
+      "url": "https://www.osler.com/en/about-us/representative-work/cohere-2/",
+      "published_on": "2024-07-22",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — Series A",
+      "url": "https://www.osler.com/en/about-us/representative-work/cohere/",
+      "published_on": "2021-09-07",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cohere",
+      "title": "Cohere — Founding investment",
+      "url": "https://www.utoronto.ca/news/jordan-jacobs-ai-s-profound-implications-responsible-development-and-why-he-backed-cohere",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:constantinople",
       "title": "Constantinople — Series A",
       "url": "https://www.hsfkramer.com/news/2024-03/herbert-smith-freehills-advises-constantinople-on-its-a50-million-series-a-capital-raise",
@@ -283826,6 +284302,8 @@
     "lead_investor 'ICONIQ Growth' for round 1password-2022-series-c (1Password) has no matching partner lead; led_round edge skipped",
     "lead_investor 'IP Group Australia' for round mga-thermal-2026-03-financing (MGA Thermal) has no matching partner lead; led_round edge skipped",
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Inovia Capital' for round cohere-2023-series-c (Cohere) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Inovia Capital' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Jeito Capital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; led_round edge skipped",
@@ -283849,6 +284327,7 @@
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Origin Ventures' for round 15five-2018-series-a (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Owl Rock (Blue Owl Capital)' for round arctic-wolf-2022-convertible-notes (Arctic Wolf) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'PSP Investments' for round cohere-2024-series-d (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Pacific Bridge NY' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; led_round edge skipped",
@@ -283860,6 +284339,7 @@
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quad Partners' for round 15five-2022-series-c (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Radical Ventures' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redalpine' for round 9fin-2021-series-a (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2023-series-a (Attio) has no matching partner lead; led_round edge skipped",
@@ -283868,6 +284348,7 @@
     "lead_investor 'Salesforce' for round apromore-2022-series-b (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Schwarz Group' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2019-series-e (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia China' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; led_round edge skipped",
@@ -283906,6 +284387,7 @@
     "lead_investor 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tiger Global' for round ankorstore-2021-series-b (Ankorstore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tiger Global' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Tiger Global' for round cohere-2022-series-b (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Touring Capital' for round blinq-2025-series-a (Blinq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
     "lead_investor 'VNV Global' for round blablacar-2021-growth-financing (BlaBlaCar) has no matching partner lead; led_round edge skipped",
@@ -283932,6 +284414,8 @@
     "participant 'AC Ventures' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'AI Seed' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'ALDI South Group' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped",
+    "participant 'AMD Ventures' for round cohere-2024-series-d (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'AMD Ventures' for round cohere-2025-august-funding (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'ANZi Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -284008,6 +284492,7 @@
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beenext' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bell Ventures' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Ben Ling' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Ben Parr' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'BioGeneration Ventures' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -284041,7 +284526,9 @@
     "participant 'Bridgepoint Credit' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'British Business Bank' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Bullhound Capital' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Bullhound Capital' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'Business Development Bank of Canada' for round cohere-2025-september-second-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'CARMA Fund' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'CARMA Fund' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'CDIB Capital' for round aidoc-2022-series-d (Aidoc) has no matching partner lead; participated_in edge skipped",
@@ -284074,6 +284561,7 @@
     "participant 'Chan Zuckerberg Initiative' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chan Zuckerberg Initiative' for round andela-2021-series-e (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
+    "participant 'Cisco' for round cohere-2024-series-d (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Clear Ventures' for round arrcus-2018-series-a (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Clear Ventures' for round arrcus-2019-series-b (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Clear Ventures' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; participated_in edge skipped",
@@ -284105,6 +284593,7 @@
     "participant 'DST Global' for round airwallex-2021-series-e (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'DST Global' for round airwallex-2025-series-f (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'DTCP' for round arctic-wolf-2020-series-e (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
+    "participant 'DTCP' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'DYNE Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'David Sacks' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Dean Kelly' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
@@ -284140,9 +284629,11 @@
     "participant 'Eurazeo' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Eventide Asset Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Export Development Canada' for round cohere-2024-series-d (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'FJ Labs' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'FMZ Ventures' for round blablacar-2021-growth-financing (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Fairground' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; participated_in edge skipped",
+    "participant 'Fei-Fei Li' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2016-series-b (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2017-series-c (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
@@ -284165,6 +284656,7 @@
     "participant 'Franklin Templeton' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Frist Cressey Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Frst' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Fujitsu' for round cohere-2024-series-d (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds SA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds advised by Neuberger Berman' for round arctic-wolf-2022-convertible-notes (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Funds and accounts advised by T. Rowe Price Associates, Inc.' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -284183,6 +284675,7 @@
     "participant 'Gates Foundation' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
     "participant 'Generation Investment Management' for round andela-2021-series-e (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Gentrack' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Geoffrey Hinton' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Georgian' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round amber-electric-2019-seed (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Giant Leap' for round goterra-2018-seed (Goterra) has no matching partner lead; participated_in edge skipped",
@@ -284199,6 +284692,7 @@
     "participant 'Golub Capital' for round cloudbees-2018-growth-debt (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2018-growth-equity (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
+    "participant 'Government of Canada' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Gravity VC' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Great Oaks Venture Capital' for round affinity-2017-series-a (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Great Southern Bank' for round constantinople-2023-seed (Constantinople) has no matching partner lead; participated_in edge skipped",
@@ -284214,6 +284708,7 @@
     "participant 'Haun Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Headline' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Headline' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Healthcare of Ontario Pension Plan' for round cohere-2025-august-funding (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hedosophia' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Hermitage Capital' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -284269,6 +284764,7 @@
     "participant 'Industry Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Industry Ventures' for round cardless-2025-series-c (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Innovation Victoria' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
+    "participant 'Inovia Capital' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Insignia' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'International Finance Corporation' for round blablacar-2022-ifc-convertible-notes (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
@@ -284343,6 +284839,7 @@
     "participant 'Mercy' for round aidoc-2025-growth-equity-component (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mirae Asset' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Mischief' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Mischief' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Mistletoe, Inc.' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
@@ -284375,6 +284872,7 @@
     "participant 'NextEquity Partners' for round arctic-wolf-2020-series-d (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'NextGen Ventures' for round blunge-2025-nextgen-investment (Blunge) has no matching partner lead; participated_in edge skipped",
     "participant 'Nextrans' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
+    "participant 'Nexxus Capital Management' for round cohere-2025-september-second-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Nissan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Not Boring' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -284393,6 +284891,7 @@
     "participant 'OpenAI Startup Fund' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Optum Ventures' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Optum Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Oracle' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Origin Ventures' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Origin Ventures' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Orion Resource Partners' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
@@ -284403,6 +284902,7 @@
     "participant 'Owners and management of the Boston Celtics' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Owners and management of the Phoenix Suns' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
+    "participant 'PSP Investments' for round cohere-2025-august-funding (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Palm Drive Ventures' for round boom-supersonic-2017-series-a (Boom Supersonic) has no matching partner lead; participated_in edge skipped",
     "participant 'Passion Capital' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Paul Forster' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
@@ -284412,6 +284912,7 @@
     "participant 'Peter Beck' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Peter Beck' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Picus Capital' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
+    "participant 'Pieter Abbeel' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Pillar Venture Capital' for round abridge-2022-series-a-1 (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Pillar Venture Capital' for round abridge-seed (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Piper Heartland' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -284425,6 +284926,7 @@
     "participant 'Possible Ventures' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Previously Unavailable' for round cuttable-2025-seed-extension (Cuttable) has no matching partner lead; participated_in edge skipped",
     "participant 'Prosperity7 Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Prosperity7 Ventures' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Proto Axiom' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'QED Investors' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC Ventures' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
@@ -284440,9 +284942,13 @@
     "participant 'REWE' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped",
     "participant 'RRE Ventures' for round boom-supersonic-2017-series-a (Boom Supersonic) has no matching partner lead; participated_in edge skipped",
     "participant 'RTP Global' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Radical Ventures' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'Radical Ventures' for round cohere-2022-series-b (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'Radical Ventures' for round cohere-founding-backing (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Rando Ventures Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Randy Reddig' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
+    "participant 'Raquel Urtasun' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Redalpine' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Redalpine' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Redalpine' for round 9fin-2026-series-c (9fin) has no matching partner lead; participated_in edge skipped",
@@ -284486,8 +284992,12 @@
     "participant 'Salus Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Sanofi Ventures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Schroders Capital' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Schroders Capital' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Scully Foundation' for round gheorg-scully-foundation-safe (Gheorg) has no matching partner lead; participated_in edge skipped",
+    "participant 'Section 32' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'Section 32' for round cohere-2022-series-b (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'SentinelOne' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia Capital China' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia Capital China' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia Capital China' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -284568,6 +285078,7 @@
     "participant 'Third Point Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Thistledown Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Thomas Wolf' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Thomvest Ventures' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2024-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
