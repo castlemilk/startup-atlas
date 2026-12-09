@@ -199,3 +199,20 @@ and carry no payment date, disbursement total or private-round amount.
 ### Historical investor-memo fields
 
 The [Antler memo on Unseen](https://www.startupdaily.net/partner-content/antler-australia/antler-investor-memo-series-unseen-is-making-sophisticated-data-intelligence-accessible-in-real-estate/) links the company header to Unseen’s official website and records its pre-seed backing in a separate field. A saved page excerpt can record the heading and field value separated by ` | ` (join adjacent HTML text runs without adding a space inside a word). The exact URL, reviewed company name, issuer host and field wording must match. This is review-only backing context, not a new round lead or an inferred close date, cheque size, instrument or lead-investor role. The memo’s prospective seed and its separate Arealytics fundraising reference do not qualify. This rule neither adds a fetch target nor starts a live crawl.
+
+### An issuer's first-person round and lifetime total
+
+A saved excerpt can retain a first-person round and an explicitly separate
+company-wide total as a mixed financing lead when its exact issuer URL
+uniquely cites an already-reviewed matching stage. The retained passage
+needs the asserted round, the adjacent lead-investor sentence and an
+explicit capital-raised total. Search and paraphrase results cannot use this
+binding. An edited URL, competing issuer or round citation, incomplete
+passage, stage mismatch or appended correction prevents this route.
+The review output does not assign terms, currency, date or a new round.
+
+In an offline replay of [CodeRabbit's Series B announcement](https://www.coderabbit.ai/blog/coderabbit-series-b-60-million-quality-gates-for-code-reviews),
+the three adjacent sentences previously yielded no match. They now yield
+one mixed lead: the named round and the lifetime total stay distinct.
+This does not reconcile the SEC filing's scope or give the dollar amounts
+an inferred currency.
