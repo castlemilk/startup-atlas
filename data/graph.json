@@ -31709,6 +31709,25 @@
       ]
     },
     {
+      "id": "person:jeremy-keeshin",
+      "canonical_id": "person:jeremy-keeshin",
+      "aliases": [],
+      "kind": "person",
+      "name": "Jeremy Keeshin",
+      "source": "https://codehs.com/core/team",
+      "website": "https://codehs.com/team/jeremykeeshin",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jkeesh",
+          "source": "https://jeremykeeshin.com/",
+          "reviewed_at": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "person:jeremy-mauger",
       "canonical_id": "person:jeremy-mauger",
       "aliases": [],
@@ -67706,6 +67725,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:zach-galant",
+      "canonical_id": "person:zach-galant",
+      "aliases": [],
+      "kind": "person",
+      "name": "Zach Galant",
+      "source": "https://codehs.com/core/team",
+      "website": "https://codehs.com/team/zachgalant",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:zach-garman",
       "canonical_id": "person:zach-garman",
       "aliases": [],
@@ -100367,6 +100397,64 @@
       "logo_source": "",
       "profile_facts": [],
       "socials": [],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:codehs",
+      "canonical_id": "startup:codehs",
+      "aliases": [],
+      "kind": "startup",
+      "name": "CodeHS",
+      "summary": "K–12 computer science and coding education platform providing curriculum, classroom tools and teacher training.",
+      "website": "https://codehs.com/",
+      "source": "https://codehs.com/about/",
+      "founded_year": 2012,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Chicago, Illinois, United States",
+          "source": "https://codehs.com/careers",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "historical-office",
+          "label": "Historical office",
+          "value": "CodeHS previously operated a San Francisco office. The company describes switching to a distributed team in 2018 and now identifies Chicago as its headquarters.",
+          "source": "https://codehs.com/blog/why-we-switched-to-distributed-work-at-codehs-d65bd46fc64e",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/codehs",
+          "source": "https://codehs.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/codehs",
+          "source": "https://codehs.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/codehs",
+          "source": "https://codehs.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/codehs/",
+          "source": "https://codehs.com/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -280436,6 +280524,57 @@
       }
     },
     {
+      "from": "person:jeremy-keeshin",
+      "to": "person:zach-galant",
+      "kind": "co_founder",
+      "description": "Co-founder of CodeHS",
+      "source": "https://codehs.com/core/team",
+      "startup_id": "startup:codehs",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:jeremy-keeshin",
+      "to": "startup:codehs",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://codehs.com/core/team",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:jeremy-mauger",
       "to": "startup:ao-air",
       "kind": "founded",
@@ -393301,6 +393440,31 @@
       }
     },
     {
+      "from": "person:zach-galant",
+      "to": "startup:codehs",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://codehs.com/core/team",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:zach-garman",
       "to": "startup:arq",
       "kind": "founded",
@@ -402656,6 +402820,48 @@
       "stage_normalised": "Grant"
     },
     {
+      "startup_id": "startup:codehs",
+      "id": "codehs-2015-funding-announcement",
+      "stage": "Financing (series undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2015-01-23",
+      "amount_text": "Issuer reports $1.75 million; currency not explicitly identified",
+      "source": "https://codehs.com/blog/whats-next-for-codehs-web-based-ap-java-better-professional-development-and-more-e8d925bd1721",
+      "participants": [
+        "Learn Capital",
+        "NewSchools Ventures",
+        "Kapor Capital",
+        "Chmod",
+        "Stanford-StartX Fund",
+        "Seven Peaks Ventures"
+      ],
+      "note": "The issuer announced financing from the named organisations and unnamed angels. The original publication date is in 2015; the 2024 page-update date is not the round date. The issuer does not name a lead, series or specific currency. Earlier rumoured financing was not independently verified as a separate event."
+    },
+    {
+      "startup_id": "startup:codehs",
+      "id": "codehs-2016-form-d-equity",
+      "stage": "Private equity offering (series undisclosed)",
+      "stage_normalised": "Unknown",
+      "event_on": "2016-12-07",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1690967/000169096716000001/primary_doc.xml",
+      "amount": 1898908,
+      "currency": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/1690967/000169096716000001/primary_doc.xml",
+      "note": "CodeHS’s original SEC Form D lists an equity offering, US$1,898,908 sold and 14 investors. The event date is first sale as reported by the issuer, not a news announcement or closing date. No investor names or series label are given."
+    },
+    {
+      "startup_id": "startup:codehs",
+      "id": "codehs-2017-form-d-equity",
+      "stage": "Private equity offering (series undisclosed)",
+      "stage_normalised": "Unknown",
+      "event_on": "2017-02-22",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1690967/000169096717000001/primary_doc.xml",
+      "amount": 580900,
+      "currency": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/1690967/000169096717000001/primary_doc.xml",
+      "note": "CodeHS’s original SEC Form D lists an equity offering, US$580,900 sold and 5 investors. The event date is first sale as reported by the issuer, not a news announcement or closing date. No investor names or series label are given."
+    },
+    {
       "startup_id": "startup:cohere",
       "id": "cohere-2021-series-a",
       "stage": "Series A",
@@ -407140,6 +407346,27 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:codehs",
+      "title": "CodeHS — Financing (series undisclosed)",
+      "url": "https://codehs.com/blog/whats-next-for-codehs-web-based-ap-java-better-professional-development-and-more-e8d925bd1721",
+      "published_on": "2015-01-23",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:codehs",
+      "title": "CodeHS — Private equity offering (series undisclosed)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690967/000169096716000001/primary_doc.xml",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:codehs",
+      "title": "CodeHS — Private equity offering (series undisclosed)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690967/000169096717000001/primary_doc.xml",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:cohere",
       "title": "Cohere — 2025 financing (first close)",
       "url": "https://cohere.com/blog/august-2025-funding-round",
@@ -409321,6 +409548,7 @@
     "participant 'Chan Zuckerberg Initiative' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chan Zuckerberg Initiative' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Chan Zuckerberg Initiative' for round andela-2021-series-e (Andela) has no matching partner lead; participated_in edge skipped",
+    "participant 'Chmod' for round codehs-2015-funding-announcement (CodeHS) has no matching partner lead; participated_in edge skipped",
     "participant 'Chris Sang' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Cisco' for round cohere-2024-series-d (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Clear Ventures' for round arrcus-2018-series-a (Arrcus) has no matching partner lead; participated_in edge skipped",
@@ -409563,6 +409791,7 @@
     "participant 'KCK Group' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Kaiser Permanente Ventures' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Kaiser Permanente Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'Kapor Capital' for round codehs-2015-funding-announcement (CodeHS) has no matching partner lead; participated_in edge skipped",
     "participant 'Keysight' for round attotude-2026-series-c (AttoTude) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round agicap-2019-seed (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
@@ -409578,6 +409807,7 @@
     "participant 'Lead Edge Capital' for round blablacar-2016-july-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Lead Edge Capital' for round blablacar-2016-october-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Learn Capital' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
+    "participant 'Learn Capital' for round codehs-2015-funding-announcement (CodeHS) has no matching partner lead; participated_in edge skipped",
     "participant 'Leonardo' for round apromore-2020-series-a (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'Liberty Global' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Liberty Global' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
@@ -409656,6 +409886,7 @@
     "participant 'New Ground Ventures' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'New Ground Ventures' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'New Zealand’s Climate Venture Capital Fund' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
+    "participant 'NewSchools Ventures' for round codehs-2015-funding-announcement (CodeHS) has no matching partner lead; participated_in edge skipped",
     "participant 'NewView' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Next47' for round 15five-2022-series-c (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'NextEquity Partners' for round arctic-wolf-2020-series-d (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
@@ -409813,6 +410044,7 @@
     "participant 'Sequoia China' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia India' for round 90-seconds-series-b (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia India' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Seven Peaks Ventures' for round codehs-2015-funding-announcement (CodeHS) has no matching partner lead; participated_in edge skipped",
     "participant 'Seven Seas Partners' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Seven Seas Partners' for round alluxio-2021-series-c (Alluxio) has no matching partner lead; participated_in edge skipped",
     "participant 'Shasta Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
@@ -409832,6 +410064,7 @@
     "participant 'Spider Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Sprint Ventures' for round avarni-2023-pre-seed-extension (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Sprints Capital' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
+    "participant 'Stanford-StartX Fund' for round codehs-2015-funding-announcement (CodeHS) has no matching partner lead; participated_in edge skipped",
     "participant 'Stellantis' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'StepStone Group' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Stephan Dietrich' for round akeneo-2018-strategic-investment (Akeneo) has no matching partner lead; participated_in edge skipped",
