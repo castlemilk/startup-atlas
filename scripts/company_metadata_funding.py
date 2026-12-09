@@ -507,6 +507,20 @@ ARCHIVED_SEED_RETROSPECTIVES = {
 }
 
 
+# Issuer's homepage uses a shorter brand than the pinned catalogue name.
+# Both digests are visible copies of the same bound statement (sentence/full
+# paragraph), not an alias grant or an approval of the financing terms.
+ISSUER_HOMEPAGE_ROUND_RETROSPECTIVES = {
+    'https://capimoney.com/': (
+        'capi money', 'capimoney.com',
+        frozenset((
+            'dab263db90421f244909106a9047e663e74f8ce2b5cd57f1e3b8441b220d657d',
+            'c574c536e36008d04233804e23fe1c527c6997799f33f5967dd239bc52e02671',
+        )),
+    ),
+}
+
+
 # Manually reviewed university profiles can carry unnamed retrospective
 # sentences. Pin the exact source, entity, issuer host and saved wording;
 # do not resolve pronouns across pages or treat the text as round terms.
@@ -1539,6 +1553,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     bucket, signals = 'early_round_lead', [
                         'round_mention', 'early_stage_mention', 'archived_issuer_retrospective',
                     ]
+                retrospective = ISSUER_HOMEPAGE_ROUND_RETROSPECTIVES.get(url) if issuer_excerpt else None
+                if (bucket == 'unmatched' and retrospective and retrospective[0] in names
+                        and retrospective[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in retrospective[2]):
+                    bucket, signals = 'context', ['issuer_homepage_round_retrospective']
                 university = UNIVERSITY_FUNDRAISING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and university and university[0] in names and university[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == university[2]):

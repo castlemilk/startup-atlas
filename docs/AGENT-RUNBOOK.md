@@ -70,6 +70,17 @@ unrelated intervening statements, and conditional wording do not qualify.
 This path does not extract dates, currency or amounts and does not propose a
 new round; confirm the stage and financial terms independently.
 
+### Issuer homepage funding retrospectives
+
+The [Capi Money homepage](https://capimoney.com/) refers to its 2025
+financing using a shorter brand than the catalogue name. An offline replay
+of the exact saved sentence and its enclosing visible paragraph now retains
+this as review context rather than an unmatched excerpt. The exact source,
+issuer host, catalogue identity and wording must all match; the rule grants
+no alias elsewhere. Search results, paraphrases and modified assertions do
+not qualify. This does not propose another round, assign currency, or turn a
+retrospective month into an announcement date. No new destinations are fetched.
+
 ### Issuer founder social cards
 
 A company-profile crawl can now emit `founder-social-card` review leads when
