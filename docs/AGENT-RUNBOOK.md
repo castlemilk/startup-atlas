@@ -939,3 +939,18 @@ from their direct issuer pages. The replay did not run a production crawl,
 change transport policy, verify the March currency, or establish archive
 completeness. Issuer-visible dates were reviewed independently of the migrated
 site's later schema.org timestamps.
+
+### Organiser announcement versus company equity
+
+[Twilio.org’s Climate Tech Prize announcement](https://www.twilio.com/en-us/blog/company/news/twilio-org-2024-climate-tech-prize-winners)
+names ClimaSens as a winner. Two separate saved passages (the winner list
+and the company’s planned use) changed from unmatched to review-only
+prize context in offline replay. The document, company domain, identity and
+exact passage digests are checked together. The rule extracts no prize
+allocation, currency, dates or equity terms. The existing
+[Red Cross grant](https://www.redcross.org.au/media/releases/2022/climate-intelligence-start-up-scales-up/)
+still signals grant context; the
+[ClimateIQ project collaborator page](https://urbansystemslab.com/archive/climateiq)
+still does not supply company financing. Unreviewed text and other winners
+are not promoted by this rule. No crawl or publication is implied by this
+review step.
