@@ -552,6 +552,21 @@ ISSUER_FINANCING_LOWER_BOUND_CONTEXT = {
 }
 
 
+# CodeHS confirms a completed raise but does not specify the stage or the
+# currency of its bare dollar figure. Preserve the exact evidence for review
+# without inferring a new round, date, currency or normalized amount.
+ISSUER_RAISE_UNSPECIFIED_STAGE_CONTEXT = {
+    'https://codehs.com/blog/whats-next-for-codehs-web-based-ap-java-'
+    'better-professional-development-and-more-e8d925bd1721': (
+        'codehs', 'codehs.com',
+        frozenset((
+            '35c21b93a21d438e5567a59e5c23c8577b5ee998223f77802c5b8a47171f735c',
+            '8941269c6bbf97bbda7bb8586b4a81b363c0d5c8b12550ddba69bfdaf705e928',
+        )),
+    ),
+}
+
+
 # Manually reviewed university profiles can carry unnamed retrospective
 # sentences. Pin the exact source, entity, issuer host and saved wording;
 # do not resolve pronouns across pages or treat the text as round terms.
@@ -1599,6 +1614,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and lower_bound[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in lower_bound[2]):
                     bucket, signals = 'context', ['issuer_financing_lower_bound_context']
+                untyped_raise = ISSUER_RAISE_UNSPECIFIED_STAGE_CONTEXT.get(url) if issuer_excerpt else None
+                if (bucket == 'unmatched' and untyped_raise and untyped_raise[0] in names
+                        and untyped_raise[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in untyped_raise[2]):
+                    bucket, signals = 'context', ['issuer_raise_unspecified_stage_context']
                 university = UNIVERSITY_FUNDRAISING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and university and university[0] in names and university[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == university[2]):
