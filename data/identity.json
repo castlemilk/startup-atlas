@@ -74216,14 +74216,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:fable": {
+      "name": "Fable",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:fable-food"
+    },
     "startup:fable-food": {
       "name": "Fable Food",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Fable"
+      ],
       "identity_key": "fablefood.co",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:fable"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:fabrion": {
       "name": "Fabrion",
@@ -74659,14 +74673,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:fetch": {
+      "name": "Fetch",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:fetch-pet-insurance"
+    },
     "startup:fetch-pet-insurance": {
       "name": "Fetch (pet insurance)",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Fetch"
+      ],
       "identity_key": "fetchpet.com.au",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:fetch"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:fetcher": {
       "name": "Fetcher",
@@ -75570,14 +75598,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:fomo": {
+      "name": "Fomo",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:fomo-fomo-family"
+    },
     "startup:fomo-fomo-family": {
       "name": "Fomo (fomo.family)",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Fomo"
+      ],
       "identity_key": "fomo.family",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:fomo"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:fond-formerly-anyperk": {
       "name": "Fond (formerly AnyPerk)",
@@ -75647,14 +75689,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:foremark": {
+      "name": "Foremark",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:foremark-legal"
+    },
     "startup:foremark-legal": {
       "name": "Foremark Legal",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Foremark"
+      ],
       "identity_key": "foremarklegal.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:foremark"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:forerunner": {
       "name": "Forerunner",
@@ -75746,14 +75802,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:forte": {
+      "name": "Forte",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:forte-global"
+    },
     "startup:forte-global": {
       "name": "Forte Global",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Forte"
+      ],
       "identity_key": "forteglobal.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:forte"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:forte-labs-inc": {
       "name": "Forte Labs, Inc.",
@@ -75782,14 +75852,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:forus": {
+      "name": "Forus",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:forus-formerly-tandem"
+    },
     "startup:forus-formerly-tandem": {
       "name": "Forus (formerly Tandem)",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Forus"
+      ],
       "identity_key": "forus.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:forus"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:forusall": {
       "name": "ForUsAll",
@@ -76610,14 +76694,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:generalist": {
+      "name": "Generalist",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:generalist-ai"
+    },
     "startup:generalist-ai": {
       "name": "Generalist AI",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Generalist"
+      ],
       "identity_key": "generalistai.com",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:generalist"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:genesis-ai": {
       "name": "Genesis AI",
@@ -76847,14 +76945,28 @@
         "linkedin": "linkedin.com/company/gheorg"
       }
     },
+    "startup:ghost": {
+      "name": "Ghost",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-08T23:39:35Z",
+      "merged_into": "startup:ghost-inventory-marketplace"
+    },
     "startup:ghost-inventory-marketplace": {
       "name": "Ghost (inventory marketplace)",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Ghost"
+      ],
       "identity_key": "ghst.io",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:ghost"
+      ],
+      "updated_at": "2026-12-08T23:39:35Z"
     },
     "startup:ghost-personal-ai-computer": {
       "name": "Ghost (personal AI computer)",
@@ -78797,6 +78909,16 @@
       ]
     },
     {
+      "from": "startup:fable",
+      "to": "startup:fable-food",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Fable"
+      ]
+    },
+    {
       "from": "startup:farcaster",
       "to": "startup:farcaster-merkle-manufactory",
       "basis": "name-similarity",
@@ -78817,6 +78939,16 @@
       ]
     },
     {
+      "from": "startup:fetch",
+      "to": "startup:fetch-pet-insurance",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Fetch"
+      ]
+    },
+    {
       "from": "startup:fiverr-ipo",
       "to": "startup:fiverr",
       "basis": "name-similarity",
@@ -78827,6 +78959,16 @@
       ]
     },
     {
+      "from": "startup:fomo",
+      "to": "startup:fomo-fomo-family",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Fomo"
+      ]
+    },
+    {
       "from": "startup:forage",
       "to": "startup:forage-formerly-insidesherpa",
       "basis": "name-similarity",
@@ -78834,6 +78976,56 @@
       "decided_at": "2026-12-08T22:39:20Z",
       "aliases_added": [
         "Forage"
+      ]
+    },
+    {
+      "from": "startup:foremark",
+      "to": "startup:foremark-legal",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Foremark"
+      ]
+    },
+    {
+      "from": "startup:forte",
+      "to": "startup:forte-global",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Forte"
+      ]
+    },
+    {
+      "from": "startup:forus",
+      "to": "startup:forus-formerly-tandem",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Forus"
+      ]
+    },
+    {
+      "from": "startup:generalist",
+      "to": "startup:generalist-ai",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Generalist"
+      ]
+    },
+    {
+      "from": "startup:ghost",
+      "to": "startup:ghost-inventory-marketplace",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-08T23:39:35Z",
+      "aliases_added": [
+        "Ghost"
       ]
     },
     {

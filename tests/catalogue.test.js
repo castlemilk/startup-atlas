@@ -190,7 +190,11 @@ test('North East Pathways to Funding keeps its three-area eligibility and non-gr
 test('Innovative Solutions Canada AI challenge records Canadian thresholds and Phase 2 contract limits',()=>{
  const item=data.opportunities.find(x=>x.id==='isc-ai-governance-phase2-2026');
  assert.deepEqual(item.scope,['CA']);
- assert.equal(item.checked,'2026-11-25');
+ assert.equal(item.checked,'2026-12-09');
+ assert.equal(item.status_controlled,'Closed');
+ assert.equal(item.deadline,'2026-12-08');
+ assert.match(item.limits,/closed on 8 December 2026/);
+ assert.doesNotMatch(item.limits,/22 December/);
  assert.match(item.eligibility,/Canadian-incorporated/);
  assert.match(item.eligibility,/TRL 5–9/);
  assert.match(item.value,/C\$2,000,000/);
