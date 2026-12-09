@@ -81,6 +81,19 @@ no alias elsewhere. Search results, paraphrases and modified assertions do
 not qualify. This does not propose another round, assign currency, or turn a
 retrospective month into an announcement date. No new destinations are fetched.
 
+### Issuer final-tranche evidence
+
+The [Caristo issuer release](https://www.caristo.com/caristo-diagnostics-completes-series-a-financing/)
+describes additional financing that concluded a Series A, not the size of
+the whole Series A. Offline parsing of the exact page's visible opening,
+its first sentence, and the incremental clause previously returned
+unmatched. The saved-evidence reviewer now retains these three excerpts
+as context only when the exact issuer URL, host and canonical company
+agree. They are three excerpts from one document, not three events.
+The rule cannot turn the foreign-currency equivalent into another amount,
+assign dates, or create a new round. It grants no crawler source approval
+and does not start a crawl.
+
 ### Issuer founder social cards
 
 A company-profile crawl can now emit `founder-social-card` review leads when
