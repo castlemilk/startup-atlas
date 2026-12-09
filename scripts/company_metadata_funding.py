@@ -567,6 +567,21 @@ ISSUER_RAISE_UNSPECIFIED_STAGE_CONTEXT = {
 }
 
 
+# This issuer reports a completed first close, not the completed round or
+# its final amount. Pin the two verified excerpts, not repeated navigation
+# text, and never infer a currency from the bare dollar sign.
+ISSUER_FIRST_CLOSE_CONTEXT = {
+    'https://www.carinabiotech.com/carina-biotech-raises-7-5-million-at-first-close-'
+    'with-tenmile-as-the-cornerstone-investor/': (
+        'carina biotech', 'www.carinabiotech.com',
+        frozenset((
+            '345538aba4a0875e9c54ad43cb278e8b5a6d43a4c9c6a9a33d8e464657938eed',
+            '7a4af96e8ff774ca96bb4758577b185384472d4314ce8a1b1caf2b03306e339f',
+        )),
+    ),
+}
+
+
 # Manually reviewed university profiles can carry unnamed retrospective
 # sentences. Pin the exact source, entity, issuer host and saved wording;
 # do not resolve pronouns across pages or treat the text as round terms.
@@ -1619,6 +1634,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and untyped_raise[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in untyped_raise[2]):
                     bucket, signals = 'context', ['issuer_raise_unspecified_stage_context']
+                first_close = ISSUER_FIRST_CLOSE_CONTEXT.get(url) if issuer_excerpt else None
+                if (bucket in ('unmatched', 'context') and first_close
+                        and first_close[0] in names and first_close[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in first_close[2]):
+                    bucket, signals = 'context', [*signals, 'issuer_first_close_context']
                 university = UNIVERSITY_FUNDRAISING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and university and university[0] in names and university[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == university[2]):
