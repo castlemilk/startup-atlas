@@ -4288,6 +4288,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:alan-trounson",
+      "canonical_id": "person:alan-trounson",
+      "aliases": [],
+      "kind": "person",
+      "name": "Alan Trounson",
+      "source": "https://cartherics.com/our-company/founders/",
+      "website": "https://research.monash.edu/en/persons/alan-trounson/",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:alasdair-hamilton",
       "canonical_id": "person:alasdair-hamilton",
       "aliases": [],
@@ -11970,6 +11981,17 @@
       "kind": "person",
       "name": "Bob Moore",
       "source": "https://www.crossbeam.com/about-us",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:bob-moses",
+      "canonical_id": "person:bob-moses",
+      "aliases": [],
+      "kind": "person",
+      "name": "Bob Moses",
+      "source": "https://cartherics.com/our-company/founders/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -27786,6 +27808,17 @@
       "website": "",
       "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/ian-naccarella.png",
       "logo_source": "https://www.ycombinator.com/founders/2982957-ian-naccarella"
+    },
+    {
+      "id": "person:ian-nisbet",
+      "canonical_id": "person:ian-nisbet",
+      "aliases": [],
+      "kind": "person",
+      "name": "Ian Nisbet",
+      "source": "https://cartherics.com/our-company/founders/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
     },
     {
       "id": "person:ian-pratt",
@@ -50782,6 +50815,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:peter-hudson",
+      "canonical_id": "person:peter-hudson",
+      "aliases": [],
+      "kind": "person",
+      "name": "Peter Hudson",
+      "source": "https://cartherics.com/our-company/founders/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:peter-lai",
       "canonical_id": "person:peter-lai",
       "aliases": [],
@@ -53658,6 +53702,17 @@
       "kind": "person",
       "name": "Richard Bolt",
       "source": "https://ethw.org/Bolt_Beranek_and_Newman_Inc.",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:richard-boyd",
+      "canonical_id": "person:richard-boyd",
+      "aliases": [],
+      "kind": "person",
+      "name": "Richard Boyd",
+      "source": "https://cartherics.com/our-company/founders/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -96486,6 +96541,53 @@
       "logo_source": "",
       "profile_facts": [],
       "socials": [],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:cartherics",
+      "canonical_id": "startup:cartherics",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Cartherics",
+      "summary": "Privately held Melbourne biotechnology company developing cell therapies for women’s health.",
+      "website": "https://cartherics.com/",
+      "source": "https://cartherics.com/our-company/",
+      "founded_year": 2016,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://cartherics.com/cartherics-raises-over-15-million-in-oversubscribed-private-financing-round-to-advance-cell-therapy-programs/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "main-business-location",
+          "label": "Australian Business Register location",
+          "value": "Notting Hill VIC 3168 is the current main business location on the Australian Business Register and matches the issuer’s contact suburb.",
+          "source": "https://abr.business.gov.au/ABN/View/51602297807",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "mrff-consortium-award",
+          "label": "MRFF consortium research award",
+          "value": "The government lists A$5,376,696 for the Cartherics-led MRFF project, which the issuer announced on 27 September 2022. The amount is for the consortium project; no company-only allocation is recorded.",
+          "source": "https://www.health.gov.au/sites/default/files/2023-12/appendix-a-mrff-stem-cell-therapies-mission-projects-funded-as-of-march-2023.pdf#page=3",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://au.linkedin.com/company/cartherics-pty-ltd",
+          "source": "https://cartherics.com/cartherics-to-present-at-biotech-showcase-2023/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -147025,6 +147127,135 @@
       }
     },
     {
+      "from": "person:alan-trounson",
+      "to": "person:bob-moses",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alan-trounson",
+      "to": "person:ian-nisbet",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alan-trounson",
+      "to": "person:peter-hudson",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alan-trounson",
+      "to": "person:richard-boyd",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alan-trounson",
+      "to": "startup:cartherics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://cartherics.com/our-company/founders/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:alasdair-hamilton",
       "to": "person:calum-hamilton",
       "kind": "co_founder",
@@ -186872,6 +187103,109 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://www.crossbeam.com/about-us",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bob-moses",
+      "to": "person:ian-nisbet",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bob-moses",
+      "to": "person:peter-hudson",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bob-moses",
+      "to": "person:richard-boyd",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bob-moses",
+      "to": "startup:cartherics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://cartherics.com/our-company/founders/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.6,
@@ -263346,6 +263680,83 @@
         "valid_from": null,
         "valid_to": null,
         "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:ian-nisbet",
+      "to": "person:peter-hudson",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:ian-nisbet",
+      "to": "person:richard-boyd",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:ian-nisbet",
+      "to": "startup:cartherics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://cartherics.com/our-company/founders/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
         "superseded_by": null
       }
     },
@@ -347328,6 +347739,57 @@
       }
     },
     {
+      "from": "person:peter-hudson",
+      "to": "person:richard-boyd",
+      "kind": "co_founder",
+      "description": "Co-founder of Cartherics",
+      "source": "https://cartherics.com/our-company/founders/",
+      "startup_id": "startup:cartherics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:peter-hudson",
+      "to": "startup:cartherics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://cartherics.com/our-company/founders/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:peter-lai",
       "to": "person:roger-gu",
       "kind": "co_founder",
@@ -356633,6 +357095,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:richard-boyd",
+      "to": "startup:cartherics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://cartherics.com/our-company/founders/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -401736,6 +402223,16 @@
       "note": "The issuer announced a further £13 million to conclude the Series A. This is incremental financing, not the full Series A or lifetime funding. The issuer's US-dollar equivalent is not a second amount. Oxford Investment Consultants reports its fund subscribed to the same financing; no duplicate participant or financing is added."
     },
     {
+      "startup_id": "startup:cartherics",
+      "id": "cartherics-2024-private-financing",
+      "stage": "Private financing (stage undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2024-10-01",
+      "amount_text": "More than A$15 million; exact amount undisclosed",
+      "source": "https://cartherics.com/cartherics-raises-over-15-million-in-oversubscribed-private-financing-round-to-advance-cell-therapy-programs/",
+      "note": "The issuer reported raising more than its A$15 million target from new and existing private investors. The exact amount, named participants, series label and transaction closing date were not disclosed. The A$15 million target is not recorded as a round amount."
+    },
+    {
       "startup_id": "startup:cascayd",
       "id": "cascayd-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -406430,6 +406927,13 @@
       "title": "Caristo Diagnostics — Investment (stage undisclosed)",
       "url": "https://www.penningtonslaw.com/news/penningtons-manches-cooper-advises-on-medtech-funding-round/",
       "published_on": "2021-04-22",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:cartherics",
+      "title": "Cartherics — Private financing (stage undisclosed)",
+      "url": "https://cartherics.com/cartherics-raises-over-15-million-in-oversubscribed-private-financing-round-to-advance-cell-therapy-programs/",
+      "published_on": "2024-10-01",
       "kind": "funding source"
     },
     {
