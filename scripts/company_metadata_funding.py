@@ -536,6 +536,22 @@ ISSUER_FINAL_TRANCHE_CONTEXT = {
 }
 
 
+# A reviewed issuer release says it exceeded a target, without giving the
+# closing amount. Retain those exact saved observations only as context.
+ISSUER_FINANCING_LOWER_BOUND_CONTEXT = {
+    'https://cartherics.com/cartherics-raises-over-15-million-in-oversubscribed-'
+    'private-financing-round-to-advance-cell-therapy-programs/': (
+        'cartherics', 'cartherics.com',
+        frozenset((
+            '71f0e535f7e409b053605b29c57412fb9bfd66769f17c665e8976f96355f1f88',
+            '0b36a0a36e4bb2d373a5b9d24a6d99a32e5755cc7bf62c49d88a5c4230a64c6e',
+            'fd4391894d6f69868b516d175612cb1c8031121d227871179c6275b6b0f051e9',
+            '454f6f413158302cdb7ada3a8d8656da4b919b8f30e6f751a266a73eea04cf4b',
+        )),
+    ),
+}
+
+
 # Manually reviewed university profiles can carry unnamed retrospective
 # sentences. Pin the exact source, entity, issuer host and saved wording;
 # do not resolve pronouns across pages or treat the text as round terms.
@@ -1578,6 +1594,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and tranche[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in tranche[2]):
                     bucket, signals = 'context', ['issuer_final_tranche_context']
+                lower_bound = ISSUER_FINANCING_LOWER_BOUND_CONTEXT.get(url) if issuer_excerpt else None
+                if (bucket == 'unmatched' and lower_bound and lower_bound[0] in names
+                        and lower_bound[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in lower_bound[2]):
+                    bucket, signals = 'context', ['issuer_financing_lower_bound_context']
                 university = UNIVERSITY_FUNDRAISING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and university and university[0] in names and university[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == university[2]):
