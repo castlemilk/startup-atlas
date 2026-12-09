@@ -14214,6 +14214,24 @@
       "logo_source": ""
     },
     {
+      "id": "person:charalambos-antoniades",
+      "canonical_id": "person:charalambos-antoniades",
+      "aliases": [],
+      "kind": "person",
+      "name": "Charalambos Antoniades",
+      "source": "https://www.caristo.com/caristo-management/",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Charalambos Antoniades is a co-founder of Caristo Diagnostics. Its management page lists him as chief scientific officer.",
+        "sources": [
+          "https://www.caristo.com/caristo-management/"
+        ],
+        "verified_at": "2026-12-09"
+      }
+    },
+    {
       "id": "person:charles-chiu",
       "canonical_id": "person:charles-chiu",
       "aliases": [],
@@ -14544,6 +14562,25 @@
           "reviewed_at": "2026-12-01"
         }
       ]
+    },
+    {
+      "id": "person:cheerag-shirodaria",
+      "canonical_id": "person:cheerag-shirodaria",
+      "aliases": [],
+      "kind": "person",
+      "name": "Cheerag Shirodaria",
+      "source": "https://www.caristo.com/caristo-management/",
+      "website": "https://esc365.escardio.org/person/31047",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Cheerag Shirodaria is a co-founder of Caristo Diagnostics. Its management page lists him as chief development officer.",
+        "sources": [
+          "https://www.caristo.com/caristo-management/",
+          "https://esc365.escardio.org/person/31047"
+        ],
+        "verified_at": "2026-12-09"
+      }
     },
     {
       "id": "person:chelsea-border",
@@ -36319,6 +36356,24 @@
       "website": "",
       "logo": "",
       "logo_source": ""
+    },
+    {
+      "id": "person:keith-channon",
+      "canonical_id": "person:keith-channon",
+      "aliases": [],
+      "kind": "person",
+      "name": "Keith Channon",
+      "source": "https://www.caristo.com/caristo-management/",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Keith Channon is a co-founder of Caristo Diagnostics. Its management page lists him as chief medical officer.",
+        "sources": [
+          "https://www.caristo.com/caristo-management/"
+        ],
+        "verified_at": "2026-12-09"
+      }
     },
     {
       "id": "person:keith-mccarty",
@@ -60166,6 +60221,24 @@
       "website": "",
       "logo": "",
       "logo_source": ""
+    },
+    {
+      "id": "person:stefan-neubauer",
+      "canonical_id": "person:stefan-neubauer",
+      "aliases": [],
+      "kind": "person",
+      "name": "Stefan Neubauer",
+      "source": "https://www.caristo.com/caristo-management/",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "blurb": {
+        "text": "Stefan Neubauer is a co-founder of Caristo Diagnostics. Its management page lists him as chief translational officer.",
+        "sources": [
+          "https://www.caristo.com/caristo-management/"
+        ],
+        "verified_at": "2026-12-09"
+      }
     },
     {
       "id": "person:stefan-von-imhof",
@@ -96211,6 +96284,65 @@
       "logo_source": "",
       "profile_facts": [],
       "socials": [],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:caristo-diagnostics",
+      "canonical_id": "startup:caristo-diagnostics",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Caristo Diagnostics",
+      "summary": "University of Oxford spinout developing software that analyses cardiac CT scans to support assessment of cardiovascular disease risk.",
+      "website": "https://www.caristo.com/",
+      "source": "https://www.caristo.com/innovation-history/",
+      "founded_year": 2018,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Oxford, United Kingdom",
+          "source": "https://uk.indeed.com/viewjob?jk=2a0d7145830fdddc",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "us-office",
+          "label": "US office",
+          "value": "Stamford, Connecticut, United States",
+          "source": "https://www.caristo.com/contact-us/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "spinout",
+          "label": "Spinout",
+          "value": "University of Oxford, 2018",
+          "source": "https://www.caristo.com/innovation-history/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/caristo/",
+          "source": "https://www.caristo.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/CaristoHeart",
+          "source": "https://www.caristo.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@caristodiagnostics",
+          "source": "https://www.caristo.com/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -198344,6 +198476,109 @@
       }
     },
     {
+      "from": "person:charalambos-antoniades",
+      "to": "person:cheerag-shirodaria",
+      "kind": "co_founder",
+      "description": "Co-founder of Caristo Diagnostics",
+      "source": "https://www.caristo.com/caristo-management/",
+      "startup_id": "startup:caristo-diagnostics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:charalambos-antoniades",
+      "to": "person:keith-channon",
+      "kind": "co_founder",
+      "description": "Co-founder of Caristo Diagnostics",
+      "source": "https://www.caristo.com/caristo-management/",
+      "startup_id": "startup:caristo-diagnostics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:charalambos-antoniades",
+      "to": "person:stefan-neubauer",
+      "kind": "co_founder",
+      "description": "Co-founder of Caristo Diagnostics",
+      "source": "https://www.caristo.com/caristo-management/",
+      "startup_id": "startup:caristo-diagnostics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:charalambos-antoniades",
+      "to": "startup:caristo-diagnostics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.caristo.com/caristo-management/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:charles-chiu",
       "to": "person:joe-derisi",
       "kind": "co_founder",
@@ -200099,6 +200334,83 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:cheerag-shirodaria",
+      "to": "person:keith-channon",
+      "kind": "co_founder",
+      "description": "Co-founder of Caristo Diagnostics",
+      "source": "https://www.caristo.com/caristo-management/",
+      "startup_id": "startup:caristo-diagnostics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:cheerag-shirodaria",
+      "to": "person:stefan-neubauer",
+      "kind": "co_founder",
+      "description": "Co-founder of Caristo Diagnostics",
+      "source": "https://www.caristo.com/caristo-management/",
+      "startup_id": "startup:caristo-diagnostics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:cheerag-shirodaria",
+      "to": "startup:caristo-diagnostics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.caristo.com/caristo-management/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -298520,6 +298832,57 @@
       }
     },
     {
+      "from": "person:keith-channon",
+      "to": "person:stefan-neubauer",
+      "kind": "co_founder",
+      "description": "Co-founder of Caristo Diagnostics",
+      "source": "https://www.caristo.com/caristo-management/",
+      "startup_id": "startup:caristo-diagnostics",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:keith-channon",
+      "to": "startup:caristo-diagnostics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.caristo.com/caristo-management/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:keith-mccarty",
       "to": "startup:eaze",
       "kind": "founded",
@@ -374619,6 +374982,31 @@
       }
     },
     {
+      "from": "person:stefan-neubauer",
+      "to": "startup:caristo-diagnostics",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.caristo.com/caristo-management/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:stefan-von-imhof",
       "to": "person:wyatt-cavalier",
       "kind": "co_founder",
@@ -401302,6 +401690,52 @@
       "note": "The issuer’s blog index dates the announcement on 22 September (https://www.cardless.com/blog); the company wire confirms the same release (https://www.businesswire.com/news/home/20250922076214/en/). Trade reporting explicitly states USD (https://thepaypers.com/payments/news/cardless-raises-usd-60-million-series-c-funding). More than $170 million is its stated lifetime total, not this round."
     },
     {
+      "startup_id": "startup:caristo-diagnostics",
+      "id": "caristo-diagnostics-2018-seed",
+      "event_on": "2018",
+      "event_on_source": "https://otif.vc/history/",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "amount": 2000000,
+      "currency": "GBP",
+      "source": "https://otif.vc/history/",
+      "lead_investor": "Oxford Technology & Innovation Fund",
+      "note": "The lead investor's timeline reports a £2 million Seed in 2018. No exact announcement or closing date, participant allocations, or converted amount is recorded."
+    },
+    {
+      "startup_id": "startup:caristo-diagnostics",
+      "id": "caristo-diagnostics-2021-investment",
+      "stage": "Investment (stage undisclosed)",
+      "announced_on": "2021-04-22",
+      "source": "https://www.penningtonslaw.com/news/penningtons-manches-cooper-advises-on-medtech-funding-round/",
+      "lead_investor": "BGF",
+      "participants": [
+        "Oxford Sciences Innovation",
+        "Longwall Ventures",
+        "Oxford Technology & Innovation Fund"
+      ],
+      "note": "Company counsel reported the investment on 22 April; a transaction closing date, exact amount and stage are not stated. BGF's portfolio gives 2020 as the start of its relationship; that does not establish an additional financing.",
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:caristo-diagnostics",
+      "id": "caristo-diagnostics-2023-series-a-final-tranche",
+      "stage": "Series A final tranche",
+      "stage_normalised": "Series A",
+      "announced_on": "2023-04-17",
+      "amount": 13000000,
+      "currency": "GBP",
+      "source": "https://www.caristo.com/caristo-diagnostics-completes-series-a-financing/",
+      "lead_investor": "Oxford Science Enterprises",
+      "participants": [
+        "BGF",
+        "Longwall Venture Partners",
+        "Oxford Investment Consultants LLP",
+        "University of Oxford"
+      ],
+      "note": "The issuer announced a further £13 million to conclude the Series A. This is incremental financing, not the full Series A or lifetime funding. The issuer's US-dollar equivalent is not a second amount. Oxford Investment Consultants reports its fund subscribed to the same financing; no duplicate participant or financing is added."
+    },
+    {
       "startup_id": "startup:cascayd",
       "id": "cascayd-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -405978,6 +406412,27 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:caristo-diagnostics",
+      "title": "Caristo Diagnostics — Seed",
+      "url": "https://otif.vc/history/",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:caristo-diagnostics",
+      "title": "Caristo Diagnostics — Series A final tranche",
+      "url": "https://www.caristo.com/caristo-diagnostics-completes-series-a-financing/",
+      "published_on": "2023-04-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:caristo-diagnostics",
+      "title": "Caristo Diagnostics — Investment (stage undisclosed)",
+      "url": "https://www.penningtonslaw.com/news/penningtons-manches-cooper-advises-on-medtech-funding-round/",
+      "published_on": "2021-04-22",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:cascayd",
       "title": "Meet our Summer’26 Accelerator Cohort",
       "url": "https://www.startmate.com/writing/meet-our-summer26-accelerator-cohort",
@@ -408012,6 +408467,7 @@
     "lead_investor 'Atomico' for round aiven-2021-series-c (Aiven) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atreides Management' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'BGF' for round caristo-diagnostics-2021-investment (Caristo Diagnostics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round akasa-2021-series-b (AKASA) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
@@ -408110,6 +408566,8 @@
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Origin Ventures' for round 15five-2018-series-a (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Owl Rock (Blue Owl Capital)' for round arctic-wolf-2022-convertible-notes (Arctic Wolf) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Oxford Science Enterprises' for round caristo-diagnostics-2023-series-a-final-tranche (Caristo Diagnostics) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Oxford Technology & Innovation Fund' for round caristo-diagnostics-2018-seed (Caristo Diagnostics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'PSP Investments' for round cohere-2024-series-d (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Pacific Bridge NY' for round catalym-2026-series-e (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Paspalis Capital' for round arlula-2026-march-financing (Arlula) has no matching partner lead; led_round edge skipped",
@@ -408278,6 +408736,7 @@
     "participant 'AustralianSuper' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'BAM Elevate' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'BGF' for round caristo-diagnostics-2023-series-a-final-tranche (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2019-series-d (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Backbone Angels' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
@@ -408625,6 +409084,8 @@
     "participant 'Lingotto' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round arlula-2023-lockheed-strategic (Arlula) has no matching partner lead; participated_in edge skipped",
     "participant 'Lockheed Martin Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'Longwall Venture Partners' for round caristo-diagnostics-2023-series-a-final-tranche (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
+    "participant 'Longwall Ventures' for round caristo-diagnostics-2021-investment (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
@@ -408727,6 +409188,9 @@
     "participant 'Owl Rock (Blue Owl Capital)' for round arctic-wolf-2021-series-f (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Owners and management of the Boston Celtics' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Owners and management of the Phoenix Suns' for round cardless-2021-series-b (Cardless) has no matching partner lead; participated_in edge skipped",
+    "participant 'Oxford Investment Consultants LLP' for round caristo-diagnostics-2023-series-a-final-tranche (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
+    "participant 'Oxford Sciences Innovation' for round caristo-diagnostics-2021-investment (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
+    "participant 'Oxford Technology & Innovation Fund' for round caristo-diagnostics-2021-investment (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Growth' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'PSP Investments' for round cohere-2025-august-funding (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Palm Drive Ventures' for round boom-supersonic-2017-series-a (Boom Supersonic) has no matching partner lead; participated_in edge skipped",
@@ -408946,6 +409410,7 @@
     "participant 'Uniseed' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'University of Melbourne' for round apromore-2020-series-a (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'University of New South Wales' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
+    "participant 'University of Oxford' for round caristo-diagnostics-2023-series-a-final-tranche (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
     "participant 'Upper90' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Upper90' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Upper90' for round crusoe-energy-2024-series-d (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
