@@ -25276,6 +25276,25 @@
       "logo_source": ""
     },
     {
+      "id": "person:gian-maria-gramondi",
+      "canonical_id": "person:gian-maria-gramondi",
+      "aliases": [],
+      "kind": "person",
+      "name": "Gian Maria Gramondi",
+      "source": "https://www.circeus.com/pages/about",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/gianmariagramondi/",
+          "source": "https://www.circeus.com/pages/about",
+          "reviewed_at": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "person:gianfranco-gentille",
       "canonical_id": "person:gianfranco-gentille",
       "aliases": [],
@@ -39512,6 +39531,25 @@
       "website": "",
       "logo": "",
       "logo_source": ""
+    },
+    {
+      "id": "person:luca-cartechini",
+      "canonical_id": "person:luca-cartechini",
+      "aliases": [],
+      "kind": "person",
+      "name": "Luca Cartechini",
+      "source": "https://www.circeus.com/pages/about",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/luca-cartechini/",
+          "source": "https://www.circeus.com/pages/about",
+          "reviewed_at": "2026-12-09"
+        }
+      ]
     },
     {
       "id": "person:luca-gualco",
@@ -99083,6 +99121,67 @@
       }
     },
     {
+      "id": "startup:circeus",
+      "canonical_id": "startup:circeus",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Circeus",
+      "summary": "London technology holding company that acquires and operates business software and applies shared AI engineering across its portfolio.",
+      "website": "https://www.circeus.com/",
+      "source": "https://www.circeus.com/pages/about",
+      "founded_year": 2021,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom",
+          "source": "https://www.circeus.com/pages/faq",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "historical-company-name",
+          "label": "Group and operating brand",
+          "value": "Circeus launched as the group holding brand in June 2026. Shop Circle continues as its retail and commerce software division and is the name used in the group’s early announcements.",
+          "source": "https://www.circeus.com/blogs/acquire/introducing-circeus-new-equity-financing",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "early-financing-scope",
+          "label": "2022 early financing context",
+          "value": "NFX reported $65 million in equity and debt in June 2022 and identified NFX and QED as leads. This figure is not a confirmed standalone seed equity amount.",
+          "source": "https://www.nfx.com/post/why-nfx-invested-in-shopcircle",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "series-b-extension-scope",
+          "label": "September 2025 extension",
+          "value": "The issuer reported a $100 million Series B total containing $60 million in equity and strategic financing. Nextalia Ventures led; the $100 million is not a second round amount.",
+          "source": "https://www.circeus.com/blogs/acquire/series-b-extension",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "lifetime-financing-scope",
+          "label": "June 2026 cumulative figures",
+          "value": "The launch announcement distinguished cumulative equity from total financing including a credit facility. Neither aggregate is a standalone amount for EBRD’s investment.",
+          "source": "https://www.circeus.com/blogs/acquire/introducing-circeus-new-equity-financing",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/circeus/",
+          "source": "https://www.circeus.com/pages/about",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
       "id": "startup:circleci",
       "canonical_id": "startup:circleci",
       "aliases": [],
@@ -122209,6 +122308,58 @@
     }
   ],
   "edges": [
+    {
+      "from": "partner:645-ventures",
+      "to": "startup:circeus",
+      "kind": "led_round",
+      "description": "Led Series A (equity and debt) round",
+      "source": "https://www.newswire.ca/news-releases/shop-circle-raises-120-million-in-series-a-to-build-the-leading-software-suite-for-e-commerce-brands-879455187.html",
+      "round_id": "circeus-2023-series-a",
+      "validity": {
+        "valid_from": "2023-09-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:645-ventures",
+      "to": "startup:circeus",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.circeus.com/blogs/acquire/series-b-2025",
+      "round_id": "circeus-2025-series-b",
+      "validity": {
+        "valid_from": "2025-02-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
     {
       "from": "partner:8vc",
       "to": "startup:affinity",
@@ -253917,6 +254068,57 @@
       }
     },
     {
+      "from": "person:gian-maria-gramondi",
+      "to": "person:luca-cartechini",
+      "kind": "co_founder",
+      "description": "Co-founder of Circeus",
+      "source": "https://www.circeus.com/pages/about",
+      "startup_id": "startup:circeus",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:gian-maria-gramondi",
+      "to": "startup:circeus",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.circeus.com/pages/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:gianfranco-gentille",
       "to": "startup:belozfi",
       "kind": "founded",
@@ -311693,6 +311895,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:luca-cartechini",
+      "to": "startup:circeus",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.circeus.com/pages/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -404378,6 +404605,58 @@
       "stage_normalised": "Series E"
     },
     {
+      "startup_id": "startup:circeus",
+      "id": "circeus-2023-series-a",
+      "stage": "Series A (equity and debt)",
+      "stage_normalised": "Series A",
+      "announced_on": "2023-09-06",
+      "amount_text": "Equity portion undisclosed; $120 million reported for equity and debt combined",
+      "source": "https://www.newswire.ca/news-releases/shop-circle-raises-120-million-in-series-a-to-build-the-leading-software-suite-for-e-commerce-brands-879455187.html",
+      "lead_investors": [
+        "645 Ventures",
+        "3VC"
+      ],
+      "participants": [
+        "QED Investors",
+        "NFX"
+      ],
+      "note": "i80 Group supplied a credit facility, not counted here as an equity participant. The combined headline is not an equity amount."
+    },
+    {
+      "startup_id": "startup:circeus",
+      "id": "circeus-2025-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2025-02-25",
+      "amount_text": "$60 million of equity as reported; dollar currency not explicitly identified",
+      "source": "https://www.circeus.com/blogs/acquire/series-b-2025",
+      "lead_investor": "Nextalia Ventures",
+      "participants": [
+        "Endeavor Catalyst",
+        "NFX",
+        "QED Investors",
+        "645 Ventures",
+        "3VC",
+        "CDP Venture Capital",
+        "The Techshop",
+        "Primo Capital",
+        "GS Futures"
+      ],
+      "note": "The September update confirms the equity component. The issuer also names credit provider i80 Group in the announcement, without specifying any equity participation. The later $100 million total is not additive."
+    },
+    {
+      "startup_id": "startup:circeus",
+      "id": "circeus-2026-ebrd-equity",
+      "stage": "Series B extension (EBRD equity)",
+      "stage_normalised": "Series B",
+      "announced_on": "2026-06-29",
+      "source": "https://www.circeus.com/blogs/acquire/introducing-circeus-new-equity-financing",
+      "participants": [
+        "European Bank for Reconstruction and Development"
+      ],
+      "note": "EBRD describes this specific investment as part of a Series B extension in Shop Circle Ltd: https://www.ebrd.com/home/work-with-us/projects/psd/57344.html. The issuer does not state the investment amount or exact close date. EBRD’s March approval and June disclosure are not the issuer announcement date; its project geography is not company headquarters."
+    },
+    {
       "startup_id": "startup:cloudbees",
       "id": "cloudbees-2010-series-a",
       "stage": "Series A",
@@ -409149,6 +409428,34 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:circeus",
+      "title": "Circeus launches its holding brand and announces EBRD equity",
+      "url": "https://www.circeus.com/blogs/acquire/introducing-circeus-new-equity-financing",
+      "published_on": "2026-06-29",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:circeus",
+      "title": "Circeus announces its initial Series B",
+      "url": "https://www.circeus.com/blogs/acquire/series-b-2025",
+      "published_on": "2025-02-25",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:circeus",
+      "title": "Circeus reports its Series B extension and strategic financing",
+      "url": "https://www.circeus.com/blogs/acquire/series-b-extension",
+      "published_on": "2025-09-16",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:circeus",
+      "title": "Shop Circle’s Series A includes equity and debt",
+      "url": "https://www.newswire.ca/news-releases/shop-circle-raises-120-million-in-series-a-to-build-the-leading-software-suite-for-e-commerce-brands-879455187.html",
+      "published_on": "2023-09-06",
+      "kind": "funding announcement"
+    },
+    {
       "startup_id": "startup:climasens",
       "title": "Australian Red Cross announces Humanitech scale grant for ClimaSens",
       "url": "https://www.redcross.org.au/media/releases/2022/climate-intelligence-start-up-scales-up/",
@@ -411118,6 +411425,7 @@
   ],
   "warnings": [
     "lead_investor \"QxBranch founders' investment consortium\" for round quantum-brilliance-2021-seed (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
+    "lead_investor '3VC' for round circeus-2023-series-a (Circeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ANZi Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ATHOS' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'AVP' for round agicap-2024-series-c (Agicap) has no matching partner lead; led_round edge skipped",
@@ -411238,6 +411546,7 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'New Wave' for round dagger-2021-seed (Dagger) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Next47' for round 15five-2019-series-b (15Five) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Nextalia Ventures' for round circeus-2025-series-b (Circeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Octopus Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; led_round edge skipped",
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
@@ -411335,6 +411644,7 @@
     "participant '1835i Ventures' for round airwallex-2021-series-e1 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '1835i Ventures' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant '3T Capital' for round 360learning-2013-first-financing (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant '3VC' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant '500 Startups' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
@@ -411471,6 +411781,7 @@
     "participant 'CARMA Fund' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'CARMA Fund' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'CDIB Capital' for round aidoc-2022-series-d (Aidoc) has no matching partner lead; participated_in edge skipped",
+    "participant 'CDP Venture Capital' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'CEFC' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CEFC' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'CEFC' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
@@ -411576,11 +411887,13 @@
     "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Emmanuel Cassimatis' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Endeavor Catalyst' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Engine No. 1' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Engineering Capital' for round coderabbit-2024-series-a (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Engineering Capital' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Engineering Capital' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Eurazeo' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
+    "participant 'European Bank for Reconstruction and Development' for round circeus-2026-ebrd-equity (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Eventide Asset Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Exor Seeds' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
@@ -411631,6 +411944,7 @@
     "participant 'GBTEC' for round apromore-2022-series-b (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'GIC' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'GS Futures' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
+    "participant 'GS Futures' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2019-series-d (Andela) has no matching partner lead; participated_in edge skipped",
@@ -411838,6 +412152,8 @@
     "participant 'Mundi Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'NAB Ventures' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
     "participant 'NAB Ventures' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
+    "participant 'NFX' for round circeus-2023-series-a (Circeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'NFX' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
@@ -411925,10 +412241,13 @@
     "participant 'Polychain Capital' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Possible Ventures' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'Previously Unavailable' for round cuttable-2025-seed-extension (Cuttable) has no matching partner lead; participated_in edge skipped",
+    "participant 'Primo Capital' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Prosperity7 Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Prosperity7 Ventures' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Proto Axiom' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'QED Investors' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'QED Investors' for round circeus-2023-series-a (Circeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'QED Investors' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC Ventures' for round emesent-2026-safe-note (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'QIC' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'Qatar Investment Authority' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
@@ -412094,6 +412413,7 @@
     "participant 'Thayer Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'The Melt' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
+    "participant 'The Techshop' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'The Westly Group' for round attotude-2025-series-b (AttoTude) has no matching partner lead; participated_in edge skipped",
     "participant 'Third Point Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Thistledown Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
