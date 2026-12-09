@@ -800,19 +800,20 @@ class SeedTests(unittest.TestCase):
              'person:craig-blair', 'person:john-mccartney',
              'person:matt-clunies-ross'})
         self.assertTrue(all(m['basis'] == 'linkedin-url' for m in seeded))
-        # On top of the seed, build_registry replays the APPROVED
-        # review-queue merges (41 from the first validation pass, plus
-        # the nine partner merges approved on 25 Nov 2026, plus the
-        # two startup merges approved on 26 Nov 2026 — Andromeda and
-        # Gilmour Space 2 — plus the Totex startup merge approved on
-        # 29 Nov 2026, eight startup aliases approved on 1 Dec 2026,
-        # the Tenity and Arinex aliases approved on 2 Dec 2026, and the
-        # five startup aliases approved on 8 Dec 2026);
-        # rejected and pending proposals record no merge.
+        # Replay entries must be backed by explicit approvals, not a fixed
+        # count that changes after every reviewed batch. Exact builder/byte
+        # parity is independently enforced by RegistryDriftTests; replay
+        # behaviour for approved, rejected, and pending entries is tested
+        # against a controlled queue below.
         replayed = [m for m in registry['merges']
                     if m['decided_by'] != 'seed:reviewed-data']
-        self.assertEqual(len(registry['merges']), 89)
-        self.assertEqual(len(replayed), 68)
+        queue = json.loads((ROOT / 'data' / 'review-queue.json').read_text())
+        approved_subjects = {entry['subject'] for entry in queue['entries']
+                             if entry['kind'] == 'merge'
+                             and entry['status'] == 'approved'}
+        sources = [merge['from'] for merge in replayed]
+        self.assertEqual(len(sources), len(set(sources)))
+        self.assertEqual(set(sources) - approved_subjects, set())
         self.assertIn(('startup:totex', 'startup:totex-energy'),
                       {(m['from'], m['to']) for m in replayed})
         self.assertIn(('startup:amber', 'startup:amber-electric'),
@@ -830,6 +831,20 @@ class SeedTests(unittest.TestCase):
         self.assertTrue({'startup:earth-ai', 'startup:kradle',
                          'startup:tutor-intelligence'}.isdisjoint(
                              source for source, _ in pairs))
+        # Exact regression for the second 8 December batch: approved
+        # alternates route to their canonicals; rejected names stay separate.
+        self.assertTrue({
+            ('startup:fable', 'startup:fable-food'),
+            ('startup:fetch', 'startup:fetch-pet-insurance'),
+            ('startup:fomo', 'startup:fomo-fomo-family'),
+            ('startup:foremark', 'startup:foremark-legal'),
+            ('startup:forte', 'startup:forte-global'),
+            ('startup:forus', 'startup:forus-formerly-tandem'),
+            ('startup:generalist', 'startup:generalist-ai'),
+            ('startup:ghost', 'startup:ghost-inventory-marketplace'),
+        } <= pairs)
+        self.assertTrue({'startup:forward', 'startup:source', 'startup:ne-tech',
+                         'startup:develpr', 'startup:catalym'}.isdisjoint(sources))
         self.assertNotIn('startup:circular', {m['from'] for m in replayed})
         self.assertNotIn('startup:secure-code-warrior',
                          {m['from'] for m in replayed})
