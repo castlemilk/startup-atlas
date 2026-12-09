@@ -531,6 +531,20 @@ ISSUER_FINANCING_EXCERPTS = {
 }
 
 
+# The prize organiser names the company as a winner and describes a use
+# for this funding. Neither statement identifies its share of a prize pool
+# or suggests an equity round. Match only the reviewed document passages.
+ORGANISER_PRIZE_CONTEXT = {
+    'https://www.twilio.com/en-us/blog/company/news/twilio-org-2024-climate-tech-prize-winners': (
+        'climasens', 'climasens.com',
+        frozenset((
+            'fa77a3efa025a53d244af0ce7eb51bdfbff330ef31d2740c134edf48f6ae57a9',
+            '7b04b3392ad6c95fa99f6b87f526c14da517983f2a5d8f42e040ba1aae5462b1',
+        )),
+    ),
+}
+
+
 # Issuer's homepage uses a shorter brand than the pinned catalogue name.
 # Both digests are visible copies of the same bound statement (sentence/full
 # paragraph), not an alias grant or an approval of the financing terms.
@@ -1684,6 +1698,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     if pinned:
                         bucket, pinned_signals = pinned
                         signals = list(pinned_signals)
+                prize = ORGANISER_PRIZE_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and prize and prize[0] in names and prize[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in prize[2]):
+                    bucket, signals = 'context', ['organiser_prize_context']
                 archive = ARCHIVED_SEED_RETROSPECTIVES.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and archive and archive[0] in names and archive[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == archive[2]):
