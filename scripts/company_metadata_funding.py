@@ -507,6 +507,30 @@ ARCHIVED_SEED_RETROSPECTIVES = {
 }
 
 
+# Source-specific excerpts where an issuer reports multiple financing periods
+# in the first person, without restating its name. The exact saved spans matter:
+# a cumulative total is context, not a new round; no numbers or dates are filled.
+ISSUER_FINANCING_EXCERPTS = {
+    'https://dagger.io/blog/series-a/': ('dagger', {
+        # Prior-year seed sentence, then the entire paragraph with the total.
+        '1f8bfaf4e53d3aa916c1fd4e7560ab7241ded9cbcef8aa45af196ce14993f6a4': (
+            'early_round_lead', ('round_mention', 'early_stage_mention', 'issuer_seed_retrospective'),
+        ),
+        'f539e720f7eb80274d4246d3c7ab7ca092c1d96d28cf26fe56a15bea939b2431': (
+            'mixed_financing_lead',
+            ('round_mention', 'early_stage_mention', 'issuer_seed_retrospective', 'cumulative_capital_context'),
+        ),
+        # Current Series A announcement, separately from the preceding seed.
+        'dfb7af5831a45518bb865ec4e185123d9406a36ce6d0da9659443b988a26557a': (
+            'round_lead', ('round_mention',),
+        ),
+        '5d4629adf0d4d053d168431e6a4e4bf999ae689c7a7549bc564e8a5b0542f64f': (
+            'context', ('cumulative_capital_context',),
+        ),
+    }),
+}
+
+
 # Issuer's homepage uses a shorter brand than the pinned catalogue name.
 # Both digests are visible copies of the same bound statement (sentence/full
 # paragraph), not an alias grant or an approval of the financing terms.
@@ -1654,6 +1678,12 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     bucket, signals = 'context', [
                         'cumulative_capital_context', 'included_cash_injection_context',
                     ]
+                bound = ISSUER_FINANCING_EXCERPTS.get(url) if issuer_excerpt else None
+                if bucket == 'unmatched' and bound and bound[0] in names:
+                    pinned = bound[1].get(digest(' '.join(excerpt.split()).encode()))
+                    if pinned:
+                        bucket, pinned_signals = pinned
+                        signals = list(pinned_signals)
                 archive = ARCHIVED_SEED_RETROSPECTIVES.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and archive and archive[0] in names and archive[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == archive[2]):
