@@ -104,6 +104,17 @@ clause. They are review context, not separate rounds. The rule admits only
 the pinned issuer URL, host, canonical identity and normalized saved wording.
 It adds no normalized amounts, currencies or dates, and no crawl permissions.
 
+### Investor reports that an extension completed an existing round
+
+The [SOSV recap of Carv's Series A extension](https://sosv.com/carv-is-the-fitbit-for-your-ski-boot/)
+reports the extension, with earlier investments and cumulative funding as
+separate context. Offline replay recovered one previously unmatched saved
+excerpt from that page. Retain it only as review context for the exact
+Carv identity, issuer host, investor URL and excerpt. It creates no round,
+date, amount or currency, grants no crawl permission, and does not alter
+the already reviewed Carv profile. Twelve controls retain their prior
+classification, including a direct issuer Series A announcement.
+
 ### Issuer founder social cards
 
 A company-profile crawl can now emit `founder-social-card` review leads when

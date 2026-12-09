@@ -582,6 +582,17 @@ ISSUER_FIRST_CLOSE_CONTEXT = {
 }
 
 
+# An investor recap of an extension can also cite prior and cumulative
+# amounts. Preserve this exact reviewed completion excerpt as context only;
+# it does not approve the source for crawling or establish financial terms.
+INVESTOR_ROUND_COMPLETION_CONTEXT = {
+    'https://sosv.com/carv-is-the-fitbit-for-your-ski-boot/': (
+        'carv', 'getcarv.com',
+        'e6509e0f6391caddc7690bf0f52600e114c5ae8e62ef449468f8b37cecd1214e',
+    ),
+}
+
+
 # Manually reviewed university profiles can carry unnamed retrospective
 # sentences. Pin the exact source, entity, issuer host and saved wording;
 # do not resolve pronouns across pages or treat the text as round terms.
@@ -1647,6 +1658,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if (bucket == 'unmatched' and memo and memo[0] in names
                         and (host or '').removeprefix('www.') == memo[1] and ' '.join(excerpt.split()) == memo[2]):
                     bucket, signals = 'context', ['investor_memo_backing']
+                completion = INVESTOR_ROUND_COMPLETION_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and completion and completion[0] in names and completion[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) == completion[2]):
+                    bucket, signals = 'context', ['investor_round_completion_context']
                 if (acquisition == 'page_excerpt' and bucket == 'unmatched'
                         and investor_portfolio_backing(excerpt, url, host, names, capture['retrieved_on'])):
                     bucket, signals = 'context', ['investor_portfolio_backing']
