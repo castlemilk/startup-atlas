@@ -4925,10 +4925,18 @@
       "aliases": [],
       "kind": "person",
       "name": "Alex Hawkinson",
-      "source": "https://www.usv.com/portfolio/company/efficientcomputer",
+      "source": "https://www.bright.ai/about",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/ahawkinson/",
+          "source": "https://www.bright.ai/about",
+          "reviewed_at": "2026-12-09"
+        }
+      ]
     },
     {
       "id": "person:alex-iskold",
@@ -93993,6 +94001,75 @@
       }
     },
     {
+      "id": "startup:brightai",
+      "canonical_id": "startup:brightai",
+      "aliases": [
+        "Bright AI"
+      ],
+      "kind": "startup",
+      "name": "BrightAI",
+      "summary": "Builds edge-AI monitoring and inspection tools for utilities and other essential infrastructure, including water and energy operations.",
+      "website": "https://www.bright.ai/",
+      "source": "https://www.bright.ai/about",
+      "founded_year": 2019,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Palo Alto, California, United States",
+          "source": "https://www.bright.ai/about",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "founder-background",
+          "label": "Founder background",
+          "value": "Alex Hawkinson previously founded SmartThings.",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=341426",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "financing-history-scope",
+          "label": "Reported cumulative funding",
+          "value": "The Series A release states $78 million total funding. It does not identify every component of that total; the difference is not an inferred round.",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=341426",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "edge-computing-partnership",
+          "label": "Edge computing partnership",
+          "value": "Efficient Computer announced BrightAI as its first customer partnership in September 2025.",
+          "source": "https://www.efficient.computer/resources/efficient-computer-and-brightai-partner",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "portfolio-name-spelling",
+          "label": "Investor listing name",
+          "value": "Bright AI",
+          "source": "https://www.inspiredcapital.com/portfolio",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/brightai/",
+          "source": "https://www.bright.ai/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@BrightAI-Corporation",
+          "source": "https://www.bright.ai/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
       "id": "startup:brighte",
       "canonical_id": "startup:brighte",
       "aliases": [],
@@ -127011,6 +127088,32 @@
       "stale": false
     },
     {
+      "from": "partner:boxgroup",
+      "to": "startup:brightai",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.webwire.com/ViewPressRel.asp?aId=341426",
+      "round_id": "brightai-2025-series-a",
+      "validity": {
+        "valid_from": "2025-07-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:brandon-capital",
       "to": "startup:advancell",
       "kind": "listed_in_portfolio",
@@ -129414,6 +129517,32 @@
       "stale": false
     },
     {
+      "from": "partner:inspired-capital",
+      "to": "startup:brightai",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.webwire.com/ViewPressRel.asp?aId=341426",
+      "round_id": "brightai-2025-series-a",
+      "validity": {
+        "valid_from": "2025-07-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:intervalley-ventures",
       "to": "startup:baraja",
       "kind": "participated_in",
@@ -130031,6 +130160,32 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:khosla",
+      "to": "startup:brightai",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.webwire.com/ViewPressRel.asp?aId=341426",
+      "round_id": "brightai-2025-series-a",
+      "validity": {
+        "valid_from": "2025-07-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -151875,6 +152030,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alex-hawkinson",
+      "to": "startup:brightai",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.bright.ai/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -403527,6 +403707,49 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:brightai",
+      "id": "brightai-2024-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2024-11-19",
+      "amount_text": "$15 million as reported; original dollar currency not explicitly identified",
+      "source": "https://www.webwire.com/ViewPressRel.asp?aId=329903",
+      "lead_investor": "Upfront Ventures",
+      "note": "The announcement says the round was recently secured; 19 November is the announcement date, not a verified closing date."
+    },
+    {
+      "startup_id": "startup:brightai",
+      "id": "brightai-2025-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2025-07-18",
+      "amount_text": "$51 million as reported; original dollar currency not explicitly identified",
+      "source": "https://www.webwire.com/ViewPressRel.asp?aId=341426",
+      "lead_investors": [
+        "Khosla Ventures",
+        "Inspired Capital"
+      ],
+      "participants": [
+        "BoxGroup",
+        "Marlinspike",
+        "VSC Ventures",
+        "Rsquared VC",
+        "Cooley LLP"
+      ],
+      "note": "The issuer also names other strategic investors without identifying them. The $78 million aggregate is not an additional round."
+    },
+    {
+      "startup_id": "startup:brightai",
+      "id": "brightai-2026-investment",
+      "stage": "Undisclosed",
+      "stage_normalised": "Unknown",
+      "announced_on": "2026-11-18",
+      "amount_text": "$97 million as reported; original dollar currency not explicitly identified",
+      "source": "https://www.smithpointcapital.com/news/the-intelligence-layer-for-critical-infrastructure",
+      "lead_investor": "Smith Point Capital",
+      "note": "The lead investor confirms this financing but does not identify a lettered stage, the exact close date, or security terms."
+    },
+    {
       "startup_id": "startup:brighte",
       "id": "brighte-2016-seed",
       "stage": "Seed",
@@ -408583,6 +408806,34 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:brightai",
+      "title": "Efficient Computer announces its edge computing partnership with BrightAI",
+      "url": "https://www.efficient.computer/resources/efficient-computer-and-brightai-partner",
+      "published_on": "2025-09-23",
+      "kind": "partnership announcement"
+    },
+    {
+      "startup_id": "startup:brightai",
+      "title": "Smith Point Capital confirms it led BrightAI’s November financing",
+      "url": "https://www.smithpointcapital.com/news/the-intelligence-layer-for-critical-infrastructure",
+      "published_on": "2026-11-18",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:brightai",
+      "title": "BrightAI announces its seed funding and unveils Stateful",
+      "url": "https://www.webwire.com/ViewPressRel.asp?aId=329903",
+      "published_on": "2024-11-19",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:brightai",
+      "title": "BrightAI announces its Series A",
+      "url": "https://www.webwire.com/ViewPressRel.asp?aId=341426",
+      "published_on": "2025-07-18",
+      "kind": "funding announcement"
+    },
+    {
       "startup_id": "startup:brighte",
       "title": "Brighte — Series B",
       "url": "https://medium.com/airtree-venture/making-energy-efficient-homes-easier-for-all-australians-our-investment-in-brighte-3837cfe25fe6",
@@ -411028,6 +411279,7 @@
     "lead_investor 'Sequoia India' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Seven Seas Partners' for round alluxio-2019-series-b (Alluxio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Smash Capital' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Smith Point Capital' for round brightai-2026-investment (BrightAI) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sofinnova Partners' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Group' for round wayve-2024-series-c (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round andela-2021-series-e (Andela) has no matching partner lead; led_round edge skipped",
@@ -411061,6 +411313,7 @@
     "lead_investor 'Tiger Global' for round cohere-2022-series-b (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Touring Capital' for round blinq-2025-series-a (Blinq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Uniseed' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Upfront Ventures' for round brightai-2024-seed (BrightAI) has no matching partner lead; led_round edge skipped",
     "lead_investor 'VNV Global' for round blablacar-2021-growth-financing (BlaBlaCar) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Valor Equity Partners' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Valor Equity Partners' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; led_round edge skipped",
@@ -411267,6 +411520,7 @@
     "participant 'Common Sense Ventures' for round avarni-2022-financing (Avarni) has no matching partner lead; participated_in edge skipped",
     "participant 'Commonwealth Bank of Australia' for round amber-electric-2021-series-b (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Connor Theilmann' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
+    "participant 'Cooley LLP' for round brightai-2025-series-a (BrightAI) has no matching partner lead; participated_in edge skipped",
     "participant 'Cornell University' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-2020-series-a (AKASA) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-2021-series-b (AKASA) has no matching partner lead; participated_in edge skipped",
@@ -411551,6 +411805,7 @@
     "participant 'Malcolm Turnbull' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Marc Fleury' for round cloudbees-2010-series-a (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Mark Leslie' for round alluxio-2019-series-b (Alluxio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Marlinspike' for round brightai-2025-series-a (BrightAI) has no matching partner lead; participated_in edge skipped",
     "participant 'Mass General Brigham Artificial Intelligence and Digital Innovation Fund (AIDIF)' for round abridge-2024-series-c (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'MassMutual Ventures' for round affinity-2019-series-b (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'MassMutual Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
@@ -411724,6 +411979,7 @@
     "participant 'Robinhood Ventures' for round airwallex-2025-series-g (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Robinhood Ventures' for round boom-supersonic-2025-darsana-series-b (Boom Supersonic) has no matching partner lead; participated_in edge skipped",
     "participant 'Roger Allen AM' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
+    "participant 'Rsquared VC' for round brightai-2025-series-a (BrightAI) has no matching partner lead; participated_in edge skipped",
     "participant 'Rubio Impact Ventures' for round amber-electric-2024-series-c (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Rubio Impact Ventures' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'S Ventures' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
@@ -411877,6 +412133,7 @@
     "participant 'VC Fonds Technologie (IBB Ventures)' for round aignostics-2020-seed (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'VC Fonds Technologie (IBB Ventures)' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; participated_in edge skipped",
     "participant 'VC Fonds Technologie (IBB Ventures)' for round aignostics-2024-series-b (Aignostics) has no matching partner lead; participated_in edge skipped",
+    "participant 'VSC Ventures' for round brightai-2025-series-a (BrightAI) has no matching partner lead; participated_in edge skipped",
     "participant 'Valor Equity Partners' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Valor Equity Partners' for round crusoe-energy-2024-series-d (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Velosity Capital' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
