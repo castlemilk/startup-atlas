@@ -35512,6 +35512,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:justin-coombs",
+      "canonical_id": "person:justin-coombs",
+      "aliases": [],
+      "kind": "person",
+      "name": "Justin Coombs",
+      "source": "https://www.carinabiotech.com/carina-biotech-welcomes-new-ceo-dr-deborah-rathjen/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:justin-day",
       "canonical_id": "person:justin-day",
       "aliases": [],
@@ -59343,6 +59354,17 @@
       "name": "Sima Gandhi",
       "source": "https://www.prweb.com/releases/creative-juice-named-to-fast-company-s-annual-list-of-the-world-s-most-innovative-companies-for-2023-803892540.html",
       "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:simon-barry",
+      "canonical_id": "person:simon-barry",
+      "aliases": [],
+      "kind": "person",
+      "name": "Simon Barry",
+      "source": "https://www.carinabiotech.com/about/",
+      "website": "https://researchers.adelaide.edu.au/profile/simon.barry",
       "logo": "",
       "logo_source": ""
     },
@@ -96369,6 +96391,66 @@
       "logo_source": "",
       "profile_facts": [],
       "socials": [],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:carina-biotech",
+      "canonical_id": "startup:carina-biotech",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Carina Biotech",
+      "summary": "Adelaide-based clinical-stage biotechnology company developing immunotherapies for solid cancers.",
+      "website": "https://www.carinabiotech.com/",
+      "source": "https://icc.adelaide.edu.au/about/icc-startups-and-residents/carina-biotech/",
+      "founded_year": 2016,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Adelaide, South Australia, Australia",
+          "source": "https://invest.sa.gov.au/projects/carina-biotech",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "foundation-seed-support",
+          "label": "Early foundation support",
+          "value": "The University’s incubator profile identifies the Women’s & Children’s Hospital Foundation as an early source of seed funding. The amount and legal instrument are not disclosed in the profile.",
+          "source": "https://icc.adelaide.edu.au/about/icc-startups-and-residents/carina-biotech/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "biomedtech-horizons-award",
+          "label": "BioMedTech Horizons award",
+          "value": "The issuer reported a BioMedTech Horizons programme award of close to $1 million on 20 April 2018. This is an approximate programme award, not equity financing.",
+          "source": "https://www.carinabiotech.com/carina-receives-major-funding-boost/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "south-australia-rcsf-grant",
+          "label": "South Australian RCSF grant",
+          "value": "The issuer announced a $750,000 Research, Commercialisation and Startup Fund grant from the South Australian Government on 23 April 2020. This is a grant, not an equity round.",
+          "source": "https://www.carinabiotech.com/carina-biotech-wins-750000-rcsf-grant-from-state-government/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/12899737",
+          "source": "https://www.carinabiotech.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/CarinaBiotech",
+          "source": "https://www.carinabiotech.com/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -296180,6 +296262,57 @@
       }
     },
     {
+      "from": "person:justin-coombs",
+      "to": "person:simon-barry",
+      "kind": "co_founder",
+      "description": "Co-founder of Carina Biotech",
+      "source": "https://icc.adelaide.edu.au/about/icc-startups-and-residents/carina-biotech/",
+      "startup_id": "startup:carina-biotech",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:justin-coombs",
+      "to": "startup:carina-biotech",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.carinabiotech.com/carina-biotech-welcomes-new-ceo-dr-deborah-rathjen/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:justin-day",
       "to": "person:ro-gupta",
       "kind": "co_founder",
@@ -373141,6 +373274,31 @@
       }
     },
     {
+      "from": "person:simon-barry",
+      "to": "startup:carina-biotech",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.carinabiotech.com/about/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:simon-beitz",
       "to": "startup:alex-bank",
       "kind": "founded",
@@ -402341,6 +402499,33 @@
       "note": "The issuer’s blog index dates the announcement on 22 September (https://www.cardless.com/blog); the company wire confirms the same release (https://www.businesswire.com/news/home/20250922076214/en/). Trade reporting explicitly states USD (https://thepaypers.com/payments/news/cardless-raises-usd-60-million-series-c-funding). More than $170 million is its stated lifetime total, not this round."
     },
     {
+      "startup_id": "startup:carina-biotech",
+      "id": "carina-biotech-2021-financing",
+      "stage": "Equity financing (series undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2021-09-01",
+      "amount": 5400000,
+      "currency": "AUD",
+      "source": "https://www.carinabiotech.com/carina-biotech-raises-5-4-million-to-ready-lgr5-car-t-program-for-advanced-colorectal-cancer-for-the-clinic/",
+      "participants": [
+        "Minderoo Foundation"
+      ],
+      "note": "The issuer announced AU$5.4 million and identified Minderoo Foundation as cornerstone investor. Other supporting shareholders and institutions were not individually named. No series or actual closing date was specified."
+    },
+    {
+      "startup_id": "startup:carina-biotech",
+      "id": "carina-biotech-2022-first-close",
+      "stage": "Equity financing (first close; series undisclosed)",
+      "stage_normalised": "Unknown",
+      "announced_on": "2022-08-15",
+      "amount_text": "$7.5 million stated at first close; currency not explicitly identified by the issuer",
+      "source": "https://www.carinabiotech.com/carina-biotech-raises-7-5-million-at-first-close-with-tenmile-as-the-cornerstone-investor/",
+      "participants": [
+        "Tenmile"
+      ],
+      "note": "The issuer named Tenmile as cornerstone investor. This is the reported first close, not the full round size or a separate subsequent close. The issuer does not specify the actual closing day, round series, final total or currency."
+    },
+    {
       "startup_id": "startup:caristo-diagnostics",
       "id": "caristo-diagnostics-2018-seed",
       "event_on": "2018",
@@ -407115,6 +407300,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:carina-biotech",
+      "title": "Carina Biotech — Equity financing (series undisclosed)",
+      "url": "https://www.carinabiotech.com/carina-biotech-raises-5-4-million-to-ready-lgr5-car-t-program-for-advanced-colorectal-cancer-for-the-clinic/",
+      "published_on": "2021-09-01",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:carina-biotech",
+      "title": "Carina Biotech — Equity financing (first close; series undisclosed)",
+      "url": "https://www.carinabiotech.com/carina-biotech-raises-7-5-million-at-first-close-with-tenmile-as-the-cornerstone-investor/",
+      "published_on": "2022-08-15",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:caristo-diagnostics",
       "title": "Caristo Diagnostics — Seed",
       "url": "https://otif.vc/history/",
@@ -409855,6 +410054,7 @@
     "participant 'Mercy' for round aidoc-2025-growth-equity-component (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Minderoo Foundation' for round carina-biotech-2021-financing (Carina Biotech) has no matching partner lead; participated_in edge skipped",
     "participant 'Mirae Asset' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Mischief' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Mischief' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
@@ -410112,6 +410312,7 @@
     "participant 'Tencent' for round airwallex-2022-series-e2 (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tenmile' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Tenmile' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tenmile' for round carina-biotech-2022-first-close (Carina Biotech) has no matching partner lead; participated_in edge skipped",
     "participant 'Tesi' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Thayer Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
