@@ -94,6 +94,16 @@ The rule cannot turn the foreign-currency equivalent into another amount,
 assign dates, or create a new round. It grants no crawler source approval
 and does not start a crawl.
 
+### Issuer financing targets exceeded
+
+The [Cartherics issuer announcement](https://cartherics.com/cartherics-raises-over-15-million-in-oversubscribed-private-financing-round-to-advance-cell-therapy-programs/)
+describes a completed financing that exceeded a target, not a priced round
+total. Offline replay recovered four exact saved observations from the same
+document: the title, opening paragraph, combined excerpt and lower-bound
+clause. They are review context, not separate rounds. The rule admits only
+the pinned issuer URL, host, canonical identity and normalized saved wording.
+It adds no normalized amounts, currencies or dates, and no crawl permissions.
+
 ### Issuer founder social cards
 
 A company-profile crawl can now emit `founder-social-card` review leads when
