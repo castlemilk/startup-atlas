@@ -29855,6 +29855,17 @@
       ]
     },
     {
+      "id": "person:jamie-grant",
+      "canonical_id": "person:jamie-grant",
+      "aliases": [],
+      "kind": "person",
+      "name": "Jamie Grant",
+      "source": "https://sosv.com/carv-is-the-fitbit-for-your-ski-boot/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:jamie-hall",
       "canonical_id": "person:jamie-hall",
       "aliases": [],
@@ -51993,6 +52004,17 @@
       "kind": "person",
       "name": "Preston Rutherford",
       "source": "https://techcrunch.com/2014/04/14/chubbies-raises-4-million-giving-bros-a-weekend-uniform/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:pruthvikar-reddy",
+      "canonical_id": "person:pruthvikar-reddy",
+      "aliases": [],
+      "kind": "person",
+      "name": "Pruthvikar Reddy",
+      "source": "https://getcarv.com/our-story",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -96741,6 +96763,83 @@
       }
     },
     {
+      "id": "startup:carv",
+      "canonical_id": "startup:carv",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Carv",
+      "summary": "Wearable ski coaching product from Motion Metrics, pairing boot-mounted sensors with real-time audio feedback and technique analysis.",
+      "website": "https://getcarv.com/",
+      "source": "https://getcarv.com/our-story",
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Vauxhall, London, United Kingdom",
+          "source": "https://getcarv.com/careers",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "legal-entity",
+          "label": "Legal operating company",
+          "value": "Motion Metrics Limited (UK company 08703341) incorporated on 24 September 2013. This is a company registration date, distinct from the product’s prototype and launch.",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/08703341",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "rewards-crowdfunding",
+          "label": "2016 Kickstarter product campaign",
+          "value": "The original MotionMetrics campaign ran from 10 February to 31 March 2016 and recorded 1,234 backers. It was a product rewards and pre-order campaign, not equity financing.",
+          "source": "https://www.kickstarter.com/projects/333155164/carv-the-worlds-first-wearable-that-helps-you-ski",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "campus-prototype",
+          "label": "Early product development",
+          "value": "Imperial College London documented that the founders and Motion Metrics team built early prototypes before the 2016 product campaign.",
+          "source": "https://www.imperial.ac.uk/news/170936/imperial-alumni-launch-wearable-digital-coach/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/18113569/",
+          "source": "https://getcarv.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/carv.ski/",
+          "source": "https://getcarv.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/getcarv",
+          "source": "https://getcarv.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/getCarv",
+          "source": "https://getcarv.com/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/c/carvski",
+          "source": "https://getcarv.com/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
       "id": "startup:casa-bitcoin-self-custody",
       "canonical_id": "startup:casa-bitcoin-self-custody",
       "aliases": [],
@@ -123488,6 +123587,58 @@
       "round_id": "andromeda-2025-09-aud-series-a",
       "validity": {
         "valid_from": "2025-09-09",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:artesian",
+      "to": "startup:carv",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://businesscloud.co.uk/news/digital-ski-coaching-platform-carv-raises-1-8m/",
+      "round_id": "carv-2021-series-a",
+      "validity": {
+        "valid_from": "2021-02-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:artesian",
+      "to": "startup:carv",
+      "kind": "participated_in",
+      "description": "Participated in Series A extension round",
+      "source": "https://techcrunch.com/2022/06/23/carv-raises-series-a-extension/",
+      "round_id": "carv-2022-series-a-extension",
+      "validity": {
+        "valid_from": "2022-06-23",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -272707,6 +272858,57 @@
       }
     },
     {
+      "from": "person:jamie-grant",
+      "to": "person:pruthvikar-reddy",
+      "kind": "co_founder",
+      "description": "Co-founder of Carv",
+      "source": "https://getcarv.com/our-story",
+      "startup_id": "startup:carv",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:jamie-grant",
+      "to": "startup:carv",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://sosv.com/carv-is-the-fitbit-for-your-ski-boot/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:jamie-hall",
       "to": "person:steve-hind",
       "kind": "co_founder",
@@ -352044,6 +352246,31 @@
       }
     },
     {
+      "from": "person:pruthvikar-reddy",
+      "to": "startup:carv",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://getcarv.com/our-story",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:pulkit-agrawal",
       "to": "person:tuomas-haarnoja",
       "kind": "co_founder",
@@ -402582,6 +402809,37 @@
       "note": "The issuer reported raising more than its A$15 million target from new and existing private investors. The exact amount, named participants, series label and transaction closing date were not disclosed. The A$15 million target is not recorded as a round amount."
     },
     {
+      "startup_id": "startup:carv",
+      "id": "carv-2021-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2021-02-17",
+      "amount": 1800000,
+      "currency": "GBP",
+      "source": "https://businesscloud.co.uk/news/digital-ski-coaching-platform-carv-raises-1-8m/",
+      "lead_investor": "Artesian",
+      "participants": [
+        "SOSV",
+        "FastVentures"
+      ],
+      "note": "Contemporaneous coverage attributes the Series A to Artesian, with SOSV, FastVentures and unnamed angels participating. This is a reported public disclosure date, not a filing, closing date or cumulative figure."
+    },
+    {
+      "startup_id": "startup:carv",
+      "id": "carv-2022-series-a-extension",
+      "stage": "Series A extension",
+      "stage_normalised": "Series A",
+      "announced_on": "2022-06-23",
+      "amount_text": "$5.1 million extension; source does not specify the dollar currency",
+      "source": "https://techcrunch.com/2022/06/23/carv-raises-series-a-extension/",
+      "lead_investor": "Hiro Capital",
+      "participants": [
+        "Artesian",
+        "SOSV"
+      ],
+      "note": "Contemporaneous reporting quotes the company and lead investor; SOSV subsequently confirmed the reported extension. This is additional Series A financing, not a restatement of the original round or lifetime funding. Currency not stated explicitly in either cited announcement."
+    },
+    {
       "startup_id": "startup:cascayd",
       "id": "cascayd-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -407342,6 +407600,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:carv",
+      "title": "Carv — Series A",
+      "url": "https://businesscloud.co.uk/news/digital-ski-coaching-platform-carv-raises-1-8m/",
+      "published_on": "2021-02-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:carv",
+      "title": "Carv — Series A extension",
+      "url": "https://techcrunch.com/2022/06/23/carv-raises-series-a-extension/",
+      "published_on": "2022-06-23",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:cascayd",
       "title": "Meet our Summer’26 Accelerator Cohort",
       "url": "https://www.startmate.com/writing/meet-our-summer26-accelerator-cohort",
@@ -409462,6 +409734,7 @@
     "lead_investor 'HarbourVest' for round 9fin-2026-series-c (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Highland Europe' for round 9fin-2024-series-b (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hillhouse Capital' for round alluxio-2021-series-c (Alluxio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Hiro Capital' for round carv-2022-series-a-extension (Carv) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hostplus' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; led_round edge skipped",
@@ -409828,6 +410101,7 @@
     "participant 'FJ Labs' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'FMZ Ventures' for round blablacar-2021-growth-financing (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Fairground' for round uluu-series-a-official-announcement (ULUU) has no matching partner lead; participated_in edge skipped",
+    "participant 'FastVentures' for round carv-2021-series-a (Carv) has no matching partner lead; participated_in edge skipped",
     "participant 'Fei-Fei Li' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2016-series-b (Culture Amp) has no matching partner lead; participated_in edge skipped",
@@ -410214,6 +410488,8 @@
     "participant 'SCAN Group' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'SKY TV NZ' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'SNCF' for round blablacar-2018-sncf-investment (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'SOSV' for round carv-2021-series-a (Carv) has no matching partner lead; participated_in edge skipped",
+    "participant 'SOSV' for round carv-2022-series-a-extension (Carv) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
     "participant 'SPARX Asset Management' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
