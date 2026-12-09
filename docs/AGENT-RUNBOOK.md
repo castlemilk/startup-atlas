@@ -954,3 +954,15 @@ still signals grant context; the
 still does not supply company financing. Unreviewed text and other winners
 are not promoted by this rule. No crawl or publication is implied by this
 review step.
+
+### Lead-investor memo without a named round
+
+[Smith Point Capital’s BrightAI memo](https://www.smithpointcapital.com/news/the-intelligence-layer-for-critical-infrastructure)
+describes the firm's role leading the November 2026 financing without
+a lettered stage. The paragraph and confirming sentence were both
+unmatched before offline replay. The exact document URL, company name,
+company domain and saved passage digest now retain them as review-only
+financing context. Search snippets, paraphrases, changed wording and
+unrelated companies remain unpromoted. This adds no stage, normalized
+amount, currency, verified closing date, or published round. The separate
+seed and Series A wording is outside this change and is not reclassified.

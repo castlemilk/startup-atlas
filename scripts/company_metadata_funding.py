@@ -531,6 +531,20 @@ ISSUER_FINANCING_EXCERPTS = {
 }
 
 
+# A named lead investor confirms financing in the first person. A reviewed
+# source and passage can surface that evidence without creating a stage,
+# claiming a close, or promoting it to an equity round.
+INVESTOR_UNTYPED_FINANCING_CONTEXT = {
+    'https://www.smithpointcapital.com/news/the-intelligence-layer-for-critical-infrastructure': (
+        'brightai', 'www.bright.ai',
+        frozenset((
+            '4da2538ae9daf9e3f11416367205a7f2ee30870cd056b86ecda0fee0c5fa3277',
+            '9cc12d6c967d44da77c5424bc693c5ff1a5dc5759a2da5800f0fed0332d72021',
+        )),
+    ),
+}
+
+
 # The prize organiser names the company as a winner and describes a use
 # for this funding. Neither statement identifies its share of a prize pool
 # or suggests an equity round. Match only the reviewed document passages.
@@ -1741,6 +1755,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if (bucket == 'unmatched' and memo and memo[0] in names
                         and (host or '').removeprefix('www.') == memo[1] and ' '.join(excerpt.split()) == memo[2]):
                     bucket, signals = 'context', ['investor_memo_backing']
+                financing = INVESTOR_UNTYPED_FINANCING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and financing and financing[0] in names and financing[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in financing[2]):
+                    bucket, signals = 'context', ['investor_untyped_financing_context']
                 completion = INVESTOR_ROUND_COMPLETION_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and completion and completion[0] in names and completion[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == completion[2]):
