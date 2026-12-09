@@ -521,6 +521,21 @@ ISSUER_HOMEPAGE_ROUND_RETROSPECTIVES = {
 }
 
 
+# One saved issuer article states the last incremental Series A tranche,
+# not the round size. Pin the exact reviewed wording and never extract a
+# normalized amount or promote a separate financing from this context.
+ISSUER_FINAL_TRANCHE_CONTEXT = {
+    'https://www.caristo.com/caristo-diagnostics-completes-series-a-financing/': (
+        'caristo diagnostics', 'www.caristo.com',
+        frozenset((
+            '58cdfb481ff2df61f6072bb40ce31401d73e3c6d6a34eb3536173308e9a9b011',
+            '21df710df24d0834c94dc86e32f6ce3974a0a74c6ddb17e06c5fe8478090267a',
+            'd26ff148653100522b81976dc26ba8a13372d9b46736b3aaee66ec5f554c0d02',
+        )),
+    ),
+}
+
+
 # Manually reviewed university profiles can carry unnamed retrospective
 # sentences. Pin the exact source, entity, issuer host and saved wording;
 # do not resolve pronouns across pages or treat the text as round terms.
@@ -1558,6 +1573,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and retrospective[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in retrospective[2]):
                     bucket, signals = 'context', ['issuer_homepage_round_retrospective']
+                tranche = ISSUER_FINAL_TRANCHE_CONTEXT.get(url) if issuer_excerpt else None
+                if (bucket == 'unmatched' and tranche and tranche[0] in names
+                        and tranche[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in tranche[2]):
+                    bucket, signals = 'context', ['issuer_final_tranche_context']
                 university = UNIVERSITY_FUNDRAISING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and university and university[0] in names and university[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == university[2]):
