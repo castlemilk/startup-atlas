@@ -6803,6 +6803,25 @@
       "logo_source": ""
     },
     {
+      "id": "person:andrea-luzzardi",
+      "canonical_id": "person:andrea-luzzardi",
+      "aliases": [],
+      "kind": "person",
+      "name": "Andrea Luzzardi",
+      "source": "https://www.redpoint.com/companies/dagger/",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "X",
+          "url": "https://twitter.com/aluzzardi",
+          "source": "https://dagger.io/blog/series-a/",
+          "reviewed_at": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "person:andreas-blattmann",
       "canonical_id": "person:andreas-blattmann",
       "aliases": [],
@@ -56538,6 +56557,25 @@
       ]
     },
     {
+      "id": "person:sam-alba",
+      "canonical_id": "person:sam-alba",
+      "aliases": [],
+      "kind": "person",
+      "name": "Sam Alba",
+      "source": "https://www.redpoint.com/companies/dagger/",
+      "website": "",
+      "logo": "",
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "X",
+          "url": "https://twitter.com/sam_alba",
+          "source": "https://dagger.io/blog/series-a/",
+          "reviewed_at": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "person:sam-avery",
       "canonical_id": "person:sam-avery",
       "aliases": [],
@@ -59772,10 +59810,24 @@
       "aliases": [],
       "kind": "person",
       "name": "Solomon Hykes",
-      "source": "https://en.wikipedia.org/wiki/Docker,_Inc.",
+      "source": "https://www.redpoint.com/companies/dagger/",
       "website": "",
       "logo": "",
-      "logo_source": ""
+      "logo_source": "",
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/solomonhykes/",
+          "source": "https://www.ycombinator.com/founders/solomon-hykes",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/solomonstre",
+          "source": "https://www.ycombinator.com/founders/solomon-hykes",
+          "reviewed_at": "2026-12-09"
+        }
+      ]
     },
     {
       "id": "person:somsubhra-ganchoudhuri",
@@ -105000,6 +105052,91 @@
       }
     },
     {
+      "id": "startup:dagger",
+      "canonical_id": "startup:dagger",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Dagger",
+      "summary": "Programmable CI/CD engine for building, testing and delivering software through portable container-based pipelines.",
+      "website": "https://dagger.io/",
+      "source": "https://www.ycombinator.com/companies/dagger",
+      "founded_year": 2018,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "business-base",
+          "label": "Business base",
+          "value": "San Francisco, United States",
+          "source": "https://www.redpoint.com/companies/dagger/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "yc-cohort",
+          "label": "Accelerator cohort",
+          "value": "Y Combinator Winter 2019; no distinct investment amount or date verified for the cohort.",
+          "source": "https://www.ycombinator.com/companies/dagger",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "financing-history-scope",
+          "label": "Reported cumulative funding",
+          "value": "Dagger reported $30 million cumulative funding in March 2022; this is not a separate round and is not used to infer earlier investment amounts.",
+          "source": "https://dagger.io/blog/series-a/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "form-d-2021",
+          "label": "2021 Form D",
+          "value": "Filed on 6 October 2021. The index does not state the first-sale date or reconcile terms with the announced seed round.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1880409/000188040921000001/0001880409-21-000001-index.htm",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "form-d-2022",
+          "label": "2022 Form D",
+          "value": "Filed on 18 April 2022. The index does not state the first-sale date or reconcile terms with the announced Series A.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1880409/000188040922000001/0001880409-22-000001-index.htm",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/dagger-io/",
+          "source": "https://www.ycombinator.com/companies/dagger",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dagger/dagger",
+          "source": "https://dagger.io/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/dagger_io",
+          "source": "https://dagger.io/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.com/invite/dagger-io",
+          "source": "https://dagger.io/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@dagger-io",
+          "source": "https://dagger.io/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
       "id": "startup:dagster-labs",
       "canonical_id": "startup:dagster-labs",
       "aliases": [],
@@ -139761,6 +139898,32 @@
     },
     {
       "from": "partner:y-combinator",
+      "to": "startup:dagger",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://dagger.io/blog/series-a/",
+      "round_id": "dagger-2022-series-a",
+      "validity": {
+        "valid_from": "2022-03-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:y-combinator",
       "to": "startup:daybreak-health",
       "kind": "participated_in",
       "description": "Participated in Series B round",
@@ -161407,6 +161570,83 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://app.dealroom.co/companies/aspire_singapore_1",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:andrea-luzzardi",
+      "to": "person:sam-alba",
+      "kind": "co_founder",
+      "description": "Co-founder of Dagger",
+      "source": "https://www.redpoint.com/companies/dagger/",
+      "startup_id": "startup:dagger",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:andrea-luzzardi",
+      "to": "person:solomon-hykes",
+      "kind": "co_founder",
+      "description": "Co-founder of Dagger",
+      "source": "https://www.redpoint.com/companies/dagger/",
+      "startup_id": "startup:dagger",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:andrea-luzzardi",
+      "to": "startup:dagger",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.redpoint.com/companies/dagger/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -366042,6 +366282,57 @@
       }
     },
     {
+      "from": "person:sam-alba",
+      "to": "person:solomon-hykes",
+      "kind": "co_founder",
+      "description": "Co-founder of Dagger",
+      "source": "https://www.redpoint.com/companies/dagger/",
+      "startup_id": "startup:dagger",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:sam-alba",
+      "to": "startup:dagger",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.redpoint.com/companies/dagger/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:sam-avery",
       "to": "startup:audacy-space-communications",
       "kind": "founded",
@@ -374791,6 +375082,31 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://decrypt.co/96706/why-fan-controlled-football-embraced-ethereum-nfts-for-its-interactive-league?amp=1",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:solomon-hykes",
+      "to": "startup:dagger",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.redpoint.com/companies/dagger/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -404420,6 +404736,38 @@
       "note": "Full Series B as reported at completion: US$24 million initial tranche in July plus US$6.2 million additional, both included in US$30.2 million. Investor roles here describe the completion release. The earlier tranche announcement named Blackbird Ventures and King River Capital as co-leads; it is not a separate priced event."
     },
     {
+      "startup_id": "startup:dagger",
+      "id": "dagger-2021-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "event_on": "2021",
+      "event_on_source": "https://dagger.io/blog/series-a/",
+      "amount_text": "$7 million as reported; original dollar currency not explicitly identified",
+      "source": "https://dagger.io/blog/series-a/",
+      "lead_investor": "New Wave",
+      "note": "The dated March 2022 issuer release identifies the prior year and the lead. The exact event day, announcement day and other participants are unverified."
+    },
+    {
+      "startup_id": "startup:dagger",
+      "id": "dagger-2022-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2022-03-30",
+      "amount_text": "$20 million as reported; original dollar currency not explicitly identified",
+      "source": "https://dagger.io/blog/series-a/",
+      "lead_investor": "Redpoint Ventures",
+      "participants": [
+        "Y Combinator",
+        "Nat Friedman",
+        "Brian Stevens",
+        "Idit Levine",
+        "Julius Volz",
+        "Ellen Pao",
+        "Daniel Lopez"
+      ],
+      "note": "The company names the investors listed and other unnamed participants. 30 March is the release date, not an independently verified closing or first-sale date."
+    },
+    {
       "startup_id": "startup:daybreak-health",
       "id": "daybreak-health-2021-seed",
       "stage": "Seed",
@@ -408601,6 +408949,20 @@
       "kind": "news"
     },
     {
+      "startup_id": "startup:dagger",
+      "title": "Dagger opens its CI/CD platform to the public",
+      "url": "https://dagger.io/blog/public-launch-announcement/",
+      "published_on": "2022-03-30",
+      "kind": "product launch"
+    },
+    {
+      "startup_id": "startup:dagger",
+      "title": "Dagger announces its Series A and discloses its earlier seed",
+      "url": "https://dagger.io/blog/series-a/",
+      "published_on": "2022-03-30",
+      "kind": "funding announcement"
+    },
+    {
       "startup_id": "startup:daybreak-health",
       "title": "Daybreak Health — Series B",
       "url": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
@@ -410219,6 +410581,7 @@
     "lead_investor 'National Reconstruction Fund Corporation' for round emesent-2026-venture-debt (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round quantum-brilliance-2026-nrfc-follow-on (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'New Wave' for round dagger-2021-seed (Dagger) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Next47' for round 15five-2019-series-b (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Octopus Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; led_round edge skipped",
@@ -410245,6 +410608,7 @@
     "lead_investor 'Redpoint Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2023-series-a (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Redpoint Ventures' for round dagger-2022-series-a (Dagger) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2022-series-b (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; led_round edge skipped",
@@ -410439,6 +410803,7 @@
     "participant 'Breakthrough Victoria' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
     "participant 'Brian Grey' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Brian N. Sheth (ECT Capital Partners)' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
+    "participant 'Brian Stevens' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'Brick & Mortar Ventures' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'Bridgepoint Credit' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
@@ -410518,6 +410883,7 @@
     "participant 'DTCP' for round arctic-wolf-2020-series-e (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'DTCP' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'DYNE Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Daniel Lopez' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'Datadog' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'David Sacks' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Dean Kelly' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
@@ -410548,6 +410914,7 @@
     "participant 'Elephant' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Elephant' for round a-cloud-guru-2019-growth-equity (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Eli Lilly and Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ellen Pao' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Emmanuel Cassimatis' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
@@ -410696,6 +411063,7 @@
     "participant 'ISAI' for round blablacar-2014-series-c (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round partly-2026-series-b (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Icehouse Ventures' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Idit Levine' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'Ilavska Vuillermoz Capital' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Ilavska Vuillermoz Capital' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
@@ -410725,6 +411093,7 @@
     "participant 'John Ham' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'John Higgins Family Investments' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; participated_in edge skipped",
     "participant 'John Wylie' for round august-robotics-2018-seed (August Robotics) has no matching partner lead; participated_in edge skipped",
+    "participant 'Julius Volz' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'K2 Global' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'K5 Ventures' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'KCK Group' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
@@ -410818,6 +411187,7 @@
     "participant 'NRFC' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'NZVC' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Naomi Milgrom’s family office' for round brighte-2018-series-b (Brighte) has no matching partner lead; participated_in edge skipped",
+    "participant 'Nat Friedman' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round advanced-navigation-2026-series-c (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'National Reconstruction Fund Corporation' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; participated_in edge skipped",
