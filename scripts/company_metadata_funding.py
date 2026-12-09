@@ -991,6 +991,38 @@ def issuer_latest_round_and_total(excerpt, names):
     return bool(total and name_key(total['issuer']) == name_key(first['issuer']))
 
 
+# A saved, exact issuer citation can bind first-person wording to the
+# already-reviewed stage when the round and lifetime total are both explicit.
+CITED_FIRST_PERSON_ROUND = re.compile(
+    rf'(?:(?:But )?that shift (?:fueled|fuelled|drove) [\w -]{{1,140}} growth, culminating in the '
+    rf'{STATED_RAISE_AMOUNT} (?P<series>{SERIES.pattern}) round that we announced today)\.',
+    re.I,
+)
+CITED_FIRST_PERSON_INVESTORS = re.compile(
+    r'This investment was led by [\w &’(),-]{1,400}\.', re.I,
+)
+CITED_FIRST_PERSON_TOTAL = re.compile(
+    rf'With this new funding, our total capital raised is now {STATED_RAISE_AMOUNT}\.', re.I,
+)
+
+
+def cited_first_person_round_and_total(excerpt, names, reviewed_round):
+    issuer, stage = reviewed_round
+    if issuer not in names:
+        return False
+    statements = ISSUER_FINANCIAL_BREAK.split(' '.join(excerpt.split()))
+    # Read the full bounded excerpt. A missing binding or appended correction
+    # must not promote a first-person assertion based on a matching substring.
+    if len(statements) != 3 or QUOTATION_MARK.search(excerpt):
+        return False
+    first, investors, total = statements
+    match = CITED_FIRST_PERSON_ROUND.fullmatch(first)
+    return bool(match and name_key(match['series']) == stage
+                and CITED_FIRST_PERSON_INVESTORS.fullmatch(investors)
+                and CITED_FIRST_PERSON_TOTAL.fullmatch(total)
+                and not any(prospective_clause(part) or SEED_WIRE_CONDITION.search(part)
+                            for part in statements))
+
 # Some issuers open with a lifetime milestone and then report an included
 # cash injection without naming a stage. Keep the pair as review context,
 # not a round lead: neither the headline total nor the inclusion names one.
@@ -1601,6 +1633,9 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if facility_lead is not None and 'debt_or_secondary' not in signals:
                     signals.append('debt_or_secondary')
                     bucket = 'mixed_financing_lead' if 'round_mention' in signals else 'context'
+                if (issuer_excerpt and reviewed_round is not None and bucket == 'unmatched'
+                        and cited_first_person_round_and_total(excerpt, names, reviewed_round)):
+                    bucket, signals = 'mixed_financing_lead', ['round_mention', 'cumulative_capital_context']
                 if issuer_excerpt and issuer_partial_close_pending_approval(excerpt, names):
                     bucket = 'mixed_financing_lead'
                     signals = list(dict.fromkeys([
