@@ -1422,6 +1422,45 @@ def exchange_secondary_opening(excerpt, url, names):
     return remainder
 
 
+# An editor's note can qualify the amount stated in the issuer opening.
+# This narrow saved-excerpt witness routes the two amounts to review only.
+ISSUER_PARTIAL_CLOSE_DATELINE = re.compile(
+    r'^[A-Z][A-Z ]{1,30} [0-2][0-9]:[0-5][0-9] [A-Z]{2,4} & '
+    r'[A-Z][A-Z ]{1,30} [0-2][0-9]:[0-5][0-9] [A-Z]{2,4} '
+    r'[0-9]{1,2} [A-Z][a-z]{2,8}, (?:19|20)[0-9]{2} [—–-] '
+)
+USD_MILLION = r'USD ?(?P<{name}>[0-9]{{1,7}}(?:[.][0-9]{{1,3}})?) million'
+ISSUER_PARTIAL_CLOSE_OPENING = re.compile(
+    rf'(?P<issuer>{ISSUER_NAME})(?:, (?:a|an|the) [^,.!?;:]{{1,140}},)?'
+    rf' (?:today )?announced that it has secured a {SERIES.pattern} funding round of '
+    + USD_MILLION.format(name='announced')
+    + r'(?:, (?:making it the latest [A-Za-z ]{3,72} tech unicorn )?'
+    r'at a valuation of USD ?[0-9]{1,7}(?:[.][0-9]{1,3})? (?:million|billion))?[.]',
+    re.I,
+)
+ISSUER_PARTIAL_CLOSE_NOTE = re.compile(
+    r'The first close of ' + USD_MILLION.format(name='completed')
+    + r' has completed[.] The round is expected to fully close later '
+    r'(?:this year|in the year) subject to regulatory approvals[.]',
+    re.I,
+)
+
+
+def issuer_partial_close_pending_approval(excerpt, names):
+    body = ' '.join(excerpt.split())
+    body = ISSUER_PARTIAL_CLOSE_DATELINE.sub('', ISSUER_FINANCIAL_DATELINE.sub('', body))
+    opening, marker, note = body.partition(' Notes to Editors ')
+    if not marker:
+        return False
+    entity = ISSUER_PARTIAL_CLOSE_OPENING.fullmatch(opening)
+    partial = ISSUER_PARTIAL_CLOSE_NOTE.fullmatch(note)
+    if not entity or not partial or name_key(entity['issuer']) not in names:
+        return False
+    # Parse only to reject inverted/zero numbers; never expose these as
+    # verified proceeds or infer the date, status or nature of the remainder.
+    return Decimal('0') < Decimal(partial['completed']) < Decimal(entity['announced'])
+
+
 def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_articles=None):
     if not isinstance(captures, list) or len(captures) > 32:
         raise ValueError('Expected at most 32 saved captures per company')
@@ -1476,6 +1515,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if facility_lead is not None and 'debt_or_secondary' not in signals:
                     signals.append('debt_or_secondary')
                     bucket = 'mixed_financing_lead' if 'round_mention' in signals else 'context'
+                if issuer_excerpt and issuer_partial_close_pending_approval(excerpt, names):
+                    bucket = 'mixed_financing_lead'
+                    signals = list(dict.fromkeys([
+                        'round_mention', *signals, 'partial_close_pending_approval',
+                    ]))
                 if (issuer_excerpt and ('round_mention' in signals or signals == ['backing_context'])
                         and 'prospective_or_negated' not in signals
                         and issuer_round_includes_prior_investments(excerpt, names)):
