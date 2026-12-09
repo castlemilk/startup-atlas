@@ -26064,6 +26064,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:guritfaq-singh",
+      "canonical_id": "person:guritfaq-singh",
+      "aliases": [],
+      "kind": "person",
+      "name": "Guritfaq Singh",
+      "source": "https://www.coderabbit.ai/press-kit",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:gurjeet-singh",
       "canonical_id": "person:gurjeet-singh",
       "aliases": [],
@@ -26671,6 +26682,17 @@
       "kind": "person",
       "name": "Harish Abbott",
       "source": "https://venturebeat.com/business/deliverr-raises-30-1-million-to-fulfill-ecommerce-orders-nationwide",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:harjot-gill",
+      "canonical_id": "person:harjot-gill",
+      "aliases": [],
+      "kind": "person",
+      "name": "Harjot Gill",
+      "source": "https://www.coderabbit.ai/press-kit",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -100641,6 +100663,79 @@
       }
     },
     {
+      "id": "startup:coderabbit",
+      "canonical_id": "startup:coderabbit",
+      "aliases": [],
+      "kind": "startup",
+      "name": "CodeRabbit",
+      "summary": "AI-assisted code review and change-management software for engineering teams, with pull request review and workflow integrations.",
+      "website": "https://www.coderabbit.ai/",
+      "source": "https://www.coderabbit.ai/press-kit",
+      "founded_year": 2023,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.sec.gov/Archives/edgar/data/2014393/000201439326000004/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "previous-principal-location",
+          "label": "Previous principal business location",
+          "value": "The September 2025 Form D listed Walnut Creek, California. The August 2026 filing lists San Francisco; the exact relocation date is unknown.",
+          "source": "https://www.sec.gov/Archives/edgar/data/2014393/000201439325000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "founder-public-name",
+          "label": "Founder name in company announcements",
+          "value": "Guritfaq Singh is listed as Gur Singh in company posts, including the Series B announcement.",
+          "source": "https://www.coderabbit.ai/blog/coderabbit-series-b-60-million-quality-gates-for-code-reviews",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "2025-filing-scope",
+          "label": "2025 filing and announced Series B",
+          "value": "The September 2025 Form D lists US$68,401,362 sold and a 3 September first sale. The company announced a $60 million Series B on 16 September. The filing does not name the round or reconcile the two figures; its total is not counted as additional funding.",
+          "source": "https://www.sec.gov/Archives/edgar/data/2014393/000201439325000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "key": "2026-filing-scope",
+          "label": "2026 filing and announced Series C",
+          "value": "The August 2026 Form D lists US$142,998,760 sold and a 31 July first sale. The reported USD amount corroborates the rounded $143 million announcement; the filing figure is not counted again. Its first-sale date is not the public announcement date.",
+          "source": "https://www.sec.gov/Archives/edgar/data/2014393/000201439326000004/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/coderabbitai",
+          "source": "https://www.coderabbit.ai/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/coderabbitai",
+          "source": "https://www.coderabbit.ai/",
+          "reviewed_at": "2026-12-09"
+        },
+        {
+          "label": "Discord",
+          "url": "https://discord.gg/coderabbit",
+          "source": "https://www.coderabbit.ai/",
+          "reviewed_at": "2026-12-09"
+        }
+      ],
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
       "id": "startup:codesignal",
       "canonical_id": "startup:codesignal",
       "aliases": [],
@@ -127112,6 +127207,84 @@
       "stale": false
     },
     {
+      "from": "partner:crv",
+      "to": "startup:coderabbit",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.coderabbit.ai/blog/coderabbit-announces-16m-series-a-funding-led-by-crv",
+      "round_id": "coderabbit-2024-series-a",
+      "validity": {
+        "valid_from": "2024-08-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:crv",
+      "to": "startup:coderabbit",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.coderabbit.ai/blog/coderabbit-series-b-60-million-quality-gates-for-code-reviews",
+      "round_id": "coderabbit-2025-series-b",
+      "validity": {
+        "valid_from": "2025-09-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:crv",
+      "to": "startup:coderabbit",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management",
+      "round_id": "coderabbit-2026-series-c",
+      "validity": {
+        "valid_from": "2026-08-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:d1-capital-partners",
       "to": "startup:revolut",
       "kind": "participated_in",
@@ -127403,6 +127576,84 @@
       "round_id": "synthesia-2026-series-e",
       "validity": {
         "valid_from": "2026-01-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:flex-capital",
+      "to": "startup:coderabbit",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://www.coderabbit.ai/blog/coderabbit-announces-16m-series-a-funding-led-by-crv",
+      "round_id": "coderabbit-2024-series-a",
+      "validity": {
+        "valid_from": "2024-08-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:flex-capital",
+      "to": "startup:coderabbit",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.coderabbit.ai/blog/coderabbit-series-b-60-million-quality-gates-for-code-reviews",
+      "round_id": "coderabbit-2025-series-b",
+      "validity": {
+        "valid_from": "2025-09-16",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:flex-capital",
+      "to": "startup:coderabbit",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management",
+      "round_id": "coderabbit-2026-series-c",
+      "validity": {
+        "valid_from": "2026-08-12",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -132015,6 +132266,32 @@
       "round_id": "arrcus-2024-new-investment",
       "validity": {
         "valid_from": "2024-07-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:nvidia",
+      "to": "startup:coderabbit",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.coderabbit.ai/blog/coderabbit-series-b-60-million-quality-gates-for-code-reviews",
+      "round_id": "coderabbit-2025-series-b",
+      "validity": {
+        "valid_from": "2025-09-16",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -256686,6 +256963,57 @@
       }
     },
     {
+      "from": "person:guritfaq-singh",
+      "to": "person:harjot-gill",
+      "kind": "co_founder",
+      "description": "Co-founder of CodeRabbit",
+      "source": "https://www.coderabbit.ai/press-kit",
+      "startup_id": "startup:coderabbit",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:guritfaq-singh",
+      "to": "startup:coderabbit",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.coderabbit.ai/press-kit",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:gurjeet-singh",
       "to": "person:harlan-sexton",
       "kind": "co_founder",
@@ -259432,6 +259760,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:harjot-gill",
+      "to": "startup:coderabbit",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.coderabbit.ai/press-kit",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -403305,6 +403658,80 @@
       "note": "CodeHS’s original SEC Form D lists an equity offering, US$580,900 sold and 5 investors. The event date is first sale as reported by the issuer, not a news announcement or closing date. No investor names or series label are given."
     },
     {
+      "startup_id": "startup:coderabbit",
+      "id": "coderabbit-2024-form-d-equity",
+      "stage": "Private equity offering (series undisclosed)",
+      "stage_normalised": "Unknown",
+      "event_on": "2024-03-15",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/2014393/000201439324000001/xslFormDX01/primary_doc.xml",
+      "amount": 3605233,
+      "currency": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/2014393/000201439324000001/xslFormDX01/primary_doc.xml",
+      "note": "Issuer’s original Form D lists US$3,605,233 sold of US$3,999,928 offered, from five investors. 15 March was the first sale, not a public announcement or closing date. No series or investor names were disclosed."
+    },
+    {
+      "startup_id": "startup:coderabbit",
+      "id": "coderabbit-2024-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2024-08-13",
+      "amount_text": "$16 million as reported; announcement does not explicitly identify currency",
+      "source": "https://www.coderabbit.ai/blog/coderabbit-announces-16m-series-a-funding-led-by-crv",
+      "lead_investor": "CRV",
+      "participants": [
+        "Flex Capital",
+        "Engineering Capital"
+      ],
+      "note": "Issuer names Tod Sacerdoti (Flex Capital), Ashmeet Sidana (Engineering Capital), and unnamed mentors as participants. No first-sale or closing date assigned."
+    },
+    {
+      "startup_id": "startup:coderabbit",
+      "id": "coderabbit-2025-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2025-09-16",
+      "amount_text": "$60 million as announced; not the US$68,401,362 filing figure",
+      "source": "https://www.coderabbit.ai/blog/coderabbit-series-b-60-million-quality-gates-for-code-reviews",
+      "lead_investor": "Scale Venture Partners",
+      "participants": [
+        "NVentures",
+        "CRV",
+        "Harmony Partners",
+        "Flex Capital",
+        "Engineering Capital",
+        "Pelion Venture Partners"
+      ],
+      "note": "Use the company’s stated Series B figure, not its $88 million cumulative figure or the unreconciled September Form D total. The issuer blog does not explicitly identify the dollar currency."
+    },
+    {
+      "startup_id": "startup:coderabbit",
+      "id": "coderabbit-2026-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2026-08-12",
+      "amount": 143000000,
+      "currency": "USD",
+      "source": "https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management",
+      "lead_investors": [
+        "Atomico",
+        "Smash Capital"
+      ],
+      "participants": [
+        "BMW i Ventures",
+        "Datadog",
+        "Hirtle Callaghan",
+        "SineWave Ventures",
+        "Scenic Management",
+        "CRV",
+        "Scale Venture Partners",
+        "Flex Capital",
+        "Pelion Venture Partners",
+        "Harmony Partners",
+        "Engineering Capital"
+      ],
+      "note": "Company’s rounded announcement is corroborated by its August SEC filing in USD. The $1.5 billion company valuation is not round proceeds. Do not sum the USD amount in the filing as a second event."
+    },
+    {
       "startup_id": "startup:cohere",
       "id": "cohere-2021-series-a",
       "stage": "Series A",
@@ -407838,6 +408265,34 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:coderabbit",
+      "title": "CodeRabbit — Series A",
+      "url": "https://www.coderabbit.ai/blog/coderabbit-announces-16m-series-a-funding-led-by-crv",
+      "published_on": "2024-08-13",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:coderabbit",
+      "title": "CodeRabbit — Series B",
+      "url": "https://www.coderabbit.ai/blog/coderabbit-series-b-60-million-quality-gates-for-code-reviews",
+      "published_on": "2025-09-16",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:coderabbit",
+      "title": "CodeRabbit — Series C",
+      "url": "https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management",
+      "published_on": "2026-08-12",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:coderabbit",
+      "title": "CodeRabbit — Private equity offering (series undisclosed)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2014393/000201439324000001/xslFormDX01/primary_doc.xml",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:cohere",
       "title": "Cohere — 2025 financing (first close)",
       "url": "https://cohere.com/blog/august-2025-funding-round",
@@ -409667,6 +410122,7 @@
     "lead_investor 'Ansa Capital' for round coram-ai-2026-series-b (Coram AI) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Archangel Ventures' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round aiven-2021-series-c (Aiven) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Atomico' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atomico' for round psiquantum-2020-series-c (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Atreides Management' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BGF' for round caristo-diagnostics-2021-investment (Caristo Diagnostics) has no matching partner lead; led_round edge skipped",
@@ -409793,6 +410249,7 @@
     "lead_investor 'Salesforce' for round apromore-2022-series-b (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Scale Venture Partners' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Schwarz Group' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2019-series-e (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia Capital China' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; led_round edge skipped",
@@ -409802,6 +410259,7 @@
     "lead_investor 'Sequoia India' for round beam-2018-seed (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sequoia India' for round beam-2020-series-a (Beam) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Seven Seas Partners' for round alluxio-2019-series-b (Alluxio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Smash Capital' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sofinnova Partners' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Group' for round wayve-2024-series-c (Wayve) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SoftBank Vision Fund 2' for round andela-2021-series-e (Andela) has no matching partner lead; led_round edge skipped",
@@ -409940,6 +410398,7 @@
     "participant 'AustralianSuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'BAM Elevate' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'BGF' for round caristo-diagnostics-2023-series-a-final-tranche (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
+    "participant 'BMW i Ventures' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2019-series-d (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Backbone Angels' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
@@ -410059,6 +410518,7 @@
     "participant 'DTCP' for round arctic-wolf-2020-series-e (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'DTCP' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'DYNE Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Datadog' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'David Sacks' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Dean Kelly' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Deborah Quazzo' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
@@ -410092,6 +410552,9 @@
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Emmanuel Cassimatis' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Engine No. 1' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'Engineering Capital' for round coderabbit-2024-series-a (CodeRabbit) has no matching partner lead; participated_in edge skipped",
+    "participant 'Engineering Capital' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; participated_in edge skipped",
+    "participant 'Engineering Capital' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Eurazeo' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Eventide Asset Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -410179,6 +410642,8 @@
     "participant 'HSBC' for round cloudbees-2019-hsbc-investment (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'HSBC' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Hana Ventures' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Harmony Partners' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; participated_in edge skipped",
+    "participant 'Harmony Partners' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Harry Uffindell' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Hartford HealthCare' for round aidoc-2025-growth-equity-component (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'Haun Ventures' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -410196,6 +410661,7 @@
     "participant 'Hillhouse Capital' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse Capital' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Hillhouse' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
+    "participant 'Hirtle Callaghan' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Hitachi Construction Machinery' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Hitachi Ventures' for round arrcus-2023-series-d-additional (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Hitachi Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
@@ -410408,6 +410874,8 @@
     "participant 'Paul Forster' for round attio-2021-seed (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Peak XV Partners' for round puralink-2025-pre-seed (Puralink) has no matching partner lead; participated_in edge skipped",
     "participant 'Pear VC' for round cardless-2025-series-c (Cardless) has no matching partner lead; participated_in edge skipped",
+    "participant 'Pelion Venture Partners' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; participated_in edge skipped",
+    "participant 'Pelion Venture Partners' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Perennial Value Management' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'Peter Beck' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Peter Beck' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
@@ -410503,6 +410971,8 @@
     "participant 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Sanofi Ventures' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Saquon Barkley' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'Scale Venture Partners' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
+    "participant 'Scenic Management' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Schroders Capital' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Schroders Capital' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Scully Foundation' for round gheorg-scully-foundation-safe (Gheorg) has no matching partner lead; participated_in edge skipped",
@@ -410527,6 +410997,7 @@
     "participant 'Sierra Ventures' for round q-ctrl-2019-series-a (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'Silence VC' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Silver Lake Waterman' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'SineWave Ventures' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2019-series-a (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
