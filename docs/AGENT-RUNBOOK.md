@@ -58,6 +58,18 @@ replay preserved already-labelled anchors and excluded near matches,
 non-footer placements, other pages and hidden markup. This is pending
 source evidence, not an account verification or a change to published data.
 
+### Separating Covariant's announced financing and lifetime totals
+
+Saved excerpts from lead investors and issuer-authored press releases
+recover the 2017 seed lead and explicitly distinguish the new Series B and
+Series C financing from lifetime totals in the same sentences. The 2023
+Series C extension stays review context so it cannot be mistaken for the
+initial 2021 Series C or a new series. Separately captured cumulative clauses
+and labelled corrections stay review context. The exact company, website,
+source URL and passage must match; search snippets, paraphrases and changed
+figures do not qualify. No currency, event date, financing record or new
+crawl authority is derived.
+
 ### Separating BrightAI's wire announcements and funding total
 
 The saved [seed release](https://www.webwire.com/ViewPressRel.asp?aId=329903)
