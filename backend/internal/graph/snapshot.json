@@ -11048,7 +11048,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Ben Thompson",
-      "source": "https://techcrunch.com/2023/10/18/zero-to-employment-hero-hr-unicorn-nabs-167m-to-be-australias-biggest-export-since-atlassian/?ref=thisweekinfintech.com&guccounter=1",
+      "source": "https://employmenthero.com/blog/employment-hero-surpasses-300m-arr/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -18424,7 +18424,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Dave Tong",
-      "source": "https://techcrunch.com/2023/10/18/zero-to-employment-hero-hr-unicorn-nabs-167m-to-be-australias-biggest-export-since-atlassian/?ref=thisweekinfintech.com&guccounter=1",
+      "source": "https://employmenthero.com/blog/employment-hero-surpasses-300m-arr/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -111039,12 +111039,45 @@
       "name": "Employment Hero",
       "summary": "Employment Hero is a Sydney-based employment management platform that brings hiring, human resources, payroll and employee benefits together in a single cloud system for small and medium-sized businesses, now marketed as an AI-powered Employment Operating System. It raised an AUD$263 million Series F round in October 2023, and in 2025 KKR acquired a stake in the company from SEEK Investments, with the SEEK Growth Fund remaining a material investor.",
       "website": "https://employmenthero.com/",
-      "source": "https://www.airtree.vc/companies",
+      "source": "https://employmenthero.com/en-ca/wp-content/uploads/sites/6/2026/01/Employment-Hero-Modern-Slavery-Statement.pdf#page=3",
       "founded_year": 2014,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "global-headquarters",
+          "label": "Global headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://employmenthero.com/en-ca/wp-content/uploads/sites/6/2026/01/Employment-Hero-Modern-Slavery-Statement.pdf#page=3",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Employment Hero)",
+          "url": "https://www.linkedin.com/company/employment-hero/",
+          "source": "https://employmenthero.com/contact/",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "label": "YouTube (linked by Employment Hero)",
+          "url": "https://www.youtube.com/@Employmenthero",
+          "source": "https://employmenthero.com/contact/",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "label": "Facebook (linked by Employment Hero)",
+          "url": "https://www.facebook.com/EmploymentHero",
+          "source": "https://employmenthero.com/contact/",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "label": "Instagram (linked by Employment Hero)",
+          "url": "https://www.instagram.com/employmenthero/",
+          "source": "https://employmenthero.com/contact/",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -123815,6 +123848,110 @@
     },
     {
       "from": "partner:airtree",
+      "to": "startup:employment-hero",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://employmenthero.com/blog/employment-hero-raises-45-million-to-further-mission/",
+      "round_id": "employment-hero-2021-series-d",
+      "validity": {
+        "valid_from": "2021-03-02",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:employment-hero",
+      "kind": "participated_in",
+      "description": "Participated in February 2022 financing round",
+      "source": "https://employmenthero.com/blog/employment-hero-unicorn-status-acquires-keypay/",
+      "round_id": "employment-hero-2022-feb-financing",
+      "validity": {
+        "valid_from": "2022-02-18",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:employment-hero",
+      "kind": "participated_in",
+      "description": "Participated in Series F round",
+      "source": "https://employmenthero.com/blog/series-f-raises-263-million/",
+      "round_id": "employment-hero-2023-series-f",
+      "validity": {
+        "valid_from": "2023-10-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:employment-hero",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.airtree.vc/companies/employment-hero",
+      "round_id": "employment-hero-2016-seed",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
       "to": "startup:eucalyptus",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -136351,6 +136488,32 @@
       "round_id": "elevenlabs-2025-series-c",
       "validity": {
         "valid_from": "2025-01-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:employment-hero",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://employmenthero.com/blog/employment-hero-raises-45-million-to-further-mission/",
+      "round_id": "employment-hero-2021-series-d",
+      "validity": {
+        "valid_from": "2021-03-02",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -185470,7 +185633,7 @@
       "to": "person:dave-tong",
       "kind": "co_founder",
       "description": "Co-founder of Employment Hero",
-      "source": "https://techcrunch.com/2023/10/18/zero-to-employment-hero-hr-unicorn-nabs-167m-to-be-australias-biggest-export-since-atlassian/?ref=thisweekinfintech.com&guccounter=1",
+      "source": "https://employmenthero.com/blog/employment-hero-surpasses-300m-arr/",
       "startup_id": "startup:employment-hero",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -185496,14 +185659,14 @@
       "to": "startup:employment-hero",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://techcrunch.com/2023/10/18/zero-to-employment-hero-hr-unicorn-nabs-167m-to-be-australias-biggest-export-since-atlassian/?ref=thisweekinfintech.com&guccounter=1",
+      "source": "https://employmenthero.com/blog/employment-hero-surpasses-300m-arr/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -222952,14 +223115,14 @@
       "to": "startup:employment-hero",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://techcrunch.com/2023/10/18/zero-to-employment-hero-hr-unicorn-nabs-167m-to-be-australias-biggest-export-since-atlassian/?ref=thisweekinfintech.com&guccounter=1",
+      "source": "https://employmenthero.com/blog/employment-hero-surpasses-300m-arr/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -408262,6 +408425,105 @@
       "lead_investor": "National Reconstruction Fund Corporation"
     },
     {
+      "startup_id": "startup:employment-hero",
+      "id": "employment-hero-2016-seed",
+      "stage": "Seed",
+      "source": "https://www.airtree.vc/companies/employment-hero",
+      "note": "Airtree records a 2016 seed investment. No exact announcement date or total verified; this evidence does not establish whether a separate Series A exists.",
+      "stage_normalised": "Seed",
+      "event_on": "2016",
+      "event_on_source": "https://www.airtree.vc/companies/employment-hero",
+      "participants": [
+        "Airtree Ventures"
+      ],
+      "amount_text": "Not disclosed"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "id": "employment-hero-2018-series-b",
+      "stage": "Series B",
+      "source": "https://jobs.one-ventures.com.au/companies/employment-hero/jobs/31050437-customer-care-specialist",
+      "note": "Company retrospective hosted by investor OneVentures labels Series B and names both leads. Exact announcement date and currency not established from first-party records.",
+      "stage_normalised": "Series B",
+      "lead_investors": [
+        "SEEK",
+        "OneVentures"
+      ],
+      "amount_text": "$8 million; currency not explicit"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "id": "employment-hero-2019-series-c",
+      "stage": "Series C",
+      "source": "https://employmenthero.com/blog/employment-hero-series-c-announcement/",
+      "note": "Issuer body reports $22.5 million (headline rounds to $22 million). July is the dated issuer disclosure; its 2022 retrospective describes the financing as April 2019. No exact closing date or currency normalized.",
+      "stage_normalised": "Series C",
+      "announced_on": "2019-07-10",
+      "lead_investor": "SEEK",
+      "amount_text": "$22.5 million; currency not explicit"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "id": "employment-hero-2021-series-d",
+      "stage": "Series D",
+      "source": "https://employmenthero.com/blog/employment-hero-raises-45-million-to-further-mission/",
+      "note": "Issuer announcement names the stage, lead and investors and gives the dollar amount without a currency qualifier.",
+      "stage_normalised": "Series D",
+      "announced_on": "2021-03-02",
+      "lead_investor": "SEEK",
+      "participants": [
+        "OneVentures",
+        "Airtree Ventures",
+        "Salesforce Ventures"
+      ],
+      "amount_text": "$45 million; currency not explicit"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "id": "employment-hero-2021-series-e",
+      "stage": "Series E",
+      "source": "https://employmenthero.com/blog/employment-hero-raises-140-million-series-e/",
+      "note": "Issuer names Insight Partners as lead; thanking earlier investors does not confirm their participation in this round. Announcement body does not specify currency.",
+      "stage_normalised": "Series E",
+      "announced_on": "2021-07-21",
+      "lead_investor": "Insight Partners",
+      "amount_text": "$140 million; currency not explicit"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "id": "employment-hero-2022-feb-financing",
+      "stage": "February 2022 financing",
+      "source": "https://employmenthero.com/blog/employment-hero-unicorn-status-acquires-keypay/",
+      "note": "Issuer reports a distinct new round, with A$181 million confirmed by SEEK’s FY2023 results (https://announcements.asx.com.au/asxpdf/20230815/pdf/05smvzl5jb1l53.pdf#page=53). Later stage descriptions conflict; no series letter assigned. KeyPay acquisition is a separate transaction.",
+      "announced_on": "2022-02-18",
+      "lead_investor": "SEEK Investments",
+      "participants": [
+        "OneVentures",
+        "Airtree Ventures"
+      ],
+      "amount": 181000000,
+      "currency": "AUD",
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "id": "employment-hero-2023-series-f",
+      "stage": "Series F",
+      "source": "https://employmenthero.com/blog/series-f-raises-263-million/",
+      "note": "Issuer explicitly identifies A$263 million as the Series F. Announcement date is that on the linked issuer page. Cumulative funding and valuation are not additional events.",
+      "stage_normalised": "Series F",
+      "announced_on": "2023-10-23",
+      "lead_investor": "TCV",
+      "participants": [
+        "Insight Partners",
+        "Airtree Ventures",
+        "SEEK",
+        "OneVentures"
+      ],
+      "amount": 263000000,
+      "currency": "AUD"
+    },
+    {
       "startup_id": "startup:ena-respiratory",
       "id": "ena-respiratory-2024-cureator-grant",
       "stage": "Grant award (non-equity)",
@@ -412636,6 +412898,62 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:employment-hero",
+      "title": "Employment Hero — Series E",
+      "url": "https://employmenthero.com/blog/employment-hero-raises-140-million-series-e/",
+      "published_on": "2021-07-21",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "title": "Employment Hero — Series D",
+      "url": "https://employmenthero.com/blog/employment-hero-raises-45-million-to-further-mission/",
+      "published_on": "2021-03-02",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "title": "Employment Hero — Series C",
+      "url": "https://employmenthero.com/blog/employment-hero-series-c-announcement/",
+      "published_on": "2019-07-10",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "title": "Employment Hero — February 2022 financing",
+      "url": "https://employmenthero.com/blog/employment-hero-unicorn-status-acquires-keypay/",
+      "published_on": "2022-02-18",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "title": "KKR agreement to buy an existing Employment Hero stake from SEEK Investments",
+      "url": "https://employmenthero.com/blog/kkr-acquires-stake-in-employment-hero-from-seek-investments/",
+      "published_on": "2025-02-18",
+      "kind": "secondary stake purchase announcement (not company funding)"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "title": "Employment Hero — Series F",
+      "url": "https://employmenthero.com/blog/series-f-raises-263-million/",
+      "published_on": "2023-10-23",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "title": "Employment Hero — Series B",
+      "url": "https://jobs.one-ventures.com.au/companies/employment-hero/jobs/31050437-customer-care-specialist",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:employment-hero",
+      "title": "Employment Hero — Seed",
+      "url": "https://www.airtree.vc/companies/employment-hero",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:ena-respiratory",
       "title": "ENA Respiratory — Grant award (non-equity)",
       "url": "https://brandoncapital.vc/2024/05/07/funding-australias-future-economy-cureator-deploys-7-21-million-to-propel-local-life-sciences-potential/",
@@ -414140,6 +414458,7 @@
     "lead_investor 'Inovia Capital' for round cohere-2023-series-c (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Inovia Capital' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Insight Partners' for round employment-hero-2021-series-e (Employment Hero) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Jaan Tallinn' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Jeito Capital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; led_round edge skipped",
@@ -414168,6 +414487,7 @@
     "lead_investor 'Nextalia Ventures' for round circeus-2025-series-b (Circeus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Oak HC/FT' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Octopus Ventures' for round partly-2022-series-a (Partly) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'OneVentures' for round employment-hero-2018-series-b (Employment Hero) has no matching partner lead; led_round edge skipped",
     "lead_investor 'OpenAI Startup Fund' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Origin Ventures' for round 15five-2018-series-a (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Owl Rock (Blue Owl Capital)' for round arctic-wolf-2022-convertible-notes (Arctic Wolf) has no matching partner lead; led_round edge skipped",
@@ -414193,6 +414513,10 @@
     "lead_investor 'Redpoint Ventures' for round attio-2023-series-a (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round dagger-2022-series-a (Dagger) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'SEEK Investments' for round employment-hero-2022-feb-financing (Employment Hero) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'SEEK' for round employment-hero-2018-series-b (Employment Hero) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'SEEK' for round employment-hero-2019-series-c (Employment Hero) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'SEEK' for round employment-hero-2021-series-d (Employment Hero) has no matching partner lead; led_round edge skipped",
     "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2022-series-b (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; led_round edge skipped",
@@ -414229,6 +414553,7 @@
     "lead_investor 'T. Rowe Price Associates' for round checkr-2019-series-d (Checkr) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round aidoc-2022-series-d (Aidoc) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'TCV' for round employment-hero-2023-series-f (Employment Hero) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round revolut-2020-series-d (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TDM Growth Partners' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TEN13' for round bower-2026-pre-seed (Bower) has no matching partner lead; led_round edge skipped",
@@ -414728,6 +415053,7 @@
     "participant 'Insight Partners' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Insight Partners' for round employment-hero-2023-series-f (Employment Hero) has no matching partner lead; participated_in edge skipped",
     "participant 'Insignia' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'International Finance Corporation' for round blablacar-2022-ifc-convertible-notes (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
@@ -414890,6 +415216,9 @@
     "participant 'Omega Funds' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Omega Funds' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Omidyar Network' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
+    "participant 'OneVentures' for round employment-hero-2021-series-d (Employment Hero) has no matching partner lead; participated_in edge skipped",
+    "participant 'OneVentures' for round employment-hero-2022-feb-financing (Employment Hero) has no matching partner lead; participated_in edge skipped",
+    "participant 'OneVentures' for round employment-hero-2023-series-f (Employment Hero) has no matching partner lead; participated_in edge skipped",
     "participant 'OneVentures' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Ontario Teachers’ Pension Plan' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Ontario Teachers’ Pension Plan' for round arctic-wolf-2022-convertible-notes (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
@@ -415011,6 +415340,7 @@
     "participant 'SAP' for round deepgram-2026-series-c (Deepgram) has no matching partner lead; participated_in edge skipped",
     "participant 'SAP.iO' for round deepgram-2020-series-a (Deepgram) has no matching partner lead; participated_in edge skipped",
     "participant 'SCAN Group' for round abridge-2023-series-b (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'SEEK' for round employment-hero-2023-series-f (Employment Hero) has no matching partner lead; participated_in edge skipped",
     "participant 'SKY TV NZ' for round 90-seconds-series-a (90 Seconds) has no matching partner lead; participated_in edge skipped",
     "participant 'SNCF' for round blablacar-2018-sncf-investment (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'SOSV' for round carv-2021-series-a (Carv) has no matching partner lead; participated_in edge skipped",
