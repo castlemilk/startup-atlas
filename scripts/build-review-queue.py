@@ -296,6 +296,41 @@ def numeric_name_without_newsroom(item):
     return is_numeric_only_name(item.get("startup")) \
         and item.get("attribution") != "source-newsroom"
 
+
+# Closed-class English words that are also tracked startup names
+# ("Around", "Again", "Away", "Beside", "Anything" today, #1441) —
+# the same set crawl.py uses at attribution time. In prose these
+# words are grammar, not a company: Procore's press release
+# ("...valued at around $3 billion") queued a $75M draft round for
+# the startup Around. A fact may only be queued for such a name
+# from its own newsroom, or when the article names it in its exact
+# capitalised brand form.
+COMMON_WORD_NAMES = frozenset({
+    "about", "above", "across", "after", "again", "against", "all",
+    "along", "also", "although", "among", "an", "and", "another",
+    "any", "anyone", "anything", "around", "as", "at", "away", "back",
+    "because", "before", "below", "beneath", "beside", "between",
+    "beyond", "both", "but", "by", "down", "during", "each", "either",
+    "enough", "even", "every", "except", "few", "for", "from",
+    "further", "here", "however", "if", "in", "inside", "into", "just",
+    "like", "more", "most", "much", "near", "neither", "never",
+    "nevertheless", "no", "none", "nor", "not", "now", "of", "off",
+    "often", "on", "once", "only", "onto", "or", "other", "others",
+    "our", "out", "over", "own", "per", "rather", "same", "since",
+    "so", "some", "still", "such", "than", "that", "the", "their",
+    "them", "then", "there", "therefore", "these", "they", "this",
+    "those", "though", "through", "thus", "to", "together", "too",
+    "toward", "towards", "under", "until", "up", "upon", "us", "very",
+    "via", "we", "what", "when", "where", "whether", "which", "while",
+    "who", "whom", "whose", "why", "will", "with", "within", "without",
+    "would", "yet", "you", "your", "yours",
+})
+
+
+def is_common_word_name(name):
+    """True for a startup name that is a closed-class English word."""
+    return bool(name) and str(name).strip().casefold() in COMMON_WORD_NAMES
+
 # Link text that is a call-to-action, not a company name (#501).
 # crawl.py's PROFILE_GENERIC_TEXT slug-derives these at extraction
 # time, but — like the #462 polluted names above — an artifact can
@@ -1225,8 +1260,25 @@ def _article_names_subject(item):
     name = (item.get("startup") or "").strip()
     if not name:
         return False
-    pattern = re.compile(r"(?<!\w)" + re.escape(name) + r"(?!\w)", re.I)
+    # Common-word names (#1441) count only in exact capitalised
+    # brand form: lowercase "around" in prose is grammar, not the
+    # startup Around.
+    flags = 0 if is_common_word_name(name) else re.I
+    pattern = re.compile(r"(?<!\w)" + re.escape(name) + r"(?!\w)", flags)
     return any(pattern.search(text) for text in _article_texts(item))
+
+
+def common_word_without_exact_naming(item):
+    """True for a common-word fact item the article does not name (#1441).
+
+    Queue-side defence for artifacts crawled before the crawl-side
+    guard: a fact for "Around" / "Away" / ... may only be queued
+    from its own newsroom, or when the article names it in exact
+    capitalised brand form (``_article_names_subject``).
+    """
+    return is_common_word_name(item.get("startup")) \
+        and item.get("attribution") != "source-newsroom" \
+        and not _article_names_subject(item)
 
 
 def _title_lead_window(title):
@@ -1522,8 +1574,11 @@ def produce_facts(artifact_dir, data_dir, run):
         if not item.get("startup"):
             continue
         # Queue-side defence for numeric names (#1254): only the
-        # company's own newsroom may attribute a fact to it.
-        if numeric_name_without_newsroom(item):
+        # company's own newsroom may attribute a fact to it. Same
+        # for common-word names (#1441) the article does not name
+        # in exact capitalised brand form.
+        if numeric_name_without_newsroom(item) \
+                or common_word_without_exact_naming(item):
             continue
         draft = _draft_round(item, investors)
         if draft is None:
@@ -1722,8 +1777,11 @@ def produce_value_facts(artifact_dir, data_dir, run):
             # an unknown company either.
             continue
         # Queue-side defence for numeric names (#1254): only the
-        # company's own newsroom may attribute a fact to it.
-        if numeric_name_without_newsroom(item):
+        # company's own newsroom may attribute a fact to it. Same
+        # for common-word names (#1441) the article does not name
+        # in exact capitalised brand form.
+        if numeric_name_without_newsroom(item) \
+                or common_word_without_exact_naming(item):
             continue
         seen = set()
         for mention in item.get("amount_mentions", []):
