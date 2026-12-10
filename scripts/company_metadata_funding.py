@@ -536,6 +536,7 @@ ISSUER_FINANCING_EXCERPTS = {
             '57e6faf8e42005d716cef885d5b8d575d5e6aace1e541a81465a9c925e3eed96',
             '881fdc9d74d087b68d214db641315e643be3324d23fc7b1b8d30c3c00363e0a0',
             'c47c1920b53dabf53e45334ed52f94a2d6e60d263e280e7a99fddcbcf7faea9f',
+            '2fb853f8ec70092dc1e40f61882452aa6a0119867e144ffa1e1ab28d901e32bf',
         )
     }),
     'https://www.circeus.com/blogs/acquire/series-b-extension': ('circeus', {
@@ -543,6 +544,7 @@ ISSUER_FINANCING_EXCERPTS = {
         for pin in (
             'b449220a1cc29f2362bbfbd2ceaf39be42487f7bbf77914508a60360500314a3',
             '5a03a515f0299d635289723f5ad799f22e4854b01dc2b9d51bc6bf964f05e856',
+            '11ca30f831f031a97968f2f01d050f8a8862d50d58adf6b369ee981a195fa4d2',
         )
     }),
 }
