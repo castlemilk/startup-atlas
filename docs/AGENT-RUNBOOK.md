@@ -1026,3 +1026,17 @@ amount as prior-round context; the extension amount remains undisclosed.
 The January sentence on its own, investor-only sentence and a synthetic
 valuation-only control are unchanged. No network requests or data writes
 are added.
+
+### UiPath Series C and its unpriced extension
+
+The offline review planner now distinguishes the exact opening paragraphs
+of UiPath's September 2018 corrected first close and November extension.
+They were previously filed as valuation/backing context. The first becomes
+a round lead; the second becomes an extension review lead that flags both
+valuation and cumulative proceeds, never the extension cheque. Splitting the
+extension paragraph gives two unchanged context-only observations. The exact
+issuer URL, identity, excerpt provenance and paragraph digest are required.
+The raw saved HTML SHA-256 values were `d5ce55b674b1216060509b99e29cee774667ccfea7d2b8302467077fa1f640fc`
+(first close) and `98fd265f33253c3fb93b2edcacfecb219e261dd628e55037404de58d96cccfce`
+(extension). This adds no network requests, populated amount or public
+catalogue change.
