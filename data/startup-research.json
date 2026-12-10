@@ -29727,9 +29727,61 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Agemo",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-10",
       "source": "https://claude.com/customers/codewords",
-      "website": "https://www.agemo.ai"
+      "website": "https://www.agemo.ai",
+      "profile_facts": [
+        {
+          "key": "operating-brand",
+          "label": "Company and product",
+          "value": "CodeWords is operated by Agemo AI Ltd. CodeWords is also the name used in the May 2026 seed announcement; it is not a separate company record.",
+          "source": "https://www.codewords.ai/terms-conditions",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Introducing Agemo",
+          "url": "https://www.codewords.ai/blog/introducing-agemo",
+          "published_on": "2026-02-12",
+          "kind": "company announcement"
+        },
+        {
+          "title": "CodeWords announces a $9 million seed",
+          "url": "https://www.codewords.ai/blog/codewords-raises-9m",
+          "published_on": "2026-05-07",
+          "kind": "funding announcement"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "agemo-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed in source",
+          "source": "https://www.codewords.ai/blog/codewords-raises-9m",
+          "participants": [
+            "firstminute capital"
+          ],
+          "note": "Retrospectively confirmed in the seed announcement; the original amount and announcement date are not stated."
+        },
+        {
+          "id": "agemo-2026-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-05-07",
+          "amount_text": "$9 million; currency not specified in the issuer or lead investor announcement",
+          "source": "https://www.codewords.ai/blog/codewords-raises-9m",
+          "lead_investors": [
+            "Visionaries Club"
+          ],
+          "participants": [
+            "firstminute capital",
+            "Sequel",
+            "Illusian"
+          ]
+        }
+      ]
     },
     {
       "description": "Aggregate Knowledge was a media intelligence and audience data-management platform that analysed online media consumption to help advertisers and publishers discover and target audiences. It was acquired by Neustar in October 2013 for $119M.",

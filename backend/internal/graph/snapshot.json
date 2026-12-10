@@ -74649,7 +74649,10 @@
     {
       "id": "startup:agemo",
       "canonical_id": "startup:agemo",
-      "aliases": [],
+      "aliases": [
+        "Agemo AI Ltd",
+        "CodeWords"
+      ],
       "kind": "startup",
       "name": "Agemo",
       "summary": "Agemo is a London AI company that began as an applied AI research lab working on neurosymbolic reasoning through code and pivoted to CodeWords, a platform whose AI agent Cody builds and runs business automations from natural-language instructions.",
@@ -74658,7 +74661,15 @@
       "founded_year": 2023,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "operating-brand",
+          "label": "Company and product",
+          "value": "CodeWords is operated by Agemo AI Ltd. CodeWords is also the name used in the May 2026 seed announcement; it is not a separate company record.",
+          "source": "https://www.codewords.ai/terms-conditions",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -128107,6 +128118,58 @@
         "sources": 1,
         "source_types": [
           "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:firstminute-capital",
+      "to": "startup:agemo",
+      "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.codewords.ai/blog/codewords-raises-9m",
+      "round_id": "agemo-2026-seed",
+      "validity": {
+        "valid_from": "2026-05-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:firstminute-capital",
+      "to": "startup:agemo",
+      "kind": "participated_in",
+      "description": "Participated in Pre-seed round",
+      "source": "https://www.codewords.ai/blog/codewords-raises-9m",
+      "round_id": "agemo-pre-seed",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
         ],
         "agreement": false,
         "inferred": false
@@ -401518,6 +401581,35 @@
       "lead_investor": "Menlo Ventures"
     },
     {
+      "startup_id": "startup:agemo",
+      "id": "agemo-2026-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2026-05-07",
+      "amount_text": "$9 million; currency not specified in the issuer or lead investor announcement",
+      "source": "https://www.codewords.ai/blog/codewords-raises-9m",
+      "lead_investors": [
+        "Visionaries Club"
+      ],
+      "participants": [
+        "firstminute capital",
+        "Sequel",
+        "Illusian"
+      ]
+    },
+    {
+      "startup_id": "startup:agemo",
+      "id": "agemo-pre-seed",
+      "stage": "Pre-seed",
+      "stage_normalised": "Pre-Seed",
+      "amount_text": "Undisclosed in source",
+      "source": "https://www.codewords.ai/blog/codewords-raises-9m",
+      "participants": [
+        "firstminute capital"
+      ],
+      "note": "Retrospectively confirmed in the seed announcement; the original amount and announcement date are not stated."
+    },
+    {
       "startup_id": "startup:agicap",
       "id": "agicap-2019-seed",
       "stage": "Seed",
@@ -407925,6 +408017,20 @@
       "kind": "news"
     },
     {
+      "startup_id": "startup:agemo",
+      "title": "CodeWords announces a $9 million seed",
+      "url": "https://www.codewords.ai/blog/codewords-raises-9m",
+      "published_on": "2026-05-07",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:agemo",
+      "title": "Introducing Agemo",
+      "url": "https://www.codewords.ai/blog/introducing-agemo",
+      "published_on": "2026-02-12",
+      "kind": "company announcement"
+    },
+    {
       "startup_id": "startup:agicap",
       "title": "Agicap announces €45 million Series C",
       "url": "https://agicap.com/en/article/agicap-raises-euros-forty-five-million-series-c/",
@@ -411632,6 +411738,7 @@
     "lead_investor 'Verizon Ventures' for round cloudbees-2014-series-c (CloudBees) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vesalius Biocapital III' for round catalym-2020-series-b (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Viking Global Investors' for round arctic-wolf-2020-series-e (Arctic Wolf) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Visionaries Club' for round agemo-2026-seed (Agemo) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Vitruvian Partners' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Volcanics Ventures' for round alluxio-2020-series-b-extension (Alluxio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Wellington Partners' for round aignostics-2022-series-a (Aignostics) has no matching partner lead; led_round edge skipped",
@@ -412040,6 +412147,7 @@
     "participant 'Idit Levine' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'Ilavska Vuillermoz Capital' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
     "participant 'Ilavska Vuillermoz Capital' for round 9fin-2024-series-b (9fin) has no matching partner lead; participated_in edge skipped",
+    "participant 'Illusian' for round agemo-2026-seed (Agemo) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2019-series-a (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; participated_in edge skipped",
     "participant 'In-Q-Tel' for round cauldron-2024-series-a (Cauldron) has no matching partner lead; participated_in edge skipped",
@@ -412330,6 +412438,7 @@
     "participant 'Section 32' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Section 32' for round cohere-2022-series-b (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'SentinelOne' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sequel' for round agemo-2026-seed (Agemo) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia Capital China' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia Capital China' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Sequoia Capital China' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
