@@ -42106,7 +42106,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Mati Staniszewski",
-      "source": "https://en.wikipedia.org/wiki/ElevenLabs",
+      "source": "https://elevenlabs.io/press",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -51821,7 +51821,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Piotr Dąbkowski",
-      "source": "https://en.wikipedia.org/wiki/ElevenLabs",
+      "source": "https://elevenlabs.io/press",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -110533,8 +110533,41 @@
       "founded_year": 2022,
       "logo": "./assets/logos/elevenlabs.svg",
       "logo_source": "https://github.com/simple-icons/simple-icons/blob/develop/icons/elevenlabs.svg",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "employee-tender-2026",
+          "label": "Employee tender (September 2026)",
+          "reviewed_at": "2026-12-10",
+          "source": "https://elevenlabs.io/blog/tender-22bn",
+          "value": "ElevenLabs reported a $300 million employee tender at a $22 billion valuation. This is shareholder liquidity, not a new primary venture round."
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn",
+          "reviewed_at": "2026-12-10",
+          "source": "https://elevenlabs.io/",
+          "url": "https://www.linkedin.com/company/elevenlabsio"
+        },
+        {
+          "label": "X",
+          "reviewed_at": "2026-12-10",
+          "source": "https://elevenlabs.io/",
+          "url": "https://x.com/elevenlabs"
+        },
+        {
+          "label": "YouTube",
+          "reviewed_at": "2026-12-10",
+          "source": "https://elevenlabs.io/",
+          "url": "https://www.youtube.com/@elevenlabs"
+        },
+        {
+          "label": "GitHub",
+          "reviewed_at": "2026-12-10",
+          "source": "https://elevenlabs.io/",
+          "url": "https://github.com/elevenlabs"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -124293,6 +124326,110 @@
     },
     {
       "from": "partner:andreessen-horowitz",
+      "to": "startup:elevenlabs",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://elevenlabs.io/blog/elevenlabs-launches-new-generative-voice-ai-products-and-announces-19m-series-a-round-led-by-nat-friedman-daniel-gross-and-andreessen-horowitz",
+      "round_id": "elevenlabs-2023-series-a",
+      "validity": {
+        "valid_from": "2023-06-20",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:elevenlabs",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://elevenlabs.io/pl/blog/series-b",
+      "round_id": "elevenlabs-2024-series-b",
+      "validity": {
+        "valid_from": "2024-01-22",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:elevenlabs",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://elevenlabs.io/pl/blog/series-c",
+      "round_id": "elevenlabs-2025-series-c",
+      "validity": {
+        "valid_from": "2025-01-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://elevenlabs.io/pl/blog/series-d",
+      "round_id": "elevenlabs-2026-series-d",
+      "validity": {
+        "valid_from": "2026-02-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
       "to": "startup:revolut",
       "kind": "participated_in",
       "description": "Participated in Secondary round",
@@ -128085,6 +128222,58 @@
       "stale": false
     },
     {
+      "from": "partner:concept-vc",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://elevenlabs.io/blog/elevenlabs-launches-new-generative-voice-ai-products-and-announces-19m-series-a-round-led-by-nat-friedman-daniel-gross-and-andreessen-horowitz",
+      "round_id": "elevenlabs-2023-series-a",
+      "validity": {
+        "valid_from": "2023-06-20",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:concept-vc",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Pre-seed round",
+      "source": "https://elevenlabs.io/pl/blog/elevenlabs-raises-2m-pre-seed-and-announces-ai-speech-platform-promising-to-revolutionize-audio-storytelling",
+      "round_id": "elevenlabs-2023-pre-seed",
+      "validity": {
+        "valid_from": "2023-01-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:crv",
       "to": "startup:coderabbit",
       "kind": "led_round",
@@ -129906,6 +130095,32 @@
       "round_id": "anthropic-2026-series-h",
       "validity": {
         "valid_from": "2026-05-28",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:iconiq",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://elevenlabs.io/pl/blog/series-d",
+      "round_id": "elevenlabs-2026-series-d",
+      "validity": {
+        "valid_from": "2026-02-04",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -131752,6 +131967,32 @@
       "round_id": "daybreak-health-2023-series-b",
       "validity": {
         "valid_from": "2023-08-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://elevenlabs.io/pl/blog/series-d",
+      "round_id": "elevenlabs-2026-series-d",
+      "validity": {
+        "valid_from": "2026-02-04",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -135966,6 +136207,32 @@
     },
     {
       "from": "partner:salesforce-ventures",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://elevenlabs.io/pl/blog/series-c",
+      "round_id": "elevenlabs-2025-series-c",
+      "validity": {
+        "valid_from": "2025-01-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
       "to": "startup:go1",
       "kind": "participated_in",
       "description": "Participated in Series D round",
@@ -136541,6 +136808,84 @@
       "round_id": "anthropic-2026-series-g",
       "validity": {
         "valid_from": "2026-02-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
+      "to": "startup:elevenlabs",
+      "kind": "led_round",
+      "description": "Led Series D round",
+      "source": "https://elevenlabs.io/pl/blog/series-d",
+      "round_id": "elevenlabs-2026-series-d",
+      "validity": {
+        "valid_from": "2026-02-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://elevenlabs.io/pl/blog/series-b",
+      "round_id": "elevenlabs-2024-series-b",
+      "validity": {
+        "valid_from": "2024-01-22",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://elevenlabs.io/pl/blog/series-c",
+      "round_id": "elevenlabs-2025-series-c",
+      "validity": {
+        "valid_from": "2025-01-30",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -140323,6 +140668,84 @@
     },
     {
       "from": "partner:sv-angel",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://elevenlabs.io/blog/elevenlabs-launches-new-generative-voice-ai-products-and-announces-19m-series-a-round-led-by-nat-friedman-daniel-gross-and-andreessen-horowitz",
+      "round_id": "elevenlabs-2023-series-a",
+      "validity": {
+        "valid_from": "2023-06-20",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sv-angel",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://elevenlabs.io/pl/blog/series-b",
+      "round_id": "elevenlabs-2024-series-b",
+      "validity": {
+        "valid_from": "2024-01-22",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sv-angel",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://elevenlabs.io/pl/blog/series-c",
+      "round_id": "elevenlabs-2025-series-c",
+      "validity": {
+        "valid_from": "2025-01-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sv-angel",
       "to": "startup:wise",
       "kind": "participated_in",
       "description": "Participated in Series A round",
@@ -141236,6 +141659,58 @@
       "stale": false
     },
     {
+      "from": "partner:valor-capital",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://elevenlabs.io/pl/blog/series-c",
+      "round_id": "elevenlabs-2025-series-c",
+      "validity": {
+        "valid_from": "2025-01-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:valor-capital",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://elevenlabs.io/pl/blog/series-d",
+      "round_id": "elevenlabs-2026-series-d",
+      "validity": {
+        "valid_from": "2026-02-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:vulcan-capital",
       "to": "startup:wise",
       "kind": "participated_in",
@@ -141333,6 +141808,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:world-innovation-lab",
+      "to": "startup:elevenlabs",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://elevenlabs.io/pl/blog/series-c",
+      "round_id": "elevenlabs-2025-series-c",
+      "validity": {
+        "valid_from": "2025-01-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -321792,7 +322293,7 @@
       "to": "person:piotr-dabkowski",
       "kind": "co_founder",
       "description": "Co-founder of ElevenLabs",
-      "source": "https://en.wikipedia.org/wiki/ElevenLabs",
+      "source": "https://elevenlabs.io/press",
       "startup_id": "startup:elevenlabs",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -321818,14 +322319,14 @@
       "to": "startup:elevenlabs",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://en.wikipedia.org/wiki/ElevenLabs",
+      "source": "https://elevenlabs.io/press",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -353430,14 +353931,14 @@
       "to": "startup:elevenlabs",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://en.wikipedia.org/wiki/ElevenLabs",
+      "source": "https://elevenlabs.io/press",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
-      "confidence": 0.5,
+      "confidence": 0.6,
       "confidence_basis": {
         "sources": 1,
         "source_types": [
-          "secondary"
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -407287,6 +407788,125 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:elevenlabs",
+      "amount": 2000000,
+      "amount_text": "US$2 million",
+      "announced_on": "2023-01-23",
+      "currency": "USD",
+      "id": "elevenlabs-2023-pre-seed",
+      "lead_investors": [
+        "Credo Ventures"
+      ],
+      "note": "Announcement date, not close date. ElevenLabs later placed its first raise in 2022; this is the January 2023 public announcement.",
+      "participants": [
+        "Concept Ventures"
+      ],
+      "source": "https://elevenlabs.io/pl/blog/elevenlabs-raises-2m-pre-seed-and-announces-ai-speech-platform-promising-to-revolutionize-audio-storytelling",
+      "stage": "Pre-seed",
+      "stage_normalised": "Pre-Seed"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "amount_text": "$19 million; currency not explicit in issuer announcement",
+      "announced_on": "2023-06-20",
+      "id": "elevenlabs-2023-series-a",
+      "lead_investors": [
+        "Nat Friedman",
+        "Daniel Gross",
+        "Andreessen Horowitz"
+      ],
+      "note": "Announcement reports a dollar amount but does not explicitly name the currency; this amount is not included in chartable totals. Selected disclosed participants.",
+      "participants": [
+        "Credo Ventures",
+        "Concept Ventures",
+        "Creator Ventures",
+        "SV Angel"
+      ],
+      "source": "https://elevenlabs.io/blog/elevenlabs-launches-new-generative-voice-ai-products-and-announces-19m-series-a-round-led-by-nat-friedman-daniel-gross-and-andreessen-horowitz",
+      "stage": "Series A",
+      "stage_normalised": "Series A"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "amount": 80000000,
+      "amount_text": "US$80 million",
+      "announced_on": "2024-01-22",
+      "currency": "USD",
+      "id": "elevenlabs-2024-series-b",
+      "lead_investors": [
+        "Andreessen Horowitz",
+        "Nat Friedman",
+        "Daniel Gross"
+      ],
+      "note": "USD explicitly stated in the issuer’s Polish release.",
+      "participants": [
+        "Sequoia Capital",
+        "SV Angel",
+        "Smash Capital",
+        "BroadLight Capital",
+        "Credo Ventures"
+      ],
+      "source": "https://elevenlabs.io/pl/blog/series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "amount": 180000000,
+      "amount_text": "US$180 million",
+      "announced_on": "2025-01-30",
+      "currency": "USD",
+      "id": "elevenlabs-2025-series-c",
+      "lead_investors": [
+        "Andreessen Horowitz",
+        "ICONIQ Growth"
+      ],
+      "note": "Announced round amount, not the four-round cumulative total. Strategic partnerships are not automatically round participation.",
+      "participants": [
+        "NEA",
+        "World Innovation Lab",
+        "Valor Capital",
+        "Endeavor Catalyst Fund",
+        "Lunate",
+        "Sequoia Capital",
+        "Salesforce Ventures",
+        "Smash Capital",
+        "SV Angel",
+        "NFDG",
+        "BroadLight Capital"
+      ],
+      "source": "https://elevenlabs.io/pl/blog/series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "amount": 500000000,
+      "amount_text": "US$500 million",
+      "announced_on": "2026-02-04",
+      "currency": "USD",
+      "id": "elevenlabs-2026-series-d",
+      "lead_investors": [
+        "Sequoia Capital"
+      ],
+      "note": "Original Series D announcement; not cumulative funding or the separate employee share tender.",
+      "participants": [
+        "Andreessen Horowitz",
+        "ICONIQ",
+        "Lightspeed Venture Partners",
+        "Evantic Capital",
+        "BOND",
+        "BroadLight Capital",
+        "NFDG",
+        "Valor Capital",
+        "AMP Coalition",
+        "Smash Capital"
+      ],
+      "source": "https://elevenlabs.io/pl/blog/series-d",
+      "stage": "Series D",
+      "stage_normalised": "Series D"
+    },
+    {
       "startup_id": "startup:emesent",
       "id": "emesent-2022-series-a",
       "stage": "Series A",
@@ -411609,6 +412229,41 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:elevenlabs",
+      "title": "ElevenLabs — Series A",
+      "url": "https://elevenlabs.io/blog/elevenlabs-launches-new-generative-voice-ai-products-and-announces-19m-series-a-round-led-by-nat-friedman-daniel-gross-and-andreessen-horowitz",
+      "published_on": "2023-06-20",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "title": "ElevenLabs — Pre-seed",
+      "url": "https://elevenlabs.io/pl/blog/elevenlabs-raises-2m-pre-seed-and-announces-ai-speech-platform-promising-to-revolutionize-audio-storytelling",
+      "published_on": "2023-01-23",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "title": "ElevenLabs — Series B",
+      "url": "https://elevenlabs.io/pl/blog/series-b",
+      "published_on": "2024-01-22",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "title": "ElevenLabs — Series C",
+      "url": "https://elevenlabs.io/pl/blog/series-c",
+      "published_on": "2025-01-30",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:elevenlabs",
+      "title": "ElevenLabs — Series D",
+      "url": "https://elevenlabs.io/pl/blog/series-d",
+      "published_on": "2026-02-04",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:emesent",
       "title": "Emesent — Series A",
       "url": "https://www.emesent.com/news/2022/02/25/emesent-doubles-down-on-global-growth-after-closing-32-million-series-a",
@@ -413075,10 +413730,13 @@
     "lead_investor 'Coatue' for round revolut-2025-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Creandum' for round capi-money-2025-series-a (Capi Money) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Credo Ventures' for round elevenlabs-2023-pre-seed (ElevenLabs) has no matching partner lead; led_round edge skipped",
     "lead_investor 'D. E. Shaw Ventures' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global Partners' for round partly-2026-series-b (Partly) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'DST Global' for round revolut-2018-series-c (Revolut) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Daniel Gross' for round elevenlabs-2023-series-a (ElevenLabs) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Daniel Gross' for round elevenlabs-2024-series-b (ElevenLabs) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Darsana Capital Partners' for round boom-supersonic-2025-darsana-series-b (Boom Supersonic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Delta-v Capital' for round cloudbees-2018-growth-equity (CloudBees) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Dragoneer' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; led_round edge skipped",
@@ -413124,6 +413782,7 @@
     "lead_investor 'Horizons Ventures' for round loam-bio-2020-seed (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Hostplus' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ICONIQ Growth' for round 1password-2022-series-c (1Password) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'ICONIQ Growth' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; led_round edge skipped",
     "lead_investor 'IP Group Australia' for round mga-thermal-2026-03-financing (MGA Thermal) has no matching partner lead; led_round edge skipped",
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Inovia Capital' for round cohere-2023-series-c (Cohere) has no matching partner lead; led_round edge skipped",
@@ -413146,6 +413805,8 @@
     "lead_investor 'Mubadala Capital' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Mubadala Capital' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; led_round edge skipped",
     "lead_investor 'NEA' for round synthesia-2025-series-d (Synthesia) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Nat Friedman' for round elevenlabs-2023-series-a (ElevenLabs) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Nat Friedman' for round elevenlabs-2024-series-b (ElevenLabs) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round diraq-2026-nrfc-equity (Diraq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round emesent-2026-venture-debt (Emesent) has no matching partner lead; led_round edge skipped",
     "lead_investor 'National Reconstruction Fund Corporation' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; led_round edge skipped",
@@ -413268,6 +413929,7 @@
     "participant 'AMD Ventures' for round cohere-2025-august-funding (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD Ventures' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD' for round wayve-2026-series-d-extension-20260415 (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'AMP Coalition' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'AMP PBC' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'AMP PBC' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'ANZi Ventures' for round airwallex-2020-series-d (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -413353,6 +414015,7 @@
     "participant 'BMW i Ventures' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2019-series-d (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
+    "participant 'BOND' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Backbone Angels' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Tech Opportunities' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
@@ -413399,6 +414062,9 @@
     "participant 'Bridgepoint Credit' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Brighter Super' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'British Business Bank' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'BroadLight Capital' for round elevenlabs-2024-series-b (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'BroadLight Capital' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'BroadLight Capital' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Brookfield' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Bullhound Capital' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Bullhound Capital' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
@@ -413469,6 +414135,9 @@
     "participant 'Costanoa Ventures' for round akasa-seed (AKASA) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
     "participant 'Counterpoint Global' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Creator Ventures' for round elevenlabs-2023-series-a (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'Credo Ventures' for round elevenlabs-2023-series-a (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'Credo Ventures' for round elevenlabs-2024-series-b (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'D.E. Shaw Ventures' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'DBL Partners' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'DCVC' for round q-ctrl-2018-seed (Q-CTRL) has no matching partner lead; participated_in edge skipped",
@@ -413521,6 +414190,7 @@
     "participant 'Emlyn Scott' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'Emma Ferrier' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
     "participant 'Emmanuel Cassimatis' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Endeavor Catalyst Fund' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Endeavor Catalyst' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Engine No. 1' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Engineering Capital' for round coderabbit-2024-series-a (CodeRabbit) has no matching partner lead; participated_in edge skipped",
@@ -413529,6 +414199,7 @@
     "participant 'Eric Schmidt' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Eurazeo' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'European Bank for Reconstruction and Development' for round circeus-2026-ebrd-equity (Circeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Evantic Capital' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'Eventide Asset Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Exor Seeds' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
@@ -413761,6 +414432,7 @@
     "participant 'Lowercarbon Capital' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Lowercarbon Capital' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Luis Martin Cabiedes' for round blablacar-2009-seed (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'Lunate' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Luxor Capital' for round blablacar-2016-july-secondary (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'Luxor' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'M37 Management' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
@@ -413811,6 +414483,9 @@
     "participant 'Mundi Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'NAB Ventures' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
     "participant 'NAB Ventures' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
+    "participant 'NEA' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'NFDG' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'NFDG' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'NFX' for round circeus-2023-series-a (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'NFX' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
@@ -414024,6 +414699,9 @@
     "participant 'Slack Fund' for round 1password-2019-series-a (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Smash Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Smash Capital' for round elevenlabs-2024-series-b (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'Smash Capital' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'Smash Capital' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Sofinnova Partners' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round aidoc-2026-series-e (Aidoc) has no matching partner lead; participated_in edge skipped",
