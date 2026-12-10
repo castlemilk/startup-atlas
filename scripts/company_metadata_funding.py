@@ -511,6 +511,28 @@ ARCHIVED_SEED_RETROSPECTIVES = {
 # in the first person, without restating its name. The exact saved spans matter:
 # a cumulative total is context, not a new round; no numbers or dates are filled.
 ISSUER_FINANCING_EXCERPTS = {
+    # Reviewed Polish ElevenLabs releases provide explicit currency evidence.
+    # Match only source-bound passages, without parsing amounts or bypassing review.
+    'https://elevenlabs.io/pl/blog/elevenlabs-raises-2m-pre-seed-and-announces-ai-speech-platform-promising-to-revolutionize-audio-storytelling': ('elevenlabs', {
+        '085d4750cabb4834b8576cc7bdccb681f8526087c254bb398f54573206ccdcff': (
+            'early_round_lead', ['round_mention', 'early_stage_mention', 'issuer_localized_funding'],
+        ),
+    }),
+    'https://elevenlabs.io/pl/blog/series-b': ('elevenlabs', {
+        '1ce8243a16ac366ef5f386a14606b8adef53cece81071ebb8dd2f2d683a5d7f9': (
+            'round_lead', ['round_mention', 'issuer_localized_funding'],
+        ),
+    }),
+    'https://elevenlabs.io/pl/blog/series-c': ('elevenlabs', {
+        '7e5e34df5e1acd2f8e50e0c043269324a3b70fad433cf005075f239305ced689': (
+            'round_lead', ['round_mention', 'issuer_localized_funding'],
+        ),
+    }),
+    'https://elevenlabs.io/pl/blog/series-d': ('elevenlabs', {
+        'efe0535600b5630d60427a8948542daeac8e9936ed4700d29b879880314ac80e': (
+            'round_lead', ['round_mention', 'issuer_localized_funding'],
+        ),
+    }),
     # Anthropic's IPO-close headline total includes seller receipts and the
     # concurrent placement. Preserve its exact scope for review, never as a
     # parsed amount, company-proceeds calculation, or private round lead.
