@@ -318,6 +318,24 @@ class SlugNameTests(unittest.TestCase):
         # The badge text is kept as evidence on the row (round + year).
         self.assertEqual(rows[0]['portfolio_card_text'], 'Seed, 2019')
 
+    def test_exit_status_tag_stripped_from_company_name(self):
+        # #1434: HTGF titles exited holdings "Fidlock (Exit)"; the tag
+        # is holding status, not part of the name. The raw link text
+        # stays on the row as evidence.
+        page = {'final_url': 'https://www.htgf.de/en/portfolio/',
+                'checked_at': '2026-12-11T00:00:00Z',
+                'profile_links': [
+                    {'url': 'https://www.htgf.de/en/portfolio/htgffamily/fidlock-2/',
+                     'text': 'Fidlock (Exit)', 'context': ''},
+                    {'url': 'https://www.htgf.de/en/portfolio/htgffamily/exit-games/',
+                     'text': 'Exit Games', 'context': ''},
+                ]}
+        rows = crawl.extract_profile_leads('HTGF', page, 'companies')
+        self.assertEqual([row['name'] for row in rows],
+                         ['Fidlock', 'Exit Games'])
+        self.assertEqual(rows[0]['link_text'], 'Fidlock (Exit)')
+        self.assertNotIn('link_text', rows[1])
+
     def test_partech_full_profile_badges_derive_from_slugs(self):
         page = fixture('partech-companies-profile-links.json')
         rows = crawl.extract_profile_leads('Partech', page, 'companies')
