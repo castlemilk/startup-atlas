@@ -58,6 +58,18 @@ replay preserved already-labelled anchors and excluded near matches,
 non-footer placements, other pages and hidden markup. This is pending
 source evidence, not an account verification or a change to published data.
 
+### Keeping Circeus's Series B and its extension total separate
+
+On saved primary pages, the [February release](https://www.circeus.com/blogs/acquire/series-b-2025)
+reports new capital; the [September update](https://www.circeus.com/blogs/acquire/series-b-extension)
+reports a cumulative total comprising equity and strategic financing. The former
+returned unmatched or backing context; the latter returned unmatched. Exact
+issuer-page passages now surface as a round lead and non-additive extension
+context respectively. This does not infer currency, transaction dates, an
+incremental amount, or a second equity event. Search snippets, changed text,
+and unbound copies do not inherit this review. Separately saved older mixed
+financing and the EBRD disclosure remain unchanged by this fix.
+
 ### Cumulative funding milestones with an included injection
 
 The [Bioptimus issuer announcement](https://www.bioptimus.com/news/bioptimus-hits-76m-funding)
