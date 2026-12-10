@@ -108887,8 +108887,48 @@
       "founded_year": 2017,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "global-headquarters",
+          "label": "Global headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.blackbird.vc/portfolio/dovetail",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "key": "jobs-for-nsw-2017-grant",
+          "label": "Non-equity grant",
+          "value": "Jobs for NSW MVP grant: $25,000 as disclosed, announced 14 November 2017; no equity stake.",
+          "source": "https://dovetail.com/blog/dovetail-awarded-startup-grant/",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by Dovetail)",
+          "url": "https://www.linkedin.com/company/heydovetail/",
+          "source": "https://dovetail.com/",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "label": "YouTube (linked by Dovetail)",
+          "url": "https://www.youtube.com/@hidovetail",
+          "source": "https://dovetail.com/",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "label": "Instagram (linked by Dovetail)",
+          "url": "https://www.instagram.com/hidovetail/",
+          "source": "https://dovetail.com/",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "label": "X (linked by Dovetail)",
+          "url": "https://x.com/hidovetail",
+          "source": "https://dovetail.com/",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -122925,6 +122965,32 @@
     },
     {
       "from": "partner:accel",
+      "to": "startup:dovetail",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://dovetail.com/blog/series-a/",
+      "round_id": "dovetail-2022-series-a",
+      "validity": {
+        "valid_from": "2022-01-20",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:accel",
       "to": "startup:fluency",
       "kind": "led_round",
       "description": "Led Seed round",
@@ -127394,6 +127460,58 @@
     },
     {
       "from": "partner:blackbird-ventures",
+      "to": "startup:dovetail",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://dovetail.com/blog/why-we-raised-4m-seed-2020/",
+      "round_id": "dovetail-2020-seed",
+      "validity": {
+        "valid_from": "2020-02-17",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
+      "to": "startup:dovetail",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://dovetail.com/blog/series-a/",
+      "round_id": "dovetail-2022-series-a",
+      "validity": {
+        "valid_from": "2022-01-20",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:blackbird-ventures",
       "to": "startup:eucalyptus",
       "kind": "participated_in",
       "description": "Participated in Series C round",
@@ -129979,6 +130097,32 @@
       "round_id": "culture-amp-2021-series-f",
       "validity": {
         "valid_from": "2021-07-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:grok-ventures",
+      "to": "startup:dovetail",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://dovetail.com/blog/series-a/",
+      "round_id": "dovetail-2022-series-a",
+      "validity": {
+        "valid_from": "2022-01-20",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -408248,6 +408392,39 @@
       "lead_investor": "Allectus Capital"
     },
     {
+      "startup_id": "startup:dovetail",
+      "id": "dovetail-2020-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2020-02-17",
+      "amount_text": "$4 million; currency not explicit",
+      "lead_investor": "Blackbird Ventures",
+      "participants": [
+        "Felicis Ventures",
+        "Didier Elzinga"
+      ],
+      "source": "https://dovetail.com/blog/why-we-raised-4m-seed-2020/",
+      "note": "Issuer’s first disclosed equity financing. Investor portfolio records 2019 as its investment year; this date is the issuer’s public announcement, not the close. No currency inferred from the bare dollar sign."
+    },
+    {
+      "startup_id": "startup:dovetail",
+      "id": "dovetail-2022-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2022-01-20",
+      "amount": 63000000,
+      "currency": "USD",
+      "lead_investor": "Accel",
+      "participants": [
+        "Blackbird Ventures",
+        "Felicis Ventures",
+        "Grok Ventures",
+        "Didier Elzinga"
+      ],
+      "source": "https://dovetail.com/blog/series-a/",
+      "note": "Issuer explicitly states US$63 million for this round; valuation and historical total are not proceeds."
+    },
+    {
       "startup_id": "startup:draper",
       "id": "draper-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -412835,6 +413012,20 @@
       "kind": "funding announcement"
     },
     {
+      "startup_id": "startup:dovetail",
+      "title": "Dovetail — Series A",
+      "url": "https://dovetail.com/blog/series-a/",
+      "published_on": "2022-01-20",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:dovetail",
+      "title": "Dovetail — Seed",
+      "url": "https://dovetail.com/blog/why-we-raised-4m-seed-2020/",
+      "published_on": "2020-02-17",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:draper",
       "title": "Draper — Accelerator",
       "url": "https://www.startmate.com/writing/startmate-accelerator-investment-terms-101",
@@ -414844,6 +415035,8 @@
     "participant 'Deborah Quazzo' for round daybreak-health-2022-series-a (Daybreak Health) has no matching partner lead; participated_in edge skipped",
     "participant 'Delta-v Capital' for round arctic-wolf-2020-series-d (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Delta-v Capital' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
+    "participant 'Didier Elzinga' for round dovetail-2020-seed (Dovetail) has no matching partner lead; participated_in edge skipped",
+    "participant 'Didier Elzinga' for round dovetail-2022-series-a (Dovetail) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer Investment Group' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer Investments' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
@@ -414899,6 +415092,8 @@
     "participant 'Felicis Ventures' for round culture-amp-2017-series-c (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2018-series-d (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis Ventures' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
+    "participant 'Felicis Ventures' for round dovetail-2020-seed (Dovetail) has no matching partner lead; participated_in edge skipped",
+    "participant 'Felicis Ventures' for round dovetail-2022-series-a (Dovetail) has no matching partner lead; participated_in edge skipped",
     "participant 'Felicis' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company LLC' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
