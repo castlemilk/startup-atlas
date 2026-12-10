@@ -17,7 +17,7 @@ import os
 import re
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 try:
@@ -94,9 +94,8 @@ def _json_text(value):
     return json.dumps(value, ensure_ascii=False, sort_keys=True)
 
 
-# Limit the first SQL export to already-reviewed individual LinkedIn entries.
-# Company pages, articles/portfolio links, and an uncorroborated bare handle
-# are not individual social records.
+# Preserve existing individual LinkedIn rows. Other channels require an exact
+# reviewed profile shape and attribution to the founder’s own graph website.
 _LINKEDIN_PROFILE = re.compile(
     r'https://(?:(?:www|[a-z]{2})\.)?linkedin\.com/in/[a-z0-9%_-]+/?'
     r'(?:\?[^#\s]*)?(?:#[^\s]*)?', re.I)
@@ -104,6 +103,44 @@ _FOUNDER_SOCIAL_COLUMNS = (
     'startup_id', 'startup', 'founder_id', 'founder', 'platform',
     'url', 'source', 'reviewed_at',
 )
+
+
+_SELF_LINKED_PROFILES = {
+    'GitHub': ('github', re.compile(
+        r'https://github\.com/([a-z0-9](?:[a-z0-9]|-(?=[a-z0-9])){0,38})/?', re.I),
+        frozenset('about apps collections contact customer-stories enterprise events '
+                  'explore features issues login marketplace new notifications orgs '
+                  'pricing pulls search security settings signup sponsors topics '
+                  'trending users'.split())),
+    'X': ('x', re.compile(
+        r'https://(?:x|twitter)\.com/([a-z0-9_]{1,15})/?', re.I),
+        frozenset('about compose explore followers following hashtag home i intent '
+                  'login messages notifications privacy search settings share '
+                  'signup tos'.split())),
+    'Google Scholar': ('google_scholar', re.compile(
+        r'https://scholar\.google\.com/citations\?user=([a-zA-Z0-9_-]{12})'),
+        frozenset()),
+}
+
+
+def _founder_profile_platform(founder, social, url, source, reviewed_at):
+    if not (source.startswith('https://')
+            and re.fullmatch(r'\d{4}-\d{2}-\d{2}', reviewed_at)):
+        return None
+    if _LINKEDIN_PROFILE.fullmatch(url):
+        return 'linkedin'
+    rule = _SELF_LINKED_PROFILES.get(social.get('label'))
+    if rule is None or source != founder.get('website'):
+        return None
+    # Do not broaden the accepted LinkedIn contract; apply calendar and
+    # exact-source checks only to the additional professional channels.
+    try:
+        date.fromisoformat(reviewed_at)
+    except ValueError:
+        return None
+    platform, pattern, reserved = rule
+    match = pattern.fullmatch(url)
+    return platform if match and match[1].lower() not in reserved else None
 
 
 def founder_social_table(graph):
@@ -120,12 +157,12 @@ def founder_social_table(graph):
             url = social.get('url') or ''
             source = social.get('source') or ''
             reviewed_at = social.get('reviewed_at') or ''
-            if not (_LINKEDIN_PROFILE.fullmatch(url) and source.startswith('https://')
-                    and re.fullmatch(r'\d{4}-\d{2}-\d{2}', reviewed_at)):
+            platform = _founder_profile_platform(founder, social, url, source, reviewed_at)
+            if platform is None:
                 continue
             key = (startup['id'], founder['id'], url, source)
             row = (startup['id'], startup['name'], founder['id'], founder['name'],
-                   'linkedin', url, source, reviewed_at)
+                   platform, url, source, reviewed_at)
             if key not in rows or rows[key][-1] < reviewed_at:
                 rows[key] = row
     ordered = [rows[key] for key in sorted(rows)]
