@@ -1808,6 +1808,51 @@ def _company_website(row):
     return website
 
 
+# Multi-company portfolio pages can pair a lead's name with a
+# neighbouring entry's website (#1474: the Edinburgh Innovations
+# portfolio queued Carbogenics with carcinotech.com, Carcinotech's
+# site). When a lead's website domain is exactly another company
+# harvested in the same batch — or an already-indexed startup — and
+# is not the lead's own name, the website belongs to that other
+# company: drop it rather than queue a mis-attribution for review.
+# Only an exact domain-label match fires, so legitimate abbreviated
+# or rebranded domains (amber-tx.com, oni.bio) are untouched.
+_TWO_LABEL_SUFFIXES = frozenset({
+    "co.uk", "org.uk", "ac.uk", "com.au", "net.au", "org.au",
+    "co.nz", "com.br", "co.in", "com.sg", "com.hk", "co.jp",
+})
+
+
+def _domain_label(website):
+    """Registrable label of a website host, compacted ('' if none)."""
+    host = normalise_host(website)
+    labels = [label for label in host.split(".") if label]
+    if len(labels) < 2:
+        return ""
+    if ".".join(labels[-2:]) in _TWO_LABEL_SUFFIXES:
+        if len(labels) < 3:
+            return ""
+        label = labels[-3]
+    else:
+        label = labels[-2]
+    return re.sub(r"[^a-z0-9]", "", label)
+
+
+def website_belongs_to_other_company(key, website, other_keys):
+    """True when ``website``'s domain names a different company.
+
+    ``key`` is the lead's own slug and ``other_keys`` the slugs of
+    the other companies in scope (same-batch leads, indexed
+    startups). Fires only when the domain label exactly equals
+    another company's compacted slug and differs from the lead's.
+    """
+    label = _domain_label(website)
+    if not label or label == re.sub(r"[^a-z0-9]", "", key):
+        return False
+    return any(label == re.sub(r"[^a-z0-9]", "", other)
+               for other in other_keys if other != key)
+
+
 def _lead_bucket(rows):
     bucket = {"partners": set(), "urls": set(), "evidence": set(),
               "website": ""}
@@ -1934,6 +1979,15 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
         if len(bucket["urls"]) <= max(
             LEAD_URL_FLOOR,
             LEAD_MAX_URLS_PER_PARTNER * max(1, len(bucket["partners"])))}
+    # Neighbour-entry website mis-pairing (#1474): a lead whose
+    # website domain exactly names another company in this batch or
+    # an indexed startup carries that company's website, not its
+    # own — drop the website, keep the lead for review.
+    other_keys = set(grouped) | known
+    for key, bucket in grouped.items():
+        if bucket["website"] and website_belongs_to_other_company(
+                key, bucket["website"], other_keys):
+            bucket["website"] = ""
     ranked = sorted(
         grouped.items(),
         key=lambda kv: (-len(kv[1]["partners"]), -bool(kv[1]["website"]),
