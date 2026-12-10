@@ -139,6 +139,28 @@ class GuardTests(unittest.TestCase):
         self.assertTrue(queue_mod.merge_is_plausible(
             "partner:ycombinator", "partner:y-combinator"))
 
+    def test_website_naming_another_company_is_flagged(self):
+        # #1474: Carbogenics queued with Carcinotech's website.
+        self.assertTrue(queue_mod.website_belongs_to_other_company(
+            "carbogenics", "https://www.carcinotech.com/",
+            {"carbogenics", "carcinotech"}))
+        # Two-label suffixes resolve to the registrable label.
+        self.assertTrue(queue_mod.website_belongs_to_other_company(
+            "carbogenics", "https://www.carcinotech.co.uk/",
+            {"carcinotech"}))
+
+    def test_own_or_abbreviated_website_is_not_flagged(self):
+        self.assertFalse(queue_mod.website_belongs_to_other_company(
+            "carbogenics", "https://www.carbogenics.com/",
+            {"carbogenics", "carcinotech"}))
+        # Abbreviated/rebranded domains never exact-match another
+        # company's slug, so they stay queued for human review.
+        self.assertFalse(queue_mod.website_belongs_to_other_company(
+            "amber-therapeutics", "https://amber-tx.com/",
+            {"amber-therapeutics", "beacon-therapeutics"}))
+        self.assertFalse(queue_mod.website_belongs_to_other_company(
+            "carbogenics", "", {"carcinotech"}))
+
 
 class BuildTests(FixtureCase):
     def test_generic_only_merge_is_not_queued(self):
@@ -549,6 +571,33 @@ class BuildTests(FixtureCase):
         leads = {e["subject_key"] for e in added
                  if e["kind"] == "startup-lead"}
         self.assertEqual(leads, {"co2-ai"})
+
+    def test_neighbour_website_is_dropped_from_lead(self):
+        # #1474: a multi-company portfolio page paired Carbogenics
+        # with neighbouring entry Carcinotech's website. The lead
+        # still queues, but without the other company's website;
+        # Carcinotech keeps its own.
+        rows = [
+            {"partner": "Edinburgh Innovations", "kind": "companies",
+             "name": "Carbogenics",
+             "candidate_url": "https://edinburgh-innovations.ed.ac.uk/occ/carbogenics",
+             "source_url": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
+             "website": "https://www.carcinotech.com/"},
+            {"partner": "Edinburgh Innovations", "kind": "companies",
+             "name": "Carcinotech",
+             "candidate_url": "https://edinburgh-innovations.ed.ac.uk/occ/carcinotech",
+             "source_url": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
+             "website": "https://www.carcinotech.com/"},
+        ]
+        write_json(self.artifact / "latest-profiles.json",
+                   {"candidates": rows})
+        _, added, _ = self.build()
+        leads = {e["subject_key"]: e for e in added
+                 if e["kind"] == "startup-lead"}
+        self.assertEqual(set(leads), {"carbogenics", "carcinotech"})
+        self.assertIsNone(leads["carbogenics"]["mentions"]["website"])
+        self.assertEqual(leads["carcinotech"]["mentions"]["website"],
+                         "https://www.carcinotech.com/")
 
     def test_harvest_artifacts_are_not_startup_leads(self):
         # #1083: three artifact shapes rejected in agent review —
