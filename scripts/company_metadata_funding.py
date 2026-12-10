@@ -550,6 +550,49 @@ ISSUER_FINANCING_EXCERPTS = {
 }
 
 
+# Issuer-authored wire copies on a different host. Bind the exact reviewed
+# passages to the canonical company and issuer website as well as the wire URL.
+# A Series A with historical seed and lifetime total isn't a new seed lead.
+BRIGHTAI_WIRE_FINANCING = {
+    'https://www.webwire.com/ViewPressRel.asp?aId=329903': {
+        pin: ('early_round_lead', ['round_mention', 'early_stage_mention'])
+        for pin in (
+            'a0b47eb13727e9a99bbaabd4d9238edd5b4034df176705c6f80ca1ed7560658b',
+            '48706780a5940a8bd9609426c7c8f6793b6b4c0c2b7b2feedeb4dfcda4fb61c4',
+        )
+    },
+    'https://www.webwire.com/ViewPressRel.asp?aId=341426': {
+        '3b9f6f7d5358178e2e1e0122e91b9ae95b632ef232fe6c1dfa44271f9bcf27bc': (
+            'round_lead', ['round_mention'],
+        ),
+        'd6b8400ceffb9d41b4aae1731387860704f2e40b012fe919f5ed2a31c6a7f980': (
+            'round_lead', ['round_mention', 'prior_round_context', 'cumulative_capital_context'],
+        ),
+        '7c6be35881a31ed0d3ce469614cecba2cc897f7a6f14799a0d8be3548ded8be6': (
+            'context', ['prior_round_context', 'cumulative_capital_context'],
+        ),
+        '1f12133db05db2ac8707e2511a019628d96a1affb9bb60f5c437efae3f603b90': (
+            'context', ['cumulative_capital_context'],
+        ),
+    },
+}
+
+
+def brightai_wire_financing(excerpt, url, host, names):
+    evidence = BRIGHTAI_WIRE_FINANCING.get(url)
+    if not evidence or host != 'www.bright.ai' or 'brightai' not in names:
+        return None
+    span = ' '.join(excerpt.split())
+    result = evidence.get(digest(span.encode()))
+    if result is not None:
+        return result
+    # Hold an exact opening followed by a labelled correction for review.
+    # Do not guess which part of the financing that correction invalidates.
+    opening, marker, correction = span.rpartition(' Correction: ')
+    if marker and correction and digest(opening.encode()) in evidence:
+        return 'context', ['correction_requires_review']
+    return None
+
 # A named lead investor confirms financing in the first person. A reviewed
 # source and passage can surface that evidence without creating a stage,
 # claiming a close, or promoting it to an equity round.
@@ -1732,6 +1775,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     if pinned:
                         bucket, pinned_signals = pinned
                         signals = list(pinned_signals)
+                if acquisition == 'page_excerpt':
+                    reviewed_wire = brightai_wire_financing(excerpt, url, host, names)
+                    if reviewed_wire is not None:
+                        bucket, wire_signals = reviewed_wire
+                        signals = list(wire_signals)
                 prize = ORGANISER_PRIZE_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and prize and prize[0] in names and prize[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in prize[2]):

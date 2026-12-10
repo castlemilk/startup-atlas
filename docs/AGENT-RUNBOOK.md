@@ -58,6 +58,21 @@ replay preserved already-labelled anchors and excluded near matches,
 non-footer placements, other pages and hidden markup. This is pending
 source evidence, not an account verification or a change to published data.
 
+### Separating BrightAI's wire announcements and funding total
+
+The saved [seed release](https://www.webwire.com/ViewPressRel.asp?aId=329903)
+and [Series A release](https://www.webwire.com/ViewPressRel.asp?aId=341426)
+use different wording for newly raised and historical capital. A replay of
+the bounded issuer-authored wire passages now identifies the seed and current
+Series A for review. The earlier seed reference in the Series A release and
+the reported lifetime total are context, never another financing event. A
+labelled correction following an exact bound passage is held for review.
+
+This only operates on the reviewed wire URLs and exact normalized excerpts
+for BrightAI. A search result, paraphrase, alternate URL, different issuer,
+or substituted amount cannot inherit the review. No currency, normalized
+amount, closing date or new funding record is generated.
+
 ### Keeping Circeus's Series B and its extension total separate
 
 On saved primary pages, the [February release](https://www.circeus.com/blogs/acquire/series-b-2025)
