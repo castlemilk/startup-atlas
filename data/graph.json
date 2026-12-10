@@ -135086,6 +135086,32 @@
     },
     {
       "from": "partner:salesforce-ventures",
+      "to": "startup:anthropic",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.anthropic.com/news/anthropic-series-c",
+      "round_id": "anthropic-2023-series-c",
+      "validity": {
+        "valid_from": "2023-05-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
       "to": "startup:athena-home-loans",
       "kind": "participated_in",
       "description": "Participated in Series D round",
@@ -136199,6 +136225,32 @@
       "stale": false
     },
     {
+      "from": "partner:sound-ventures",
+      "to": "startup:anthropic",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.anthropic.com/news/anthropic-series-c",
+      "round_id": "anthropic-2023-series-c",
+      "validity": {
+        "valid_from": "2023-05-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:spark-capital",
       "to": "startup:9fin",
       "kind": "led_round",
@@ -136441,6 +136493,58 @@
       "round_id": "andela-2017-series-c",
       "validity": {
         "valid_from": "2017-10-10",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:anthropic",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.anthropic.com/news/anthropic-series-c",
+      "round_id": "anthropic-2023-series-c",
+      "validity": {
+        "valid_from": "2023-05-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:anthropic",
+      "kind": "participated_in",
+      "description": "Participated in Series D (D-1 and D-3 purchases) round",
+      "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "round_id": "anthropic-2024-series-d-1-d-3",
+      "validity": {
+        "valid_from": null,
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -403115,6 +403219,77 @@
       "note": "The issuer’s 10 January announcement distinguishes the €250 million Series C from its €1.75 billion post-round valuation. The founder’s €365 million aggregate across Seed through Series C is not a separate round."
     },
     {
+      "startup_id": "startup:anthropic",
+      "id": "anthropic-2021-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2021-05-28",
+      "amount_text": "$124 million; currency not explicit in the announcement",
+      "source": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "lead_investors": [
+        "Jaan Tallinn"
+      ],
+      "participants": [
+        "James McClave",
+        "Dustin Moskovitz",
+        "Center for Emerging Risk Research",
+        "Eric Schmidt"
+      ],
+      "note": "The company announced this Series A in May 2021. The publication date is not a legal close date; unnamed investors are not inferred."
+    },
+    {
+      "startup_id": "startup:anthropic",
+      "id": "anthropic-2022-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2022-04-29",
+      "amount_text": "$580 million; currency not explicit in the announcement",
+      "source": "https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai",
+      "lead_investors": [
+        "Sam Bankman-Fried"
+      ],
+      "participants": [
+        "Caroline Ellison",
+        "Nishad Singh",
+        "Jaan Tallinn",
+        "Center for Emerging Risk Research"
+      ],
+      "note": "The issuer named Bankman-Fried as lead and described him as CEO of FTX; this is the stated lead attribution, not a separate FTX financing or a claim about current holders. The $124 million in the same announcement was the prior Series A. The release also names Jim McClave; the record does not resolve that name to the Series A investor James McClave."
+    },
+    {
+      "startup_id": "startup:anthropic",
+      "id": "anthropic-2023-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2023-05-23",
+      "amount_text": "$450 million; currency not explicit in the announcement",
+      "source": "https://www.anthropic.com/news/anthropic-series-c",
+      "lead_investors": [
+        "Spark Capital"
+      ],
+      "participants": [
+        "Google",
+        "Salesforce Ventures",
+        "Sound Ventures",
+        "Zoom Ventures"
+      ],
+      "note": "This is the issuer-announced Series C figure. The final prospectus separately reports $445,337,400 in C-1/C-2 preferred stock purchases and a $1 million SAFE conversion; those figures are not added, substituted or treated as a second round."
+    },
+    {
+      "startup_id": "startup:anthropic",
+      "id": "anthropic-2024-series-d-1-d-3",
+      "stage": "Series D (D-1 and D-3 purchases)",
+      "stage_normalised": "Series D",
+      "event_on": "2024",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "amount_text": "$1,199,540,154 in D-1 and D-3 purchases as reported",
+      "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "participants": [
+        "Spark Capital"
+      ],
+      "note": "The final prospectus’s related-party section reports aggregate D-1 and D-3 preferred share sales from January to May 2024, excluding a separate $1 million SAFE conversion. This is not a full Series D total, does not include D-2, and has no verified contemporary announcement date or single close date. Spark Capital is a disclosed purchaser, not a verified lead."
+    },
+    {
       "startup_id": "startup:apromore",
       "id": "apromore-2020-series-a",
       "stage": "Series A",
@@ -408920,6 +409095,34 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:anthropic",
+      "title": "Anthropic — Series A",
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "published_on": "2021-05-28",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:anthropic",
+      "title": "Anthropic — Series B",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai",
+      "published_on": "2022-04-29",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:anthropic",
+      "title": "Anthropic — Series C",
+      "url": "https://www.anthropic.com/news/anthropic-series-c",
+      "published_on": "2023-05-23",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:anthropic",
+      "title": "Anthropic — Series D (D-1 and D-3 purchases)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:apromore",
       "title": "Apromore — Series A",
       "url": "https://apromore.com/apromore-raises-au6-84-million-in-series-a-funding",
@@ -411984,6 +412187,7 @@
     "lead_investor 'Inovia Capital' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Jaan Tallinn' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Jeito Capital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'KCK Group' for round crusoe-energy-2019-series-a (Crusoe Energy) has no matching partner lead; led_round edge skipped",
     "lead_investor 'KKR' for round advanced-navigation-2022-series-b (Advanced Navigation) has no matching partner lead; led_round edge skipped",
@@ -412035,6 +412239,7 @@
     "lead_investor 'SV Health Investors' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2022-series-b (Apromore) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Salesforce' for round apromore-2024-series-b-1 (Apromore) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Sam Bankman-Fried' for round anthropic-2022-series-b (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Sanofi Ventures' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Scale Venture Partners' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Schwarz Group' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; led_round edge skipped",
@@ -412263,11 +412468,14 @@
     "participant 'Canaan' for round attotude-2026-series-c (AttoTude) has no matching partner lead; participated_in edge skipped",
     "participant 'Canada Pension Plan Investment Board' for round covariant-2023-series-c-extension (Covariant) has no matching partner lead; participated_in edge skipped",
     "participant 'CapitalG' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
+    "participant 'Caroline Ellison' for round anthropic-2022-series-b (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Castle Island Ventures' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Catalio Capital Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Cathay Innovation' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'Cathexis Ventures' for round cyble-2021-seed (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Cendana Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
+    "participant 'Center for Emerging Risk Research' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Center for Emerging Risk Research' for round anthropic-2022-series-b (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Central Capital Ventura' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Chaifetz Group' for round 15five-2018-series-a (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Chaifetz Group' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
@@ -412326,6 +412534,7 @@
     "participant 'Dragoneer' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragonfly Capital Partners' for round crusoe-energy-2019-seed (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Durable Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Dustin Moskovitz' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Dylan Field' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Dylan Field' for round partly-2022-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'E.ON Next UK' for round amber-electric-2025-international-investment (Amber Electric) has no matching partner lead; participated_in edge skipped",
@@ -412354,6 +412563,7 @@
     "participant 'Engineering Capital' for round coderabbit-2024-series-a (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Engineering Capital' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Engineering Capital' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
+    "participant 'Eric Schmidt' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Eurazeo' for round ankorstore-2022-series-c (Ankorstore) has no matching partner lead; participated_in edge skipped",
     "participant 'European Bank for Reconstruction and Development' for round circeus-2026-ebrd-equity (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Evantic' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
@@ -412433,6 +412643,7 @@
     "participant 'Golub Capital' for round cloudbees-2018-growth-debt (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2018-growth-equity (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
+    "participant 'Google' for round anthropic-2023-series-c (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Government of Canada' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Gravity VC' for round airwallex-2016-pre-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Great Oaks Venture Capital' for round affinity-2017-series-a (Affinity) has no matching partner lead; participated_in edge skipped",
@@ -412517,6 +412728,8 @@
     "participant 'International Finance Corporation' for round blablacar-2022-ifc-convertible-notes (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
     "participant 'JB Straubel' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'JTel Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
+    "participant 'Jaan Tallinn' for round anthropic-2022-series-b (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'James McClave' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'January Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Jason Calacanis' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Jeito Capital' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -412642,6 +412855,7 @@
     "participant 'NextGen Ventures' for round blunge-2025-nextgen-investment (Blunge) has no matching partner lead; participated_in edge skipped",
     "participant 'Nextrans' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
     "participant 'Nexxus Capital Management' for round cohere-2025-september-second-close (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'Nishad Singh' for round anthropic-2022-series-b (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Nissan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Northgate Capital' for round covariant-2023-series-c-extension (Covariant) has no matching partner lead; participated_in edge skipped",
     "participant 'Not Boring' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
@@ -412979,6 +413193,7 @@
     "participant 'Zigg Capital' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Zigg Capital' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Zigg Capital' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'Zoom Ventures' for round anthropic-2023-series-c (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'coparion' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'coparion' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Żabka Group' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped"
