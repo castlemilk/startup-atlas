@@ -131366,6 +131366,32 @@
       "from": "partner:investible",
       "to": "startup:jigspace",
       "kind": "participated_in",
+      "description": "Participated in Seed round",
+      "source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
+      "round_id": "jigspace-2019-seed",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:investible",
+      "to": "startup:jigspace",
+      "kind": "participated_in",
       "description": "Participated in Bridge round (per Rampersand) round",
       "source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
       "round_id": "jigspace-2023-bridge",
@@ -136239,6 +136265,32 @@
       "from": "partner:rampersand",
       "to": "startup:jigspace",
       "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
+      "round_id": "jigspace-2020-seed",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:rampersand",
+      "to": "startup:jigspace",
+      "kind": "led_round",
       "description": "Led Series A round",
       "source": "https://www.jig.com/blog/announcing-our-aud-6-million-series-a-funding",
       "round_id": "jigspace-2021-series-a",
@@ -136285,6 +136337,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:rampersand",
+      "to": "startup:jigspace",
+      "kind": "participated_in",
+      "description": "Participated in Early investment (stage undisclosed) round",
+      "source": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
+      "round_id": "jigspace-2018-early-backing",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:rampersand",
@@ -409483,6 +409561,43 @@
     },
     {
       "startup_id": "startup:jigspace",
+      "id": "jigspace-2018-early-backing",
+      "stage": "Early investment (stage undisclosed)",
+      "source": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
+      "event_on": "2018",
+      "event_on_source": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
+      "participants": [
+        "Rampersand"
+      ],
+      "note": "Rampersand’s July 2021 investment memo says it first invested in 2018, then separately led the 2020 seed. Stage, amount, currency and exact date of the 2018 investment were not verified. Does not assert that JigSpace had no earlier financing.",
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:jigspace",
+      "id": "jigspace-2019-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
+      "event_on": "2019",
+      "event_on_source": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
+      "participants": [
+        "Investible"
+      ],
+      "note": "Investible’s April 2023 release confirms its Early Stage Fund 1 seed investment in 2019, also listed on its portfolio (https://www.investible.com/company/jigspace). This is an investor-confirmed funding event, not confirmation of a total for the round or its announcement day."
+    },
+    {
+      "startup_id": "startup:jigspace",
+      "id": "jigspace-2020-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "source": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
+      "event_on": "2020",
+      "event_on_source": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
+      "lead_investor": "Rampersand",
+      "note": "Rampersand’s July 2021 investment memo confirms it led a seed round in 2020, separately from its 2018 investment. Public accounts disagree on the amount; no normalized amount, currency, exact close or announcement date is asserted."
+    },
+    {
+      "startup_id": "startup:jigspace",
       "id": "jigspace-2021-series-a",
       "stage": "Series A",
       "announced_on": "2021-06-30",
@@ -414046,6 +414161,13 @@
     },
     {
       "startup_id": "startup:jigspace",
+      "title": "JigSpace — Early investment (stage undisclosed)",
+      "url": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:jigspace",
       "title": "JigSpace — Series B",
       "url": "https://rampersand.vc/portfolio/jigspace",
       "published_on": "2024-07-12",
@@ -414053,9 +414175,9 @@
     },
     {
       "startup_id": "startup:jigspace",
-      "title": "JigSpace — Bridge round (per Rampersand)",
+      "title": "JigSpace — Seed",
       "url": "https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes",
-      "published_on": "2023-04-06",
+      "published_on": "",
       "kind": "funding source"
     },
     {
