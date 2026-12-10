@@ -53,3 +53,29 @@ class PriorRoundContextTests(unittest.TestCase):
     @staticmethod
     def digest(payload):
         return PIN if payload == FIXTURE.encode() else REAL_DIGEST(payload)
+
+
+class OriginalRoundWithValuationTests(unittest.TestCase):
+    url = 'https://deepgram.com/blog/press-release-deepgram-raises-series-c'
+    fixture = 'Deepgram raised $130 million in Series C funding at a $1.3 billion valuation.'
+    pin = '1012e2aa2464d04f2517b6b60031c1e60eb6f5699325d1580165987e91657848'
+
+    def test_original_disclosure_recovers_only_a_review_lead(self):
+        self.assertEqual(observe(self.fixture, url=self.url), ('context', ['valuation']))
+        with patch.object(funding, 'digest', side_effect=self.digest):
+            self.assertEqual(observe(self.fixture, url=self.url), ('round_lead', ['round_mention', 'valuation']))
+            for changes in (
+                {'url': self.url + '?alternate=1'},
+                {'host': 'other.example'},
+                {'names': ('other',)},
+                {'acquisition': 'search_result'},
+                {'acquisition': 'reviewer_paraphrase'},
+                {'excerpt': self.fixture.replace('raised', 'did not raise')},
+                {'excerpt': 'Deepgram confirmed a $1.3 billion valuation.'},
+            ):
+                with self.subTest(changes=changes):
+                    self.assertNotEqual(observe(**(dict(excerpt=self.fixture, url=self.url) | changes))[0], 'round_lead')
+            self.assertEqual(observe(ORIGINAL, url=self.url), LEAD)
+
+    def digest(self, payload):
+        return self.pin if payload == self.fixture.encode() else REAL_DIGEST(payload)

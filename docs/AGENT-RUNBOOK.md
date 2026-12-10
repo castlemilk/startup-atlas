@@ -1014,3 +1014,15 @@ recovered the exact issuer paragraph as a review-only lead; prior financing,
 the KeyPay purchase and the later Series F reference replayed unchanged.
 The rule requires the issuer, exact URL and paragraph digest. It assigns no
 amount, currency, stage or date, and changes no requests or published records.
+
+### Deepgram original Series C versus valuation
+
+The saved opening paragraph from the issuer's January Series C announcement
+was previously classified as valuation context only. For that exact issuer,
+URL and paragraph digest, the offline review planner now keeps one round
+lead with a separate valuation signal. It does not parse or apply an amount,
+date or currency. The saved August EDBI extension still treats the January
+amount as prior-round context; the extension amount remains undisclosed.
+The January sentence on its own, investor-only sentence and a synthetic
+valuation-only control are unchanged. No network requests or data writes
+are added.

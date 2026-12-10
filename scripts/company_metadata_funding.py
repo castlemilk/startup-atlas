@@ -507,6 +507,15 @@ ARCHIVED_SEED_RETROSPECTIVES = {
 }
 
 
+# The issuer's original completed raise and its valuation share a paragraph.
+# Recover a lead for this exact saved disclosure, not a parsed financing amount.
+ISSUER_ROUND_WITH_VALUATION = {
+    'https://deepgram.com/blog/press-release-deepgram-raises-series-c': (
+        'deepgram', '1012e2aa2464d04f2517b6b60031c1e60eb6f5699325d1580165987e91657848',
+    ),
+}
+
+
 # The stated amount belongs to an earlier round, not the unpriced extension.
 # Only this exact issuer disclosure may override the generic round lead.
 ISSUER_PRIOR_ROUND_REFERENCE_ONLY = {
@@ -1851,6 +1860,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     bucket, signals = 'context', [
                         'cumulative_capital_context', 'included_cash_injection_context',
                     ]
+                round_with_valuation = ISSUER_ROUND_WITH_VALUATION.get(url) if issuer_excerpt else None
+                if (bucket == 'context' and signals == ['valuation'] and round_with_valuation
+                        and round_with_valuation[0] in names
+                        and digest(' '.join(excerpt.split()).encode()) == round_with_valuation[1]):
+                    bucket, signals = 'round_lead', ['round_mention', 'valuation']
                 prior_round = ISSUER_PRIOR_ROUND_REFERENCE_ONLY.get(url) if issuer_excerpt else None
                 if (bucket == 'round_lead' and signals == ['round_mention'] and prior_round
                         and prior_round[0] in names
