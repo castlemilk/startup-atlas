@@ -2491,6 +2491,17 @@ PROFILE_GENERIC=re.compile(r'^(view|learn more|read more|meet|contact|all|our te
 # at a real person/company page, so R1 derives the name from the URL slug.
 PROFILE_GENERIC_TEXT=re.compile(r'^\(?\s*(full profile|view profile|see profile|profile|link|view more|more|details)\s*\)?$',re.I)
 PROFILE_ROUND_BADGE=re.compile(r'^(?:pre-seed|seed|series [a-f](?:-\d+)?|bridge|grant|convertible|debt|equity)\b.*\b(?:19|20)\d{2}\b',re.I)
+# Portfolio titles tag exited holdings in the name itself (HTGF:
+# "c-LEcta (Exit)", "Fidlock (Exit)", #1434). The parenthesised tag is
+# the investor's holding status, not part of the company name; strip
+# it before the name is keyed, keeping the raw link text as evidence.
+# Mirrors build-review-queue.py's strip_status_tag for artifacts
+# produced before this guard.
+PROFILE_STATUS_TAG=re.compile(r'\s*\(\s*exit(?:ed)?\s*\)\s*$',re.I)
+
+def strip_status_tag(name):
+    stripped=PROFILE_STATUS_TAG.sub('',str(name)).strip()
+    return stripped or name
 # Link text longer than this is a card/theme label, not a name (Main Sequence
 # theme + tagline, Blackbird role + quote). It is only slug-derived when the
 # slug's words appear in the text, so a genuinely long name is never replaced.
@@ -2791,6 +2802,10 @@ def profile_lead_batch(partner, page, kind):
                 continue
         raw_name = link.get('portfolio_company_name','') if card or usv else link.get('text','')
         raw_name = ' '.join(str(raw_name).split()).strip()
+        status_tagged = kind == 'companies' and strip_status_tag(raw_name) != raw_name
+        tagged_name = raw_name
+        if status_tagged:
+            raw_name = strip_status_tag(raw_name)
         if parts.scheme!='https' or not parts.hostname or parts.username or parts.password: continue
         if not card and not PROFILE_PATH_RULES[kind].search(parts.path): continue
         if card or usv:
@@ -2811,7 +2826,7 @@ def profile_lead_batch(partner, page, kind):
         if len(rows) >= PROFILE_LEAD_LIMIT: continue
         rows.append({'partner':partner,'kind':kind,'name':name,'candidate_url':url,
                      **({'name_source':name_source} if name_source else {}),
-                     **({'link_text':raw_name} if name_source=='url_slug' and raw_name else {}),
+                     **({'link_text':tagged_name} if (name_source=='url_slug' or status_tagged) and tagged_name else {}),
                      'source_url':page['final_url'],'checked_at':page['checked_at'],
                      'context':link.get('context','')[:400],'review_required':True})
         if card: rows[-1]['name_evidence'] = 'portfolio-card-company-heading'

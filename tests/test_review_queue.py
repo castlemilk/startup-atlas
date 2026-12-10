@@ -590,6 +590,44 @@ class BuildTests(FixtureCase):
                  if e["kind"] == "startup-lead"}
         self.assertEqual(leads, {"apollo", "finvoice"})
 
+    def test_exit_status_tag_is_not_part_of_lead_name(self):
+        # #1434: HTGF portfolio titles tag exited holdings in the
+        # title ("c-LEcta (Exit)", "Fidlock (Exit)"); slugifying the
+        # tag queued malformed leads (c-lecta-exit, fidlock-exit).
+        # The lead keys on the company name alone, and a company
+        # genuinely named with "Exit" still queues under its name.
+        rows = [
+            {"partner": "HTGF", "kind": "companies",
+             "name": "Fidlock (Exit)",
+             "candidate_url":
+                 "https://www.htgf.de/en/portfolio/htgffamily/fidlock-2/",
+             "source_url": "https://www.htgf.de/en/portfolio/"},
+            {"partner": "HTGF", "kind": "companies",
+             "name": "c-LEcta (Exited)",
+             "candidate_url":
+                 "https://www.htgf.de/en/portfolio/htgffamily/c-lecta-2/",
+             "source_url": "https://www.htgf.de/en/portfolio/"},
+            {"partner": "Example", "kind": "companies",
+             "name": "Exit Games",
+             "candidate_url": "https://example.vc/portfolio/exit-games",
+             "source_url": "https://example.vc/portfolio"},
+        ]
+        write_json(self.artifact / "latest-profiles.json",
+                   {"candidates": rows})
+        _, added, _ = self.build()
+        leads = {e["subject_key"] for e in added
+                 if e["kind"] == "startup-lead"}
+        self.assertEqual(leads, {"fidlock", "c-lecta", "exit-games"})
+
+    def test_strip_status_tag_unit(self):
+        strip = queue_mod.strip_status_tag
+        self.assertEqual(strip("Fidlock (Exit)"), "Fidlock")
+        self.assertEqual(strip("CCI Custom Cells Itzehoe (exit)"),
+                         "CCI Custom Cells Itzehoe")
+        self.assertEqual(strip("Exit Games"), "Exit Games")
+        self.assertEqual(strip("Exit"), "Exit")
+        self.assertEqual(strip("(Exit)"), "(Exit)")
+
     def test_subdomain_and_megacap_units(self):
         self.assertTrue(queue_mod.is_subdomain_token_name(
             "app", ["https://app.finvoice.co"]))
