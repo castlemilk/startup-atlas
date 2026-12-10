@@ -1389,6 +1389,28 @@
    "decided_at": "2026-12-01T23:39:25Z"
   },
   {
+   "queue_id": "merge:startup:ami-labs",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:ami-labs",
+    "kind": "startup",
+    "name": "AMI Labs",
+    "identity_key": "amilabs.xyz",
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:dynamic-labs",
+    "kind": "startup",
+    "name": "Dynamic Labs",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.68,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:40:30Z"
+  },
+  {
    "queue_id": "merge:startup:andromeda",
    "label": "same",
    "subject": {
@@ -1587,6 +1609,28 @@
    "decided_at": "2026-12-01T23:39:25Z"
   },
   {
+   "queue_id": "merge:startup:catalym",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:catalym",
+    "kind": "startup",
+    "name": "CatalYm",
+    "identity_key": "catalym.com",
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:catalys",
+    "kind": "startup",
+    "name": "Catalys",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.73,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
    "queue_id": "merge:startup:certa-therapeutics",
    "label": "distinct",
    "subject": {
@@ -1697,6 +1741,72 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:develpr",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:develpr",
+    "kind": "startup",
+    "name": "develpr",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:deepr",
+    "kind": "startup",
+    "name": "Deepr",
+    "identity_key": "deeprmusic.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.71,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
+   "queue_id": "merge:startup:dgraph",
+   "label": "same",
+   "subject": {
+    "id": "startup:dgraph",
+    "kind": "startup",
+    "name": "Dgraph",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:dgraph-labs",
+    "kind": "startup",
+    "name": "Dgraph Labs",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
+  },
+  {
+   "queue_id": "merge:startup:earth-ai",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:earth-ai",
+    "kind": "startup",
+    "name": "Earth AI",
+    "identity_key": "earth-ai.com",
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:earthflow-ai",
+    "kind": "startup",
+    "name": "Earthflow AI",
+    "identity_key": "earthflow.ai",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.68,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
+  },
+  {
    "queue_id": "merge:startup:ebr-systems",
    "label": "distinct",
    "subject": {
@@ -1717,6 +1827,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-07T21:40:29Z"
+  },
+  {
+   "queue_id": "merge:startup:eesel",
+   "label": "same",
+   "subject": {
+    "id": "startup:eesel",
+    "kind": "startup",
+    "name": "Eesel",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:eesel-ai",
+    "kind": "startup",
+    "name": "eesel AI",
+    "identity_key": "eesel.ai",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
   },
   {
    "queue_id": "merge:startup:enable-the-next-intelligence-leap-zabidou-the-ultra-vision-ai-platform-for-heavy-industries",
@@ -1741,6 +1873,50 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:estimate",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:estimate",
+    "kind": "startup",
+    "name": "estimate",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:estimote",
+    "kind": "startup",
+    "name": "Estimote",
+    "identity_key": "estimote.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.74,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:39:52Z"
+  },
+  {
+   "queue_id": "merge:startup:fable",
+   "label": "same",
+   "subject": {
+    "id": "startup:fable",
+    "kind": "startup",
+    "name": "Fable",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:fable-food",
+    "kind": "startup",
+    "name": "Fable Food",
+    "identity_key": "fablefood.co",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
    "queue_id": "merge:startup:factor",
    "label": "distinct",
    "subject": {
@@ -1761,6 +1937,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-07T21:40:14Z"
+  },
+  {
+   "queue_id": "merge:startup:farcaster",
+   "label": "same",
+   "subject": {
+    "id": "startup:farcaster",
+    "kind": "startup",
+    "name": "Farcaster",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:farcaster-merkle-manufactory",
+    "kind": "startup",
+    "name": "Farcaster (Merkle Manufactory)",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
   },
   {
    "queue_id": "merge:startup:feed-10-billion-people-cauldron-industrial-scale-bio-manufacturing-unlocked",
@@ -1785,6 +1983,28 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:fetch",
+   "label": "same",
+   "subject": {
+    "id": "startup:fetch",
+    "kind": "startup",
+    "name": "Fetch",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:fetch-pet-insurance",
+    "kind": "startup",
+    "name": "Fetch (pet insurance)",
+    "identity_key": "fetchpet.com.au",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
    "queue_id": "merge:startup:fibrotech-therapeutics",
    "label": "distinct",
    "subject": {
@@ -1805,6 +2025,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-07T21:41:01Z"
+  },
+  {
+   "queue_id": "merge:startup:fiverr-ipo",
+   "label": "same",
+   "subject": {
+    "id": "startup:fiverr-ipo",
+    "kind": "startup",
+    "name": "Fiverr Ipo",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:fiverr",
+    "kind": "startup",
+    "name": "Fiverr",
+    "identity_key": "fiverr.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
   },
   {
    "queue_id": "merge:startup:fleet-space-technologies",
@@ -1829,6 +2071,138 @@
    "decided_at": "2026-11-26T21:38:42Z"
   },
   {
+   "queue_id": "merge:startup:fomo",
+   "label": "same",
+   "subject": {
+    "id": "startup:fomo",
+    "kind": "startup",
+    "name": "Fomo",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:fomo-fomo-family",
+    "kind": "startup",
+    "name": "Fomo (fomo.family)",
+    "identity_key": "fomo.family",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
+   "queue_id": "merge:startup:forage",
+   "label": "same",
+   "subject": {
+    "id": "startup:forage",
+    "kind": "startup",
+    "name": "Forage",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:forage-formerly-insidesherpa",
+    "kind": "startup",
+    "name": "Forage (formerly InsideSherpa)",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
+  },
+  {
+   "queue_id": "merge:startup:foremark",
+   "label": "same",
+   "subject": {
+    "id": "startup:foremark",
+    "kind": "startup",
+    "name": "Foremark",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:foremark-legal",
+    "kind": "startup",
+    "name": "Foremark Legal",
+    "identity_key": "foremarklegal.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
+   "queue_id": "merge:startup:forte",
+   "label": "same",
+   "subject": {
+    "id": "startup:forte",
+    "kind": "startup",
+    "name": "Forte",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:forte-global",
+    "kind": "startup",
+    "name": "Forte Global",
+    "identity_key": "forteglobal.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
+   "queue_id": "merge:startup:forus",
+   "label": "same",
+   "subject": {
+    "id": "startup:forus",
+    "kind": "startup",
+    "name": "Forus",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:forus-formerly-tandem",
+    "kind": "startup",
+    "name": "Forus (formerly Tandem)",
+    "identity_key": "forus.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
+   "queue_id": "merge:startup:forward",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:forward",
+    "kind": "startup",
+    "name": "forward",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:superorder-formerly-forward-kitchens",
+    "kind": "startup",
+    "name": "Superorder (formerly Forward Kitchens)",
+    "identity_key": "superorder.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
    "queue_id": "merge:startup:general-intelligence",
    "label": "distinct",
    "subject": {
@@ -1849,6 +2223,50 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
+   "queue_id": "merge:startup:generalist",
+   "label": "same",
+   "subject": {
+    "id": "startup:generalist",
+    "kind": "startup",
+    "name": "Generalist",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:generalist-ai",
+    "kind": "startup",
+    "name": "Generalist AI",
+    "identity_key": "generalistai.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
+   "queue_id": "merge:startup:ghost",
+   "label": "same",
+   "subject": {
+    "id": "startup:ghost",
+    "kind": "startup",
+    "name": "Ghost",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:ghost-inventory-marketplace",
+    "kind": "startup",
+    "name": "Ghost (inventory marketplace)",
+    "identity_key": "ghst.io",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
   },
   {
    "queue_id": "merge:startup:gilmour-space-2",
@@ -1895,6 +2313,50 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:startup:glow",
+   "label": "same",
+   "subject": {
+    "id": "startup:glow",
+    "kind": "startup",
+    "name": "Glow",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "startup:glow-protocol",
+    "kind": "startup",
+    "name": "Glow Protocol",
+    "identity_key": "glow.org",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-09T23:38:42Z"
+  },
+  {
+   "queue_id": "merge:startup:guardant-health",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:guardant-health",
+    "kind": "startup",
+    "name": "guardant health",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:carda-health",
+    "kind": "startup",
+    "name": "Carda Health",
+    "identity_key": "cardahealth.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.69,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:39:12Z"
+  },
+  {
    "queue_id": "merge:startup:halter",
    "label": "distinct",
    "subject": {
@@ -1917,6 +2379,28 @@
    "decided_at": "2026-12-05T23:43:31Z"
   },
   {
+   "queue_id": "merge:startup:karbon",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:karbon",
+    "kind": "startup",
+    "name": "karbon",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:carbon",
+    "kind": "startup",
+    "name": "Carbon",
+    "identity_key": "carbon3d.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.71,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:38:58Z"
+  },
+  {
    "queue_id": "merge:startup:kinoxis-therapeutics",
    "label": "distinct",
    "subject": {
@@ -1937,6 +2421,50 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-05T23:43:31Z"
+  },
+  {
+   "queue_id": "merge:startup:kradle",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:kradle",
+    "kind": "startup",
+    "name": "kradle",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:cradle",
+    "kind": "startup",
+    "name": "Cradle",
+    "identity_key": "cradle.bio",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.71,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
+  },
+  {
+   "queue_id": "merge:startup:lithos-carbon",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:lithos-carbon",
+    "kind": "startup",
+    "name": "lithos carbon",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:carbon",
+    "kind": "startup",
+    "name": "Carbon",
+    "identity_key": "carbon3d.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:40:04Z"
   },
   {
    "queue_id": "merge:startup:lounge",
@@ -2003,6 +2531,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-12-07T21:40:44Z"
+  },
+  {
+   "queue_id": "merge:startup:ne-tech",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:ne-tech",
+    "kind": "startup",
+    "name": "ne tech",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:e-3-tech",
+    "kind": "startup",
+    "name": "E-3 Tech",
+    "identity_key": "e-3.tech",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.68,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
   },
   {
    "queue_id": "merge:startup:neuralindex-ai",
@@ -2115,6 +2665,28 @@
    "decided_at": "2026-12-07T21:39:57Z"
   },
   {
+   "queue_id": "merge:startup:samsara-eco",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:samsara-eco",
+    "kind": "startup",
+    "name": "samsara eco",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:eco",
+    "kind": "startup",
+    "name": "Eco",
+    "identity_key": "eco.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:40:19Z"
+  },
+  {
    "queue_id": "merge:startup:secure-code-warrior",
    "label": "distinct",
    "subject": {
@@ -2159,6 +2731,28 @@
    "decided_at": "2026-12-05T23:43:31Z"
   },
   {
+   "queue_id": "merge:startup:source",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:source",
+    "kind": "startup",
+    "name": "source",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:datum-source",
+    "kind": "startup",
+    "name": "Datum Source",
+    "identity_key": null,
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.89,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T23:39:35Z"
+  },
+  {
    "queue_id": "merge:startup:totex",
    "label": "same",
    "subject": {
@@ -2179,6 +2773,28 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-11-29T21:37:23Z"
+  },
+  {
+   "queue_id": "merge:startup:tutor-intelligence",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:tutor-intelligence",
+    "kind": "startup",
+    "name": "tutor intelligence",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:factory-intelligence",
+    "kind": "startup",
+    "name": "Factory Intelligence",
+    "identity_key": "factoryintelligence.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.72,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T22:39:20Z"
   },
   {
    "queue_id": "merge:startup:uhg-acquired",
@@ -2223,6 +2839,50 @@
    "proposed_basis": "name-similarity",
    "decided_by": "agent-review",
    "decided_at": "2026-11-26T21:38:42Z"
+  },
+  {
+   "queue_id": "merge:startup:venu",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:venu",
+    "kind": "startup",
+    "name": "venu",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:evenup",
+    "kind": "startup",
+    "name": "EvenUp",
+    "identity_key": "evenuplaw.com",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.68,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:39:26Z"
+  },
+  {
+   "queue_id": "merge:startup:xflow",
+   "label": "distinct",
+   "subject": {
+    "id": "startup:xflow",
+    "kind": "startup",
+    "name": "xflow",
+    "identity_key": null,
+    "name_source": "subject-key-slug"
+   },
+   "candidate": {
+    "id": "startup:flow",
+    "kind": "startup",
+    "name": "Flow",
+    "identity_key": "flow.life",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 0.76,
+   "proposed_basis": "name-similarity",
+   "decided_by": "agent-review",
+   "decided_at": "2026-12-08T21:39:40Z"
   }
  ]
 }
