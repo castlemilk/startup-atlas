@@ -54556,31 +54556,146 @@
       "website": "https://covalentnetworks.com/"
     },
     {
-      "description": "Covariant (founded as Embodied Intelligence, also styled Covariant AI) builds AI software for warehouse robotics: the Covariant Brain platform and the RFM-1 robotics foundation model let existing robot arms see, reason and handle varied items for picking, kitting, depalletization, item induction and order sortation. In August 2024 Amazon took a non-exclusive licence to Covariant's robotic foundation models and hired co-founders Pieter Abbeel, Peter Chen and Rocky Duan plus about a quarter of its staff. The remaining company continued under CEO Ted Stinson with co-founder Tianhao Zhang, but it has published no website or social updates since the Amazon deal was announced.",
+      "description": "Covariant, originally named Embodied Intelligence, builds software for warehouse robotics. Its Covariant Brain platform supports tasks such as item picking, kitting, depalletization and order sortation. In August 2024 Amazon announced a non-exclusive licence for Covariant’s robotic foundation models and the hiring of three co-founders and part of its team.",
       "founded_year": 2017,
       "founders": [
         {
           "name": "Pieter Abbeel",
-          "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation"
+          "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/"
         },
         {
           "name": "Peter Chen",
-          "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation"
+          "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/"
         },
         {
           "name": "Rocky Duan",
-          "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation"
+          "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/"
         },
         {
           "name": "Tianhao Zhang",
-          "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation"
+          "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/"
         }
       ],
       "hq_city": "Emeryville",
       "hq_country": "United States",
       "name": "Covariant",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.indexventures.com/companies/"
+      "reviewed_at": "2026-12-10",
+      "source": "https://www.indexventures.com/companies/",
+      "website": "https://covariant.ai/",
+      "profile_facts": [
+        {
+          "key": "amazon-licensing",
+          "label": "Amazon licence and hiring",
+          "value": "Amazon announced a non-exclusive technology licence and team hires on 30 August 2024. The announcement did not disclose financing, a purchase price or an acquisition of Covariant.",
+          "source": "https://www.aboutamazon.com/news/company-news/amazon-covariant-ai-robots",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "key": "former-name",
+          "label": "Former name",
+          "value": "Embodied Intelligence. UC Berkeley’s founder announcement identifies the 2017 startup; its seed lead Amplify identifies the same investment with covariant.ai.",
+          "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
+      "articles": [
+        {
+          "title": "Amplify announces Covariant’s initial funding",
+          "url": "https://www.amplifypartners.com/blog-posts/building-brains-for-robots",
+          "published_on": "2017-11-08",
+          "kind": "funding announcement"
+        },
+        {
+          "title": "Covariant announces Series B",
+          "url": "https://www.prnewswire.com/news-releases/covariant-raises-40-million-in-series-b-funding-to-bring-ai-robotics-to-new-industries-301053756.html",
+          "published_on": "2020-05-06",
+          "kind": "funding announcement"
+        },
+        {
+          "title": "Covariant announces Series C",
+          "url": "https://www.prnewswire.com/news-releases/covariant-raises-80m-in-series-c-funding-achieves-autonomy-across-industries-301340995.html",
+          "published_on": "2021-07-27",
+          "kind": "funding announcement"
+        },
+        {
+          "title": "Index confirms Covariant’s additional Series C capital",
+          "url": "https://www.indexventures.com/perspectives/congratulations-to-covariant-on-their-75m-series-c/",
+          "published_on": "2023-04-04",
+          "kind": "funding announcement"
+        },
+        {
+          "title": "Amazon announces Covariant licence and team hires",
+          "url": "https://www.aboutamazon.com/news/company-news/amazon-covariant-ai-robots",
+          "published_on": "2024-08-30",
+          "kind": "company announcement"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "covariant-2017-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-11-08",
+          "amount_text": "$7 million; currency not stated in the cited disclosures",
+          "source": "https://www.amplifypartners.com/blog-posts/building-brains-for-robots",
+          "lead_investors": [
+            "Amplify Partners"
+          ],
+          "note": "Lead investor announced the initial funding on November 8. The founders' university identifies it as a seed round under the Embodied Intelligence name (https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/)."
+        },
+        {
+          "id": "covariant-2020-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-05-06",
+          "amount_text": "$40 million; currency not stated in the issuer release",
+          "source": "https://www.prnewswire.com/news-releases/covariant-raises-40-million-in-series-b-funding-to-bring-ai-robotics-to-new-industries-301053756.html",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Radical Ventures",
+            "Amplify Partners"
+          ],
+          "note": "The $67 million also mentioned in the release is cumulative funding, not the size of this round."
+        },
+        {
+          "id": "covariant-2021-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-07-27",
+          "amount_text": "$80 million; currency not stated in the issuer release",
+          "source": "https://www.prnewswire.com/news-releases/covariant-raises-80m-in-series-c-funding-achieves-autonomy-across-industries-301340995.html",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Amplify Partners",
+            "Radical Ventures"
+          ],
+          "note": "The $147 million also mentioned in the release is cumulative capitalization, not the size of this round."
+        },
+        {
+          "id": "covariant-2023-series-c-extension",
+          "stage": "Series C extension",
+          "stage_normalised": "Series C",
+          "announced_on": "2023-04-04",
+          "amount_text": "$75 million additional; currency not stated by the cited investor",
+          "source": "https://www.indexventures.com/perspectives/congratulations-to-covariant-on-their-75m-series-c/",
+          "lead_investors": [
+            "Index Ventures",
+            "Radical Ventures"
+          ],
+          "participants": [
+            "Canada Pension Plan Investment Board",
+            "Amplify Partners",
+            "Gates Frontier Holdings",
+            "AIX Ventures",
+            "Northgate Capital"
+          ],
+          "note": "Incremental financing after the initial 2021 Series C. The $222 million cited by the same investor is cumulative financing and is not a new round."
+        }
+      ]
     },
     {
       "description": "Covenant is a defence technology company building Anthem, a heavy-payload, long-range (Tomahawk-class) cruise missile designed from the outset for mass production at a fraction of the cost of comparable legacy systems, together with its storage, transport, launch and mission-planning systems. Founded in 2024 and headquartered in Washington, D.C., it operated in stealth for two years before emerging in September 2026, and it now runs production facilities in Dallas, Texas, Leipzig, Germany and Israel for the U.S. and allied governments. In December 2026 it raised a $500 million Series C led by a16z, taking total capital raised to over $750 million, with serial Anthem production planned from 2027.",
