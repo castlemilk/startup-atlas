@@ -516,6 +516,20 @@ ISSUER_ROUND_WITH_VALUATION = {
 }
 
 
+# UiPath announced the first closing and the extension separately. The latter
+# gives a cumulative total and does not disclose incremental proceeds.
+UIPATH_SERIES_C_DISCLOSURES = {
+    'https://ir.uipath.com/news/detail/118/correcting-and-replacing-uipath-raises-225-million-series-c-led-by-capitalg-and-sequoia': (
+        '4a81dd36ffb5f8f7a30a274b812e4cb31143efc12c2d5ae48da832222870c2e7',
+        ('round_mention', 'valuation'),
+    ),
+    'https://ir.uipath.com/news/detail/106/uipath-closes-series-c-funding-extension-with-investment-from-ivp-madrona-venture-group-and-meritech-capital': (
+        '61f9544cc3889fa9dca779f82f7e5003c4714a49558756301e746c79eb57938c',
+        ('round_extension_context', 'cumulative_capital_context', 'valuation'),
+    ),
+}
+
+
 # The stated amount belongs to an earlier round, not the unpriced extension.
 # Only this exact issuer disclosure may override the generic round lead.
 ISSUER_PRIOR_ROUND_REFERENCE_ONLY = {
@@ -1865,6 +1879,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and round_with_valuation[0] in names
                         and digest(' '.join(excerpt.split()).encode()) == round_with_valuation[1]):
                     bucket, signals = 'round_lead', ['round_mention', 'valuation']
+                uipath = UIPATH_SERIES_C_DISCLOSURES.get(url) if issuer_excerpt else None
+                if (bucket == 'context' and signals == ['valuation', 'backing_context'] and uipath
+                        and 'uipath' in names and host == 'ir.uipath.com'
+                        and digest(' '.join(excerpt.split()).encode()) == uipath[0]):
+                    bucket, signals = 'round_lead', list(uipath[1])
                 prior_round = ISSUER_PRIOR_ROUND_REFERENCE_ONLY.get(url) if issuer_excerpt else None
                 if (bucket == 'round_lead' and signals == ['round_mention'] and prior_round
                         and prior_round[0] in names
