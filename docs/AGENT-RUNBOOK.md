@@ -1040,3 +1040,16 @@ The raw saved HTML SHA-256 values were `d5ce55b674b1216060509b99e29cee774667ccfe
 (first close) and `98fd265f33253c3fb93b2edcacfecb219e261dd628e55037404de58d96cccfce`
 (extension). This adds no network requests, populated amount or public
 catalogue change.
+
+### Historical financing in JigSpace investor updates
+
+[The Rampersand Series A memo](https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5)
+discusses its 2018 investment and separate 2020 seed in the same paragraph.
+[The Investible bridge update](https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes)
+recalls its 2019 seed and 2021 follow-on. Offline replay previously dropped
+the first paragraph and kept the second only as generic backing. The exact
+document, company name/host and paragraph digest now retain both as
+prior-financing review context. Nearby Series A, bridge and company-profile
+passages replay unchanged; accelerator-only wording stays unpromoted.
+Publication dates stay attached to the documents, not the historical events.
+No amount, currency, announcement day, crawl request or public record is added.

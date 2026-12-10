@@ -835,6 +835,18 @@ INVESTOR_MEMO_BACKING = {
 }
 
 
+# The later investor notes name prior JigSpace transactions. Their page
+# dates and present financing figures do not belong to those events.
+JIGSPACE_INVESTOR_PRIOR_FINANCING = {
+    'https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5':
+        '2bd899621fbd1fefdd250e98d86f06acb3832d8c04c2cf97edc964d239be0b2e',
+    'https://www.investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes':
+        'a355976be064efedd9a80aeb7fd5cb75127d9f74c109b011103b149cc568c0d4',
+    'https://investible.com/blog/jigspace-raises-5m-investible-rampersand-vulpes':
+        'a355976be064efedd9a80aeb7fd5cb75127d9f74c109b011103b149cc568c0d4',
+}
+
+
 def includes_name(passage, normalized_name):
     return bool(normalized_name) and f' {normalized_name} ' in f' {name_key(passage)} '
 
@@ -1948,6 +1960,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if (bucket == 'unmatched' and memo and memo[0] in names
                         and (host or '').removeprefix('www.') == memo[1] and ' '.join(excerpt.split()) == memo[2]):
                     bucket, signals = 'context', ['investor_memo_backing']
+                jigspace_prior = JIGSPACE_INVESTOR_PRIOR_FINANCING.get(url) if acquisition == 'page_excerpt' else None
+                if (jigspace_prior and (bucket == 'unmatched' or signals == ['backing_context'])
+                        and 'jigspace' in names and (host or '').removeprefix('www.') == 'jig.com'
+                        and digest(' '.join(excerpt.split()).encode()) == jigspace_prior):
+                    bucket, signals = 'context', ['investor_prior_financing_context']
                 financing = INVESTOR_UNTYPED_FINANCING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and financing and financing[0] in names and financing[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in financing[2]):
