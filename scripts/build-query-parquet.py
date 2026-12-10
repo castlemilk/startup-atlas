@@ -118,7 +118,7 @@ _SELF_LINKED_PROFILES = {
                   'login messages notifications privacy search settings share '
                   'signup tos'.split())),
     'Google Scholar': ('google_scholar', re.compile(
-        r'https://scholar\.google\.com/citations\?user=([a-zA-Z0-9_-]{12})'),
+        r'https://scholar\.google\.com/citations\?user=([a-zA-Z0-9_-]{12})(?:&hl=en(?:&oi=sra)?)?'),
         frozenset()),
 }
 
