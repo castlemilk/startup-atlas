@@ -511,6 +511,14 @@ ARCHIVED_SEED_RETROSPECTIVES = {
 # in the first person, without restating its name. The exact saved spans matter:
 # a cumulative total is context, not a new round; no numbers or dates are filled.
 ISSUER_FINANCING_EXCERPTS = {
+    # Anthropic's IPO-close headline total includes seller receipts and the
+    # concurrent placement. Preserve its exact scope for review, never as a
+    # parsed amount, company-proceeds calculation, or private round lead.
+    'https://www.anthropic.com/news/ipo-close': ('anthropic', {
+        '6b1c0557534757f4b1b541b59b15d5a68df37af7c727259d60a044b7374a9378': (
+            'context', ['ipo_combined_proceeds_context'],
+        ),
+    }),
     'https://dagger.io/blog/series-a/': ('dagger', {
         # Prior-year seed sentence, then the entire paragraph with the total.
         '1f8bfaf4e53d3aa916c1fd4e7560ab7241ded9cbcef8aa45af196ce14993f6a4': (
