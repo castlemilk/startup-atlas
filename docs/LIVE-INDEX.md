@@ -141,12 +141,15 @@ The 15-minute Cloud Scheduler poll stays as a safety net.
 ### Query reviewed founder social links
 
 `founder_socials` is separate from `socials` (company links). The new table
-exports existing reviewed individual LinkedIn references from the published
-graph, keyed by `startup_id` and `founder_id` through explicit founder edges.
-It preserves the source and review date. A founder linked to two startups can
-appear twice; this is not a table of distinct people or verification of the
-LinkedIn destinations. Other platforms and general profile pages are not
-included in this first export.
+exports existing reviewed individual LinkedIn references and a bounded set of
+self-linked GitHub, X/Twitter and Google Scholar profiles. For these additional
+channels, both the reviewed source and the person's published website must be
+the same URL, the reviewed label must match the platform, and only individual
+profile URL shapes are accepted. It is keyed by `startup_id` and `founder_id`
+through explicit founder edges and preserves the original URL, source and review
+date. A founder linked to two startups can appear twice. This index does not
+independently verify any destination or promote general profile pages, staff
+accounts, company pages, bare handles, or unreviewed candidates.
 
 ```sql
 SELECT founder, url, source, reviewed_at
@@ -155,6 +158,6 @@ WHERE startup_id = 'startup:go1'
 ORDER BY founder;
 ```
 
-An index without the new table rebuilds once, even when the reviewed input
-digest is unchanged. Later identical builds remain no-ops. The source revision
+Moving to the new export revision rebuilds once, even when the reviewed
+input digest is unchanged. Later identical builds remain no-ops. The source revision
 continues to describe the reviewed data, not the code adding this export.

@@ -146,6 +146,66 @@ class QueryParquetTests(unittest.TestCase):
             'founder_id': founder['id'], 'founder': founder['name'],
             'platform': 'linkedin', **record}])
 
+    def test_cohere_founder_channels_are_exported_with_review_source(self):
+        generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
+        rows = generator.build_tables(ROOT / 'data')['founder_socials'].to_pylist()
+        self.assertEqual({
+            (row['founder_id'], row['platform'], row['url'], row['source'], row['reviewed_at'])
+            for row in rows if row['startup_id'] == 'startup:cohere'
+            and row['platform'] != 'linkedin'
+        }, {
+            ('person:aidan-gomez', 'github', 'https://github.com/aidangomez',
+             'https://gom.ai/', '2026-12-10'),
+            ('person:aidan-gomez', 'x', 'https://twitter.com/aidangomez',
+             'https://gom.ai/', '2026-12-10'),
+            ('person:ivan-zhang', 'github', 'https://github.com/1vn',
+             'https://ivanzhang.ca/', '2026-12-10'),
+            ('person:ivan-zhang', 'google_scholar', 'https://scholar.google.com/citations?user=qtPcPs4AAAAJ',
+             'https://ivanzhang.ca/', '2026-12-10'),
+        })
+
+    def test_new_channels_require_exact_self_source_label_and_profile_shape(self):
+        generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
+        source = 'https://founder.example/about'
+        def record(label, url, **overrides):
+            return {'label': label, 'url': url, 'source': source,
+                    'reviewed_at': '2026-12-10', **overrides}
+        alpha = {'id': 'startup:alpha', 'kind': 'startup', 'name': 'Alpha'}
+        founder = {'id': 'person:sample', 'kind': 'person', 'name': 'Sample',
+                   'website': source, 'socials': [
+            record('GitHub', 'https://github.com/sample'),
+            record('GitHub', 'https://github.com/sample', reviewed_at='2026-12-01'),
+            record('X', 'https://x.com/sample'),
+            record('Google Scholar', 'https://scholar.google.com/citations?user=abc_DEF-1234'),
+            record('GitHub', 'https://github.com/topics'),
+            record('GitHub', 'https://github.com/sample/repo'),
+            record('X', 'https://x.com/sample/status/42'),
+            record('X', 'https://x.com/intent'),
+            record('X', 'https://x.com.evil.example/sample'),
+            record('X', 'https://x.com/sample_2', source='https://founder.example/elsewhere'),
+            record('X', 'https://x.com/sample_3', reviewed_at='2026-02-31'),
+            record('X', 'https://x.com/sample_4', reviewed_at=None),
+            record('Website', 'https://x.com/sample_5'),
+            record('Google Scholar', 'https://scholar.google.com/scholar?user=abc_DEF-1234'),
+            record('Google Scholar', 'https://scholar.google.com/citations?user=abc_DEF-1234&user=Xyz_DEF-5678'),
+        ]}
+        same_name = {'id': 'person:staff', 'kind': 'person', 'name': 'Sample',
+                     'website': source,
+                     'socials': [record('GitHub', 'https://github.com/staff')]}
+        edge = {'from': founder['id'], 'kind': 'founded', 'to': alpha['id']}
+        rows = generator.founder_social_table({
+            'entities': [alpha, founder, same_name],
+            'edges': [edge, edge, dict(edge, **{'from': same_name['id'], 'kind': 'works_at'})],
+        }).to_pylist()
+        self.assertEqual({(row['founder_id'], row['platform'], row['url'], row['reviewed_at'])
+                          for row in rows}, {
+            ('person:sample', 'github', 'https://github.com/sample', '2026-12-10'),
+            ('person:sample', 'x', 'https://x.com/sample', '2026-12-10'),
+            ('person:sample', 'google_scholar',
+             'https://scholar.google.com/citations?user=abc_DEF-1234', '2026-12-10'),
+        })
+        self.assertEqual(len(rows), 3)
+
     def test_generator_rejects_unexpected_value_types(self):
         generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
         with self.assertRaises(ValueError):
