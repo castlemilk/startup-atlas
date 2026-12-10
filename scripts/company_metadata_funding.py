@@ -520,6 +520,12 @@ ISSUER_PRIOR_ROUND_REFERENCE_ONLY = {
 # in the first person, without restating its name. The exact saved spans matter:
 # a cumulative total is context, not a new round; no numbers or dates are filled.
 ISSUER_FINANCING_EXCERPTS = {
+    # February 2022 issuer paragraph: a distinct close without a series letter.
+    'https://employmenthero.com/blog/employment-hero-unicorn-status-acquires-keypay/': ('employment hero', {
+        '2a8ce8079f4c15946d0a429af452095d95bf8180336297b7002288f1195833de': (
+            'round_lead', ['round_mention', 'issuer_unnamed_round'],
+        ),
+    }),
     # Reviewed Polish ElevenLabs releases provide explicit currency evidence.
     # Match only source-bound passages, without parsing amounts or bypassing review.
     'https://elevenlabs.io/pl/blog/elevenlabs-raises-2m-pre-seed-and-announces-ai-speech-platform-promising-to-revolutionize-audio-storytelling': ('elevenlabs', {

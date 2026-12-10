@@ -1005,3 +1005,12 @@ financing context. Search snippets, paraphrases, changed wording and
 unrelated companies remain unpromoted. This adds no stage, normalized
 amount, currency, verified closing date, or published round. The separate
 seed and Series A wording is outside this change and is not reclassified.
+
+### Unnamed issuer financing next to an acquisition
+
+[Employment Hero’s February 2022 issuer announcement](https://employmenthero.com/blog/employment-hero-unicorn-status-acquires-keypay/)
+reports a new financing close without naming a series. Offline replay
+recovered the exact issuer paragraph as a review-only lead; prior financing,
+the KeyPay purchase and the later Series F reference replayed unchanged.
+The rule requires the issuer, exact URL and paragraph digest. It assigns no
+amount, currency, stage or date, and changes no requests or published records.
