@@ -50923,7 +50923,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Peter Chen",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -51727,7 +51727,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Pieter Abbeel",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -54853,7 +54853,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Rocky Duan",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -62674,7 +62674,7 @@
       "aliases": [],
       "kind": "person",
       "name": "Tianhao Zhang",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -103331,13 +103331,28 @@
       "aliases": [],
       "kind": "startup",
       "name": "Covariant",
-      "summary": "Covariant (founded as Embodied Intelligence, also styled Covariant AI) builds AI software for warehouse robotics: the Covariant Brain platform and the RFM-1 robotics foundation model let existing robot arms see, reason and handle varied items for picking, kitting, depalletization, item induction and order sortation. In August 2024 Amazon took a non-exclusive licence to Covariant's robotic foundation models and hired co-founders Pieter Abbeel, Peter Chen and Rocky Duan plus about a quarter of its staff. The remaining company continued under CEO Ted Stinson with co-founder Tianhao Zhang, but it has published no website or social updates since the Amazon deal was announced.",
-      "website": "",
+      "summary": "Covariant, originally named Embodied Intelligence, builds software for warehouse robotics. Its Covariant Brain platform supports tasks such as item picking, kitting, depalletization and order sortation. In August 2024 Amazon announced a non-exclusive licence for Covariant’s robotic foundation models and the hiring of three co-founders and part of its team.",
+      "website": "https://covariant.ai/",
       "source": "https://www.indexventures.com/companies/",
       "founded_year": 2017,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "amazon-licensing",
+          "label": "Amazon licence and hiring",
+          "value": "Amazon announced a non-exclusive technology licence and team hires on 30 August 2024. The announcement did not disclose financing, a purchase price or an acquisition of Covariant.",
+          "source": "https://www.aboutamazon.com/news/company-news/amazon-covariant-ai-robots",
+          "reviewed_at": "2026-12-10"
+        },
+        {
+          "key": "former-name",
+          "label": "Former name",
+          "value": "Embodied Intelligence. UC Berkeley’s founder announcement identifies the 2017 startup; its seed lead Amplify identifies the same investment with covariant.ai.",
+          "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
+          "reviewed_at": "2026-12-10"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -123815,6 +123830,110 @@
       "stale": false
     },
     {
+      "from": "partner:amplify-partners",
+      "to": "startup:covariant",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.amplifypartners.com/blog-posts/building-brains-for-robots",
+      "round_id": "covariant-2017-seed",
+      "validity": {
+        "valid_from": "2017-11-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:amplify-partners",
+      "to": "startup:covariant",
+      "kind": "participated_in",
+      "description": "Participated in Series C extension round",
+      "source": "https://www.indexventures.com/perspectives/congratulations-to-covariant-on-their-75m-series-c/",
+      "round_id": "covariant-2023-series-c-extension",
+      "validity": {
+        "valid_from": "2023-04-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:amplify-partners",
+      "to": "startup:covariant",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.prnewswire.com/news-releases/covariant-raises-40-million-in-series-b-funding-to-bring-ai-robotics-to-new-industries-301053756.html",
+      "round_id": "covariant-2020-series-b",
+      "validity": {
+        "valid_from": "2020-05-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:amplify-partners",
+      "to": "startup:covariant",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.prnewswire.com/news-releases/covariant-raises-80m-in-series-c-funding-achieves-autonomy-across-industries-301340995.html",
+      "round_id": "covariant-2021-series-c",
+      "validity": {
+        "valid_from": "2021-07-27",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:andreessen-horowitz",
       "to": "startup:abridge",
       "kind": "led_round",
@@ -129429,6 +129548,84 @@
       "round_id": "cohere-2023-series-c",
       "validity": {
         "valid_from": "2023-06-08",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:covariant",
+      "kind": "led_round",
+      "description": "Led Series C extension round",
+      "source": "https://www.indexventures.com/perspectives/congratulations-to-covariant-on-their-75m-series-c/",
+      "round_id": "covariant-2023-series-c-extension",
+      "validity": {
+        "valid_from": "2023-04-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:covariant",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.prnewswire.com/news-releases/covariant-raises-40-million-in-series-b-funding-to-bring-ai-robotics-to-new-industries-301053756.html",
+      "round_id": "covariant-2020-series-b",
+      "validity": {
+        "valid_from": "2020-05-06",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:covariant",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.prnewswire.com/news-releases/covariant-raises-80m-in-series-c-funding-achieves-autonomy-across-industries-301340995.html",
+      "round_id": "covariant-2021-series-c",
+      "validity": {
+        "valid_from": "2021-07-27",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -349360,7 +349557,7 @@
       "to": "person:pieter-abbeel",
       "kind": "co_founder",
       "description": "Co-founder of Covariant",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "startup_id": "startup:covariant",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -349386,7 +349583,7 @@
       "to": "person:rocky-duan",
       "kind": "co_founder",
       "description": "Co-founder of Covariant",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "startup_id": "startup:covariant",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -349412,7 +349609,7 @@
       "to": "person:tianhao-zhang",
       "kind": "co_founder",
       "description": "Co-founder of Covariant",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "startup_id": "startup:covariant",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -349438,7 +349635,7 @@
       "to": "startup:covariant",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -352099,7 +352296,7 @@
       "to": "person:rocky-duan",
       "kind": "co_founder",
       "description": "Co-founder of Covariant",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "startup_id": "startup:covariant",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -352125,7 +352322,7 @@
       "to": "person:tianhao-zhang",
       "kind": "co_founder",
       "description": "Co-founder of Covariant",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "startup_id": "startup:covariant",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -352151,7 +352348,7 @@
       "to": "startup:covariant",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -362068,7 +362265,7 @@
       "to": "person:tianhao-zhang",
       "kind": "co_founder",
       "description": "Co-founder of Covariant",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "startup_id": "startup:covariant",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
@@ -362094,7 +362291,7 @@
       "to": "startup:covariant",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -383240,7 +383437,7 @@
       "to": "startup:covariant",
       "kind": "founded",
       "description": "Founder",
-      "source": "https://www.supplychain247.com/article/amazon_hires_the_founders_of_ai_robotics_company_covariant_licenses_its_technology/Sortation",
+      "source": "https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -405276,6 +405473,74 @@
       "note": "CounterCurrent and Investible (https://www.investible.com/blog/investment-notes-countercurrent) call the same co-investment pre-seed; TRaCE (https://trace.org.au/countercurrent-secures-seed-investment-from-trace-and-investible-to-scale-ai-shipping-solution/) calls it seed. The issuer did not specify the currency, a lead or the exact close date. Investible identifies its Climate Tech Fund as the investing vehicle. UNSW separately reports different pre-seed and grant figures without tying them to this dated announcement; they are not added to this event."
     },
     {
+      "startup_id": "startup:covariant",
+      "id": "covariant-2017-seed",
+      "stage": "Seed",
+      "stage_normalised": "Seed",
+      "announced_on": "2017-11-08",
+      "amount_text": "$7 million; currency not stated in the cited disclosures",
+      "source": "https://www.amplifypartners.com/blog-posts/building-brains-for-robots",
+      "lead_investors": [
+        "Amplify Partners"
+      ],
+      "note": "Lead investor announced the initial funding on November 8. The founders' university identifies it as a seed round under the Embodied Intelligence name (https://eecs.berkeley.edu/news/embodied-intelligence-raises-7m-seed-round/)."
+    },
+    {
+      "startup_id": "startup:covariant",
+      "id": "covariant-2020-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2020-05-06",
+      "amount_text": "$40 million; currency not stated in the issuer release",
+      "source": "https://www.prnewswire.com/news-releases/covariant-raises-40-million-in-series-b-funding-to-bring-ai-robotics-to-new-industries-301053756.html",
+      "lead_investors": [
+        "Index Ventures"
+      ],
+      "participants": [
+        "Radical Ventures",
+        "Amplify Partners"
+      ],
+      "note": "The $67 million also mentioned in the release is cumulative funding, not the size of this round."
+    },
+    {
+      "startup_id": "startup:covariant",
+      "id": "covariant-2021-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2021-07-27",
+      "amount_text": "$80 million; currency not stated in the issuer release",
+      "source": "https://www.prnewswire.com/news-releases/covariant-raises-80m-in-series-c-funding-achieves-autonomy-across-industries-301340995.html",
+      "lead_investors": [
+        "Index Ventures"
+      ],
+      "participants": [
+        "Amplify Partners",
+        "Radical Ventures"
+      ],
+      "note": "The $147 million also mentioned in the release is cumulative capitalization, not the size of this round."
+    },
+    {
+      "startup_id": "startup:covariant",
+      "id": "covariant-2023-series-c-extension",
+      "stage": "Series C extension",
+      "stage_normalised": "Series C",
+      "announced_on": "2023-04-04",
+      "amount_text": "$75 million additional; currency not stated by the cited investor",
+      "source": "https://www.indexventures.com/perspectives/congratulations-to-covariant-on-their-75m-series-c/",
+      "lead_investors": [
+        "Index Ventures",
+        "Radical Ventures"
+      ],
+      "participants": [
+        "Canada Pension Plan Investment Board",
+        "Amplify Partners",
+        "Gates Frontier Holdings",
+        "AIX Ventures",
+        "Northgate Capital"
+      ],
+      "note": "Incremental financing after the initial 2021 Series C. The $222 million cited by the same investor is cumulative financing and is not a new round."
+    },
+    {
       "startup_id": "startup:crosscourtai",
       "id": "crosscourtai-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -409837,6 +410102,41 @@
       "kind": "investor announcement"
     },
     {
+      "startup_id": "startup:covariant",
+      "title": "Amazon announces Covariant licence and team hires",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-covariant-ai-robots",
+      "published_on": "2024-08-30",
+      "kind": "company announcement"
+    },
+    {
+      "startup_id": "startup:covariant",
+      "title": "Amplify announces Covariant’s initial funding",
+      "url": "https://www.amplifypartners.com/blog-posts/building-brains-for-robots",
+      "published_on": "2017-11-08",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:covariant",
+      "title": "Index confirms Covariant’s additional Series C capital",
+      "url": "https://www.indexventures.com/perspectives/congratulations-to-covariant-on-their-75m-series-c/",
+      "published_on": "2023-04-04",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:covariant",
+      "title": "Covariant announces Series B",
+      "url": "https://www.prnewswire.com/news-releases/covariant-raises-40-million-in-series-b-funding-to-bring-ai-robotics-to-new-industries-301053756.html",
+      "published_on": "2020-05-06",
+      "kind": "funding announcement"
+    },
+    {
+      "startup_id": "startup:covariant",
+      "title": "Covariant announces Series C",
+      "url": "https://www.prnewswire.com/news-releases/covariant-raises-80m-in-series-c-funding-achieves-autonomy-across-industries-301340995.html",
+      "published_on": "2021-07-27",
+      "kind": "funding announcement"
+    },
+    {
       "startup_id": "startup:crosscourtai",
       "title": "Automating the Hardest Shots of Investing: In conversation with Sai Naicker, CrossCourtAI",
       "url": "https://www.startmate.com/writing/automating-the-hardest-shots-of-investing-in-conversation-with-sai-naicker-crosscourtai",
@@ -411676,6 +411976,7 @@
     "lead_investor 'Quad Partners' for round 15five-2022-series-c (15Five) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Quantonation' for round diraq-2024-series-a-2 (Diraq) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Radical Ventures' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Radical Ventures' for round covariant-2023-series-c-extension (Covariant) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redalpine' for round 9fin-2021-series-a (9fin) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round abridge-2024-series-c (Abridge) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Redpoint Ventures' for round attio-2023-series-a (Attio) has no matching partner lead; led_round edge skipped",
@@ -411761,6 +412062,7 @@
     "participant '500 Startups' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'AC Ventures' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'AI Seed' for round 9fin-2022-series-a-plus (9fin) has no matching partner lead; participated_in edge skipped",
+    "participant 'AIX Ventures' for round covariant-2023-series-c-extension (Covariant) has no matching partner lead; participated_in edge skipped",
     "participant 'ALDI South Group' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD Ventures' for round cohere-2024-series-d (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'AMD Ventures' for round cohere-2025-august-funding (Cohere) has no matching partner lead; participated_in edge skipped",
@@ -411909,6 +412211,7 @@
     "participant 'Canaan Partners' for round attotude-2025-series-b (AttoTude) has no matching partner lead; participated_in edge skipped",
     "participant 'Canaan Partners' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Canaan' for round attotude-2026-series-c (AttoTude) has no matching partner lead; participated_in edge skipped",
+    "participant 'Canada Pension Plan Investment Board' for round covariant-2023-series-c-extension (Covariant) has no matching partner lead; participated_in edge skipped",
     "participant 'CapitalG' for round abridge-2025-series-d (Abridge) has no matching partner lead; participated_in edge skipped",
     "participant 'Castle Island Ventures' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Catalio Capital Management' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -412060,6 +412363,7 @@
     "participant 'GV' for round gocardless-2019-series-e (GoCardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Garuda Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
     "participant 'Gates Foundation' for round ena-respiratory-2025-series-b (ENA Respiratory) has no matching partner lead; participated_in edge skipped",
+    "participant 'Gates Frontier Holdings' for round covariant-2023-series-c-extension (Covariant) has no matching partner lead; participated_in edge skipped",
     "participant 'Generation Investment Management' for round andela-2021-series-e (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Gentrack' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Geoffrey Hinton' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
@@ -412289,6 +412593,7 @@
     "participant 'Nextrans' for round pi-exchange-2021-pre-series-a (PI.EXCHANGE) has no matching partner lead; participated_in edge skipped",
     "participant 'Nexxus Capital Management' for round cohere-2025-september-second-close (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Nissan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Northgate Capital' for round covariant-2023-series-c-extension (Covariant) has no matching partner lead; participated_in edge skipped",
     "participant 'Not Boring' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
     "participant 'Notion Capital' for round gocardless-2019-series-e (GoCardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Novartis Venture Fund' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -412375,6 +412680,8 @@
     "participant 'Radical Ventures' for round cohere-2021-series-a (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Radical Ventures' for round cohere-2022-series-b (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Radical Ventures' for round cohere-founding-backing (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'Radical Ventures' for round covariant-2020-series-b (Covariant) has no matching partner lead; participated_in edge skipped",
+    "participant 'Radical Ventures' for round covariant-2021-series-c (Covariant) has no matching partner lead; participated_in edge skipped",
     "participant 'Radical Ventures' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Radical Ventures' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Rally Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
