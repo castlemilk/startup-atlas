@@ -77679,14 +77679,28 @@
       "merged_from": [],
       "updated_at": "2026-12-08T21:09:12Z"
     },
+    "startup:glow": {
+      "name": "Glow",
+      "kind": "startup",
+      "aliases": [],
+      "identity_key": null,
+      "identity_basis": "name-only",
+      "merged_from": [],
+      "updated_at": "2026-12-09T23:38:42Z",
+      "merged_into": "startup:glow-protocol"
+    },
     "startup:glow-protocol": {
       "name": "Glow Protocol",
       "kind": "startup",
-      "aliases": [],
+      "aliases": [
+        "Glow"
+      ],
       "identity_key": "glow.org",
       "identity_basis": "website-host",
-      "merged_from": [],
-      "updated_at": "2026-12-08T21:09:12Z"
+      "merged_from": [
+        "startup:glow"
+      ],
+      "updated_at": "2026-12-09T23:38:42Z"
     },
     "startup:glow-security": {
       "name": "Glow Security",
@@ -79456,6 +79470,16 @@
       "decided_at": "2026-11-23T10:45:38Z",
       "aliases_added": [
         "Gilmour Space Technologies"
+      ]
+    },
+    {
+      "from": "startup:glow",
+      "to": "startup:glow-protocol",
+      "basis": "name-similarity",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-09T23:38:42Z",
+      "aliases_added": [
+        "Glow"
       ]
     },
     {
