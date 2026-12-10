@@ -164,6 +164,21 @@ class QueryParquetTests(unittest.TestCase):
              'https://ivanzhang.ca/', '2026-12-10'),
         })
 
+    def test_scholar_presentation_parameters_preserve_exact_reviewed_links(self):
+        generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
+        source = 'https://colah.github.io/about.html'
+        founder = {'website': source}
+        social = {'label': 'Google Scholar'}
+        prefix = 'https://scholar.google.com/citations?user=6dskOSUAAAAJ'
+        for suffix in ('', '&hl=en', '&hl=en&oi=sra'):
+            self.assertEqual(generator._founder_profile_platform(
+                founder, social, prefix + suffix, source, '2026-12-10'),
+                'google_scholar')
+        for suffix in ('&user=abcdefgh1234', '&hl=en&hl=fr', '&hl=en&oi=sra&next=https://example.com',
+                       '&oi=sra&user=abcdefgh1234', '&hl=en#x', '&view_op=search_authors'):
+            self.assertIsNone(generator._founder_profile_platform(
+                founder, social, prefix + suffix, source, '2026-12-10'))
+
     def test_new_channels_require_exact_self_source_label_and_profile_shape(self):
         generator = load('atlas_query_parquet', 'scripts/build-query-parquet.py')
         source = 'https://founder.example/about'

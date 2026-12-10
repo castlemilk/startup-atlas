@@ -145,7 +145,9 @@ exports existing reviewed individual LinkedIn references and a bounded set of
 self-linked GitHub, X/Twitter and Google Scholar profiles. For these additional
 channels, both the reviewed source and the person's published website must be
 the same URL, the reviewed label must match the platform, and only individual
-profile URL shapes are accepted. It is keyed by `startup_id` and `founder_id`
+profile URL shapes are accepted. Scholar accepts the observed English locale
+and reference presentation parameters, not extra identity or arbitrary query
+parameters. It is keyed by `startup_id` and `founder_id`
 through explicit founder edges and preserves the original URL, source and review
 date. A founder linked to two startups can appear twice. This index does not
 independently verify any destination or promote general profile pages, staff
