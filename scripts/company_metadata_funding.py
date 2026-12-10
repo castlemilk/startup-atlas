@@ -507,6 +507,15 @@ ARCHIVED_SEED_RETROSPECTIVES = {
 }
 
 
+# The stated amount belongs to an earlier round, not the unpriced extension.
+# Only this exact issuer disclosure may override the generic round lead.
+ISSUER_PRIOR_ROUND_REFERENCE_ONLY = {
+    'https://deepgram.com/blog/voice-ai-infrastructure-leader-deepgram-to-establish-apac-headquarters-in-singapore-following-strategic-investment-from-edbi': (
+        'deepgram', 'c800bba9f15554dfef617b4f3b23d6d43f2e4deaf670d5b69cf8b2c43e0dff34',
+    ),
+}
+
+
 # Source-specific excerpts where an issuer reports multiple financing periods
 # in the first person, without restating its name. The exact saved spans matter:
 # a cumulative total is context, not a new round; no numbers or dates are filled.
@@ -1836,6 +1845,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     bucket, signals = 'context', [
                         'cumulative_capital_context', 'included_cash_injection_context',
                     ]
+                prior_round = ISSUER_PRIOR_ROUND_REFERENCE_ONLY.get(url) if issuer_excerpt else None
+                if (bucket == 'round_lead' and signals == ['round_mention'] and prior_round
+                        and prior_round[0] in names
+                        and digest(' '.join(excerpt.split()).encode()) == prior_round[1]):
+                    bucket, signals = 'context', ['round_extension_context', 'prior_round_amount_context']
                 bound = ISSUER_FINANCING_EXCERPTS.get(url) if issuer_excerpt else None
                 if (bound and bound[0] in names
                         and (bucket == 'unmatched' or signals == ['backing_context'])):
