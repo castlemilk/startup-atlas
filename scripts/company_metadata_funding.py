@@ -593,6 +593,44 @@ def brightai_wire_financing(excerpt, url, host, names):
         return 'context', ['correction_requires_review']
     return None
 
+# Exact reviewed press-wire and investor passages: the newly raised capital
+# may be a round lead, while the embedded lifetime figure is not additive.
+# Covariant's later Series C extension and corrections stay review context.
+COVARIANT_FINANCING_EXCERPTS = {
+    'https://www.amplifypartners.com/blog-posts/building-brains-for-robots': {
+        'f65a5ea2d13ff52afe116b9b37481bd03e586e7128b3eccb19625671985f7071': (
+            'early_round_lead', ('round_mention', 'early_stage_mention'),
+        ),
+    },
+    'https://www.prnewswire.com/news-releases/covariant-raises-40-million-in-series-b-funding-to-bring-ai-robotics-to-new-industries-301053756.html': {
+        '6017c8c8cbc256b24fd0441f79c34cd34ac0b73ccb36efe7d096b55fbd2cfbbc': ('round_lead', ('round_mention', 'cumulative_capital_context')),
+        '14dd5e5b2892f1e887504259c5a811ae92d08dabd89c673fbc3bef683f0cdc34': ('context', ('cumulative_capital_context',)),
+    },
+    'https://www.prnewswire.com/news-releases/covariant-raises-80m-in-series-c-funding-achieves-autonomy-across-industries-301340995.html': {
+        'ce4f939c664311d5f66016a9ed24cb95a6b8e7b29a2fa233e6c298de251696dd': ('round_lead', ('round_mention', 'cumulative_capital_context')),
+        '1274ebdbecec72f647d524af6cade5921d906f5c131648c6826f17844f39cf27': ('context', ('cumulative_capital_context',)),
+    },
+    'https://www.indexventures.com/perspectives/congratulations-to-covariant-on-their-75m-series-c/': {
+        '43890d2235a50172c124ad3e6c68a553c35b2caf026086c1ab711b576227b1eb': ('context', ('round_extension_context', 'cumulative_capital_context')),
+        '8da4c4c38cfe4bd276796d027f0283a0339b74627421b451ccc200533dc90c4c': ('context', ('cumulative_capital_context',)),
+    },
+}
+
+
+def covariant_financing_excerpt(excerpt, url, host, names):
+    evidence = COVARIANT_FINANCING_EXCERPTS.get(url)
+    if not evidence or host != 'covariant.ai' or 'covariant' not in names:
+        return None
+    span = ' '.join(excerpt.split())
+    pinned = evidence.get(digest(span.encode()))
+    if pinned is not None:
+        return pinned
+    opening, marker, correction = span.rpartition(' Correction: ')
+    if marker and correction and digest(opening.encode()) in evidence:
+        return 'context', ('correction_requires_review',)
+    return None
+
+
 # A named lead investor confirms financing in the first person. A reviewed
 # source and passage can surface that evidence without creating a stage,
 # claiming a close, or promoting it to an equity round.
@@ -1780,6 +1818,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     if reviewed_wire is not None:
                         bucket, wire_signals = reviewed_wire
                         signals = list(wire_signals)
+                    covariant = covariant_financing_excerpt(excerpt, url, host, names)
+                    if covariant is not None:
+                        bucket, covariant_signals = covariant
+                        signals = list(covariant_signals)
                 prize = ORGANISER_PRIZE_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and prize and prize[0] in names and prize[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in prize[2]):
