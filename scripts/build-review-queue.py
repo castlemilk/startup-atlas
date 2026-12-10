@@ -322,6 +322,23 @@ def is_ui_label(name):
     return normalised in UI_LABEL_NAMES
 
 
+# Portfolio pages tag exited holdings in the company title itself:
+# HTGF titles read "c-LEcta (Exit)", "Fidlock (Exit)" (#1434). The
+# parenthesised status tag is the investor's holding status, not part
+# of the company name; slugifying it verbatim queued malformed leads
+# (``c-lecta-exit``, ``fidlock-exit``). Strip a trailing parenthesised
+# exit tag before keying a lead. Only the parenthesised form fires, so
+# a company genuinely named e.g. "Exit Games" is untouched, and a name
+# that is only the tag is left for the other guards to drop.
+STATUS_TAG_RE = re.compile(r"\s*\(\s*exit(?:ed)?\s*\)\s*$", re.IGNORECASE)
+
+
+def strip_status_tag(name):
+    """Company name with a trailing "(Exit)" holding-status tag removed."""
+    stripped = STATUS_TAG_RE.sub("", str(name)).strip()
+    return stripped or name
+
+
 def lead_name_for_row(name, url):
     """Company name for one profiles row, or None when it has none.
 
@@ -971,7 +988,7 @@ def produce_merges(artifact_dir, data_dir, run):
     for row in profiles:
         if row.get("kind") != "companies":
             continue
-        name = (row.get("name") or "").strip()
+        name = strip_status_tag((row.get("name") or "").strip())
         if not name or name in known_startups:
             continue
         # Theme/category pages are not companies (#1254): Madrona's
@@ -1828,6 +1845,9 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
         if row.get("kind") != "companies":
             continue
         name = (row.get("name") or "").strip()
+        # A trailing "(Exit)" is the investor's holding-status tag,
+        # not part of the company name (#1434).
+        name = strip_status_tag(name)
         # Strip theme headings / description text baked into a card
         # label, keying the lead on the company name only (#462).
         name = clean_lead_name(name, row.get("candidate_url") or "")
