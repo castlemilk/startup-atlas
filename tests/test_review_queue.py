@@ -1285,6 +1285,56 @@ class NewsDraftTests(FixtureCase):
         self.assertEqual(len(drafts), 1)
         self.assertEqual(drafts[0]["amount"], 2000000000.0)
 
+    def _common_word_candidate(self, title, evidence_text):
+        # #1441: Procore's $75M press release queued as a draft
+        # round for the tracked startup "Around" because lowercase
+        # "around" appeared in its evidence prose.
+        return {
+            "startup": "Around",
+            "attribution": "article-evidence",
+            "title": title,
+            "url": "https://www.procore.com/press/procore-closes-75m-funding",
+            "discovered_from": "https://www.procore.com/press",
+            "published_hint": "2026-11-21",
+            "checked_at": "2026-11-23T07:16:00+00:00",
+            "amount_mentions": [
+                {"mention": "$75 Million",
+                 "normalised": {"value": 75000000.0, "currency": None}}],
+            "evidence": {"funding_stage": [
+                {"text": evidence_text,
+                 "source": "https://www.procore.com/press/"
+                           "procore-closes-75m-funding"}]}}
+
+    def test_common_word_fact_skipped_on_lowercase_prose(self):
+        self._append_news(self._common_word_candidate(
+            "Procore Closes $75 Million Funding Round",
+            "Procore closed a $75 million round valuing the "
+            "company at around $3 billion."))
+        _, added, _ = self.build()
+        self.assertEqual(
+            [d for d in self._drafts(added)
+             if d["startup"] == "Around"], [])
+
+    def test_common_word_fact_kept_in_exact_brand_form(self):
+        self._append_news(self._common_word_candidate(
+            "Around Closes $75 Million Funding Round",
+            "Around closed a $75 million round."))
+        _, added, _ = self.build()
+        drafts = [d for d in self._drafts(added)
+                  if d["startup"] == "Around"]
+        self.assertEqual(len(drafts), 1)
+        self.assertEqual(drafts[0]["amount"], 75000000.0)
+
+    def test_common_word_value_fact_skipped_on_lowercase_prose(self):
+        candidate = self._common_word_candidate(
+            "Procore hits $75 Million valuation",
+            "Procore was valued at around $75 million.")
+        self._append_news(candidate)
+        _, added, _ = self.build()
+        self.assertEqual(
+            [d for d in self._value_drafts(added)
+             if d["startup"] == "Around"], [])
+
     def test_named_lead_and_participants_are_extracted(self):
         # "Square Peg" and "Airtree" are recorded investors in the
         # fixture data dir (partners-reviewed.json).

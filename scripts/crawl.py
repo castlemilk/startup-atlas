@@ -3456,6 +3456,38 @@ def _is_numeric_only_name(name):
     return bool(name) and str(name).strip().isdigit()
 
 
+# Closed-class English words that are also tracked startup names
+# ("Around", "Again", "Away", "Beside", "Anything" today, #1441).
+# In prose these words are grammar, not a company: Procore's own
+# press release ("...valued at around $3 billion") was attributed
+# to the startup Around because "around" was the only tracked name
+# in its evidence excerpts. They may still attribute, but only on
+# an exact-case match — the capitalised brand form — never on the
+# lowercase function word.
+COMMON_WORD_NAMES=frozenset({
+    'about','above','across','after','again','against','all','along',
+    'also','although','among','an','and','another','any','anyone',
+    'anything','around','as','at','away','back','because','before',
+    'below','beneath','beside','between','beyond','both','but','by',
+    'down','during','each','either','enough','even','every','except',
+    'few','for','from','further','here','however','if','in','inside',
+    'into','just','like','more','most','much','near','neither','never',
+    'nevertheless','no','none','nor','not','now','of','off','often',
+    'on','once','only','onto','or','other','others','our','out','over',
+    'own','per','rather','same','since','so','some','still','such',
+    'than','that','the','their','them','then','there','therefore',
+    'these','they','this','those','though','through','thus','to',
+    'together','too','toward','towards','under','until','up','upon',
+    'us','very','via','we','what','when','where','whether','which',
+    'while','who','whom','whose','why','will','with','within',
+    'without','would','yet','you','your','yours',
+})
+
+def _is_common_word_name(name):
+    """True for a tracked name that is a closed-class English word."""
+    return bool(name) and str(name).strip().casefold() in COMMON_WORD_NAMES
+
+
 def _startup_name_patterns(index):
     """(canonical name, literal pattern) pairs for attribution matching.
 
@@ -3468,7 +3500,8 @@ def _startup_name_patterns(index):
     the source-newsroom basis in ``attribute_news_candidate`` (the
     company's own site) can still attribute its own articles.
     """
-    return [(name,re.compile(r'(?<!\w)'+re.escape(name)+r'(?!\w)',re.I))
+    return [(name,re.compile(r'(?<!\w)'+re.escape(name)+r'(?!\w)',
+                             0 if _is_common_word_name(name) else re.I))
             for name,_ in index.values()
             if not _is_numeric_only_name(name)]
 
@@ -3491,12 +3524,21 @@ def attribute_news_candidate(entry,index,patterns,title,evidence):
     queues with the publication recorded as its source. Purely
     numeric names never match via title/evidence text (#1254, see
     ``_startup_name_patterns``); they attribute only as a newsroom.
+    Common-word names ("Around", #1441) match only in their exact
+    capitalised brand form, and a source announcing itself in the
+    title ("Procore Closes $75 Million...") is about that source —
+    when Atlas does not track it, the article stays unattributed
+    rather than being stamped onto a word in its body text.
     """
     source_host=urlsplit(entry['url']).hostname or ''
     if source_host.startswith('www.'): source_host=source_host[4:]
     own=index.get((entry.get('name') or '').casefold())
     if own and own[1] and own[1]==source_host:
         return own[0],'source-newsroom'
+    source_name=(entry.get('name') or '').strip()
+    if source_name and not own and re.match(
+            r'(?<!\w)'+re.escape(source_name)+r'(?!\w)',title or '',re.I):
+        return None,'unattributed'
     in_title=_startups_named_in(title,patterns)
     if len(in_title)==1: return in_title[0],'article-title'
     if len(in_title)>1: return None,'unattributed'

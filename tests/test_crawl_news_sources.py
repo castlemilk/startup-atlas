@@ -1484,6 +1484,11 @@ TRACKED = [
 ]
 TRACKED_WITH_NUMERIC = TRACKED + [
     {'name': '100', 'website': 'https://www.get100.com/'}]
+PROCORE_REGISTRY = {'sources': [
+    {'id': 'procore-news', 'name': 'Procore',
+     'url': 'https://www.procore.com/press'}]}
+TRACKED_WITH_COMMON_WORD = TRACKED + [
+    {'name': 'Around', 'website': 'https://around.co/'}]
 
 
 class ArticleTransport:
@@ -1602,6 +1607,49 @@ class AttributionTests(unittest.TestCase):
         candidate = out['candidates'][0]
         self.assertEqual(candidate['startup'], '100')
         self.assertEqual(candidate['attribution'], 'source-newsroom')
+
+    def test_common_word_name_is_not_attributed_by_lowercase_prose(self):
+        # #1441: "Around" is a real tracked startup, but lowercase
+        # "around" in evidence prose is grammar — Procore's $75M
+        # press release was attributed to Around that way.
+        out = self.run_news(TRADE_REGISTRY, {
+            'procore-closes': (
+                'Procore Closes $75 Million Funding Round',
+                'Procore closed a $75 million round valuing the '
+                'company at around $3 billion.')},
+            startups=TRACKED_WITH_COMMON_WORD)
+        candidate = out['candidates'][0]
+        self.assertIsNone(candidate['startup'])
+        self.assertEqual(candidate['attribution'], 'unattributed')
+
+    def test_common_word_name_attributes_in_exact_brand_form(self):
+        # #1441: the capitalised brand form still attributes.
+        out = self.run_news(TRADE_REGISTRY, {
+            'around-raises': (
+                'Around raises $5 million seed round',
+                'Around will use the funds to grow its team.')},
+            startups=TRACKED_WITH_COMMON_WORD)
+        candidate = out['candidates'][0]
+        self.assertEqual(candidate['startup'], 'Around')
+        self.assertEqual(candidate['attribution'], 'article-title')
+
+    def test_untracked_source_announcing_itself_is_unattributed(self):
+        # #1441: a source whose title announces itself ("Procore
+        # Closes...") is about that source; Atlas does not track
+        # Procore, so its round must not be stamped onto a tracked
+        # name mentioned in the body.
+        out = self.run_news(PROCORE_REGISTRY, {
+            'procore-closes-75m-funding': (
+                'Procore Closes $75 Million Funding Round Led By '
+                'Tiger Global Management',
+                'Alloovium was among the companies named in the '
+                'release, which valued Procore at around $3 '
+                'billion.')},
+            startups=TRACKED_WITH_COMMON_WORD)
+        candidate = out['candidates'][0]
+        self.assertIsNone(candidate['startup'])
+        self.assertEqual(candidate['attribution'], 'unattributed')
+        self.assertEqual(candidate['source_name'], 'Procore')
 
     def test_company_newsroom_attributes_to_the_company(self):
         # The article names no tracked startup at all; the source IS
