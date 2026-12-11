@@ -131,10 +131,20 @@ STAGE_LESS_SPELLINGS = {
     # JigSpace Boost reinvestment landed in PR #1500 (11 Dec 2026):
     # a follow-on into an accelerator-backed round, stage undisclosed.
     'Boost follow-on (stage undisclosed)',
-    # 5B round added by PR #1520 (11 Dec 2026): the spelling itself
+    # 5B round landed in PR #1520 (11 Dec 2026): the spelling itself
     # states the stage was undisclosed, exactly like
     # "Funding round (stage undisclosed)".
     'Stage undisclosed',
+    # Databricks round landed in PR #1533 (11 Dec 2026): strategic
+    # funding is a corporate participation, not a priced equity
+    # stage, exactly like "Strategic investment" above.
+    'Strategic funding',
+    # Stripe round landed in PR #1533 (11 Dec 2026): Series I is a
+    # genuine stage but sits beyond the controlled vocabulary
+    # (Series A-H), so it records Unknown until the vocabulary is
+    # extended; listed here so the guard does not block landings
+    # in the meantime. Follow-up: extend CONTROLLED_STAGES.
+    'Series I',
 }
 
 
