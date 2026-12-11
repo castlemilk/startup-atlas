@@ -2040,6 +2040,51 @@ class CompanyLogoReviewSummaryTests(FixtureCase):
         assert not any('Common Fabric' in str(entry) for entry in queue['entries'])
 
 
+    def test_company_wordmark_external_host_hold_is_distinct_from_other_nonfetches(self):
+        from types import SimpleNamespace
+        from scripts import crawl
+        home = 'https://www.amber.com.au/'
+        # Reduced markup from Amber's saved homepage: mobile navigation and
+        # desktop navigation name the same linked image on the separate CDN.
+        logo = ('https://cdn.prod.website-files.com/65bcfbd87eded73b1edd9413/'
+                '65bcfdc9d78f09c7ba620068_amber-logo.svg')
+        page = dict(crawl.extract_page(
+            f'<nav><a href="/"><img class="nav_logo" src="{logo}"></a></nav>'.encode(),
+            home, company_name='Amber Electric'), final_url=home, status='ok')
+        amber = {'name': 'Amber Electric', 'pages': [page], 'asset_hosts': []}
+
+        class Offline:
+            def request(self, *args, **kwargs):
+                raise AssertionError("external hold must not fetch")
+
+        assets = crawl.stage_logo_candidates([amber],
+            SimpleNamespace(out=self.artifact, logo_limit=1), Offline(), subject='company')
+        assert len(assets) == 1 and assets[0]['status'] == 'not_fetched'
+        assert assets[0]['reason'] == 'External asset host requires separate review'
+        assets += [
+            {**assets[0], 'company': 'Icon only', 'kind': 'site-icon'},
+            {**assets[0], 'company': 'Limit reached', 'reason': 'Per-site candidate limit reached'},
+            {**assets[0], 'company': 'Rendered already'},
+            {**assets[0], 'company': 'Unbound asset', 'page': 'https://other.example/'},
+            {**assets[0], 'company': 'Partner tile', 'evidence': {'home_link': False}},
+        ]
+        controls = ('Icon only', 'Limit reached', 'Rendered already', 'Unbound asset', 'Partner tile')
+        write_json(self.artifact / 'latest-company-profiles.json',
+                   {'results': [amber, *[{**amber, 'name': name} for name in controls]],
+                    'company_logo_candidates': assets})
+        write_json(self.data_dir / 'graph.json', {'entities': [
+            {'kind': 'startup', 'name': 'Amber Electric'},
+            *[{'kind': 'startup', 'name': name} for name in controls if name != 'Rendered already'],
+            {'kind': 'startup', 'name': 'Rendered already', 'logo': './assets/logos/example.svg', 'logo_source': home},
+        ]})
+        report = queue_mod.company_logo_review_summary(self.artifact, self.data_dir)
+        assert 'Logo asset host needs review: 1\n  - Amber Electric' in report
+        assert 'Candidate not fetched: 3\n  - Icon only\n  - Limit reached\n  - Partner tile' in report
+        assert 'Discovered, not staged in this run: 1\n  - Unbound asset' in report
+        assert 'Recorded logo plus source: 1/6 startups' in report
+        assert 'Rendered already' not in report and logo not in report
+
+
 class CompanyFetchDispositionTests(FixtureCase):
     def test_saved_skykraft_size_limit_is_not_429_missing_or_a_logo_candidate(self):
         # Minimal replay of Skykraft's homepage observation in crawl 46850370801.

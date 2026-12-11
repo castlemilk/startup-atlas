@@ -1095,3 +1095,14 @@ reviewed company name and host, page-excerpt provenance, and excerpt
 digest must match. Project cost, annual-report commitments/disbursements,
 generic grants and an independent seed control keep their existing
 classification. No amounts, dates, equity records or requests are added.
+
+### Company logo asset-host holds
+
+The company-logo section of the review artifact distinguishes a detected
+brand logo on an unapproved external asset host from a generic nonfetch.
+This classification requires the existing host-review disposition for
+that homepage's logo candidate. Site icons and unrelated page images do
+not enter the new group. Amber Electric's saved navigation markup replays
+one such hold while preserving the existing capture, fetch-failure and
+missing-homepage dispositions. The summary does not print candidate URLs,
+approve a source, fetch bytes, or alter the publication gate.
