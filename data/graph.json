@@ -79411,8 +79411,8 @@
           "key": "headquarters",
           "label": "Headquarters",
           "value": "Melbourne, Australia",
-          "source": "https://breakthroughvictoria.com/stories/investment-update-amber-electric/",
-          "reviewed_at": "2026-12-01"
+          "source": "https://assets.breakthroughvictoria.com/assets/Breakthrough-Victoria-2025-Annual-Report.pdf#page=17",
+          "reviewed_at": "2026-12-11"
         }
       ],
       "socials": [
@@ -139443,6 +139443,32 @@
     {
       "from": "partner:square-peg",
       "to": "startup:amber-electric",
+      "kind": "led_round",
+      "description": "Led Series B extension round",
+      "source": "https://www.startmate.com/writing/october-2022-monthly-update",
+      "round_id": "amber-electric-2022-series-b-extension",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:square-peg",
+      "to": "startup:amber-electric",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
       "source": "https://www.squarepeg.vc/portfolio/amber",
@@ -140279,6 +140305,32 @@
         "status": "unknown",
         "superseded_by": null
       }
+    },
+    {
+      "from": "partner:startmate",
+      "to": "startup:amber-electric",
+      "kind": "participated_in",
+      "description": "Participated in Accelerator round",
+      "source": "https://www.startmate.com/writing/requests-for-startups",
+      "round_id": "amber-electric-2018-startmate-accelerator",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
     },
     {
       "from": "partner:startmate",
@@ -405385,6 +405437,19 @@
     },
     {
       "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2018-startmate-accelerator",
+      "event_on": "2018",
+      "event_on_source": "https://www.startmate.com/writing/why-now-is-the-best-time-to-leap-into-climate-tech",
+      "stage": "Accelerator",
+      "source": "https://www.startmate.com/writing/requests-for-startups",
+      "note": "Startmate names Amber among startups it funded and places it in its 2018 accelerator cohort. Innovation Victoria says the backing helped launch Amber’s first pilots (https://www.innovationvictoria.com/stories/news-and-media/amber-electric-giving-households-smarter-control-of-energy). The cheque size, investment terms and exact date are not verified; do not apply current accelerator terms to 2018.",
+      "participants": [
+        "Startmate"
+      ],
+      "stage_normalised": "Accelerator"
+    },
+    {
+      "startup_id": "startup:amber-electric",
       "id": "amber-electric-2019-seed",
       "event_on": "2019-09",
       "event_on_source": "https://www.amber.com.au/about-us",
@@ -405433,6 +405498,24 @@
     },
     {
       "startup_id": "startup:amber-electric",
+      "id": "amber-electric-2022-series-b-extension",
+      "event_on": "2022-10",
+      "event_on_source": "https://www.startmate.com/writing/october-2022-monthly-update",
+      "stage": "Series B extension",
+      "amount_text": "$13.4 million (currency not explicit in cited disclosures)",
+      "source": "https://www.startmate.com/writing/october-2022-monthly-update",
+      "note": "Startmate reports the $13.4 million raised and the three named investors. Contemporary reporting identifies it as additional to the original 2021 Series B, with Commonwealth Bank and Square Peg leading and NRMA joining (https://www.startupdaily.net/topic/funding/nrma-back-power-retailer-amber-in-13-4-million-series-b/). The closed day and explicit currency are not established by these disclosures.",
+      "lead_investors": [
+        "Commonwealth Bank of Australia",
+        "Square Peg"
+      ],
+      "participants": [
+        "NRMA"
+      ],
+      "stage_normalised": "Series B"
+    },
+    {
+      "startup_id": "startup:amber-electric",
       "id": "amber-electric-2024-series-c",
       "stage": "Series C",
       "announced_on": "2024-01-31",
@@ -405440,7 +405523,7 @@
       "amount": 29000000,
       "currency": "AUD",
       "source": "https://www.nzx.com/announcements/425560",
-      "note": "Gentrack’s exchange release supplies the date, round total, and its separate A$12 million participation, not a second round. Contemporary coverage explicitly describes the whole round in AUD (https://www.reseller.co.nz/article/1308784/gentrack-invests-12m-in-australian-energy-innovator-amber-electric.html). Existing shareholders are not assumed to have participated.",
+      "note": "Gentrack’s exchange release supplies the date, round total, and its separate A$12 million participation, not a second round. Contemporary coverage explicitly describes the whole round in AUD (https://www.reseller.co.nz/article/1308784/gentrack-invests-12m-in-australian-energy-innovator-amber-electric.html). Existing shareholders are not assumed to have participated. Breakthrough Victoria’s own release confirms its reported $4.5 million is included in that same round, not incremental financing (https://assets.breakthroughvictoria.com/assets/INVESTING-TO-LOWER-EMISSIONS-AND-HELP-REDUCE-VICTORIANS%E2%80%99-ENERGY-BILLS.pdf#page=1).",
       "lead_investor": "Gentrack",
       "participants": [
         "Breakthrough Victoria",
@@ -405473,7 +405556,7 @@
       "amount": 45000000,
       "currency": "AUD",
       "source": "https://www.amber.com.au/blog/amber-raises-45m-to-accelerate-global-expansion-of-smart-energy-tech",
-      "note": "Amber identifies the June round and participants. The FY25 Venture Capital Opportunities Fund annual report confirms the Series D and AUD (https://www.venturecapitalopportunitiesfund.com.au/sites/default/files/venture_capital_opportunities_fund_2025_annual_report_-_website_0.pdf#page=5). The fund’s A$10 million contribution is not counted again or confused with Amber’s separate September announcement.",
+      "note": "Amber identifies the June round and participants. The FY25 Venture Capital Opportunities Fund annual report confirms the Series D and AUD (https://www.venturecapitalopportunitiesfund.com.au/sites/default/files/venture_capital_opportunities_fund_2025_annual_report_-_website_0.pdf#page=5). The fund’s A$10 million contribution is not counted again or confused with Amber’s separate September announcement. Innovation Victoria separately confirms Breakthrough Victoria’s $10 million was part of the same round, not another financing event (https://assets.innovationvictoria.com/assets/Breakthrough-Victoria-2026-Annual-Report.pdf#page=30).",
       "lead_investor": "ETF Partners",
       "participants": [
         "Square Peg",
@@ -412240,6 +412323,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Series B extension",
+      "url": "https://www.startmate.com/writing/october-2022-monthly-update",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:amber-electric",
+      "title": "Amber Electric — Accelerator",
+      "url": "https://www.startmate.com/writing/requests-for-startups",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:ambience-healthcare",
       "title": "Ambience Healthcare announces US$243 million Series C",
       "url": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
@@ -415662,6 +415759,7 @@
     "lead_investor 'Coatue' for round revolut-2025-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round uipath-2019-series-d (UiPath) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Commonwealth Bank of Australia' for round amber-electric-2022-series-b-extension (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Creandum' for round capi-money-2025-series-a (Capi Money) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Credo Ventures' for round elevenlabs-2023-pre-seed (ElevenLabs) has no matching partner lead; led_round edge skipped",
     "lead_investor 'D. E. Shaw Ventures' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; led_round edge skipped",
@@ -416460,6 +416558,7 @@
     "participant 'NGS' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
     "participant 'NJF Capital' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'NRFC' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; participated_in edge skipped",
+    "participant 'NRMA' for round amber-electric-2022-series-b-extension (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'NTTVC' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'NX1 Capital' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'NX1 Capital' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
