@@ -2292,6 +2292,17 @@ def _profile_failure_labels(pages):
     return "; ".join(sorted(labels))
 
 
+def _company_brand_logo_host_hold(row):
+    if (row.get("status") != "not_fetched" or row.get("same_host") is not False
+            or row.get("reason") != "External asset host requires separate review"):
+        return False
+    if row.get("kind") in ("structured-logo", "metadata-logo"):
+        return True
+    evidence = row.get("evidence")
+    return (row.get("kind") == "page-logo-image" and isinstance(evidence, dict)
+            and any(evidence.get(key) is True for key in ("home_link", "in_header_or_nav", "in_footer")))
+
+
 def company_logo_review_summary(artifact_dir, data_dir):
     """Route unresolved staged company logos to the existing artifact review."""
     snapshot = load_artifact(artifact_dir, "company-profiles")
@@ -2327,6 +2338,8 @@ def company_logo_review_summary(artifact_dir, data_dir):
             groups["Captured, needs identity and use review"].append((name, captures[0]))
         elif any(r.get("status") == "skipped" for r in assets):
             groups["Candidate fetch did not complete"].append((name, None))
+        elif any(_company_brand_logo_host_hold(r) for r in assets):
+            groups["Logo asset host needs review"].append((name, None))
         elif assets:
             groups["Candidate not fetched"].append((name, None))
         elif any(r.get("kind") != "social-image" for r in home.get("logo_candidates", [])):
@@ -2337,7 +2350,7 @@ def company_logo_review_summary(artifact_dir, data_dir):
              f"Recorded logo plus source: {len(startups)-len(missing)}/{len(startups)} startups in the input graph.",
              "Counts describe observations, not verified marks or live images.", ""]
     for label in ("Captured, needs identity and use review", "Candidate fetch did not complete",
-                  "Candidate not fetched", "Discovered, not staged in this run",
+                  "Logo asset host needs review", "Candidate not fetched", "Discovered, not staged in this run",
                   "No logo candidate observed", "No successful homepage fetch", "Not included in this crawl"):
         rows = groups[label]
         lines.append(f"- {label}: {len(rows)}")
