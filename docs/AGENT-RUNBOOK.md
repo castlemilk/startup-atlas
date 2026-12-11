@@ -1142,3 +1142,19 @@ source context rather than proposing a comparable valuation. The funding
 amount remains a separate observation. An identical legacy proposal is
 not duplicated or silently reclassified. Existing reviewed records and
 the graph's funding-round valuation derivation are unchanged.
+
+### Published valuation label audit (11 December 2026)
+
+Reviewed the eight headline values previously labelled post-money. The
+graph now treats a raw round's stated valuation as announced unless
+separate reviewed evidence explicitly establishes its basis; secondary
+transactions stay separate. Headline valuation and comparable coverage:
+
+| Atlas profile | Verified treatment |
+| --- | --- |
+| Airwallex, Andela, Synthesia | Keep the issuer's announced valuation and date; the disclosures do not explicitly state post-money. Synthesia's planned employee secondary is separate. |
+| Andromeda Robotics, Arkeus | Keep the approximate, historically reported A$100m values without the post-money qualification. |
+| PsiQuantum, Wayve | Preserve explicit post-money evidence. The Queensland Audit Office is the direct evidence for PsiQuantum; Wayve supplies its own. |
+| Culture Amp | Keep the issuer's strict historical lower bound (above US$1.5bn) on the profile rather than ranking it as an exact value. |
+
+This does not rewrite funding amounts, dates, currencies or participants.

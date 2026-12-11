@@ -404,13 +404,19 @@ export function companyContext(graph, entity, currency='USD', marketCaps = [], p
   });
   // Every dated value observation for the company, newest first: round
   // valuations, private-valuation events and market-cap observations.
+  const basisOf = (stage, reviewed = false) => {
+    const label = String(stage || '').toLowerCase();
+    if (label.includes('secondary')) return 'secondary_sale';
+    if (reviewed && /post[- ]money/.test(label)) return 'last_round_post_money';
+    return 'announced_valuation';
+  };
   const valueHistory = [
     ...(graph.funding_rounds || []).filter(round => round.startup_id === entity.id && comparableEvent(round, 'valuation'))
       .map(round => ({date:round.announced_on, amount:round.valuation, currency:round.valuation_currency,
-        label:round.stage || 'Round valuation', basis:'last_round_post_money', source:round.source, approximate:false})),
+        label:round.stage || 'Round valuation', basis:basisOf(round.stage), source:round.source, approximate:false})),
     ...privateValuations.filter(record => record.startup_id === entity.id)
       .map(record => ({date:record.announced_on, amount:record.valuation, currency:record.valuation_currency,
-        label:record.stage || 'Private valuation', basis:'secondary_or_announced', source:record.source, approximate:!!record.approximate})),
+        label:record.stage || 'Private valuation', basis:basisOf(record.stage,true), source:record.source, approximate:!!record.approximate})),
     ...marketCaps.filter(record => record.startup_id === entity.id)
       .map(record => ({date:record.observed_on, amount:record.amount, currency:record.currency,
         label:'Market cap', basis:'listed_market_cap', source:record.source, exchange:record.exchange, ticker:record.ticker, approximate:false})),

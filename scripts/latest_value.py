@@ -90,8 +90,12 @@ def private_events(rounds, private_valuations):
         amount, currency = event.get('valuation'), event.get('valuation_currency')
         when, source = event.get('announced_on'), event.get('source')
         if _sourced(amount, currency, when, source):
+            # Round records have no reviewed pre/post basis.
+            basis = ('secondary_sale' if 'secondary' in (event.get('stage') or '').lower()
+                     else 'announced_valuation')
             events.append({'amount': amount, 'currency': currency, 'date': when,
-                           'basis': 'last_round_post_money', 'source': source,
+                           'basis': basis,
+                           'source': source,
                            'approximate': bool(event.get('approximate', False)),
                            'stage': event.get('stage') or ''})
     seen_ids = set()
@@ -115,7 +119,11 @@ def private_events(rounds, private_valuations):
                        'source': source,
                        'approximate': bool(record.get('approximate', False)),
                        'stage': record['stage']})
-    return sorted(events, key=lambda e: (e['date'], e['amount'], e['source']))
+    # A specifically sourced basis wins a tie with the same unqualified
+    # valuation; URL spelling must not override the reviewed observation.
+    return sorted(events, key=lambda e: (e['date'], e['amount'],
+                                         e['basis'] == 'last_round_post_money',
+                                         e['source']))
 
 
 def _market_cap_ok(record):
