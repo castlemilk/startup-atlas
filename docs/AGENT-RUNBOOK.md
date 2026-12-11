@@ -1158,3 +1158,15 @@ transactions stay separate. Headline valuation and comparable coverage:
 | Culture Amp | Keep the issuer's strict historical lower bound (above US$1.5bn) on the profile rather than ranking it as an exact value. |
 
 This does not rewrite funding amounts, dates, currencies or participants.
+
+### Databricks August 2026 strategic equity
+
+Databricks' 13 August issuer announcement supplies the US$5bn reported
+round, lead, participants and US$190bn valuation; participant counsel
+explicitly confirms both currencies. The dated Form D covers the same
+US$5bn equity offering and lists US$4,999,997,255 sold. Its 12 August
+first sale is not the press date or legal close date. The filing's
+sold amount is evidence for the same round, not incremental capital.
+The July US$188bn fundraising announcement is not a separately verified
+close; later reported fundraising talks do not replace the August value.
+Neither the issuer nor counsel explicitly specifies post-money.
