@@ -131,6 +131,10 @@ STAGE_LESS_SPELLINGS = {
     # JigSpace Boost reinvestment landed in PR #1500 (11 Dec 2026):
     # a follow-on into an accelerator-backed round, stage undisclosed.
     'Boost follow-on (stage undisclosed)',
+    # 5B round added by PR #1520 (11 Dec 2026): the spelling itself
+    # states the stage was undisclosed, exactly like
+    # "Funding round (stage undisclosed)".
+    'Stage undisclosed',
 }
 
 
