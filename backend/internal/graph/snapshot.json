@@ -71629,8 +71629,54 @@
       "founded_year": 2013,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
-      "socials": [],
+      "profile_facts": [
+        {
+          "key": "global-headquarters",
+          "label": "Global headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://5b.co/contact",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "solar-sunshot-2025",
+          "label": "Public manufacturing support (not an equity round)",
+          "value": "ARENA announced up to A$46 million under Solar Sunshot on 21 May 2025 for manufacturing expansion; this is a funding commitment ceiling, not equity proceeds or a payment total.",
+          "source": "https://arena.gov.au/news/homegrown-pioneer-first-project-funded-for-solar-sunshot/",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "socials": [
+        {
+          "label": "LinkedIn (linked by 5B)",
+          "url": "https://www.linkedin.com/company/5baus/",
+          "source": "https://5b.co/",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "label": "YouTube (linked by 5B)",
+          "url": "https://www.youtube.com/channel/UCg2KfR4j06U2IpEEqPJoqtg",
+          "source": "https://5b.co/",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "label": "Instagram (linked by 5B)",
+          "url": "https://www.instagram.com/5b_tech/",
+          "source": "https://5b.co/",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "label": "Facebook (linked by 5B)",
+          "url": "https://www.facebook.com/5Btech/",
+          "source": "https://5b.co/",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "label": "X (linked by 5B)",
+          "url": "https://twitter.com/5B_Tech",
+          "source": "https://5b.co/",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
       "listing": {
         "status": "unknown"
       }
@@ -125238,6 +125284,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:artesian",
+      "to": "startup:5b",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://5b.co/discover/news/5b-closes-aud55-million-series-b-funding",
+      "round_id": "5b-2022-series-b",
+      "validity": {
+        "valid_from": "2022-12-15",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -404062,6 +404134,36 @@
       "note": "The issuer retrospective expressly identifies its 2021 $200 million financing as Series C: https://website.360learning.com/blog/360learning-looop-acquisition/ . Sumeru calls the same event a growth investment and identifies Sumeru, SoftBank Vision Fund 2 and Silver Lake Waterman as co-leads: https://sumeruequity.com/360learning-raises-200-million-from-sumeru-softbank-vision-fund/ . Keep the October 21 issuer announcement date and stable event ID, not the later retrospective publication date. No reviewed source explicitly establishes the currency."
     },
     {
+      "startup_id": "startup:5b",
+      "id": "5b-2020-venture-round",
+      "stage": "Stage undisclosed",
+      "stage_normalised": "Unknown",
+      "announced_on": "2020-07-30",
+      "amount": 8600000,
+      "currency": "USD",
+      "participants": [
+        "The AES Corporation"
+      ],
+      "source": "https://www.prnewswire.com/news-releases/aes-and-5b-accelerating-worlds-transition-to-solar-energy-301102760.html",
+      "note": "AES announced its participation and the full round amount. Its individual investment and the round stage are not established by that announcement."
+    },
+    {
+      "startup_id": "startup:5b",
+      "id": "5b-2022-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2022-12-15",
+      "amount": 55000000,
+      "currency": "AUD",
+      "lead_investor": "The AES Corporation",
+      "participants": [
+        "Artesian",
+        "bp ventures"
+      ],
+      "source": "https://5b.co/discover/news/5b-closes-aud55-million-series-b-funding",
+      "note": "Co-led by The AES Corporation and Artesian. The A$20 million bp ventures investment closed and is included in the A$55 million round total."
+    },
+    {
       "startup_id": "startup:90-seconds",
       "id": "90-seconds-bombora-announcement",
       "stage": "Investment announcement (stage undisclosed)",
@@ -411646,6 +411748,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:5b",
+      "title": "5B — Series B",
+      "url": "https://5b.co/discover/news/5b-closes-aud55-million-series-b-funding",
+      "published_on": "2022-12-15",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:5b",
+      "title": "5B — Stage undisclosed",
+      "url": "https://www.prnewswire.com/news-releases/aes-and-5b-accelerating-worlds-transition-to-solar-energy-301102760.html",
+      "published_on": "2020-07-30",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:90-seconds",
       "title": "90 Seconds — Series B",
       "url": "https://90seconds.com/about/media/press-release/",
@@ -415939,6 +416055,7 @@
     "lead_investor 'Tenacious Ventures' for round goterra-2020-series-a (Goterra) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tencent Holdings' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tencent' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'The AES Corporation' for round 5b-2022-series-b (5B) has no matching partner lead; led_round edge skipped",
     "lead_investor 'The Westly Group' for round attotude-2026-series-c (AttoTude) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Tiger Global' for round ankorstore-2021-series-b (Ankorstore) has no matching partner lead; led_round edge skipped",
@@ -416861,6 +416978,7 @@
     "participant 'Tenmile' for round carina-biotech-2022-first-close (Carina Biotech) has no matching partner lead; participated_in edge skipped",
     "participant 'Tesi' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
     "participant 'Thayer Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
+    "participant 'The AES Corporation' for round 5b-2020-venture-round (5B) has no matching partner lead; participated_in edge skipped",
     "participant 'The Eights' for round uluu-2021-pre-seed (ULUU) has no matching partner lead; participated_in edge skipped",
     "participant 'The Melt' for round mga-thermal-2021-08-financing (MGA Thermal) has no matching partner lead; participated_in edge skipped",
     "participant 'The Techshop' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
@@ -416971,6 +417089,7 @@
     "participant 'Zigg Capital' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Zigg Capital' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Zoom Ventures' for round anthropic-2023-series-c (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'bp ventures' for round 5b-2022-series-b (5B) has no matching partner lead; participated_in edge skipped",
     "participant 'coparion' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'coparion' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Żabka Group' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped"
