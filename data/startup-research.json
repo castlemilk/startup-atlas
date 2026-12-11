@@ -67473,7 +67473,78 @@
       "name": "Figma",
       "reviewed_at": "2026-12-08",
       "source": "https://a16z.com/announcement/investing-in-figma-the-decade-of-design/",
-      "website": "https://www.figma.com"
+      "website": "https://www.figma.com",
+      "funding_rounds": [
+        {
+          "id": "figma-2020-series-d",
+          "stage": "Series D",
+          "announced_on": "2020-04-30",
+          "amount_text": "$50 million",
+          "source": "https://www.figma.com/blog/figmas-series-d-round/",
+          "lead_investor": "Andreessen Horowitz",
+          "participants": [
+            "Index Ventures",
+            "Greylock",
+            "Kleiner Perkins",
+            "Sequoia Capital",
+            "Founders Fund",
+            "Durable Capital Partners"
+          ],
+          "note": "The issuer’s announcement says $50 million but does not spell out the dollar currency or give a company valuation. The reported amount is shown without normalizing currency.",
+          "stage_normalised": "Series D"
+        },
+        {
+          "id": "figma-2021-series-e",
+          "stage": "Series E",
+          "announced_on": "2021-06-24",
+          "event_on": "2021-06-23",
+          "event_on_source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987821000003/xslFormDX08/primary_doc.xml",
+          "amount": 189589762,
+          "currency": "USD",
+          "source": "https://www.figma.com/blog/figmas-series-e/",
+          "lead_investor": "Durable Capital Partners",
+          "participants": [
+            "Counterpoint Global (Morgan Stanley)",
+            "Index Ventures",
+            "Greylock",
+            "Kleiner Perkins",
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ],
+          "note": "The issuer reports the Series E and names participants. The corresponding 1 July Form D records US$189,589,762 in equity sold of US$200 million offered; the chart uses the amount sold as of that filing, not the offering ceiling or final lifetime proceeds. The 23 June date is first sale, not a legal close date. Neither source confirms a valuation.",
+          "stage_normalised": "Series E"
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "series-e-sec-offering",
+          "label": "Series E filing",
+          "value": "The 1 July 2021 Form D reports US$189,589,762 sold of US$200 million offered, with US$10,410,238 remaining. The filing records 23 June as the first sale, not a closing date.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987821000003/xslFormDX08/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2024-secondary-tender",
+          "label": "2024 secondary tender",
+          "value": "The IPO prospectus records approximately US$566.7 million as the total purchase price of shares tendered in the 2024 transaction. It is separate from the company’s fundraising rounds.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000162828025037014/figma424b4.htm",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2025-ipo-primary-net-proceeds",
+          "label": "IPO close · 1 August 2025",
+          "value": "Figma reported US$393.1 million in net proceeds after underwriting discounts and commissions, before its offering expenses. This is separate from proceeds paid to selling stockholders.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2025-ipo-selling-stockholders",
+          "label": "IPO pricing · selling stockholders",
+          "value": "At pricing, 24,464,423 of the 36,937,080 shares in the base offering were offered by existing stockholders. Figma did not receive their proceeds. The pricing announcement also identifies a separate seller-only over-allotment option.",
+          "source": "https://investor.figma.com/news-events/news/news-details/2025/Figma-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+          "reviewed_at": "2026-12-11"
+        }
+      ]
     },
     {
       "description": "Figure 1 is a Toronto-based online networking and case-collaboration platform for healthcare professionals, often described as an 'Instagram for doctors', on which verified clinicians share and discuss de-identified medical images and patient cases for peer consultation and medical education. It was acquired by Physician's Weekly in February 2024 and now operates under the Formedics parent company, retaining the Figure 1 brand.",
