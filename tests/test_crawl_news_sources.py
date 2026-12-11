@@ -1239,6 +1239,31 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.cedar.com/press'},
     {'id': 'circleci-news', 'name': 'CircleCI',
      'url': 'https://circleci.com/newsroom/'},
+    # Fifty-ninth #82 expansion, verified live on 2026-12-11
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): ClassPass's Press
+    # category listing (/blog/category/press-releases/,
+    # "Press - ClassPass Blog") is a single first-party listing
+    # of dated ClassPass press releases, current to its 9 Sep
+    # 2026 Overture Global Entertainment expansion release.
+    # Clearco's Press Releases listing (/press-release,
+    # "Explore the Latest from Clearco" — product launches,
+    # funding updates and company milestones) is a single
+    # first-party listing of dated Clearco releases, current
+    # to its 23 Sep 2025 growth-funding-suite release.
+    # Cityblock Health and CloudBees were checked and
+    # deliberately not added: Cityblock's /media press room
+    # mixes third-party "Cityblock in the News" coverage in
+    # with its own press releases, and CloudBees' /newsroom
+    # is a press-and-recognition page of awards and media
+    # assets with no press-release listing. Candidates from
+    # these sources stay review-only and unattributed until
+    # article evidence matches, per the existing frontier
+    # tests.
+    {'id': 'classpass-news', 'name': 'ClassPass',
+     'url': 'https://classpass.com/blog/category/press-releases/'},
+    {'id': 'clearco-news', 'name': 'Clearco',
+     'url': 'https://www.clear.co/press-release'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
