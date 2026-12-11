@@ -527,6 +527,17 @@ ISSUER_UNNAMED_CLOSE_WITH_VALUATION = {
 }
 
 
+# Signed agreements are evidence for review, not proof of close or proceeds.
+# Bind the release's full opening paragraph and shorter captured spans.
+ISSUER_SIGNED_ROUND_AGREEMENTS = {
+    'https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity': ('stripe', {
+        '618188210ec0681a141d2f52259faa22c943c952892b20706e696b3850224d68',
+        'db0421cdb41cc22b8082bad8f444e1835d98d4cd42565ee9b6a3183295a12b5e',
+        'ef0df963d382aaa6ed08bccdd3745b0a9bc7128608bc650ba997468194206ab3',
+    }),
+}
+
+
 # A standalone first-person sentence on the already-cited round page can
 # describe a company valuation, not a new funding event. Preserve the
 # qualifier for review without extracting a numeric amount or date.
@@ -1999,6 +2010,12 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and (bucket == 'unmatched' or (bucket == 'context' and signals == ['valuation']))
                         and digest(' '.join(excerpt.split()).encode()) in unnamed_close[1]):
                     bucket, signals = 'round_lead', ['round_mention', 'valuation', 'issuer_unnamed_round']
+                signed_agreement = ISSUER_SIGNED_ROUND_AGREEMENTS.get(url) if issuer_excerpt else None
+                if (signed_agreement and signed_agreement[0] in names
+                        and (bucket == 'unmatched' or (bucket == 'context'
+                             and signals in (['valuation'], ['valuation', 'backing_context'])))
+                        and digest(' '.join(excerpt.split()).encode()) in signed_agreement[1]):
+                    bucket, signals = 'round_lead', ['round_mention', 'valuation', 'issuer_signed_round_agreement']
                 uipath = UIPATH_SERIES_C_DISCLOSURES.get(url) if issuer_excerpt else None
                 if (bucket == 'context' and signals == ['valuation', 'backing_context'] and uipath
                         and 'uipath' in names and host == 'ir.uipath.com'

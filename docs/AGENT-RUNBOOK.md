@@ -1176,3 +1176,13 @@ paragraph as a review lead with a separate valuation signal. The July
 term-sheet excerpt and the nearby revenue figure do not become funding
 leads. This matching rule adds no requests, stage assignment, extracted
 amount or public data writes.
+
+### Stripe Series I agreement versus employee tender
+
+The 2023 Stripe issuer release announced a signed Series I agreement, not
+a confirmed closing or exact gross proceeds. Its partial excerpt and full
+opening paragraph previously replayed as unmatched or valuation/backing
+context. The exact issuer, URL and saved text now yield a review lead
+marked as a signed agreement. The Form D/A is separate evidence of sales.
+Stripe’s 2026 employee tender remains valuation/secondary context, not a
+round lead. No new fetch, extracted amount or published data changes.
