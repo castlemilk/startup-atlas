@@ -121977,8 +121977,31 @@
           "value": "Stripe was founded as /dev/payments in 2010. Contrary Research's founding history records that the Collison brothers' venture was then known as /dev/payments and was renamed Stripe because Delaware does not permit leading slashes in corporation names and the name needed to work for the banks it partnered with.",
           "source": "https://research.contrary.com/report/stripe",
           "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "series-i-equity-filing",
+          "label": "Series I equity filing",
+          "value": "The May 2023 amended Form D records US$6,869,866,984 in equity sold and US$0 remaining, with the first sale on 15 March. This is the same Series I, not a separate financing.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2026-employee-tender",
+          "label": "February 2026 tender offer",
+          "value": "Stripe announced signed employee tender agreements at a US$159 billion valuation, alongside a planned share repurchase. This is a tender-offer valuation, not new funding or confirmation that the tender closed.",
+          "source": "https://stripe.com/newsroom/news/stripe-2025-update",
+          "reviewed_at": "2026-12-11"
         }
       ],
+      "latest_value": {
+        "amount": 159000000000,
+        "currency": "USD",
+        "as_of": "2026-02-24",
+        "basis": "announced_valuation",
+        "approximate": false,
+        "source": "https://stripe.com/newsroom/news/stripe-2025-update",
+        "amount_usd": 159000000000
+      },
       "listing": {
         "status": "unknown"
       },
@@ -125424,6 +125447,32 @@
     },
     {
       "from": "partner:andreessen-horowitz",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
       "to": "startup:wise",
       "kind": "led_round",
       "description": "Led Series C round",
@@ -125951,6 +126000,32 @@
       "round_id": "revolut-2026-secondary",
       "validity": {
         "valid_from": "2026-11-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:baillie-gifford",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -130253,6 +130328,32 @@
       "stale": false
     },
     {
+      "from": "partner:founders-fund",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:galvanizer",
       "to": "startup:crusoe-energy",
       "kind": "participated_in",
@@ -130673,6 +130774,32 @@
       "round_id": "bugcrowd-2024-growth",
       "validity": {
         "valid_from": "2024-02-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:general-catalyst",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -142449,6 +142576,32 @@
       "round_id": "databricks-2026-08-strategic",
       "validity": {
         "valid_from": "2026-08-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:thrive-capital",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -411524,6 +411677,32 @@
       ]
     },
     {
+      "startup_id": "startup:stripe",
+      "id": "stripe-2023-series-i",
+      "stage": "Series I",
+      "announced_on": "2023-03-15",
+      "event_on": "2023-03-15",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+      "amount": 6869866984,
+      "currency": "USD",
+      "valuation": 50000000000,
+      "valuation_currency": "USD",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "participants": [
+        "Andreessen Horowitz",
+        "Baillie Gifford",
+        "Founders Fund",
+        "General Catalyst",
+        "MSD Partners",
+        "Thrive Capital",
+        "GIC",
+        "Goldman Sachs Asset and Wealth Management",
+        "Temasek"
+      ],
+      "note": "Gross proceeds from new equity, not capital retained for operations. Stripe announced more than US$6.5 billion for employee liquidity and related withholding taxes; its amended Form D reports US$6,869,866,984 in securities sold. The filing gives the first sale date, not the closing date. The US$50 billion valuation has no explicit pre- or post-money label.",
+      "stage_normalised": "Unknown"
+    },
+    {
       "startup_id": "startup:strongroom-ai",
       "id": "strongroom-ai-2020-seed",
       "stage": "Seed",
@@ -415942,6 +416121,13 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:stripe",
+      "title": "Stripe — Series I",
+      "url": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "published_on": "2023-03-15",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:strongroom-ai",
       "title": "Strongroom AI — Seed",
       "url": "https://brand.com/brandpedia/strong-room-technology-pty-ltd-australia",
@@ -417024,6 +417210,7 @@
     "participant 'GIC' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'GIC' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'GIC' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
+    "participant 'GIC' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'GS Futures' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'GS Futures' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
@@ -417050,6 +417237,7 @@
     "participant 'Global Founders Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi Partners' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Goldman Sachs Asset and Wealth Management' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2018-growth-debt (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2018-growth-equity (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
@@ -417224,6 +417412,7 @@
     "participant 'MGX' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'MMC Ventures' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'MPower Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'MSD Partners' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Bank' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Madrona Venture Group' for round uipath-2018-series-c-extension (UiPath) has no matching partner lead; participated_in edge skipped",
@@ -417562,6 +417751,7 @@
     "participant 'Temasek' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Temasek' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'Tenacious Ventures' for round goterra-2023-bridge (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent Holdings' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
