@@ -5370,6 +5370,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:alex-zaccaria",
+      "canonical_id": "person:alex-zaccaria",
+      "aliases": [],
+      "kind": "person",
+      "name": "Alex Zaccaria",
+      "source": "https://linktr.ee/about",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:alexander-c-kemper",
       "canonical_id": "person:alexander-c-kemper",
       "aliases": [],
@@ -8624,6 +8635,17 @@
       "kind": "person",
       "name": "Anthony Yim",
       "source": "https://goldsky.com/case-studies/artemis-analytics-goldsky",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:anthony-zaccaria",
+      "canonical_id": "person:anthony-zaccaria",
+      "aliases": [],
+      "kind": "person",
+      "name": "Anthony Zaccaria",
+      "source": "https://linktr.ee/about",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -48173,6 +48195,17 @@
       "kind": "person",
       "name": "Nick Holroyd-Doveton",
       "source": "https://www.mercia.co.uk/entrepreneurs-secure-npif-ii-backing-for-new-venture-to-reshape-hospitality-recruitment/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:nick-humphreys",
+      "canonical_id": "person:nick-humphreys",
+      "aliases": [],
+      "kind": "person",
+      "name": "Nick Humphreys",
+      "source": "https://linktr.ee/about",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -109799,6 +109832,13 @@
           "value": "Jobs for NSW MVP grant: $25,000 as disclosed, announced 14 November 2017; no equity stake.",
           "source": "https://dovetail.com/blog/dovetail-awarded-startup-grant/",
           "reviewed_at": "2026-12-10"
+        },
+        {
+          "key": "series-a-2022-valuation-lower-bound",
+          "label": "January 2022 Series A valuation lower bound",
+          "value": "Dovetail reported a valuation above US$700 million on 20 January 2022, alongside its US$63 million Series A. The exact valuation and pre-money versus post-money basis were not specified. The disclosed minimum is not a point estimate or a current valuation.",
+          "source": "https://dovetail.com/blog/series-a/",
+          "reviewed_at": "2026-12-11"
         }
       ],
       "socials": [
@@ -111988,6 +112028,13 @@
           "value": "Sydney, Australia",
           "source": "https://employmenthero.com/en-ca/wp-content/uploads/sites/6/2026/01/Employment-Hero-Modern-Slavery-Statement.pdf#page=3",
           "reviewed_at": "2026-12-10"
+        },
+        {
+          "key": "series-f-primary-capital-2023",
+          "label": "Series F primary capital",
+          "value": "SEEK reported A$125 million of primary capital in Employment Hero’s October 2023 Series F, compared with the A$263 million total announced. The October 2023 round valuation is separate; the investor slide does not specify the equity percentage purchased.",
+          "source": "https://au.seek.com/content/media/FY2026-Half-Year-Results-Presentation.pdf#page=41",
+          "reviewed_at": "2026-12-11"
         }
       ],
       "socials": [
@@ -112016,6 +112063,17 @@
           "reviewed_at": "2026-12-10"
         }
       ],
+      "latest_value": {
+        "amount": 2000000000,
+        "currency": "AUD",
+        "as_of": "2023-10-23",
+        "basis": "announced_valuation",
+        "approximate": true,
+        "source": "https://employmenthero.com/blog/series-f-raises-263-million/",
+        "amount_usd": 1324000000,
+        "fx_rate": 0.662,
+        "fx_date": "2026-11-21"
+      },
       "listing": {
         "status": "unknown"
       }
@@ -120283,10 +120341,17 @@
         },
         {
           "key": "valuation-2022-06",
-          "label": "Valuation, June 2022",
-          "value": "Over US$2 billion at the funding round closed in May 2022 and announced 9 June 2022, as stated in Go1's own announcement; SiliconANGLE reported the same figure. The mark is recorded as an approximate private valuation in data/treemap-evidence.json. No later priced valuation has been published by a credible source.",
-          "source": "https://www.go1.com/blog/go1-secures-fresh-support-after-year-of-record-growth",
-          "reviewed_at": "2026-11-28"
+          "label": "June 2022 valuation lower bound",
+          "value": "Go1 disclosed a valuation above US$2 billion when it announced the round on 6 June 2022. The round closed in May; Go1’s website and its transaction counsel published follow-ups on 9 June. This is a lower bound, not an exact valuation, a stated pre-money or post-money figure, or a current mark.",
+          "source": "https://www.omm.com/news/press-releases/o-melveny-represents-go1-in-latest-funding-round/",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "valuation-2023-05-reported",
+          "label": "Reported May 2023 valuation",
+          "value": "The Australian Financial Review reported roughly US$2.4 billion (A$3.5 billion) for Go1 after its May 2023 equity financing, in coverage republished by investor OIF Ventures. Go1’s CEO confirmed a higher valuation but did not state the figure. This is a reported historical estimate, not the Blinkist acquisition price or a ranked valuation.",
+          "source": "https://www.oifventures.com.au/insights/queensland-unicorn-buys-german-start-up-star-in-biggest-deal-yet",
+          "reviewed_at": "2026-12-11"
         }
       ],
       "socials": [
@@ -120303,15 +120368,6 @@
           "reviewed_at": "2026-12-01"
         }
       ],
-      "latest_value": {
-        "amount": 2000000000,
-        "currency": "USD",
-        "as_of": "2022-06-09",
-        "basis": "last_round_post_money",
-        "approximate": true,
-        "source": "https://www.go1.com/blog/go1-secures-fresh-support-after-year-of-record-growth",
-        "amount_usd": 2000000000
-      },
       "listing": {
         "status": "unknown"
       }
@@ -121426,6 +121482,41 @@
       "website": "https://www.levur.com.au",
       "source": "https://www.mseq.vc/portfolio/levur",
       "founded_year": 2023,
+      "listing": {
+        "status": "unknown"
+      }
+    },
+    {
+      "id": "startup:linktree",
+      "canonical_id": "startup:linktree",
+      "aliases": [],
+      "kind": "startup",
+      "name": "Linktree",
+      "summary": "Link-in-bio platform that brings a creator or business’s links, content and sales tools together on one page.",
+      "website": "https://linktr.ee/",
+      "source": "https://linktr.ee/about",
+      "founded_year": 2016,
+      "logo": "",
+      "logo_source": "",
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Australia",
+          "source": "https://linktr.ee/about",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "socials": [],
+      "latest_value": {
+        "amount": 1300000000,
+        "currency": "USD",
+        "as_of": "2022-03-16",
+        "basis": "announced_valuation",
+        "approximate": false,
+        "source": "https://www.prnewswire.com/news-releases/linktree-raises-110-million-usd-led-by-index-and-coatue-to-power-next-phase-of-growth-for-creators-consumers-and-brands-301503884.html",
+        "amount_usd": 1300000000
+      },
       "listing": {
         "status": "unknown"
       }
@@ -125632,6 +125723,84 @@
       "round_id": "kimia-2026-seed-announcement",
       "validity": {
         "valid_from": "2026-04-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:linktree",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://www.insightpartners.com/ideas/linktree-raises-us10-7-million-series-a-led-by-insight-partners-and-airtree-ventures/",
+      "round_id": "linktree-2020-series-a",
+      "validity": {
+        "valid_from": "2020-10-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:linktree",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://linktr.ee/blog/linktree-raises-45m-to-connect-people-directly-with-the-creators-and-brands-they-love-au",
+      "round_id": "linktree-2021-series-b",
+      "validity": {
+        "valid_from": "2021-03-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:airtree",
+      "to": "startup:linktree",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.prnewswire.com/news-releases/linktree-raises-110-million-usd-led-by-index-and-coatue-to-power-next-phase-of-growth-for-creators-consumers-and-brands-301503884.html",
+      "round_id": "linktree-2022-series-c",
+      "validity": {
+        "valid_from": "2022-03-16",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -132408,6 +132577,58 @@
       "round_id": "culture-amp-2015-series-a",
       "validity": {
         "valid_from": "2015-03-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:linktree",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://linktr.ee/blog/linktree-raises-45m-to-connect-people-directly-with-the-creators-and-brands-they-love-au",
+      "round_id": "linktree-2021-series-b",
+      "validity": {
+        "valid_from": "2021-03-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:linktree",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.prnewswire.com/news-releases/linktree-raises-110-million-usd-led-by-index-and-coatue-to-power-next-phase-of-growth-for-creators-consumers-and-brands-301503884.html",
+      "round_id": "linktree-2022-series-c",
+      "validity": {
+        "valid_from": "2022-03-16",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -158531,6 +158752,83 @@
       }
     },
     {
+      "from": "person:alex-zaccaria",
+      "to": "person:anthony-zaccaria",
+      "kind": "co_founder",
+      "description": "Co-founder of Linktree",
+      "source": "https://linktr.ee/about",
+      "startup_id": "startup:linktree",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alex-zaccaria",
+      "to": "person:nick-humphreys",
+      "kind": "co_founder",
+      "description": "Co-founder of Linktree",
+      "source": "https://linktr.ee/about",
+      "startup_id": "startup:linktree",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:alex-zaccaria",
+      "to": "startup:linktree",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://linktr.ee/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:alexander-c-kemper",
       "to": "startup:c2fo",
       "kind": "founded",
@@ -174971,6 +175269,57 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:anthony-zaccaria",
+      "to": "person:nick-humphreys",
+      "kind": "co_founder",
+      "description": "Co-founder of Linktree",
+      "source": "https://linktr.ee/about",
+      "startup_id": "startup:linktree",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:anthony-zaccaria",
+      "to": "startup:linktree",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://linktr.ee/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -344906,6 +345255,31 @@
       }
     },
     {
+      "from": "person:nick-humphreys",
+      "to": "startup:linktree",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://linktr.ee/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:nick-kluger",
       "to": "startup:dorado-motorsports",
       "kind": "founded",
@@ -413012,7 +413386,7 @@
       "id": "employment-hero-2023-series-f",
       "stage": "Series F",
       "source": "https://employmenthero.com/blog/series-f-raises-263-million/",
-      "note": "Issuer explicitly identifies A$263 million as the Series F. Announcement date is that on the linked issuer page. Cumulative funding and valuation are not additional events.",
+      "note": "Employment Hero announced an A$263 million Series F on 23 October 2023. SEEK later reported A$125 million of primary capital within the A$263 million total (H1 FY2026 results, slide 41). The plotted amount is primary capital only; the headline total, cumulative funding and valuation are not another round.",
       "stage_normalised": "Series F",
       "announced_on": "2023-10-23",
       "lead_investor": "TCV",
@@ -413022,8 +413396,9 @@
         "SEEK",
         "OneVentures"
       ],
-      "amount": 263000000,
-      "currency": "AUD"
+      "amount": 125000000,
+      "currency": "AUD",
+      "amount_text": "A$125 million primary within the announced A$263 million total"
     },
     {
       "startup_id": "startup:ena-respiratory",
@@ -413573,6 +413948,60 @@
         "Skip Capital"
       ],
       "note": "Kimia announced the financing on 7 April 2026. Airtree’s portfolio dates its seed partnership to 2025; Blackbird’s portfolio lists its investment year as 2026. These statements do not establish a close date, separate financing events or the currency."
+    },
+    {
+      "startup_id": "startup:linktree",
+      "id": "linktree-2020-series-a",
+      "stage": "Series A",
+      "announced_on": "2020-10-26",
+      "amount": 10700000,
+      "currency": "USD",
+      "source": "https://www.insightpartners.com/ideas/linktree-raises-us10-7-million-series-a-led-by-insight-partners-and-airtree-ventures/",
+      "note": "The lead investor published the US$10.7 million Series A announcement on 26 October 2020. No valuation is stated.",
+      "stage_normalised": "Series A",
+      "lead_investors": [
+        "Insight Partners",
+        "AirTree Ventures"
+      ]
+    },
+    {
+      "startup_id": "startup:linktree",
+      "id": "linktree-2021-series-b",
+      "stage": "Series B",
+      "announced_on": "2021-03-26",
+      "amount": 45000000,
+      "currency": "USD",
+      "source": "https://linktr.ee/blog/linktree-raises-45m-to-connect-people-directly-with-the-creators-and-brands-they-love-au",
+      "note": "The issuer release carries a 26 March 2021 Sydney dateline; the page header displays 25 March. This is the disclosed local announcement date, not a legal close date. No valuation is stated.",
+      "stage_normalised": "Series B",
+      "lead_investors": [
+        "Index Ventures",
+        "Coatue"
+      ],
+      "participants": [
+        "AirTree Ventures",
+        "Insight Partners"
+      ]
+    },
+    {
+      "startup_id": "startup:linktree",
+      "id": "linktree-2022-series-c",
+      "stage": "Series C",
+      "announced_on": "2022-03-16",
+      "amount": 110000000,
+      "currency": "USD",
+      "source": "https://www.prnewswire.com/news-releases/linktree-raises-110-million-usd-led-by-index-and-coatue-to-power-next-phase-of-growth-for-creators-consumers-and-brands-301503884.html",
+      "note": "The issuer’s contemporaneous release specifies US$110 million raised at a US$1.3 billion valuation; the company About page identifies this as Series C. Neither source specifies formal pre-money versus post-money basis. The disclosed valuation is historical, not current.",
+      "stage_normalised": "Series C",
+      "lead_investors": [
+        "Index Ventures",
+        "Coatue"
+      ],
+      "participants": [
+        "AirTree Ventures",
+        "Insight Partners",
+        "Greenoaks Capital"
+      ]
     },
     {
       "startup_id": "startup:loam-bio",
@@ -418154,6 +418583,27 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:linktree",
+      "title": "Linktree — Series B",
+      "url": "https://linktr.ee/blog/linktree-raises-45m-to-connect-people-directly-with-the-creators-and-brands-they-love-au",
+      "published_on": "2021-03-26",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:linktree",
+      "title": "Linktree — Series A",
+      "url": "https://www.insightpartners.com/ideas/linktree-raises-us10-7-million-series-a-led-by-insight-partners-and-airtree-ventures/",
+      "published_on": "2020-10-26",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:linktree",
+      "title": "Linktree — Series C",
+      "url": "https://www.prnewswire.com/news-releases/linktree-raises-110-million-usd-led-by-index-and-coatue-to-power-next-phase-of-growth-for-creators-consumers-and-brands-301503884.html",
+      "published_on": "2022-03-16",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:loam-bio",
       "title": "CEFC announces participation in Soil Carbon Company’s A$10 million capital raise",
       "url": "https://www.cefc.com.au/media/media-release/cefc-backs-biotech-start-up-to-lift-soil-organic-carbon-and-boost-farm-productivity/",
@@ -419213,6 +419663,8 @@
     "lead_investor 'Clean Energy Finance Corporation' for round sundrive-2022-series-a (SunDrive) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Coatue' for round linktree-2021-series-b (Linktree) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Coatue' for round linktree-2022-series-c (Linktree) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round revolut-2024-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round revolut-2025-secondary (Revolut) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round uipath-2019-series-d (UiPath) has no matching partner lead; led_round edge skipped",
@@ -419279,6 +419731,7 @@
     "lead_investor 'Inovia Capital' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round employment-hero-2021-series-e (Employment Hero) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Insight Partners' for round linktree-2020-series-a (Linktree) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Investec Emerging Companies' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Jaan Tallinn' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Jeito Capital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; led_round edge skipped",
@@ -419805,6 +420258,7 @@
     "participant 'Great Oaks Venture Capital' for round affinity-2017-series-a (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Great Southern Bank' for round constantinople-2023-seed (Constantinople) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks Capital' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
+    "participant 'Greenoaks Capital' for round linktree-2022-series-c (Linktree) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Greenoaks' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Growth Equity at Goldman Sachs Alternatives' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
@@ -419887,6 +420341,8 @@
     "participant 'Insight Partners' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round employment-hero-2023-series-f (Employment Hero) has no matching partner lead; participated_in edge skipped",
+    "participant 'Insight Partners' for round linktree-2021-series-b (Linktree) has no matching partner lead; participated_in edge skipped",
+    "participant 'Insight Partners' for round linktree-2022-series-c (Linktree) has no matching partner lead; participated_in edge skipped",
     "participant 'Insignia' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'International Finance Corporation' for round blablacar-2022-ifc-convertible-notes (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
