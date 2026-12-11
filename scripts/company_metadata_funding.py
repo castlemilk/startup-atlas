@@ -1833,6 +1833,27 @@ def issuer_partial_close_pending_approval(excerpt, names):
     return Decimal('0') < Decimal(partial['completed']) < Decimal(entity['announced'])
 
 
+JIGSPACE_HYPERDRIVE_URL = 'https://moonshotspace.co/2018/10/mission-accomplished-hyperdrive-cohort-1/'
+JIGSPACE_HYPERDRIVE_TERMS = 'dbe6ef876af927e593f46759ec7f2bdc29a93c829e8bf6ba6c8233e080abf369'
+
+
+def retain_jigspace_hyperdrive_context(observations, host, names):
+    if host != 'www.jig.com' or 'jigspace' not in names:
+        return
+    # The cohort terms do not name a company in the same sentence. Require
+    # the exact publisher's named heading in the same dated capture batch.
+    saved = [
+        o for o in observations
+        if o['url'] == JIGSPACE_HYPERDRIVE_URL and o['acquisition'] == 'page_excerpt'
+        and not o.get('dates') and 'coverage_listing' not in o
+    ]
+    member_days = {o['retrieved_on'] for o in saved if ' '.join(o['excerpt'].split()) == 'JigSpace'}
+    for observation in saved:
+        if (observation['bucket'] == 'unmatched' and observation['retrieved_on'] in member_days
+                and digest(' '.join(observation['excerpt'].split()).encode()) == JIGSPACE_HYPERDRIVE_TERMS):
+            observation.update(bucket='context', signals=['accelerator_cohort_safe_context'])
+
+
 def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_articles=None):
     if not isinstance(captures, list) or len(captures) > 32:
         raise ValueError('Expected at most 32 saved captures per company')
@@ -2023,6 +2044,8 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
 
     results = []
     for url, observations in documents.items():
+        if url == site_url(JIGSPACE_HYPERDRIVE_URL):
+            retain_jigspace_hyperdrive_context(observations.values(), host, names)
         ordered = sorted(observations.values(), key=lambda item: (
             BUCKETS.index(item['bucket']), item['acquisition'] == 'search_result', observation_key(item),
         ))
