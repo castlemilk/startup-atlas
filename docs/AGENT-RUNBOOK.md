@@ -118,6 +118,15 @@ announcement, a search snippet, a paraphrase or altered wording cannot
 inherit that match. This does not name the accelerator as a participant,
 infer a currency or create a second event for the reviewed Series B extension.
 
+[Moonshot's 2018 Hyperdrive report](https://moonshotspace.co/2018/10/mission-accomplished-hyperdrive-cohort-1/)
+puts JigSpace's cohort heading and the per-company SAFE in separate text
+blocks. A replay can keep the terms as context only when both exact saved
+page excerpts come from that source and retrieval day for the reviewed
+JigSpace identity. Other cohort members, broader snippets, and a terms
+excerpt alone do not match. No source is seeded or fetched by the rule.
+The report does not establish a distinct event from Rampersand's 2018
+backing, the legal investor, or a closing date.
+
 ### Cumulative funding milestones with an included injection
 
 The [Bioptimus issuer announcement](https://www.bioptimus.com/news/bioptimus-hits-76m-funding)
