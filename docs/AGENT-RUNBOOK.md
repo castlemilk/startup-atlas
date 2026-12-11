@@ -1106,3 +1106,15 @@ not enter the new group. Amber Electric's saved navigation markup replays
 one such hold while preserving the existing capture, fetch-failure and
 missing-homepage dispositions. The summary does not print candidate URLs,
 approve a source, fetch bytes, or alter the publication gate.
+
+### Investor-announced round total versus cheque
+
+[AES's July 2020 release](https://www.prnewswire.com/news-releases/aes-and-5b-accelerating-worlds-transition-to-solar-energy-301102760.html)
+reports 5B's round total and AES's participation. The saved passage and its
+reduced opening were previously kept only as generic backing. Offline replay
+now returns one round review lead for the exact investor document, reviewed
+company name and host, and excerpt digests. It does not extract an amount,
+date, stage or investor cheque, and it cannot write the catalogue. 5B's
+Series B stays a single review lead and the separately sourced Solar Sunshot
+programme excerpt is not promoted to equity. No new source access or live
+crawl is enabled.
