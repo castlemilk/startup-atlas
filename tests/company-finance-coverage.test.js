@@ -510,3 +510,26 @@ test('Cohere charts sourced proceeds without treating the Series E target as mon
   assert.ok(!comparableEvent(seriesE, 'funding'));
   assert.ok(!rounds.some(round => [7_000_000_000, 35_700_000_000].includes(round.amount)));
 });
+
+test('Databricks keeps the August equity round, filing and valuation distinct', () => {
+  const g = JSON.parse(readFileSync('data/graph.json', 'utf8'));
+  const profile = g.entities.find(entity => entity.id === 'startup:databricks');
+  const events = g.funding_rounds.filter(event => event.startup_id === profile.id);
+  assert.equal(events.length, 1);
+  const [event] = events;
+  assert.equal(event.announced_on, '2026-08-13');
+  assert.equal(event.event_on, '2026-08-12');
+  assert.match(event.event_on_source, /000158746826000002/);
+  assert.equal(event.lead_investor, 'Coatue');
+  assert.ok(event.participants.includes('Sixth Street Growth'));
+  assert.equal(event.amount, 5e9);
+  assert.equal(event.currency, 'USD');
+  assert.equal(event.valuation, 190e9);
+  assert.equal(event.valuation_currency, 'USD');
+  assert.equal(profile.latest_value.amount, 190e9);
+  assert.equal(profile.latest_value.basis, 'announced_valuation');
+  assert.equal(companyFigure(g,profile,'funding','USD').value, 5e9);
+  assert.equal(companyFigure(g,profile,'valuation','USD').value, 190e9);
+  assert.ok(profile.profile_facts.some(fact => fact.key === 'strategic-2026-sec-equity'
+    && fact.value.includes('US$4,999,997,255')));
+});

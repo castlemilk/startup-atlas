@@ -58273,7 +58273,66 @@
       "name": "Databricks",
       "reviewed_at": "2026-12-08",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.databricks.com"
+      "website": "https://www.databricks.com",
+      "funding_rounds": [
+        {
+          "id": "databricks-2026-08-strategic",
+          "stage": "Strategic funding",
+          "announced_on": "2026-08-13",
+          "event_on": "2026-08-12",
+          "event_on_source": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml",
+          "amount": 5000000000,
+          "currency": "USD",
+          "valuation": 190000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+          "lead_investor": "Coatue",
+          "participants": [
+            "Blackstone",
+            "MGX",
+            "Accounts advised by T. Rowe Price Associates, Inc. and T. Rowe Price Investment Management, Inc.",
+            "Sixth Street Growth",
+            "BOND",
+            "Clearlake Capital",
+            "Point72",
+            "Premji Invest",
+            "TPG",
+            "Andreessen Horowitz",
+            "Dragoneer",
+            "Fidelity Management & Research Company",
+            "Franklin Templeton",
+            "GIC",
+            "Growth Equity at Goldman Sachs Alternatives",
+            "Insight Partners",
+            "J.P. Morgan Private Capital",
+            "Kinetic",
+            "Morgan Stanley Investment Management",
+            "NEA",
+            "Ontario Teachers’ Pension Plan",
+            "Temasek",
+            "Thrive Capital",
+            "WCM Investment Management"
+          ],
+          "note": "Issuer-announced closed strategic equity round. The chart uses the US$5 billion announced figure; the Form D lists US$4,999,997,255 sold out of US$5 billion offered. Its 12 August date is the first sale, not the announcement or a documented legal close date. Counsel for a participant confirms both US-dollar amounts in the announcement; neither the issuer nor counsel specifies whether the valuation is pre-money or post-money.",
+          "stage_normalised": "Unknown"
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "strategic-2026-sec-equity",
+          "label": "August 2026 strategic equity filing",
+          "value": "Databricks’ 27 August Form D lists 12 August as the first equity sale. It reports US$4,999,997,255 sold of US$5 billion offered, leaving US$2,745. This is not a second round or a close-date source.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "strategic-2026-valuation-currency",
+          "label": "August 2026 reported valuation",
+          "value": "Counsel for an investor confirmed the US$190 billion valuation associated with the US$5 billion strategic round. No explicit pre-money or post-money basis is given.",
+          "source": "https://www.lw.com/en/news/2026/08/latham-advises-morgan-stanley-on-investment-in-databricks-funding-round",
+          "reviewed_at": "2026-12-11"
+        }
+      ]
     },
     {
       "description": "Datacoral (styled DataCoral by Madrona) provided a fully managed, cloud-native, no-code data integration and data pipeline platform, with connectors that collect data from APIs and databases and organise it in data lakes and warehouses inside the customer's own AWS environment. Founded in San Francisco in 2016 and backed by Madrona and Social Capital, it was acquired by Cloudera in June 2021 and absorbed into Cloudera's platform.",
