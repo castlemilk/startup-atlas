@@ -1282,6 +1282,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://clickhouse.com/company/news'},
     {'id': 'clickup-news', 'name': 'ClickUp',
      'url': 'https://clickup.com/news/category/announcements'},
+    # Sixty-first #82 expansion, verified live on 2026-12-11
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Climate X's Press
+    # Releases listing (/press-releases, "Press Releases by
+    # Climate X", headed "Our latest News & Press Releases")
+    # is a single first-party listing of Climate X releases,
+    # current to its 16 Sep 2026 Aroundtown partnership
+    # release. CloudBees' Press releases listing (/pr, "Press
+    # releases | Cloudbees" — "The latest announcements from
+    # Cloudbees") is a single first-party listing of dated
+    # CloudBees press releases, current to its 30 Nov 2026
+    # AI-powered-tools release; this is the dated listing
+    # behind the press-and-recognition page the fifty-ninth
+    # expansion checked at /newsroom. ClimaSens, Climatic,
+    # Clock & Cloud and Clockwork Labs were checked and
+    # deliberately not added: ClimaSens has no first-party
+    # news/press listing on its site, Climatic has only a
+    # marketing blog, Clock & Cloud's /news is an undated
+    # geopolitics-insights listing rather than a press or
+    # announcements listing, and Clockwork Labs' /press is a
+    # media-contacts/logo-kit page with no release listing.
+    # Candidates from these sources stay review-only and
+    # unattributed until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'climate-x-news', 'name': 'Climate X',
+     'url': 'https://www.climate-x.com/press-releases'},
+    {'id': 'cloudbees-news', 'name': 'CloudBees',
+     'url': 'https://www.cloudbees.com/pr'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
