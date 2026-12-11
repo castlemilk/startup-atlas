@@ -582,6 +582,16 @@ ISSUER_PRIOR_ROUND_REFERENCE_ONLY = {
 # in the first person, without restating its name. The exact saved spans matter:
 # a cumulative total is context, not a new round; no numbers or dates are filled.
 ISSUER_FINANCING_EXCERPTS = {
+    # The headline lead and founder's note confirm a close without pricing it.
+    'https://www.figma.com/blog/figmas-series-e/': ('figma', {
+        excerpt_sha: ('round_lead', ['round_mention', 'issuer_closed_round_no_amount'])
+        for excerpt_sha in (
+            'f49316e66717b917a554a07daa7e7b20756f2a123eec94b1b759836f79b3289c',
+            '0c162011ef53c6a02cfb40c80911a3db1918b20e19f4ca69a9afe47ab9d64c67',
+            'e501b1e97149d14e62d728f30cca30aaaf2304052c20252da0c545838ed8afc0',
+            'a3b8c14c2a82e987cc6a0354ca3d5e8bd7d8c5bfb5f7e5df8fb328d4d563c6c3',
+        )
+    }),
     # February 2022 issuer paragraph: a distinct close without a series letter.
     'https://employmenthero.com/blog/employment-hero-unicorn-status-acquires-keypay/': ('employment hero', {
         '2a8ce8079f4c15946d0a429af452095d95bf8180336297b7002288f1195833de': (

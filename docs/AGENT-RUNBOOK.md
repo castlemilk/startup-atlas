@@ -1186,3 +1186,13 @@ context. The exact issuer, URL and saved text now yield a review lead
 marked as a signed agreement. The Form D/A is separate evidence of sales.
 Stripe’s 2026 employee tender remains valuation/secondary context, not a
 round lead. No new fetch, extracted amount or published data changes.
+
+### Figma's amount-free Series E close
+
+In an offline replay, the [issuer's Series E post](https://www.figma.com/blog/figmas-series-e/)
+confirmed a closed round without repeating an amount or stage in the captured
+sentence. The exact issuer URL, identity and reviewed capture spans now yield one
+review document for that close, with no inferred amount, currency, date or valuation.
+The earlier priced Series D disclosure remains a lead; the SEC Form D offering
+ceiling, changed wording and unverified snippets do not inherit the close signal.
+This does not create or modify a funding row.
