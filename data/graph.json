@@ -77297,7 +77297,7 @@
         "amount": 11000000000,
         "currency": "USD",
         "as_of": "2026-06-25",
-        "basis": "last_round_post_money",
+        "basis": "announced_valuation",
         "approximate": false,
         "source": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
         "amount_usd": 11000000000
@@ -81174,7 +81174,7 @@
         "amount": 1500000000,
         "currency": "USD",
         "as_of": "2021-09-29",
-        "basis": "last_round_post_money",
+        "basis": "announced_valuation",
         "approximate": false,
         "source": "https://www.andela.com/newsroom/andela-announces-200m-investment-led-by-softbank",
         "amount_usd": 1500000000
@@ -81397,7 +81397,7 @@
         "amount": 100000000,
         "currency": "AUD",
         "as_of": "2025-09-09",
-        "basis": "last_round_post_money",
+        "basis": "announced_valuation",
         "approximate": true,
         "source": "https://itbrief.com.au/story/andromeda-raises-aud-23m-to-launch-robots-for-aged-care",
         "amount_usd": 66200000,
@@ -84820,7 +84820,7 @@
         "amount": 100000000,
         "currency": "AUD",
         "as_of": "2026-05-15",
-        "basis": "last_round_post_money",
+        "basis": "announced_valuation",
         "approximate": true,
         "source": "https://www.forbes.com.au/covers/innovation/arkeus-from-drowning-in-drone-data-to-100-million-valuation/",
         "amount_usd": 66200000,
@@ -105673,9 +105673,9 @@
         {
           "key": "valuation-2021-07",
           "label": "Valuation, July 2021",
-          "value": "Over US$1.5 billion post-money at the Series F announced 29 July 2021, as reported by TechCrunch and stated in Culture Amp's own announcement (recorded as an approximate private valuation in data/treemap-evidence.json). No later priced valuation has been published; in December 2025 the AFR reported that Blackbird had marked its holding down 23.5% from the post-Series F peak, an internal mark reported in percentage terms only, so no newer figure is recorded.",
-          "source": "https://techcrunch.com/2021/07/29/employee-engagement-platform-culture-amp-raises-100m-at-a-1-5b-valuation/",
-          "reviewed_at": "2026-11-28"
+          "value": "Culture Amp announced a valuation above US$1.5 billion alongside its US$100 million Series F on 29 July 2021. The announcement did not state an exact valuation or explicitly specify the pre-money versus post-money basis. This historical lower bound is not a point value.",
+          "source": "https://www.cultureamp.com/company/announcements/global-employee-experience-leader-culture-amp-raises-100-million",
+          "reviewed_at": "2026-12-11"
         }
       ],
       "socials": [
@@ -105710,15 +105710,6 @@
           "reviewed_at": "2026-12-03"
         }
       ],
-      "latest_value": {
-        "amount": 1500000000,
-        "currency": "USD",
-        "as_of": "2021-07-29",
-        "basis": "last_round_post_money",
-        "approximate": true,
-        "source": "https://techcrunch.com/2021/07/29/employee-engagement-platform-culture-amp-raises-100m-at-a-1-5b-valuation/",
-        "amount_usd": 1500000000
-      },
       "listing": {
         "status": "private"
       }
@@ -106745,8 +106736,32 @@
       "founded_year": 2013,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "strategic-2026-sec-equity",
+          "label": "August 2026 strategic equity filing",
+          "value": "Databricks’ 27 August Form D lists 12 August as the first equity sale. It reports US$4,999,997,255 sold of US$5 billion offered, leaving US$2,745. This is not a second round or a close-date source.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "strategic-2026-valuation-currency",
+          "label": "August 2026 reported valuation",
+          "value": "Counsel for an investor confirmed the US$190 billion valuation associated with the US$5 billion strategic round. No explicit pre-money or post-money basis is given.",
+          "source": "https://www.lw.com/en/news/2026/08/latham-advises-morgan-stanley-on-investment-in-databricks-funding-round",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
       "socials": [],
+      "latest_value": {
+        "amount": 190000000000,
+        "currency": "USD",
+        "as_of": "2026-08-13",
+        "basis": "announced_valuation",
+        "approximate": false,
+        "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+        "amount_usd": 190000000000
+      },
       "listing": {
         "status": "unknown"
       }
@@ -115319,10 +115334,39 @@
       "founded_year": 2012,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "series-e-sec-offering",
+          "label": "Series E filing",
+          "value": "The 1 July 2021 Form D reports US$189,589,762 sold of US$200 million offered, with US$10,410,238 remaining. The filing records 23 June as the first sale, not a closing date.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987821000003/xslFormDX08/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2024-secondary-tender",
+          "label": "2024 secondary tender",
+          "value": "The IPO prospectus records approximately US$566.7 million as the total purchase price of shares tendered in the 2024 transaction. It is separate from the company’s fundraising rounds.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000162828025037014/figma424b4.htm",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2025-ipo-primary-net-proceeds",
+          "label": "IPO close · 1 August 2025",
+          "value": "Figma reported US$393.1 million in net proceeds after underwriting discounts and commissions, before its offering expenses. This is separate from proceeds paid to selling stockholders.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2025-ipo-selling-stockholders",
+          "label": "IPO pricing · selling stockholders",
+          "value": "At pricing, 24,464,423 of the 36,937,080 shares in the base offering were offered by existing stockholders. Figma did not receive their proceeds. The pricing announcement also identifies a separate seller-only over-allotment option.",
+          "source": "https://investor.figma.com/news-events/news/news-details/2025/Figma-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
       "socials": [],
       "listing": {
-        "status": "unknown"
+        "status": "public"
       }
     },
     {
@@ -122130,7 +122174,7 @@
         "as_of": "2025-09-10",
         "basis": "last_round_post_money",
         "approximate": false,
-        "source": "https://www.psiquantum.com/news-import/psiquantum-1b-fundraise",
+        "source": "https://www.qao.qld.gov.au/reports-parliament/managing-queenslands-finances-2025",
         "amount_usd": 7000000000
       },
       "listing": {
@@ -122927,8 +122971,31 @@
           "value": "Stripe was founded as /dev/payments in 2010. Contrary Research's founding history records that the Collison brothers' venture was then known as /dev/payments and was renamed Stripe because Delaware does not permit leading slashes in corporation names and the name needed to work for the banks it partnered with.",
           "source": "https://research.contrary.com/report/stripe",
           "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "series-i-equity-filing",
+          "label": "Series I equity filing",
+          "value": "The May 2023 amended Form D records US$6,869,866,984 in equity sold and US$0 remaining, with the first sale on 15 March. This is the same Series I, not a separate financing.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2026-employee-tender",
+          "label": "February 2026 tender offer",
+          "value": "Stripe announced signed employee tender agreements at a US$159 billion valuation, alongside a planned share repurchase. This is a tender-offer valuation, not new funding or confirmation that the tender closed.",
+          "source": "https://stripe.com/newsroom/news/stripe-2025-update",
+          "reviewed_at": "2026-12-11"
         }
       ],
+      "latest_value": {
+        "amount": 159000000000,
+        "currency": "USD",
+        "as_of": "2026-02-24",
+        "basis": "announced_valuation",
+        "approximate": false,
+        "source": "https://stripe.com/newsroom/news/stripe-2025-update",
+        "amount_usd": 159000000000
+      },
       "listing": {
         "status": "unknown"
       },
@@ -123162,7 +123229,7 @@
         "amount": 4000000000,
         "currency": "USD",
         "as_of": "2026-01-26",
-        "basis": "last_round_post_money",
+        "basis": "announced_valuation",
         "approximate": false,
         "source": "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
         "amount_usd": 4000000000
@@ -126236,6 +126303,32 @@
     },
     {
       "from": "partner:andreessen-horowitz",
+      "to": "startup:databricks",
+      "kind": "participated_in",
+      "description": "Participated in Strategic funding round",
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+      "round_id": "databricks-2026-08-strategic",
+      "validity": {
+        "valid_from": "2026-08-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
       "to": "startup:elevenlabs",
       "kind": "led_round",
       "description": "Led Series A round",
@@ -126340,6 +126433,58 @@
     },
     {
       "from": "partner:andreessen-horowitz",
+      "to": "startup:figma",
+      "kind": "led_round",
+      "description": "Led Series D round",
+      "source": "https://www.figma.com/blog/figmas-series-d-round/",
+      "round_id": "figma-2020-series-d",
+      "validity": {
+        "valid_from": "2020-04-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.figma.com/blog/figmas-series-e/",
+      "round_id": "figma-2021-series-e",
+      "validity": {
+        "valid_from": "2021-06-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
       "to": "startup:revolut",
       "kind": "participated_in",
       "description": "Participated in Secondary round",
@@ -126358,6 +126503,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -126893,6 +127064,32 @@
       "round_id": "revolut-2026-secondary",
       "validity": {
         "valid_from": "2026-11-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:baillie-gifford",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -131170,6 +131367,32 @@
     },
     {
       "from": "partner:founders-fund",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.figma.com/blog/figmas-series-d-round/",
+      "round_id": "figma-2020-series-d",
+      "validity": {
+        "valid_from": "2020-04-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:founders-fund",
       "to": "startup:psiquantum",
       "kind": "participated_in",
       "description": "Participated in Series C round",
@@ -131188,6 +131411,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:founders-fund",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -131633,6 +131882,32 @@
       "stale": false
     },
     {
+      "from": "partner:general-catalyst",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:google-ventures",
       "to": "startup:synthesia",
       "kind": "led_round",
@@ -131641,6 +131916,58 @@
       "round_id": "synthesia-2026-series-e",
       "validity": {
         "valid_from": "2026-01-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:greylock",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.figma.com/blog/figmas-series-d-round/",
+      "round_id": "figma-2020-series-d",
+      "validity": {
+        "valid_from": "2020-04-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:greylock",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.figma.com/blog/figmas-series-e/",
+      "round_id": "figma-2021-series-e",
+      "validity": {
+        "valid_from": "2021-06-24",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -132588,6 +132915,58 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.figma.com/blog/figmas-series-d-round/",
+      "round_id": "figma-2020-series-d",
+      "validity": {
+        "valid_from": "2020-04-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.figma.com/blog/figmas-series-e/",
+      "round_id": "figma-2021-series-e",
+      "validity": {
+        "valid_from": "2021-06-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -133643,6 +134022,58 @@
       "round_id": "ambience-healthcare-series-c",
       "validity": {
         "valid_from": "2025-07-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:kleiner-perkins",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.figma.com/blog/figmas-series-d-round/",
+      "round_id": "figma-2020-series-d",
+      "validity": {
+        "valid_from": "2020-04-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:kleiner-perkins",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.figma.com/blog/figmas-series-e/",
+      "round_id": "figma-2021-series-e",
+      "validity": {
+        "valid_from": "2021-06-24",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -139361,6 +139792,58 @@
     },
     {
       "from": "partner:sequoia-capital",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.figma.com/blog/figmas-series-d-round/",
+      "round_id": "figma-2020-series-d",
+      "validity": {
+        "valid_from": "2020-04-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.figma.com/blog/figmas-series-e/",
+      "round_id": "figma-2021-series-e",
+      "validity": {
+        "valid_from": "2021-06-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
       "to": "startup:q-ctrl",
       "kind": "participated_in",
       "description": "Participated in Series A round",
@@ -143365,6 +143848,58 @@
       "round_id": "ambrook-2025-series-a",
       "validity": {
         "valid_from": "2025-07-01",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:thrive-capital",
+      "to": "startup:databricks",
+      "kind": "participated_in",
+      "description": "Participated in Strategic funding round",
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+      "round_id": "databricks-2026-08-strategic",
+      "validity": {
+        "valid_from": "2026-08-13",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:thrive-capital",
+      "to": "startup:stripe",
+      "kind": "participated_in",
+      "description": "Participated in Series I round",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "round_id": "stripe-2023-series-i",
+      "validity": {
+        "valid_from": "2023-03-15",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -412863,6 +413398,48 @@
       "note": "The company names the investors listed and other unnamed participants. 30 March is the release date, not an independently verified closing or first-sale date."
     },
     {
+      "startup_id": "startup:databricks",
+      "id": "databricks-2026-08-strategic",
+      "stage": "Strategic funding",
+      "announced_on": "2026-08-13",
+      "event_on": "2026-08-12",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml",
+      "amount": 5000000000,
+      "currency": "USD",
+      "valuation": 190000000000,
+      "valuation_currency": "USD",
+      "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+      "lead_investor": "Coatue",
+      "participants": [
+        "Blackstone",
+        "MGX",
+        "Accounts advised by T. Rowe Price Associates, Inc. and T. Rowe Price Investment Management, Inc.",
+        "Sixth Street Growth",
+        "BOND",
+        "Clearlake Capital",
+        "Point72",
+        "Premji Invest",
+        "TPG",
+        "Andreessen Horowitz",
+        "Dragoneer",
+        "Fidelity Management & Research Company",
+        "Franklin Templeton",
+        "GIC",
+        "Growth Equity at Goldman Sachs Alternatives",
+        "Insight Partners",
+        "J.P. Morgan Private Capital",
+        "Kinetic",
+        "Morgan Stanley Investment Management",
+        "NEA",
+        "Ontario Teachers’ Pension Plan",
+        "Temasek",
+        "Thrive Capital",
+        "WCM Investment Management"
+      ],
+      "note": "Issuer-announced closed strategic equity round. The chart uses the US$5 billion announced figure; the Form D lists US$4,999,997,255 sold out of US$5 billion offered. Its 12 August date is the first sale, not the announcement or a documented legal close date. Counsel for a participant confirms both US-dollar amounts in the announcement; neither the issuer nor counsel specifies whether the valuation is pre-money or post-money.",
+      "stage_normalised": "Unknown"
+    },
+    {
       "startup_id": "startup:daybreak-health",
       "id": "daybreak-health-2021-seed",
       "stage": "Seed",
@@ -413523,6 +414100,47 @@
         "Artesian"
       ],
       "note": "Artesian says it invested through its Clean Energy Seed Fund soon after first meeting the founder in September 2019. The first meeting is not the investment date. No exact date, amount, currency, instrument or full round was disclosed."
+    },
+    {
+      "startup_id": "startup:figma",
+      "id": "figma-2020-series-d",
+      "stage": "Series D",
+      "announced_on": "2020-04-30",
+      "amount_text": "$50 million",
+      "source": "https://www.figma.com/blog/figmas-series-d-round/",
+      "lead_investor": "Andreessen Horowitz",
+      "participants": [
+        "Index Ventures",
+        "Greylock",
+        "Kleiner Perkins",
+        "Sequoia Capital",
+        "Founders Fund",
+        "Durable Capital Partners"
+      ],
+      "note": "The issuer’s announcement says $50 million but does not spell out the dollar currency or give a company valuation. The reported amount is shown without normalizing currency.",
+      "stage_normalised": "Series D"
+    },
+    {
+      "startup_id": "startup:figma",
+      "id": "figma-2021-series-e",
+      "stage": "Series E",
+      "announced_on": "2021-06-24",
+      "event_on": "2021-06-23",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987821000003/xslFormDX08/primary_doc.xml",
+      "amount": 189589762,
+      "currency": "USD",
+      "source": "https://www.figma.com/blog/figmas-series-e/",
+      "lead_investor": "Durable Capital Partners",
+      "participants": [
+        "Counterpoint Global (Morgan Stanley)",
+        "Index Ventures",
+        "Greylock",
+        "Kleiner Perkins",
+        "Sequoia Capital",
+        "Andreessen Horowitz"
+      ],
+      "note": "The issuer reports the Series E and names participants. The corresponding 1 July Form D records US$189,589,762 in equity sold of US$200 million offered; the chart uses the amount sold as of that filing, not the offering ceiling or final lifetime proceeds. The 23 June date is first sale, not a legal close date. Neither source confirms a valuation.",
+      "stage_normalised": "Series E"
     },
     {
       "startup_id": "startup:floodmapp",
@@ -414737,6 +415355,32 @@
         "OPTrust",
         "Main Sequence"
       ]
+    },
+    {
+      "startup_id": "startup:stripe",
+      "id": "stripe-2023-series-i",
+      "stage": "Series I",
+      "announced_on": "2023-03-15",
+      "event_on": "2023-03-15",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+      "amount": 6869866984,
+      "currency": "USD",
+      "valuation": 50000000000,
+      "valuation_currency": "USD",
+      "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "participants": [
+        "Andreessen Horowitz",
+        "Baillie Gifford",
+        "Founders Fund",
+        "General Catalyst",
+        "MSD Partners",
+        "Thrive Capital",
+        "GIC",
+        "Goldman Sachs Asset and Wealth Management",
+        "Temasek"
+      ],
+      "note": "Gross proceeds from new equity, not capital retained for operations. Stripe announced more than US$6.5 billion for employee liquidity and related withholding taxes; its amended Form D reports US$6,869,866,984 in securities sold. The filing gives the first sale date, not the closing date. The US$50 billion valuation has no explicit pre- or post-money label.",
+      "stage_normalised": "Unknown"
     },
     {
       "startup_id": "startup:strongroom-ai",
@@ -417869,6 +418513,13 @@
       "kind": "funding announcement"
     },
     {
+      "startup_id": "startup:databricks",
+      "title": "Databricks — Strategic funding",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+      "published_on": "2026-08-13",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:daybreak-health",
       "title": "Daybreak Health — Series B",
       "url": "https://www.daybreakhealth.com/in-the-news/school-based-mental-health-provider-daybreak-health-raises-13-million-series-b-to-expand-access-to-youth-mental-health-services",
@@ -418273,6 +418924,20 @@
       "url": "https://www.youtube.com/watch?v=WiKH1tsBc3c",
       "published_on": "2026-09-28",
       "kind": "founder interview"
+    },
+    {
+      "startup_id": "startup:figma",
+      "title": "Figma — Series D",
+      "url": "https://www.figma.com/blog/figmas-series-d-round/",
+      "published_on": "2020-04-30",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:figma",
+      "title": "Figma — Series E",
+      "url": "https://www.figma.com/blog/figmas-series-e/",
+      "published_on": "2021-06-24",
+      "kind": "funding source"
     },
     {
       "startup_id": "startup:floodmapp",
@@ -419150,6 +419815,13 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:stripe",
+      "title": "Stripe — Series I",
+      "url": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+      "published_on": "2023-03-15",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:strongroom-ai",
       "title": "Strongroom AI — Seed",
       "url": "https://brand.com/brandpedia/strong-room-technology-pty-ltd-australia",
@@ -419663,6 +420335,7 @@
     "lead_investor 'Clean Energy Finance Corporation' for round sundrive-2022-series-a (SunDrive) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Coatue' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round linktree-2021-series-b (Linktree) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round linktree-2022-series-c (Linktree) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Coatue' for round revolut-2024-secondary (Revolut) has no matching partner lead; led_round edge skipped",
@@ -419683,6 +420356,7 @@
     "lead_investor 'Dragoneer' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Dragoneer' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Durable Capital Partners' for round checkr-2021-series-e (Checkr) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Durable Capital Partners' for round figma-2021-series-e (Figma) has no matching partner lead; led_round edge skipped",
     "lead_investor 'ETF Partners' for round amber-electric-2025-series-d (Amber Electric) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Earlybird Digital East Fund' for round uipath-2015-seed (UiPath) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Earlybird Venture Capital' for round aiven-2019-series-a (Aiven) has no matching partner lead; led_round edge skipped",
@@ -419890,6 +420564,7 @@
     "participant 'ARK Invest' for round boom-supersonic-2025-darsana-series-b (Boom Supersonic) has no matching partner lead; participated_in edge skipped",
     "participant 'Abingworth' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Abingworth' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
+    "participant 'Accounts advised by T. Rowe Price Associates, Inc. and T. Rowe Price Investment Management, Inc.' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Accounts advised by T. Rowe Price Associates, Inc.' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2021-series-a (Loam Bio) has no matching partner lead; participated_in edge skipped",
     "participant 'Acre Venture Partners' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; participated_in edge skipped",
@@ -419970,6 +420645,7 @@
     "participant 'BMW i Ventures' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2019-series-d (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
+    "participant 'BOND' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'BOND' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Backbone Angels' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -419994,6 +420670,7 @@
     "participant 'Blackstone' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Blackstone' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Blackstone' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Blackstone' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Bling Capital' for round 15five-2019-series-b (15Five) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round cloudbees-2014-series-c (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Blue Cloud Ventures' for round cloudbees-2015-financing (CloudBees) has no matching partner lead; participated_in edge skipped",
@@ -420074,6 +420751,7 @@
     "participant 'Clear Ventures' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Clear Ventures' for round arrcus-2024-new-investment (Arrcus) has no matching partner lead; participated_in edge skipped",
     "participant 'Clear Ventures' for round arrcus-seed (Arrcus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Clearlake Capital' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Climate X' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'Club Investible' for round jigspace-2023-bridge (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Co Ventures' for round adora-2026-seed (Adora) has no matching partner lead; participated_in edge skipped",
@@ -420094,6 +420772,7 @@
     "participant 'Costanoa Ventures' for round akasa-2021-series-b (AKASA) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-seed (AKASA) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round bugcrowd-2024-growth (Bugcrowd) has no matching partner lead; participated_in edge skipped",
+    "participant 'Counterpoint Global (Morgan Stanley)' for round figma-2021-series-e (Figma) has no matching partner lead; participated_in edge skipped",
     "participant 'Counterpoint Global' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Creator Ventures' for round elevenlabs-2023-series-a (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Credo Ventures' for round elevenlabs-2023-series-a (ElevenLabs) has no matching partner lead; participated_in edge skipped",
@@ -420127,10 +420806,12 @@
     "participant 'Didier Elzinga' for round dovetail-2022-series-a (Dovetail) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer Investment Group' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer Investments' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
+    "participant 'Dragoneer' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer' for round uipath-2019-series-d (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer' for round uipath-2020-series-e (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragoneer' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Dragonfly Capital Partners' for round crusoe-energy-2019-seed (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'Durable Capital Partners' for round figma-2020-series-d (Figma) has no matching partner lead; participated_in edge skipped",
     "participant 'Durable Capital Partners' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Dustin Moskovitz' for round anthropic-2021-series-a (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Dylan Field' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
@@ -420192,6 +420873,7 @@
     "participant 'Fidelity Management & Research Company' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'Fidelity Management & Research Company' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity Management & Research Company' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Fidelity' for round crusoe-energy-2024-series-d (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Five Sigma' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
@@ -420207,6 +420889,7 @@
     "participant 'Franklin Templeton' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'Franklin Templeton' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Frist Cressey Ventures' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Frst' for round bioptimus-2024-seed (Bioptimus) has no matching partner lead; participated_in edge skipped",
@@ -420223,6 +420906,8 @@
     "participant 'GBTEC' for round apromore-2022-series-b (Apromore) has no matching partner lead; participated_in edge skipped",
     "participant 'GIC' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'GIC' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'GIC' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
+    "participant 'GIC' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'GS Futures' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; participated_in edge skipped",
     "participant 'GS Futures' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'GV' for round andela-2016-series-b (Andela) has no matching partner lead; participated_in edge skipped",
@@ -420249,6 +420934,7 @@
     "participant 'Global Founders Capital' for round culture-amp-2021-series-f (Culture Amp) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi Partners' for round airwallex-2019-series-c (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Gobi' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Goldman Sachs Asset and Wealth Management' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2018-growth-debt (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2018-growth-equity (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Golub Capital' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
@@ -420263,6 +420949,7 @@
     "participant 'Greenoaks' for round revolut-2025-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Growth Equity at Goldman Sachs Alternatives' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Growth Equity at Goldman Sachs Alternatives' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Growth Equity at Goldman Sachs Alternatives' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'HESTA' for round baraja-2021-series-b (Baraja) has no matching partner lead; participated_in edge skipped",
     "participant 'HESTA' for round gilmour-space-2026-series-e-january (Gilmour Space) has no matching partner lead; participated_in edge skipped",
     "participant 'HSBC' for round cloudbees-2019-hsbc-investment (CloudBees) has no matching partner lead; participated_in edge skipped",
@@ -420340,12 +421027,14 @@
     "participant 'Insight Partners' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Insight Partners' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round employment-hero-2023-series-f (Employment Hero) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round linktree-2021-series-b (Linktree) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round linktree-2022-series-c (Linktree) has no matching partner lead; participated_in edge skipped",
     "participant 'Insignia' for round beam-2018-seed (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'InterWest Partners' for round canva-2013-seed (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'International Finance Corporation' for round blablacar-2022-ifc-convertible-notes (BlaBlaCar) has no matching partner lead; participated_in edge skipped",
+    "participant 'J.P. Morgan Private Capital' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'JB Straubel' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'JPMorganChase' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'JTel Oy' for round cactos-2026-expansion-round (Cactos) has no matching partner lead; participated_in edge skipped",
@@ -420378,6 +421067,7 @@
     "participant 'Kima Ventures' for round agicap-2019-seed (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round agicap-2020-series-a (Agicap) has no matching partner lead; participated_in edge skipped",
     "participant 'Kima Ventures' for round wise-2012-seed (Wise) has no matching partner lead; participated_in edge skipped",
+    "participant 'Kinetic' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Knollwood Investment Advisory' for round arctic-wolf-2018-series-b-additional (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Knollwood Investment Advisory' for round arctic-wolf-2018-series-c (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'Kos Biotechnology Partners' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -420416,8 +421106,10 @@
     "participant 'MCJ Collective' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'MCJ' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'MGX' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'MGX' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'MMC Ventures' for round synthesia-2026-series-e (Synthesia) has no matching partner lead; participated_in edge skipped",
     "participant 'MPower Partners' for round q-ctrl-2026-series-c (Q-CTRL) has no matching partner lead; participated_in edge skipped",
+    "participant 'MSD Partners' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Bank' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Macquarie Capital' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Madrona Venture Group' for round uipath-2018-series-c-extension (UiPath) has no matching partner lead; participated_in edge skipped",
@@ -420453,6 +421145,7 @@
     "participant 'Momentum Venture Capital' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
     "participant 'Moonshot' for round arlula-2026-march-financing (Arlula) has no matching partner lead; participated_in edge skipped",
     "participant 'Morgan Stanley Investment Management' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Morgan Stanley Investment Management' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Morgan Stanley Private Credit' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Morningside' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Morningside' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
@@ -420462,6 +421155,7 @@
     "participant 'Mundi Ventures' for round floodmapp-2022-02-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
     "participant 'NAB Ventures' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
     "participant 'NAB Ventures' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
+    "participant 'NEA' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'NEA' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'NFDG' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'NFDG' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
@@ -420516,6 +421210,7 @@
     "participant 'OneVentures' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'Ontario Teachers’ Pension Plan' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Ontario Teachers’ Pension Plan' for round arctic-wolf-2022-convertible-notes (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
+    "participant 'Ontario Teachers’ Pension Plan' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Ontario Teachers’ Pension Plan' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'OpenAI Startup Fund' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
     "participant 'Optum Ventures' for round ambience-healthcare-series-b (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
@@ -420559,10 +421254,12 @@
     "participant 'Point Nine Capital' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine' for round attio-2023-series-a (Attio) has no matching partner lead; participated_in edge skipped",
     "participant 'Point Nine' for round attio-2025-series-b (Attio) has no matching partner lead; participated_in edge skipped",
+    "participant 'Point72' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Polychain Capital' for round crusoe-energy-2019-series-a (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Polychain Capital' for round crusoe-energy-2021-series-b (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Polychain Capital' for round crusoe-energy-2022-series-c (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'Possible Ventures' for round uluu-2022-seed (ULUU) has no matching partner lead; participated_in edge skipped",
+    "participant 'Premji Invest' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Previously Unavailable' for round cuttable-2025-seed-extension (Cuttable) has no matching partner lead; participated_in edge skipped",
     "participant 'Primo Capital' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Princeville Capital' for round deepgram-2026-series-c (Deepgram) has no matching partner lead; participated_in edge skipped",
@@ -420684,6 +421381,7 @@
     "participant 'Silver Lake Waterman' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
     "participant 'SineWave Ventures' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Situational Awareness LP' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Sixth Street Growth' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Skyfield' for round archistar-2022-june-financing (Archistar) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2019-series-a (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Slack Fund' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
@@ -420738,6 +421436,7 @@
     "participant 'TPG' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'TPG' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'TPG' for round crusoe-energy-2026-series-f (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
+    "participant 'TPG' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'TRaCE' for round countercurrent-2026-02-pre-seed (CounterCurrent) has no matching partner lead; participated_in edge skipped",
     "participant 'TSG Consumer Partners' for round revolut-2020-series-d (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'TaiAx Life Science Fund' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
@@ -420746,8 +421445,10 @@
     "participant 'Teamworthy Ventures' for round affinity-2021-series-c (Affinity) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'Temasek' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; participated_in edge skipped",
     "participant 'Temasek' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; participated_in edge skipped",
+    "participant 'Temasek' for round stripe-2023-series-i (Stripe) has no matching partner lead; participated_in edge skipped",
     "participant 'Tenacious Ventures' for round goterra-2023-bridge (Goterra) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent Holdings' for round airwallex-2017-series-a (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'Tencent' for round airwallex-2018-series-b (Airwallex) has no matching partner lead; participated_in edge skipped",
@@ -420837,6 +421538,7 @@
     "participant 'Vulpes' for round jigspace-2021-series-a (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'W23' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; participated_in edge skipped",
     "participant 'WCM Investment Management' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
+    "participant 'WCM Investment Management' for round databricks-2026-08-strategic (Databricks) has no matching partner lead; participated_in edge skipped",
     "participant 'Wachstumsfonds Bayern' for round catalym-2020-series-b (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Washington University in St. Louis' for round airwallex-2026-series-h (Airwallex) has no matching partner lead; participated_in edge skipped",
     "participant 'WellSpan Health' for round aidoc-2025-growth-equity-component (Aidoc) has no matching partner lead; participated_in edge skipped",

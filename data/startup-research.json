@@ -4047,9 +4047,9 @@
         {
           "key": "valuation-2021-07",
           "label": "Valuation, July 2021",
-          "value": "Over US$1.5 billion post-money at the Series F announced 29 July 2021, as reported by TechCrunch and stated in Culture Amp's own announcement (recorded as an approximate private valuation in data/treemap-evidence.json). No later priced valuation has been published; in December 2025 the AFR reported that Blackbird had marked its holding down 23.5% from the post-Series F peak, an internal mark reported in percentage terms only, so no newer figure is recorded.",
-          "source": "https://techcrunch.com/2021/07/29/employee-engagement-platform-culture-amp-raises-100m-at-a-1-5b-valuation/",
-          "reviewed_at": "2026-11-28"
+          "value": "Culture Amp announced a valuation above US$1.5 billion alongside its US$100 million Series F on 29 July 2021. The announcement did not state an exact valuation or explicitly specify the pre-money versus post-money basis. This historical lower bound is not a point value.",
+          "source": "https://www.cultureamp.com/company/announcements/global-employee-experience-leader-culture-amp-raises-100-million",
+          "reviewed_at": "2026-12-11"
         }
       ],
       "funding_rounds": [
@@ -19982,6 +19982,47 @@
           "value": "Stripe was founded as /dev/payments in 2010. Contrary Research's founding history records that the Collison brothers' venture was then known as /dev/payments and was renamed Stripe because Delaware does not permit leading slashes in corporation names and the name needed to work for the banks it partnered with.",
           "source": "https://research.contrary.com/report/stripe",
           "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "series-i-equity-filing",
+          "label": "Series I equity filing",
+          "value": "The May 2023 amended Form D records US$6,869,866,984 in equity sold and US$0 remaining, with the first sale on 15 March. This is the same Series I, not a separate financing.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2026-employee-tender",
+          "label": "February 2026 tender offer",
+          "value": "Stripe announced signed employee tender agreements at a US$159 billion valuation, alongside a planned share repurchase. This is a tender-offer valuation, not new funding or confirmation that the tender closed.",
+          "source": "https://stripe.com/newsroom/news/stripe-2025-update",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "stripe-2023-series-i",
+          "stage": "Series I",
+          "announced_on": "2023-03-15",
+          "event_on": "2023-03-15",
+          "event_on_source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+          "amount": 6869866984,
+          "currency": "USD",
+          "valuation": 50000000000,
+          "valuation_currency": "USD",
+          "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+          "participants": [
+            "Andreessen Horowitz",
+            "Baillie Gifford",
+            "Founders Fund",
+            "General Catalyst",
+            "MSD Partners",
+            "Thrive Capital",
+            "GIC",
+            "Goldman Sachs Asset and Wealth Management",
+            "Temasek"
+          ],
+          "note": "Gross proceeds from new equity, not capital retained for operations. Stripe announced more than US$6.5 billion for employee liquidity and related withholding taxes; its amended Form D reports US$6,869,866,984 in securities sold. The filing gives the first sale date, not the closing date. The US$50 billion valuation has no explicit pre- or post-money label.",
+          "stage_normalised": "Unknown"
         }
       ]
     },
@@ -58273,7 +58314,66 @@
       "name": "Databricks",
       "reviewed_at": "2026-12-08",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.databricks.com"
+      "website": "https://www.databricks.com",
+      "funding_rounds": [
+        {
+          "id": "databricks-2026-08-strategic",
+          "stage": "Strategic funding",
+          "announced_on": "2026-08-13",
+          "event_on": "2026-08-12",
+          "event_on_source": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml",
+          "amount": 5000000000,
+          "currency": "USD",
+          "valuation": 190000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+          "lead_investor": "Coatue",
+          "participants": [
+            "Blackstone",
+            "MGX",
+            "Accounts advised by T. Rowe Price Associates, Inc. and T. Rowe Price Investment Management, Inc.",
+            "Sixth Street Growth",
+            "BOND",
+            "Clearlake Capital",
+            "Point72",
+            "Premji Invest",
+            "TPG",
+            "Andreessen Horowitz",
+            "Dragoneer",
+            "Fidelity Management & Research Company",
+            "Franklin Templeton",
+            "GIC",
+            "Growth Equity at Goldman Sachs Alternatives",
+            "Insight Partners",
+            "J.P. Morgan Private Capital",
+            "Kinetic",
+            "Morgan Stanley Investment Management",
+            "NEA",
+            "Ontario Teachers’ Pension Plan",
+            "Temasek",
+            "Thrive Capital",
+            "WCM Investment Management"
+          ],
+          "note": "Issuer-announced closed strategic equity round. The chart uses the US$5 billion announced figure; the Form D lists US$4,999,997,255 sold out of US$5 billion offered. Its 12 August date is the first sale, not the announcement or a documented legal close date. Counsel for a participant confirms both US-dollar amounts in the announcement; neither the issuer nor counsel specifies whether the valuation is pre-money or post-money.",
+          "stage_normalised": "Unknown"
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "strategic-2026-sec-equity",
+          "label": "August 2026 strategic equity filing",
+          "value": "Databricks’ 27 August Form D lists 12 August as the first equity sale. It reports US$4,999,997,255 sold of US$5 billion offered, leaving US$2,745. This is not a second round or a close-date source.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "strategic-2026-valuation-currency",
+          "label": "August 2026 reported valuation",
+          "value": "Counsel for an investor confirmed the US$190 billion valuation associated with the US$5 billion strategic round. No explicit pre-money or post-money basis is given.",
+          "source": "https://www.lw.com/en/news/2026/08/latham-advises-morgan-stanley-on-investment-in-databricks-funding-round",
+          "reviewed_at": "2026-12-11"
+        }
+      ]
     },
     {
       "description": "Datacoral (styled DataCoral by Madrona) provided a fully managed, cloud-native, no-code data integration and data pipeline platform, with connectors that collect data from APIs and databases and organise it in data lakes and warehouses inside the customer's own AWS environment. Founded in San Francisco in 2016 and backed by Madrona and Social Capital, it was acquired by Cloudera in June 2021 and absorbed into Cloudera's platform.",
@@ -67373,7 +67473,78 @@
       "name": "Figma",
       "reviewed_at": "2026-12-08",
       "source": "https://a16z.com/announcement/investing-in-figma-the-decade-of-design/",
-      "website": "https://www.figma.com"
+      "website": "https://www.figma.com",
+      "funding_rounds": [
+        {
+          "id": "figma-2020-series-d",
+          "stage": "Series D",
+          "announced_on": "2020-04-30",
+          "amount_text": "$50 million",
+          "source": "https://www.figma.com/blog/figmas-series-d-round/",
+          "lead_investor": "Andreessen Horowitz",
+          "participants": [
+            "Index Ventures",
+            "Greylock",
+            "Kleiner Perkins",
+            "Sequoia Capital",
+            "Founders Fund",
+            "Durable Capital Partners"
+          ],
+          "note": "The issuer’s announcement says $50 million but does not spell out the dollar currency or give a company valuation. The reported amount is shown without normalizing currency.",
+          "stage_normalised": "Series D"
+        },
+        {
+          "id": "figma-2021-series-e",
+          "stage": "Series E",
+          "announced_on": "2021-06-24",
+          "event_on": "2021-06-23",
+          "event_on_source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987821000003/xslFormDX08/primary_doc.xml",
+          "amount": 189589762,
+          "currency": "USD",
+          "source": "https://www.figma.com/blog/figmas-series-e/",
+          "lead_investor": "Durable Capital Partners",
+          "participants": [
+            "Counterpoint Global (Morgan Stanley)",
+            "Index Ventures",
+            "Greylock",
+            "Kleiner Perkins",
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ],
+          "note": "The issuer reports the Series E and names participants. The corresponding 1 July Form D records US$189,589,762 in equity sold of US$200 million offered; the chart uses the amount sold as of that filing, not the offering ceiling or final lifetime proceeds. The 23 June date is first sale, not a legal close date. Neither source confirms a valuation.",
+          "stage_normalised": "Series E"
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "series-e-sec-offering",
+          "label": "Series E filing",
+          "value": "The 1 July 2021 Form D reports US$189,589,762 sold of US$200 million offered, with US$10,410,238 remaining. The filing records 23 June as the first sale, not a closing date.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987821000003/xslFormDX08/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2024-secondary-tender",
+          "label": "2024 secondary tender",
+          "value": "The IPO prospectus records approximately US$566.7 million as the total purchase price of shares tendered in the 2024 transaction. It is separate from the company’s fundraising rounds.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000162828025037014/figma424b4.htm",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2025-ipo-primary-net-proceeds",
+          "label": "IPO close · 1 August 2025",
+          "value": "Figma reported US$393.1 million in net proceeds after underwriting discounts and commissions, before its offering expenses. This is separate from proceeds paid to selling stockholders.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2025-ipo-selling-stockholders",
+          "label": "IPO pricing · selling stockholders",
+          "value": "At pricing, 24,464,423 of the 36,937,080 shares in the base offering were offered by existing stockholders. Figma did not receive their proceeds. The pricing announcement also identifies a separate seller-only over-allotment option.",
+          "source": "https://investor.figma.com/news-events/news/news-details/2025/Figma-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+          "reviewed_at": "2026-12-11"
+        }
+      ]
     },
     {
       "description": "Figure 1 is a Toronto-based online networking and case-collaboration platform for healthcare professionals, often described as an 'Instagram for doctors', on which verified clinicians share and discuss de-identified medical images and patient cases for peer consultation and medical education. It was acquired by Physician's Weekly in February 2024 and now operates under the Formedics parent company, retaining the Figure 1 brand.",
