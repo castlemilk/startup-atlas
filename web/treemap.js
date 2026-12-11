@@ -39,13 +39,13 @@ let lastWidth = 0, lastHeight = 0, visibleCompanies = new Set(), queryCompanies 
 let previousQuery, searchMatches;
 let sheetSuspended = false;
 const money = value => formatValue(value, state.metric, state.currency);
-const figureAmount = (figure, compact = true, includeCurrency = true) => `${figure.basis && figure.event?.approximate ? '≈ ' : ''}${formatValue(figure.value, figure.basis || state.metric, includeCurrency ? figure.currency || state.currency : null, compact)}`;
+const figureAmount = (figure, compact = true, includeCurrency = true) => `${(figure.basis || state.metric === 'valuation') && figure.event?.approximate ? '≈ ' : ''}${formatValue(figure.value, figure.basis || state.metric, includeCurrency ? figure.currency || state.currency : null, compact)}`;
 // Overview figures share the visible currency selector. Keep currency in
 // standalone evidence and in the accessible names of cards and tiles.
 const chartAmount = figure => figureAmount(figure, true, false);
 const chartTotal = value => formatValue(value, state.metric, null);
 const figureBadge = basis => basis ? `<span class="treemap-figure-basis" data-figure-basis="${basis}"><i aria-hidden="true"></i><span>${valueBases[basis]}</span></span>` : '';
-const availableCurrencies = metric => currencies(graph,metric,marketCaps,companyValues);
+const availableCurrencies = metric => currencies(graph,metric,marketCaps,companyValues,privateValuations);
 const countLabel = count => formatValue(count, 'companies');
 const safeImageUrl = value => /^\.\/assets\/logos\/[a-z0-9-]+\.(svg|png)$/i.test(value || '') ? value : sourceUrl(value);
 const safeImage = entity => safeImageUrl(logoFor(entity.name)) ||
@@ -197,7 +197,7 @@ function profileContext(entity) {
   const links = [evidenceLink(entity.website,'Website'), logoSource, ...context.socials.map(link => evidenceLink(link.url,link.label))].filter(Boolean).join('');
   const figures = context.figures.map(({metric,row,reason,event}) => {
     const date = event ? datedFigure(event, metric) : '';
-    const value = row ? `<strong>${esc(formatValue(row.value,metric,state.currency,false))}</strong>` : esc(missingFigureLabel({reason},metric));
+    const value = row ? `<strong>${esc((metric === 'valuation' && event?.approximate ? '≈ ' : '') + formatValue(row.value,metric,state.currency,false))}</strong>` : esc(missingFigureLabel({reason},metric));
     const listing = event && metric === 'market-cap' ? `<span>${esc(event.exchange)} · ${esc(event.ticker)}</span>` : '';
     return `<div><dt>${figureNames[metric]}</dt><dd>${value}${listing}${date ? `<span>${esc(date)}</span>` : ''}
       ${evidenceLink(event?.source,'Source')}${row?.newerUnplotted ? `<span>${newerFigure(metric)}</span>` : ''}</dd></div>`;
@@ -319,7 +319,7 @@ function showDetail() {
   }
   const isCompany = entity.kind === 'startup';
   const inResults = visibleCompanies.has(state.selected);
-  const figure = isCompany ? companyFigure(graph,entity,state.metric,state.currency,marketCaps,companyValues) : null;
+  const figure = isCompany ? companyFigure(graph,entity,state.metric,state.currency,marketCaps,companyValues,privateValuations) : null;
   const place = dimensions.get(entity.id);
   const locationLabel = companyPlaceLabel(place);
   const founded = validYear(entity.founded_year) ? `Founded ${entity.founded_year}` : '';
@@ -644,7 +644,7 @@ function render() {
   }
   queryCompanies = filterCompanies(searchMatches,dimensions,state,{ignoreDrill:true});
   const scoped = filterCompanies(queryCompanies,dimensions,state);
-  view = makeView(graph,{...state, query:'', dimensions, companies:scoped, marketCaps, companyValues});
+  view = makeView(graph,{...state, query:'', dimensions, companies:scoped, marketCaps, companyValues, privateValuations});
   visibleCompanies = new Set([...view.rows.map(row => row.id), ...view.missing.map(entity => entity.id)]);
   colours = colourEncoding(state.colour,companies,dimensions);
   const isMap = state.presentation === 'map', isCards = state.presentation === 'cards';

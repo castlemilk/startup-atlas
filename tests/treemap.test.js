@@ -388,3 +388,36 @@ test('Australia includes Culture Amp in company count and sourced USD company va
   assert.equal(explanation.reason,'different-currency');
   assert.equal(explanation.currency,'USD');
 });
+
+test('recorded valuation plots reviewed standalone evidence, not funding, market cap, or unsupported bounds', async () => {
+  const g = JSON.parse(await readFile('data/graph.json','utf8'));
+  const doc = JSON.parse(await readFile('data/treemap-evidence.json','utf8'));
+  const evidence = model.indexTreemapEvidence(g,doc);
+  const culture = g.entities.find(entity => entity.id === 'startup:culture-amp');
+  const supplemental = evidence.privateValuations.find(event => event.id === 'culture-amp-2021-series-f-valuation');
+  assert.ok(supplemental.approximate);
+  const previous = makeView(g,{metric:'valuation',currency:'USD'});
+  const recorded = makeView(g,{metric:'valuation',currency:'USD',privateValuations:evidence.privateValuations});
+  const row = recorded.rows.find(row => row.id === culture.id);
+  assert.equal(row?.event,supplemental);
+  assert.equal(row.value,1500000000);
+  assert.equal(recorded.rows.filter(row => row.id === culture.id).length,1);
+  assert.ok(previous.rows.every(prior => recorded.rows.some(row => row.id === prior.id)));
+  assert.equal(model.companyFigure(g,culture,'valuation','USD',[],new Map(),evidence.privateValuations).event,supplemental);
+  assert.equal(companyContext(g,culture,'USD',[],evidence.privateValuations).figures.find(figure => figure.metric==='valuation').event,supplemental);
+  assert.deepEqual(makeView(g,{metric:'funding',privateValuations:evidence.privateValuations}),makeView(g,{metric:'funding'}));
+  assert.deepEqual(makeView(g,{metric:'market-cap',marketCaps:evidence.marketCaps,privateValuations:evidence.privateValuations}),
+    makeView(g,{metric:'market-cap',marketCaps:evidence.marketCaps}));
+  assert.ok(!recorded.rows.some(row => row.id === 'startup:dovetail')); // The issuer's lower bound is not a point value.
+});
+
+test('standalone valuation currencies stay separate and do not extend funding choices', () => {
+  const e = model.indexTreemapEvidence(graph,{version:1,private_valuations:[
+    {...event('b-new','b','2026-09-01',42,'GBP'),stage:'Announced valuation',approximate:true},
+    {...event('b-held','b','2026-10-01',100,'EUR'),stage:'Non-HTTPS source',source:'http://example.com/unreviewed'},
+  ]});
+  assert.deepEqual(currencies(graph,'valuation',[],new Map(),e.privateValuations),['AUD','GBP','USD']);
+  assert.deepEqual(currencies(graph,'funding',[],new Map(),e.privateValuations),['AUD','USD']);
+  assert.equal(makeView(graph,{metric:'valuation',currency:'GBP',privateValuations:e.privateValuations}).rows[0].value,42);
+  assert.equal(makeView(graph,{metric:'valuation',currency:'EUR',privateValuations:e.privateValuations}).rows.length,0);
+});
