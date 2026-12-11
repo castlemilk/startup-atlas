@@ -1170,3 +1170,9 @@ sold amount is evidence for the same round, not incremental capital.
 The July US$188bn fundraising announcement is not a separately verified
 close; later reported fundraising talks do not replace the August value.
 Neither the issuer nor counsel explicitly specifies post-money.
+
+The offline planner retains the exact issuer closing sentence or opening
+paragraph as a review lead with a separate valuation signal. The July
+term-sheet excerpt and the nearby revenue figure do not become funding
+leads. This matching rule adds no requests, stage assignment, extracted
+amount or public data writes.
