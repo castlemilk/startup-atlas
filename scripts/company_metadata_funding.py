@@ -713,6 +713,17 @@ INVESTOR_UNTYPED_FINANCING_CONTEXT = {
 }
 
 
+# Startmate's saved alumni update names Amber by its cohort shorthand and
+# reports capital from other investors. Retain it in the review queue without
+# making the publisher a participant or treating cohort shorthand as an alias.
+ACCELERATOR_ALUMNI_FINANCING_CONTEXT = {
+    'https://www.startmate.com/writing/october-2022-monthly-update': (
+        'amber electric', 'www.amber.com.au',
+        '9b6aa2152783b013ba7c57181c6093f8c31b090735817c3765505798794216d9',
+    ),
+}
+
+
 # The prize organiser names the company as a winner and describes a use
 # for this funding. Neither statement identifies its share of a prize pool
 # or suggests an equity round. Match only the reviewed document passages.
@@ -1985,6 +1996,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if (bucket == 'unmatched' and financing and financing[0] in names and financing[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in financing[2]):
                     bucket, signals = 'context', ['investor_untyped_financing_context']
+                alumni = ACCELERATOR_ALUMNI_FINANCING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and alumni and alumni[0] in names and alumni[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) == alumni[2]):
+                    bucket, signals = 'context', ['accelerator_alumni_financing_context']
                 completion = INVESTOR_ROUND_COMPLETION_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and completion and completion[0] in names and completion[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == completion[2]):
