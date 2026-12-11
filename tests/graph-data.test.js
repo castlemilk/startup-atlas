@@ -468,6 +468,12 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
     assert.equal(round.announced_on, undefined);
     assert.equal(comparableEvent(round, 'funding'), false);
   }
+  const amberGrant = graph.entities.find(entity => entity.id === 'startup:amber-electric')
+    .profile_facts.find(fact => fact.key === 'arena-ev-charging-grant');
+  assert.equal(amberGrant.source, 'https://arena.gov.au/assets/2026/11/ARENA-Annual-Report-2025-26.pdf#page=107');
+  assert.match(amberGrant.value, /A\$3\.2 million.*A\$13\.6 million expansion.*same project.*A\$16\.8 million/);
+  assert.match(amberGrant.value, /A\$16,752,017 committed and A\$996,656 provided/);
+  assert.match(amberGrant.value, /not separate awards or equity funding/);
   const amber = graph.funding_rounds.filter(r => r.startup_id === 'startup:amber-electric')
     .map(r => [r.id, r.announced_on ?? r.event_on, r.amount, r.currency]);
   const amberAccelerator = figures.get('amber-electric-2018-startmate-accelerator');
