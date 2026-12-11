@@ -460,10 +460,21 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   }
   const amber = graph.funding_rounds.filter(r => r.startup_id === 'startup:amber-electric')
     .map(r => [r.id, r.announced_on ?? r.event_on, r.amount, r.currency]);
+  const amberAccelerator = figures.get('amber-electric-2018-startmate-accelerator');
+  const amberExtension = figures.get('amber-electric-2022-series-b-extension');
+  assert.deepEqual(amberAccelerator.participants, ['Startmate']);
+  assert.match(amberExtension.amount_text, /13\.4 million/);
+  assert.deepEqual(amberExtension.lead_investors, ['Commonwealth Bank of Australia', 'Square Peg']);
+  for (const round of [amberAccelerator, amberExtension]) {
+    assert.equal(round.announced_on, undefined);
+    assert.equal(comparableEvent(round, 'funding'), false);
+  }
   assert.deepEqual(amber, [
+    ['amber-electric-2018-startmate-accelerator', '2018', undefined, undefined],
     ['amber-electric-2019-seed', '2019-09', 2.5e6, 'AUD'],
     ['amber-electric-2020-series-a', '2020', undefined, undefined],
     ['amber-electric-2021-series-b', '2021-05-25', 20e6, 'AUD'],
+    ['amber-electric-2022-series-b-extension', '2022-10', undefined, undefined],
     ['amber-electric-2024-series-c', '2024-01-31', 29e6, 'AUD'],
     ['amber-electric-2025-international-investment', '2025-09-30', 10e6, 'AUD'],
     ['amber-electric-2025-series-d', '2025-06-04', 45e6, 'AUD'],
