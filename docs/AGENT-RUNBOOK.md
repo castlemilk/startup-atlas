@@ -1118,3 +1118,16 @@ date, stage or investor cheque, and it cannot write the catalogue. 5B's
 Series B stays a single review lead and the separately sourced Solar Sunshot
 programme excerpt is not promoted to equity. No new source access or live
 crawl is enabled.
+
+### Valuation clauses on already-cited round announcements
+
+Saved first-person clauses from [Employment Hero's Series F announcement](https://employmenthero.com/blog/series-f-raises-263-million/)
+and [Dovetail's Series A announcement](https://dovetail.com/blog/series-a/)
+previously replayed as unmatched. They now yield valuation review context:
+an approximate figure for Employment Hero and a strict lower bound for
+Dovetail. The page excerpt, exact issuer URL, unique same-company round
+citation, expected stage, reported publication day and excerpt digest must
+agree. Reviewers must still distinguish raise size, valuation type and
+currency; the planner adds no numeric terms, funding events, source access
+or public records. Run the focused offline replay with
+`python3 -m unittest discover -s tests -p 'test_company_cited_valuation.py'`.

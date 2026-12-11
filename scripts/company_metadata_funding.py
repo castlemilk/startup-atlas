@@ -516,6 +516,23 @@ ISSUER_ROUND_WITH_VALUATION = {
 }
 
 
+# A standalone first-person sentence on the already-cited round page can
+# describe a company valuation, not a new funding event. Preserve the
+# qualifier for review without extracting a numeric amount or date.
+ISSUER_CITED_VALUATION_CONTEXT = {
+    'https://employmenthero.com/blog/series-f-raises-263-million/': (
+        ('employment hero', 'series f'), '2023-10-23',
+        '3e8279f6edde830ecadb0e283a94bea0e309e3caf58eac00284f6a9c2a92d89e',
+        'valuation_approximate',
+    ),
+    'https://dovetail.com/blog/series-a/': (
+        ('dovetail', 'series a'), '2022-01-20',
+        '1d4d5ae51bd77fd6472dc59fc033399be6f1074c16accd79ed694d06e42498f7',
+        'valuation_lower_bound',
+    ),
+}
+
+
 # UiPath announced the first closing and the extension separately. The latter
 # gives a cumulative total and does not disclose incremental proceeds.
 UIPATH_SERIES_C_DISCLOSURES = {
@@ -1954,6 +1971,13 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     bucket, signals = 'context', [
                         'cumulative_capital_context', 'included_cash_injection_context',
                     ]
+                cited_valuation = ISSUER_CITED_VALUATION_CONTEXT.get(url) if issuer_excerpt else None
+                if cited_valuation and bucket == 'unmatched':
+                    attribution, published_on, excerpt_sha, qualifier = cited_valuation
+                    if (reviewed_round == attribution and attribution[0] in names
+                            and dates.get('published') == published_on
+                            and digest(' '.join(excerpt.split()).encode()) == excerpt_sha):
+                        bucket, signals = 'context', ['valuation', qualifier]
                 round_with_valuation = ISSUER_ROUND_WITH_VALUATION.get(url) if issuer_excerpt else None
                 if (bucket == 'context' and signals == ['valuation'] and round_with_valuation
                         and round_with_valuation[0] in names
