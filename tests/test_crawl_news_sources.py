@@ -1264,6 +1264,24 @@ ADDED_NEWSROOMS = [
      'url': 'https://classpass.com/blog/category/press-releases/'},
     {'id': 'clearco-news', 'name': 'Clearco',
      'url': 'https://www.clear.co/press-release'},
+    # Sixtieth #82 expansion, verified live on 2026-12-11
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): ClickHouse's
+    # /company/news listing ("Latest news and press releases
+    # from ClickHouse") is a single first-party listing of
+    # dated ClickHouse releases, current to its 23 Nov 2026
+    # AWS strategic-collaboration release. ClickUp's
+    # Announcements listing (/news/category/announcements,
+    # "Announcements | ClickUp News") is a single
+    # first-party listing of dated ClickUp announcements,
+    # current to its 19 Nov 2026 launch announcement.
+    # Candidates from these sources stay review-only and
+    # unattributed until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'clickhouse-news', 'name': 'ClickHouse',
+     'url': 'https://clickhouse.com/company/news'},
+    {'id': 'clickup-news', 'name': 'ClickUp',
+     'url': 'https://clickup.com/news/category/announcements'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
