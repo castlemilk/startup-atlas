@@ -114,6 +114,23 @@ STAGE_LESS_SPELLINGS = {
     'Founding investment',
     '2025 financing (first close)',
     '2025 financing (second close)',
+    # Backfill rounds landed 9-11 Dec 2026 (Carina Biotech, Caristo
+    # Diagnostics, Cartherics, CodeHS, CodeRabbit, Employment Hero,
+    # and JigSpace in PR #1496): every spelling either states that
+    # the stage or series was undisclosed or is a generic financing
+    # descriptor naming no priced equity stage, exactly like
+    # "Funding round (stage undisclosed)".
+    'Equity financing (first close; series undisclosed)',
+    'Equity financing (series undisclosed)',
+    'Investment (stage undisclosed)',
+    'Private financing (stage undisclosed)',
+    'Financing (series undisclosed)',
+    'Private equity offering (series undisclosed)',
+    'February 2022 financing',
+    'Early investment (stage undisclosed)',
+    # JigSpace Boost reinvestment landed in PR #1500 (11 Dec 2026):
+    # a follow-on into an accelerator-backed round, stage undisclosed.
+    'Boost follow-on (stage undisclosed)',
 }
 
 
