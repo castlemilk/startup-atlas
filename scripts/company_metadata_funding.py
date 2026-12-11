@@ -724,6 +724,19 @@ ACCELERATOR_ALUMNI_FINANCING_CONTEXT = {
 }
 
 
+# The grantor's saved announcements distinguish the original public award
+# from an increment included in the expanded total. Neither is equity or
+# evidence of cash disbursement. Bind the reduced excerpts to their sources.
+AMBER_ARENA_GRANT_CONTEXT = {
+    'https://arena.gov.au/news/batteries-on-wheels-unlocking-value-for-customers-through-smarter-charging/': (
+        '483738a6763828d87b49f2658e6741d48db915fdc1936cd32bc7eb3ae2f600ab', 'original_grant_context',
+    ),
+    'https://arena.gov.au/news/arena-expands-amber-project-to-accelerate-vehicle-to-grid-rollout-in-australia/': (
+        '62c2d9b68d61e1ccfa7ea559b639d1f77a8a12d051dd54e8b205172a6cd9de0c', 'grant_increment_included_in_total',
+    ),
+}
+
+
 # The prize organiser names the company as a winner and describes a use
 # for this funding. Neither statement identifies its share of a prize pool
 # or suggests an equity round. Match only the reviewed document passages.
@@ -2021,6 +2034,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if (bucket == 'unmatched' and alumni and alumni[0] in names and alumni[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == alumni[2]):
                     bucket, signals = 'context', ['accelerator_alumni_financing_context']
+                arena_grant = AMBER_ARENA_GRANT_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and arena_grant and 'amber electric' in names
+                        and host == 'www.amber.com.au'
+                        and digest(' '.join(excerpt.split()).encode()) == arena_grant[0]):
+                    bucket, signals = 'context', ['grant_or_public_support', arena_grant[1]]
                 completion = INVESTOR_ROUND_COMPLETION_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and completion and completion[0] in names and completion[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == completion[2]):

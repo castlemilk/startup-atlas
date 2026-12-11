@@ -1083,3 +1083,15 @@ prior-financing review context. Nearby Series A, bridge and company-profile
 passages replay unchanged; accelerator-only wording stays unpromoted.
 Publication dates stay attached to the documents, not the historical events.
 No amount, currency, announcement day, crawl request or public record is added.
+
+### Grantor top-up versus total project support
+
+Two reduced saved [ARENA original award](https://arena.gov.au/news/batteries-on-wheels-unlocking-value-for-customers-through-smarter-charging/)
+and [ARENA expansion](https://arena.gov.au/news/arena-expands-amber-project-to-accelerate-vehicle-to-grid-rollout-in-australia/)
+excerpts for Amber Electric move from unmatched to public-support review
+context in offline replay. The expansion marks the additional amount
+as included in the total, not a second total or a payment. The exact URL,
+reviewed company name and host, page-excerpt provenance, and excerpt
+digest must match. Project cost, annual-report commitments/disbursements,
+generic grants and an independent seed control keep their existing
+classification. No amounts, dates, equity records or requests are added.
