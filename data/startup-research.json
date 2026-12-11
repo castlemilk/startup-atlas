@@ -19982,6 +19982,47 @@
           "value": "Stripe was founded as /dev/payments in 2010. Contrary Research's founding history records that the Collison brothers' venture was then known as /dev/payments and was renamed Stripe because Delaware does not permit leading slashes in corporation names and the name needed to work for the banks it partnered with.",
           "source": "https://research.contrary.com/report/stripe",
           "reviewed_at": "2026-12-04"
+        },
+        {
+          "key": "series-i-equity-filing",
+          "label": "Series I equity filing",
+          "value": "The May 2023 amended Form D records US$6,869,866,984 in equity sold and US$0 remaining, with the first sale on 15 March. This is the same Series I, not a separate financing.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+          "reviewed_at": "2026-12-11"
+        },
+        {
+          "key": "2026-employee-tender",
+          "label": "February 2026 tender offer",
+          "value": "Stripe announced signed employee tender agreements at a US$159 billion valuation, alongside a planned share repurchase. This is a tender-offer valuation, not new funding or confirmation that the tender closed.",
+          "source": "https://stripe.com/newsroom/news/stripe-2025-update",
+          "reviewed_at": "2026-12-11"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "stripe-2023-series-i",
+          "stage": "Series I",
+          "announced_on": "2023-03-15",
+          "event_on": "2023-03-15",
+          "event_on_source": "https://www.sec.gov/Archives/edgar/data/1691342/000169134223000002/xslFormDX01/primary_doc.xml",
+          "amount": 6869866984,
+          "currency": "USD",
+          "valuation": 50000000000,
+          "valuation_currency": "USD",
+          "source": "https://stripe.com/newsroom/news/stripe-series-i-employee-liquidity",
+          "participants": [
+            "Andreessen Horowitz",
+            "Baillie Gifford",
+            "Founders Fund",
+            "General Catalyst",
+            "MSD Partners",
+            "Thrive Capital",
+            "GIC",
+            "Goldman Sachs Asset and Wealth Management",
+            "Temasek"
+          ],
+          "note": "Gross proceeds from new equity, not capital retained for operations. Stripe announced more than US$6.5 billion for employee liquidity and related withholding taxes; its amended Form D reports US$6,869,866,984 in securities sold. The filing gives the first sale date, not the closing date. The US$50 billion valuation has no explicit pre- or post-money label.",
+          "stage_normalised": "Unknown"
         }
       ]
     },
