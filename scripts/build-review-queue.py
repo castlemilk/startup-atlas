@@ -186,6 +186,10 @@ STAGE_RE = re.compile(
 VALUE_CONFIDENCE = 0.5
 TICKER_RE = re.compile(
     r"\((NYSE|NASDAQ|LSE|ASX|TSX)\s*:\s*([A-Z][A-Z0-9.]{0,9})\)")
+PRICE_BASIS_RE = re.compile(
+    r"\b(pre|post)[- ]money(?:\s+valuation)?"
+    r"(?:\s+(?:of|at|is|was|about|around|approximately)){0,3}\s*$")
+AFTER_VALUE_RE = re.compile(r"^\s*(?:(pre|post)[- ]money\s+)?valuation\b")
 APPROX_RE = re.compile(
     r"\b(about|around|approximately|approx\.?|over|nearly|almost)\b",
     re.IGNORECASE)
@@ -789,6 +793,20 @@ def add_entry(queue, entry):
     key = (entry["kind"], entry["subject_key"])
     for existing in queue["entries"]:
         if (existing["kind"], existing["subject_key"]) != key:
+            # The old producer inferred post-money from the Series label.
+            # Do not re-queue the identical evidence under a corrected
+            # generic key or rewrite a historical review decision.
+            draft = entry.get("draft_value") or {}
+            old_draft = existing.get("draft_value") or {}
+            if (key[0] == existing["kind"] == "fact"
+                    and draft.get("event") == "announced_valuation"
+                    and old_draft.get("event") == "last_round_post_money"
+                    and existing["subject_key"].replace(
+                        ":value:last-round-post-money:",
+                        ":value:announced-valuation:", 1) == key[1]
+                    and existing.get("evidence_fingerprint")
+                    == entry["evidence_fingerprint"]):
+                return False
             # Cross-run duplicate (#1385): the same company harvested
             # under a name variant in a later run (capi after
             # capi-money, both capimoney.com) is already queued —
@@ -1647,6 +1665,7 @@ def _value_event_for_mention(title, mention_text):
     lowered = title.lower()
     before_tail = _signal_tail(before, 40).lower()
     after_lower = after.lower()
+    after_basis = AFTER_VALUE_RE.match(after_lower)
     valuation_at = after_lower.find("valuation")
     after_signal = valuation_at >= 0 and not re.search(
         r"[\d$]", after_lower[:valuation_at])
@@ -1660,8 +1679,16 @@ def _value_event_for_mention(title, mention_text):
     elif "secondary" in lowered and valuation_signal:
         event = "secondary_sale"
     elif valuation_signal:
-        event = "last_round_post_money" if STAGE_RE.search(title) \
-            else "announced_valuation"
+        # A stage identifies the round, not the price basis. Read the
+        # qualifier only beside this amount, not from another clause.
+        before_clause = re.split(r"[;:.!?]", before_tail)[-1]
+        qualifiers = set(PRICE_BASIS_RE.findall(before_clause))
+        if after_basis and after_basis.group(1):
+            qualifiers.add(after_basis.group(1))
+        if "pre" in qualifiers:
+            return None  # Not a comparable headline observation.
+        event = ("last_round_post_money" if "post" in qualifiers
+                 else "announced_valuation")
     else:
         return None
     approximate = bool(APPROX_RE.search(before[-25:]))
@@ -1703,7 +1730,8 @@ def _recorded_value_events(data_dir):
     return recorded
 
 
-def _already_recorded(events, event, amount, currency, date, source):
+def _already_recorded(events, event, amount, currency, date, source,
+                      *, stage=None):
     """True when the evidence stores already hold this figure.
 
     A match needs the same amount — within 1%, because headlines round
@@ -1729,8 +1757,10 @@ def _already_recorded(events, event, amount, currency, date, source):
         if date and recorded_date:
             if date[:7] != recorded_date[:7]:
                 continue
-        elif (event != "last_round_post_money"
-              or record.get("basis") != event
+        elif (event not in {"last_round_post_money", "announced_valuation"}
+              or not stage
+              or record.get("basis") not in {
+                  "last_round_post_money", "announced_valuation"}
               or not source or record.get("source") != source):
             continue
         return True
@@ -1821,7 +1851,8 @@ def produce_value_facts(artifact_dir, data_dir, run):
                 else f"startup:{slug(draft['startup'])}"
             if _already_recorded(recorded.get(startup_id), event,
                                  draft["amount"], draft["currency"],
-                                 draft["date"], draft["source_url"]):
+                                 draft["date"], draft["source_url"],
+                                 stage=draft["stage"]):
                 continue
             month = draft["date"][:7] if draft["date"] else "undated"
             key = f"{slug(draft['startup'])}:value:{slug(event)}" \
