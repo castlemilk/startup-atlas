@@ -255,6 +255,8 @@ test('company context carries the derived value, listing and full valuation hist
   assert.deepEqual(context.valueHistory.map(entry => entry.date), ['2026-01-15','2026-01-01','2025-01-01','2024-06-01','2020-01-01']);
   assert.equal(context.valueHistory[0].basis, 'listed_market_cap');
   assert.equal(context.valueHistory[0].ticker, 'ALP');
+  assert.equal(context.valueHistory[1].basis, 'announced_valuation');
+  assert.equal(context.valueHistory[3].basis, 'secondary_sale');
   assert.equal(context.valueHistory[3].approximate, true);
   const bare = companyContext(g, {id:'b', kind:'startup', name:'Beta'}, 'USD');
   assert.equal(bare.value, null);
@@ -374,14 +376,15 @@ test('tile founders render only on tiles large enough for the extra row (#415)',
   assert.deepEqual(model.tileFounders(null,founders),[]);
 });
 
-test('Australia includes Culture Amp in company count and sourced USD company value',async()=>{
+test('Australia includes Culture Amp in company count, not point valuations',async()=>{
   const g=JSON.parse(await readFile(new URL('../data/graph.json',import.meta.url),'utf8'));
   const e=model.indexTreemapEvidence(g,JSON.parse(await readFile(new URL('../data/treemap-evidence.json',import.meta.url),'utf8')));
   const dimensions=indexCompanies(g);
   const companies=g.entities.filter(x=>dimensions.get(x.id)?.country==='AU');
   assert.equal(dimensions.get('startup:culture-amp').city,'Melbourne');
   const value=makeView(g,{metric:model.COMPANY_VALUE,currency:'USD',companies,dimensions,companyValues:model.indexCompanyValues(g,e)});
-  assert.equal(value.rows.find(x=>x.id==='startup:culture-amp')?.value,1500e6);
+  assert.ok(!value.rows.some(x=>x.id==='startup:culture-amp'));
+  assert.ok(makeView(g,{metric:'companies',companies,dimensions}).rows.some(x=>x.id==='startup:culture-amp'));
   assert.ok(makeView(g,{metric:'companies',companies,dimensions}).rows.length>value.rows.length);
   const funding=makeView(g,{metric:'funding',currency:'AUD',companies,dimensions});
   const explanation=funding.missingFigures.get('startup:culture-amp');
@@ -393,22 +396,26 @@ test('recorded valuation plots reviewed standalone evidence, not funding, market
   const g = JSON.parse(await readFile('data/graph.json','utf8'));
   const doc = JSON.parse(await readFile('data/treemap-evidence.json','utf8'));
   const evidence = model.indexTreemapEvidence(g,doc);
-  const culture = g.entities.find(entity => entity.id === 'startup:culture-amp');
-  const supplemental = evidence.privateValuations.find(event => event.id === 'culture-amp-2021-series-f-valuation');
-  assert.ok(supplemental.approximate);
+  const company = g.entities.find(entity => entity.id === 'startup:linktree');
+  const supplemental = evidence.privateValuations.find(event => event.id === 'linktree-2022-series-c-valuation');
+  assert.ok(supplemental);
   const previous = makeView(g,{metric:'valuation',currency:'USD'});
   const recorded = makeView(g,{metric:'valuation',currency:'USD',privateValuations:evidence.privateValuations});
-  const row = recorded.rows.find(row => row.id === culture.id);
+  const row = recorded.rows.find(row => row.id === company.id);
   assert.equal(row?.event,supplemental);
-  assert.equal(row.value,1500000000);
-  assert.equal(recorded.rows.filter(row => row.id === culture.id).length,1);
+  assert.equal(row.value,1300000000);
+  assert.equal(recorded.rows.filter(row => row.id === company.id).length,1);
   assert.ok(previous.rows.every(prior => recorded.rows.some(row => row.id === prior.id)));
-  assert.equal(model.companyFigure(g,culture,'valuation','USD',[],new Map(),evidence.privateValuations).event,supplemental);
-  assert.equal(companyContext(g,culture,'USD',[],evidence.privateValuations).figures.find(figure => figure.metric==='valuation').event,supplemental);
+  assert.equal(model.companyFigure(g,company,'valuation','USD',[],new Map(),evidence.privateValuations).event,supplemental);
+  assert.equal(companyContext(g,company,'USD',[],evidence.privateValuations).figures.find(figure => figure.metric==='valuation').event,supplemental);
   assert.deepEqual(makeView(g,{metric:'funding',privateValuations:evidence.privateValuations}),makeView(g,{metric:'funding'}));
   assert.deepEqual(makeView(g,{metric:'market-cap',marketCaps:evidence.marketCaps,privateValuations:evidence.privateValuations}),
     makeView(g,{metric:'market-cap',marketCaps:evidence.marketCaps}));
-  assert.ok(!recorded.rows.some(row => row.id === 'startup:dovetail')); // The issuer's lower bound is not a point value.
+  for (const id of ['startup:dovetail', 'startup:culture-amp']) {
+    assert.ok(!recorded.rows.some(row => row.id === id)); // Lower bounds are not point values.
+  }
+  const culture = g.entities.find(entity => entity.id === 'startup:culture-amp');
+  assert.match(culture.profile_facts.find(fact => fact.key === 'valuation-2021-07').value, /above US\$1\.5 billion/);
 });
 
 test('standalone valuation currencies stay separate and do not extend funding choices', () => {

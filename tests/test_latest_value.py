@@ -90,8 +90,25 @@ class DeriveTests(unittest.TestCase):
     def test_unknown_ownership_still_derives_from_rounds(self):
         value, listing = lv.derive_latest_value([round_event()], evidence(), 'startup:new', FX)
         self.assertEqual(value['amount'], 40e9)
-        self.assertEqual(value['basis'], 'last_round_post_money')
+        self.assertEqual(value['basis'], 'announced_valuation')
         self.assertEqual(listing, {'status': 'unknown'})
+
+    def test_only_reviewed_observation_can_supply_post_money_basis(self):
+        explicit = {'id': 'series-f-price', 'startup_id': 'startup:new',
+                    'announced_on': '2021-09-15',
+                    'stage': 'Series F post-money valuation',
+                    'valuation': 40e9, 'valuation_currency': 'USD',
+                    'source': 'https://example.com/board'}
+        value, _ = lv.derive_latest_value(
+            [round_event()], evidence(private_valuations=[explicit]),
+            'startup:new', FX)
+        self.assertEqual(value['basis'], 'last_round_post_money')
+        self.assertEqual(value['source'], explicit['source'])
+
+    def test_secondary_round_record_keeps_secondary_basis(self):
+        event = dict(round_event(), stage='Secondary')
+        value, _ = lv.derive_latest_value([event], evidence(), 'startup:new', FX)
+        self.assertEqual(value['basis'], 'secondary_sale')
 
     def test_currency_normalisation_records_rate_and_date(self):
         value, _ = lv.derive_latest_value(
