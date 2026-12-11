@@ -149,6 +149,46 @@ class GuardTests(unittest.TestCase):
             "carbogenics", "https://www.carcinotech.co.uk/",
             {"carcinotech"}))
 
+    def test_news_host_and_domain_units(self):
+        # #1385 units: publication-host detection (subdomains and
+        # two-label suffixes), generic host labels, website-domain
+        # normalisation (scheme/www/bare domain), and the
+        # same-domain + name-variant conjunction.
+        self.assertTrue(queue_mod.is_news_publication_url(
+            "http://blogs.wsj.com/digits/2013/03/23/x/"))
+        self.assertTrue(queue_mod.is_news_publication_url(
+            "https://www.smh.com.au/business/x"))
+        self.assertFalse(queue_mod.is_news_publication_url(
+            "https://www.capimoney.com/"))
+        self.assertTrue(queue_mod.is_news_host_lead_name(
+            "blogs", ["http://blogs.wsj.com/digits/x"]))
+        self.assertTrue(queue_mod.is_news_host_lead_name(
+            "wsj", ["https://www.wsj.com/articles/x"]))
+        self.assertFalse(queue_mod.is_news_host_lead_name(
+            "WiFiSLAM", ["http://blogs.wsj.com/digits/x"]))
+        self.assertTrue(queue_mod.is_subdomain_token_name(
+            "blogs", ["https://startx.com/companies"]))
+        self.assertTrue(queue_mod.is_subdomain_token_name(
+            "news", ["https://startx.com/companies"]))
+        self.assertEqual(
+            queue_mod.normalise_website_domain("capimoney.com"),
+            "capimoney.com")
+        self.assertEqual(queue_mod.normalise_website_domain(
+            "https://www.capimoney.com/"), "capimoney.com")
+        self.assertEqual(queue_mod.normalise_website_domain(
+            "http://capimoney.com:8080/about"), "capimoney.com")
+        self.assertNotEqual(queue_mod.normalise_website_domain(
+            "https://app.capimoney.com/"), "capimoney.com")
+        self.assertTrue(queue_mod.same_domain_name_variant(
+            "capi", "capimoney.com",
+            "capi-money", "https://www.capimoney.com/"))
+        self.assertFalse(queue_mod.same_domain_name_variant(
+            "acme", "https://shared.example.com",
+            "globex", "https://www.shared.example.com/"))
+        self.assertFalse(queue_mod.same_domain_name_variant(
+            "capi", "https://capi.example.com",
+            "capi-money", "https://www.capimoney.com/"))
+
     def test_own_or_abbreviated_website_is_not_flagged(self):
         self.assertFalse(queue_mod.website_belongs_to_other_company(
             "carbogenics", "https://www.carbogenics.com/",
@@ -598,6 +638,107 @@ class BuildTests(FixtureCase):
         self.assertIsNone(leads["carbogenics"]["mentions"]["website"])
         self.assertEqual(leads["carcinotech"]["mentions"]["website"],
                          "https://www.carcinotech.com/")
+
+    def test_news_host_lead_is_not_queued(self):
+        # #1385 item 1: the StartX companies page linked a 2013 WSJ
+        # Digits article; slugifying its host queued startup-lead:
+        # blogs with the article as its website. The fake lead must
+        # not queue, while a real company whose evidence includes
+        # press coverage and whose website is its own still does.
+        rows = [
+            {"partner": "StartX", "kind": "companies", "name": "blogs",
+             "candidate_url": "https://startx.com/companies",
+             "source_url": "https://startx.com/companies",
+             "website": "http://blogs.wsj.com/digits/2013/03/23/"
+                        "apple-acquires-indoor-location-company-wifislam/"},
+            {"partner": "StartX", "kind": "companies", "name": "news",
+             "candidate_url": "https://startx.com/companies",
+             "source_url": "https://startx.com/companies"},
+            {"partner": "StartX", "kind": "companies",
+             "name": "WiFiSLAM",
+             "candidate_url": "https://startx.com/companies/wifislam",
+             "source_url": "https://startx.com/companies",
+             "website": "https://www.wifislam.example/"},
+            # Real name, but the harvested "website" is the press
+            # article: lead queues, website drops (evidence, not
+            # the company's own site).
+            {"partner": "StartX", "kind": "companies",
+             "name": "IndoorCo",
+             "candidate_url": "https://startx.com/companies/indoorco",
+             "source_url": "https://startx.com/companies",
+             "website": "https://www.wsj.com/articles/indoorco-raises"},
+        ]
+        write_json(self.artifact / "latest-profiles.json",
+                   {"candidates": rows})
+        _, added, _ = self.build()
+        leads = {e["subject_key"]: e for e in added
+                 if e["kind"] == "startup-lead"}
+        self.assertEqual(set(leads), {"wifislam", "indoorco"})
+        self.assertEqual(leads["wifislam"]["mentions"]["website"],
+                         "https://www.wifislam.example/")
+        self.assertIsNone(leads["indoorco"]["mentions"]["website"])
+
+    def test_same_domain_name_variants_collapse_to_one_lead(self):
+        # #1385 item 3: capi (capimoney.com) and capi-money
+        # (https://www.capimoney.com/) are one company, Capi Money.
+        # Same normalised domain + variant names collapse to the
+        # better-named lead (capi-money matches the domain label),
+        # absorbing the other's partners. Genuinely different names
+        # on one shared domain are NOT collapsed.
+        rows = [
+            {"partner": "firstminute capital", "kind": "companies",
+             "name": "Capi",
+             "candidate_url": "https://vcinfo.io/investors/firstminute",
+             "source_url": "https://vcinfo.io/investors/firstminute",
+             "website": "capimoney.com"},
+            {"partner": "Y Combinator", "kind": "companies",
+             "name": "Capi Money",
+             "candidate_url": "https://www.ycombinator.com/companies/capi-money",
+             "source_url": "https://www.ycombinator.com/companies",
+             "website": "https://www.capimoney.com/"},
+            {"partner": "Example", "kind": "companies",
+             "name": "Acme",
+             "candidate_url": "https://example.vc/portfolio/acme",
+             "source_url": "https://example.vc/portfolio",
+             "website": "https://shared.example.com/"},
+            {"partner": "Example", "kind": "companies",
+             "name": "Globex",
+             "candidate_url": "https://example.vc/portfolio/globex",
+             "source_url": "https://example.vc/portfolio",
+             "website": "https://www.shared.example.com"},
+        ]
+        write_json(self.artifact / "latest-profiles.json",
+                   {"candidates": rows})
+        _, added, _ = self.build()
+        leads = {e["subject_key"]: e for e in added
+                 if e["kind"] == "startup-lead"}
+        self.assertEqual(set(leads), {"capi-money", "acme", "globex"})
+        self.assertEqual(
+            leads["capi-money"]["mentions"]["partners"],
+            ["Y Combinator", "firstminute capital"])
+        self.assertEqual(leads["capi-money"]["mentions"]["website"],
+                         "https://www.capimoney.com/")
+
+    def test_same_domain_variant_in_later_run_is_not_requeued(self):
+        # #1385 item 3, cross-run: capi-money queued by one run
+        # blocks the capi variant harvested by a later run (the two
+        # real leads came from different harvests), while a
+        # different name on the same domain still queues.
+        def lead(key, website):
+            entry = queue_mod._new_entry(
+                f"startup-lead:{key}", "startup-lead",
+                f"startup:{key}", key, [], ["https://example.vc/"],
+                0.4, "run")
+            entry["mentions"] = {"partners": [], "website": website}
+            return entry
+
+        queue = {"version": 1, "entries": []}
+        self.assertTrue(queue_mod.add_entry(
+            queue, lead("capi-money", "https://www.capimoney.com/")))
+        self.assertFalse(queue_mod.add_entry(
+            queue, lead("capi", "capimoney.com")))
+        self.assertTrue(queue_mod.add_entry(
+            queue, lead("globex", "https://capimoney.com/")))
 
     def test_harvest_artifacts_are_not_startup_leads(self):
         # #1083: three artifact shapes rejected in agent review —

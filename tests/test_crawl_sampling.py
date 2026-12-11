@@ -394,6 +394,33 @@ class SlugNameTests(unittest.TestCase):
         self.assertIsNone(crawl.slug_derived_name('https://example.com/'))
         self.assertIsNone(crawl.slug_derived_name('https://example.com/team/12345'))
 
+    def test_news_host_links_and_generic_labels_yield_no_lead(self):
+        # #1385 item 1, harvester side: a portfolio page's outbound
+        # link to a WSJ article must not become a lead (slugifying
+        # blogs.wsj.com queued a fake "blogs" startup), and a name
+        # derived from a generic host label is no name at all. A
+        # real portfolio entry on the same page still leads.
+        self.assertTrue(crawl.is_news_publication_url(
+            'https://blogs.wsj.com/digits/2013/03/23/x/'))
+        self.assertTrue(crawl.is_news_publication_url(
+            'https://www.smh.com.au/business/x'))
+        self.assertFalse(crawl.is_news_publication_url(
+            'https://www.capimoney.com/'))
+        self.assertIsNone(crawl.slug_derived_name(
+            'https://example.com/companies/blogs'))
+        self.assertIsNone(crawl.slug_derived_name(
+            'https://example.com/companies/news'))
+        page = {'final_url': 'https://startx.com/companies',
+                'checked_at': '2026-12-11T00:00:00Z',
+                'profile_links': [
+                    {'url': 'https://blogs.wsj.com/companies/digits',
+                     'text': 'Blogs'},
+                    {'url': 'https://startx.com/companies/wifislam',
+                     'text': 'WiFiSLAM'},
+                ]}
+        rows = crawl.extract_profile_leads('StartX', page, 'companies')
+        self.assertEqual([row['name'] for row in rows], ['WiFiSLAM'])
+
 
 class DedupeTests(unittest.TestCase):
     def test_cross_page_dupes_keep_first_occurrence_only(self):
