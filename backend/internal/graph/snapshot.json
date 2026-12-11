@@ -111456,6 +111456,13 @@
           "value": "Sydney, Australia",
           "source": "https://employmenthero.com/en-ca/wp-content/uploads/sites/6/2026/01/Employment-Hero-Modern-Slavery-Statement.pdf#page=3",
           "reviewed_at": "2026-12-10"
+        },
+        {
+          "key": "series-f-primary-capital-2023",
+          "label": "Series F primary capital",
+          "value": "SEEK reported A$125 million of primary capital in Employment Hero’s October 2023 Series F, compared with the A$263 million total announced. The October 2023 round valuation is separate; the investor slide does not specify the equity percentage purchased.",
+          "source": "https://au.seek.com/content/media/FY2026-Half-Year-Results-Presentation.pdf#page=41",
+          "reviewed_at": "2026-12-11"
         }
       ],
       "socials": [
@@ -409706,7 +409713,7 @@
       "id": "employment-hero-2023-series-f",
       "stage": "Series F",
       "source": "https://employmenthero.com/blog/series-f-raises-263-million/",
-      "note": "Issuer explicitly identifies A$263 million as the Series F. Announcement date is that on the linked issuer page. Cumulative funding and valuation are not additional events.",
+      "note": "Employment Hero announced an A$263 million Series F on 23 October 2023. SEEK later reported A$125 million of primary capital within the A$263 million total (H1 FY2026 results, slide 41). The plotted amount is primary capital only; the headline total, cumulative funding and valuation are not another round.",
       "stage_normalised": "Series F",
       "announced_on": "2023-10-23",
       "lead_investor": "TCV",
@@ -409716,8 +409723,9 @@
         "SEEK",
         "OneVentures"
       ],
-      "amount": 263000000,
-      "currency": "AUD"
+      "amount": 125000000,
+      "currency": "AUD",
+      "amount_text": "A$125 million primary within the announced A$263 million total"
     },
     {
       "startup_id": "startup:ena-respiratory",
