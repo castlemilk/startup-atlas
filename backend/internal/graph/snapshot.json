@@ -128242,6 +128242,58 @@
       }
     },
     {
+      "from": "partner:boost-vc",
+      "to": "startup:jigspace",
+      "kind": "participated_in",
+      "description": "Participated in Boost follow-on (stage undisclosed) round",
+      "source": "https://breakthroughvictoria.com/stories/the-breakthrough-moments-jigspace/",
+      "round_id": "jigspace-2016-boost-follow-on",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:boost-vc",
+      "to": "startup:jigspace",
+      "kind": "participated_in",
+      "description": "Participated in Seed (Boost Accelerator) round",
+      "source": "https://breakthroughvictoria.com/stories/the-breakthrough-moments-jigspace/",
+      "round_id": "jigspace-2016-boost-seed",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:boxgroup",
       "to": "startup:ambrook",
       "kind": "participated_in",
@@ -409649,6 +409701,33 @@
     },
     {
       "startup_id": "startup:jigspace",
+      "id": "jigspace-2016-boost-follow-on",
+      "stage": "Boost follow-on (stage undisclosed)",
+      "event_on": "2016",
+      "event_on_source": "https://breakthroughvictoria.com/stories/the-breakthrough-moments-jigspace/",
+      "source": "https://breakthroughvictoria.com/stories/the-breakthrough-moments-jigspace/",
+      "participants": [
+        "Boost VC"
+      ],
+      "note": "In the early 2016 accelerator account, Duff describes a distinct Boost reinvestment a few months after its initial backing. He gives no separate amount, instrument, exact date or currency. The expression describing renewed backing is not evidence of a cheque twice as large.",
+      "stage_normalised": "Unknown"
+    },
+    {
+      "startup_id": "startup:jigspace",
+      "id": "jigspace-2016-boost-seed",
+      "stage": "Seed (Boost Accelerator)",
+      "stage_normalised": "Accelerator",
+      "event_on": "2016",
+      "event_on_source": "https://breakthroughvictoria.com/stories/the-breakthrough-moments-jigspace/",
+      "amount_text": "$20,000 (currency not stated)",
+      "source": "https://breakthroughvictoria.com/stories/the-breakthrough-moments-jigspace/",
+      "participants": [
+        "Boost VC"
+      ],
+      "note": "Co-founder Zac Duff told Breakthrough Victoria that Boost Accelerator first invested $20,000 during his early 2016 accelerator visit. The currency, instrument and announcement date were not stated. This excludes his separate first customer sale and the later Boost investment."
+    },
+    {
+      "startup_id": "startup:jigspace",
       "id": "jigspace-2018-early-backing",
       "stage": "Early investment (stage undisclosed)",
       "source": "https://rampersand.substack.com/p/rampersand-investment-notes-jigspace-1d5",
@@ -409725,7 +409804,7 @@
       "announced_on": "2024-07-12",
       "amount_text": "A$13 million total (Rampersand); A$4.4 million lead cheque (original lead release)",
       "source": "https://rampersand.vc/portfolio/jigspace",
-      "note": "Participant Rampersand explicitly reports A$13 million and labels the July 2024 raise Series B. The 12 July date and separate A$4.4 million lead cheque come from the previously reviewed Breakthrough Victoria announcement (https://breakthroughvictoria.com/media-releases/media-release-jigspace/, now redirects). Investible’s 15 July release (https://www.investible.com/blog/jigspace-funding-apple-vision-pro) independently confirms Breakthrough Victoria led and Investible participated. The original Atlas evidence also names Vulpes and Hugh Bickerstaff; these additional participants are retained as historical context, not newly resolved graph identities. The legal closing date was not established.",
+      "note": "Participant Rampersand explicitly reports A$13 million and labels the July 2024 raise Series B. The 12 July date and separate A$4.4 million lead cheque come from the dated Breakthrough Victoria lead-investor announcement (https://breakthroughvictoria.com/stories/investment-update-jigspace/). Investible’s 15 July release (https://www.investible.com/blog/jigspace-funding-apple-vision-pro) independently confirms Breakthrough Victoria led and Investible participated. The original Atlas evidence also names Vulpes and Hugh Bickerstaff; these additional participants are retained as historical context, not newly resolved graph identities. The legal closing date was not established.",
       "stage_normalised": "Series B",
       "lead_investor": "Breakthrough Victoria",
       "participants": [
@@ -414245,6 +414324,13 @@
       "title": "iBnkVault — Accelerator",
       "url": "https://www.startmate.com/writing/startmate-accelerator-investment-terms-101",
       "published_on": "2026-02-17",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:jigspace",
+      "title": "JigSpace — Boost follow-on (stage undisclosed)",
+      "url": "https://breakthroughvictoria.com/stories/the-breakthrough-moments-jigspace/",
+      "published_on": "",
       "kind": "funding source"
     },
     {
