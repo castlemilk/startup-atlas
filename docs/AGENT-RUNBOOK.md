@@ -108,6 +108,16 @@ incremental amount, or a second equity event. Search snippets, changed text,
 and unbound copies do not inherit this review. Separately saved older mixed
 financing and the EBRD disclosure remain unchanged by this fix.
 
+### Accelerator alumni financing evidence
+
+[Startmate’s October 2022 update](https://www.startmate.com/writing/october-2022-monthly-update)
+uses Amber Electric’s cohort shorthand and reports a raise from other
+investors. The exact saved excerpt is now retained as financing **context**
+for the reviewed Amber Electric identity and website. A nearby alumni
+announcement, a search snippet, a paraphrase or altered wording cannot
+inherit that match. This does not name the accelerator as a participant,
+infer a currency or create a second event for the reviewed Series B extension.
+
 ### Cumulative funding milestones with an included injection
 
 The [Bioptimus issuer announcement](https://www.bioptimus.com/news/bioptimus-hits-76m-funding)
