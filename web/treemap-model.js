@@ -21,7 +21,8 @@ const amountOf = (record, metric) => metric === 'valuation' ? record.valuation :
 const currencyOf = (record, metric) => metric === 'valuation' ? record.valuation_currency : record.currency;
 const dateOf = (record, metric) => metric === marketCap ? record.observed_on : record.announced_on;
 const sourcedAmount = (record, metric) => source(record.source) && dated(dateOf(record, metric)) && validCurrency(currencyOf(record, metric));
-const observations = (graph, metric, marketCaps) => metric === marketCap ? marketCaps : graph.funding_rounds || [];
+const observations = (graph, metric, marketCaps, privateValuations = []) => metric === marketCap ? marketCaps
+  : metric === 'valuation' ? [...(graph.funding_rounds || []), ...privateValuations] : graph.funding_rounds || [];
 
 export async function loadTreemapEvidence(store) {
   let document;
@@ -88,10 +89,10 @@ export function fundingPlotGaps(round) {
   return fields;
 }
 
-export function currencies(graph, metric, marketCaps = [], companyValues = new Map()) {
+export function currencies(graph, metric, marketCaps = [], companyValues = new Map(), privateValuations = []) {
   if (metric === 'companies') return [];
   if (metric === COMPANY_VALUE) return [...new Set([...companyValues.values()].flatMap(figure => figure.currency || []))].sort();
-  return [...new Set(observations(graph, metric, marketCaps)
+  return [...new Set(observations(graph, metric, marketCaps, privateValuations)
     .filter(round => sourcedAmount(round, metric) && (positive(amountOf(round, metric)) || amountOf(round, metric) === 0))
     .map(round => currencyOf(round, metric)))].sort();
 }
@@ -184,10 +185,10 @@ function companyValueFigure(companyValues, id, currency) {
   return {basis:figure.basis, currency:figure.currency, event:figure.event, reason:'different-currency'};
 }
 
-export function companyFigure(graph, entity, metric, currency, marketCaps = [], companyValues = new Map()) {
+export function companyFigure(graph, entity, metric, currency, marketCaps = [], companyValues = new Map(), privateValuations = []) {
   if (metric === 'companies') return {value:1};
   if (metric === COMPANY_VALUE) return companyValueFigure(companyValues,entity.id,currency);
-  return observation(observations(graph, metric, marketCaps).filter(record => record.startup_id === entity.id), metric, currency);
+  return observation(observations(graph, metric, marketCaps, privateValuations).filter(record => record.startup_id === entity.id), metric, currency);
 }
 
 // The EXCHANGE: TICKER line for a listed company's tile, or '' when the tile
@@ -255,10 +256,10 @@ export function tileFounders(tile, founders) {
   return tile.width >= 100 && tile.height >= 120 ? founders : [];
 }
 
-export function makeView(graph, {metric = 'valuation', currency = 'USD', query = '', period = 'all', group:grouping = 'decade', dimensions, companies = graph.entities, marketCaps = [], companyValues = new Map()} = {}) {
+export function makeView(graph, {metric = 'valuation', currency = 'USD', query = '', period = 'all', group:grouping = 'decade', dimensions, companies = graph.entities, marketCaps = [], companyValues = new Map(), privateValuations = []} = {}) {
   const population = matchingCompanies(companies, query).filter(entity => period === 'all' || cohort(entity) === period);
   const rows = [], missing = [], missingFigures = new Map(), groups = new Map();
-  const events = observationsByCompany(metric === 'companies' || metric === COMPANY_VALUE ? [] : observations(graph,metric,marketCaps));
+  const events = observationsByCompany(metric === 'companies' || metric === COMPANY_VALUE ? [] : observations(graph,metric,marketCaps,privateValuations));
   for (const entity of population) {
     const key = groupFor(entity, grouping, dimensions?.get(entity.id));
     if (!groups.has(key.id)) groups.set(key.id, {...key, count:0, value:0, children:[]});
@@ -421,7 +422,7 @@ export function companyContext(graph, entity, currency='USD', marketCaps = [], p
     rounds:(graph.funding_rounds || []).filter(round => round.startup_id === entity.id && source(round.source))
       .sort((a,b) => String(b.announced_on || '').localeCompare(String(a.announced_on || ''))),
     figures:['funding','valuation',marketCap].map(metric => {
-      const figure = companyFigure(graph,entity,metric,currency,marketCaps);
+      const figure = companyFigure(graph,entity,metric,currency,marketCaps,undefined,privateValuations);
       return {metric, row:figure.reason ? null : figure, reason:figure.reason, event:figure.event};
     }),
   };
