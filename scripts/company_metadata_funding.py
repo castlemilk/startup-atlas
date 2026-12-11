@@ -516,6 +516,17 @@ ISSUER_ROUND_WITH_VALUATION = {
 }
 
 
+# Exact issuer disclosures of a completed unlettered strategic round.
+# Neither the standalone sentence nor the paragraph assigns a series or amount.
+ISSUER_UNNAMED_CLOSE_WITH_VALUATION = {
+    'https://www.databricks.com/company/newsroom/press-releases/'
+    'databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales': ('databricks', {
+        '8084da672724eeba60507c38c81bd1806a9374fbeebc508eefea22f179a88fba',
+        '339d1046c596ecd199f78c99f1feb10736f85fa7c725581911d3831572c89501',
+    }),
+}
+
+
 # A standalone first-person sentence on the already-cited round page can
 # describe a company valuation, not a new funding event. Preserve the
 # qualifier for review without extracting a numeric amount or date.
@@ -1983,6 +1994,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and round_with_valuation[0] in names
                         and digest(' '.join(excerpt.split()).encode()) == round_with_valuation[1]):
                     bucket, signals = 'round_lead', ['round_mention', 'valuation']
+                unnamed_close = ISSUER_UNNAMED_CLOSE_WITH_VALUATION.get(url) if issuer_excerpt else None
+                if (unnamed_close and unnamed_close[0] in names
+                        and (bucket == 'unmatched' or (bucket == 'context' and signals == ['valuation']))
+                        and digest(' '.join(excerpt.split()).encode()) in unnamed_close[1]):
+                    bucket, signals = 'round_lead', ['round_mention', 'valuation', 'issuer_unnamed_round']
                 uipath = UIPATH_SERIES_C_DISCLOSURES.get(url) if issuer_excerpt else None
                 if (bucket == 'context' and signals == ['valuation', 'backing_context'] and uipath
                         and 'uipath' in names and host == 'ir.uipath.com'
