@@ -1131,3 +1131,14 @@ agree. Reviewers must still distinguish raise size, valuation type and
 currency; the planner adds no numeric terms, funding events, source access
 or public records. Run the focused offline replay with
 `python3 -m unittest discover -s tests -p 'test_company_cited_valuation.py'`.
+
+### Valuation headline review
+
+A Series label records the stage, not whether a quoted valuation is
+post-money. The news facts producer keeps a plain round valuation as
+`announced_valuation`, reserves `last_round_post_money` for an explicit
+qualifier beside that amount, and leaves explicit pre-money figures in
+source context rather than proposing a comparable valuation. The funding
+amount remains a separate observation. An identical legacy proposal is
+not duplicated or silently reclassified. Existing reviewed records and
+the graph's funding-round valuation derivation are unchanged.

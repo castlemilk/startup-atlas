@@ -192,8 +192,32 @@ class ProducerTests(ValueFixture):
         self.assertEqual(len(entries), 1)
         draft = entries[0]["draft_value"]
         self.assertEqual(draft["amount"], 2000000000.0)
-        self.assertEqual(draft["event"], "last_round_post_money")
+        self.assertEqual(draft["event"], "announced_valuation")
         self.assertEqual(draft["stage"], "Series C")
+
+    def test_only_explicit_mention_local_post_money_is_classified(self):
+        for title, amount, expected in (
+            ("NewBank Series C at a $2 billion post-money valuation",
+             "$2 billion", ("last_round_post_money", False)),
+            ("NewBank Series C at a post money valuation of $2 billion",
+             "$2 billion", ("last_round_post_money", False)),
+            ("NewBank Series C at a $2 billion pre-money valuation",
+             "$2 billion", None),
+            ("NewBank Series C at a pre money valuation of $2 billion",
+             "$2 billion", None),
+            ("NewBank Series C at a $2 billion valuation; "
+             "prior post-money valuation was $1 billion",
+             "$2 billion", ("announced_valuation", False)),
+            ("NewBank Series C post-money benchmarks: "
+             "closes at a $2 billion valuation",
+             "$2 billion", ("announced_valuation", False)),
+            ("NewBank Series C at a $2 billion valuation, "
+             "up from a $1 billion post-money valuation",
+             "$1 billion", ("last_round_post_money", False)),
+        ):
+            with self.subTest(title=title, amount=amount):
+                self.assertEqual(
+                    queue_mod._value_event_for_mention(title, amount), expected)
 
     def test_headline_rounded_cap_matches_the_recorded_observation(self):
         entries = [e for e in self.produce()
@@ -214,7 +238,7 @@ class ProducerTests(ValueFixture):
         self.assertEqual(draft["amount"], 33000000000.0)
         self.assertEqual(draft["currency"], "USD")
         self.assertEqual(draft["date"], "2021-07-15")
-        self.assertEqual(draft["event"], "last_round_post_money")
+        self.assertEqual(draft["event"], "announced_valuation")
         self.assertEqual(draft["stage"], "Series E")
         self.assertIsNone(draft["exchange"])
         self.assertIsNone(draft["ticker"])
@@ -312,6 +336,21 @@ class BuildIntegrationTests(ValueFixture):
             self.artifact, "46", self.queue_path, self.data_dir)
         self.assertEqual([e for e in added2 if e.get("draft_value")], [])
         self.assertEqual(len(queue2["entries"]), len(queue["entries"]))
+
+    def test_identical_legacy_evidence_is_not_queued_twice(self):
+        candidate = next(e for e in self.produce()
+                         if e["subject"] == "startup:revolut")
+        old = dict(candidate, status="approved")
+        for key in ("id", "subject_key"):
+            old[key] = old[key].replace("announced-valuation",
+                                        "last-round-post-money")
+        old["draft_value"] = dict(old["draft_value"],
+                                  event="last_round_post_money")
+        queue = {"entries": [old]}
+        self.assertFalse(queue_mod.add_entry(queue, candidate))
+        self.assertEqual(queue["entries"], [old])
+        candidate["evidence_fingerprint"] = "different-retrieved-evidence"
+        self.assertTrue(queue_mod.add_entry(queue, candidate))
 
     def test_summary_renders_draft_value(self):
         queue, added, skipped = queue_mod.build(
