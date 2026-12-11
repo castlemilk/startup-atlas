@@ -130386,6 +130386,32 @@
       "from": "partner:founders-fund",
       "to": "startup:figma",
       "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.figma.com/blog/figma-series-c/",
+      "round_id": "figma-2019-series-c",
+      "validity": {
+        "valid_from": "2019-02-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:founders-fund",
+      "to": "startup:figma",
+      "kind": "participated_in",
       "description": "Participated in Series D round",
       "source": "https://www.figma.com/blog/figmas-series-d-round/",
       "round_id": "figma-2020-series-d",
@@ -130933,6 +130959,32 @@
       "round_id": "synthesia-2026-series-e",
       "validity": {
         "valid_from": "2026-01-26",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:greylock",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.figma.com/blog/figma-series-c/",
+      "round_id": "figma-2019-series-c",
+      "validity": {
+        "valid_from": "2019-02-14",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -131932,6 +131984,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.figma.com/blog/figma-series-c/",
+      "round_id": "figma-2019-series-c",
+      "validity": {
+        "valid_from": "2019-02-14",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -133039,6 +133117,32 @@
       "round_id": "ambience-healthcare-series-c",
       "validity": {
         "valid_from": "2025-07-29",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:kleiner-perkins",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.figma.com/blog/figma-series-c/",
+      "round_id": "figma-2019-series-c",
+      "validity": {
+        "valid_from": "2019-02-14",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -138790,6 +138894,32 @@
       "round_id": "elevenlabs-2025-series-c",
       "validity": {
         "valid_from": "2025-01-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
+      "to": "startup:figma",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.figma.com/blog/figma-series-c/",
+      "round_id": "figma-2019-series-c",
+      "validity": {
+        "valid_from": "2019-02-14",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -410779,6 +410909,31 @@
     },
     {
       "startup_id": "startup:figma",
+      "id": "figma-2019-series-c",
+      "stage": "Series C",
+      "announced_on": "2019-02-14",
+      "event_on": "2019-02-08",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987819000003/xslFormDX01/primary_doc.xml",
+      "amount": 39999998,
+      "currency": "USD",
+      "source": "https://www.figma.com/blog/figma-series-c/",
+      "lead_investor": "Sequoia Capital",
+      "participants": [
+        "Coatue",
+        "Founders Fund",
+        "Jeff Weiner",
+        "Mike Krieger",
+        "Andrew Wilson",
+        "Dan Rose",
+        "Index Ventures",
+        "Greylock",
+        "Kleiner Perkins"
+      ],
+      "note": "The issuer announced $40 million on 14 February. Its 22 February Form D identifies Series C preferred stock and records US$39,999,998 sold, with none remaining. The 8 February date is first sale, not a legal close date. Neither source reports a company valuation.",
+      "stage_normalised": "Series C"
+    },
+    {
+      "startup_id": "startup:figma",
       "id": "figma-2020-series-d",
       "stage": "Series D",
       "announced_on": "2020-04-30",
@@ -415603,6 +415758,13 @@
     },
     {
       "startup_id": "startup:figma",
+      "title": "Figma — Series C",
+      "url": "https://www.figma.com/blog/figma-series-c/",
+      "published_on": "2019-02-14",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:figma",
       "title": "Figma — Series D",
       "url": "https://www.figma.com/blog/figmas-series-d-round/",
       "published_on": "2020-04-30",
@@ -417299,6 +417461,7 @@
     "participant 'Amex Ventures' for round cardless-2024-growth (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Amplo' for round andela-2017-series-c (Andela) has no matching partner lead; participated_in edge skipped",
     "participant 'Andera Partners' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Andrew Wilson' for round figma-2019-series-c (Figma) has no matching partner lead; participated_in edge skipped",
     "participant 'Anorak Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'Apex Capital' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'Appaloosa LP' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
@@ -417435,6 +417598,7 @@
     "participant 'Coatue' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round checkr-2019-series-d (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
+    "participant 'Coatue' for round figma-2019-series-c (Figma) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round revolut-2026-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2020-series-e (UiPath) has no matching partner lead; participated_in edge skipped",
     "participant 'Coatue' for round uipath-2021-series-f (UiPath) has no matching partner lead; participated_in edge skipped",
@@ -417471,6 +417635,7 @@
     "participant 'DTCP' for round arctic-wolf-2020-series-e (Arctic Wolf) has no matching partner lead; participated_in edge skipped",
     "participant 'DTCP' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'DYNE Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
+    "participant 'Dan Rose' for round figma-2019-series-c (Figma) has no matching partner lead; participated_in edge skipped",
     "participant 'Daniel Lopez' for round dagger-2022-series-a (Dagger) has no matching partner lead; participated_in edge skipped",
     "participant 'Datadog' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'David Sacks' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
@@ -417722,6 +417887,7 @@
     "participant 'Jane Street' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'January Capital' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Jason Calacanis' for round 15five-2013-seed (15Five) has no matching partner lead; participated_in edge skipped",
+    "participant 'Jeff Weiner' for round figma-2019-series-c (Figma) has no matching partner lead; participated_in edge skipped",
     "participant 'Jeito Capital' for round catalym-2024-series-d (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Jeito Capital' for round catalym-2026-series-e (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Jelix Ventures' for round floodmapp-2019-09-seed (FloodMapp) has no matching partner lead; participated_in edge skipped",
@@ -417813,6 +417979,7 @@
     "participant 'Microsoft' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2024-series-c (Wayve) has no matching partner lead; participated_in edge skipped",
     "participant 'Microsoft' for round wayve-2026-series-d (Wayve) has no matching partner lead; participated_in edge skipped",
+    "participant 'Mike Krieger' for round figma-2019-series-c (Figma) has no matching partner lead; participated_in edge skipped",
     "participant 'Minderoo Foundation' for round carina-biotech-2021-financing (Carina Biotech) has no matching partner lead; participated_in edge skipped",
     "participant 'Mirae Asset' for round cohere-2023-series-c (Cohere) has no matching partner lead; participated_in edge skipped",
     "participant 'Mischief' for round ambrook-2025-series-a (Ambrook) has no matching partner lead; participated_in edge skipped",
