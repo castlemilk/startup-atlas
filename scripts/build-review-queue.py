@@ -398,8 +398,10 @@ def lead_name_for_row(name, url):
 #    generic subdomain word, or that equals a non-registrable label
 #    of the row's own host, is a URL fragment, not a company.
 SUBDOMAIN_NAME_TOKENS = frozenset({
-    "app", "www", "mail", "blog", "shop", "store", "portal", "login",
-    "go", "get", "try", "join", "my", "m", "api", "dev", "beta",
+    "app", "www", "mail", "blog", "blogs", "news", "press",
+    "articles", "journal", "magazine", "shop", "store", "portal",
+    "login", "go", "get", "try", "join", "my", "m", "api", "dev",
+    "beta",
 })
 
 
@@ -787,6 +789,21 @@ def add_entry(queue, entry):
     key = (entry["kind"], entry["subject_key"])
     for existing in queue["entries"]:
         if (existing["kind"], existing["subject_key"]) != key:
+            # Cross-run duplicate (#1385): the same company harvested
+            # under a name variant in a later run (capi after
+            # capi-money, both capimoney.com) is already queued —
+            # same normalised website domain and variant names, with
+            # the existing lead pending or approved, blocks a second
+            # lead. Different names on one domain do not block.
+            if (entry["kind"] == "startup-lead"
+                    and existing["kind"] == "startup-lead"
+                    and existing["status"] in ("pending", "approved")
+                    and same_domain_name_variant(
+                        entry["subject_key"],
+                        (entry.get("mentions") or {}).get("website"),
+                        existing["subject_key"],
+                        (existing.get("mentions") or {}).get("website"))):
+                return False
             continue
         if existing["status"] in ("pending", "approved"):
             return False
@@ -1856,12 +1873,21 @@ def _company_website(row):
     if not website or not isinstance(website, str):
         return ""
     try:
-        host = urlparse(website).hostname
+        # Harvesters also emit bare domains ("capimoney.com", #1385);
+        # urlparse only finds a host once a scheme is present.
+        host = urlparse(website if "://" in website
+                        else "//" + website.strip()).hostname
         other_hosts = {urlparse(row.get(field) or "").hostname
                        for field in ("candidate_url", "source_url")}
     except ValueError:
         return ""
     if not host or host in other_hosts:
+        return ""
+    # A news/publication article is evidence about a company, never
+    # the company's own website (#1385: a WSJ Digits article was
+    # queued as the website of a fake "blogs" lead). The lead itself
+    # still queues when its name is real; only the website drops.
+    if is_news_publication_url(website):
         return ""
     return website
 
@@ -1909,6 +1935,144 @@ def website_belongs_to_other_company(key, website, other_keys):
         return False
     return any(label == re.sub(r"[^a-z0-9]", "", other)
                for other in other_keys if other != key)
+
+
+# News/publication hosts (#1385): an outbound link from a portfolio
+# page to a publication article is press coverage, not a portfolio
+# company. The StartX companies page linked a 2013 WSJ Digits
+# article about Apple acquiring WiFiSLAM; slugifying its host queued
+# a fake startup-lead:blogs whose "website" was the article. A lead
+# whose name is just a label of a publication host is that article's
+# host, not a company, and a publication URL is never a company's
+# own website (see _company_website). Registrable domains only, so
+# any subdomain (blogs.wsj.com, www.wsj.com) matches. Mirrored in
+# crawl.py so the harvester does not emit such rows in the first
+# place; this queue-side copy stops already-harvested artifacts
+# re-queueing them.
+NEWS_PUBLICATION_DOMAINS = frozenset({
+    "wsj.com", "nytimes.com", "ft.com", "bloomberg.com",
+    "reuters.com", "forbes.com", "techcrunch.com", "venturebeat.com",
+    "businessinsider.com", "axios.com", "cnbc.com", "wired.com",
+    "theverge.com", "theguardian.com", "washingtonpost.com",
+    "economist.com", "sifted.eu", "eu-startups.com",
+    "crunchbase.com", "afr.com", "smh.com.au", "theage.com.au",
+    "startupdaily.net", "smartcompany.com.au", "innovationaus.com",
+    "zdnet.com", "theregister.com", "arstechnica.com",
+    "fastcompany.com", "inc.com", "entrepreneur.com", "fortune.com",
+    "barrons.com", "marketwatch.com", "theinformation.com",
+})
+
+
+def _registrable_domain(url):
+    """Registrable domain of a URL/host ('' when there is none)."""
+    host = normalise_host(url)
+    if not host and url and isinstance(url, str) and "://" not in url:
+        # Bare domain as harvested (e.g. "capimoney.com").
+        host = normalise_host("//" + url.strip())
+    labels = [label for label in host.split(".") if label]
+    if len(labels) < 2:
+        return ""
+    if ".".join(labels[-2:]) in _TWO_LABEL_SUFFIXES:
+        return ".".join(labels[-3:]) if len(labels) >= 3 else ""
+    return ".".join(labels[-2:])
+
+
+def is_news_publication_url(url):
+    """True when ``url`` is on a known news/publication host."""
+    return _registrable_domain(url) in NEWS_PUBLICATION_DOMAINS
+
+
+def is_news_host_lead_name(name, urls):
+    """True when ``name`` is just a label of a publication host.
+
+    Fires only when one of ``urls`` is a publication URL and the
+    lead's slug equals one of that host's labels (``blogs`` or
+    ``wsj`` for blogs.wsj.com) — the name was slugified from the
+    article's host, so there is no company behind the lead. A real
+    company name that merely has press coverage as evidence (its
+    slug matches no host label) is untouched.
+    """
+    key = slug(name)
+    if not key or "-" in key:
+        return False
+    for url in urls:
+        if not url or not is_news_publication_url(url):
+            continue
+        host = normalise_host(url)
+        if key in [label for label in host.split(".") if label]:
+            return True
+    return False
+
+
+def normalise_website_domain(website):
+    """Normalised website host for same-company dedupe (#1385).
+
+    Scheme, ``www.``, path, port and trailing slash/dot are stripped
+    and a bare harvested domain (``capimoney.com``) is accepted, so
+    ``capimoney.com`` and ``https://www.capimoney.com/`` normalise
+    alike. Subdomains other than ``www`` stay distinct: app.foo.com
+    is not foo.com. Returns '' when there is no usable host.
+    """
+    if not website or not isinstance(website, str):
+        return ""
+    host = normalise_host(website)
+    if not host and "://" not in website:
+        host = normalise_host("//" + website.strip())
+    return host if "." in host else ""
+
+
+def _name_variant(key_a, key_b):
+    """True when two lead slugs are name variants of each other.
+
+    One slug's tokens are a subset of the other's (``capi`` in
+    ``capi-money``) or one compacted slug is a prefix of the other
+    (``capi`` in ``capimoney``). Genuinely different names sharing a
+    domain (parent/subsidiary, a mis-paired portfolio URL) are not
+    variants and must not collapse.
+    """
+    if key_a == key_b:
+        return True
+    tokens_a = {t for t in key_a.split("-") if t}
+    tokens_b = {t for t in key_b.split("-") if t}
+    if tokens_a and tokens_b and (tokens_a <= tokens_b
+                                   or tokens_b <= tokens_a):
+        return True
+    compact_a = re.sub(r"[^a-z0-9]", "", key_a)
+    compact_b = re.sub(r"[^a-z0-9]", "", key_b)
+    return bool(compact_a and compact_b
+                and (compact_b.startswith(compact_a)
+                     or compact_a.startswith(compact_b)))
+
+
+def same_domain_name_variant(key_a, website_a, key_b, website_b):
+    """True when two leads are one company: same site, variant names.
+
+    Both conditions are required (#1385): the normalised website
+    domains match exactly AND the names are variants of each other.
+    Either alone is not enough to collapse two leads.
+    """
+    domain_a = normalise_website_domain(website_a)
+    return bool(domain_a
+                and domain_a == normalise_website_domain(website_b)
+                and _name_variant(key_a, key_b))
+
+
+def _better_lead_key(keys, domain):
+    """The better-named of same-company variant lead keys.
+
+    Prefer the key whose compacted slug exactly matches the website
+    domain label (``capi-money`` -> capimoney.com, the company's
+    full name), then the more complete name (more tokens, then
+    longer), then sorted order for determinism.
+    """
+    label = _domain_label("//" + domain)
+
+    def rank(key):
+        compact = re.sub(r"[^a-z0-9]", "", key)
+        return (compact != label, -len(key.split("-")), -len(compact),
+                key)
+
+    return sorted(keys, key=rank)[0]
 
 
 def _lead_bucket(rows):
@@ -1968,6 +2132,13 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
                                           row.get("source_url") or ""]):
             continue
         if is_legacy_megacap(name):
+            continue
+        # News-host artifact (#1385): the name is a label of a
+        # publication host among the row's URLs (blogs.wsj.com
+        # queued as "blogs") — press coverage, not a company.
+        if is_news_host_lead_name(name, [row.get("candidate_url") or "",
+                                         row.get("website") or "",
+                                         row.get("source_url") or ""]):
             continue
         if confusable_key(slug(name)) in known_confusable:
             continue
@@ -2046,6 +2217,38 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
         if bucket["website"] and website_belongs_to_other_company(
                 key, bucket["website"], other_keys):
             bucket["website"] = ""
+    # Duplicate leads for one company (#1385): name variants that
+    # resolve to the same website domain (capi / capi-money, both
+    # capimoney.com) are one lead. Collapse only when the domains
+    # match exactly AND the names are variants — distinct companies
+    # that legitimately share a domain stay separate. The
+    # better-named key survives (see _better_lead_key) and absorbs
+    # the other's partners, URLs and evidence.
+    by_domain = defaultdict(list)
+    for key, bucket in grouped.items():
+        domain = normalise_website_domain(bucket["website"])
+        if domain:
+            by_domain[domain].append(key)
+    for domain, keys in by_domain.items():
+        remaining = sorted(keys)
+        while len(remaining) > 1:
+            seed = remaining[0]
+            variants = [k for k in remaining
+                        if _name_variant(seed, k)]
+            if len(variants) <= 1:
+                remaining.remove(seed)
+                continue
+            keep = _better_lead_key(variants, domain)
+            for other in variants:
+                if other == keep:
+                    continue
+                bucket = grouped.pop(other)
+                target = grouped[keep]
+                target["partners"] |= bucket["partners"]
+                target["urls"] |= bucket["urls"]
+                target["evidence"] |= bucket["evidence"]
+                target["website"] = target["website"] or bucket["website"]
+            remaining = [k for k in remaining if k not in variants]
     ranked = sorted(
         grouped.items(),
         key=lambda kv: (-len(kv[1]["partners"]), -bool(kv[1]["website"]),

@@ -2499,6 +2499,50 @@ PROFILE_ROUND_BADGE=re.compile(r'^(?:pre-seed|seed|series [a-f](?:-\d+)?|bridge|
 # produced before this guard.
 PROFILE_STATUS_TAG=re.compile(r'\s*\(\s*exit(?:ed)?\s*\)\s*$',re.I)
 
+# News/publication hosts (#1385): an outbound portfolio-page link to a
+# publication article is press coverage, not a portfolio company. The
+# StartX companies page linked a 2013 WSJ Digits article and
+# slugifying its host queued a fake "blogs" lead. Never emit a lead
+# for a publication-host link, and never derive a name that is just a
+# generic host label. Registrable domains; mirrors
+# build-review-queue.py's queue-side defence for older artifacts.
+NEWS_PUBLICATION_DOMAINS=frozenset({
+    'wsj.com','nytimes.com','ft.com','bloomberg.com','reuters.com',
+    'forbes.com','techcrunch.com','venturebeat.com',
+    'businessinsider.com','axios.com','cnbc.com','wired.com',
+    'theverge.com','theguardian.com','washingtonpost.com',
+    'economist.com','sifted.eu','eu-startups.com','crunchbase.com',
+    'afr.com','smh.com.au','theage.com.au','startupdaily.net',
+    'smartcompany.com.au','innovationaus.com','zdnet.com',
+    'theregister.com','arstechnica.com','fastcompany.com','inc.com',
+    'entrepreneur.com','fortune.com','barrons.com','marketwatch.com',
+    'theinformation.com',
+})
+GENERIC_HOST_LABELS=frozenset({
+    'www','blog','blogs','news','press','articles','journal',
+    'magazine','app','portal','login','mail','shop','store',
+})
+_TWO_LABEL_SUFFIXES=frozenset({
+    'co.uk','org.uk','ac.uk','com.au','net.au','org.au','co.nz',
+    'com.br','co.in','com.sg','com.hk','co.jp',
+})
+
+def is_news_publication_url(url):
+    """True when url is on a known news/publication host (#1385)."""
+    try:
+        host=(urlsplit(url).hostname or '').lower()
+    except ValueError:
+        return False
+    if host.startswith('www.'): host=host[4:]
+    labels=[label for label in host.split('.') if label]
+    if len(labels)<2: return False
+    if '.'.join(labels[-2:]) in _TWO_LABEL_SUFFIXES:
+        if len(labels)<3: return False
+        domain='.'.join(labels[-3:])
+    else:
+        domain='.'.join(labels[-2:])
+    return domain in NEWS_PUBLICATION_DOMAINS
+
 def strip_status_tag(name):
     stripped=PROFILE_STATUS_TAG.sub('',str(name)).strip()
     return stripped or name
@@ -2633,6 +2677,10 @@ def slug_derived_name(url):
     if not words: return None
     name=' '.join(words).title()
     if len(name)<2 or name.replace(' ','').isdigit(): return None
+    # A lone generic host label (blogs/www/news/...) is a URL
+    # fragment, never a company or person name (#1385).
+    if len(words)==1 and words[0].casefold() in GENERIC_HOST_LABELS:
+        return None
     return name
 
 def _is_category_label_text(name,url):
@@ -2807,6 +2855,9 @@ def profile_lead_batch(partner, page, kind):
         if status_tagged:
             raw_name = strip_status_tag(raw_name)
         if parts.scheme!='https' or not parts.hostname or parts.username or parts.password: continue
+        # Press coverage is not a portfolio entry (#1385): never
+        # emit a lead whose candidate link is a publication article.
+        if is_news_publication_url(url): continue
         if not card and not PROFILE_PATH_RULES[kind].search(parts.path): continue
         if card or usv:
             name=raw_name; name_source=None
