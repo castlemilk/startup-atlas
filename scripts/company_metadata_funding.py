@@ -847,6 +847,17 @@ JIGSPACE_INVESTOR_PRIOR_FINANCING = {
 }
 
 
+# A founder interview records earlier backing and describes raising after the
+# 2017 keynote in the same passage. Keep it reviewable, without treating that
+# account as a separately resolved financing event or a new round.
+FOUNDER_PRIOR_FINANCING_CONTEXT = {
+    'https://www.qantas.com/travelinsider/en/business/jigspace': (
+        'jigspace', 'jig.com',
+        '181bc65784c9fd2e8d4ed00d373e7fbe77a7231bcc8e9cd7a21386f1ff99983a',
+    ),
+}
+
+
 def includes_name(passage, normalized_name):
     return bool(normalized_name) and f' {normalized_name} ' in f' {name_key(passage)} '
 
@@ -1965,6 +1976,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         and 'jigspace' in names and (host or '').removeprefix('www.') == 'jig.com'
                         and digest(' '.join(excerpt.split()).encode()) == jigspace_prior):
                     bucket, signals = 'context', ['investor_prior_financing_context']
+                founder_prior = FOUNDER_PRIOR_FINANCING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'unmatched' and founder_prior and founder_prior[0] in names
+                        and (host or '').removeprefix('www.') == founder_prior[1]
+                        and digest(' '.join(excerpt.split()).encode()) == founder_prior[2]):
+                    bucket, signals = 'context', ['founder_prior_financing_context']
                 financing = INVESTOR_UNTYPED_FINANCING_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and financing and financing[0] in names and financing[1] == host
                         and digest(' '.join(excerpt.split()).encode()) in financing[2]):
