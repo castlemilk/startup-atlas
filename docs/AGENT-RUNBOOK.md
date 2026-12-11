@@ -70,6 +70,17 @@ source URL and passage must match; search snippets, paraphrases and changed
 figures do not qualify. No currency, event date, financing record or new
 crawl authority is derived.
 
+### Keeping JigSpace founder interview financing in review
+
+The [Qantas founder interview](https://www.qantas.com/travelinsider/en/business/jigspace)
+describes early Boost backing and later fundraising after the 2017 keynote
+in one HTML paragraph. The saved excerpt was unmatched. Its exact digest,
+publisher URL and JigSpace identity now qualify it as historical review context
+only. The account does not establish a new, distinct round, an amount, a
+currency or an announcement date. The nearby first-customer payment is
+commercial revenue and stays out of financing. The separately replayed
+Rampersand Series A announcement still queues as a round lead.
+
 ### Separating BrightAI's wire announcements and funding total
 
 The saved [seed release](https://www.webwire.com/ViewPressRel.asp?aId=329903)
