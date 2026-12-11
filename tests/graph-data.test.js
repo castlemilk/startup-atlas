@@ -397,6 +397,16 @@ test('curated funding rounds reach the graph unchanged, with no phantom rounds (
   const jig = graph.entities.find(entity => entity.id === 'startup:jigspace');
   assert.equal(graph.funding_rounds.filter(round => round.startup_id === jig.id && comparableEvent(round, 'funding')).length, 3);
   assert.equal(companyFigure(graph, jig, 'funding', 'AUD').event.id, jigB.id);
+  const hyperdrive = jig.profile_facts.find(fact => fact.key === 'hyperdrive-2018-safe');
+  assert.equal(hyperdrive.source, 'https://moonshotspace.co/2018/10/mission-accomplished-hyperdrive-cohort-1/');
+  assert.match(hyperdrive.value, /A\$75,000 SAFE/);
+  assert.match(hyperdrive.value, /overlap with Rampersand’s 2018 backing are unverified/);
+  const jigRounds = graph.funding_rounds.filter(round => round.startup_id === jig.id);
+  assert.equal(jigRounds.length, 8);
+  const jigEarly = figures.get('jigspace-2018-early-backing');
+  assert.deepEqual([jigEarly.event_on, jigEarly.announced_on, jigEarly.amount, jigEarly.currency],
+    ['2018', undefined, undefined, undefined]);
+  assert.deepEqual(jigEarly.participants, ['Rampersand']);
   assert.ok(!jigBridge.lead_investor);
   assert.deepEqual([jigBridge.announced_on, jigBridge.amount, jigBridge.currency, jigBridge.stage_normalised],
     ['2023-04-06', 5.2e6, 'AUD', 'Bridge']);
