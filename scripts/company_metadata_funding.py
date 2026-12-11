@@ -724,6 +724,18 @@ ACCELERATOR_ALUMNI_FINANCING_CONTEXT = {
 }
 
 
+# This first-party investor release supplies the round total and participation,
+# not AES's cheque, a named stage, or an event/close date.
+INVESTOR_ANNOUNCED_ROUND_TOTALS = {
+    'https://www.prnewswire.com/news-releases/aes-and-5b-accelerating-worlds-transition-to-solar-energy-301102760.html': (
+        '5b', '5b.co', frozenset((
+            '7235b09fef398f3b31815e2d9f794a8428f1f8a5060e60e1c2815eb1e5908bb2',
+            '20abecd434bc782890b50256c5f7f1e63c2c11aff1c08d6f2ff7389e5183fb1b',
+        )),
+    ),
+}
+
+
 # The grantor's saved announcements distinguish the original public award
 # from an increment included in the expanded total. Neither is equity or
 # evidence of cash disbursement. Bind the reduced excerpts to their sources.
@@ -2034,6 +2046,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                 if (bucket == 'unmatched' and alumni and alumni[0] in names and alumni[1] == host
                         and digest(' '.join(excerpt.split()).encode()) == alumni[2]):
                     bucket, signals = 'context', ['accelerator_alumni_financing_context']
+                investor_total = INVESTOR_ANNOUNCED_ROUND_TOTALS.get(url) if acquisition == 'page_excerpt' else None
+                if (bucket == 'context' and signals == ['backing_context'] and investor_total
+                        and investor_total[0] in names and investor_total[1] == host
+                        and digest(' '.join(excerpt.split()).encode()) in investor_total[2]):
+                    bucket, signals = 'round_lead', ['round_mention', 'investor_announced_round_total']
                 arena_grant = AMBER_ARENA_GRANT_CONTEXT.get(url) if acquisition == 'page_excerpt' else None
                 if (bucket == 'unmatched' and arena_grant and 'amber electric' in names
                         and host == 'www.amber.com.au'
