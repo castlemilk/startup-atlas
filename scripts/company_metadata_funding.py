@@ -727,6 +727,24 @@ def brightai_wire_financing(excerpt, url, host, names):
         return 'context', ['correction_requires_review']
     return None
 
+# 11x's later German-language wire editions corroborate the currency of
+# existing rounds. Bind each reviewed span to its exact URL and company;
+# never turn a translation into a round lead, date, or parsed financial term.
+LOCALIZED_WIRE_CURRENCY_CONTEXT = {
+    ('https://www.globenewswire.com/fr/news-release/2024/09/17/2947453/0/de/'
+     '11x-sichert-Serie-A-Finanzierungzur-Gestaltung-der-Zukunft-der-digitalen-Arbeit-'
+     'in-H%C3%B6he-von-24-Mio-USD-unter-F%C3%BChrung-von-Benchmark.html'): (
+        '11x', '11x.ai', '7f956af21390abf52a9bcda42b71698fbe1c9e77fa5325eaa751a932a539a7e4',
+    ),
+    ('https://www.globenewswire.com/news-release/2024/11/12/2979563/0/de/'
+     '11x-bringt-eine-Serie-B-Finanzierung-in-H%C3%B6he-von-50-Millionen-US-Dollar-'
+     'unter-der-Leitung-von-Andreessen-Horowitz-auf-um-das-Zeitalter-der-digitalen-'
+     'Arbeiter-zu-beschleunigen.html'): (
+        '11x', '11x.ai', '341f3b2b21aaa02d78516e62a7394f54c046a84648d0391dd79fe515f369fac0',
+    ),
+}
+
+
 # Exact reviewed press-wire and investor passages: the newly raised capital
 # may be a round lead, while the embedded lifetime figure is not additive.
 # Covariant's later Series C extension and corrections stay review context.
@@ -2074,6 +2092,11 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                         bucket, pinned_signals = pinned
                         signals = list(pinned_signals)
                 if acquisition == 'page_excerpt':
+                    localized = LOCALIZED_WIRE_CURRENCY_CONTEXT.get(url)
+                    if (bucket == 'unmatched' and localized and localized[0] in names
+                            and localized[1] == host
+                            and digest(' '.join(excerpt.split()).encode()) == localized[2]):
+                        bucket, signals = 'context', ['localized_wire_currency_context']
                     reviewed_wire = brightai_wire_financing(excerpt, url, host, names)
                     if reviewed_wire is not None:
                         bucket, wire_signals = reviewed_wire
