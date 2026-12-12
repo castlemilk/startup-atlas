@@ -582,6 +582,15 @@ ISSUER_PRIOR_ROUND_REFERENCE_ONLY = {
 # in the first person, without restating its name. The exact saved spans matter:
 # a cumulative total is context, not a new round; no numbers or dates are filled.
 ISSUER_FINANCING_EXCERPTS = {
+    # Contemporary Series B announcement, not the separate year-end recap.
+    'https://www.figma.com/blog/figma-raises-usd25mm-series-b/': ('figma', {
+        excerpt_sha: ('round_lead', ['round_mention', 'issuer_first_person_round'])
+        for excerpt_sha in (
+            'a48cc4c66f2d35bffd391bb60c915735d85e8d9a4bc93e3ccbeb7019ac190d96',
+            'cf9bdc41adf5ab2820336ac82be2816be4c715abd3c8e876b8f15c628aecc64a',
+            '62ddf8355485c4bf808187f6b6d665f00899ca1216419d49bd21892c9290853c',
+        )
+    }),
     # The headline lead and founder's note confirm a close without pricing it.
     'https://www.figma.com/blog/figmas-series-e/': ('figma', {
         excerpt_sha: ('round_lead', ['round_mention', 'issuer_closed_round_no_amount'])

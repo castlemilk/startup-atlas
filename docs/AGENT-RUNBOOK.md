@@ -1196,3 +1196,9 @@ review document for that close, with no inferred amount, currency, date or valua
 The earlier priced Series D disclosure remains a lead; the SEC Form D offering
 ceiling, changed wording and unverified snippets do not inherit the close signal.
 This does not create or modify a funding row.
+
+Figma’s [original Series B announcement](https://www.figma.com/blog/figma-raises-usd25mm-series-b/)
+also uses first-person wording without naming the issuer in the same sentence.
+Exact source-bound excerpts now enter the funding review queue. The matching amount in the
+year-end recap stays out of the new-round queue, and the explicit Series C lead
+continues to qualify. The replay does not assign a currency or valuation.
