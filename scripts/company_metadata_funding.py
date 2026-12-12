@@ -428,6 +428,14 @@ EXTENSION_CODE_AMOUNT = rf'{CURRENCY} ?\${EXTENSION_MILLIONS}'
 EXTENSION_LITERAL = rf'(?:{EXTENSION_CODE_AMOUNT}|\${EXTENSION_MILLIONS}(?: {CURRENCY})?)'
 EXTENSION_CURRENCY = re.compile(rf'^{CURRENCY}(?= ?\$)|(?<= ){CURRENCY}$', re.I)
 EXTENSION_SUBJECT = rf'(?P<issuer>{ISSUER_NAME})(?:{ISSUER_APPOSITION.pattern})? (?:today )?announced '
+MIXED_TRANSACTION_OPENING = re.compile(
+    EXTENSION_SUBJECT + r'the (?:successful )?completion of a primary and secondary transaction\b',
+    re.I,
+)
+MIXED_TRANSACTION_EXTENSION = re.compile(
+    rf'the transaction(?:, which)? was an extension of its {SERIES.pattern} (?:funding|financing|investment)(?: round)?\b',
+    re.I,
+)
 EXPLICIT_EXPANSION = re.compile(
     EXTENSION_SUBJECT
     + rf'the (?:successful )?expansion of its (?P<series>{SERIES.pattern}) (?:funding|financing) round'
@@ -1754,6 +1762,15 @@ def extension_currency(amount):
     return {'US': 'USD', 'AU': 'AUD'}.get(code, code)
 
 
+def issuer_mixed_transaction_extension(excerpt, names):
+    # Bind the immediately following transaction reference to the named issuer's opening.
+    wording = EXTENSION_DATELINE.sub('', ISSUER_FINANCIAL_DATELINE.sub('', ' '.join(excerpt.split())))
+    statements = ISSUER_FINANCIAL_BREAK.split(wording, maxsplit=2)
+    opening = MIXED_TRANSACTION_OPENING.match(statements[0])
+    return (opening is not None and name_key(opening['issuer']) in names and len(statements) > 1
+            and MIXED_TRANSACTION_EXTENSION.match(statements[1]) is not None)
+
+
 def issuer_extension_amounts(excerpt, names):
     """Return literal amount roles, an empty dict for ambiguous totals or None for no match."""
     wording = EXTENSION_DATELINE.sub('', ISSUER_FINANCIAL_DATELINE.sub('', ' '.join(excerpt.split())))
@@ -1985,6 +2002,10 @@ def saved_results(captures, host, names, *, reviewed_rounds=None, reviewed_artic
                     names, reviewed_round=reviewed_round, reviewed_article=reviewed_article,
                     search_result=acquisition == 'search_result', issuer_source=website_host(url) == host,
                 )
+                if (issuer_excerpt and bucket == 'context' and 'debt_or_secondary' in signals
+                        and 'round_extension_context' not in signals
+                        and issuer_mixed_transaction_extension(excerpt, names)):
+                    signals.append('round_extension_context')
                 if secondary_remainder is not None:
                     signals = list(dict.fromkeys([*signals, 'debt_or_secondary', 'secondary_purchase_agreement']))
                     bucket = 'mixed_financing_lead' if 'round_mention' in signals else 'context'

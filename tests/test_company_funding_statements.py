@@ -327,6 +327,55 @@ GUARD_CASES = (
 
 
 class CompanyFundingStatementTests(unittest.TestCase):
+    def test_grafana_mixed_series_d_extension_stays_context_without_a_proceeds_split(self):
+        # Reconstructed excerpts preserve the issuer, two-sentence link and amount qualifiers.
+        host = 'grafana.com'
+        extension = (
+            'https://grafana.com/press/2024/08/21/grafana-labs-soars-past-250m-arr-and-5000-customers-'
+            'completes-270m-primary-and-secondary-transaction-and-named-a-leader-in-the-gartner-'
+            'magic-quadrant-for-observability-platforms/'
+        )
+        announcement = (
+            'https://grafana.com/press/2022/04/06/grafana-labs-announces-240-million-investment-'
+            'round-led-by-gic-and-welcomes-new-investor-j-p--morgan/'
+        )
+        opening = ('NEW YORK, August 21, 2024 – Grafana Labs, the observability software company, today '
+                   'announced the successful completion of a primary and secondary transaction totaling '
+                   'approximately $270 million for the company and existing shareholders.')
+        follow = ('The transaction, which was an extension of its Series D financing at a valuation '
+                  'above $6 billion, was led by Lightspeed Venture Partners.')
+        capture = {'url': extension, 'excerpt': f'{opening} {follow}', 'acquisition': 'page_excerpt',
+                   'retrieved_on': '2026-12-12', 'dates': {'published': '2024-08-21'}}
+        result, = saved_results([capture, capture], host, {'grafana labs'})
+        self.assertEqual(result['bucket'], 'context')
+        self.assertTrue(result['review_required'])
+        observation, = result['observations']
+        self.assertEqual(observation['signals'], ['valuation', 'debt_or_secondary', 'round_extension_context'])
+        self.assertNotIn('round_extension_amounts', observation)
+        self.assertEqual(observation['dates'], {'published': {'value': '2024-08-21', 'precision': 'day'}})
+
+        original = {**capture, 'url': announcement, 'dates': {'published': '2022-04-06'},
+                    'excerpt': 'Grafana Labs today announced a $240 million Series D round led by GIC.'}
+        result, = saved_results([original], host, {'grafana labs'})
+        self.assertEqual(result['bucket'], 'round_lead')
+        self.assertEqual(result['observations'][0]['signals'], ['round_mention'])
+
+        for change in (
+            {'acquisition': 'reviewer_paraphrase'},
+            {'acquisition': 'search_result', 'dates': {}},
+            {'url': 'https://news.example/grafana-extension'},
+            {'excerpt': f'{opening} Separately, another company disclosed its latest results. {follow}'},
+            {'excerpt': f'{opening} An unrelated transaction was an extension of its Series D financing.'},
+            {'excerpt': f'{opening.replace("Grafana Labs", "Different Company")} {follow}'},
+            {'excerpt': f'{opening} {follow.replace("was an extension", "was not an extension")}'},
+        ):
+            with self.subTest(change=change):
+                findings = saved_results([{**capture, **change}], host, {'grafana labs'})
+                for finding in findings:
+                    for item in finding['observations']:
+                        self.assertNotIn('round_extension_context', item['signals'])
+                        self.assertNotIn('round_extension_amounts', item)
+
     @staticmethod
     def first_person_review(captures, *, cited=CULTURE_AMP_SERIES_D, other_companies=(), other_rounds=(), company=None):
         if company is None:
