@@ -71755,7 +71755,15 @@
       "founded_year": 2022,
       "logo": "",
       "logo_source": "",
-      "profile_facts": [],
+      "profile_facts": [
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, United States",
+          "source": "https://www.11x.ai/blog/series-a",
+          "reviewed_at": "2026-12-12"
+        }
+      ],
       "socials": [],
       "listing": {
         "status": "unknown"
@@ -126081,6 +126089,32 @@
       "round_id": "covariant-2021-series-c",
       "validity": {
         "valid_from": "2021-07-27",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:andreessen-horowitz",
+      "to": "startup:11x",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.globenewswire.com/news-release/2024/11/11/2978485/0/en/11x-Raises-a-50-Million-Series-B-Led-by-Andreessen-Horowitz-to-Accelerate-the-Era-of-Digital-Workers.html",
+      "round_id": "11x-2024-series-b",
+      "validity": {
+        "valid_from": "2024-11-11",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -408606,6 +408640,45 @@
   ],
   "funding_rounds": [
     {
+      "startup_id": "startup:11x",
+      "id": "11x-2023-pre-seed",
+      "stage": "Pre-seed",
+      "stage_normalised": "Pre-Seed",
+      "announced_on": "2023-08-11",
+      "amount_text": "$2 million (currency unspecified in the source)",
+      "source": "https://www.project-a.vc/blog/investing-in-11x-ai",
+      "lead_investors": [
+        "Project A Ventures"
+      ],
+      "note": "Project A confirms it led the pre-seed at incorporation. 11x’s blog indexes the announcement coverage on 11 August 2023; that public report date is not the close date. No valuation verified."
+    },
+    {
+      "startup_id": "startup:11x",
+      "id": "11x-2024-series-a",
+      "stage": "Series A",
+      "stage_normalised": "Series A",
+      "announced_on": "2024-09-16",
+      "amount_text": "$24 million (currency unspecified in the issuer announcement)",
+      "source": "https://www.11x.ai/blog/series-a",
+      "lead_investors": [
+        "Benchmark"
+      ],
+      "note": "11x names Benchmark as lead on the dated announcement. This is not a verified legal close day or valuation."
+    },
+    {
+      "startup_id": "startup:11x",
+      "id": "11x-2024-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2024-11-11",
+      "amount_text": "$50 million (currency unspecified in the issuer announcement)",
+      "source": "https://www.globenewswire.com/news-release/2024/11/11/2978485/0/en/11x-Raises-a-50-Million-Series-B-Led-by-Andreessen-Horowitz-to-Accelerate-the-Era-of-Digital-Workers.html",
+      "lead_investors": [
+        "Andreessen Horowitz"
+      ],
+      "note": "11x’s 11 November disclosure and Andreessen Horowitz’s matching announcement describe one Series B. Earlier reporting is not a second round. No valuation verified."
+    },
+    {
       "startup_id": "startup:15five",
       "id": "15five-2013-seed",
       "stage": "Seed",
@@ -416612,6 +416685,27 @@
   ],
   "articles": [
     {
+      "startup_id": "startup:11x",
+      "title": "11x — Series A",
+      "url": "https://www.11x.ai/blog/series-a",
+      "published_on": "2024-09-16",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:11x",
+      "title": "11x — Series B",
+      "url": "https://www.globenewswire.com/news-release/2024/11/11/2978485/0/en/11x-Raises-a-50-Million-Series-B-Led-by-Andreessen-Horowitz-to-Accelerate-the-Era-of-Digital-Workers.html",
+      "published_on": "2024-11-11",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:11x",
+      "title": "11x — Pre-seed",
+      "url": "https://www.project-a.vc/blog/investing-in-11x-ai",
+      "published_on": "2023-08-11",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:15five",
       "title": "15Five — Series C",
       "url": "https://www.15five.com/blog/series-c-funding-empower-hr",
@@ -420890,6 +420984,7 @@
     "lead_investor 'BOND' for round eucalyptus-2023-series-c (Eucalyptus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Battery Ventures' for round coram-ai-2025-series-a (Coram AI) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Battery Ventures' for round coram-ai-2026-series-b (Coram AI) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Benchmark' for round 11x-2024-series-a (11x) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Big Pi Ventures' for round august-robotics-2026-series-b (August Robotics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Bioqube Ventures' for round catalym-2024-series-d (CatalYm) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BlackFin Capital Partners' for round agicap-2019-seed (Agicap) has no matching partner lead; led_round edge skipped",
@@ -421026,6 +421121,7 @@
     "lead_investor 'Permira' for round gocardless-2022-series-g (GoCardless) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Point Nine' for round attio-2021-seed (Attio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Point Nine' for round attio-2024-additional-financing (Attio) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Project A Ventures' for round 11x-2023-pre-seed (11x) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Prosperity7 Ventures' for round arrcus-2023-series-d (Arrcus) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Prosus Ventures' for round constantinople-2024-series-a (Constantinople) has no matching partner lead; led_round edge skipped",
     "lead_investor 'QIC Ventures' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; led_round edge skipped",
