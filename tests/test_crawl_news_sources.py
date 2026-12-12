@@ -1310,6 +1310,28 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.climate-x.com/press-releases'},
     {'id': 'cloudbees-news', 'name': 'CloudBees',
      'url': 'https://www.cloudbees.com/pr'},
+    # Sixty-second #82 expansion, verified live on 2026-12-11
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): CloudTrucks' Company
+    # News blog category (/blog/company-news) is a single
+    # first-party listing of CloudTrucks announcements, headed
+    # by its FleetFirst leasing-partner announcement and
+    # carrying its $115M funding announcement. Cloudera's
+    # Newsroom (/about/news-and-blogs.html, "Cloudera Newsroom")
+    # leads with a dated Press Releases listing, current to its
+    # 30 Nov 2026 Maui release. CloudHealth and Cloudburst
+    # Technologies were checked and deliberately not added:
+    # CloudHealth publishes only product documentation/updates
+    # with no first-party press or news listing, and
+    # Cloudburst's /latest-news/ is a market-signal insights
+    # listing (latest entry 21 Jan 2026), not a press or
+    # announcements listing. Candidates from these sources stay
+    # review-only and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cloudtrucks-news', 'name': 'CloudTrucks',
+     'url': 'https://www.cloudtrucks.com/blog/company-news'},
+    {'id': 'cloudera-news', 'name': 'Cloudera',
+     'url': 'https://www.cloudera.com/about/news-and-blogs.html'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
