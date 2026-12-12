@@ -131,6 +131,14 @@ STAGE_LESS_SPELLINGS = {
     # JigSpace Boost reinvestment landed in PR #1500 (11 Dec 2026):
     # a follow-on into an accelerator-backed round, stage undisclosed.
     'Boost follow-on (stage undisclosed)',
+    # Backfill rounds landed 11-12 Dec 2026 (5B, Databricks and Stripe):
+    # "Stage undisclosed" states no stage was disclosed, "Strategic
+    # funding" describes the investor's intent rather than a priced
+    # equity stage, and the normaliser's controlled vocabulary does
+    # not extend to "Series I", so all three sit at Unknown.
+    'Stage undisclosed',
+    'Strategic funding',
+    'Series I',
 }
 
 
