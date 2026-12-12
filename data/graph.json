@@ -133059,6 +133059,32 @@
     {
       "from": "partner:index-ventures",
       "to": "startup:figma",
+      "kind": "led_round",
+      "description": "Led Seed round",
+      "source": "https://www.streetinsider.com/Press%2BReleases/Figma%2BIntroduces%2BWorld%E2%80%99s%2BFirst%2BBrowser-Based%2C%2BProfessional%2BGrade%2BTool%2Bfor%2BCollaborative%2BInterface%2BDesign/11124495.html",
+      "round_id": "figma-2013-seed",
+      "validity": {
+        "valid_from": "2013-06-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:figma",
       "kind": "participated_in",
       "description": "Participated in Series A round",
       "source": "https://greylock.com/blog/design-together/",
@@ -414498,6 +414524,21 @@
     },
     {
       "startup_id": "startup:figma",
+      "id": "figma-2013-seed",
+      "stage": "Seed",
+      "event_on": "2013-06-07",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987813000001/xslFormDX01/primary_doc.xml",
+      "amount": 3874996,
+      "currency": "USD",
+      "source": "https://www.streetinsider.com/Press%2BReleases/Figma%2BIntroduces%2BWorld%E2%80%99s%2BFirst%2BBrowser-Based%2C%2BProfessional%2BGrade%2BTool%2Bfor%2BCollaborative%2BInterface%2BDesign/11124495.html",
+      "lead_investors": [
+        "Index Ventures"
+      ],
+      "note": "The issuer's Form D records US$3,874,996 sold on a US$4,000,000 offering as of filing, with US$125,004 remaining. The 7 June date is first sale, not a close or announcement date. Figma's 2015 launch release names Index Ventures' Danny Rimer as seed lead and describes the round with a rounded $4 million figure. These sources do not establish a company valuation.",
+      "stage_normalised": "Seed"
+    },
+    {
+      "startup_id": "startup:figma",
       "id": "figma-2015-series-a",
       "stage": "Series A",
       "announced_on": "2015-12-02",
@@ -419445,6 +419486,13 @@
       "title": "Figma — Series E",
       "url": "https://www.figma.com/blog/figmas-series-e/",
       "published_on": "2021-06-24",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:figma",
+      "title": "Figma — Seed",
+      "url": "https://www.streetinsider.com/Press%2BReleases/Figma%2BIntroduces%2BWorld%E2%80%99s%2BFirst%2BBrowser-Based%2C%2BProfessional%2BGrade%2BTool%2Bfor%2BCollaborative%2BInterface%2BDesign/11124495.html",
+      "published_on": "",
       "kind": "funding source"
     },
     {
