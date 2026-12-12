@@ -1,5 +1,9 @@
 # Startup Atlas MCP over HTTP (Google OAuth)
 
+> This page describes the currently deployed Node OAuth server. For the separate
+> TypeScript candidate, see the [DeepHost preview auth runbook](../backend/deephost-parity/README.md#operator-auth-smoke-and-release-acceptance).
+> A successful Node sign-in is not acceptance for the TypeScript preview.
+
 The same 19 tools as the local stdio server, reachable over HTTP instead of
 a local process. Transport is the MCP **Streamable HTTP** transport at
 `/mcp`, and authentication is **OAuth 2.0 with Google as the identity
