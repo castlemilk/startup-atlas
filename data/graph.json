@@ -121003,6 +121003,15 @@
       "logo_source": "",
       "profile_facts": [],
       "socials": [],
+      "latest_value": {
+        "amount": 1500000000,
+        "currency": "USD",
+        "as_of": "2026-03-25",
+        "basis": "announced_valuation",
+        "approximate": false,
+        "source": "https://www.granola.ai/blog/series-c",
+        "amount_usd": 1500000000
+      },
       "listing": {
         "status": "unknown"
       }
@@ -133053,6 +133062,32 @@
     },
     {
       "from": "partner:index-ventures",
+      "to": "startup:granola",
+      "kind": "led_round",
+      "description": "Led Series C round",
+      "source": "https://www.granola.ai/blog/series-c",
+      "round_id": "granola-2026-series-c",
+      "validity": {
+        "valid_from": "2026-03-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
       "to": "startup:linktree",
       "kind": "led_round",
       "description": "Led Series B round",
@@ -134197,6 +134232,32 @@
     },
     {
       "from": "partner:kleiner-perkins",
+      "to": "startup:granola",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.granola.ai/blog/series-c",
+      "round_id": "granola-2026-series-c",
+      "validity": {
+        "valid_from": "2026-03-25",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:kleiner-perkins",
       "to": "startup:synthesia",
       "kind": "participated_in",
       "description": "Participated in Series E round",
@@ -134776,6 +134837,32 @@
       "round_id": "elevenlabs-2026-series-d",
       "validity": {
         "valid_from": "2026-02-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:lightspeed",
+      "to": "startup:granola",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.granola.ai/blog/series-c",
+      "round_id": "granola-2026-series-c",
+      "validity": {
+        "valid_from": "2026-03-25",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -140839,6 +140926,32 @@
       "round_id": "crusoe-energy-2025-series-e",
       "validity": {
         "valid_from": "2025-10-24",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:spark-capital",
+      "to": "startup:granola",
+      "kind": "participated_in",
+      "description": "Participated in Series C round",
+      "source": "https://www.granola.ai/blog/series-c",
+      "round_id": "granola-2026-series-c",
+      "validity": {
+        "valid_from": "2026-03-25",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -414567,6 +414680,26 @@
       "event_on_source": "https://www.onmarket.com.au/for-companies/past-transactions/"
     },
     {
+      "startup_id": "startup:granola",
+      "id": "granola-2026-series-c",
+      "stage": "Series C",
+      "announced_on": "2026-03-25",
+      "amount": 125000000,
+      "currency": "USD",
+      "valuation": 1500000000,
+      "valuation_currency": "USD",
+      "source": "https://www.granola.ai/blog/series-c",
+      "lead_investor": "Index Ventures",
+      "participants": [
+        "Kleiner Perkins",
+        "Lightspeed Venture Partners",
+        "Spark Capital",
+        "NFDG"
+      ],
+      "note": "Issuer-announced Series C and valuation at that round, not a current valuation. Lead investor counsel confirms both figures in US dollars: https://www.lw.com/en/news/latham-advises-index-ventures-on-granola-series-c . The sources do not specify pre-money versus post-money or a separate close date.",
+      "stage_normalised": "Series C"
+    },
+    {
       "startup_id": "startup:guin",
       "id": "guin-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -419326,6 +419459,13 @@
       "kind": "funding reporting"
     },
     {
+      "startup_id": "startup:granola",
+      "title": "Granola — Series C",
+      "url": "https://www.granola.ai/blog/series-c",
+      "published_on": "2026-03-25",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:guin",
       "title": "Meet our Summer’26 Accelerator Cohort",
       "url": "https://www.startmate.com/writing/meet-our-summer26-accelerator-cohort",
@@ -421326,6 +421466,7 @@
     "participant 'NEA' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'NFDG' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'NFDG' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
+    "participant 'NFDG' for round granola-2026-series-c (Granola) has no matching partner lead; participated_in edge skipped",
     "participant 'NFX' for round circeus-2023-series-a (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'NFX' for round circeus-2025-series-b (Circeus) has no matching partner lead; participated_in edge skipped",
     "participant 'NGS Super' for round cauldron-2026-series-a2 (Cauldron) has no matching partner lead; participated_in edge skipped",
