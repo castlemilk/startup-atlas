@@ -108,9 +108,9 @@ test('heartbeat extends the lease and requires the holder', () => {
   const queue = makeQueue(1);
   const unit = claimNext(queue, 'agent-a', { now: T0, leaseSeconds: 60 });
   assert.throws(
-    () => heartbeatUnit(queue, unit.unit_id, 'agent-b', { now: T0 }),
+    () => heartbeatUnit(queue, unit.unit_id, 'agent-b', { leaseId: unit.lease_id, now: T0 }),
     error => error.code === 'NOT_HELD');
-  heartbeatUnit(queue, unit.unit_id, 'agent-a', { now: later(30), leaseSeconds: 60 });
+  heartbeatUnit(queue, unit.unit_id, 'agent-a', { leaseId: unit.lease_id, now: later(30), leaseSeconds: 60 });
   assert.equal(unit.lease_expires_at, '2026-11-28T00:01:30Z');
 });
 
@@ -118,16 +118,16 @@ test('completion is idempotent for the same agent + ref, refused otherwise', () 
   const queue = makeQueue(1);
   const unit = claimNext(queue, 'agent-a', { now: T0 });
   assert.throws(
-    () => completeUnit(queue, unit.unit_id, 'agent-b', 'ref-1', {}, { now: T0 }),
+    () => completeUnit(queue, unit.unit_id, 'agent-b', 'ref-1', {}, { leaseId: unit.lease_id, now: T0 }),
     error => error.code === 'NOT_HELD');
-  const done = completeUnit(queue, unit.unit_id, 'agent-a', 'ref-1', { candidates: 5 }, { now: T0 });
+  const done = completeUnit(queue, unit.unit_id, 'agent-a', 'ref-1', { candidates: 5 }, { leaseId: unit.lease_id, now: T0 });
   assert.equal(done.alreadyDone, false);
   assert.equal(done.unit.status, 'done');
   assert.deepEqual(done.unit.result.outcome, { candidates: 5 });
-  const again = completeUnit(queue, unit.unit_id, 'agent-a', 'ref-1', {}, { now: later(300) });
+  const again = completeUnit(queue, unit.unit_id, 'agent-a', 'ref-1', {}, { leaseId: unit.lease_id, now: later(300) });
   assert.equal(again.alreadyDone, true);
   assert.throws(
-    () => completeUnit(queue, unit.unit_id, 'agent-a', 'ref-2', {}, { now: T0 }),
+    () => completeUnit(queue, unit.unit_id, 'agent-a', 'ref-2', {}, { leaseId: unit.lease_id, now: T0 }),
     error => error.code === 'ALREADY_DONE');
 });
 
@@ -136,7 +136,7 @@ test('late completion after the unit was re-claimed is refused', () => {
   const unit = claimNext(queue, 'agent-a', { now: T0, leaseSeconds: 60 });
   claimNext(queue, 'agent-b', { now: later(61), leaseSeconds: 60 });
   assert.throws(
-    () => completeUnit(queue, unit.unit_id, 'agent-a', 'ref-late', {}, { now: later(61) }),
+    () => completeUnit(queue, unit.unit_id, 'agent-a', 'ref-late', {}, { leaseId: unit.lease_id, now: later(61) }),
     error => error.code === 'NOT_HELD');
 });
 
@@ -144,22 +144,51 @@ test('fail returns the unit to pending, then dead at max attempts', () => {
   const queue = makeQueue(1);
   for (let attempt = 0; attempt < 2; attempt += 1) {
     const unit = claimNext(queue, 'agent-a', { now: T0 });
-    const failed = failUnit(queue, unit.unit_id, 'agent-a', 'boom', { now: T0 });
+    const failed = failUnit(queue, unit.unit_id, 'agent-a', 'boom', { leaseId: unit.lease_id, now: T0 });
     assert.equal(failed.status, 'pending');
     assert.equal(failed.last_error, 'boom');
   }
   const unit = claimNext(queue, 'agent-a', { now: T0 });
-  assert.equal(failUnit(queue, unit.unit_id, 'agent-a', 'boom', { now: T0 }).status, 'dead');
+  assert.equal(failUnit(queue, unit.unit_id, 'agent-a', 'boom', { leaseId: unit.lease_id, now: T0 }).status, 'dead');
   assert.equal(claimNext(queue, 'agent-a', { now: T0 }), null);
 });
 
 test('status summary counts by status and per run', () => {
   const queue = makeQueue(3);
   const unit = claimNext(queue, 'agent-a', { now: T0 });
-  completeUnit(queue, unit.unit_id, 'agent-a', 'ref', {}, { now: T0 });
+  completeUnit(queue, unit.unit_id, 'agent-a', 'ref', {}, { leaseId: unit.lease_id, now: T0 });
   const summary = statusSummary(queue, { now: T0 });
   assert.equal(summary.total, 3);
   assert.equal(summary.by_status.done, 1);
   assert.equal(summary.by_status.pending, 2);
   assert.equal(summary.runs['run-1'].done, 1);
+});
+
+test('same agent label cannot use an expired lease to mutate a new attempt', () => {
+  const queue = makeQueue(1);
+  const old = { ...claimNext(queue, 'agent-a', { now: T0, leaseSeconds: 60 }) };
+  const now = later(61);
+  const fresh = claimNext(queue, 'agent-a', { now });
+  assert.notEqual(fresh.lease_id, old.lease_id);
+  for (const change of [
+    opts => heartbeatUnit(queue, fresh.unit_id, 'agent-a', opts),
+    opts => failUnit(queue, fresh.unit_id, 'agent-a', 'old result', opts),
+    opts => completeUnit(queue, fresh.unit_id, 'agent-a', 'stale', {}, opts),
+  ]) assert.throws(() => change({ now, leaseId: old.lease_id }), e => e.code === 'NOT_HELD');
+  assert.equal(completeUnit(queue, fresh.unit_id, 'agent-a', 'fresh', {},
+    { now, leaseId: fresh.lease_id }).unit.status, 'done');
+});
+
+test('duplicate completion returns the existing result without writing again', async () => {
+  const store = new FakeStore(makeQueue(1));
+  const queue = new CrawlWorkQueue(store);
+  const { unit } = await queue.claim({ agentId: 'agent-a' });
+  const args = { agentId: 'agent-a', unitId: unit.unit_id, leaseId: unit.lease_id, resultRef: 'ref' };
+  const first = await queue.complete(args);
+  assert.equal(first.alreadyDone, false);
+  const sequence = store.sequence;
+  const replay = await queue.complete(args);
+  assert.equal(replay.alreadyDone, true);
+  assert.equal(replay.commit, null);
+  assert.equal(store.sequence, sequence);
 });

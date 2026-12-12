@@ -509,19 +509,19 @@ test('crawl queue: two agents claim different units, complete is idempotent, sta
   const claimC = decoded(await clientA.callTool({ name: 'atlas_admin_crawl_claim', arguments: { agent_id: 'agent-c' } }));
   assert.equal(claimC.unit, null);
 
-  const wrongHolder = await clientB.callTool({ name: 'atlas_admin_crawl_complete', arguments: { agent_id: 'agent-b', unit_id: claimA.unit.unit_id, result_ref: 'research/crawl/latest-portraits.json' } });
+  const wrongHolder = await clientB.callTool({ name: 'atlas_admin_crawl_complete', arguments: { agent_id: 'agent-b', unit_id: claimA.unit.unit_id, lease_id: claimA.unit.lease_id, result_ref: 'research/crawl/latest-portraits.json' } });
   assert.equal(wrongHolder.isError, true);
   assert.equal(decoded(wrongHolder).code, 'NOT_HELD');
 
-  const beaten = decoded(await clientA.callTool({ name: 'atlas_admin_crawl_heartbeat', arguments: { agent_id: 'agent-a', unit_id: claimA.unit.unit_id } }));
+  const beaten = decoded(await clientA.callTool({ name: 'atlas_admin_crawl_heartbeat', arguments: { agent_id: 'agent-a', unit_id: claimA.unit.unit_id, lease_id: claimA.unit.lease_id } }));
   assert.equal(beaten.ok, true);
 
-  const completed = decoded(await clientA.callTool({ name: 'atlas_admin_crawl_complete', arguments: { agent_id: 'agent-a', unit_id: claimA.unit.unit_id, result_ref: 'research/crawl/latest-portraits.json', outcome: { candidates: 5 } } }));
+  const completed = decoded(await clientA.callTool({ name: 'atlas_admin_crawl_complete', arguments: { agent_id: 'agent-a', unit_id: claimA.unit.unit_id, lease_id: claimA.unit.lease_id, result_ref: 'research/crawl/latest-portraits.json', outcome: { candidates: 5 } } }));
   assert.equal(completed.already_done, false);
-  const repeated = decoded(await clientA.callTool({ name: 'atlas_admin_crawl_complete', arguments: { agent_id: 'agent-a', unit_id: claimA.unit.unit_id, result_ref: 'research/crawl/latest-portraits.json' } }));
+  const repeated = decoded(await clientA.callTool({ name: 'atlas_admin_crawl_complete', arguments: { agent_id: 'agent-a', unit_id: claimA.unit.unit_id, lease_id: claimA.unit.lease_id, result_ref: 'research/crawl/latest-portraits.json' } }));
   assert.equal(repeated.already_done, true);
 
-  const failed = decoded(await clientB.callTool({ name: 'atlas_admin_crawl_fail', arguments: { agent_id: 'agent-b', unit_id: claimB.unit.unit_id, error: 'source unreachable' } }));
+  const failed = decoded(await clientB.callTool({ name: 'atlas_admin_crawl_fail', arguments: { agent_id: 'agent-b', unit_id: claimB.unit.unit_id, lease_id: claimB.unit.lease_id, error: 'source unreachable' } }));
   assert.equal(failed.unit.status, 'pending');
   assert.equal(failed.unit.last_error, 'source unreachable');
 

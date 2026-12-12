@@ -160,33 +160,36 @@ export const ADMIN_TOOLS = [
   },
   {
     name: 'atlas_admin_crawl_heartbeat',
-    description: 'Extend the lease on a crawl work unit you hold. Errors NOT_HELD when the unit is not claimed by agent_id (including after the lease expired and the unit returned to the pool).',
-    inputSchema: schema({
+    description: 'Extend the lease on a crawl work unit you hold. Errors NOT_HELD when the unit is not claimed by agent_id with this lease_id (including after the lease expired and the unit returned to the pool).',
+    inputSchema: { ...schema({
       agent_id: { type: 'string', minLength: 1 },
       unit_id: { type: 'string', minLength: 1 },
+      lease_id: { type: 'string', minLength: 1 },
       lease_seconds: { type: 'integer', minimum: 60, maximum: 14400 },
-    }),
+    }), required: ['agent_id', 'unit_id', 'lease_id'] },
     annotations: write,
   },
   {
     name: 'atlas_admin_crawl_complete',
-    description: 'Record the result of a crawl work unit you hold: result_ref points at the output (snapshot path, artifact, staged findings file or PR) and outcome summarises it. Idempotent: repeating the same agent_id + result_ref returns already_done: true. The output itself still flows through the normal review-queue/corpus path — completing a unit publishes nothing.',
-    inputSchema: schema({
+    description: 'Record the result of a crawl work unit you hold: result_ref points at the output (snapshot path, artifact, staged findings file or PR) and outcome summarises it. Idempotent: repeating the same lease_id + agent_id + result_ref returns already_done: true. The output itself still flows through the normal review-queue/corpus path — completing a unit publishes nothing.',
+    inputSchema: { ...schema({
       agent_id: { type: 'string', minLength: 1 },
       unit_id: { type: 'string', minLength: 1 },
+      lease_id: { type: 'string', minLength: 1 },
       result_ref: { type: 'string', minLength: 1 },
       outcome: { type: 'object' },
-    }),
+    }), required: ['agent_id', 'unit_id', 'lease_id', 'result_ref'] },
     annotations: write,
   },
   {
     name: 'atlas_admin_crawl_fail',
     description: 'Fail a crawl work unit you hold, recording the error. The unit returns to pending while attempts remain (default max 3), otherwise it is marked dead and stays visible in the queue as the failure record.',
-    inputSchema: schema({
+    inputSchema: { ...schema({
       agent_id: { type: 'string', minLength: 1 },
       unit_id: { type: 'string', minLength: 1 },
+      lease_id: { type: 'string', minLength: 1 },
       error: { type: 'string', minLength: 1 },
-    }),
+    }), required: ['agent_id', 'unit_id', 'lease_id', 'error'] },
     annotations: write,
   },
   {
@@ -319,26 +322,26 @@ export function createAdminServer({ config, store, reviewQueue, crawlQueue } = {
           break;
         }
         case 'atlas_admin_crawl_heartbeat': {
-          requireCrawlArgs(args, ['agent_id', 'unit_id']);
+          requireCrawlArgs(args, ['agent_id', 'unit_id', 'lease_id']);
           const beaten = await crawl.heartbeat({
-            unitId: args.unit_id, agentId: args.agent_id.trim(), leaseSeconds: args.lease_seconds,
+            unitId: args.unit_id, agentId: args.agent_id.trim(), leaseId: args.lease_id, leaseSeconds: args.lease_seconds,
           });
           result = { ok: true, source: beaten.source, unit: beaten.unit, commit: beaten.commit };
           break;
         }
         case 'atlas_admin_crawl_complete': {
-          requireCrawlArgs(args, ['agent_id', 'unit_id', 'result_ref']);
+          requireCrawlArgs(args, ['agent_id', 'unit_id', 'lease_id', 'result_ref']);
           const completed = await crawl.complete({
-            unitId: args.unit_id, agentId: args.agent_id.trim(),
+            unitId: args.unit_id, agentId: args.agent_id.trim(), leaseId: args.lease_id,
             resultRef: args.result_ref, outcome: args.outcome,
           });
           result = { ok: true, source: completed.source, unit: completed.unit, already_done: completed.alreadyDone, commit: completed.commit };
           break;
         }
         case 'atlas_admin_crawl_fail': {
-          requireCrawlArgs(args, ['agent_id', 'unit_id', 'error']);
+          requireCrawlArgs(args, ['agent_id', 'unit_id', 'lease_id', 'error']);
           const failed = await crawl.fail({
-            unitId: args.unit_id, agentId: args.agent_id.trim(), error: args.error,
+            unitId: args.unit_id, agentId: args.agent_id.trim(), leaseId: args.lease_id, error: args.error,
           });
           result = { ok: true, source: failed.source, unit: failed.unit, commit: failed.commit };
           break;
