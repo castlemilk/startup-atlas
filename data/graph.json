@@ -131971,6 +131971,32 @@
     {
       "from": "partner:greylock",
       "to": "startup:figma",
+      "kind": "led_round",
+      "description": "Led Series A round",
+      "source": "https://greylock.com/blog/design-together/",
+      "round_id": "figma-2015-series-a",
+      "validity": {
+        "valid_from": "2015-12-02",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:greylock",
+      "to": "startup:figma",
       "kind": "participated_in",
       "description": "Participated in Series C round",
       "source": "https://www.figma.com/blog/figma-series-c/",
@@ -132965,6 +132991,32 @@
       "round_id": "culture-amp-2015-series-a",
       "validity": {
         "valid_from": "2015-03-04",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:index-ventures",
+      "to": "startup:figma",
+      "kind": "participated_in",
+      "description": "Participated in Series A round",
+      "source": "https://greylock.com/blog/design-together/",
+      "round_id": "figma-2015-series-a",
+      "validity": {
+        "valid_from": "2015-12-02",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -414398,6 +414450,23 @@
     },
     {
       "startup_id": "startup:figma",
+      "id": "figma-2015-series-a",
+      "stage": "Series A",
+      "announced_on": "2015-12-02",
+      "event_on": "2014-12-19",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1579878/000157987815000001/xslFormDX01/primary_doc.xml",
+      "amount": 14000003,
+      "currency": "USD",
+      "source": "https://greylock.com/blog/design-together/",
+      "lead_investor": "Greylock",
+      "participants": [
+        "Index Ventures"
+      ],
+      "note": "Greylock's 2 December 2015 post identifies the Series A and Index Ventures' participation. Figma's Form D records US$14,000,003 sold, with none remaining, and a first sale on 19 December 2014, not a legal close date. Figma's launch post the next day reports $18 million raised to date, not the size of this round. No valuation is established by these sources.",
+      "stage_normalised": "Series A"
+    },
+    {
+      "startup_id": "startup:figma",
       "id": "figma-2019-series-c",
       "stage": "Series C",
       "announced_on": "2019-02-14",
@@ -419301,6 +419370,13 @@
       "url": "https://www.youtube.com/watch?v=WiKH1tsBc3c",
       "published_on": "2026-09-28",
       "kind": "founder interview"
+    },
+    {
+      "startup_id": "startup:figma",
+      "title": "Figma — Series A",
+      "url": "https://greylock.com/blog/design-together/",
+      "published_on": "2015-12-02",
+      "kind": "funding source"
     },
     {
       "startup_id": "startup:figma",
