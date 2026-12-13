@@ -136280,6 +136280,32 @@
       "stale": false
     },
     {
+      "from": "partner:lightspeed",
+      "to": "startup:gushwork",
+      "kind": "led_round",
+      "description": "Led Pre-seed round",
+      "source": "https://techcrunch.com/2023/07/20/gushwork-ai-funding-lightspeed/",
+      "round_id": "gushwork-2023-pre-seed",
+      "validity": {
+        "valid_from": "2023-07-20",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
       "from": "partner:localglobe",
       "to": "startup:wise",
       "kind": "participated_in",
@@ -418562,6 +418588,18 @@
     },
     {
       "startup_id": "startup:gushwork",
+      "id": "gushwork-2023-pre-seed",
+      "stage": "Pre-seed",
+      "announced_on": "2023-07-20",
+      "amount": 2100000,
+      "currency": "USD",
+      "source": "https://techcrunch.com/2023/07/20/gushwork-ai-funding-lightspeed/",
+      "lead_investor": "Lightspeed",
+      "note": "Date is the July 20 public reporting date, not a legal close. Gushwork team member Punit Pal announced the $2.1 million pre-seed (https://www.linkedin.com/posts/punitkpal_humanintheloop-activity-7087810898098098176-NtzU). Deal adviser Akshit Goyal confirms USD, Lightspeed as lead and B Capital, Sparrow Capital, Seaborne Capital and BEENEXT as participants, describing a rounded USD 2 million (https://www.linkedin.com/posts/akshitgoyal_gushworkai-raises-2m-led-by-lightspeed-activity-7089559935725764608-xanl). Entrepreneur explicitly reports the full USD 2.1 million (https://india.entrepreneur.com/news-and-trends/gushwork-bags-usd-9-mn-seed-round-led-by-susquehanna-asia-vc/503025). No issuer-disclosed valuation is established.",
+      "stage_normalised": "Pre-Seed"
+    },
+    {
+      "startup_id": "startup:gushwork",
       "id": "gushwork-2026-seed",
       "stage": "Seed",
       "announced_on": "2026-02-26",
@@ -423485,6 +423523,13 @@
       "url": "https://www.startmate.com/writing/the-real-bottleneck-in-video-production-and-how-guin-is-changing-that",
       "published_on": "2026-04-09",
       "kind": "accelerator profile"
+    },
+    {
+      "startup_id": "startup:gushwork",
+      "title": "Gushwork — Pre-seed",
+      "url": "https://techcrunch.com/2023/07/20/gushwork-ai-funding-lightspeed/",
+      "published_on": "2023-07-20",
+      "kind": "funding source"
     },
     {
       "startup_id": "startup:gushwork",
