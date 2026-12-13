@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts.collection_coverage import ConflictError
+from scripts.company_metadata_socials import company_social_review
 from scripts.crawl import company_profile_observation, extract_page
 from scripts.plan_company_profiles import build_plan, digest
 from scripts.review_company_metadata import DIMENSIONS, review, saved_role_observations
@@ -199,6 +200,59 @@ class CompanyMetadataReviewTests(unittest.TestCase):
                           'no_exact_issuer_review', 'unsupported_profile_url', 'ownership_unconfirmed',
                           'unsafe_profile_url'])
         self.assertEqual(report['queue'][-1]['fields']['founder_socials'], 'unsearched')
+
+    def test_company_socials_review_pinned_meta_profiles_without_inferred_ownership(self):
+        fixture = json.loads((ROOT / 'tests/fixtures/reviewed-company-meta-socials.json').read_bytes())
+        for company_name, expected, existing in (
+            ('Bugcrowd', ('Instagram',), ('X', 'YouTube')),
+            ('Emesent', ('Facebook', 'Instagram'), ('X',)),
+            ('Amber Electric', ('Facebook', 'Instagram'), ('LinkedIn', 'X')),
+        ):
+            with self.subTest(company=company_name):
+                company = next(row for row in fixture['companies'] if row['name'] == company_name)
+                rows = company['socials']
+                self.assertEqual({row['label'].split()[0] for row in rows}, set((*expected, *existing)))
+                startup_id = 'startup:' + company_name.lower().replace(' ', '-')
+                source, = {row['source'] for row in rows}
+                reviewed, = {row['reviewed_at'] for row in rows}
+                links = [{'label': row['label'], 'url': row['url'], 'role': 'company'} for row in rows]
+                meta = next(link for link in links if link['label'].split()[0] in expected)
+                original = meta['url']
+                host = original.split('/')[2]
+                suspect = [
+                    {**meta, 'url': original.rstrip('/') + '?ref=tracking'},
+                    {**meta, 'url': original.rstrip('/') + '#shortcut'},
+                    {**meta, 'url': original.rstrip('/') + '/posts/123'},
+                    {**meta, 'url': f'https://{host}/login/'},
+                    {**meta, 'url': f'https://{host}/share?u=https://example.org'},
+                    {**meta, 'url': f'https://{host}/unreviewed.lookalike/'},
+                    {**meta, 'url': f'https://{host}/unreviewed-person/', 'role': 'founder'},
+                    {**meta, 'url': f'https://{host}/ambiguous-person/', 'role': 'unknown'},
+                ]
+                alias = {**meta, 'url': original.rstrip('/') + ('/' if not original.endswith('/') else '')}
+                receipt = {'version': 1, 'name': company_name, 'revision': REVISION,
+                           'startup_id': startup_id, 'source_url': source,
+                           'observed_on': reviewed, 'reviewed_since': reviewed,
+                           'acquisition': 'reviewed_overlay_baseline',
+                           'evidence': 'Exact previously reviewed issuer links from the pinned overlay.',
+                           'links': [alias, *links, *suspect]}
+                # Even an exact saved tuple cannot turn sharing/content routes
+                # into profiles. Do not seed the unreviewed lookalike.
+                company = {**company, 'socials': [*rows, *(
+                    {'label': link['label'], 'url': link['url'], 'source': source, 'reviewed_at': reviewed}
+                    for link in suspect[:5]
+                )]}
+                disposition, detail = company_social_review(
+                    receipt, company, REVISION, '2026-12-13T08:14:41Z', startup_id, company['website'])
+                self.assertEqual(disposition, 'reviewed')
+                self.assertEqual(detail['counts'], {'reviewed': len(links), 'duplicate': 1,
+                                                   'rejected': 3, 'held': 5})
+                self.assertEqual(detail['links'][0]['duplicate_of'], original)
+                self.assertEqual([row['url'] for row in detail['links'][1:1 + len(links)]],
+                                 [link['url'] for link in links])
+                self.assertEqual([row['reason'] for row in detail['links'][-len(suspect):]],
+                                 ['unsupported_profile_url'] * 3 + ['non_profile_url'] * 2
+                                 + ['no_exact_issuer_review', 'founder', 'ownership_unconfirmed'])
 
     def test_company_socials_hold_stale_missing_and_foreign_evidence(self):
         cases = [
