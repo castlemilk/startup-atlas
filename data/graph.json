@@ -72358,6 +72358,15 @@
       "logo_source": "",
       "profile_facts": [],
       "socials": [],
+      "latest_value": {
+        "amount": 5200000000,
+        "currency": "USD",
+        "as_of": "2022-01-19",
+        "basis": "announced_valuation",
+        "approximate": false,
+        "source": "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
+        "amount_usd": 5200000000
+      },
       "listing": {
         "status": "unknown"
       }
@@ -130731,6 +130740,58 @@
     },
     {
       "from": "partner:d1-capital-partners",
+      "to": "startup:6sense",
+      "kind": "led_round",
+      "description": "Led Series D round",
+      "source": "https://6sense.com/news/6sense-raises-125-million-in-series-d-funding-increases-valuation-to-2-1-billion",
+      "round_id": "6sense-2021-series-d",
+      "validity": {
+        "valid_from": "2021-03-30",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:d1-capital-partners",
+      "to": "startup:6sense",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
+      "round_id": "6sense-2022-series-e",
+      "validity": {
+        "valid_from": "2022-01-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:d1-capital-partners",
       "to": "startup:anthropic",
       "kind": "led_round",
       "description": "Led Series H round",
@@ -139580,6 +139641,58 @@
       "round_id": "q-ctrl-2026-series-c",
       "validity": {
         "valid_from": "2026-11-12",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sapphire-ventures",
+      "to": "startup:6sense",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
+      "round_id": "6sense-2022-series-e",
+      "validity": {
+        "valid_from": "2022-01-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sapphire-ventures",
+      "to": "startup:6sense",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://6sense.com/news/6sense-raises-125-million-in-series-d-funding-increases-valuation-to-2-1-billion",
+      "round_id": "6sense-2021-series-d",
+      "validity": {
+        "valid_from": "2021-03-30",
         "valid_to": null,
         "status": "historical",
         "superseded_by": null
@@ -408945,6 +409058,52 @@
       "note": "Co-led by The AES Corporation and Artesian. The A$20 million bp ventures investment closed and is included in the A$55 million round total."
     },
     {
+      "startup_id": "startup:6sense",
+      "id": "6sense-2021-series-d",
+      "stage": "Series D",
+      "stage_normalised": "Series D",
+      "announced_on": "2021-03-30",
+      "amount": 125000000,
+      "currency": "USD",
+      "valuation": 2100000000,
+      "valuation_currency": "USD",
+      "source": "https://6sense.com/news/6sense-raises-125-million-in-series-d-funding-increases-valuation-to-2-1-billion",
+      "lead_investor": "D1 Capital Partners",
+      "participants": [
+        "Sapphire Ventures",
+        "Tiger Global",
+        "Insight Partners"
+      ],
+      "note": "6sense announced a $125 million Series D at a $2.1 billion valuation on 30 March 2021. The USD-denominated Form D (https://www.sec.gov/Archives/edgar/data/1634434/000163443421000001/xslFormDX01/primary_doc.xml) records 23 March as first sale and US$124,999,974 sold against US$125 million offered. The chart uses the issuer-announced rounded amount; the filing is not a separate round. Valuation is the dated issuer figure in the same financing context; pre- or post-money was not specified."
+    },
+    {
+      "startup_id": "startup:6sense",
+      "id": "6sense-2022-series-e",
+      "stage": "Series E",
+      "stage_normalised": "Series E",
+      "announced_on": "2022-01-19",
+      "amount": 200000000,
+      "currency": "USD",
+      "valuation": 5200000000,
+      "valuation_currency": "USD",
+      "source": "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
+      "lead_investors": [
+        "Blue Owl",
+        "MSD Partners"
+      ],
+      "participants": [
+        "SoftBank Vision Fund 2",
+        "B Capital Group",
+        "Franklin Templeton",
+        "Harmony Partners",
+        "Insight Partners",
+        "Tiger Global",
+        "D1 Capital Partners",
+        "Sapphire Ventures"
+      ],
+      "note": "6sense announced a $200 million Series E at a $5.2 billion valuation on 19 January 2022. The USD-denominated Form D (https://www.sec.gov/Archives/edgar/data/1634434/000163443422000001/xslFormDX01/primary_doc.xml) records 20 January as first sale and US$201,199,820 sold against a US$250 million offering. The basis of the difference is not documented in these sources; neither the reported excess nor the offering ceiling is treated as a separate round or added to the announced amount. Valuation is the dated issuer figure in the same financing context, not a current valuation; pre- or post-money was not specified."
+    },
+    {
       "startup_id": "startup:90-seconds",
       "id": "90-seconds-bombora-announcement",
       "stage": "Investment announcement (stage undisclosed)",
@@ -416842,6 +417001,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:6sense",
+      "title": "6sense — Series E",
+      "url": "https://6sense.com/news/6sense-announces-200-million-series-e-round-increasing-valuation-to-5-2-billion",
+      "published_on": "2022-01-19",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:6sense",
+      "title": "6sense — Series D",
+      "url": "https://6sense.com/news/6sense-raises-125-million-in-series-d-funding-increases-valuation-to-2-1-billion",
+      "published_on": "2021-03-30",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:90-seconds",
       "title": "90 Seconds — Series B",
       "url": "https://90seconds.com/about/media/press-release/",
@@ -421043,6 +421216,7 @@
     "lead_investor 'BlackRock' for round psiquantum-2021-series-d (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'BlackRock' for round psiquantum-2025-series-e (PsiQuantum) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Blue Cloud Ventures' for round arctic-wolf-2020-series-d (Arctic Wolf) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Blue Owl' for round 6sense-2022-series-e (6sense) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Boehringer Ingelheim Venture Fund' for round aignostics-2020-seed (Aignostics) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Bradley Tabone' for round fluency-2025-04-aud-pre-seed (Fluency) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Breakthrough Victoria' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; led_round edge skipped",
@@ -421141,6 +421315,7 @@
     "lead_investor 'Lead Edge Capital' for round wise-2019-secondary (Wise) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Lowercarbon Capital' for round loam-bio-2023-series-b (Loam Bio) has no matching partner lead; led_round edge skipped",
     "lead_investor 'MGX' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'MSD Partners' for round 6sense-2022-series-e (6sense) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Maven Ventures' for round daybreak-health-2021-seed (Daybreak Health) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Mayfield' for round attotude-2025-series-b (AttoTude) has no matching partner lead; led_round edge skipped",
     "lead_investor 'MegaChips' for round morse-micro-2025-series-c (Morse Micro) has no matching partner lead; led_round edge skipped",
@@ -421367,6 +421542,7 @@
     "participant 'Aura Ventures' for round jigspace-2024-funding-round (JigSpace) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2019-series-c (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
     "participant 'AustralianSuper' for round athena-home-loans-2021-series-d (Athena Home Loans) has no matching partner lead; participated_in edge skipped",
+    "participant 'B Capital Group' for round 6sense-2022-series-e (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'BAM Elevate' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
     "participant 'BGF' for round caristo-diagnostics-2023-series-a-final-tranche (Caristo Diagnostics) has no matching partner lead; participated_in edge skipped",
     "participant 'BMW i Ventures' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
@@ -421616,6 +421792,7 @@
     "participant 'Forbion' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Foresight Australia' for round skykraft-2023-october-financing (Skykraft) has no matching partner lead; participated_in edge skipped",
     "participant 'Founders Circle Capital' for round ambience-healthcare-series-c (Ambience Healthcare) has no matching partner lead; participated_in edge skipped",
+    "participant 'Franklin Templeton' for round 6sense-2022-series-e (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round canva-2021-09-15 (Canva) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round checkr-2021-series-e (Checkr) has no matching partner lead; participated_in edge skipped",
     "participant 'Franklin Templeton' for round crusoe-energy-2025-series-e (Crusoe Energy) has no matching partner lead; participated_in edge skipped",
@@ -421685,6 +421862,7 @@
     "participant 'HSBC' for round cloudbees-2019-hsbc-investment (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'HSBC' for round cloudbees-2021-series-f (CloudBees) has no matching partner lead; participated_in edge skipped",
     "participant 'Hana Ventures' for round beam-2022-series-b (Beam) has no matching partner lead; participated_in edge skipped",
+    "participant 'Harmony Partners' for round 6sense-2022-series-e (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'Harmony Partners' for round coderabbit-2025-series-b (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Harmony Partners' for round coderabbit-2026-series-c (CodeRabbit) has no matching partner lead; participated_in edge skipped",
     "participant 'Harry Uffindell' for round bower-2026-pre-seed (Bower) has no matching partner lead; participated_in edge skipped",
@@ -421754,6 +421932,8 @@
     "participant 'Industry Ventures' for round cardless-2025-series-c (Cardless) has no matching partner lead; participated_in edge skipped",
     "participant 'Innovation Victoria' for round amber-electric-2026-series-e (Amber Electric) has no matching partner lead; participated_in edge skipped",
     "participant 'Inovia Capital' for round cohere-2026-series-e-initial-close (Cohere) has no matching partner lead; participated_in edge skipped",
+    "participant 'Insight Partners' for round 6sense-2021-series-d (6sense) has no matching partner lead; participated_in edge skipped",
+    "participant 'Insight Partners' for round 6sense-2022-series-e (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2025-series-f (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2026-series-g (Anthropic) has no matching partner lead; participated_in edge skipped",
     "participant 'Insight Partners' for round anthropic-2026-series-h (Anthropic) has no matching partner lead; participated_in edge skipped",
@@ -422126,6 +422306,7 @@
     "participant 'Smash Capital' for round elevenlabs-2026-series-d (ElevenLabs) has no matching partner lead; participated_in edge skipped",
     "participant 'Sofinnova Partners' for round bioptimus-2025-series-a (Bioptimus) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round 360learning-2021-growth (360Learning) has no matching partner lead; participated_in edge skipped",
+    "participant 'SoftBank Vision Fund 2' for round 6sense-2022-series-e (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round aidoc-2026-series-e (Aidoc) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round go1-2022-06-funding (Go1) has no matching partner lead; participated_in edge skipped",
     "participant 'SoftBank Vision Fund 2' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
@@ -422209,6 +422390,8 @@
     "participant 'Tiger Global Management' for round revolut-2021-series-e (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global Management' for round revolut-2024-secondary (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tiger Global' for round 6sense-2021-series-d (6sense) has no matching partner lead; participated_in edge skipped",
+    "participant 'Tiger Global' for round 6sense-2022-series-e (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round deepgram-2026-series-c (Deepgram) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round emesent-2022-series-a (Emesent) has no matching partner lead; participated_in edge skipped",
     "participant 'Tiger Global' for round uipath-2020-series-e (UiPath) has no matching partner lead; participated_in edge skipped",
