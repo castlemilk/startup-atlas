@@ -127389,6 +127389,32 @@
     },
     {
       "from": "partner:bain-capital-ventures",
+      "to": "startup:6sense",
+      "kind": "participated_in",
+      "description": "Participated in Growth funding following Series B round",
+      "source": "https://6sense.com/news/6sense-secures-27-million-to-advance-bold-vision-in-b2b-and-abm",
+      "round_id": "6sense-2019-growth",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:bain-capital-ventures",
       "to": "startup:ankorstore",
       "kind": "led_round",
       "description": "Led Series B round",
@@ -139080,6 +139106,32 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:salesforce-ventures",
+      "to": "startup:6sense",
+      "kind": "participated_in",
+      "description": "Participated in Growth funding following Series B round",
+      "source": "https://6sense.com/news/6sense-secures-27-million-to-advance-bold-vision-in-b2b-and-abm",
+      "round_id": "6sense-2019-growth",
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -409101,6 +409153,25 @@
     },
     {
       "startup_id": "startup:6sense",
+      "id": "6sense-2019-growth",
+      "stage": "Growth funding following Series B",
+      "stage_normalised": "Growth",
+      "event_on": "2019",
+      "event_on_source": "https://6sense.com/news/6sense-secures-27-million-to-advance-bold-vision-in-b2b-and-abm",
+      "amount_text": "$27 million (currency not explicit in issuer announcement)",
+      "source": "https://6sense.com/news/6sense-secures-27-million-to-advance-bold-vision-in-b2b-and-abm",
+      "lead_investor": "Industry Ventures",
+      "participants": [
+        "Bain Capital Ventures",
+        "Battery Ventures",
+        "Costanoa Ventures",
+        "Salesforce Ventures",
+        "Venrock"
+      ],
+      "note": "6sense reports a distinct $27 million financing led by Industry Ventures and names five existing investors as participants. VentureBeat reported it on 16 April 2019 with on-record issuer comments (https://venturebeat.com/ai/6sense-raises-27-million-for-its-marketing-and-sales-predictive-analytics-tool); the migrated issuer page displays a December date. The year is retained without assigning an announcement day or legal close. Growth following Series B describes the timing, not a confirmed extension or share class. Currency, instrument and valuation are not specified; the figure is not plotted or added to cumulative totals."
+    },
+    {
+      "startup_id": "startup:6sense",
       "id": "6sense-2020-series-c",
       "stage": "Series C",
       "stage_normalised": "Series C",
@@ -417069,6 +417140,13 @@
     },
     {
       "startup_id": "startup:6sense",
+      "title": "6sense — Growth funding following Series B",
+      "url": "https://6sense.com/news/6sense-secures-27-million-to-advance-bold-vision-in-b2b-and-abm",
+      "published_on": "",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:6sense",
       "title": "6sense — Series B",
       "url": "https://www.finanznachrichten.de/nachrichten-2015-02/32870983-6sense-raises-dollar-20-million-predictive-intelligence-platform-uncovers-in-market-b2b-buyers-series-b-funding-led-by-bain-capital-ventures-256.htm",
       "published_on": "2015-02-19",
@@ -421367,6 +421445,7 @@
     "lead_investor 'ICONIQ Growth' for round elevenlabs-2025-series-c (ElevenLabs) has no matching partner lead; led_round edge skipped",
     "lead_investor 'IP Group Australia' for round mga-thermal-2026-03-financing (MGA Thermal) has no matching partner lead; led_round edge skipped",
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Industry Ventures' for round 6sense-2019-growth (6sense) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Inovia Capital' for round cohere-2023-series-c (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Inovia Capital' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round 6sense-2020-series-c (6sense) has no matching partner lead; led_round edge skipped",
@@ -421622,6 +421701,7 @@
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Tech Opportunities' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
     "participant 'Battery Ventures' for round 6sense-2015-series-b (6sense) has no matching partner lead; participated_in edge skipped",
+    "participant 'Battery Ventures' for round 6sense-2019-growth (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'Bayern Kapital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
@@ -421742,6 +421822,7 @@
     "participant 'Connor Theilmann' for round partly-2021-pre-series-a (Partly) has no matching partner lead; participated_in edge skipped",
     "participant 'Cooley LLP' for round brightai-2025-series-a (BrightAI) has no matching partner lead; participated_in edge skipped",
     "participant 'Cornell University' for round tiliter-2020-capital-raise (Tiliter) has no matching partner lead; participated_in edge skipped",
+    "participant 'Costanoa Ventures' for round 6sense-2019-growth (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-2020-series-a (AKASA) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-2021-series-b (AKASA) has no matching partner lead; participated_in edge skipped",
     "participant 'Costanoa Ventures' for round akasa-seed (AKASA) has no matching partner lead; participated_in edge skipped",
@@ -422502,6 +422583,7 @@
     "participant 'Venrex' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrock' for round 6sense-2015-series-b (6sense) has no matching partner lead; participated_in edge skipped",
+    "participant 'Venrock' for round 6sense-2019-growth (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'VentureSouq' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Verizon Ventures' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped",
     "participant 'Verizon Ventures' for round cloudbees-2015-financing (CloudBees) has no matching partner lead; participated_in edge skipped",
