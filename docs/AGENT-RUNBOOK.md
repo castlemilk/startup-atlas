@@ -1226,3 +1226,14 @@ links are not promoted to company account evidence. Alternate pages,
 hidden markup, modified destinations and lookalike companies do not
 qualify. The rule does not fetch the destinations, approve links, or
 write a public record.
+
+### Reviewed Facebook and Instagram company profiles
+
+The offline company-social review accepts bare named Facebook and Instagram
+profile routes only against exact dated issuer evidence already in the pinned
+overlay. Sharing, login, post and viewer routes are not profiles; keep query
+and fragment variants out of the reviewed result. Preserve the literal
+published link and keep founder, other organisation, and unknown roles
+separate. This does not visit social destinations or authorize new links.
+The saved Bugcrowd, Emesent and Amber Electric fixture includes existing
+X, YouTube and LinkedIn controls alongside the recovered profile routes.

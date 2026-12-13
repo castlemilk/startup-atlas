@@ -20,13 +20,23 @@ except ImportError:
 
 COMPANY_SOCIALS = 'company_socials'
 ROLES = {'company', 'founder', 'other_organisation', 'incidental', 'unknown'}
+# Named profiles only. This is not platform account validation: matching
+# paths still need an exact issuer-source, role and dated-overlay receipt.
 PLATFORMS = {
+    'facebook.com': ('facebook', r'/[A-Za-z0-9]+(?:\.[A-Za-z0-9]+)*/?'),
+    'instagram.com': ('instagram', r'/[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)*/?'),
     'linkedin.com': ('linkedin', r'/company/[A-Za-z0-9-]+/?'),
     'youtube.com': ('youtube', r'/(?:@[A-Za-z0-9_.-]+|channel/UC[A-Za-z0-9_-]+)/?'),
     'twitter.com': ('twitter', r'/[A-Za-z0-9_]{1,15}/?'),
     'x.com': ('twitter', r'/[A-Za-z0-9_]{1,15}/?'),
 }
 NON_PROFILE_ROUTES = {
+    'facebook': {'about', 'ads', 'business', 'dialog', 'events', 'friends', 'gaming', 'groups', 'help',
+                 'home', 'l.php', 'login', 'marketplace', 'pages', 'people', 'photo', 'photos',
+                 'plugins', 'policies', 'privacy', 'profile.php', 'reel', 'reels', 'search', 'settings',
+                 'share', 'share.php', 'sharer', 'sharer.php', 'stories', 'terms', 'videos', 'watch'},
+    'instagram': {'about', 'accounts', 'api', 'developer', 'direct', 'explore', 'graphql', 'legal',
+                  'login', 'p', 'privacy', 'reel', 'reels', 'share', 'stories', 'terms', 'tv', 'web'},
     'linkedin': {'in', 'pub', 'sharearticle', 'sharing'},
     'youtube': {'embed', 'live', 'playlist', 'shorts', 'watch'},
     'twitter': {'compose', 'explore', 'home', 'i', 'intent', 'search', 'settings', 'share'},
@@ -57,7 +67,8 @@ def profile_key(url):
     route = parts.path.lstrip('/').partition('/')[0].casefold()
     if route in NON_PROFILE_ROUTES[family]:
         return None, 'non_profile_url'
-    if parts.query or parts.fragment or not re.fullmatch(pattern, parts.path):
+    if (parts.query or parts.fragment or not re.fullmatch(pattern, parts.path)
+            or (family in ('facebook', 'instagram') and url.endswith(('?', '#')))):
         return None, 'unsupported_profile_url'
     path = parts.path.rstrip('/')
     # Use only for duplicate comparison. Keep every literal saved URL.
