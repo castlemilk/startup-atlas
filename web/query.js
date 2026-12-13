@@ -65,8 +65,8 @@ const EXAMPLES = [
     sql: "SELECT a.source AS investor, b.source AS co_investor, a.target AS startup FROM edges a JOIN edges b ON a.target = b.target AND a.kind = b.kind WHERE a.kind IN ('led_round', 'participated_in') AND a.source < b.source ORDER BY startup, investor LIMIT 20",
   },
   {
-    label: 'Startups a partner supports',
-    sql: "SELECT source AS partner, COUNT(*) AS startups FROM edges WHERE kind IN ('supports', 'listed_in_portfolio') GROUP BY source ORDER BY startups DESC LIMIT 10",
+    label: 'Startup portfolio and support links by partner',
+    sql: "SELECT source AS partner, COUNT(DISTINCT target) AS startups FROM edges WHERE kind IN ('supports', 'listed_in_portfolio') AND source LIKE 'partner:%' AND target LIKE 'startup:%' GROUP BY source ORDER BY startups DESC, partner ASC LIMIT 10",
   },
 ];
 
