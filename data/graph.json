@@ -418374,6 +418374,20 @@
       "announced_on": "2026-02-17"
     },
     {
+      "startup_id": "startup:gusto",
+      "id": "gusto-2021-series-e",
+      "stage": "Series E",
+      "announced_on": "2021-08-10",
+      "event_on": "2021-07-13",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1639415/000163941521000002/xslFormDX01/primary_doc.xml",
+      "amount": 174999867,
+      "currency": "USD",
+      "source": "https://gusto.com/company-news/series-e-announcement",
+      "lead_investor": "T. Rowe Price Associates, Inc.",
+      "note": "Gusto announced a rounded $175 million Series E led by T. Rowe Price Associates, Inc. The matching Form D records US$174,999,867 of equity sold, with zero remaining offered, and a first sale on 13 July 2021, not a close date. The US$114,274,414 business-combination offering filed separately is not counted here. Neither the announcement nor the matching Form D establishes a valuation.",
+      "stage_normalised": "Series E"
+    },
+    {
       "startup_id": "startup:ibnkvault",
       "id": "ibnkvault-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -423233,6 +423247,13 @@
       "kind": "accelerator profile"
     },
     {
+      "startup_id": "startup:gusto",
+      "title": "Gusto — Series E",
+      "url": "https://gusto.com/company-news/series-e-announcement",
+      "published_on": "2021-08-10",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:ibnkvault",
       "title": "iBnkVault — Accelerator",
       "url": "https://www.startmate.com/writing/startmate-accelerator-investment-terms-101",
@@ -424553,6 +424574,7 @@
     "lead_investor 'SymBiosis' for round advancell-2025-series-c (AdvanCell) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price Associates' for round checkr-2018-series-c (Checkr) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price Associates' for round checkr-2019-series-d (Checkr) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'T. Rowe Price Associates, Inc.' for round gusto-2021-series-e (Gusto) has no matching partner lead; led_round edge skipped",
     "lead_investor 'T. Rowe Price' for round canva-2021-09-15 (Canva) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round aidoc-2022-series-d (Aidoc) has no matching partner lead; led_round edge skipped",
     "lead_investor 'TCV' for round employment-hero-2023-series-f (Employment Hero) has no matching partner lead; led_round edge skipped",
