@@ -2103,6 +2103,105 @@ def google_anz_logo_candidates(html, startups):
             for url, row in assets.items() if len(asset_owners[url.split('=n-', 1)[0]]) == 1]
 
 
+
+class LabelledCompanyFooter(HTMLParser):
+    """Collect issuer-labelled, non-hidden footer anchors as offline review evidence."""
+
+    def __init__(self, company, source):
+        super().__init__()
+        self.source = source
+        self.company = company.casefold()
+        self.canonical_seen = False
+        self.conflicting_identity = False
+        self.frames = []
+        self.links = []
+        self.stopped = False
+        self.label = re.compile(re.escape(company) + r' on (LinkedIn|Instagram|Facebook|YouTube|X)'
+                                r'(?:, Opens in a new window)?', re.I)
+
+    def handle_starttag(self, tag, attributes):
+        if self.stopped:
+            return
+        if len(self.frames) >= 128:
+            self.links.clear()
+            self.stopped = True
+            return
+        attrs = {key: value or '' for key, value in attributes}
+        _, hidden, footer, parent_link = self.frames[-1] if self.frames else ('', False, False, None)
+        hidden = (hidden or len(attrs) != len(attributes) or tag in INACTIVE_TAGS
+                  or tag in {'head', 'script', 'style', 'svg', 'blockquote', 'q'}
+                  or 'hidden' in attrs or 'inert' in attrs
+                  or attrs.get('aria-hidden', '').strip().lower() == 'true'
+                  or LOCATION_HIDDEN_STYLE.search(attrs.get('style', '')))
+        if tag == 'link' and 'canonical' in attrs.get('rel', '').lower().split():
+            if len(attrs) != len(attributes) or attrs.get('href') != self.source:
+                self.conflicting_identity = True
+            self.canonical_seen = True
+        if tag == 'meta' and (attrs.get('property') or attrs.get('name', '')).lower() == 'og:site_name':
+            if len(attrs) != len(attributes) or ' '.join(attrs.get('content', '').split()).casefold() != self.company:
+                self.conflicting_identity = True
+        footer = footer or tag == 'footer'
+        link = parent_link
+        if tag == 'a':
+            if parent_link is not None:
+                parent_link['nested'] = True
+            else:
+                match = self.label.fullmatch(' '.join(attrs.get('aria-label', '').split()))
+                href = attrs.get('href', '')
+                title = ' '.join(attrs.get('title', '').split())
+                approved = labelled_company_profile(href, match.group(1)) if match and not hidden and footer else None
+                if approved and title and title.casefold() != match.group().casefold():
+                    approved = None
+                link = {'observation': approved, 'nested': False}
+        if tag not in VOID_TAGS:
+            self.frames.append((tag, hidden, footer, link))
+
+    def handle_endtag(self, tag):
+        if self.stopped:
+            return
+        for i in range(len(self.frames) - 1, -1, -1):
+            if self.frames[i][0] != tag:
+                continue
+            link = self.frames[i][3]
+            del self.frames[i:]
+            if (tag == 'a' and link and not link['nested'] and link['observation']
+                    and link['observation'] not in self.links):
+                if len(self.links) == PROFILE_SOCIAL_LINK_LIMIT:
+                    self.links.clear()
+                    self.stopped = True
+                else:
+                    self.links.append(link['observation'])
+            break
+
+
+def labelled_company_profile(url, label):
+    if (not url.startswith('https://') or len(url) > 300
+            or re.search(r'[\x00-\x20\x7f%?#\\]', url)):
+        return None
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return None
+    host, path = parts.netloc.lower().removeprefix('www.'), parts.path.rstrip('/')
+    if path != parts.path and parts.path != path + '/':
+        return None
+    if host in {'linkedin.com', 'facebook.com', 'youtube.com'}:
+        rows = organization_social_claims([{'sameAs': url}], '')
+        if rows and rows[0]['platform'].casefold() == label.casefold():
+            return {'platform': rows[0]['platform'], 'url': url}
+    if (host == 'instagram.com' and label.casefold() == 'instagram'
+            and re.fullmatch(r'/[A-Za-z0-9_][A-Za-z0-9._]{0,29}', path)
+            and path.casefold() not in {'/about', '/accounts', '/direct', '/explore', '/p',
+                                        '/reel', '/reels', '/stories', '/legal', '/help', '/developer'}):
+        return {'platform': 'Instagram', 'url': url}
+    if (host == 'x.com' and label.casefold() == 'x' and re.fullmatch(r'/[A-Za-z0-9_]{1,15}', path)
+            and path.casefold() not in {'/home', '/search', '/share', '/intent', '/explore', '/i',
+                                        '/login', '/logout', '/signup', '/settings', '/help', '/about',
+                                        '/privacy', '/tos', '/jobs', '/messages', '/notifications'}):
+        return {'platform': 'X', 'url': url}
+    return None
+
+
 def extract_page(body,url,*,company_name=None):
     html=body.decode('utf-8','replace')
     parser=PageParser(url, company_locations=company_name is not None, company_name=company_name); parser.feed(html)
@@ -2196,10 +2295,17 @@ def extract_page(body,url,*,company_name=None):
     company_homepage = (company_name is not None and origin.scheme == 'https'
                         and origin.path in ('', '/') and not (origin.query or origin.fragment))
     footer_icons = parser.reviewed_company_footer_icons if canonical == url else []
+    labelled_footer = []
+    if company_homepage and canonical == url:
+        footer_parser = LabelledCompanyFooter(company_name, url)
+        footer_parser.feed(html)
+        if footer_parser.canonical_seen and not footer_parser.conflicting_identity:
+            labelled_footer = footer_parser.links
     return {'title':parser.title,'language':parser.lang,'metadata':metadata,'headings':parser.headings,
             'structured_data':parser.structured[:10],'links':links,'profile_links':profile_links,
             'profile_social_links':profile_social_links(parser.links + parser.company_social_icons + footer_icons,
                                                         company_homepage=company_homepage),
+            **({'labelled_company_footer_links': labelled_footer} if labelled_footer else {}),
             'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,
             **({'press_portrait_observation': press_portrait} if press_portrait else {}),
@@ -3143,6 +3249,20 @@ def company_profile_observation(company, page):
     for row in reviewed_brand_profile_social_claims(company, page, subjects):
         if row['url'] not in known_urls and len(socials) < 16:
             socials.append(row)
+    footer_socials = []
+    site_name = evidence_text(metadata.get('og:site_name')).casefold()
+    name = company['name'].casefold()
+    if (page.get('status') == 'ok' and source == company['website'].rstrip('/') + '/'
+            and page.get('url', source) in (source, source[:-1])
+            and page.get('article_markup', {}).get('canonical_hint') == source
+            and (site_name == name or (not site_name and matched))):
+        known_profiles = {row['url'].rstrip('/') for row in socials}
+        for row in page.get('labelled_company_footer_links', []):
+            key = row['url'].rstrip('/')
+            if key not in known_profiles:
+                known_profiles.add(key)
+                footer_socials.append({**row, 'source_url': source, 'field': 'footer.a[aria-label]',
+                                       'review_required': True})
     founders = (organization_founder_claims(matched, source)
                 if page.get('status') == 'ok'
                 and urlsplit(source).hostname == urlsplit(company['website']).hostname
@@ -3155,6 +3275,7 @@ def company_profile_observation(company, page):
             'description':metadata.get('description') or metadata.get('og:description',''),
             'structured_subjects':subjects,'organization_claims':organizations,
             **({'organization_social_claims': socials} if socials else {}),
+            **({'labelled_footer_social_leads': footer_socials} if footer_socials else {}),
             **({'organization_founder_claims': founders} if founders else {}),
             **({'headcount_mentions': headcount} if headcount else {}),
             **({'location_mentions': locations} if locations else {}),
@@ -3533,6 +3654,9 @@ def crawl_company_profiles(startups, args, transport, progress=None):
     result['coverage']=page_fetch_coverage(result['results'],result['candidates'])
     result['coverage']['organization_social_observations'] = sum(
         len(row.get('organization_social_claims', [])) for row in result['candidates']
+        if row.get('kind') == 'company-profile')
+    result['coverage']['labelled_footer_social_observations'] = sum(
+        len(row.get('labelled_footer_social_leads', [])) for row in result['candidates']
         if row.get('kind') == 'company-profile')
     result['coverage']['founder_social_card_observations'] = sum(
         row.get('kind') == 'founder-social-card' for row in result['candidates'])
