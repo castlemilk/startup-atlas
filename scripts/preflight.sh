@@ -114,12 +114,16 @@ PY
 
 check_range() {
   local range="$1" paths lane_file
-  lane_file="$(mktemp)"
-  paths="$(git diff --name-only --no-renames "$range" --)"
+  if ! paths="$(git diff --name-only --no-renames "$range" --)"; then
+    echo "ERROR: Cannot inspect changed paths in $range. Fetch the missing history or supply a verified --range A..B." >&2
+    fail=1
+    return
+  fi
   if [ -z "$paths" ]; then
     echo "preflight: no changes in $range — nothing to check."
-    rm -f "$lane_file"; return 0
+    return 0
   fi
+  lane_file="$(mktemp)"
   echo "preflight: changed paths in $range:"
   echo "$paths" | sed 's/^/  /'
   echo "$paths" | lanes_for > "$lane_file"

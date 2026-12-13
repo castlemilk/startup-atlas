@@ -1,6 +1,55 @@
+import os
+from pathlib import Path
+import subprocess
+import tempfile
 import unittest
 
 from scripts.check_ci_paths import lanes, shadow_report
+
+
+class PreflightRangeTests(unittest.TestCase):
+    def test_shallow_range_failure_is_not_reported_as_no_changes(self):
+        root = Path(__file__).resolve().parents[1]
+        env = {key: value for key, value in os.environ.items()
+               if key != 'ATLAS_SKIP_HOOKS' and not key.startswith('GIT_')}
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / 'source'
+            source.mkdir()
+
+            def git(cwd, *args):
+                return subprocess.check_output(['git', *args], cwd=cwd, env=env, text=True).strip()
+
+            git(source, 'init', '-q', '-b', 'main')
+            git(source, 'config', 'user.name', 'Atlas test')
+            git(source, 'config', 'user.email', 'atlas@example.invalid')
+            (source / 'fixture.md').write_text('base\n')
+            git(source, 'add', 'fixture.md')
+            git(source, 'commit', '-qm', 'Base')
+            git(source, 'branch', 'stale')
+            (source / 'fixture.md').write_text('head\n')
+            git(source, 'commit', '-qam', 'Head')
+            checkout = Path(directory) / 'shallow'
+            git(source, 'clone', '-q', '--depth=1', '--no-single-branch', source.as_uri(), str(checkout))
+            git(checkout, 'update-ref', 'refs/remotes/origin/main', 'origin/stale')
+
+            def preflight(*args):
+                return subprocess.run(['bash', str(root / 'scripts/preflight.sh'), *args],
+                                      cwd=checkout, env=env, text=True, capture_output=True)
+
+            broken = preflight()
+            self.assertNotEqual(broken.returncode, 0, broken.stdout + broken.stderr)
+            self.assertIn('Cannot inspect changed paths', broken.stderr)
+            self.assertNotIn('nothing to check', broken.stdout)
+            self.assertNotIn('checks passed', broken.stdout)
+
+            no_op = preflight('--range', 'HEAD..HEAD')
+            self.assertEqual(no_op.returncode, 0, no_op.stderr)
+            self.assertIn('nothing to check', no_op.stdout)
+
+            valid = preflight('--range', 'origin/main..HEAD')
+            self.assertEqual(valid.returncode, 0, valid.stderr)
+            self.assertIn('fixture.md', valid.stdout)
+            self.assertIn('diff hygiene', valid.stdout)
 
 
 class CiPathTests(unittest.TestCase):
