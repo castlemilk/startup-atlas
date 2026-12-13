@@ -124,7 +124,9 @@ jobs:
         run: npm ci --ignore-scripts
       - name: Check search, relationships and financial views
         if: steps.changes.outputs.web == 'true'
-        run: node --test tests/fuzzy-search.test.js tests/graph-layout.test.js tests/treemap.test.js tests/analytics.test.js tests/build-modules.test.js tests/accessibility.test.js tests/browser-transport.test.js tests/release-manifest.test.js
+        run: |
+          node --test tests/fuzzy-search.test.js tests/graph-layout.test.js tests/treemap.test.js tests/analytics.test.js tests/build-modules.test.js tests/accessibility.test.js tests/browser-transport.test.js tests/release-manifest.test.js
+          python3 -m unittest tests.test_query_examples
       - name: Validate collection boundaries and saved evidence
         if: steps.changes.outputs.collection == 'true'
         run: |
