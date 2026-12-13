@@ -141514,6 +141514,58 @@
     },
     {
       "from": "partner:sequoia-capital",
+      "to": "startup:guardant-health",
+      "kind": "participated_in",
+      "description": "Participated in Series E round",
+      "source": "https://www.sec.gov/Archives/edgar/data/1576280/000114036117030758/xslFormDX01/primary_doc.xml",
+      "round_id": "guardant-health-2017-series-e",
+      "validity": {
+        "valid_from": "2017-05-11",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
+      "to": "startup:guardant-health",
+      "kind": "participated_in",
+      "description": "Participated in Series D round",
+      "source": "https://www.sec.gov/Archives/edgar/data/1576280/000157628016000003/xslFormDX01/primary_doc.xml",
+      "round_id": "guardant-health-2016-series-d",
+      "validity": {
+        "valid_from": "2016-01-07",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:sequoia-capital",
       "to": "startup:q-ctrl",
       "kind": "participated_in",
       "description": "Participated in Series A round",
@@ -418402,6 +418454,38 @@
       "stage_normalised": "Series C"
     },
     {
+      "startup_id": "startup:guardant-health",
+      "id": "guardant-health-2016-series-d",
+      "stage": "Series D",
+      "announced_on": "2016-01-07",
+      "event_on": "2015-12-21",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1576280/000157628016000003/xslFormDX01/primary_doc.xml",
+      "amount": 82843833,
+      "currency": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/1576280/000157628016000003/xslFormDX01/primary_doc.xml",
+      "participants": [
+        "Sequoia Capital"
+      ],
+      "note": "The Form D reports US$82,843,833 of Series D equity sold; US$100 million offered is not the amount sold. The January 7 issuer announcement (https://www.prnewswire.com/news-releases/guardant-health-secures-series-d-financing-to-expand-the-reach-of-its-digital-sequencing-platform-in-oncology-300200834.html) describes up to US$100 million including a term loan, names OrbiMed as lead and Sequoia Capital among participants. The Form D first-sale date is not a round close; no valuation is recorded.",
+      "stage_normalised": "Series D"
+    },
+    {
+      "startup_id": "startup:guardant-health",
+      "id": "guardant-health-2017-series-e",
+      "stage": "Series E",
+      "announced_on": "2017-05-11",
+      "event_on": "2017-05-09",
+      "event_on_source": "https://www.sec.gov/Archives/edgar/data/1576280/000114036117030758/xslFormDX01/primary_doc.xml",
+      "amount": 320419351,
+      "currency": "USD",
+      "source": "https://www.sec.gov/Archives/edgar/data/1576280/000114036117030758/xslFormDX01/primary_doc.xml",
+      "participants": [
+        "Sequoia Capital"
+      ],
+      "note": "Issuer announcement (https://www.prnewswire.com/news-releases/guardant-health-partners-with-softbank-to-accelerate-efforts-in-early-cancer-detection-300455845.html) reports broader US$360 million new funding; the Form D identifies US$320,419,351 sold in Series E equity with none remaining. The S-1 (https://www.sec.gov/Archives/edgar/data/1576280/000162828018011647/guardanthealths-1.htm) names SoftBank as lead and documents purchases by Sequoia-affiliated entities; neither repurchases nor the separately capitalized joint venture is counted as Series E. First sale is not closing and no valuation is recorded.",
+      "stage_normalised": "Series E"
+    },
+    {
       "startup_id": "startup:guin",
       "id": "guin-2026-startmate-accelerator",
       "stage": "Accelerator",
@@ -423295,6 +423379,20 @@
       "title": "Granola — Series C",
       "url": "https://www.granola.ai/blog/series-c",
       "published_on": "2026-03-25",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:guardant-health",
+      "title": "Guardant Health — Series E",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576280/000114036117030758/xslFormDX01/primary_doc.xml",
+      "published_on": "2017-05-11",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:guardant-health",
+      "title": "Guardant Health — Series D",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576280/000157628016000003/xslFormDX01/primary_doc.xml",
+      "published_on": "2016-01-07",
       "kind": "funding source"
     },
     {
