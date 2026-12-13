@@ -201,15 +201,23 @@ def approved_funding_reconciliation(graph, queue):
         published = by_startup.get(subject, [])
         draft_stage = stage(draft)
         amount, source = draft.get('amount'), draft.get('source_url')
-        exact = [
-            row['id'] for row in published
-            if draft_stage and stage(row) == draft_stage
-            and type(amount) in (int, float) and amount > 0 and row.get('amount') == amount
-            and isinstance(source, str) and source.startswith('https://') and row.get('source') == source
-            and (not draft.get('currency') or draft['currency'] == row.get('currency'))
-            and (not draft.get('date') or (
+        def same_article_stage(row):
+            return (draft_stage and stage(row) == draft_stage
+                    and isinstance(source, str) and source.startswith('https://')
+                    and row.get('source') == source)
+
+        def compatible_day(row):
+            return (not draft.get('date') or (
                 draft.get('date_basis') == 'article-publication'
                 and draft['date'] == row.get('announced_on')))
+
+        valid_amount = type(amount) in (int, float) and 0 < amount < float('inf')
+        peers = [row for row in published if same_article_stage(row)]
+        exact = [
+            row['id'] for row in peers
+            if valid_amount and row.get('amount') == amount
+            and (not draft.get('currency') or draft['currency'] == row.get('currency'))
+            and compatible_day(row)
         ]
         if subject not in startup_ids:
             status = 'startup_not_indexed'
@@ -223,6 +231,20 @@ def approved_funding_reconciliation(graph, queue):
         row = {'review_id': item['id'], 'startup_id': subject, 'status': status}
         if status == 'exact_evidence_match':
             row['round_id'] = exact[0]
+        elif status == 'rounds_need_reconciliation' and not exact and len(peers) == 1:
+            peer = peers[0]
+            indexed_amount = peer.get('amount')
+            currency = draft.get('currency')
+            if (valid_amount and type(indexed_amount) in (int, float)
+                    and 0 < indexed_amount < float('inf') and indexed_amount != amount
+                    and currency and currency == peer.get('currency')
+                    and compatible_day(peer)):
+                # A rounded headline can differ from the exact amount in the
+                # same announcement. Surface the discrepancy, never match it.
+                row['same_source_amount_conflict'] = {
+                    'candidate_round_id': peer['id'], 'draft_amount': amount,
+                    'indexed_amount': indexed_amount, 'currency': currency,
+                }
         rows.append(row)
     return {'status': 'measured', 'counts': counts,
             'rows': sorted(rows, key=lambda row: row['review_id'])}
@@ -404,6 +426,14 @@ def render_summary(report):
             lines.extend(['', 'Approved drafts for indexed startups with no rounds:'])
             lines.extend(f"- {row['review_id']}" for row in audit['rows']
                          if row['status'] == 'no_indexed_rounds')
+            conflicts = [row for row in audit['rows'] if row.get('same_source_amount_conflict')]
+            if conflicts:
+                lines.extend(['', 'Same-source amount conflicts (not matches):'])
+                for row in conflicts:
+                    diff = row['same_source_amount_conflict']
+                    lines.append(f"- {row['review_id']}: {diff['currency']} "
+                                 f"{diff['draft_amount']:,} in draft vs "
+                                 f"{diff['indexed_amount']:,} in {diff['candidate_round_id']}")
         else:
             lines.append('Review queue unavailable.')
         lines.append('')
