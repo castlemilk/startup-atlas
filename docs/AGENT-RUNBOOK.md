@@ -1202,3 +1202,14 @@ also uses first-person wording without naming the issuer in the same sentence.
 Exact source-bound excerpts now enter the funding review queue. The matching amount in the
 year-end recap stays out of the new-round queue, and the explicit Series C lead
 continues to qualify. The replay does not assign a currency or valuation.
+
+### 6sense Series C dateline disagreement
+
+The [issuer page](https://6sense.com/news/account-based-sales-and-marketing-software-leader-6sense-closes-40-million-funding-round)
+shows January 13 in the migrated page header and January 15 in the opening
+wire dateline; the investor's copy is dated January 15. A reduced offline
+fixture of those observations previously returned January 13 as reported.
+The exact issuer, requested/final/canonical document and opening financing
+evidence now flag the disagreement for review. Matching metadata still
+passes; the wire dateline alone supplies no publication or close date.
+The fixture is not archived HTML, and this changes no fetch or live data.

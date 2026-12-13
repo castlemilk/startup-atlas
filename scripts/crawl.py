@@ -4055,6 +4055,33 @@ def _cardless_news_days(entry, startup_index, listing, article):
     return days
 
 
+SIXSENSE_NEWS_LISTING = 'https://6sense.com/news'
+_SIXSENSE_SERIES_C = (SIXSENSE_NEWS_LISTING
+                      + '/account-based-sales-and-marketing-software-leader-6sense-closes-40-million-funding-round')
+_SIXSENSE_SERIES_C_OPENING = re.compile(
+    r'^(?:Book a demo — )?SAN FRANCISCO [–—-] January 15, 2020 [–—-] 6sense'
+    r'(?:, [^.]{1,90},)? today announced \$40 million in Series C funding from Insight Partners[.]')
+
+
+def _sixsense_series_c_date_disagrees(entry, startup_index, listing, article, reported_day):
+    # An opening wire dateline can challenge a wrapper date but is not itself
+    # proof of when the issuer's migrated page was published or the deal closed.
+    markup = article.get('article_markup') or {}
+    return bool(
+        reported_day != '2020-01-15'
+        and entry['id'] == '6sense-news' and entry['name'] == '6sense'
+        and startup_index.get('6sense') == ('6sense', '6sense.com')
+        and entry['url'] == listing.get('url') == listing.get('final_url') == SIXSENSE_NEWS_LISTING
+        and listing.get('status') == article.get('status') == 'ok'
+        and listing.get('http_status') == article.get('http_status') == 200
+        and not listing.get('not_modified') and not article.get('not_modified')
+        and article.get('url') == article.get('final_url') == markup.get('canonical_hint') == _SIXSENSE_SERIES_C
+        and any(item.get('source') == _SIXSENSE_SERIES_C
+                and _SIXSENSE_SERIES_C_OPENING.match(item.get('text', ''))
+                for item in article.get('evidence', {}).get('funding_stage', []))
+    )
+
+
 def issuer_news_publication_hint(entry, startup_index, listing, article, *, additional_days=()):
     # Two saved Aidoc crawls have no NewsArticle or article:published_time,
     # but the self-canonical WordPress WebPage asserts datePublished. Keep
@@ -4070,11 +4097,15 @@ def issuer_news_publication_hint(entry, startup_index, listing, article, *, addi
         and article.get('article_markup', {}).get('canonical_hint') == url
         and metadata.get('og:type') == 'article' and metadata.get('og:url') == url
     )
-    return news_publication_hint(
+    day, state = news_publication_hint(
         article, issuer_webpage=bool(aidoc_webpage),
         additional_days=(set(additional_days) | _aiven_news_days(entry, startup_index, listing, article)
                          | _cardless_news_days(entry, startup_index, listing, article)),
     )
+
+    if state == 'reported' and _sixsense_series_c_date_disagrees(entry, startup_index, listing, article, day):
+        return '', 'conflict'
+    return day, state
 
 
 def issuer_news_fields(entry, startup_index, listing, article, link_title=''):

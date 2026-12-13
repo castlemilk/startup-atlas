@@ -2659,3 +2659,43 @@ class NewsRevalidationTests(unittest.TestCase):
         self.assertEqual(page['status'], 'skipped')
         self.assertIn('HTTP 304', page['reason'])
         self.assertEqual(out['candidates'], [])
+
+
+class SixsenseSeriesCDatelineTests(unittest.TestCase):
+    home = 'https://6sense.com/news'
+    url = home + '/account-based-sales-and-marketing-software-leader-6sense-closes-40-million-funding-round'
+    # Reduced excerpt from the public issuer page, NOT downloaded HTML.
+    body = 'SAN FRANCISCO – January 15, 2020 – 6sense today announced $40 million in Series C funding from Insight Partners.'
+
+    def packet(self, wrapper='2020-01-13'):
+        entry = {'id': '6sense-news', 'name': '6sense', 'url': self.home}
+        listing = dict(url=self.home, final_url=self.home, status='ok', http_status=200)
+        article = dict(url=self.url, final_url=self.url, status='ok', http_status=200,
+                       article_markup={'canonical_hint': self.url, 'date_evidence':
+                                       [{'value': wrapper}] if wrapper else []},
+                       evidence=crawl.extract_evidence(['Book a demo', self.body], self.url))
+        return entry, {'6sense': ('6sense', '6sense.com')}, listing, article
+
+    def test_conflicting_document_dates_are_held_not_replaced(self):
+        hint = crawl.issuer_news_publication_hint
+        self.assertEqual(hint(*self.packet()), ('', 'conflict'))
+        self.assertEqual(hint(*self.packet('2020-01-15')), ('2020-01-15', 'reported'))
+        self.assertEqual(hint(*self.packet(None)), ('', 'missing'))
+
+    def test_exact_document_and_opening_required(self):
+        for field in ('identity', 'registry', 'canonical', 'redirect', 'foreign excerpt',
+                      'related event', 'recap quote', 'ambiguous text', 'not modified'):
+            with self.subTest(field=field):
+                entry, index, listing, article = self.packet()
+                evidence = article['evidence']['funding_stage'][0]
+                if field == 'identity': index['6sense'] = ('6sense', 'example.com')
+                if field == 'registry': entry['id'] = 'other-news'
+                if field == 'canonical': article['article_markup']['canonical_hint'] = self.home
+                if field == 'redirect': listing['final_url'] += '/'
+                if field == 'foreign excerpt': evidence['source'] = self.home
+                if field == 'related event': evidence['text'] = evidence['text'].replace('Series C', 'Series D')
+                if field == 'recap quote': evidence['text'] = 'In a 2021 recap: ' + evidence['text']
+                if field == 'ambiguous text': evidence['text'] = evidence['text'].replace('January 15', 'January 16')
+                if field == 'not modified': article['not_modified'] = True
+                self.assertEqual(crawl.issuer_news_publication_hint(entry, index, listing, article),
+                                 ('2020-01-13', 'reported'))
