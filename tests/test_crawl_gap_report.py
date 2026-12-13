@@ -374,6 +374,43 @@ class ApprovedFundingReconciliationTests(unittest.TestCase):
         draft['date_basis'] = 'article-publication'
         self.assertEqual(audit()['rows'][0]['status'], 'exact_evidence_match')
 
+    def test_aravax_rounded_headline_is_an_amount_conflict_not_a_match(self):
+        source = ('https://www.aravax.com.au/aravax-closes-series-b-round-with-us42m-to-'
+                  'accelerate-phase-2-development-for-peanut-allergy-therapy/')
+        draft = {'stage': 'Series B', 'amount': 42000000, 'currency': 'USD',
+                 'source_url': source}
+        item = {'kind': 'fact', 'id': 'fact:aravax:series-b:42000000', 'status': 'approved',
+                'subject': 'startup:aravax', 'draft_round': draft}
+        peer = {'startup_id': 'startup:aravax', 'id': 'aravax-2024-series-b',
+                'stage': 'Series B', 'amount': 42200000, 'currency': 'USD',
+                'announced_on': '2024-01-23', 'source': source}
+        graph = {'entities': [{'kind': 'startup', 'id': 'startup:aravax'}],
+                 'funding_rounds': [peer]}
+        report = lambda: gap_report.build_report(
+            graph, generated_at=GENERATED, review_queue={'entries': [item]})
+        get = lambda: report()['approved_funding_reconciliation']['rows'][0]
+        row = get()
+        self.assertEqual(row['status'], 'rounds_need_reconciliation')
+        self.assertNotIn('round_id', row)
+        self.assertEqual(row['same_source_amount_conflict'], {
+            'candidate_round_id': peer['id'], 'draft_amount': 42000000,
+            'indexed_amount': 42200000, 'currency': 'USD',
+        })
+        self.assertIn('USD 42,000,000 in draft vs 42,200,000',
+                      gap_report.render_summary(report()))
+        for update in ({'currency': 'AUD'}, {'source': source + 'other'},
+                       {'stage': 'Series B extension'}, {'amount': None}):
+            graph['funding_rounds'] = [{**peer, **update}]
+            self.assertNotIn('same_source_amount_conflict', get(), update)
+        graph['funding_rounds'] = [peer, {**peer, 'id': 'second-same-source-round'}]
+        self.assertNotIn('same_source_amount_conflict', get())
+        graph['funding_rounds'] = [peer]
+        draft.update(date='2022-12-20', date_basis='article-publication')
+        self.assertNotIn('same_source_amount_conflict', get())
+        draft.update(date='2024-01-23', amount=42200000)
+        self.assertEqual(get()['round_id'], peer['id'])
+        self.assertNotIn('same_source_amount_conflict', get())
+
     def test_reconciliation_is_not_a_collecting_scope(self):
         graph = gappy_graph()
         original = gap_report.build_report(graph, generated_at=GENERATED)
