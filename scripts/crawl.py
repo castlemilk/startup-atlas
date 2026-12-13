@@ -1115,6 +1115,8 @@ class PageParser(HTMLParser):
         self._founder_hidden = []
         self._brand_regions=[]; self._anchor_homes=[]; self._footer_depth=0
         self.company_social_icons=[]
+        self.reviewed_company_footer_icons = []
+        self._reviewed_footer_company = (base, company_name if isinstance(company_name, str) else None)
         self._issuer_social_footer = (base == LEARNING360_SOCIAL_HOME and isinstance(company_name, str)
                                       and company_name.casefold() == '360learning')
         self.tables=[]; self._table_depth=0; self._table=None; self._row=None; self._cell=None
@@ -1378,6 +1380,11 @@ class PageParser(HTMLParser):
                         icon = go1_footer_social_icon(a)
                     if icon is not None:
                         self.company_social_icons.append(icon)
+                    if (icon is None and self._footer_depth
+                            and len(self.reviewed_company_footer_icons) < PROFILE_SOCIAL_LINK_LIMIT):
+                        reviewed_icon = reviewed_company_footer_icon(self._reviewed_footer_company, a)
+                        if reviewed_icon:
+                            self.reviewed_company_footer_icons.append(reviewed_icon)
         if (self._issuer_social_footer and self._footer_depth and tag == 'img'
                 and not self._hidden and not self._founder_hidden and 'hidden' not in a
                 and a.get('aria-hidden', '').lower() != 'true'):
@@ -1884,6 +1891,37 @@ def go1_footer_social_icon(attrs):
     return None
 
 
+_REVIEWED_FOOTER_PROFILES = {
+    ('https://www.bugcrowd.com/', 'Bugcrowd'): {
+        'https://x.com/bugcrowd?lang=en': 'X',
+        'https://www.instagram.com/bugcrowd/': 'Instagram',
+        'https://www.youtube.com/channel/UCo1NHk_bgbAbDBc4JinrXww': 'YouTube',
+    },
+    ('https://www.emesent.com/', 'Emesent'): {
+        'https://www.facebook.com/emesent/': 'Facebook',
+        'https://x.com/emesent/': 'X',
+        'https://www.instagram.com/emesent_official/': 'Instagram',
+    },
+}
+
+
+def reviewed_company_footer_icon(company, attrs):
+    # Both issuers use unlabelled icons in their homepage footers.
+    # Match observed anchor literals and layout roles as research leads only.
+    profiles = _REVIEWED_FOOTER_PROFILES.get(company)
+    if not profiles:
+        return None
+    if company[1] == 'Bugcrowd':
+        if 'social-link' not in attrs.get('class', '').split():
+            return None
+    elif attrs.get('target') != '_blank' or attrs.get('rel', '').split() != ['noopener']:
+        return None
+    href = attrs.get('href', '')
+    if label := profiles.get(href):
+        return {'url': href, 'text': f'{label} (issuer footer icon)'}
+    return None
+
+
 def company_homepage_social_icon(attrs):
     """Identify the limited social-item/platform class pattern as a review lead."""
     classes = set(attrs.get('class', '').lower().split())
@@ -2157,9 +2195,10 @@ def extract_page(body,url,*,company_name=None):
     origin = urlsplit(url)
     company_homepage = (company_name is not None and origin.scheme == 'https'
                         and origin.path in ('', '/') and not (origin.query or origin.fragment))
+    footer_icons = parser.reviewed_company_footer_icons if canonical == url else []
     return {'title':parser.title,'language':parser.lang,'metadata':metadata,'headings':parser.headings,
             'structured_data':parser.structured[:10],'links':links,'profile_links':profile_links,
-            'profile_social_links':profile_social_links(parser.links + parser.company_social_icons,
+            'profile_social_links':profile_social_links(parser.links + parser.company_social_icons + footer_icons,
                                                         company_homepage=company_homepage),
             'signals':snippets,'evidence':extract_evidence(parser.text,url),
             'amount_mentions':extract_amount_mentions(parser.text,url),'logo_candidates':logo_candidates[:40], 'image_candidates':parser.images,

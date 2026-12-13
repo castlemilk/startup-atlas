@@ -1213,3 +1213,16 @@ The exact issuer, requested/final/canonical document and opening financing
 evidence now flag the disagreement for review. Matching metadata still
 passes; the wire dateline alone supplies no publication or close date.
 The fixture is not archived HTML, and this changes no fetch or live data.
+
+### Bugcrowd and Emesent footer social links
+
+In offline replay of the two issuer homepages, the text-only anchor path
+missed all six reviewed social icons. The company-profile parser now
+retains those exact hrefs from the visible, self-canonical homepage
+footer, bound to the reviewed company and the corresponding footer
+markup. The Bugcrowd X language query is preserved as observed; the
+reviewed public profile may use its clean form. Nearby YouTube video
+links are not promoted to company account evidence. Alternate pages,
+hidden markup, modified destinations and lookalike companies do not
+qualify. The rule does not fetch the destinations, approve links, or
+write a public record.
