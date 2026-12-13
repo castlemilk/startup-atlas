@@ -398,6 +398,23 @@ The separate knowledge graph explorer builds a SQLite/FTS4 snapshot during `npm 
 
 Packets retain page descriptions, structured subjects (including source-claimed person roles/images/sameAs), logo candidates, labelled image candidates and outbound social links. These are observations, not verified profiles, headshots, employment or company-owned accounts. A team page can contain other organisations and people; never attach its images or socials to the company automatically. Image leads may report `label_distinct_image_paths` when the same caption is reused across multiple host/path pairs in the retained page evidence. This is a review warning, not a person match or an image-identity verdict; query variants and repeated copies of the same URL do not trigger it. An absent warning is not proof the caption is accurate. Image and social destinations are not fetched by default. The existing workflow enables `--stage-company-logos` on `company-profiles` to stage up to two homepage candidates per company under the existing transport limits, with site-brand evidence ranked ahead of icons. Read `company_logo_candidates` and `coverage.company_logos` in `latest-company-profiles.json` and the opaque bytes in `logo-files/` of the review artifact. No additional HTML fetches are needed. Social previews, generic in-body marks, unapproved hosts and scoped documents are held; nothing is published automatically. The `portraits` mode fetches portrait bytes for professional-bio headshot candidates under the same host rules (LinkedIn and other social hosts are never fetched; scoped rows never authorize an asset download). Coverage distinguishes failed pages from successful empty results. Inspect each source, subject and asset permission before a separate reviewed publication.
 
+### Issuer-labelled footer social leads
+
+A company-profile packet now separates `labelled_footer_social_leads`
+from structured `Organization.sameAs` claims and founder links. A lead needs
+the reviewed canonical homepage, issuer identity in `og:site_name` or a
+matching structured organization, and an exact company-and-platform
+accessibility label on an eligible footer profile link. Hidden/inactive markup,
+nested anchors, label/host mismatches, personal LinkedIn URLs and query variants
+do not qualify. The parser does not compute CSS visibility or verify accounts.
+It fetches no destinations, changes no approved source, and publishes nothing.
+
+The 13 December saved Guardant Health and Gushwork homepage captures replay
+at six new review leads (four and two), with Gushwork's existing LinkedIn
+sameAs unchanged. Guardant's legacy Twitter link carries `?lang=en` and remains
+outside this rule. `coverage.labelled_footer_social_observations` counts
+observations, not confirmed or newly published accounts.
+
 ### Portrait binding coverage
 
 The company-profile packet counts bound portrait observations from both
