@@ -131278,6 +131278,32 @@
     },
     {
       "from": "partner:brandon-capital",
+      "to": "startup:aravax",
+      "kind": "participated_in",
+      "description": "Participated in Series B round",
+      "source": "https://www.aravax.com.au/aravax-closes-series-b-round-with-us42m-to-accelerate-phase-2-development-for-peanut-allergy-therapy/",
+      "round_id": "aravax-2024-series-b",
+      "validity": {
+        "valid_from": "2024-01-23",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:brandon-capital",
       "to": "startup:astronautx",
       "kind": "listed_in_portfolio",
       "description": "Listed in portfolio",
@@ -414333,6 +414359,20 @@
       "note": "Issuer release specifies US$15 million incremental and US$25.3 million combined with the 2022 Series B. The combined figure is not an additional round. The dated release names Tin Alley Ventures; the issuer’s funding history identifies Salesforce as a lead: https://apromore.com/about-us"
     },
     {
+      "startup_id": "startup:aravax",
+      "id": "aravax-2024-series-b",
+      "stage": "Series B",
+      "announced_on": "2024-01-23",
+      "amount": 42200000,
+      "currency": "USD",
+      "source": "https://www.aravax.com.au/aravax-closes-series-b-round-with-us42m-to-accelerate-phase-2-development-for-peanut-allergy-therapy/",
+      "participants": [
+        "Brandon Capital"
+      ],
+      "note": "The issuer reported US$42.2 million in the body of its closing announcement (US$42 million rounded in the headline). The total already includes the US$20 million opening announced 20 December 2022 with Brandon Capital and Tenmile and the US$22.2 million from incoming investors Novartis Venture Fund, Breakthrough Victoria, Uniseed, UniSuper and Agati Capital. These are not separate rounds. No lead or valuation was disclosed.",
+      "stage_normalised": "Series B"
+    },
+    {
       "startup_id": "startup:archistar",
       "id": "archistar-2020-series-a",
       "stage": "Series A",
@@ -421113,6 +421153,13 @@
       "title": "Apromore — Series B-1 extension",
       "url": "https://markets.financialcontent.com/stocks/article/bizwire-2024-8-6-apromore-receives-15-million-in-series-b-1-round-to-accelerate-ai-driven-process-mining",
       "published_on": "2024-08-06",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:aravax",
+      "title": "Aravax — Series B",
+      "url": "https://www.aravax.com.au/aravax-closes-series-b-round-with-us42m-to-accelerate-phase-2-development-for-peanut-allergy-therapy/",
+      "published_on": "2024-01-23",
       "kind": "funding source"
     },
     {
