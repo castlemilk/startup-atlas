@@ -141542,32 +141542,6 @@
       "from": "partner:sequoia-capital",
       "to": "startup:guardant-health",
       "kind": "participated_in",
-      "description": "Participated in Series C round",
-      "source": "https://www.sec.gov/Archives/edgar/data/1576280/000157628015000001/xslFormDX01/primary_doc.xml",
-      "round_id": "guardant-health-2015-series-c",
-      "validity": {
-        "valid_from": "2015-02-03",
-        "valid_to": null,
-        "status": "historical",
-        "superseded_by": null
-      },
-      "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "confidence": 0.5,
-      "confidence_basis": {
-        "sources": 1,
-        "source_types": [
-          "secondary"
-        ],
-        "agreement": false,
-        "inferred": false
-      },
-      "stale": false
-    },
-    {
-      "from": "partner:sequoia-capital",
-      "to": "startup:guardant-health",
-      "kind": "participated_in",
       "description": "Participated in Series D round",
       "source": "https://www.sec.gov/Archives/edgar/data/1576280/000157628016000003/xslFormDX01/primary_doc.xml",
       "round_id": "guardant-health-2016-series-d",
@@ -418489,9 +418463,6 @@
       "amount": 55999351,
       "currency": "USD",
       "source": "https://www.sec.gov/Archives/edgar/data/1576280/000157628015000001/xslFormDX01/primary_doc.xml",
-      "participants": [
-        "Sequoia Capital"
-      ],
       "note": "The March 2015 Form D reports US$55,999,351 of Series C equity sold out of US$60 million offered. The February 3 issuer announcement (https://www.prnewswire.com/news-releases/guardant-health-secures-additional-50-million-based-on-strong-demand-for-its-biopsy-free-cancer-blood-test-guardant360-300028792.html) described approximately US$50 million and named Lightspeed Venture Partners as lead, with Formation 8, Khosla Ventures and Sequoia Capital participating. The later S-1 (https://www.sec.gov/Archives/edgar/data/1576280/000162828018011647/guardanthealths-1.htm) corroborates approximately US$56 million sold from December 2014 through March 2015. These are observations of one round; first sale is not closing, and no valuation is recorded.",
       "stage_normalised": "Series C"
     },
