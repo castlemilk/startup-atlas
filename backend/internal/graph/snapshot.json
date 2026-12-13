@@ -127363,6 +127363,32 @@
     },
     {
       "from": "partner:bain-capital-ventures",
+      "to": "startup:6sense",
+      "kind": "led_round",
+      "description": "Led Series B round",
+      "source": "https://www.finanznachrichten.de/nachrichten-2015-02/32870983-6sense-raises-dollar-20-million-predictive-intelligence-platform-uncovers-in-market-b2b-buyers-series-b-funding-led-by-bain-capital-ventures-256.htm",
+      "round_id": "6sense-2015-series-b",
+      "validity": {
+        "valid_from": "2015-02-19",
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      },
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false
+    },
+    {
+      "from": "partner:bain-capital-ventures",
       "to": "startup:ankorstore",
       "kind": "led_round",
       "description": "Led Series B round",
@@ -409059,6 +409085,33 @@
     },
     {
       "startup_id": "startup:6sense",
+      "id": "6sense-2015-series-b",
+      "stage": "Series B",
+      "stage_normalised": "Series B",
+      "announced_on": "2015-02-19",
+      "amount": 20000000,
+      "currency": "USD",
+      "source": "https://www.finanznachrichten.de/nachrichten-2015-02/32870983-6sense-raises-dollar-20-million-predictive-intelligence-platform-uncovers-in-market-b2b-buyers-series-b-funding-led-by-bain-capital-ventures-256.htm",
+      "lead_investor": "Bain Capital Ventures",
+      "participants": [
+        "Battery Ventures",
+        "Venrock"
+      ],
+      "note": "6sense’s Marketwired announcement identifies Bain Capital Ventures as lead and Battery Ventures and Venrock as participants. The corresponding Form D (https://www.sec.gov/Archives/edgar/data/1634434/000163443415000001/xslFormDX01/primary_doc.xml) names 12 February as first sale and specifies US$19,999,987.51 sold against US$20 million offered. This record uses the announced rounded amount, not a separate filing event or the cumulative $36 million figure. No valuation disclosed."
+    },
+    {
+      "startup_id": "startup:6sense",
+      "id": "6sense-2020-series-c",
+      "stage": "Series C",
+      "stage_normalised": "Series C",
+      "announced_on": "2020-01-15",
+      "amount_text": "$40 million (currency not explicit in the announcements)",
+      "source": "https://www.insightpartners.com/ideas/account-based-sales-and-marketing-software-leader-6sense-closes-40-million-funding-round/",
+      "lead_investor": "Insight Partners",
+      "note": "Insight Partners dates its copy of 6sense’s announcement to 15 January 2020, matching the original announcement dateline retained in the issuer’s newsroom (https://6sense.com/news/account-based-sales-and-marketing-software-leader-6sense-closes-40-million-funding-round). That migrated page’s 13 January display date disagrees with the body. Use the corroborated announcement date, not a close date. No explicit currency or valuation in either announcement, so the amount is not plotted."
+    },
+    {
+      "startup_id": "startup:6sense",
       "id": "6sense-2021-series-d",
       "stage": "Series D",
       "stage_normalised": "Series D",
@@ -417015,6 +417068,20 @@
       "kind": "funding source"
     },
     {
+      "startup_id": "startup:6sense",
+      "title": "6sense — Series B",
+      "url": "https://www.finanznachrichten.de/nachrichten-2015-02/32870983-6sense-raises-dollar-20-million-predictive-intelligence-platform-uncovers-in-market-b2b-buyers-series-b-funding-led-by-bain-capital-ventures-256.htm",
+      "published_on": "2015-02-19",
+      "kind": "funding source"
+    },
+    {
+      "startup_id": "startup:6sense",
+      "title": "6sense — Series C",
+      "url": "https://www.insightpartners.com/ideas/account-based-sales-and-marketing-software-leader-6sense-closes-40-million-funding-round/",
+      "published_on": "2020-01-15",
+      "kind": "funding source"
+    },
+    {
       "startup_id": "startup:90-seconds",
       "title": "90 Seconds — Series B",
       "url": "https://90seconds.com/about/media/press-release/",
@@ -421302,6 +421369,7 @@
     "lead_investor 'In-Q-Tel' for round quantum-brilliance-2025-series-a (Quantum Brilliance) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Inovia Capital' for round cohere-2023-series-c (Cohere) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Inovia Capital' for round cohere-2025-august-funding (Cohere) has no matching partner lead; led_round edge skipped",
+    "lead_investor 'Insight Partners' for round 6sense-2020-series-c (6sense) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round blablacar-2015-series-d (BlaBlaCar) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round employment-hero-2021-series-e (Employment Hero) has no matching partner lead; led_round edge skipped",
     "lead_investor 'Insight Partners' for round linktree-2020-series-a (Linktree) has no matching partner lead; led_round edge skipped",
@@ -421553,6 +421621,7 @@
     "participant 'Backbone Angels' for round 1password-2022-series-c (1Password) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Life Sciences' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Bain Capital Tech Opportunities' for round a-cloud-guru-2019-bain-investment (A Cloud Guru) has no matching partner lead; participated_in edge skipped",
+    "participant 'Battery Ventures' for round 6sense-2015-series-b (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'Bayern Kapital' for round catalym-2022-series-c (CatalYm) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2025-march-financing (Arkeus) has no matching partner lead; participated_in edge skipped",
     "participant 'Beaten Zone Venture Partners' for round arkeus-2026-series-a (Arkeus) has no matching partner lead; participated_in edge skipped",
@@ -422432,6 +422501,7 @@
     "participant 'Velosity Capital' for round advancell-2026-series-d (AdvanCell) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2015-seed (Revolut) has no matching partner lead; participated_in edge skipped",
     "participant 'Venrex' for round revolut-2016-series-a (Revolut) has no matching partner lead; participated_in edge skipped",
+    "participant 'Venrock' for round 6sense-2015-series-b (6sense) has no matching partner lead; participated_in edge skipped",
     "participant 'VentureSouq' for round cyble-2022-series-a (Cyble) has no matching partner lead; participated_in edge skipped",
     "participant 'Verizon Ventures' for round aifi-2022-series-b (AiFi) has no matching partner lead; participated_in edge skipped",
     "participant 'Verizon Ventures' for round cloudbees-2015-financing (CloudBees) has no matching partner lead; participated_in edge skipped",
