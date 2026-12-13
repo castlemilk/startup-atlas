@@ -1591,6 +1591,19 @@ class PageParser(HTMLParser):
             if len(context['text'])<100: context['text'].append(data[:500])
         if len(self.text)<3000 and data.strip(): self.text.append(data.strip()[:1000])
 
+# Shared profile hosts do not imply issuer ownership. The issuer's About
+# page links this exact account (reviewed in #1552); other user pages, aliases
+# and newly claimed destinations require their own review. This is not a seed.
+_REVIEWED_BRAND_PROFILE = 'https://linktr.ee/linktr.ee'
+_REVIEWED_BRAND_SOCIALS = {
+    'https://instagram.com/linktr.ee': 'Instagram',
+    'https://tiktok.com/@linktr.ee': 'TikTok',
+    'https://www.youtube.com/channel/UC8We2IKQo4lbongz7uOn2vA': 'YouTube',
+    'https://www.linkedin.com/company/linktree': 'LinkedIn',
+    'https://discord.com/invite/5x846ZdjHK': 'Discord',
+}
+
+
 def summarise_jsonld(value):
     keep={'@type','@id','name','description','url','logo','image','foundingDate','address','areaServed','sameAs','offers','applicationCategory','jobTitle','worksFor','headline','publisher','datePublished','mainEntityOfPage'}
     if isinstance(value,list): return sum((summarise_jsonld(x) for x in value[:10]),[])
@@ -1598,6 +1611,16 @@ def summarise_jsonld(value):
     out=[]
     if '@graph' in value: out.extend(summarise_jsonld(value['@graph']))
     selected={k:v for k,v in value.items() if k in keep}
+    if (value.get('@type') == 'ProfilePage' and value.get('@id') == _REVIEWED_BRAND_PROFILE
+            and isinstance(value.get('mainEntity'), dict)):
+        # Retain only the fields needed for binding and exact, reviewed URLs.
+        main = value['mainEntity']
+        reduced = {k: main[k] for k in ('@type', 'name', 'url')
+                   if isinstance(main.get(k), str) and len(main[k]) <= 250}
+        links = main.get('sameAs')
+        if isinstance(links, list) and len(links) <= 40:
+            reduced['sameAs'] = [u for u in links if isinstance(u, str) and u in _REVIEWED_BRAND_SOCIALS]
+        selected['mainEntity'] = reduced
     types=selected.get('@type')
     if isinstance(types,str): types=[types]
     if isinstance(types,list) and any(t in ('Organization','Corporation') for t in types):
@@ -3040,6 +3063,30 @@ def organization_founder_claims(matched, source):
     return claims[:16]
 
 
+def reviewed_brand_profile_social_claims(company, page, subjects):
+    """Recover declared links for one issuer-attested corporate profile."""
+    source = page['final_url']
+    if (company['name'] != 'Linktree' or company['website'] != 'https://linktr.ee/'
+            or source != _REVIEWED_BRAND_PROFILE or page.get('status') != 'ok'
+            or page.get('article_markup', {}).get('canonical_hint') != source):
+        return []
+    profiles = [s for s in subjects if s.get('@type') == 'ProfilePage' and s.get('@id') == source]
+    if len(profiles) != 1:
+        return []
+    subject = profiles[0].get('mainEntity')
+    if (not isinstance(subject, dict) or subject.get('@type') != 'Person'
+            or subject.get('name') != company['name'] or subject.get('url') != source):
+        return []
+    links = subject.get('sameAs')
+    if not isinstance(links, list) or len(links) > 40:
+        return []
+    return [
+        {'platform': _REVIEWED_BRAND_SOCIALS[url], 'url': url, 'source_url': source,
+         'field': 'ProfilePage.mainEntity.sameAs'}
+        for url in dict.fromkeys(u for u in links if isinstance(u, str) and u in _REVIEWED_BRAND_SOCIALS)
+    ]
+
+
 def company_profile_observation(company, page):
     """A page-scoped evidence packet, never a verified company/person record."""
     metadata=page.get('metadata',{})
@@ -3053,6 +3100,10 @@ def company_profile_observation(company, page):
     socials = (organization_social_claims(matched, source)
                if page.get('status') == 'ok' and
                urlsplit(source).hostname == urlsplit(company['website']).hostname else [])
+    known_urls = {row['url'] for row in socials}
+    for row in reviewed_brand_profile_social_claims(company, page, subjects):
+        if row['url'] not in known_urls and len(socials) < 16:
+            socials.append(row)
     founders = (organization_founder_claims(matched, source)
                 if page.get('status') == 'ok'
                 and urlsplit(source).hostname == urlsplit(company['website']).hostname
