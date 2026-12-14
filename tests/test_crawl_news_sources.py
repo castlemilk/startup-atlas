@@ -1353,6 +1353,35 @@ ADDED_NEWSROOMS = [
      'url': 'https://clove.kitchen/blog/categories/news'},
     {'id': 'clover-health-news', 'name': 'Clover Health',
      'url': 'https://investors.cloverhealth.com/news-and-events/financial-releases'},
+    # Sixty-fourth #82 expansion, verified live on 2026-12-14
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Clutch's Press
+    # Releases listing (withclutch.com/press-releases/) is a
+    # dated first-party release listing, current to its
+    # 17 Aug 2026 30-million-members release. Coactive AI's
+    # News blog category (coactive.ai/blog-category/news)
+    # leads with its dated first-party announcements,
+    # current to its 18 Jun 2026 Context Studio launch and
+    # carrying its Series B funding post; its main blog
+    # mixes product, team and research posts, so only the
+    # News category is registered. Checked in this pass and
+    # deliberately not added: CLST, Cluso and Co:Create
+    # publish no first-party news/press listing; Clubs
+    # Poker's blog is promotions and tournament recaps;
+    # CLUTCH Glue's blog is consumer content with no news
+    # category; Clutter's releases surface via Business
+    # Wire; Co Connect App's resources page mixes newsletter,
+    # safety and education categories with no clean news
+    # listing; Coalition and Cockroach Labs publish
+    # individual announcement/press pages with no first-party
+    # listing found; Coast's press page is third-party
+    # in-the-news coverage. Candidates from these sources
+    # stay review-only and unattributed until article
+    # evidence matches, per the existing frontier tests.
+    {'id': 'clutch-news', 'name': 'Clutch',
+     'url': 'https://withclutch.com/press-releases/'},
+    {'id': 'coactive-ai-news', 'name': 'Coactive AI',
+     'url': 'https://www.coactive.ai/blog-category/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
