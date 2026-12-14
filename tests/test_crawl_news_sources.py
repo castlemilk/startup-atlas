@@ -1487,6 +1487,32 @@ ADDED_NEWSROOMS = [
      'url': 'https://coindcx.com/blog/announcements'},
     {'id': 'coinflow-news', 'name': 'Coinflow',
      'url': 'https://coinflow.cash/blog/all'},
+    # Sixty-ninth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # CoinSwitch's Bulletin Board (coinswitch.co/
+    # building-blocks/bulletin-board/) is its dated
+    # first-party listing of "news, updates and
+    # stories from the world of CoinSwitch", latest
+    # entry the 28 Oct 2025 CoinSwitch Cares update.
+    # Collective Health's Newsroom
+    # (collectivehealth.com/newsroom/) is its
+    # first-party news and announcements listing,
+    # carrying same-host announcements current to
+    # its 3 Dec 2026 HITRUST certification release
+    # alongside press coverage. Checked in this
+    # pass and deliberately not added: Coinmine,
+    # Collaborate.com and Collections Labs have no
+    # website in research data; CoinTracker's blog
+    # is general crypto-tax and product content,
+    # not a company news listing. Candidates from
+    # these sources stay review-only and
+    # unattributed until article evidence matches,
+    # per the existing frontier tests.
+    {'id': 'coinswitch-news', 'name': 'CoinSwitch',
+     'url': 'https://coinswitch.co/building-blocks/bulletin-board/'},
+    {'id': 'collective-health-news', 'name': 'Collective Health',
+     'url': 'https://collectivehealth.com/newsroom/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
