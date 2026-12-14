@@ -2352,6 +2352,13 @@
       "reason": "Only group imagery in fetchable sources (Forbes executive-team group shot, rejected not cropped). Checked apexspace.com home/about/news, a16z, TechCrunch, Satellite Today, SpaceNews, Forbes, conference/USC/podcast searches, LinkedIn profile (banner only) 2026-12-14; places in batch-2026-12-15-0136-sliceC.md.",
       "scope_id": "founder-photos",
       "source": "workspace/goals/global-startup-tracking/hidden_files/coverage-autoloop-staging/batch-2026-12-15-0136-sliceC.md"
+    },
+    {
+      "entity_id": "partner:grok-ventures",
+      "exhausted_at": "2026-12-14",
+      "reason": "Live-browser check of grok.ventures 2026-12-14: header mark is rendered inline (no img src, favicon or apple-touch-icon URL exposed in the accessible DOM) and search found no standalone logo asset file. No bindable logo URL exists to record.",
+      "scope_id": "partner-logos",
+      "source": "https://grok.ventures/"
     }
   ],
   "version": 1
