@@ -1914,6 +1914,42 @@ ADDED_NEWSROOMS = [
      'url': 'https://covergenius.com/resources/blog/'},
     {'id': 'covera-health-news', 'name': 'Covera Health',
      'url': 'https://www.coverahealth.com/news.html'},
+    # Eighty-fourth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cowboy Space Corporation's news listing
+    # (cowboyspace.com/news) is its dated first-party
+    # index, leading with 26 Oct 2026 'Introducing
+    # Big Iron', 20 Oct 2026 'Getting Satellite Data
+    # to Earth Faster with NOAA', 1 Oct 2026 'Our
+    # First Mission Takes Flight' and 11 May 2026
+    # 'Introducing Cowboy Space: A $275 Million
+    # Series B'. Crash Override's blog listing
+    # (crashoverride.com/blog/) is its dated
+    # first-party article index, leading with 17 Nov
+    # 2026 'Lines of Code Is a Terrible Productivity
+    # Metric', 20 Sep 2026 'Don't Outsource Your
+    # Judgment' and 28 Apr 2026 'Easily track Linux
+    # binary provenance with Chalk'. Checked and not
+    # added: Coverbase (content-library listing cards
+    # are undated), Coverstar (no first-party
+    # news/blog listing on coverstar.app), CoverWallet
+    # and Covestor (no corpus website), Coviu (blog
+    # listing undated and stale; press page ends Mar
+    # 2024), Cowboy (press room is an undated
+    # press-kit/about page), Cozy (property
+    # management) (no corpus website), Cozy Finance
+    # and Crabi (no dated first-party listing found;
+    # coverage is third-party), Cradle (blog listing
+    # cards are undated).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cowboy-space-corporation-news',
+     'name': 'Cowboy Space Corporation',
+     'url': 'https://www.cowboyspace.com/news'},
+    {'id': 'crash-override-news', 'name': 'Crash Override',
+     'url': 'https://crashoverride.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
