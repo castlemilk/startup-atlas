@@ -1795,6 +1795,39 @@ ADDED_NEWSROOMS = [
      'url': 'https://news.convex.dev/'},
     {'id': 'coplay-news', 'name': 'Coplay',
      'url': 'https://coplay.dev/blog'},
+    # Eightieth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cortea's blog listing (cortea.ai/blog) is its
+    # dated first-party article index, leading with
+    # 10 Dec 2026 'ETL rolls out Cortea's AI agents
+    # to all audit teams', 25 Nov 2026 'PSP Munich
+    # and Cortea enter partnership' and 16 Jun 2026
+    # 'Cortea raises \u20ac12M to transform audit
+    # quality with AI'. Cotool's blog listing
+    # (cotool.ai/blog) is its dated first-party
+    # article index, leading with 26 Oct 2026
+    # 'Jevons for Cybersecurity', 29 Jul 2026
+    # 'Introducing Cotool Router' and 5 Mar 2026
+    # 'Announcing our $7.4m seed fundraising'.
+    # Checked in this pass and deliberately not
+    # added: Copper (CRM) (copper.com/press is a
+    # press-kit page with no dated article listing);
+    # Coram AI (dated /news/ articles exist but
+    # coram.ai/news 404s and its blog categories are
+    # SEO guides, no news index); Cord, Cord
+    # Project, Corduro, CoreOS, Corrily (no website
+    # in the corpus); Core Loop, Cortexa, Cortisonic,
+    # Corvus AI, Cosmart, Cosmos, Cota Robotics and
+    # Cotiss (no dated first-party listing found on
+    # the corpus domain).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cortea-news', 'name': 'Cortea',
+     'url': 'https://cortea.ai/blog'},
+    {'id': 'cotool-news', 'name': 'Cotool',
+     'url': 'https://www.cotool.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
