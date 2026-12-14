@@ -1886,6 +1886,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.covalenthq.com/blog'},
     {'id': 'covalent-networks-news', 'name': 'Covalent Networks',
      'url': 'https://www.covalentnetworks.com/blog'},
+    # Eighty-third #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cover Genius's blog
+    # (covergenius.com/resources/blog/) is its dated
+    # first-party listing, leading with 9 Dec 2026
+    # 'Gig Economy Insurance: The Coverage Gap and
+    # How Platforms Are Closing It', 3 Dec 2026
+    # 'After the FAA Ground Stop' and 1 Dec 2026
+    # 'Parametric Insurance Solutions'. Covera
+    # Health's news page (coverahealth.com/news.html)
+    # is its dated first-party news index, leading
+    # with 9 Dec 2026 'AT&T and Covera Health
+    # Collaborate', 2 Nov 2026 leadership
+    # appointments and 6 Jul 2026 chief clinical
+    # officer appointment. Checked and not added:
+    # Covariant (no updates since Aug 2024 Amazon
+    # deal), Covenant (no first-party news listing
+    # found), CovenantIQ (resources listing is
+    # undated), Cover and CoverWallet (no corpus
+    # website).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cover-genius-news', 'name': 'Cover Genius',
+     'url': 'https://covergenius.com/resources/blog/'},
+    {'id': 'covera-health-news', 'name': 'Covera Health',
+     'url': 'https://www.coverahealth.com/news.html'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
