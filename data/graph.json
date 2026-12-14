@@ -10136,6 +10136,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:aunim-hossain",
+      "canonical_id": "person:aunim-hossain",
+      "aliases": [],
+      "kind": "person",
+      "name": "Aunim Hossain",
+      "source": "https://www.agent.tax/about",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:aurelia-jacquet",
       "canonical_id": "person:aurelia-jacquet",
       "aliases": [],
@@ -48064,6 +48075,17 @@
       "kind": "person",
       "name": "Nathan Taylor Thompson",
       "source": "https://fundraisingfox.com/companies/almanac",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:nathan-villagaray-carski",
+      "canonical_id": "person:nathan-villagaray-carski",
+      "aliases": [],
+      "kind": "person",
+      "name": "Nathan Villagaray-Carski",
+      "source": "https://www.agent.tax/about",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -185842,6 +185864,57 @@
         "valid_from": null,
         "valid_to": null,
         "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:aunim-hossain",
+      "to": "person:nathan-villagaray-carski",
+      "kind": "co_founder",
+      "description": "Co-founder of Agent",
+      "source": "https://www.agent.tax/about",
+      "startup_id": "startup:agent",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:aunim-hossain",
+      "to": "startup:agent",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.agent.tax/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
         "superseded_by": null
       }
     },
@@ -347573,6 +347646,31 @@
         "valid_from": null,
         "valid_to": null,
         "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:nathan-villagaray-carski",
+      "to": "startup:agent",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.agent.tax/about",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
         "superseded_by": null
       }
     },
