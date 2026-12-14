@@ -1861,6 +1861,31 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.counselhealth.com/newsroom'},
     {'id': 'courier-news', 'name': 'Courier',
      'url': 'https://www.courier.com/blog/tag/product-news'},
+    # Eighty-second #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Covalent's blog (covalenthq.com/blog) is its
+    # dated first-party listing, leading with 18 Nov
+    # 2026 'Following the money onchain with GoldRush
+    # Fund Flow Tracer', 11 Nov 2026 'Backtest a
+    # Hyperliquid Strategy by Describing It' and 4 Nov
+    # 2026 'Hyperliquid Trader Tracker: PnL Cohorts
+    # and Wallet Profiles'. Covalent Networks' blog
+    # (covalentnetworks.com/blog) is its dated
+    # first-party company-news/product-updates index,
+    # leading with 8 Sep 2026 'From Navy Nuke to
+    # Aerospace Leader', 4 Sep 2026 'Class Scheduling'
+    # and 'Covalent supports SCORM'. Both were the
+    # immediate alphabetical successors to Courier in
+    # the corpus, so no candidates were checked and
+    # skipped in this pass.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'covalent-news', 'name': 'Covalent',
+     'url': 'https://www.covalenthq.com/blog'},
+    {'id': 'covalent-networks-news', 'name': 'Covalent Networks',
+     'url': 'https://www.covalentnetworks.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
