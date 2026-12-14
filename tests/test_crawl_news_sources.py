@@ -1767,6 +1767,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://blog.continua.ai/archive'},
     {'id': 'contraline-news', 'name': 'Contraline',
      'url': 'https://www.contraline.com/news'},
+    # Seventy-ninth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Convex's news listing (news.convex.dev) is its
+    # dated first-party article index, leading with
+    # 21 Sep 2026 'Introducing Convex AI Gateway' and
+    # 4 Aug 2026 'Convex raises a $57M Series B'.
+    # Coplay's blog listing (coplay.dev/blog) is its
+    # dated first-party article index, leading with
+    # 26 Oct 2026 'Winding Down Legacy Coplay
+    # Services', 26 Jun 2026 'Aura for Unity v0.15.0
+    # Powered by Coplay' and 16 Mar 2026 'Ramen
+    # Acquires Coplay'. Checked in this pass and
+    # deliberately not added: Convey (convey.dev/blog
+    # renders only its single 17 Jun 2026 Series A
+    # post, no article index listing); Cool Planet
+    # Energy Systems (no website in the corpus to
+    # verify a first-party listing against); Coop
+    # Records (cooprecords.xyz is now an events site
+    # with no blog/news listing; its writing lives on
+    # third-party paragraph.com).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'convex-news', 'name': 'Convex',
+     'url': 'https://news.convex.dev/'},
+    {'id': 'coplay-news', 'name': 'Coplay',
+     'url': 'https://coplay.dev/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
