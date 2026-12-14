@@ -1625,6 +1625,39 @@ ADDED_NEWSROOMS = [
      'url': 'https://compassregulatory.com/blog'},
     {'id': 'complyadvantage-news', 'name': 'ComplyAdvantage',
      'url': 'https://complyadvantage.com/press-media/type/releases/'},
+    # Seventy-fourth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Complyance's blog listing
+    # (complyance.com/resource-type/blog) is its
+    # first-party article index, including 'What's
+    # New in Complyance: Agents That Find, Collect,
+    # and Cross-Check Your Evidence' and 'Complyance
+    # Raises $20M Series A Led by GV'. Conduit's blog
+    # listing (conduit.xyz/blog) is its first-party
+    # article index, leading with 'Handling OP Stack
+    # Upgrades: The Karst Prestate' and 'Introducing
+    # Conduit DA'. Checked in this pass and
+    # deliberately not added: Composo has dated posts
+    # under /post/ but no blog/news index listing;
+    # Compound in the corpus is the DeFi protocol
+    # (compound.finance, now compound.xyz) with no
+    # own-domain blog/news listing — the
+    # compoundplanning.com newsroom belongs to a
+    # different company that is not in the corpus, so
+    # it must not be registered as Compound;
+    # Comprehend Systems has no website in the
+    # corpus; Compular, comstruct, Concurrence and
+    # ConductorAI show no blog/news listing on their
+    # homepages; Conduct's /blog page renders no
+    # dated entries.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'complyance-news', 'name': 'Complyance',
+     'url': 'https://www.complyance.com/resource-type/blog'},
+    {'id': 'conduit-news', 'name': 'Conduit',
+     'url': 'https://www.conduit.xyz/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
