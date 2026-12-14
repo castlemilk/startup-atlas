@@ -37,6 +37,7 @@ import sys
 import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -349,9 +350,85 @@ def archive_link_review(snapshot, rounds):
             'reviewed_alternates': alternates}
 
 
+def _website_host(value):
+    """Identify a reviewed web URL without treating the graph as approval."""
+    if not isinstance(value, str):
+        return None
+    try:
+        parsed = urlsplit(value)
+        if (parsed.scheme in ('http', 'https') and not parsed.username
+                and not parsed.password):
+            return parsed.hostname
+    except ValueError:
+        pass
+    return None
+
+
+def company_profile_intake(graph, research, seed_path):
+    """Route gaps to review queues; never assign crawl or asset permission."""
+    from crawl import CrawlError, load_approved_csv
+
+    if not isinstance((research or {}).get('startups'), list):
+        return {'status': 'unverified', 'reason': 'reviewed_startups_unavailable'}
+    reviewed = {row['name']: row for row in research['startups']
+                if isinstance(row, dict) and row.get('name')}
+    reviewed_hosts = {name: _website_host(row.get('website'))
+                      for name, row in reviewed.items()}
+    try:
+        approved = load_approved_csv(seed_path, set(reviewed), require_qid=False)
+    except (OSError, ValueError, CrawlError):
+        return {'status': 'unverified', 'reason': 'company_profile_seeds_unreadable_or_invalid'}
+
+    seeded = {row['name']: urlsplit(row['url']).hostname for row in approved}
+    conflicts = sorted(name for name, host in seeded.items()
+                       if reviewed_hosts[name] != host)
+    people = {row['id'] for row in graph.get('entities', [])
+              if row.get('kind') == 'person' and row.get('id')}
+    founded = {edge.get('to') for edge in graph.get('edges', [])
+               if edge.get('kind') == 'founded' and edge.get('from') in people
+               and edge.get('source')}
+    startups = {row['id']: row for row in graph.get('entities', [])
+                if row.get('kind') == 'startup' and row.get('id')}
+    counts = {'missing_logo_reference': {}, 'missing_sourced_founder': {}}
+    queue = []
+    for startup_id, row in startups.items():
+        gaps = [key for key, missing in (
+            ('missing_logo_reference', not row.get('logo')),
+            ('missing_sourced_founder', startup_id not in founded),
+        ) if missing]
+        if not gaps:
+            continue
+        name = row.get('name')
+        if name in seeded and name in conflicts:
+            lane = 'seed_host_mismatch'
+        elif not reviewed_hosts.get(name):
+            lane = 'needs_reviewed_website'
+        elif name not in seeded:
+            lane = 'needs_seed_review'
+        elif conflicts:
+            # The actual collector rejects the entire input on any mismatch.
+            lane = 'seed_batch_blocked'
+        else:
+            lane = 'in_approved_seed'
+        for key in gaps:
+            counts[key][lane] = counts[key].get(lane, 0) + 1
+        queue.append({'startup_id': startup_id, 'gaps': gaps, 'intake': lane,
+                      'has_catalogue_website': bool(_website_host(row.get('website')))})
+    return {
+        'status': 'measured',
+        'eligible_startups': len(startups),
+        'matching_approved_seeds': len(seeded) - len(conflicts),
+        'seed_host_mismatches': conflicts,
+        'counts': counts,
+        # Work both fields together; use stable IDs as deterministic tie-break.
+        'queue': sorted(queue, key=lambda row: (-len(row['gaps']),
+                         not row['has_catalogue_website'], row['startup_id'])),
+    }
+
+
 def build_report(graph, *, generated_at, catalogue_revision=None,
                  research=None, partners=None, finance_scopes=(), review_queue=None,
-                 archive_news=None):
+                 archive_news=None, company_profile_seeds=None):
     """Structured gap report for one graph snapshot.
 
     ``research`` (startup-research.json) and ``partners``
@@ -370,6 +447,8 @@ def build_report(graph, *, generated_at, catalogue_revision=None,
         'generated_at': generated_at,
         'catalogue_revision': catalogue_revision,
         'scopes': scopes,
+        **({'company_profile_intake': company_profile_intake(graph, research, company_profile_seeds)}
+           if company_profile_seeds is not None else {}),
         **({'approved_funding_reconciliation': approved_funding_reconciliation(graph, review_queue)}
            if review_queue is not None else {}),
         **({'archive_link_review': archive_link_review(archive_news, graph.get('funding_rounds') or [])}
@@ -437,6 +516,24 @@ def render_summary(report):
         else:
             lines.append('Review queue unavailable.')
         lines.append('')
+    if intake := report.get('company_profile_intake'):
+        lines += ['## Startup logo/founder intake', '',
+                  'Seed membership does not clear an asset for capture or publication. '
+                  'Logo references are counted separately from rendering. '
+                  'This section does not change the coverage totals above.', '']
+        if intake['status'] == 'measured':
+            lines += [f"{intake['eligible_startups']} startups; "
+                      f"{intake['matching_approved_seeds']} matching approved seeds.", '']
+            if intake['seed_host_mismatches']:
+                lines += ['Company-profile seed batch blocked: reviewed host mismatch.', '']
+            for field, counts in intake['counts'].items():
+                detail = ', '.join(f"{count} {lane.replace('_', ' ')}"
+                                   for lane, count in sorted(counts.items()))
+                lines += [f"- {field.replace('_', ' ')}: {sum(counts.values())}"
+                          + (f" ({detail})" if detail else '')]
+        else:
+            lines += [f"Unverified: {intake['reason'].replace('_', ' ')}."]
+        lines.append('')
     if archive := report.get('archive_link_review'):
         lines += ['## Archive funding links for review', '',
                   'Archive links retained without article fetches by the crawler. URLs marked already recorded '
@@ -477,6 +574,9 @@ def main(argv=None):
                         default=ROOT / 'data/startup-research.json',
                         help='Reviewed startup research for the founder '
                              'field scopes (skipped when unreadable)')
+    parser.add_argument('--company-profile-seeds', type=Path,
+                        help='Reviewed company-profile seed CSV (defaults to the '
+                             'committed seed CSV with the default research overlay)')
     parser.add_argument('--partners', type=Path,
                         default=ROOT / 'data/partners-reviewed.json',
                         help='Reviewed partners for the partner field '
@@ -517,9 +617,13 @@ def main(argv=None):
     except (OSError, ValueError, subprocess.CalledProcessError) as exc:
         print(f'Error: could not measure headquarters and plottable funding: {exc}', file=sys.stderr)
         return 2
+    seeds = args.company_profile_seeds
+    if seeds is None and args.research == ROOT / 'data/startup-research.json':
+        seeds = ROOT / 'data/company-profile-seeds.csv'
     report = build_report(graph, generated_at=generated_at,
                           catalogue_revision=args.catalogue_revision,
                           research=_optional_json(args.research),
+                          company_profile_seeds=seeds,
                           partners=_optional_json(args.partners),
                           finance_scopes=finance_scopes,
                           review_queue=_optional_json(args.review_queue) or {},

@@ -75,6 +75,85 @@ def scope(report, scope_id):
     return next(s for s in report['scopes'] if s['scope_id'] == scope_id)
 
 
+class CompanyProfileIntakeTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.seeds = Path(tmp.name) / 'seeds.csv'
+        names = ('Ready', 'Pending', 'Unreviewed', 'Unknown', 'Complete', 'LogoOnly')
+        self.graph = {
+            'entities': [
+                {'id': f'startup:{name.lower()}', 'kind': 'startup', 'name': name}
+                for name in names
+            ] + [{'id': 'person:founder', 'kind': 'person'}],
+            'edges': [
+                {'from': 'person:founder', 'to': 'startup:complete',
+                 'kind': 'founded', 'source': 'https://complete.example/team'},
+                {'from': 'person:founder', 'to': 'startup:logoonly',
+                 'kind': 'founded', 'source': 'https://logo.example/team'},
+                {'from': 'person:founder', 'to': 'startup:ready', 'kind': 'founded'},
+                {'from': 'person:missing', 'to': 'startup:pending',
+                 'kind': 'founded', 'source': 'https://pending.example/team'},
+            ],
+        }
+        self.graph['entities'][2]['website'] = 'https://unreviewed.example'
+        self.graph['entities'][4]['logo'] = 'assets/logos/complete.png'
+        self.research = {'startups': [
+            {'name': name, 'website': f'https://{name.lower()}.example/team'}
+            for name in ('Ready', 'Pending', 'Complete', 'LogoOnly')
+        ]}
+        self.write_seeds('Ready,https://ready.example/about,yes\n'
+                         'Pending,https://pending.example,no\n'
+                         'LogoOnly,https://logoonly.example,yes\n')
+
+    def write_seeds(self, rows):
+        self.seeds.write_text('partner,official_website,approved\n' + rows)
+
+    def report(self):
+        return gap_report.build_report(self.graph, generated_at=GENERATED,
+                                       research=self.research, company_profile_seeds=self.seeds)
+
+    def test_routes_exact_approval_and_keeps_legacy_totals(self):
+        report = self.report()
+        intake = report['company_profile_intake']
+        self.assertEqual(intake['matching_approved_seeds'], 2)
+        self.assertEqual(intake['eligible_startups'], 6)
+        self.assertEqual(intake['counts'], {
+            'missing_logo_reference': {'in_approved_seed': 2, 'needs_seed_review': 1,
+                                       'needs_reviewed_website': 2},
+            'missing_sourced_founder': {'in_approved_seed': 1, 'needs_seed_review': 1,
+                                        'needs_reviewed_website': 2},
+        })
+        self.assertEqual([row['startup_id'] for row in intake['queue']],
+                         ['startup:unreviewed', 'startup:pending', 'startup:ready',
+                          'startup:unknown', 'startup:logoonly'])
+        legacy = gap_report.build_report(self.graph, generated_at=GENERATED,
+                                         research=self.research)
+        self.assertEqual(report['totals'], legacy['totals'])
+        self.assertEqual(report['scopes'], legacy['scopes'])
+        self.assertIn('Logo references are counted separately from rendering',
+                      gap_report.render_summary(report))
+
+    def test_wrong_host_blocks_batch_not_just_first_company(self):
+        self.write_seeds('Ready,https://wrong.ready.example,yes\n'
+                         'LogoOnly,https://logoonly.example,yes\n')
+        intake = self.report()['company_profile_intake']
+        lanes = {row['startup_id']: row['intake'] for row in intake['queue']}
+        self.assertEqual(intake['seed_host_mismatches'], ['Ready'])
+        self.assertEqual(intake['matching_approved_seeds'], 1)
+        self.assertEqual(lanes['startup:ready'], 'seed_host_mismatch')
+        self.assertEqual(lanes['startup:logoonly'], 'seed_batch_blocked')
+        self.assertNotIn('in_approved_seed', lanes.values())
+
+    def test_invalid_seed_and_missing_overlay_do_not_claim_readiness(self):
+        self.write_seeds('Not in overlay,https://ready.example,yes\n')
+        self.assertEqual(self.report()['company_profile_intake'], {
+            'status': 'unverified', 'reason': 'company_profile_seeds_unreadable_or_invalid',
+        })
+        self.assertEqual(gap_report.company_profile_intake(self.graph, None, self.seeds),
+                         {'status': 'unverified', 'reason': 'reviewed_startups_unavailable'})
+
+
 class GapReportTests(unittest.TestCase):
 
     def test_archive_links_are_a_separate_review_only_handoff(self):
