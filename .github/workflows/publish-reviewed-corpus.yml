@@ -2,23 +2,24 @@ name: Publish reviewed corpus
 
 # Issue #376: a merged change under data/ used to wait for the next crawl
 # (or a manual live-index bootstrap) before the corpus — and therefore
-# the live index — saw it. Publish the reviewed corpus whenever one of
-# the reviewed inputs change on main; the Build live index workflow
-# chains off this workflow's completion (workflow_run) and rebuilds from
-# the new manifest straight away, with its */15 poll as backstop.
+# the live index — saw it. Publish the reviewed corpus whenever main
+# moves; the Build live index workflow chains off this workflow's
+# completion (workflow_run) and rebuilds from the new manifest straight
+# away, with its */15 poll as backstop.
+#
+# F1 (15 Dec 2026): this used to trigger only when a reviewed input
+# changed, so a push touching only non-input files (review queue, news
+# sources, code) left the corpus manifest and the live index pointer
+# stamped with an older source_revision even though their content was
+# already current — F1 (main-vs-corpus lag) read red for hours until the
+# next reviewed-input merge. Running on every push is cheap: unchanged
+# content is a no-op receipt that only refreshes the manifest's
+# source_revision, and the indexer then refreshes the latest.json
+# pointer's source_revision without burning a new index version (T3).
 
 on:
   push:
     branches: [main]
-    paths:
-      - 'data/catalogue.json'
-      - 'data/partner-profiles.json'
-      - 'data/partners-reviewed.json'
-      - 'data/startup-research.json'
-      - 'data/treemap-evidence.json'
-      - 'data/graph.json'
-      # Publish the new reviewed input when the publisher contract is changed.
-      - '.github/workflows/publish-reviewed-corpus.yml'
   workflow_dispatch:
 
 permissions:

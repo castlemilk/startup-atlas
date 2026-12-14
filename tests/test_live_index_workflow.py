@@ -33,7 +33,7 @@ class LiveIndexWorkflowTriggerTest(unittest.TestCase):
     def setUpClass(cls):
         cls.index_doc, cls.index_on = load_workflow(
             '.github/workflows/live-index.yml')
-        cls.publish_doc, _ = load_workflow(
+        cls.publish_doc, cls.publish_on = load_workflow(
             '.github/workflows/publish-reviewed-corpus.yml')
 
     def test_chained_off_publish_reviewed_corpus(self):
@@ -55,6 +55,14 @@ class LiveIndexWorkflowTriggerTest(unittest.TestCase):
         job_if = self.index_doc['jobs']['index']['if']
         self.assertIn("github.event_name != 'workflow_run'", job_if)
         self.assertIn("workflow_run.conclusion == 'success'", job_if)
+
+    def test_publisher_runs_on_every_main_push(self):
+        # F1: no paths filter — a push that touches no reviewed input must
+        # still refresh the corpus manifest's source_revision, or F1 reads
+        # red while the corpus content is already current.
+        push = self.publish_on['push']
+        self.assertEqual(push['branches'], ['main'])
+        self.assertNotIn('paths', push)
 
     def test_publishes_never_interleave(self):
         concurrency = self.index_doc['concurrency']

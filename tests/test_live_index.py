@@ -148,8 +148,11 @@ class ReviewedValuationInputTests(unittest.TestCase):
                       and any(isinstance(t, ast.Name) and t.id == 'PUBLIC_DATA_FILES'
                               for t in node.targets))
         self.assertEqual(set(corpus.REVIEWED_FILES), set(public) | {'graph.json'})
+        # F1: the publisher runs on every push to main (no paths filter),
+        # so non-input pushes still refresh the corpus source_revision.
         publisher = (ROOT / '.github/workflows/publish-reviewed-corpus.yml').read_text()
-        self.assertIn("- 'data/treemap-evidence.json'", publisher)
+        self.assertIn('branches: [main]', publisher)
+        self.assertNotIn('paths:', publisher)
 
 
 class PublishGuardTests(unittest.TestCase):
@@ -188,9 +191,47 @@ class PublishGuardTests(unittest.TestCase):
             manifest, receipt = self.guarded(store, data, 'def456', self.LATER)
             self.assertEqual(receipt['status'], 'unchanged')
             self.assertEqual(receipt['sha256'], manifest['sha256'])
-            self.assertEqual(receipt['published_source_revision'], 'abc123')
             self.assertEqual(receipt['source_revision'], 'def456')
+            # F1: identical content at a newer revision refreshes only the
+            # manifest stamp — no file bytes are re-uploaded.
+            self.assertTrue(receipt['source_revision_refreshed'])
+            self.assertEqual(receipt['published_source_revision'], 'def456')
+            self.assertEqual(store.put_order, [corpus.reviewed_manifest_key()])
+            stored = store.get_json(corpus.reviewed_manifest_key())
+            self.assertEqual(stored['source_revision'], 'def456')
+            self.assertEqual(stored['sha256'], manifest['sha256'])
+
+    def test_unchanged_corpus_same_revision_uploads_nothing(self):
+        from unittest.mock import patch
+        store = FakeStore()
+        with tempfile.TemporaryDirectory() as tmp:
+            data = self.make_corpus(tmp)
+            with patch.object(indexer, 'client_for', return_value=store):
+                indexer.publish_reviewed_corpus(data, None, 'abc123', FIXED_NOW)
+            store.put_order.clear()
+            _, receipt = self.guarded(store, data, 'abc123', self.LATER)
+            self.assertEqual(receipt['status'], 'unchanged')
+            self.assertNotIn('source_revision_refreshed', receipt)
             self.assertEqual(store.put_order, [])
+
+    def test_pointer_revision_refresh_rewrites_stamp_only(self):
+        store = FakeStore()
+        pointer = {'version': 'v1', 'manifest': 'v1/v1/manifest.json',
+                   'generated_at': '2026-12-14T16:12:29Z',
+                   'source_revision': 'abc123', 'tables': {'startups': 2687}}
+        self.assertTrue(indexer.refresh_pointer_source_revision(
+            store, pointer, 'def456'))
+        refreshed = store.get_json(corpus.index_latest_key())
+        self.assertEqual(refreshed, dict(pointer, source_revision='def456'))
+        self.assertEqual(store.cache_control[corpus.index_latest_key()],
+                         'no-cache')
+        # Same revision (or no pointer) is a no-op.
+        store.put_order.clear()
+        self.assertFalse(indexer.refresh_pointer_source_revision(
+            store, refreshed, 'def456'))
+        self.assertFalse(indexer.refresh_pointer_source_revision(
+            store, None, 'def456'))
+        self.assertEqual(store.put_order, [])
 
     def test_changed_corpus_publishes_in_full(self):
         store = FakeStore()
