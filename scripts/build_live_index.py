@@ -304,7 +304,8 @@ def publish_reviewed_corpus_if_changed(corpus_dir, config, source_revision='',
     now = now or datetime.now(timezone.utc)
     files = read_reviewed_files(corpus_dir)
     candidate = reviewed_manifest(files, source_revision, now)
-    stored = read_stored_reviewed_manifest(client_for(config))
+    client = client_for(config)
+    stored = read_stored_reviewed_manifest(client)
     if isinstance(stored, dict) and stored.get('sha256') == candidate['sha256']:
         receipt = {
             'status': 'unchanged',
@@ -315,6 +316,22 @@ def publish_reviewed_corpus_if_changed(corpus_dir, config, source_revision='',
             'reason': 'content manifest matches the published reviewed '
                       'corpus; upload skipped',
         }
+        # F1: the content is current but the manifest may be stamped with
+        # an older commit (main moved without touching a reviewed input).
+        # Refresh only the manifest's source_revision so downstream
+        # freshness checks see the corpus verified as of this revision,
+        # without re-uploading identical file bytes. Re-read first and
+        # write only if the stored content hash still matches, so a
+        # concurrent content publish is never clobbered by a stale stamp.
+        if source_revision and stored.get('source_revision') != source_revision:
+            latest = read_stored_reviewed_manifest(client)
+            if (isinstance(latest, dict)
+                    and latest.get('sha256') == candidate['sha256']
+                    and latest.get('source_revision') != source_revision):
+                refreshed = dict(latest, source_revision=source_revision)
+                client.put_json(reviewed_manifest_key(), refreshed)
+                receipt['published_source_revision'] = source_revision
+                receipt['source_revision_refreshed'] = True
         return candidate, receipt
     manifest = publish_reviewed_corpus(corpus_dir, config, source_revision, now)
     receipt = {
@@ -324,6 +341,28 @@ def publish_reviewed_corpus_if_changed(corpus_dir, config, source_revision='',
         'source_revision': source_revision,
     }
     return manifest, receipt
+
+
+def refresh_pointer_source_revision(client, pointer, source_revision):
+    """Advance latest.json's source_revision without a new index version.
+
+    F1/T3: when main moves without changing a reviewed input, the index
+    content is already current; only the pointer's source_revision stamp
+    lags. Rewrite the pointer in place (same version, generated_at and
+    tables) so freshness checks compare against the verified revision
+    instead of forcing a content-identical rebuild. Returns True when the
+    pointer was rewritten.
+    """
+    if (not pointer or not source_revision
+            or pointer.get('source_revision') == source_revision):
+        return False
+    refreshed = dict(pointer, source_revision=source_revision)
+    put_atomic_pointer = getattr(client, 'put_json_with_cache_control', None)
+    if put_atomic_pointer is not None:
+        put_atomic_pointer(index_latest_key(), refreshed, 'no-cache')
+    else:
+        client.put_json(index_latest_key(), refreshed)
+    return True
 
 
 def publish_index(out_dir, version, manifest, config):
@@ -382,6 +421,8 @@ def main(argv=None):
     # download+build and publish durations (see "Instrumentation" in
     # docs/LIVE-INDEX-LOOP.md).
     t0 = time.monotonic()
+    remote_pointer = None
+    reviewed = {}
 
     if args.corpus_store:
         if not is_configured(config):
@@ -438,6 +479,18 @@ def main(argv=None):
             return 1
 
     if not changed:
+        # F1: content unchanged, but the pointer may carry an older
+        # source_revision than the corpus manifest was verified at
+        # (main moved without touching a reviewed input). Refresh the
+        # stamp in place; never burn a version for it (T3).
+        if args.corpus_store and args.publish and remote_pointer is not None:
+            index_client = client_for(
+                config, bucket=config.index_bucket or config.bucket)
+            if refresh_pointer_source_revision(
+                    index_client, remote_pointer, reviewed['source_revision']):
+                print(f"Refreshed latest.json source_revision to "
+                      f"{reviewed['source_revision']} (index content "
+                      f"unchanged at {version}).")
         print(f'Index up to date at {version}; nothing to publish '
               f'(download+build {time.monotonic() - t0:.1f}s).')
         return 0
