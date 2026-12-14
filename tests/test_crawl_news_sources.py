@@ -1716,6 +1716,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://consensys.com/blog'},
     {'id': 'constantinople-news', 'name': 'Constantinople',
      'url': 'https://www.cxnpl.com/resources/insights'},
+    # Seventy-seventh #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Constructor's blog listing (constructor.com/blog)
+    # is its dated first-party article index, leading
+    # with 7 Dec 2026 'Your Ranked Product Results,
+    # Accessible Inside ChatGPT' and 5 Dec 2026 'Best
+    # Agentic Commerce Platforms'. Contentful's news
+    # category (contentful.com/blog/category/news/) is
+    # its dated company-news index, leading with
+    # 9 Dec 2026 'New from the Learning Center: Getting
+    # Started with Palmata', 8 Dec 2026 Salesforce
+    # Marketing/Commerce Cloud apps and 2 Dec 2026
+    # Gartner DXP Leader recognition. Checked in this
+    # pass and deliberately not added: Contactually and
+    # Context.ai (no website in the corpus to verify a
+    # first-party listing against).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'constructor-news', 'name': 'Constructor',
+     'url': 'https://constructor.com/blog'},
+    {'id': 'contentful-news', 'name': 'Contentful',
+     'url': 'https://www.contentful.com/blog/category/news/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
