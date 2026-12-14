@@ -1594,6 +1594,37 @@ ADDED_NEWSROOMS = [
      'url': 'https://commonfabric.com/notes/'},
     {'id': 'commonwealth-news', 'name': 'Commonwealth',
      'url': 'https://blog.common.xyz/'},
+    # Seventy-third #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Compass Reg's blog listing
+    # (compassregulatory.com/blog, linked from its
+    # homepage navigation and footer) carries dated
+    # first-party entries — 9 Sep 2026 ESA/FIFRA
+    # compliance guide, 19 Aug 2026 EPA NAMs list
+    # update, 31 Jul 2026 EPA bilingual labeling.
+    # ComplyAdvantage's press-release listing
+    # (complyadvantage.com/press-media/type/releases/)
+    # is its dated first-party release index, current
+    # to 11 Dec 2026 (G2 Winter 2027 Leader) and
+    # 4 Dec 2026 (European FinCrime Tech Awards).
+    # Checked in this pass and deliberately not
+    # added: Community Labs' blog posts are stale
+    # (2022-2024) with no listing linked from its
+    # current homepage; Compass Therapeutics has no
+    # own-domain news listing (releases run via
+    # GlobeNewswire/SEC); Companion (dog training)
+    # and Complex Polygon have no website in the
+    # corpus; CompliMind's blog mixes third-party
+    # coverage summaries with its own posts, so it
+    # is not a clean first-party listing.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'compass-reg-news', 'name': 'Compass Reg',
+     'url': 'https://compassregulatory.com/blog'},
+    {'id': 'complyadvantage-news', 'name': 'ComplyAdvantage',
+     'url': 'https://complyadvantage.com/press-media/type/releases/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
