@@ -48541,6 +48541,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:nick-carter",
+      "canonical_id": "person:nick-carter",
+      "aliases": [],
+      "kind": "person",
+      "name": "Nick Carter",
+      "source": "https://akayshaenergy.com/news/akaysha-energy-leadership-transition",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:nick-chang",
       "canonical_id": "person:nick-chang",
       "aliases": [],
@@ -50627,6 +50638,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:ozkan-akkilic",
+      "canonical_id": "person:ozkan-akkilic",
+      "aliases": [],
+      "kind": "person",
+      "name": "Özkan Akkilic",
+      "source": "https://ablefy.io/uber-uns/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:p-j-hyett",
       "canonical_id": "person:p-j-hyett",
       "aliases": [],
@@ -51365,6 +51387,17 @@
           "reviewed_at": "2026-12-10"
         }
       ]
+    },
+    {
+      "id": "person:paul-curnow",
+      "canonical_id": "person:paul-curnow",
+      "aliases": [],
+      "kind": "person",
+      "name": "Paul Curnow",
+      "source": "https://akayshaenergy.com/team",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
     },
     {
       "id": "person:paul-cusenza",
@@ -67413,6 +67446,17 @@
       "kind": "person",
       "name": "Vivek Vishwanath",
       "source": "https://www.nasdaqprivatemarket.com/company/recora-health/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:vivian-midha-shen",
+      "canonical_id": "person:vivian-midha-shen",
+      "aliases": [],
+      "kind": "person",
+      "name": "Vivian Midha Shen",
+      "source": "https://www.ycombinator.com/companies/acely",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -349158,6 +349202,57 @@
       }
     },
     {
+      "from": "person:nick-carter",
+      "to": "person:paul-curnow",
+      "kind": "co_founder",
+      "description": "Co-founder of Akaysha Energy",
+      "source": "https://www.esgtoday.com/blackrock-commits-over-a1-billion-to-acquire-australian-battery-storage-provider-akaysha/",
+      "startup_id": "startup:akaysha-energy",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:nick-carter",
+      "to": "startup:akaysha-energy",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://akayshaenergy.com/news/akaysha-energy-leadership-transition",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:nick-chang",
       "to": "startup:cymbal-blockchain-explorer",
       "kind": "founded",
@@ -355312,6 +355407,31 @@
       }
     },
     {
+      "from": "person:ozkan-akkilic",
+      "to": "startup:ablefy",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://ablefy.io/uber-uns/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:p-j-hyett",
       "to": "person:scott-chacon",
       "kind": "co_founder",
@@ -357627,6 +357747,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:paul-curnow",
+      "to": "startup:akaysha-energy",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://akayshaenergy.com/team",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -402033,6 +402178,31 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://www.nasdaqprivatemarket.com/company/recora-health/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:vivian-midha-shen",
+      "to": "startup:acely",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.ycombinator.com/companies/acely",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
