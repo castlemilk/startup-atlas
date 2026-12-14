@@ -22736,6 +22736,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:eric-jung",
+      "canonical_id": "person:eric-jung",
+      "aliases": [],
+      "kind": "person",
+      "name": "Eric Jung",
+      "source": "https://founders.inc/portfolio/audioread/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:eric-kau",
       "canonical_id": "person:eric-kau",
       "aliases": [],
@@ -248625,6 +248636,31 @@
         "valid_from": null,
         "valid_to": null,
         "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:eric-jung",
+      "to": "startup:audioread",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://founders.inc/portfolio/audioread/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
         "superseded_by": null
       }
     },
