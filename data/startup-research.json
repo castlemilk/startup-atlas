@@ -76480,8 +76480,57 @@
         }
       ],
       "name": "Gem Security",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.notablecap.com/companies"
+      "reviewed_at": "2026-12-14",
+      "source": "https://www.notablecap.com/companies",
+      "funding_rounds": [
+        {
+          "id": "gem-security-2023-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-02-01",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/il/news-releases/gem-security-emerges-from-stealth-with-11m-unveils-industry-first-cloud-tdir-platform-for-faster-response-to-cloud-threats-301736306.html",
+          "note": "Announced as Gem emerged from stealth; no other investors named in the company announcement.",
+          "lead_investors": [
+            "Team8"
+          ]
+        },
+        {
+          "id": "gem-security-2023-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-09-27",
+          "amount": 23000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/gem-security-announces-23-million-in-series-a-funding-to-accelerate-momentum-in-cloud-detection-and-response-cdr-bringing-total-funding-to-34-million-301940377.html",
+          "note": "Oversubscribed; brought total disclosed funding to $34M. Cisco Investments appears in Wiz's later investor list but was not named in this announcement, so its participation is not recorded here.",
+          "lead_investors": [
+            "GGV Capital"
+          ],
+          "participants": [
+            "IBM Ventures",
+            "Silicon Valley CISO Investments",
+            "Team8"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2022",
+          "label": "Founded",
+          "value": "Gem Security was founded in 2022 by Arie Zilberstein, Ron Konigsberg and Ofir Brukner.",
+          "source": "https://www.calcalistech.com/article/bjleedj0t",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "wiz-acquisition-2024",
+          "label": "Acquisition",
+          "value": "Wiz announced its acquisition of Gem Security on 10 April 2024; terms were not disclosed by the companies, with Fortune reportedly valuing the deal at $350M.",
+          "source": "https://siliconangle.com/2024/04/10/wiz-acquires-cloud-cybersecurity-startup-gem-security-reported-350m/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "General Compute is an AI inference cloud (neocloud) that buys and operates heterogeneous compute hardware, pairing Nvidia GPUs for prefill with decode silicon from partners including Cerebras, SambaNova, d-Matrix and Positron, and sells capacity to inference clouds and AI companies as bare metal or under tokens-per-second service-level agreements. Blackbird's portfolio page describes it as the deployment arm for heterogeneous AI compute and says Blackbird co-led its Series A. In October 2026 the company raised a $100 million Series A co-led by Blackbird and Abstract Ventures, following a $15 million seed round earlier in 2026.",
@@ -76593,9 +76642,123 @@
       "hq_city": "Burlingame",
       "hq_country": "United States",
       "name": "Genesis Molecular AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://genesis.ml"
+      "website": "https://genesis.ml",
+      "funding_rounds": [
+        {
+          "id": "genesis-molecular-ai-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-11-21",
+          "amount": 4100000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/genesis-therapeutics-unifying-ai-and-biotech-to-accelerate-and-optimize-drug-discovery-development-raises-4-1m-in-seed-funding-led-by-andreessen-horowitz",
+          "note": "Raised as Genesis Therapeutics; the later Series B release rounds this to $4M, not a separate round.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "genesis-molecular-ai-2020-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-12-02",
+          "amount": 52000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20201202005297/en/Genesis-Therapeutics-Secures-52M-Series-A-to-Further-Accelerate-AI-Innovation-and-to-Launch-Drug-Discovery-Development-Pipeline",
+          "note": "No tranche or extension identified in the company announcement.",
+          "lead_investors": [
+            "Rock Springs Capital"
+          ],
+          "participants": [
+            "T. Rowe Price Associates",
+            "Andreessen Horowitz",
+            "Menlo Ventures",
+            "Radical Ventures",
+            "Felicis Ventures",
+            "Jazz Venture Partners",
+            "Harpoon Ventures",
+            "Ulu Ventures",
+            "Mark Leslie",
+            "Jeffrey Rothschild",
+            "Propagator Ventures",
+            "Open Field Capital"
+          ]
+        },
+        {
+          "id": "genesis-molecular-ai-safe",
+          "stage": "SAFE financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-08-21",
+          "amount": 24000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/genesis-therapeutics-closes-oversubscribed-200-million-series-b",
+          "note": "Approximately $24M of prior SAFE financing disclosed retrospectively at the Series B close (original date not stated); the SAFEs converted alongside Series B and are included in the company's over-$280M total, so do not add them again to that total.",
+          "lead_investors": [
+            "Radical Ventures"
+          ]
+        },
+        {
+          "id": "genesis-molecular-ai-2023-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-08-21",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/genesis-therapeutics-closes-oversubscribed-200-million-series-b",
+          "note": "Oversubscribed; the approximately $24M SAFE conversion was separate from and in addition to this $200M.",
+          "lead_investors": [
+            "Andreessen Horowitz Bio + Health"
+          ],
+          "participants": [
+            "Fidelity Management & Research Company",
+            "BlackRock",
+            "NVentures",
+            "T. Rowe Price Associates",
+            "Rock Springs Capital",
+            "Radical Ventures",
+            "Menlo Ventures"
+          ]
+        },
+        {
+          "id": "genesis-molecular-ai-2024-nventures",
+          "stage": "Equity investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-11-13",
+          "amount_text": "Undisclosed",
+          "source": "https://www.silicon.co.uk/press-release/genesis-therapeutics-announces-new-equity-investment-and-collaboration-with-nvidia-to-optimize-key-computational-methods-for-ai-powered-drug-discovery",
+          "note": "Further NVentures equity investment after its Series B participation; amount and series label not disclosed, and database claims of a priced Series C were not verified.",
+          "lead_investors": [
+            "NVentures"
+          ]
+        },
+        {
+          "id": "genesis-molecular-ai-2026-incyte-series-b3",
+          "stage": "Series B-3 equity purchase",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-05-20",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260520680248/en/Incyte-and-Genesis-Expand-Molecular-AI-Collaboration-to-Accelerate-Drug-Discovery",
+          "note": "Incyte's $40M equity purchase formed part of $120M total upfront collaboration consideration; the other $80M was an upfront cash payment, not equity funding.",
+          "lead_investors": [
+            "Incyte"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2019-stanford",
+          "label": "Founded",
+          "value": "Genesis was founded in 2019 out of Stanford University by Evan Feinberg and Ben Sklaroff, backed by Vijay Pande, as Genesis Therapeutics; it now operates as Genesis Molecular AI.",
+          "source": "https://www.biospace.com/genesis-therapeutics-unifying-ai-and-biotech-to-accelerate-and-optimize-drug-discovery-development-raises-4-1m-in-seed-funding-led-by-andreessen-horowitz",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Genie was the first NFT marketplace aggregator, letting users discover and batch buy and sell NFTs across most major marketplaces in a single transaction and save on gas fees. It launched publicly in November 2021 after a closed testing period that began in August 2021. In June 2022 Uniswap Labs acquired Genie for an undisclosed amount, and Genie's technology was integrated into Uniswap's own NFT experience.",
@@ -77383,8 +77546,87 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "GetGlue",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.usv.com/companies/"
+      "reviewed_at": "2026-12-14",
+      "source": "https://www.usv.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "getglue-2007-initial",
+          "stage": "Initial funding (AdaptiveBlue)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2007-02-20",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2007/02/20/union-square-ventures-funds-adaptive-blue/",
+          "note": "Raised under the AdaptiveBlue name; amount undisclosed in the contemporaneous announcement and later retrospective figures conflict, so no amount is recorded.",
+          "participants": [
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "getglue-2008-second-round",
+          "stage": "Second-round financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2008-10-13",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/adaptiveblue-brings-in-45m-for-browsing-plugins",
+          "note": "Announced as $4.5M; a $4.52M SEC filing figure is the same round, not an additional tranche.",
+          "participants": [
+            "Union Square Ventures",
+            "Biltmore Ventures"
+          ]
+        },
+        {
+          "id": "getglue-2010-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2010-12-06",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://clickz.com/social-entertainment-firm-getglue-secures-6-million/",
+          "note": "Brought total backing to about $12M including the 2007 and 2008 rounds, per source.",
+          "lead_investors": [
+            "Time Warner Investments"
+          ],
+          "participants": [
+            "RRE Ventures",
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "getglue-2012-financing",
+          "stage": "Financing round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2012-01-11",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/01/11/social-entertainment-network-getglue-raises-12-million-in-new-financing/",
+          "note": "Contemporaneous reports call this a new financing round without a Series D label, so normalised as Unknown.",
+          "lead_investors": [
+            "Rho Ventures"
+          ],
+          "participants": [
+            "Time Warner Investments",
+            "RRE Ventures",
+            "Union Square Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2007",
+          "label": "Founded",
+          "value": "GetGlue was founded by Alex Iskold (AdaptiveBlue, operating from about 2006) as a social check-in service for television and entertainment.",
+          "source": "https://www.thewrap.com/getglue-sold-mobile-tv-guide-company-tv/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "itv-acquisition-2013",
+          "label": "Acquisition",
+          "value": "i.TV acquired GetGlue in November 2013 for undisclosed terms.",
+          "source": "https://www.thewrap.com/getglue-sold-mobile-tv-guide-company-tv/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "GetGoing was a San Francisco travel technology company that began as a consumer opaque-booking service — its 'pick two, get one' product sold discounted airfares and vacation packages where travellers chose two options and were assigned one — before pivoting in 2014 to business-to-business travel search and booking technology for travel management companies and online travel agencies. A Y Combinator Summer 2012 graduate, it raised about $5 million from investors including Lightbank and Yuri Milner. In January 2016 BCD Travel agreed to acquire GetGoing's assets, and its San Francisco and Kyiv teams joined BCD Travel, where its technology powered the TripSource Hotels tool.",
@@ -77591,7 +77833,84 @@
       "founded_year": 2014,
       "website": "https://gigster.com",
       "source": "https://a16z.com/investment-list/",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-14",
+      "funding_rounds": [
+        {
+          "id": "gigster-2015-seed",
+          "stage": "Seed (initial backing)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2015-07-22",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/07/22/uber-for-developers/",
+          "note": "Described as backed with $2.5M rather than formally stage-labelled; reconciles with the later $32.5M cumulative total.",
+          "participants": [
+            "Y Combinator",
+            "Greylock Partners",
+            "Bloomberg Beta",
+            "Felicis Ventures",
+            "Naval Ravikant",
+            "Stan Chudnovsky",
+            "Emmett Shear"
+          ]
+        },
+        {
+          "id": "gigster-2015-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-12-07",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/12/07/software-eats-software/",
+          "note": "No tranche, extension or debt component reported.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Y Combinator Continuity Fund",
+            "SV Angel",
+            "Sound Ventures",
+            "Launch Fund"
+          ]
+        },
+        {
+          "id": "gigster-2017-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-08-29",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/gigster-raises-20-million-series-b-to-power-the-worlds-engineering-300510630.html",
+          "note": "Brought total financing to over $32.5M; valuation not disclosed.",
+          "lead_investors": [
+            "Redpoint Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Y Combinator",
+            "Sound Ventures",
+            "Marc Benioff",
+            "Adam D'Angelo",
+            "Michael Jordan"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2014",
+          "label": "Founded",
+          "value": "Gigster was founded in 2014 by Roger Dickey and Debo Olaosebikan.",
+          "source": "https://www.prnewswire.com/news-releases/gigster-raises-20-million-series-b-to-power-the-worlds-engineering-300510630.html",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "ionic-virtasant-ownership",
+          "label": "Ownership",
+          "value": "Ionic Partners acquired Gigster in May 2021 and sold it to Virtasant in March 2024.",
+          "source": "https://www.cmswire.com/the-wire/ionic-partners-completes-sale-of-gigster-to-virtasant/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "name": "Gimlet Labs",
@@ -78313,9 +78632,79 @@
       "hq_city": "Los Altos",
       "hq_country": "United States",
       "name": "Glass Imaging",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.glass-imaging.com"
+      "website": "https://www.glass-imaging.com",
+      "funding_rounds": [
+        {
+          "id": "glass-imaging-2021-seed",
+          "stage": "Initial seed",
+          "stage_normalised": "Unknown",
+          "event_on": "2021",
+          "event_on_source": "https://www.glass-imaging.com/journal/glass-imaging-announces-9-3m-extended-seed-funding-round-led-by-gv-google-ventures",
+          "amount_text": "Undisclosed",
+          "source": "https://www.glass-imaging.com/journal/glass-imaging-announces-9-3m-extended-seed-funding-round-led-by-gv-google-ventures",
+          "note": "Company retrospective mention only; amount not disclosed and no contemporaneous announcement found.",
+          "lead_investors": [
+            "LDV Capital"
+          ],
+          "participants": [
+            "GroundUP Ventures"
+          ]
+        },
+        {
+          "id": "glass-imaging-2024-extended-seed",
+          "stage": "Extended seed",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-02-08",
+          "amount": 9300000,
+          "currency": "USD",
+          "source": "https://www.glass-imaging.com/journal/glass-imaging-announces-9-3m-extended-seed-funding-round-led-by-gv-google-ventures",
+          "note": "Extension of the seed stage, separate from and additional to the 2021 initial seed.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Future Ventures",
+            "Abstract Ventures",
+            "LDV Capital"
+          ]
+        },
+        {
+          "id": "glass-imaging-2025-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-05-12",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.glass-imaging.com/journal/glass-imaging-raises-20-million-funding-round-to-expand-ai-imaging-technologies",
+          "note": "No valuation stated in the company announcement; a later reported prior-round valuation is not attributed to this round.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "GV",
+            "Future Ventures",
+            "Abstract Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2019",
+          "label": "Founded",
+          "value": "Glass Imaging was founded in 2019 in Los Altos, California, by Ziv Attar and Tom Bishop, former Apple engineers who led the team behind iPhone Portrait Mode.",
+          "source": "https://techcrunch.com/2026/09/14/openai-buys-smartphone-camera-maker-glass-imaging-for-300-million-report-says/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "reported-openai-acquisition-2026",
+          "label": "Reported acquisition",
+          "value": "TechCrunch reported in September 2026, citing the Wall Street Journal, that OpenAI had bought Glass Imaging for over $300M; neither company had confirmed it at publication.",
+          "source": "https://techcrunch.com/2026/09/14/openai-buys-smartphone-camera-maker-glass-imaging-for-300-million-report-says/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Work AI platform that connects to a company's applications and data to provide permission-aware enterprise search, an AI assistant and AI agents grounded in company context. Founded in Palo Alto, California, in 2019, it raised a $15 million Series A co-led by Kleiner Perkins and Lightspeed in March 2019 and a $150 million Series F led by Wellington Management in June 2025, and passed US$300 million in annual recurring revenue in May 2026.",
@@ -79058,9 +79447,51 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Glow (women's health)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://glowing.com"
+      "website": "https://glowing.com",
+      "funding_rounds": [
+        {
+          "id": "glow-2013-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-08-08",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/08/08/glow-fertility-app/",
+          "note": "Launch coverage called it $6M in backing; later TechCrunch coverage labels it Series A. Max Levchin's separate $1M seeding of the Glow First treatment fund is not company equity and is excluded.",
+          "participants": [
+            "Founders Fund",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "glow-2014-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-10-02",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/10/02/glow-gets-17-million-in-series-b-funding-from-formation-8-founders-fund-and-andreesen-horowitz/",
+          "note": "Brought total funding to $23M, consistent with the $6M Series A. No later priced round was verified from reputable sources; database-only later investors are excluded.",
+          "lead_investors": [
+            "Formation 8"
+          ],
+          "participants": [
+            "Founders Fund",
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "co-founded-levchin-huang",
+          "label": "Co-founders",
+          "value": "Glow was co-founded by Max Levchin and Michael Huang and launched as an iOS fertility-tracking app in August 2013 out of Levchin's HVF umbrella company.",
+          "source": "https://techcrunch.com/2013/08/08/glow-fertility-app/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Glyf, now operating as StyleFrame, is an AI video toolkit built for motion design, animation and VFX professionals, offering timeline-based keyframe controls, restyling, and image and video generation and clean-up tools that fit professional post-production workflows. Founded in 2023, the company took part in a16z Speedrun's SR002 cohort and is backed by Andreessen Horowitz, Afore Capital and Benchstrength.",
@@ -79272,9 +79703,89 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Gobble",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.gobble.com"
+      "website": "https://www.gobble.com",
+      "funding_rounds": [
+        {
+          "id": "gobble-2011-seed",
+          "stage": "Seed (angel)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-05-11",
+          "amount": 1200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/05/11/marketplace-for-home-cooked-food-gobble-raises-1-2m-from-founder-collective-reid-hoffman-and-other-angels/",
+          "note": "Raised for the original home-cooked-food marketplace model, pre-pivot; still described as the total seed raised in February 2014 coverage.",
+          "participants": [
+            "Greylock Discovery Fund",
+            "Felicis Ventures",
+            "Founder Collective",
+            "SV Angel",
+            "Morado Venture Partners",
+            "Thrive Capital",
+            "Keith Rabois",
+            "Jack Abraham",
+            "Lorenzo Thione",
+            "Benjamin Ling",
+            "Noah Goodhart",
+            "Craig Shapiro",
+            "Doug Chertok"
+          ]
+        },
+        {
+          "id": "gobble-2015-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-10-29",
+          "amount": 10750000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/10/29/gobble-series-a/",
+          "note": "Some secondary coverage rounds this to $10M; the precise $10.75M is recorded once.",
+          "lead_investors": [
+            "Trinity Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Fenox VC",
+            "Initialized Capital",
+            "Anjula Acharia-Bath"
+          ]
+        },
+        {
+          "id": "gobble-2017-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-10-05",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/10/05/meal-kit-startup-gobble-has-raised-15-million-in-series-b-financing-from-khosla/",
+          "note": "Series B growth financing. Cumulative totals conflict across sources (TechCrunch implied about $29.8M total, Gobble's release said $26M, verified rounds sum to $26.95M); no intermediate round is invented to reconcile them.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Trinity Ventures",
+            "Initialized Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founder-yc-w2014",
+          "label": "Founder and Y Combinator",
+          "value": "Gobble was founded by Ooshma Garg and went through Y Combinator's Winter 2014 batch, pivoting to subscription meal kits.",
+          "source": "https://techcrunch.com/2014/02/21/gobble-subscription-meals/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "intelligent-foods-acquisition-2022",
+          "label": "Acquisition",
+          "value": "Intelligent Foods acquired Gobble in December 2022 for an undisclosed amount; Garg became CEO of both Gobble and Sunbasket.",
+          "source": "https://www.globenewswire.com/news-release/2022/12/08/2570364/0/en/Intelligent-Foods-Acquires-National-Meal-Kit-Service-Gobble.html",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "GoCardless is a bank-payments company for businesses collecting recurring and one-off payments through direct debit and open banking. Founded in London in 2011, GoCardless continues to operate under its own brand after Mollie completed the acquisition in September 2026.",
@@ -79505,8 +80016,89 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Golden",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-14",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "golden-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-04-30",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/04/30/golden-launch/",
+          "note": "Announced at public launch; company release confirms the $5M close.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Gigafund",
+            "Founders Fund",
+            "SV Angel",
+            "Liquid 2 Ventures",
+            "Immad Akhund",
+            "Aston Motes",
+            "Christina Brodbeck",
+            "Howie Liu",
+            "James Tamplin",
+            "Trip Adler"
+          ]
+        },
+        {
+          "id": "golden-2020-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-09-30",
+          "amount": 14500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/09/30/golden-series-a/",
+          "note": "Brought total funding to $19.5M. A $1M US Air Force contract announced alongside is customer revenue, not funding, and is excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "DCVC",
+            "Gigafund",
+            "Harpoon Ventures"
+          ]
+        },
+        {
+          "id": "golden-2022-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-10-03",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://cointelegraph.com/news/a16z-leads-40m-raise-for-decentralized-knowledge-protocol",
+          "note": "Raised to build a decentralised data protocol but reported as a conventional Series B equity financing; no separate token sale amount is verified.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Protocol Labs",
+            "OpenSea Ventures",
+            "Raj Gokal",
+            "Arash Ferdowsi",
+            "Bastian Lehmann"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founder-launch-2019",
+          "label": "Founder and launch",
+          "value": "Golden was founded by Jude Gomila, previously co-founder of Heyzap, and publicly launched in April 2019 as a self-constructing knowledge database.",
+          "source": "https://techcrunch.com/2019/04/30/golden-launch/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "complyadvantage-acquisition-2024",
+          "label": "Acquisition",
+          "value": "ComplyAdvantage acquired Golden in April 2024 on undisclosed terms; Gomila joined as board observer and special advisor.",
+          "source": "https://complyadvantage.com/press-media/complyadvantage-acquires-golden/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Goldfinch is a decentralized credit protocol, built by Warbler Labs, that offered crypto loans without crypto collateral by routing stablecoin capital to real-world borrowers, mainly in emerging markets, and later offered Goldfinch Prime, an onchain pool giving exposure to institutional private credit funds. It raised an $11 million Series A in June 2021 and a $25 million Series A extension in January 2022, both led by a16z with Coinbase Ventures among the extension participants, for about $37 million in total. Goldfinch Prime has announced it is shutting down and taking no new deposits, and in June 2026 the protocol entered a gradual wind-down under governance proposal GIP-87.",
@@ -79523,9 +80115,90 @@
       ],
       "hq_country": "United States",
       "name": "Goldfinch",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://goldfinch.finance/"
+      "website": "https://goldfinch.finance/",
+      "funding_rounds": [
+        {
+          "id": "goldfinch-2021-initial",
+          "stage": "Initial funding",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-02-02",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/defi/2021-02-02-two-former-coinbase-employees-are-building-a-defi-lending-protocol-for-emerging-markets-93494",
+          "note": "Contemporaneous source does not label it seed; later summaries do. No separate undisclosed seed is added on top of this $1M.",
+          "participants": [
+            "Kindred Ventures",
+            "Coinbase Ventures",
+            "IDEO CoLab Ventures",
+            "Alex Pack"
+          ]
+        },
+        {
+          "id": "goldfinch-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-06-16",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/markets/2021/06/16/decentralized-credit-protocol-goldfinch-raises-11m-in-series-a-funding",
+          "note": "Some summaries label this $11M round seed; CoinDesk contemporaneously calls it Series A, recorded once.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Mercy Corps Ventures",
+            "A Capital",
+            "Access Ventures",
+            "Divergence Ventures",
+            "SV Angel",
+            "DeFi Alliance",
+            "Draft Ventures",
+            "Balaji Srinivasan",
+            "Wale Ayeni",
+            "Ryan Selkis",
+            "Jason Choi"
+          ]
+        },
+        {
+          "id": "goldfinch-2022-series-a-extension",
+          "stage": "Series A extension",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-01-06",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2022/01/06/a16z-leads-additional-25m-round-for-defi-credit-protocol-goldfinch",
+          "note": "Extension/follow-on to the Series A, not a Series B; database relabelling would double-count. No token-sale funding round is verified.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Bill Ackman",
+            "BlockTower",
+            "Kingsway Capital",
+            "Coinbase Ventures",
+            "SV Angel",
+            "Helicap"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2020",
+          "label": "Founded",
+          "value": "Goldfinch was started in July 2020 by Mike Sall and Blake West, who had previously worked together at Coinbase.",
+          "source": "https://techcrunch.com/2022/01/06/goldfinch-raises-25m-from-a16z-to-power-its-defi-lending-protocol-for-borrowers-in-developing-countries/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "warbler-labs-spinout-2022",
+          "label": "Warbler Labs",
+          "value": "In January 2022 the initial team spun out into Warbler Labs while the Goldfinch Foundation launched for the protocol's next phase.",
+          "source": "https://www.coindesk.com/business/2022/01/06/a16z-leads-additional-25m-round-for-defi-credit-protocol-goldfinch",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Goliath Data is an AI-powered real estate prospecting platform that scans county and court records for seller signals such as pre-foreclosures, tax delinquencies and probate filings, then combines skip tracing, a CRM and an AI voice agent to help real estate agents and investors find and follow up motivated sellers. It went through BTV's Mint Accelerator and has reported about $1.65 million raised in total, most recently $750,000 in April 2025. Originally based in San Francisco, it relocated its headquarters to Chattanooga in September 2024 and has grown to roughly 20 employees.",
@@ -79795,9 +80468,206 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "GoodData.AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.gooddata.ai/"
+      "website": "https://www.gooddata.ai/",
+      "funding_rounds": [
+        {
+          "id": "gooddata-2008-initial",
+          "stage": "Initial round",
+          "stage_normalised": "Unknown",
+          "event_on": "2008",
+          "event_on_source": "https://www.smartdatacollective.com/16630/?amp=1",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.smartdatacollective.com/16630/?amp=1",
+          "note": "Company announcement confirms a completed $2M initial round in 2008; original July 2008 release republication is no longer reachable.",
+          "participants": [
+            "Esther Dyson",
+            "Tim O'Reilly",
+            "Windcrest Partners",
+            "Roman Stanek"
+          ]
+        },
+        {
+          "id": "gooddata-2009-second-round",
+          "stage": "Second round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2009-04-23",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/04/23/czech-cloud-startup-good-data-raises-funding-from-marc-andreeseen-and-others/",
+          "note": "Brought total raised to about $4.5M; do not also record a database Series A of $4.5M as a separate round.",
+          "participants": [
+            "Marc Andreessen",
+            "Ben Horowitz",
+            "O'Reilly AlphaTech Ventures",
+            "General Catalyst"
+          ]
+        },
+        {
+          "id": "gooddata-2009-seed",
+          "stage": "Seed financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2009-10-14",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/10/14/good-data-raises-2-5-million-for-cloud-based-data-analytics/",
+          "note": "TechCrunch calls this Series C in error; the financing sequence shows it was seed-stage and the real Series C was in 2012.",
+          "participants": [
+            "Andreessen Horowitz",
+            "General Catalyst Partners",
+            "O'Reilly AlphaTech Ventures"
+          ]
+        },
+        {
+          "id": "gooddata-2010-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2010-07-28",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/07/28/gooddata-secures-another-6-5-million/",
+          "note": "Fidelity's own cheque was reported as $2M within this $6.5M round, not an additional round.",
+          "lead_investors": [
+            "Fidelity Growth Partners Europe"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Andreessen Horowitz",
+            "Windcrest Partners"
+          ]
+        },
+        {
+          "id": "gooddata-2011-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2011-08-18",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/08/18/andreessen-horowitz-leads-15m-round-in-cloud-business-intelligence-platform-gooddata/",
+          "note": "Cumulative funding reported as $28.5M after this round, consistent with the prior rounds.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "General Catalyst Partners",
+            "Fidelity Growth Partners",
+            "Windcrest Partners"
+          ]
+        },
+        {
+          "id": "gooddata-2012-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-07-25",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/gooddata/venture-capital-funding/jyfhmhpszx",
+          "note": "Announcement reported $53.5M raised in total; database tranche splits are not added to the announced $25M.",
+          "lead_investors": [
+            "Tenaya Capital"
+          ],
+          "participants": [
+            "Next World Capital",
+            "Andreessen Horowitz",
+            "General Catalyst Partners",
+            "Fidelity Growth Partners",
+            "Windcrest Partners"
+          ]
+        },
+        {
+          "id": "gooddata-2013-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2013-06-12",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://www.gooddata.ai/press-releases/totvs-leads-series-d-gooddata-expand-into-latin-america/",
+          "note": "Company release reported $75.5M cumulative funding after the round; database splits are components, not extra rounds.",
+          "lead_investors": [
+            "TOTVS Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "General Catalyst Partners",
+            "Next World Capital",
+            "Tenaya Capital"
+          ]
+        },
+        {
+          "id": "gooddata-2014-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2014-10-02",
+          "amount": 25700000,
+          "currency": "USD",
+          "source": "https://www.gooddata.ai/press-releases/gooddata-announces-25m-series-e-funding-round-led-intel-capital/",
+          "note": "Company release reported $101.2M cumulative funding; database splits are not added to the announced $25.7M.",
+          "lead_investors": [
+            "Intel Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "General Catalyst",
+            "Tenaya Capital",
+            "TOTVS",
+            "Next World Capital",
+            "Windcrest",
+            "Pharus Capital"
+          ]
+        },
+        {
+          "id": "gooddata-2018-equity-debt",
+          "stage": "Equity and venture debt financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-11-19",
+          "amount": 24000000,
+          "currency": "USD",
+          "source": "https://www.gooddata.ai/press-releases/gooddata-raises-24-million-equity-and-venture-debt-financing/",
+          "note": "Combined $24M equity and venture debt with no split disclosed in the release; not all priced equity, and database Series F amounts are not added on top.",
+          "lead_investors": [
+            "Zendesk"
+          ],
+          "participants": [
+            "CIBC Innovation Banking"
+          ]
+        },
+        {
+          "id": "gooddata-2020-visa-strategic",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-05-20",
+          "amount_text": "Undisclosed",
+          "source": "https://www.gooddata.ai/press-releases/gooddata-announces-strategic-partnership-and-investment-visa/",
+          "note": "Visa strategic investment and partnership; amount and series label not disclosed.",
+          "lead_investors": [
+            "Visa Ventures"
+          ]
+        },
+        {
+          "id": "gooddata-2021-credit-facility",
+          "stage": "Credit facility",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-07-27",
+          "amount": 45000000,
+          "currency": "USD",
+          "source": "https://www.gooddata.ai/press-releases/gooddata-announces-45-million-credit-facility-jp-morgan-accelerate-enterprise-adoption-cloud-native-business-analytics/",
+          "note": "Debt facility, not a priced equity round; excluded from equity-raised totals.",
+          "lead_investors": [
+            "J.P. Morgan"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2007",
+          "label": "Founded",
+          "value": "GoodData was founded in 2007 by Czech entrepreneur Roman Stanek and is headquartered in San Francisco; it now operates as GoodData.AI.",
+          "source": "https://www.gooddata.ai/press-releases/gooddata-announces-strategic-partnership-and-investment-visa/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Goodfire is an AI interpretability research lab and public benefit corporation developing mechanistic-interpretability tools, including its Ember platform, to understand, debug and steer the internal workings of neural networks. It raised a US$7 million seed round in August 2024 led by Lightspeed Venture Partners with South Park Commons participation, followed by a US$50 million Series A led by Menlo Ventures in April 2025. The company says it has raised over US$200 million in total.",
@@ -82312,9 +83182,63 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Granular",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://granular.ag"
+      "website": "https://granular.ag",
+      "funding_rounds": [
+        {
+          "id": "granular-2014-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-02-20",
+          "amount": 4200000,
+          "currency": "USD",
+          "source": "https://www.croplife.com/iron/newly-acquired-solum-changes-name-launches-cloud-solution/",
+          "note": "New $4.2M financing announced as Solum renamed to Granular; Monsanto acquisition proceeds for the soil-science business are not venture funding and are excluded. Pre-2014 Solum rounds are predecessor capital, not recorded here.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Google Ventures",
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "granular-2015-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-07-22",
+          "amount": 18700000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/07/22/granular-rakes-in-18-7-million-to-manage-big-farms/",
+          "note": "AgFunder reported $25.2M cumulative after this round, which does not reconcile with $4.2M plus $18.7M; a possible predecessor component is flagged rather than inventing another round.",
+          "lead_investors": [
+            "Tao Capital Partners"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Google Ventures",
+            "Khosla Ventures",
+            "Emory Investment Management",
+            "Fall Line Capital",
+            "H. Barton Asset Management"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "solum-spinout-2014",
+          "label": "Origin",
+          "value": "Granular emerged in February 2014 when Solum changed its name to Granular and Monsanto/The Climate Corporation acquired Solum's soil-science business; the software business continued as Granular.",
+          "source": "https://www.croplife.com/iron/newly-acquired-solum-changes-name-launches-cloud-solution/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "dupont-acquisition-2017",
+          "label": "Acquisition",
+          "value": "DuPont agreed to acquire Granular in August 2017 on officially undisclosed terms, with co-founder and CEO Sid Gorham continuing to lead it; AgFunderNews reported a $300M price.",
+          "source": "https://www.seedworld.com/us/2017/08/10/dupont-acquire-granular/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Decentralised indexing protocol for querying blockchain data: developers build open GraphQL APIs called subgraphs so applications on networks such as Ethereum and IPFS can read on-chain data without running their own indexing servers, with the GRT token used across its network of indexers, curators and delegators. It raised a $2.5 million seed round led by Multicoin Capital and a $5 million token sale in 2020 with Coinbase Ventures among the participants, taking funding to about $25 million by late 2020, and launched its decentralised mainnet in December 2020.",
@@ -82786,9 +83710,34 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Grepr",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://grepr.ai"
+      "website": "https://grepr.ai",
+      "funding_rounds": [
+        {
+          "id": "grepr-2025-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-01-22",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.grepr.ai/blog/announcing-grepr",
+          "note": "boldstart later called the same financing an inception round; recorded once as seed. No Series A was verified and database-only early deals are excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "boldstart ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founder-ceo",
+          "label": "Founder",
+          "value": "Grepr is headquartered in San Francisco and led by founder and CEO Jad Naous, formerly associated with AppDynamics, Andreessen Horowitz and Imply.",
+          "source": "https://a16z.com/announcement/investing-in-grepr/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Grid (legal name Hatfield, Inc., doing business as Grid) is a US fintech company offering a mobile app for underserved and subprime consumers. Its products include short-term paycheck cash advances delivered in minutes, credit-building tools, and tax-withholding / early tax-refund optimisation (PayBoost). Fika's portfolio describes it as a 'Consumer Paycheck Cash Advance and Tax Withholding Optimization' company, and the company says it is backed by Fika Ventures, Goodwater Capital, Unusual Ventures, Obvious Ventures and Defy.vc.",
