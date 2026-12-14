@@ -2026,6 +2026,32 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.creditkarma.com/about/releases'},
     {'id': 'cresta-news', 'name': 'Cresta',
      'url': 'https://cresta.com/press'},
+    # Eighty-eighth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cribl's press-release listing (cribl.io/news/)
+    # is its dated first-party index, leading with
+    # 17 Nov 2026 Gartner Magic Quadrant Leader,
+    # 12 Nov 2026 AI 100 and 10 Nov 2026 Tero
+    # acquisition. Criteo's news listing
+    # (criteo.com/news/) is its dated first-party
+    # index, leading with 16 Nov 2026 Adam Marki
+    # appointment, 12 Nov 2026 MSCI inclusion and
+    # 10 Nov 2026 Adore Beauty retail media.
+    # Checked and not added: Crew (recruiting CRM,
+    # crew.work — hiring guide only, no dated
+    # listing), Crewpoint (no own-domain listing),
+    # Crews by CORE (no corpus website), Crexi
+    # (blog index renders sample placeholder
+    # content, no dated listing extractable;
+    # articles are market reports).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cribl-news', 'name': 'Cribl',
+     'url': 'https://cribl.io/news/'},
+    {'id': 'criteo-news', 'name': 'Criteo',
+     'url': 'https://www.criteo.com/news/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
