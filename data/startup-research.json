@@ -30540,7 +30540,8 @@
             "firstminute capital",
             "Sequel",
             "Illusian"
-          ]
+          ],
+          "note": "Series A led by CRV with existing seed investors participating."
         }
       ]
     },
@@ -74988,9 +74989,115 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Gainsight",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.gainsight.com"
+      "website": "https://www.gainsight.com",
+      "funding_rounds": [
+        {
+          "id": "gainsight-2013-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-04-17",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.gainsight.com/press/gainsight-raises-9-million-to-revolutionize-customer-retention-using-big-data-analytics/",
+          "note": "Company was formerly JBara Software.",
+          "lead_investors": [
+            "Battery Ventures"
+          ]
+        },
+        {
+          "id": "gainsight-2013-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2013-11-06",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.gainsight.com/press/gainsight-raises-20-million-to-eradicate-churn-in-the-subscription-economy/",
+          "note": "Release says total financing reached $30M although announced A+B sum to $29M.",
+          "lead_investors": [
+            "Bain Capital Ventures"
+          ],
+          "participants": [
+            "Battery Ventures",
+            "Summit Partners"
+          ]
+        },
+        {
+          "id": "gainsight-2014-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-10-09",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.gainsight.com/press/top-cloud-investors-bet-25m-on-gainsight-to-lead-the-customer-success-industry/",
+          "note": "Headline describes Bessemer and Lightspeed as leading; body says led by Bessemer with Lightspeed participating. Speculative valuation range omitted.",
+          "lead_investors": [
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "gainsight-2015-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2015-11-12",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.gainsight.com/press/gainsight-raises-50-million-to-turbocharge-the-global-customer-success-movement/",
+          "note": "Existing investors described as a roster, not clearly as round participants.",
+          "lead_investors": [
+            "Insight Venture Partners"
+          ]
+        },
+        {
+          "id": "gainsight-2017-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2017-05-09",
+          "amount": 52000000,
+          "currency": "USD",
+          "source": "https://www.gainsight.com/press/gainsight-raises-52-million-series-e-funding-build-customer-success-network/",
+          "note": "Announced Series A-E rounds total $156M; higher database totals not used.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Battery Ventures",
+            "Bain Capital Ventures",
+            "Bessemer Venture Partners",
+            "Summit Partners",
+            "Salesforce Ventures",
+            "Insight Venture Partners",
+            "Cisco Investments"
+          ]
+        },
+        {
+          "id": "gainsight-2020-vista-majority",
+          "stage": "Majority investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-11-30",
+          "amount_text": "Undisclosed (majority stake)",
+          "valuation": 1100000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2020/11/30/vista-acquires-gainsight-for-1-1b-adding-to-its-growing-enterprise-arsenal/",
+          "note": "Majority-stake transaction, not a conventional primary venture round; $1.1B is reported valuation/price, not cash necessarily invested into the company.",
+          "lead_investors": [
+            "Vista Equity Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "skilljar-acquisition-2025",
+          "label": "Acquired Skilljar",
+          "value": "Acquired Skilljar, a learning-management platform for external/customer training, announced 2025-04-02; Skilljar had more than 400 customers.",
+          "source": "https://www.gainsight.com/press/gainsight-acquires-skilljar-enabling-learning-everywhere/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Provider of a virtual Converged Cable Access Platform (CCAP) and Distributed Access Architecture (DAA) solutions that let cable operators expand network capacity and migrate to a software-driven, all-IP architecture over existing coax infrastructure. Founded as Cohere Networks and renamed Gainspeed in 2013; Nokia completed its acquisition of the company on 1 August 2016.",
@@ -75043,9 +75150,32 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Galileo Health",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.8vc.com/companies",
-      "website": "https://galileo.io"
+      "website": "https://galileo.io",
+      "profile_facts": [
+        {
+          "key": "emory-healthcare-collaboration-2025",
+          "label": "Emory Healthcare collaboration",
+          "value": "In May 2025 Galileo and Emory Healthcare announced a collaboration to expand primary and specialty-care access across Georgia, combining Galileo's digital and in-person model with Emory's provider network. No publicly announced priced funding rounds were found; database-only tranches are not recorded.",
+          "source": "https://news.emory.edu/stories/2025/05/galileo-and-emory-healthcare-collaborate-expand-access-primary-care-enhancing",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "founder-and-50-state-operation",
+          "label": "Founder and 50-state operation",
+          "value": "Founded by Thomas Lee, MD, previously founder of One Medical and Epocrates; operates as a risk-bearing primary care group across all 50 states.",
+          "source": "https://www.prnewswire.com/news-releases/elation-health-and-galileo-partner-to-shape-the-future-of-technology-driven-primary-care-in-the-home-301641102.html",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "operating-metrics-2024",
+          "label": "Operating metrics (2024)",
+          "value": "Ranked fourth in healthcare on Fast Company's Most Innovative Companies of 2024; service operated 24/7 across all 50 states and in-home across 5, with a 29% increase in patients served over the prior year and 93% accurate first-time diagnosis in 2023.",
+          "source": "https://galileo.io/blog/galileo-recognized-as-one-of-fast-companys-most-innovative-companies-of-2024",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Israeli fabless semiconductor company that designed communications and networking chips — system controllers, switched Ethernet LAN controllers (its GalNet family was the first merchant silicon for switched Ethernet) and remote-access WAN controllers. Founded in 1993, backed by Lightspeed from 1995, listed on NASDAQ, and acquired by Marvell Technology in January 2001.",
@@ -75230,9 +75360,74 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Gamma",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://gamma.app"
+      "website": "https://gamma.app",
+      "funding_rounds": [
+        {
+          "id": "gamma-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-10-28",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/10/28/gamma-brings-in-7m-to-bring-the-slide-deck-into-the-21st-century/",
+          "note": "Some later accounts split early capital into pre-seed and seed tranches; no separate pre-seed added on top of the announced $7M.",
+          "lead_investors": [
+            "Accel"
+          ],
+          "participants": [
+            "Eric Yuan",
+            "Jeff Weiner",
+            "Script Capital",
+            "South Park Commons",
+            "LocalGlobe",
+            "Afore Capital",
+            "Hustle Fund"
+          ]
+        },
+        {
+          "id": "gamma-2024-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-05-15",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://accel.com/news/our-series-a-in-gamma",
+          "note": "Accel led; Fast Company reported total funding of $22.3M after the round, implying earlier capital beyond the $7M+$12M sum, not recorded as a separate round.",
+          "lead_investors": [
+            "Accel"
+          ]
+        },
+        {
+          "id": "gamma-2025-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-11-10",
+          "amount": 68000000,
+          "currency": "USD",
+          "valuation": 2100000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20251110805751/en/Gamma-Surpasses-$100M-ARR-Raises-at-$2.1B-Valuation-as-It-Replaces-PowerPoint-for-the-AI-Era",
+          "note": "$68M includes a secondary component for early-employee liquidity (reported as $20M), so not all of it is primary capital.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Accel",
+            "Uncork Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "lica-acquisition-2026",
+          "label": "Acquired Lica",
+          "value": "Acquired Accel-backed design startup Lica in August 2026 to establish an internal design-research lab; terms undisclosed.",
+          "source": "https://techcrunch.com/2026/08/25/gamma-acquires-accel-backed-design-startup-lica/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Independent, globally distributed game studio (branded Gardens) founded by veterans of Journey, Sky: Children of the Light, What Remains of Edith Finch and Blaseball, building an online social role-playing fantasy adventure game. Lightspeed Venture Partners co-led its $31.3 million Series A in 2023 and led its Series B of over $35 million.",
@@ -75269,9 +75464,130 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Garner Health",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://garnerhealth.com"
+      "website": "https://garnerhealth.com",
+      "funding_rounds": [
+        {
+          "id": "garner-health-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2020",
+          "event_on_source": "https://www.healthcareittoday.com/2021/02/04/garner-health-announces-17-million-in-funding-to-date-to-provide-quality-healthcare-recommendations-for-all/",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://www.healthcareittoday.com/2021/02/04/garner-health-announces-17-million-in-funding-to-date-to-provide-quality-healthcare-recommendations-for-all/",
+          "note": "Announced figure retained with caveat: database/Form D summaries show a lower amount sold at filing time.",
+          "lead_investors": [
+            "Thrive Capital"
+          ],
+          "participants": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "garner-health-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2021-02",
+          "event_on_source": "https://www.healthcareittoday.com/2021/02/04/garner-health-announces-17-million-in-funding-to-date-to-provide-quality-healthcare-recommendations-for-all/",
+          "amount": 12500000,
+          "currency": "USD",
+          "source": "https://www.healthcareittoday.com/2021/02/04/garner-health-announces-17-million-in-funding-to-date-to-provide-quality-healthcare-recommendations-for-all/",
+          "note": "Announcement brought reported funding to date to $17M including seed.",
+          "lead_investors": [
+            "Founders Fund"
+          ],
+          "participants": [
+            "Maverick Ventures",
+            "Thrive Capital"
+          ]
+        },
+        {
+          "id": "garner-health-2021-optum-strategic",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-07-27",
+          "amount_text": "Undisclosed",
+          "source": "https://garnerhealth.com/news/strategic-investment-from-optum-ventures",
+          "note": "Amount undisclosed; not inferred from later cumulative totals.",
+          "lead_investors": [
+            "Optum Ventures"
+          ]
+        },
+        {
+          "id": "garner-health-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-12-14",
+          "amount": 45000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/12/14/garner-health-raises-45m-series-b-for-totally-objective-doctor-review-service/",
+          "note": "TechCrunch reported $70M total financing after the round.",
+          "lead_investors": [
+            "Redpoint Ventures"
+          ],
+          "participants": [
+            "Founders Fund",
+            "Thrive Capital",
+            "Optum Ventures"
+          ]
+        },
+        {
+          "id": "garner-health-2026-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-02-10",
+          "amount": 118000000,
+          "currency": "USD",
+          "valuation": 1350000000,
+          "valuation_currency": "USD",
+          "source": "https://garnerhealth.com/blog/tackling-the-healthcare-crisis-why-shifting-demand-is-the-only-path-forward",
+          "note": "Brought total capital raised to approximately $200M. No publicly announced Series C found; database-only Series C entries omitted to avoid double-counting.",
+          "lead_investors": [
+            "Kleiner Perkins"
+          ],
+          "participants": [
+            "Redpoint Ventures",
+            "Maverick Ventures",
+            "Kaiser Permanente Ventures",
+            "Mercy",
+            "Plus Capital"
+          ]
+        },
+        {
+          "id": "garner-health-2026-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2026-05-28",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 2740000000,
+          "valuation_currency": "USD",
+          "source": "https://garnerhealth.com/blog/ai-will-fix-healthcare-but-it-needs-help",
+          "note": "Announced roughly three months after the Series D.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Kleiner Perkins",
+            "Redpoint Ventures",
+            "Thrive Capital",
+            "Sequoia Capital",
+            "Founders Fund",
+            "Kaiser Permanente Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "scale-2026",
+          "label": "Scale (May 2026)",
+          "value": "Almost 800 employers and partners, helping more than 2.5 million people; annual revenue approximately $200M, more than doubling for five consecutive years.",
+          "source": "https://garnerhealth.com/blog/ai-will-fix-healthcare-but-it-needs-help",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Cybersecurity company (Garrison Technology Ltd) whose hardware-enforced security (\"hardsec\") technology, including the Garrison ULTRA browser-isolation service, protects government and regulated-industry customers against web-based threats such as ransomware, phishing and malware. Acquired by Everfox in 2024.",
@@ -75339,9 +75655,59 @@
       ],
       "hq_country": "United States",
       "name": "Gather Town",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://gather.town"
+      "website": "https://gather.town",
+      "funding_rounds": [
+        {
+          "id": "gather-town-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-11",
+          "amount": 26000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/03/11/sequoia-capital-puts-millions-of-dollars-into-gather-a-virtual-hq-platform/",
+          "note": "No valuation disclosed. Y Combinator participation documented but no separately announced seed amount sourced.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Index Ventures",
+            "YC Continuity",
+            "Dylan Field",
+            "Jeff Weiner",
+            "Kevin Hartz"
+          ]
+        },
+        {
+          "id": "gather-town-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-11-03",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.livedesignonline.com/b2b-experience/event-tech-funding-latest-updates",
+          "note": "Total funding to date put at $77M, implying about $1M earlier/rounding capital not separately sourced. Database-only valuations excluded.",
+          "lead_investors": [
+            "Sequoia Capital",
+            "Index Ventures"
+          ],
+          "participants": [
+            "Dylan Field",
+            "Next Play Ventures",
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "users-2021",
+          "label": "Users (Mar 2021)",
+          "value": "More than 4 million users by March 2021.",
+          "source": "https://techcrunch.com/2021/03/11/sequoia-capital-puts-millions-of-dollars-into-gather-a-virtual-hq-platform/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "GatherHQ, formerly BeHeard Labs and branded Gather at gatherhq.com, is an AI-powered market research platform that replaces surveys with conversational intelligence. Its AI agent interviews real buyers, ingests existing customer signals and builds a Customer Intelligence Model for each brand, turning findings into reports and marketing content. True Ventures lists it as a portfolio company, and the company is in Y Combinator's Fall 2026 batch, with enterprise customers including Datadog, Fortinet and Socure named on True Ventures' job board.",
@@ -75404,8 +75770,79 @@
       ],
       "hq_country": "United States",
       "name": "Gatsby, Inc.",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.indexventures.com/companies/"
+      "reviewed_at": "2026-12-14",
+      "source": "https://www.indexventures.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "gatsby-2018-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-05-24",
+          "amount": 3800000,
+          "currency": "USD",
+          "source": "https://v1.gatsbyjs.org/blog/2018-05-24-launching-new-gatsby-company/",
+          "note": "Seed syndicate per later Series A summary; Dig Ventures was Ross Mason's vehicle.",
+          "lead_investors": [
+            "Trinity Ventures"
+          ],
+          "participants": [
+            "Mango Capital",
+            "Dig Ventures",
+            "Fathom Capital",
+            "Zack Rosen",
+            "Josh Koenig",
+            "Matt Cheney",
+            "David Strauss"
+          ]
+        },
+        {
+          "id": "gatsby-2019-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-09-26",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/09/26/gatsby-raises-15m-series-a-for-its-modern-web-development-platform/",
+          "note": "Series A led by CRV with existing seed investors participating.",
+          "lead_investors": [
+            "CRV"
+          ],
+          "participants": [
+            "Trinity Ventures",
+            "Mango Capital",
+            "Fathom Capital",
+            "Dig Ventures",
+            "Augusto Marietti",
+            "Scott Belsky"
+          ]
+        },
+        {
+          "id": "gatsby-2020-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-05-27",
+          "amount": 28000000,
+          "currency": "USD",
+          "source": "https://www.nasdaq.com/press-release/gatsby-raises-$28m-in-series-b-funding-to-become-the-way-the-web-is-built-2020-05-27",
+          "note": "Company Business Wire release; conflicting $20M database figure and valuation figures omitted. Priced rounds total $46.8M.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "CRV",
+            "Trinity Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "netlify-acquisition-2023",
+          "label": "Acquired by Netlify",
+          "value": "Netlify acquired Gatsby, announced 1 February 2023, price undisclosed; Gatsby had raised $46.8 million in total.",
+          "source": "https://techcrunch.com/2023/02/01/netlify-acquires-frontend-platform-gatsby/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Gauntlet (Gauntlet Networks, Inc.) is a quantitative risk-management firm for decentralised finance that uses agent-based simulation to stress-test protocols and set risk parameters for lending markets, and now also curates on-chain yield vaults. It has provided risk management to protocols including Aave and Compound and is listed in Coinbase Ventures' portfolio. The company raised a $13.6 million Series A led by Polychain Capital in 2021, a $23.8 million Series B led by Ribbit Capital in March 2022, and a $125 million Series C from SBI Holdings in July 2026.",
@@ -75427,9 +75864,63 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Gauntlet",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.gauntlet.xyz"
+      "website": "https://www.gauntlet.xyz",
+      "funding_rounds": [
+        {
+          "id": "gauntlet-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2021-06",
+          "event_on_source": "https://builtin.com/articles/gauntlet-raises-23m-series-b-1b-valuation-hiring",
+          "amount": 13600000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/gauntlet-raises-23m-series-b-1b-valuation-hiring",
+          "note": "Lead/participants not named in retrieved reputable text; database-only lead omitted. Earlier database-only seed rounds excluded."
+        },
+        {
+          "id": "gauntlet-2022-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-03-14",
+          "amount": 23800000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://cointelegraph.com/news/crypto-quant-firm-gauntlet-valued-at-1b-following-series-b",
+          "note": "Cointelegraph cites Bloomberg reporting for round and valuation.",
+          "lead_investors": [
+            "Ribbit Capital"
+          ],
+          "participants": [
+            "Paradigm",
+            "Polychain Capital"
+          ]
+        },
+        {
+          "id": "gauntlet-2026-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-07-09",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.tradingview.com/news/the_block:4de6a2619094b:0-tarun-chitra-s-gauntlet-raises-125-million-series-c-from-sole-investor-sbi-holdings/",
+          "note": "SBI Holdings sole investor through SBI Holdings USA; valuation undisclosed. Conflicting cumulative totals in secondary write-ups not asserted.",
+          "lead_investors": [
+            "SBI Holdings"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "vault-assets-2026",
+          "label": "Vault assets (Jul 2026)",
+          "value": "Integrated with more than 150 fintechs/institutions and curated over $1.5 billion in supplied assets across its vaults at the Series C announcement.",
+          "source": "https://www.pymnts.com/news/investment-tracker/2026/gauntlet-raises-125-million-to-power-institutional-crypto-vaults/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Gaya (Gaya Technologies, at gaya.ai) is an AI copilot for insurance brokers and agents that automates data entry across carrier portals, raters, agency management systems and documents, capturing client and policy data and autofilling it to speed up insurance quoting. The company pivoted through an earlier car-sharing idea (DriveGaya) and a car-loan refinancing platform (Gayafi) before launching its current broker-automation product, and went through Pear VC's PearX accelerator. Pear lists Gaya as an AI copilot automating data entry for insurance brokers, and StartX's alumni list links the company to gaya.ai.",
@@ -75525,9 +76016,85 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Gem",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.gem.com/"
+      "website": "https://www.gem.com/",
+      "funding_rounds": [
+        {
+          "id": "gem-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2017",
+          "event_on_source": "https://domainnamewire.com/2021/09/29/this-companys-original-name-was-restrictive-so-it-made-a-big-domain-upgrade/",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://domainnamewire.com/2021/09/29/this-companys-original-name-was-restrictive-so-it-made-a-big-domain-upgrade/",
+          "note": "Retrospective trade report: $2M seed months after 2017 launch; exact month/lead not sourced. Consistent with $48M total at Series B.",
+          "participants": [
+            "Y Combinator",
+            "Dropbox co-founders"
+          ]
+        },
+        {
+          "id": "gem-2019-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-03-12",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2019/03/12/1751849/0/en/ZenSourcer-Announces-Rebrand-to-Gem-and-9M-in-Series-A-Funding.html",
+          "note": "Announced with rebrand from ZenSourcer to Gem.",
+          "lead_investors": [
+            "Accel"
+          ]
+        },
+        {
+          "id": "gem-2020-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-07-16",
+          "amount": 37000000,
+          "currency": "USD",
+          "source": "https://www.einpresswire.com/article/521847469/gem-raises-37-million-series-b-led-by-greylock-in-response-to-demand-for-modern-recruiting-solutions",
+          "note": "Total capital raised reached $48M; valuation undisclosed.",
+          "lead_investors": [
+            "Greylock"
+          ],
+          "participants": [
+            "Accel"
+          ]
+        },
+        {
+          "id": "gem-2021-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-09-28",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 1200000000,
+          "valuation_currency": "USD",
+          "source": "https://www.gem.com/blog/series-c",
+          "note": "Total funding $148M per TechCrunch, consistent with earlier rounds.",
+          "lead_investors": [
+            "ICONIQ Growth"
+          ],
+          "participants": [
+            "Greylock",
+            "Accel",
+            "Sapphire Ventures",
+            "Meritech Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "customers-2021",
+          "label": "Customers (Sep 2021)",
+          "value": "Over 800 customers including over 100 unicorns; ARR had tripled over the prior year.",
+          "source": "https://www.gem.com/blog/series-c",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Gem Security built a cloud detection and response (CDR) platform that helps security operations teams detect, investigate and contain cloud-native threats in real time across AWS, Azure, Google Cloud and Kubernetes. The company emerged from stealth in February 2023 with an $11 million seed round led by Team8 and raised a $23 million Series A in September 2023 led by GGV Capital (now Notable Capital). Wiz acquired Gem Security in April 2024 in a deal reported at about $350 million, and its co-founders joined the Wiz executive team.",
@@ -75752,9 +76319,146 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Genies",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://genies.com"
+      "website": "https://genies.com",
+      "funding_rounds": [
+        {
+          "id": "genies-early-funding-combined",
+          "stage": "Early funding (multiple rounds combined)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-12-08",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/12/08/genies/",
+          "note": "TechCrunch: $15M over a few rounds at a valuation over $100M; combined early total, not a single priced round, valuation not exact enough to record.",
+          "participants": [
+            "NEA",
+            "Foundation Capital",
+            "Box Group",
+            "Great Oaks",
+            "Lerer Ventures",
+            "Trinity Ventures",
+            "CAA Ventures",
+            "Management 360",
+            "Thomas Tull",
+            "Russell Westbrook",
+            "Joe Montana",
+            "Shawn Mendes",
+            "Cameron Dallas",
+            "Jake Paul"
+          ]
+        },
+        {
+          "id": "genies-2018-funding",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-11-19",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/11/19/genies-avatars/",
+          "note": "TechCrunch calls it $10M more; no lead or stage label asserted.",
+          "participants": [
+            "NEA",
+            "Tull Co.",
+            "Sean Rad",
+            "Jared Morgenstern",
+            "Tony Robbins",
+            "Carmelo Anthony",
+            "Kyrie Irving",
+            "Richard Sherman",
+            "A$AP Rocky",
+            "Offset",
+            "The Chainsmokers",
+            "50 Cent"
+          ]
+        },
+        {
+          "id": "genies-2019-funding",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-06-11",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2019/06/12/genies-gets-15m-wish/",
+          "note": "Forbes headline described Breyer and Tull as leading. Not relabelled Series A from databases, whose stage/amount variants conflict with press announcements.",
+          "lead_investors": [
+            "Jim Breyer",
+            "Thomas Tull"
+          ],
+          "participants": [
+            "Tull Investment Group",
+            "L Catterton",
+            "NEA",
+            "Yoshiki",
+            "Victor Oladipo"
+          ]
+        },
+        {
+          "id": "genies-2020-bandai-namco-strategic",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "event_on": "2020-11",
+          "event_on_source": "https://gamesbeat.com/page/2/?s=Bandai+Namco",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://gamesbeat.com/page/2/?s=Bandai+Namco",
+          "note": "Bandai Namco strategic investment alongside Tokyo/Asia expansion alliance announced Nov 2020.",
+          "lead_investors": [
+            "Bandai Namco Entertainment"
+          ]
+        },
+        {
+          "id": "genies-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-05-03",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/05/03/avatar-startup-genies-scores-65-million-in-funding-round-led-by-mary-meekers-bond/",
+          "note": "Valuation undisclosed; database figures excluded.",
+          "lead_investors": [
+            "Bond"
+          ],
+          "participants": [
+            "NEA",
+            "Breyer Capital",
+            "Tull Investment Group",
+            "NetEase",
+            "Dapper Labs",
+            "Coinbase Ventures"
+          ]
+        },
+        {
+          "id": "genies-2022-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-04-12",
+          "amount": 150000000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.silverlake.com/genies-raises-150-million-series-c-led-by-silver-lake-at-a-1-billion-valuation-to-build-avatar-ecosystem-tools-for-web3/",
+          "note": "Release says $100M raised before this round, which does not cleanly reconcile with summing earlier announced increments; totals contested, not summed.",
+          "lead_investors": [
+            "Silver Lake"
+          ],
+          "participants": [
+            "BOND",
+            "NEA",
+            "Tamarack Global"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "unity-partnership-2025",
+          "label": "Unity partnership",
+          "value": "Announced 2025-07-10 a Unity partnership bringing its Smart Avatar Framework and UGC tools to the Unity Asset Store/Editor.",
+          "source": "https://genies.com/blog/genies-x-unity-unlocking-the-future-of-ai-avatars-and-game-creation",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Genius, founded as Rap Genius, is a digital media company whose website is a crowdsourced database of song lyrics and other texts, with user-provided annotations and interpretations. Andreessen Horowitz invested $15 million in the company in 2012, and it raised a further $40 million round and rebranded from Rap Genius to Genius in 2014. Genius Media was acquired by MediaLab in September 2021 in an $80 million deal, and genius.com continues to operate under the Genius brand.",
@@ -75776,9 +76480,83 @@
       "hq_city": "Brooklyn",
       "hq_country": "United States",
       "name": "Genius",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://genius.com"
+      "website": "https://genius.com",
+      "funding_rounds": [
+        {
+          "id": "genius-2011-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2011-08-25",
+          "amount": 1800000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/technology/the-history-of-rap-genius-from-rap-lyrics-blog-to-annotation-powerhouse",
+          "note": "As Rap Genius; Y Combinator Summer 2011 cohort, no separate priced YC amount recorded.",
+          "lead_investors": [
+            "Betaworks"
+          ]
+        },
+        {
+          "id": "genius-2012-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-10-03",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/10/03/andreessen-horowitz-iinvests-15-million-in-rap-genius/",
+          "note": "As Rap Genius.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Alexis Ohanian",
+            "AF Square"
+          ]
+        },
+        {
+          "id": "genius-2014-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-07-11",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/07/11/just-genius/",
+          "note": "Valuation reported only as under $1B; rumoured ~$400M not used.",
+          "lead_investors": [
+            "Dan Gilbert"
+          ],
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "genius-2018-venture",
+          "stage": "Venture round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-03-06",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.digitalmusicnews.com/2018/03/06/genius-raises-15-million/",
+          "note": "No series letter announced. Recorded rounds total $71.8M vs $71.9M cumulative in contemporary reporting; later ~$77-79M totals not reconciled to an announced round.",
+          "lead_investors": [
+            "Everblue"
+          ],
+          "participants": [
+            "Dan Gilbert",
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "medialab-acquisition-2021",
+          "label": "Acquired by MediaLab",
+          "value": "MediaLab acquired Genius in September 2021 for a reported $80 million.",
+          "source": "https://www.musicbusinessworldwide.com/genius-acquired-for-80m-by-medialab/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Genki Robotics is a humanoid robotics company developing robotic systems that combine intelligence, dexterity and resilience for public safety, urban maintenance and other mission-driven environments, applying physical AI to practical applications. The company operated in stealth for most of its first year and showed its first full-size biped humanoid publicly in November 2026. It raised a seed round of about $50 million in 2025 from investors including Andreessen Horowitz, DCM, AMD, Incubate Fund and X&, and closed a Series A round in April 2026.",
@@ -75815,9 +76593,163 @@
       ],
       "hq_country": "United States",
       "name": "Genome Medical",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.genomemedical.com"
+      "website": "https://www.genomemedical.com",
+      "funding_rounds": [
+        {
+          "id": "genome-medical-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2016",
+          "event_on_source": "https://www.kpventures.com/genome-medical-collects-more-than-23-mln/",
+          "amount_text": "Undisclosed",
+          "source": "https://www.kpventures.com/genome-medical-collects-more-than-23-mln/",
+          "note": "Canaan-led seed; amount not stated in primary reporting and database splits conflict, so no numeric amount recorded.",
+          "lead_investors": [
+            "Canaan Partners"
+          ]
+        },
+        {
+          "id": "genome-medical-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2017-05",
+          "event_on_source": "https://www.prnewswire.com/news-releases/genome-medical-ceo-to-speak-at-bio-2017-300470015.html",
+          "amount_text": "Undisclosed (contested)",
+          "source": "https://www.prnewswire.com/news-releases/genome-medical-ceo-to-speak-at-bio-2017-300470015.html",
+          "note": "Canaan-led Series A; reported $12M may be cumulative seed-plus-Series A, so amount omitted as contested.",
+          "lead_investors": [
+            "Canaan Partners"
+          ],
+          "participants": [
+            "Illumina Ventures",
+            "HealthInvest Equity Partners",
+            "Flywheel Ventures"
+          ]
+        },
+        {
+          "id": "genome-medical-2018-series-a1",
+          "stage": "Series A-1",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-01-05",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/07/04/genome-medical-grows-series-b-37m/",
+          "note": "Primary release said cumulative financing exceeded $23M after this round; $11M supported by Global Venturing and Manatt summary.",
+          "lead_investors": [
+            "GE Ventures"
+          ],
+          "participants": [
+            "Kaiser Permanente Ventures",
+            "Illumina Ventures",
+            "Canaan Partners"
+          ]
+        },
+        {
+          "id": "genome-medical-2019-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-06-11",
+          "amount": 23000000,
+          "currency": "USD",
+          "source": "https://echohealthventures.com/news/genome-medical-raises-23-million-in-series-b-financing-to-advance-the-adoption-of-genomics-in-everyday-medical-care/",
+          "note": "With the 2020 extension, extended Series B totalled $37M.",
+          "lead_investors": [
+            "Echo Health Ventures"
+          ],
+          "participants": [
+            "LRVHealth",
+            "Casdin Capital",
+            "Perceptive Advisors",
+            "Manatt Venture Fund",
+            "Dreamers Fund",
+            "Canaan Partners",
+            "GE Ventures",
+            "Illumina Ventures",
+            "Kaiser Permanente Ventures",
+            "HealthInvest Equity Partners"
+          ]
+        },
+        {
+          "id": "genome-medical-2020-series-b-extension",
+          "stage": "Series B extension",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-07-01",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://medcitynews.com/2020/07/telegenomics-startup-genome-medical-raises-another-14m/",
+          "note": "Extension to the 2019 Series B, not a separate full Series B.",
+          "lead_investors": [
+            "Samsung Catalyst Fund"
+          ],
+          "participants": [
+            "Randy Scott",
+            "Canaan Partners",
+            "Illumina Ventures",
+            "Echo Health Ventures",
+            "Perceptive Advisors",
+            "LRVHealth",
+            "Kaiser Permanente Ventures",
+            "Avestria Ventures",
+            "Casdin Capital",
+            "HealthInvest Equity Partners",
+            "Revelation Partners",
+            "Dreamers Fund",
+            "Flywheel Ventures",
+            "Manatt Ventures"
+          ]
+        },
+        {
+          "id": "genome-medical-2021-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-08-30",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210830005116/en/Genome-Medical-Announces-Acquisition-of-GeneMatters-and-Closing-of-%2460-Million-Series-C-Financing",
+          "note": "Announced alongside GeneMatters acquisition.",
+          "lead_investors": [
+            "Casdin Capital"
+          ],
+          "participants": [
+            "GV",
+            "Amgen Ventures",
+            "Perceptive Advisors",
+            "Canaan Partners",
+            "Kaiser Permanente Ventures",
+            "Illumina Ventures",
+            "LRVHealth",
+            "Echo Health Ventures",
+            "Revelation Partners",
+            "HealthInvest Equity Partners",
+            "Avestria Ventures",
+            "Flywheel Ventures",
+            "Dreamers Fund",
+            "Blue Ivy Ventures"
+          ]
+        },
+        {
+          "id": "genome-medical-2024-equity",
+          "stage": "Equity financing",
+          "stage_normalised": "Unknown",
+          "event_on": "2024-09",
+          "event_on_source": "https://news.crunchbase.com/health-wellness-biotech/genetic-testing-hits-misses-23andme-billiontoone/",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/health-wellness-biotech/genetic-testing-hits-misses-23andme-billiontoone/",
+          "note": "Crunchbase News reported $75M fresh equity from a September 2024 securities filing; database Series D label and precise figure not used, lead undisclosed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "genematters-acquisition-2021",
+          "label": "Acquired GeneMatters",
+          "value": "Announced August 2021 acquisition of GeneMatters, a telehealth genetic-counselling and software company, alongside its Series C.",
+          "source": "https://www.businesswire.com/news/home/20210830005116/en/Genome-Medical-Announces-Acquisition-of-GeneMatters-and-Closing-of-%2460-Million-Series-C-Financing",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Genomics Medicine Ireland (GMI) was a life sciences company building a large-scale population genomics research platform in Ireland, examining the relationship between genetics, health and disease, with a goal of enrolling 400,000 volunteers for whole genome sequencing. GMI raised a $40 million Series A round in October 2016 from backers including Google Ventures. In November 2018 GMI was acquired by WuXi NextCODE and became its Irish subsidiary, later operating as Genuity Science Ireland.",
@@ -75915,8 +76847,32 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Geologie",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.rackhouse.vc/portfolio"
+      "reviewed_at": "2026-12-14",
+      "source": "https://www.rackhouse.vc/portfolio",
+      "funding_rounds": [
+        {
+          "id": "geologie-2022-growth-debt",
+          "stage": "Growth funding (debt)",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-04-12",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://investor.wedbush.com/wedbush/article/bizwire-2022-4-12-liquidity-group-continues-to-utilize-its-fintech-machine-learning-tech-to-fund-geologie-with-5-million-with-a-24-hour-term-sheet",
+          "note": "Debt/growth facility from Liquidity Group, not priced equity. No priced equity round amount found in reputable sources; earlier equity remains undisclosed, so this is not total equity raised.",
+          "lead_investors": [
+            "Liquidity Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "megalabs-acquisition-2025",
+          "label": "Acquired by Megalabs USA",
+          "value": "Megalabs USA acquired Regimen, Inc. (dba Geologie) in March 2025 for undisclosed terms; Clear System had recently expanded into more than 900 Target stores.",
+          "source": "https://www.rwbaird.com/transactions/investment-banking/dealcard/6667/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Getable, originally launched as Rentcycle, was a San Francisco rental marketplace that pivoted to focus on construction tools and equipment, offering contractors a mobile app to order, manage and track rentals from equipment suppliers. It raised a $1.4 million seed round that included Andreessen Horowitz, a further $1.8 million financing in 2013, and $5 million in February 2015 led by The Social+Capital Partnership. The original business later ceased operating and its app and website had disappeared by 2017.",
