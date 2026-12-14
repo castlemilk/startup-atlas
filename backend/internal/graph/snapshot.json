@@ -32321,6 +32321,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:jenny-rolland",
+      "canonical_id": "person:jenny-rolland",
+      "aliases": [],
+      "kind": "person",
+      "name": "Jenny Rolland",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:jens-schroer",
       "canonical_id": "person:jens-schroer",
       "aliases": [],
@@ -56075,6 +56086,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:robyn-ohehir",
+      "canonical_id": "person:robyn-ohehir",
+      "aliases": [],
+      "kind": "person",
+      "name": "Robyn O’Hehir",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:rocky-duan",
       "canonical_id": "person:rocky-duan",
       "aliases": [],
@@ -58651,6 +58673,17 @@
       "website": "",
       "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/sara-du.png",
       "logo_source": "https://www.8vc.com/fellows/sara-du"
+    },
+    {
+      "id": "person:sara-prickett",
+      "canonical_id": "person:sara-prickett",
+      "aliases": [],
+      "kind": "person",
+      "name": "Sara Prickett",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
     },
     {
       "id": "person:sara-teare",
@@ -290679,6 +290712,83 @@
       }
     },
     {
+      "from": "person:jenny-rolland",
+      "to": "person:robyn-ohehir",
+      "kind": "co_founder",
+      "description": "Co-founder of Aravax",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "startup_id": "startup:aravax",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:jenny-rolland",
+      "to": "person:sara-prickett",
+      "kind": "co_founder",
+      "description": "Co-founder of Aravax",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "startup_id": "startup:aravax",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:jenny-rolland",
+      "to": "startup:aravax",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:jens-schroer",
       "to": "person:trued-holmquist",
       "kind": "co_founder",
@@ -372823,6 +372933,57 @@
       }
     },
     {
+      "from": "person:robyn-ohehir",
+      "to": "person:sara-prickett",
+      "kind": "co_founder",
+      "description": "Co-founder of Aravax",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "startup_id": "startup:aravax",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:robyn-ohehir",
+      "to": "startup:aravax",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:rocky-duan",
       "to": "person:tianhao-zhang",
       "kind": "co_founder",
@@ -379969,6 +380130,31 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://www.globenewswire.com/news-release/2026/09/24/3368344/0/en/ando-launches-agent-native-messaging-platform-announces-20-million-seed.html",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:sara-prickett",
+      "to": "startup:aravax",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.monash.edu/news/articles/new-peanut-allergy-treatment-now-in-clinical-trials2",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
