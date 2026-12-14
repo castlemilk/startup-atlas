@@ -1740,6 +1740,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://constructor.com/blog'},
     {'id': 'contentful-news', 'name': 'Contentful',
      'url': 'https://www.contentful.com/blog/category/news/'},
+    # Seventy-eighth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Continua's blog archive (blog.continua.ai/archive)
+    # is its dated first-party article index, leading
+    # with 3 Jun 2026 'Introducing Wheelie!', 9 Apr 2026
+    # 'The LoCoMo "Fair Fight"' and 26 Mar 2026
+    # 'Agentic Testing Will Save You' (the blog root
+    # renders no post listing in fetched text, so the
+    # archive is registered). Contraline's news listing
+    # (contraline.com/news) carries its dated releases,
+    # leading with 4 Feb 2026 Population Council NES/T
+    # licence, 8 Jun 2025 'Why Men Want Different Male
+    # Contraceptives' and 20 May 2025 AUA Innovation
+    # Nexus award. Checked in this pass and deliberately
+    # not added: Control4 (press room is an undated
+    # case-study listing, not dated releases; its blog
+    # is consumer home-automation tips) and Convercent
+    # (no website in the corpus to verify a first-party
+    # listing against).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'continua-news', 'name': 'Continua',
+     'url': 'https://blog.continua.ai/archive'},
+    {'id': 'contraline-news', 'name': 'Contraline',
+     'url': 'https://www.contraline.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
