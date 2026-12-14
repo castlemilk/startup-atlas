@@ -1459,6 +1459,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://cohere.com/newsroom'},
     {'id': 'cohesity-news', 'name': 'Cohesity',
      'url': 'https://www.cohesity.com/newsroom/news/'},
+    # Sixty-eighth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # CoinDCX's Announcements archive (coindcx.com/
+    # blog/announcements) is a dated first-party
+    # listing of the latest news from CoinDCX,
+    # current to 11 Dec 2026. Coinflow's blog
+    # listing (coinflow.cash/blog/all) is a dated
+    # first-party listing current to 11 Dec 2026,
+    # carrying News-tagged company announcements
+    # (Versine powering, Chicago Innovation Award,
+    # Coinflow Spend launch). Checked in this pass
+    # and deliberately not added: Coho Data and
+    # Coily have no website in research data;
+    # Cohort (getcohort.com) has no first-party news
+    # listing; Coin Metrics has research/status
+    # pages but no newsroom listing; Coin98's and
+    # Coinfeeds' blogs are general crypto market
+    # content, not company news listings; Coinbase
+    # and CoinJar are already in the registry.
+    # Candidates from these sources stay
+    # review-only and unattributed until article
+    # evidence matches, per the existing frontier
+    # tests.
+    {'id': 'coindcx-news', 'name': 'CoinDCX',
+     'url': 'https://coindcx.com/blog/announcements'},
+    {'id': 'coinflow-news', 'name': 'Coinflow',
+     'url': 'https://coinflow.cash/blog/all'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
