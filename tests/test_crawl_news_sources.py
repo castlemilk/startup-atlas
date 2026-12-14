@@ -1566,6 +1566,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://comanchebiopharma.com/news-and-events'},
     {'id': 'comma-ai-news', 'name': 'comma.ai',
      'url': 'https://blog.comma.ai/'},
+    # Seventy-second #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Common Fabric's Notebook listing
+    # (commonfabric.com/notes/) carries its dated
+    # first-party essays — 21 Oct 2026 'Fail small to
+    # reach further', 17 Sep 2026 'Inverting the
+    # physics of trust'. Commonwealth's blog
+    # (blog.common.xyz, a subdomain of its corpus
+    # website common.xyz) is its dated first-party
+    # listing, current to the Mar 2026 Postcoins and
+    # MCP-integration announcements. Checked in this
+    # pass and deliberately not added: Command Zero
+    # (cmdzero.io, checked slice 71) and Communion
+    # (communion.games) have no own-domain news/blog
+    # listing; CommandK, Common, Common Room, Common
+    # Sense Machines and Community Gaming have no
+    # website in the corpus; CommerceIQ's press page
+    # (commerceiq.ai/press-news) mixes undated
+    # third-party coverage with its own releases, so
+    # it is not a clean first-party listing.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'common-fabric-news', 'name': 'Common Fabric',
+     'url': 'https://commonfabric.com/notes/'},
+    {'id': 'commonwealth-news', 'name': 'Commonwealth',
+     'url': 'https://blog.common.xyz/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
