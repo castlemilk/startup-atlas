@@ -1435,6 +1435,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.coderabbit.ai/newsroom'},
     {'id': 'codesignal-news', 'name': 'CodeSignal',
      'url': 'https://codesignal.com/newsroom/press-releases/'},
+    # Sixty-seventh #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cohere's Newsroom (cohere.com/newsroom) is a
+    # first-party recent-company-news listing, leading
+    # with its AISLE/cubic acquisition expansion and
+    # carrying its Aleph Alpha agreement announcement.
+    # Cohesity's News listing (cohesity.com/newsroom/
+    # news/) is a dated first-party press-release
+    # listing, current to its 8 Dec 2026 Photon release.
+    # Checked in this pass and deliberately not added:
+    # Codex (codex.xyz) shows a blog heading but no
+    # clean indexed news listing; Codi, Cofactory,
+    # CoFiX and Cognosys have no website in research
+    # data; Codified's blog is thought-leadership with
+    # no news category; Coherence Neuro has no
+    # first-party news listing. Candidates from these
+    # sources stay review-only and unattributed until
+    # article evidence matches, per the existing
+    # frontier tests.
+    {'id': 'cohere-news', 'name': 'Cohere',
+     'url': 'https://cohere.com/newsroom'},
+    {'id': 'cohesity-news', 'name': 'Cohesity',
+     'url': 'https://www.cohesity.com/newsroom/news/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
