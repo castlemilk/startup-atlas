@@ -1382,6 +1382,35 @@ ADDED_NEWSROOMS = [
      'url': 'https://withclutch.com/press-releases/'},
     {'id': 'coactive-ai-news', 'name': 'Coactive AI',
      'url': 'https://www.coactive.ai/blog-category/news'},
+    # Sixty-fifth #82 expansion, verified live on 2026-12-14
+    # (UTC) on the companies' own domains: Code Climate's
+    # Company Updates blog category
+    # (codeclimate.com/blog-category/company-updates) is a
+    # first-party listing leading with its enterprise/SEI
+    # shift and CEO/Qlty spin-out announcements.
+    # Codecademy's News and events blog category
+    # (codecademy.com/resources/blog/category/news) carries
+    # its latest company news, product launches and events,
+    # dated, most recent 02/03/2026 and 01/20/2026 entries.
+    # Checked in this pass and deliberately not added:
+    # Cobblestone Labs has no website in research data;
+    # Cobl's blog is comparison/guide content with no news
+    # category; Coco and Coco and Breezy publish no
+    # first-party news listing; Cocoon's blog is
+    # product-update content with launch releases via
+    # Business Wire; Coda's blog mixes company, product and
+    # maker content with no clean news listing (now
+    # Superhuman Docs); Codat's resources mix insights and
+    # its docs updates are product/engineering; Code
+    # (getcode.com) is retired, team moved to Flipcash, no
+    # listing; Code States publishes no first-party news
+    # listing. Candidates from these sources stay
+    # review-only and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'code-climate-news', 'name': 'Code Climate',
+     'url': 'https://codeclimate.com/blog-category/company-updates'},
+    {'id': 'codecademy-news', 'name': 'Codecademy',
+     'url': 'https://www.codecademy.com/resources/blog/category/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
