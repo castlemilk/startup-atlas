@@ -1254,3 +1254,20 @@ published link and keep founder, other organisation, and unknown roles
 separate. This does not visit social destinations or authorize new links.
 The saved Bugcrowd, Emesent and Amber Electric fixture includes existing
 X, YouTube and LinkedIn controls alongside the recovered profile routes.
+
+### Triage missing startup logos and founders
+
+The crawl gap report includes a separate `company_profile_intake` worklist when using the
+committed startup research and seed files. It pairs graph startup IDs with logo-reference
+and sourced founder-link gaps, prioritizes companies missing both, and separates matching
+approved seeds from companies still needing website or seed review. A website in the graph
+is a research lead, not approval: the seed host must match the reviewed startup website.
+An approved host mismatch blocks the existing company-profile batch; an invalid seed
+file is reported as unverified, not as zero eligible companies.
+
+For a pinned published graph, use `--graph` and `--catalogue-revision` with research and
+seed inputs from that same revision. Specify `--company-profile-seeds` when supplying
+a custom `--research` file. Read `company_profile_intake.queue` in the JSON artifact
+and use asset/research review before acting. The report neither starts crawls nor clears
+a logo or portrait for reuse, tests image rendering, changes existing coverage totals,
+or claims a company has no founders.
