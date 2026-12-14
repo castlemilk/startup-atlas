@@ -1950,6 +1950,32 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.cowboyspace.com/news'},
     {'id': 'crash-override-news', 'name': 'Crash Override',
      'url': 'https://crashoverride.com/blog/'},
+    # Eighty-fifth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # CREATE Medicines has no /news page (404); its
+    # nav 'News' points to the dated press-release
+    # listing on its homepage
+    # (createmedicines.com/#news), leading with
+    # 6 Nov 2026 Jefferies meetings, 27 Oct 2026
+    # APLAR workshop and 28 Aug 2026 WestGene
+    # collaboration. Creatio's News and Events
+    # listing (creatio.com/company/news) is its
+    # dated first-party index, leading with 10 Dec
+    # 2026 AI Summit New York, 9 Dec 2026 GITEX
+    # Global and 9 Dec 2026 QKS Group Leader.
+    # Checked and not added: Crater Studios (press
+    # page is a static press kit, no dated listing),
+    # Createra, Creative Juice and CreativeLive
+    # (no corpus website).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'create-medicines-news',
+     'name': 'CREATE Medicines',
+     'url': 'https://createmedicines.com/#news'},
+    {'id': 'creatio-news', 'name': 'Creatio',
+     'url': 'https://www.creatio.com/company/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
