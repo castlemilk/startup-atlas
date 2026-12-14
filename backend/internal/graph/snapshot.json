@@ -15955,6 +15955,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:christophe-bacon",
+      "canonical_id": "person:christophe-bacon",
+      "aliases": [],
+      "kind": "person",
+      "name": "Christophe Bacon",
+      "source": "https://five-whys.com/company/",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:christophe-bisciglia",
       "canonical_id": "person:christophe-bisciglia",
       "aliases": [],
@@ -17845,6 +17856,17 @@
           "reviewed_at": "2026-12-03"
         }
       ]
+    },
+    {
+      "id": "person:daniel-beltran",
+      "canonical_id": "person:daniel-beltran",
+      "aliases": [],
+      "kind": "person",
+      "name": "Daniel Beltrán",
+      "source": "https://www.a0x.co/corporate",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
     },
     {
       "id": "person:daniel-bernardez",
@@ -30898,6 +30920,17 @@
       "logo_source": ""
     },
     {
+      "id": "person:jared-king",
+      "canonical_id": "person:jared-king",
+      "aliases": [],
+      "kind": "person",
+      "name": "Jared King",
+      "source": "https://www.withacclaim.com/company/team",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
       "id": "person:jared-quincy-davis",
       "canonical_id": "person:jared-quincy-davis",
       "aliases": [],
@@ -43507,6 +43540,17 @@
       "kind": "person",
       "name": "Matt Shobe",
       "source": "https://en.wikipedia.org/wiki/FeedBurner",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:matt-teumer",
+      "canonical_id": "person:matt-teumer",
+      "aliases": [],
+      "kind": "person",
+      "name": "Matt Teumer",
+      "source": "https://www.withacclaim.com/company/team",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -66708,6 +66752,17 @@
       "kind": "person",
       "name": "Vasco Alexandre",
       "source": "https://www.hexa.com/blog/news/dotfile-ef-21-raises-eu2-5m-to-build-the-modern-compliance-operating-system-for-fintech",
+      "website": "",
+      "logo": "",
+      "logo_source": ""
+    },
+    {
+      "id": "person:vasily-malanin",
+      "canonical_id": "person:vasily-malanin",
+      "aliases": [],
+      "kind": "person",
+      "name": "Vasily Malanin",
+      "source": "https://five-whys.com/company/",
       "website": "",
       "logo": "",
       "logo_source": ""
@@ -215390,6 +215445,57 @@
       }
     },
     {
+      "from": "person:christophe-bacon",
+      "to": "person:vasily-malanin",
+      "kind": "co_founder",
+      "description": "Co-founder of 5.Y",
+      "source": "https://five-whys.com/company/",
+      "startup_id": "startup:5-y",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:christophe-bacon",
+      "to": "startup:5-y",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://five-whys.com/company/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:christophe-bisciglia",
       "to": "person:jeff-hammerbacher",
       "kind": "co_founder",
@@ -224298,6 +224404,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:daniel-beltran",
+      "to": "startup:a0x",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.a0x.co/corporate",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -284673,6 +284804,57 @@
       }
     },
     {
+      "from": "person:jared-king",
+      "to": "person:matt-teumer",
+      "kind": "co_founder",
+      "description": "Co-founder of Acclaim",
+      "source": "https://www.withacclaim.com/company/team",
+      "startup_id": "startup:acclaim",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:jared-king",
+      "to": "startup:acclaim",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.withacclaim.com/company/team",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
       "from": "person:jared-quincy-davis",
       "to": "startup:mithril-formerly-foundry",
       "kind": "founded",
@@ -332735,6 +332917,31 @@
         "sources": 1,
         "source_types": [
           "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:matt-teumer",
+      "to": "startup:acclaim",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.withacclaim.com/company/team",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
         ],
         "agreement": false,
         "inferred": false
@@ -400676,6 +400883,31 @@
         "valid_from": null,
         "valid_to": null,
         "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:vasily-malanin",
+      "to": "startup:5-y",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://five-whys.com/company/",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.6,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "primary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "unknown",
         "superseded_by": null
       }
     },
