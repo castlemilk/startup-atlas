@@ -1828,6 +1828,39 @@ ADDED_NEWSROOMS = [
      'url': 'https://cortea.ai/blog'},
     {'id': 'cotool-news', 'name': 'Cotool',
      'url': 'https://www.cotool.ai/blog'},
+    # Eighty-first #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Counsel Health's newsroom listing
+    # (counselhealth.com/newsroom) is its dated
+    # first-party press index, leading with 17 Nov
+    # 2026 'Rethinking the economics of AI-native
+    # primary care: An ROI analysis', 10 Nov 2026
+    # 'Oura to acquire Counsel Health' and 27 Oct
+    # 2026 GLP-1 weight management launch. Courier's
+    # product-news listing
+    # (courier.com/blog/tag/product-news) is its
+    # dated first-party release index (48 articles;
+    # the main /blog mixes SEO guides, cf. Contentful
+    # news category slice 77), leading with 10 Dec
+    # 2026 'Holiday product updates', 2 Dec 2026
+    # 'Direct Connect for WhatsApp' and 19 Nov 2026
+    # 'Feedback API'.
+    # Checked in this pass and deliberately not
+    # added: Cotopaxi (Common Thread archive is
+    # undated consumer stories; UK subdomain
+    # blogs/news is regional gift guides — no dated
+    # first-party news listing on the corpus
+    # domain); CounterCurrent (no news/blog listing
+    # found; coverage is third-party/LinkedIn);
+    # Couple, Coupleness (no website in the corpus).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'counsel-health-news', 'name': 'Counsel Health',
+     'url': 'https://www.counselhealth.com/newsroom'},
+    {'id': 'courier-news', 'name': 'Courier',
+     'url': 'https://www.courier.com/blog/tag/product-news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
