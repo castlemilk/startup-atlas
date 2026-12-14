@@ -75376,9 +75376,60 @@
         }
       ],
       "name": "Galxe",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://galxe.com"
+      "website": "https://galxe.com",
+      "funding_rounds": [
+        {
+          "id": "galxe-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2021-05",
+          "event_on_source": "https://www.chaincatcher.com/en/article/2070043",
+          "amount_text": "Undisclosed",
+          "source": "https://www.chaincatcher.com/en/article/2070043",
+          "note": "Seed completed in May 2021 as Project Galaxy; amount not disclosed in the source. Separate from, and prior to, the January 2022 round.",
+          "participants": [
+            "Multicoin Capital",
+            "Divergence Ventures",
+            "Blockchain.com Ventures",
+            "IOSG Ventures"
+          ]
+        },
+        {
+          "id": "galxe-2022-funding-round",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-01-25",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2022/01/25/decentralized-data-sharing-network-project-galaxy-raises-10m",
+          "note": "Announced as Project Galaxy; CoinDesk does not label the stage (databases call it Series A, not relied on here), so normalised as Unknown. No valuation disclosed.",
+          "lead_investors": [
+            "Multicoin Capital",
+            "Dragonfly Capital"
+          ]
+        },
+        {
+          "id": "galxe-2022-token-sale",
+          "stage": "CoinList token sale",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-02-17",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://blog.coinlist.co/announcing-the-galaxy-token-sale-on-coinlist/",
+          "note": "Public token sale, not an equity round: 10,000,000 GAL offered at $1.50 from 17 February 2022, implying $15M gross if fully sold; recorded separately from the $10M private round."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "rebranded-2022",
+          "label": "Rebrand",
+          "value": "Project Galaxy announced on 6 September 2022 that it was changing its name and logo to Galxe.",
+          "source": "https://pandaily.com/from-project-galaxy-to-galxe-rebranding-and-evolving/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Galxyz is an education-technology company that built Blue Apprentice, an intergalactic science-adventure game for tablets, smartphones and the web that teaches the K-12 science curriculum aligned to the Next Generation Science Standards, developed in partnership with the New York Academy of Sciences. It was founded by Chegg and Kno co-founder Osman Rashid and backed by Andreessen Horowitz, Relay Ventures and Emerson Collective. It is unrelated to the Web3 platform Galxe.",
@@ -77055,9 +77106,105 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Gensyn",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.gensyn.ai"
+      "website": "https://www.gensyn.ai",
+      "funding_rounds": [
+        {
+          "id": "gensyn-2021-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "event_on": "2021",
+          "event_on_source": "https://techcrunch.com/2022/03/21/gensyn-applies-a-token-to-distributed-computing-for-ai-developers-raises-6-5m/",
+          "amount": 1100000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/03/21/gensyn-applies-a-token-to-distributed-computing-for-ai-developers-raises-6-5m/",
+          "note": "Previously unannounced 2021 pre-seed, disclosed alongside the seed in March 2022; distinct from the seed, not a tranche of it.",
+          "lead_investors": [
+            "7percent Ventures",
+            "Counterview Capital"
+          ],
+          "participants": [
+            "Entrepreneur First",
+            "id4 Ventures"
+          ]
+        },
+        {
+          "id": "gensyn-2022-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-03-21",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/03/21/gensyn-applies-a-token-to-distributed-computing-for-ai-developers-raises-6-5m/",
+          "note": "Seed announced March 2022; cumulative with the $1.1M pre-seed was $7.6M at announcement.",
+          "lead_investors": [
+            "Eden Block"
+          ],
+          "participants": [
+            "Galaxy Digital",
+            "Maven 11",
+            "CoinFund",
+            "Hypersphere",
+            "Zee Prime"
+          ]
+        },
+        {
+          "id": "gensyn-2023-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-06-11",
+          "amount": 43000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2023/06/11/blockchain-based-ai-compute-protocol-gensyn-closes-43m-series-a-funding-round-led-by-a16z",
+          "note": "No valuation disclosed; company said cumulative raised exceeded $50M after this round.",
+          "lead_investors": [
+            "a16z crypto"
+          ],
+          "participants": [
+            "CoinFund",
+            "Canonical Crypto",
+            "Protocol Labs",
+            "Eden Block"
+          ]
+        },
+        {
+          "id": "gensyn-2025-venture-round",
+          "stage": "Venture round",
+          "stage_normalised": "Unknown",
+          "event_on": "2025-10",
+          "event_on_source": "https://www.theblock.co/news/business/2026-04-22-a16z-crypto-gensyn-delphi-ai-settled-information-markets-platform-398419",
+          "amount": 16700000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.theblock.co/news/business/2026-04-22-a16z-crypto-gensyn-delphi-ai-settled-information-markets-platform-398419",
+          "note": "October 2025 venture round disclosed retrospectively by co-founder Ben Fielding in April 2026; $1B is a reported fully diluted token valuation, not a confirmed equity post-money valuation.",
+          "lead_investors": [
+            "a16z crypto"
+          ]
+        },
+        {
+          "id": "gensyn-2025-token-sale",
+          "stage": "AI token public sale",
+          "stage_normalised": "Unknown",
+          "event_on": "2025-12",
+          "event_on_source": "https://www.theblock.co/news/business/2026-04-22-a16z-crypto-gensyn-delphi-ai-settled-information-markets-platform-398419",
+          "amount": 11700000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/business/2026-04-22-a16z-crypto-gensyn-delphi-ai-settled-information-markets-platform-398419",
+          "note": "Token sale, not an equity round: $16.14M in commitments but $11.7M in proceeds after refunds per the co-founder; amount recorded is net proceeds. Cumulative total reported as over $78M including this sale."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2020-london",
+          "label": "Founded",
+          "value": "Gensyn was founded in 2020 in London by Ben Fielding and Harry Grieve to build a decentralised deep-learning compute network.",
+          "source": "https://www.goodwinlaw.com/en/news-and-events/news/2023/06/announcements-technology-gensyn-completes",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Geologie is a direct-to-consumer personalised skincare brand, founded as a men's skincare line, that matches customers to dermatologist-developed routines through a diagnostic quiz and later expanded into haircare, body care and retail distribution including Target. Liquidity Group provided $5 million in growth funding in April 2022. In March 2025 Geologie was acquired by Megalabs North America, with the brand continuing to operate under its new owner.",
@@ -77601,7 +77748,48 @@
       "founded_year": 2023,
       "website": "https://gitbutler.com",
       "source": "https://a16z.com/investment-list/",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-14",
+      "funding_rounds": [
+        {
+          "id": "gitbutler-2023-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "event_on": "2023",
+          "event_on_source": "https://fly.vc/portfolio",
+          "amount_text": "Undisclosed",
+          "source": "https://fly.vc/portfolio",
+          "note": "Amount not disclosed by Fly Ventures; GitButler's Series A post calls Fly Ventures and A Capital its lead seed investors, so this inception round is recorded once only. Database-reported seed amounts excluded as unverifiable from a primary or press source.",
+          "participants": [
+            "Fly Ventures"
+          ]
+        },
+        {
+          "id": "gitbutler-2026-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-04-08",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://blog.gitbutler.com/series-a",
+          "note": "Company announcement; no valuation disclosed. Fly Ventures and A Capital participated as continuing early investors.",
+          "lead_investors": [
+            "a16z"
+          ],
+          "participants": [
+            "Fly Ventures",
+            "A Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "co-founded-2023",
+          "label": "Co-founders",
+          "value": "GitButler was co-founded in early 2023 by Kiril Videlov, Anne Leuschner and GitHub co-founder Scott Chacon.",
+          "source": "https://fly.vc/portfolio",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Paris-based cybersecurity company whose platform detects secrets such as API keys and credentials leaked in code, and has expanded into non-human identity governance and AI-agent security. It raised a $12 million Series A led by Balderton Capital in 2019, a $44 million Series B led by Eurazeo with Sapphire Ventures participating in December 2021, and a $50 million Series C led by Insight Partners in February 2026.",
@@ -78406,9 +78594,98 @@
       "hq_city": "New Delhi",
       "hq_country": "India",
       "name": "GlobalBees",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://globalbees.com"
+      "website": "https://globalbees.com",
+      "funding_rounds": [
+        {
+          "id": "globalbees-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-07-19",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/07/19/india-globalbees-raises-150-million-to-build-thrasio-like-house-of-brands/",
+          "note": "Headline $150M comprised $75M equity and $75M debt, so it should not be counted as $150M of equity.",
+          "lead_investors": [
+            "FirstCry"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "globalbees-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-12-28",
+          "amount": 111500000,
+          "currency": "USD",
+          "valuation": 1100000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2021/12/28/globalbees-joins-unicorn-club-for-its-thrasio-like-house-of-brands/",
+          "note": "TechCrunch reported about $110M equity at a valuation of over $1.1B, with Trifecta Capital additionally investing $30M as debt; other reports put the Series B at $111.5M and differ on whether the debt is included, so the debt is not added again here.",
+          "lead_investors": [
+            "Premji Invest"
+          ],
+          "participants": [
+            "Steadview Capital",
+            "Lightspeed",
+            "SoftBank",
+            "FirstCry",
+            "Trifecta Capital"
+          ]
+        },
+        {
+          "id": "globalbees-2024-debt",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2024-02-07",
+          "amount": 1500000000,
+          "currency": "INR",
+          "source": "https://entrackr.com/2024/02/globalbees-raises-18-mn-in-debt-from-avendus/",
+          "note": "Debt via 1,500 non-convertible debentures of Rs 10 lakh each at a 14.5% annual coupon, per the Registrar of Companies filing; some reports rounded this to Rs 140 crore or about $17M.",
+          "lead_investors": [
+            "Avendus"
+          ]
+        },
+        {
+          "id": "globalbees-2025-series-c2",
+          "stage": "Series C2",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-04-04",
+          "amount": 2000000000,
+          "currency": "INR",
+          "source": "https://india.entrepreneur.com/news-and-trends/firstcry-raises-holding-in-globalbees-to-5151-with-inr-73/497097",
+          "note": "Two tranches (April and September 2025) under the 30 March 2025 Series C2 agreement, each allotting Rs 100 crore of CCPS in total, of which FirstCry subscribed Rs 73 crore per tranche; the Rs 200 crore round total is the sum of both tranches and must not be double-counted with individual tranche reports.",
+          "lead_investors": [
+            "FirstCry"
+          ]
+        },
+        {
+          "id": "globalbees-2025-series-c3",
+          "stage": "Series C3",
+          "stage_normalised": "Unknown",
+          "event_on": "2025-09",
+          "event_on_source": "https://ceoindiamagazine.com/firstcry-increases-stake-in-globalbees-with-fresh-inr-20-cr/",
+          "amount": 199600000,
+          "currency": "INR",
+          "source": "https://ceoindiamagazine.com/firstcry-increases-stake-in-globalbees-with-fresh-inr-20-cr/",
+          "note": "Conversion of an earlier FirstCry convertible loan into Series C3 CCPS, not fresh cash at conversion; excluded from fresh-money totals to avoid double-counting the loan.",
+          "lead_investors": [
+            "FirstCry"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders-model",
+          "label": "Founders and model",
+          "value": "GlobalBees was founded by Nitin Agarwal and FirstCry co-founder Supam Maheshwari to acquire and partner with digitally native consumer brands.",
+          "source": "https://techcrunch.com/2021/07/19/india-globalbees-raises-150-million-to-build-thrasio-like-house-of-brands/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "GlobalFair is a technology-first B2B cross-border platform for procuring building materials and ready-to-install finishes — including countertops, cabinets, flooring, tiles and stone — connecting U.S. contractors and distributors with manufacturers in India, Vietnam and other Southeast Asian markets. Founded in 2020, it raised a $2 million seed round in 2021 led by Saama Capital and India Quotient, and a $20 million Series A in October 2022 led by Lightspeed Venture Partners, a mix of $12 million equity and $8 million debt, with participation from Saama Capital, India Quotient, AUM Ventures and Stride Ventures.",
@@ -79214,9 +79491,38 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Good Dog",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://slow.co/portfolio",
-      "website": "https://www.gooddog.com"
+      "website": "https://www.gooddog.com",
+      "funding_rounds": [
+        {
+          "id": "good-dog-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-04-02",
+          "amount": 6700000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20190402005275/en/Good-Dog-Raises-6.7-Million-to-Launch-the-First-Marketplace-for-Getting-a-Dog-Responsibly",
+          "note": "Company release did not stage-label the round; contemporary AlleyWatch coverage called it seed funding, some databases retrospectively label it Series A. A later Series B was referenced in founder coverage without a publicly announced amount, excluded as unpriced.",
+          "participants": [
+            "BoxGroup",
+            "Felicis",
+            "Slow Ventures",
+            "Fuel Capital",
+            "BarkBox",
+            "SV Angel"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders-marketplace",
+          "label": "Founders and marketplace",
+          "value": "Good Dog was co-founded by Josh Wais and Lauren McDevitt as a marketplace using expert-backed vetting standards for breeders, shelters and rescues.",
+          "source": "https://www.businesswire.com/news/home/20190402005275/en/Good-Dog-Raises-6.7-Million-to-Launch-the-First-Marketplace-for-Getting-a-Dog-Responsibly",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Good Eggs is an online grocery service delivering fresh produce, groceries, meal kits and prepared meals sourced largely from California farmers and makers, operating in the San Francisco Bay Area and Los Angeles. It raised about US$201.5 million over its life, including a US$100 million round in 2021 and a US$7 million down round in March 2023. GrubMarket acquired Good Eggs in August 2024 in an all-stock transaction on undisclosed terms, and the service continues to operate under its own brand as a GrubMarket company.",
@@ -79466,9 +79772,60 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Google",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://svangel.com/portfolio",
-      "website": "https://www.google.com"
+      "website": "https://www.google.com",
+      "funding_rounds": [
+        {
+          "id": "google-1998-seed",
+          "stage": "Seed (angel)",
+          "stage_normalised": "Unknown",
+          "event_on": "1998",
+          "event_on_source": "https://www.britannica.com/topic/Google-Inc",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://www.britannica.com/topic/Google-Inc",
+          "note": "Approximate total initial investment of about $1M from investors, family and friends in mid-1998, not a single priced tranche; Andy Bechtolsheim was one of the first investors.",
+          "participants": [
+            "Andy Bechtolsheim"
+          ]
+        },
+        {
+          "id": "google-1999-equity-funding",
+          "stage": "Equity funding",
+          "stage_normalised": "Unknown",
+          "announced_on": "1999-06-07",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://en.wikipedia.org/wiki/History_of_Google",
+          "note": "Announced 7 June 1999; source does not label the round Series A, so normalised as Unknown. No valuation stated in source.",
+          "lead_investors": [
+            "Kleiner Perkins Caufield & Byers",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "google-2004-ipo",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2004-08-18",
+          "amount": 1666429420,
+          "currency": "USD",
+          "valuation": 23053669655,
+          "valuation_currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504143377/d424b4.htm",
+          "note": "Final prospectus 18 August 2004: 19,605,052 shares at $85, total price to public $1,666,429,420, of which proceeds to Google were $1,168,368,039 and the rest selling-stockholder shares; valuation implied by 271,219,643 shares outstanding after the offering at $85."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-1998",
+          "label": "Founded",
+          "value": "Google was founded in 1998 by Sergey Brin and Larry Page and has been a subsidiary of Alphabet since 2015.",
+          "source": "https://www.britannica.com/topic/Google-Inc",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Wellness and lifestyle brand that began in September 2008 as a weekly email newsletter and expanded into e-commerce, its own beauty and fashion lines, retail stores, media and Goop Kitchen. It raised a $50 million Series C in 2018 from NEA, Lightspeed Venture Partners and Felix Capital, bringing total outside investment to $82 million at that time.",
@@ -79694,9 +80051,92 @@
       "hq_city": "Jersey City",
       "hq_country": "United States",
       "name": "goTenna",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://gotenna.com"
+      "website": "https://gotenna.com",
+      "funding_rounds": [
+        {
+          "id": "gotenna-2013-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-12-04",
+          "amount": 1800000,
+          "currency": "USD",
+          "source": "https://technical.ly/uncategorized/gotenna-toymail-rap-genius-vhx-grey-area-startup-roundup/",
+          "note": "Oversubscribed seed equity round reported from an SEC filing; no lead or participants named in source."
+        },
+        {
+          "id": "gotenna-2016-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-03-02",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/03/02/gotenna-partners-with-rei/",
+          "note": "Announced with REI retail launch partnership.",
+          "lead_investors": [
+            "Walden Venture Capital"
+          ],
+          "participants": [
+            "MentorTech Ventures",
+            "BBG Ventures",
+            "Bloomberg Beta",
+            "Wareness.io",
+            "Kenneth Horowitz",
+            "Howard Finkelstein"
+          ]
+        },
+        {
+          "id": "gotenna-2017-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-04-13",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/04/13/gotenna-series-b-fuels-vision-to-make-short-range-communication-possible-anywhere-on-the-planet/",
+          "note": "Brought total financing to $16.8M including this round, per source (seed plus Series A plus Series B, subject to rounding).",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Walden Venture Capital",
+            "MentorTech Ventures",
+            "Bloomberg Beta",
+            "BBG Ventures",
+            "Collaborative Fund"
+          ]
+        },
+        {
+          "id": "gotenna-2019-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2019-06-18",
+          "amount": 24000000,
+          "currency": "USD",
+          "source": "https://www.officer.com/command-hq/technology/communications/press-release/21085870/gotenna-gotenna-closes-24m-financing-led-by-founders-fund",
+          "note": "$24M was a combination of Series C equity and debt, not all equity; Founders Fund led the equity, Silicon Valley Bank provided the debt, split not disclosed. Later database-only rounds excluded.",
+          "lead_investors": [
+            "Founders Fund"
+          ],
+          "participants": [
+            "Comcast Ventures",
+            "Union Square Ventures",
+            "Collaborative Fund",
+            "Walden VC",
+            "MentorTech",
+            "Bloomberg Beta"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "forterra-acquisition-2025",
+          "label": "Acquisition",
+          "value": "Forterra announced its acquisition of goTenna on 9 October 2025; goTenna had been founded in 2012 after Hurricane Sandy.",
+          "source": "https://www.forterra.com/posts/forterra-acquires-gotenna-advancing-autonomous-mission-systems-with-next-generation-communication-technology",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Location-based social networking service from Austin that let mobile users check in at places they visited. Its team was acqui-hired by Facebook in December 2011 and the original service shut down in March 2012; co-founder Josh Williams later reacquired the brand, raised a $4 million seed round co-led by GV and Spark Capital in January 2021, and relaunched an augmented-reality version on iPhone on 10 March 2023, before pausing active development in April 2023.",
@@ -79714,8 +80154,83 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Gowalla",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-14",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "gowalla-2008-series-a",
+          "stage": "First round (Series A)",
+          "stage_normalised": "Unknown",
+          "event_on": "2008",
+          "event_on_source": "https://venturebeat.com/business/gowalla",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/gowalla",
+          "note": "Amount and year reported retrospectively in December 2009 second-round coverage as $2M raised in 2008; no lead named. Database-only earlier angel amounts excluded."
+        },
+        {
+          "id": "gowalla-2009-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2009-12-09",
+          "amount": 8400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/12/09/gowalla-8-4-million-series-b/",
+          "note": "Brought total raised to about $10M since founding in 2007; reported post-money valuations from other coverage not recorded as the round source states none.",
+          "lead_investors": [
+            "Greylock Partners"
+          ],
+          "participants": [
+            "Shasta Ventures",
+            "Maples Investments",
+            "Ron Conway",
+            "Kevin Rose",
+            "Gary Vaynerchuk",
+            "Shervin Pishevar",
+            "Jason Calacanis",
+            "Chris Sacca",
+            "Founders Fund",
+            "Alsop-Louie Partners"
+          ]
+        },
+        {
+          "id": "gowalla-2021-seed-revival",
+          "stage": "Seed (revival)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-01-28",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/01/28/gowalla-raises-4-million-from-gv-and-spark-for-its-ar-social-app/",
+          "note": "Seed for the resurrected Gowalla AR app brought back by co-founder Josh Williams with Patrick Piemonte after the original team was acquihired by Facebook; do not merge with the original company's cumulative total.",
+          "lead_investors": [
+            "GV",
+            "Spark Capital"
+          ],
+          "participants": [
+            "Niantic",
+            "Upside Partnership",
+            "Otherwise Fund",
+            "Capital Factory",
+            "Form Capital",
+            "April Underwood",
+            "Leah Culver",
+            "Jason Calacanis",
+            "John Lilly",
+            "Scott Belsky",
+            "Dennis Crowley",
+            "Offline Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "facebook-acquisition-2011",
+          "label": "Acquisition",
+          "value": "Facebook acquired Gowalla in December 2011, with the team to work on Facebook Timeline; deal terms were not reported at the time.",
+          "source": "https://techcrunch.com/2011/12/02/report-facebook-has-acquired-gowalla/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "South Korean B2B fintech that provides corporate credit cards for startups and growth companies, with credit limits assessed from real-time transaction and cash-flow data rather than collateral, bundled with expense-management software and SaaS cost services. Hashed describes it as a B2B fintech changing finance with data, and a company profile in its QueryPie partnership release states it had raised US$90 million in equity funding and pivoted to fintech in 2019 after formerly being known as Dayli Financial Group.",
@@ -80001,9 +80516,44 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Gradio",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://pear.vc/companies/",
-      "website": "https://www.gradio.app"
+      "website": "https://www.gradio.app",
+      "funding_rounds": [
+        {
+          "id": "gradio-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2019",
+          "event_on_source": "https://pear.vc/looking-back-at-pearx-s19-alum-gradios-journey-now-part-of-hugging-face/",
+          "amount_text": "Undisclosed",
+          "source": "https://pear.vc/looking-back-at-pearx-s19-alum-gradios-journey-now-part-of-hugging-face/",
+          "note": "Pear VC confirms a seed round was raised after its PearX S19 Demo Day, but no amount was publicly disclosed; database-only totals excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2019",
+          "label": "Founded",
+          "value": "Gradio was founded in 2019 by Abubakar Abid, Ali Abdalla, Ali Abid and Dawood Khan.",
+          "source": "https://pear.vc/looking-back-at-pearx-s19-alum-gradios-journey-now-part-of-hugging-face/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "open-source-demos",
+          "label": "Open-source adoption",
+          "value": "Gradio was open-sourced and had been used to build more than 300,000 machine-learning demos by the time of its acquisition.",
+          "source": "https://pear.vc/looking-back-at-pearx-s19-alum-gradios-journey-now-part-of-hugging-face/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "hugging-face-acquisition",
+          "label": "Acquisition",
+          "value": "Hugging Face announced its acquisition of Gradio in December 2021; terms were not disclosed in the announcement.",
+          "source": "https://huggingface.co/blog/gradio-joins-hf",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Gradual is a sales-training platform that automates training and development for sales teams, using personalised microlearning — videos, quizzes, tasks and expert-backed templates — to onboard reps and close skill gaps, as described on Icebreaker VC's portfolio page. Its founders went on to build the AI sales role-play product PitchMonster, and gradual.io now serves that product. Software listings date Gradual's founding to 2020; no funding round size was verified.",
@@ -81723,9 +82273,53 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Graphite",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.thegp.com/portfolio",
-      "website": "https://graphite.dev/"
+      "website": "https://graphite.dev/",
+      "funding_rounds": [
+        {
+          "id": "graphite-2022-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-05-03",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/03/how-graphite-turned-a-side-project-into-a-20m-series-a/",
+          "note": "Prior seed funding, led by Hunter Walk of Homebrew, was referenced without a publicly disclosed amount and is excluded as unpriced.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "graphite-2025-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-03-18",
+          "amount": 52000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/03/18/anthropic-backed-ai-powered-code-review-platform-graphite-raises-cash/",
+          "note": "TechCrunch reported cumulative venture funding of around $81M after this round, implying roughly $9M of earlier undisclosed funding beyond the priced Series A and B; no valuation confirmed in the announcement.",
+          "lead_investors": [
+            "Accel"
+          ],
+          "participants": [
+            "Anthropic's Anthology Fund with Menlo Ventures",
+            "Shopify Ventures",
+            "Figma Ventures",
+            "Andreessen Horowitz",
+            "The General Partnership"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2020",
+          "label": "Founded",
+          "value": "Graphite was founded in 2020 by Tomas Reimers, Greg Foster and Merrill Lutsky and pivoted from mobile development tooling to code review.",
+          "source": "https://techcrunch.com/2025/03/18/anthropic-backed-ai-powered-code-review-platform-graphite-raises-cash/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Graphlit is a Seattle-based developer platform that ingests unstructured content such as documents, audio, video and web pages and turns it into structured, searchable knowledge for AI applications and agents. Its API provides data ingestion, knowledge extraction, semantic search and LLM conversation workflows. The company was founded in 2021 and is led by founder and CEO Kirk Marple.",
@@ -83126,8 +83720,31 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Hackpad",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-14",
+      "source": "https://a16z.com/investment-list/",
+      "profile_facts": [
+        {
+          "key": "no-verifiable-priced-rounds",
+          "label": "Funding",
+          "value": "No publicly announced priced funding round for Hackpad was found in reputable sources; it was backed by Y Combinator, with no round amount disclosed in the acquisition coverage.",
+          "source": "https://techcrunch.com/2014/04/17/dropbox-acquires-cloud-photos-startup-loom-service-to-be-shut-down-as-users-transferred-to-carousel/",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "y-combinator-w12",
+          "label": "Y Combinator",
+          "value": "HackPad was in Y Combinator's Winter 2012 batch, based in San Francisco, and is listed by YC as acquired.",
+          "source": "https://www.ycombinator.com/companies/hackpad",
+          "reviewed_at": "2026-12-14"
+        },
+        {
+          "key": "dropbox-acquisition-shutdown",
+          "label": "Acquisition and shutdown",
+          "value": "Dropbox acquired Hackpad in April 2014 and later shut the service down on 19 July 2017, migrating notes to Dropbox Paper.",
+          "source": "https://techcrunch.com/2017/04/26/dropbox-is-closing-down-hackpad/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Hadrian (Hadrian Automation) is an American manufacturing company that designs and operates automated, software-driven factories producing precision-machined components for aerospace and defence customers, using its Opus software platform to automate CNC machining, inspection and scheduling. Its first facility opened in Hawthorne, California, and it later expanded to larger facilities in Torrance, California and beyond. In 2022 the company raised a US$90 million round led by Lux Capital and Andreessen Horowitz; a US$117 million Series B followed in February 2024 and a US$260 million Series C, co-led by Founders Fund and Lux Capital, in July 2025. Hadrian acquired procurement-software company Datum Source in 2024.",
@@ -83333,9 +83950,40 @@
         }
       ],
       "name": "Haedal Protocol",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://www.haedal.xyz/"
+      "website": "https://www.haedal.xyz/",
+      "funding_rounds": [
+        {
+          "id": "haedal-protocol-2025-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-01-03",
+          "amount_text": "Undisclosed",
+          "source": "https://chainwire.org/2025/01/03/haedal-protocol-secures-seed-round-funding-to-advance-liquid-staking-on-sui-network/",
+          "note": "Company press release announces completion but does not disclose the amount; no lead investor named. Later database/exchange claims of a $2.5M seed excluded as unverifiable from the announcement.",
+          "participants": [
+            "Hashed",
+            "Comma3 Ventures",
+            "OKX Ventures",
+            "Animoca Ventures",
+            "Sui Foundation",
+            "Flow Traders",
+            "Dewhales Capital",
+            "Cetus",
+            "Scallop"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "hasui-flagship",
+          "label": "Flagship product",
+          "value": "Haedal's flagship product is haSUI, a liquid staking token representing staked SUI on the Sui blockchain.",
+          "source": "https://chainwire.org/2025/01/03/haedal-protocol-secures-seed-round-funding-to-advance-liquid-staking-on-sui-network/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     }
   ]
 }
