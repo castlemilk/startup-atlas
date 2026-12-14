@@ -76087,9 +76087,58 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Geckoboard",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://slow.co/portfolio",
-      "website": "https://www.geckoboard.com/"
+      "website": "https://www.geckoboard.com/",
+      "funding_rounds": [
+        {
+          "id": "geckoboard-2011-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2011-02-03",
+          "amount": 300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/02/03/geckoboard/",
+          "note": "Announced at public launch in USD; no lead named. Later database-only filings excluded.",
+          "participants": [
+            "Index Ventures",
+            "500 Startups",
+            "Alexander Bruehl",
+            "Christoph Janz"
+          ]
+        },
+        {
+          "id": "geckoboard-2012-first-round",
+          "stage": "First round (labelled Series A in databases)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2012-09-28",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/09/28/business-dashboards-get-instant-widgets-and-geckoboard-gets-1-5m-from-a-group-of-top-investors/",
+          "note": "TechCrunch called it its first round of funding without a Series A label; announced in USD.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "500 Startups",
+            "DN Capital",
+            "Ryan Holmes",
+            "Dave Morin",
+            "Alexander Bruehl",
+            "Christoph Janz",
+            "John Hunt"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "london-kpi-dashboards",
+          "label": "London KPI dashboards",
+          "value": "Geckoboard is a London-based company whose software builds live KPI dashboards for display on office screens.",
+          "source": "https://techcrunch.com/2012/09/28/business-dashboards-get-instant-widgets-and-geckoboard-gets-1-5m-from-a-group-of-top-investors/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Gelato is a print-on-demand platform that routes customised print and merchandise orders to local production partners near the end customer, so ecommerce sellers and creators can sell products without holding inventory. The company also operates the consumer brand Optimalprint and offers GelatoConnect and GelatoCreate for print producers and sellers. In August 2021 Gelato raised $240 million in new funding led by Insight Partners, with SoftBank and Dawn Capital among the participants.",
@@ -76103,9 +76152,81 @@
       "hq_city": "Oslo",
       "hq_country": "Norway",
       "name": "Gelato",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://www.gelato.com/"
+      "website": "https://www.gelato.com/",
+      "funding_rounds": [
+        {
+          "id": "gelato-2015-early-round",
+          "stage": "Early round (unlabelled in source)",
+          "stage_normalised": "Unknown",
+          "event_on": "2015-11",
+          "event_on_source": "https://globalventuring.com/corporate/softbank-helps-serve-gelato-with-240m/",
+          "amount": 75000000,
+          "currency": "NOK",
+          "valuation": 186000000,
+          "valuation_currency": "USD",
+          "source": "https://globalventuring.com/corporate/softbank-helps-serve-gelato-with-240m/",
+          "note": "NOK 75M (~$9.3M as reported) at a reported $186M valuation; NOK 130M cited elsewhere was cumulative raised, not this round.",
+          "lead_investors": [
+            "John Hepburn"
+          ],
+          "participants": [
+            "Marcus Wallenberg",
+            "Harald Mix",
+            "Urban Jansson"
+          ]
+        },
+        {
+          "id": "gelato-2018-venture",
+          "stage": "Venture round (labelled Series B in databases)",
+          "stage_normalised": "Unknown",
+          "event_on": "2018-06",
+          "event_on_source": "https://whattheythink.com/news/90275-gelato-raises-20m-accelerate-b2b-growth-geographical-expansion/",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://whattheythink.com/news/90275-gelato-raises-20m-accelerate-b2b-growth-geographical-expansion/",
+          "note": "Announced in USD in early 2018 (trade press Feb, databases Jun); lead was new investor SEB Pension Fund.",
+          "lead_investors": [
+            "SEB Pension Fund"
+          ],
+          "participants": [
+            "Dawn Capital"
+          ]
+        },
+        {
+          "id": "gelato-2021-growth",
+          "stage": "Growth round (labelled Series D in databases)",
+          "stage_normalised": "Growth",
+          "announced_on": "2021-08-16",
+          "amount": 240000000,
+          "currency": "USD",
+          "valuation": 1050000000,
+          "valuation_currency": "USD",
+          "source": "https://www.insightpartners.com/ideas/gelato-raises-240-million-in-funding-led-by-insight-partners/",
+          "note": "Press release did not label the stage; valuation just over $1B reported separately by Sifted ($1.05B). Total raised then $269M.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "SoftBank Vision Fund 2",
+            "Goldman Sachs Asset Management",
+            "Dawn Capital",
+            "John Hepburn",
+            "SEB Pension Fund",
+            "Tellef Thorleifsson"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-oslo-2007",
+          "label": "Founded in Oslo (2007)",
+          "value": "Gelato was founded in Oslo in 2007 by Henrik Müller-Hansen and operates a print-on-demand platform connecting creators and e-commerce sellers to local production partners.",
+          "source": "https://www.insightpartners.com/ideas/gelato-raises-240-million-in-funding-led-by-insight-partners/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Gem is an all-in-one recruiting platform that combines a candidate relationship management system, applicant tracking, sourcing, scheduling and analytics, integrating with tools such as LinkedIn, email and existing applicant tracking systems. It was founded as ZenSourcer and rebranded to Gem in March 2019 alongside a $9 million Series A led by Accel. Gem later raised a $37 million Series B in 2020 and a $100 million Series C in September 2021 led by ICONIQ Growth, with Sapphire Ventures among the new investors.",
@@ -77106,8 +77227,38 @@
         }
       ],
       "name": "Gfycat",
-      "reviewed_at": "2026-12-08",
-      "source": "https://pear.vc/companies/"
+      "reviewed_at": "2026-12-14",
+      "source": "https://pear.vc/companies/",
+      "funding_rounds": [
+        {
+          "id": "gfycat-2016-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2016-09-22",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/09/22/gfycat-raises-10-million-to-help-creatives-fire-up-the-memes/",
+          "note": "Only publicly announced priced round verified; a database-reported $2M July 2015 item excluded pending a primary filing.",
+          "lead_investors": [
+            "Alsop Louie Partners"
+          ],
+          "participants": [
+            "Pear Ventures",
+            "You and Mr Jones",
+            "Stanford StartX Fund",
+            "Jeong Kim"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "shutdown-2023",
+          "label": "Shutdown",
+          "value": "Gfycat, founded in 2013 and acquired by Snap in 2020, announced it would shut down on 1 September 2023, with all hosted content and user data to be deleted.",
+          "source": "https://techcrunch.com/2023/07/05/gfycat-shuts-down-on-september-1/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "GGFolks is a San Francisco game studio that, per its a16z speedrun (SR001) profile, creates and operates cross-platform cult MMOs including Puzzle Pirates, Spiral Knights and Puzzle Wizards. Its title Puzzle Wizards is a cozy co-op cross-platform puzzle MMO from the creators of Puzzle Pirates, released in early access on Steam, iOS and Android in 2023. Puzzle Pirates and Spiral Knights were originally created by Three Rings Design.",
@@ -77385,7 +77536,52 @@
       "hq_country": "United States",
       "website": "https://girlboss.com",
       "source": "https://lsvp.com/portfolio/",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-14",
+      "funding_rounds": [
+        {
+          "id": "girlboss-2017-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-12-13",
+          "amount": 3100000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/12/13/nasty-gal-founder-sophia-amoruso-just-raised-venture-funding-for-her-new-company/",
+          "note": "Aug 2017 $1.2M announced seed was an earlier close included in the $3.1M total, not additive.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Slow Ventures",
+            "BAM Ventures",
+            "Human Ventures",
+            "Gary Vaynerchuk",
+            "Troy Carter"
+          ]
+        },
+        {
+          "id": "girlboss-2018-venture",
+          "stage": "Venture round (stage not disclosed)",
+          "stage_normalised": "Unknown",
+          "event_on": "2018-10",
+          "event_on_source": "https://www.entrepreneur.com/article/322271",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.entrepreneur.com/article/322271",
+          "note": "Reported Oct 2018 as recently closed; no stage, valuation or co-investors disclosed.",
+          "lead_investors": [
+            "Initialized Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "attention-capital-acquisition-2019",
+          "label": "Acquired by Attention Capital",
+          "value": "In December 2019, media holding company Attention Capital acquired 100% of Girlboss on undisclosed terms, with founder Sophia Amoruso initially remaining CEO.",
+          "source": "https://techcrunch.com/2019/12/17/new-media-investment-firm-attention-capital-acquires-girlboss/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "name": "GitButler",
@@ -77423,9 +77619,77 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "GitGuardian",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.gitguardian.com"
+      "website": "https://www.gitguardian.com",
+      "funding_rounds": [
+        {
+          "id": "gitguardian-2019-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-12-04",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/12/04/gitguardian-raises-12m-to-help-developers-write-more-secure-code-and-fixgithub-leaks/",
+          "note": "Announced in USD; database-only 2018 seed entries excluded from the company's $106M total.",
+          "lead_investors": [
+            "Balderton Capital"
+          ],
+          "participants": [
+            "Scott Chacon",
+            "Solomon Hykes"
+          ]
+        },
+        {
+          "id": "gitguardian-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-12-07",
+          "amount": 44000000,
+          "currency": "USD",
+          "source": "https://blog.gitguardian.com/gitguardian-closes-44-million-series-b/",
+          "note": "Cumulative $56M stated, consistent with Series A + B only.",
+          "lead_investors": [
+            "Eurazeo"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "Balderton Capital",
+            "Bpifrance",
+            "Fly Ventures"
+          ]
+        },
+        {
+          "id": "gitguardian-2026-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-02-11",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.insightpartners.com/ideas/gitguardian-raises-50m-series-c-to-address-non-human-identities-crisis-and-ai-agent-security-gap/",
+          "note": "Cumulative $106M stated by the company.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Quadrille Capital",
+            "Balderton Capital",
+            "Bpifrance",
+            "Eurazeo",
+            "Fly Ventures",
+            "Sapphire Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-paris-2017",
+          "label": "Founded in Paris (2017)",
+          "value": "GitGuardian was founded in Paris in 2017 by Jérémy Thomas and Eric Fourrier to detect leaked secrets in code.",
+          "source": "https://blog.gitguardian.com/gitguardian-closes-44-million-series-b/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Developer platform for creating, storing, managing and sharing code, built on Git version control and extended with issue tracking, GitHub Actions CI/CD and the GitHub Copilot AI coding tools. It raised $100 million from Andreessen Horowitz in 2012 and a $250 million Series B led by Sequoia Capital in 2015, and was acquired by Microsoft in 2018 for $7.5 billion in stock, continuing to operate under its own brand as a Microsoft subsidiary.",
@@ -77451,9 +77715,58 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "GitHub",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://github.com"
+      "website": "https://github.com",
+      "funding_rounds": [
+        {
+          "id": "github-2012-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-07-09",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 750000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2012/07/09/github-pours-energies-into-enterprise-raises-100-million-from-power-vc-andreesen-horowitz/",
+          "note": "First outside funding after bootstrapping since 2008; $750M valuation reported, not company-confirmed. SV Angel participation reported with uncertain split; $100M treated as round total.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "github-2015-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-07-29",
+          "amount": 250000000,
+          "currency": "USD",
+          "valuation": 2000000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2015/07/29/github-raises-250m-series-b-round-to-take-risks/",
+          "note": "Brought total outside funding to $350M; ~$2B valuation reported by WSJ via TechCrunch, not confirmed by GitHub.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Thrive Capital",
+            "Institutional Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "microsoft-acquisition-2018",
+          "label": "Acquired by Microsoft (2018)",
+          "value": "Microsoft announced its acquisition of GitHub for $7.5B in stock on 4 June 2018, when GitHub had more than 28 million developers; the deal closed 26 October 2018.",
+          "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312518182975/d600091dex991.htm",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "All-remote company behind the open-core GitLab platform, a single application covering the software development lifecycle from source-code management and CI/CD to security scanning and AI-assisted coding with GitLab Duo. Early backers included GV and Khosla Ventures, and the company listed on Nasdaq under the ticker GTLB in October 2021.",
@@ -77470,9 +77783,168 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "GitLab",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://about.gitlab.com"
+      "website": "https://about.gitlab.com",
+      "funding_rounds": [
+        {
+          "id": "gitlab-2015-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2015-07-09",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://startupbeat.com/gitlab-raises-1-5m-seed-funding-led-by-khosla-ventures-500-startups-crunchfund-sound-ventures-and-liquid-2-ventures-2/17654/",
+          "note": "Company announcement; lead/participant split interpretive. Later cap-table reporting puts seed at $1.7M; not a separate round.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "500 Startups",
+            "CrunchFund",
+            "Sound Ventures",
+            "Liquid 2 Ventures"
+          ]
+        },
+        {
+          "id": "gitlab-2015-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-09-17",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/09/17/gitlab-raises-4m-series-a-round-from-khosla-ventures-for-its-open-source-collaboration-platform/",
+          "note": "All $4M reported from Khosla Ventures.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "gitlab-2016-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-09-13",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2016/09/13/1188845/0/en/GitLab-Secures-20-Million-in-Series-B-Funding-to-Deliver-Integrated-Open-Core-Collaboration-Platform-Designed-for-Modern-Developers.html",
+          "note": "Company release put total funding at $25.6M after this round.",
+          "lead_investors": [
+            "August Capital"
+          ],
+          "participants": [
+            "Khosla Ventures",
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "gitlab-2017-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-10-09",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/press-release/gitlab-raises-20-million-series-c-round-led-by-gv-to-complete-devops-2236417.htm",
+          "note": "Release said valuation had more than doubled since Series B but gave no dollar figure. GV formerly Google Ventures.",
+          "lead_investors": [
+            "GV"
+          ]
+        },
+        {
+          "id": "gitlab-2018-telstra-strategic",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-04-16",
+          "amount_text": "Undisclosed",
+          "source": "https://www.centralcharts.com/en/30334-telstra-corp-s-adr/news/1454493-telstra-ventures-invests-in-gitlab-to-boost-innovation-and-collaboration",
+          "note": "Undisclosed amount; databases sometimes file it as a Series C extension.",
+          "participants": [
+            "Telstra Ventures"
+          ]
+        },
+        {
+          "id": "gitlab-2018-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-09-19",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 1100000000,
+          "valuation_currency": "USD",
+          "source": "https://venturebeat.com/ai/gitlab-raises-100-million-from-iconiq-gv-and-khosla-at-1-1-billion-valuation",
+          "note": "Initial Series D tranche; total funding then $145.5M.",
+          "lead_investors": [
+            "ICONIQ Capital"
+          ],
+          "participants": [
+            "GV",
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "gitlab-2018-series-d-extension",
+          "stage": "Series D extension",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-12-04",
+          "amount": 20000000,
+          "currency": "USD",
+          "valuation": 1100000000,
+          "valuation_currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2018/12/04/1661997/0/en/Goldman-Sachs-Principal-Strategic-Investments-Group-Invests-20-million-in-GitLab-s-Series-D-Financing.html",
+          "note": "Extension tranche of Series D, not a separate priced round.",
+          "participants": [
+            "Goldman Sachs Principal Strategic Investments"
+          ]
+        },
+        {
+          "id": "gitlab-2019-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2019-09-17",
+          "amount": 268000000,
+          "currency": "USD",
+          "valuation": 2750000000,
+          "valuation_currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2019/09/17/1916762/0/en/GitLab-Raises-268M-to-Expand-its-Leading-DevOps-Platform-to-Security-Monitoring-and-More.html",
+          "note": "Company release stated $426M raised to date, $7.5M below the sum of announced priced tranches; not force-reconciled.",
+          "lead_investors": [
+            "ICONIQ Capital",
+            "Goldman Sachs"
+          ],
+          "participants": [
+            "Y Combinator Continuity Fund",
+            "Adage Capital Management",
+            "Alkeon Capital",
+            "Altimeter Capital",
+            "Coatue",
+            "D1 Capital Partners",
+            "Franklin Templeton",
+            "Light Street Capital",
+            "Tiger Global Management",
+            "Two Sigma Ventures"
+          ]
+        },
+        {
+          "id": "gitlab-2021-ipo",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2021-10-14",
+          "amount": 800800000,
+          "currency": "USD",
+          "valuation": 11000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653482/000162828021020056/gitlab-424b4.htm",
+          "note": "Nasdaq GTLB at $77/share; $800.8M is gross total offering incl. 1.98M selling-stockholder shares, so primary proceeds were lower. ~$11B valuation from contemporaneous reporting."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "origins-2011-2014",
+          "label": "Origins and incorporation",
+          "value": "GitLab began as an open source project in 2011 and GitLab Inc. was incorporated in Delaware on 12 September 2014.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1653482/000162828021024605/R8.htm",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Giza, operated by Gizatech AG, builds autonomous agents for onchain finance: its agents continuously monitor lending markets and execute sophisticated one-click DeFi yield strategies on behalf of end users, initially on Base. The company began by bringing machine learning to smart contracts with verifiable on-chain inference, and raised a $3 million pre-seed round led by CoinFund in July 2023, with Coinbase Ventures among its backers.",
@@ -79010,9 +79482,67 @@
       "hq_city": "Santa Monica",
       "hq_country": "United States",
       "name": "goop",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://goop.com"
+      "website": "https://goop.com",
+      "funding_rounds": [
+        {
+          "id": "goop-2015-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2015-08",
+          "event_on_source": "https://builtin.com/articles/gwyneth-paltrows-goop-secures-10-million-plans-move-la",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/gwyneth-paltrows-goop-secures-10-million-plans-move-la",
+          "note": "$10M Series A led by NEA, August 2015.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ]
+        },
+        {
+          "id": "goop-2016-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-08-17",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://fashionunited.uk/news/business/goop-raises-50-million-dollars-to-expand-globally/2018040328923",
+          "note": "Contemporaneous coverage reported more than $10M; later Series C coverage restated Series B as $15M, reconciling with $82M total outside investment. Same round, not additive.",
+          "lead_investors": [
+            "New Enterprise Associates",
+            "14W Venture Partners",
+            "Felix Capital"
+          ]
+        },
+        {
+          "id": "goop-2018-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "event_on": "2018-03",
+          "event_on_source": "https://techcrunch.com/2018/03/29/gwyneth-paltrows-goop-raises-another-50-million/",
+          "amount": 50000000,
+          "currency": "USD",
+          "valuation": 250000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2018/03/29/gwyneth-paltrows-goop-raises-another-50-million/",
+          "note": "Total outside investment then $82M; ~$250M valuation reported from a source and denied by the company. No lead verified. Earlier family-and-friends funding (~$7M implied) not transcribed as a priced round.",
+          "participants": [
+            "New Enterprise Associates",
+            "Lightspeed Venture Partners",
+            "Felix Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "origin-2008",
+          "label": "Origin (2008)",
+          "value": "Gwyneth Paltrow started goop in 2008 as a weekly email sharing things she was genuinely loving with her friends, before it grew into a beauty, wellness, style and culture brand.",
+          "source": "https://goop.com/whats-goop/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Customer support helpdesk and conversational commerce platform built for e-commerce merchants, with deep Shopify integration and AI automation of common support questions. Founded in Paris, it raised a $25 million Series B led by Sapphire Ventures in December 2020, a $30 million Series C in August 2022, and a $29 million Series C-2 in May 2024.",
@@ -79214,9 +79744,227 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Grab",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.grab.com"
+      "website": "https://www.grab.com",
+      "funding_rounds": [
+        {
+          "id": "grab-2014-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-04-07",
+          "amount_text": "More than $10M",
+          "source": "https://techcrunch.com/2014/04/07/grabtaxi-raises-series-a-prepares-to-expand-in-southeast-asia/",
+          "note": "Announced as more than $10M; exact amount undisclosed, so no numeric amount recorded.",
+          "lead_investors": [
+            "Vertex Venture Holdings"
+          ]
+        },
+        {
+          "id": "grab-2014-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-05-28",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/05/28/grabtaxi-raises-15m-series-b-led-by-ggv-capital/",
+          "note": "Series B led by GGV Capital.",
+          "lead_investors": [
+            "GGV Capital"
+          ],
+          "participants": [
+            "Qunar",
+            "Vertex Venture Holdings"
+          ]
+        },
+        {
+          "id": "grab-2014-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-10-21",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://www.digitalnewsasia.com/sizzle-fizzle/grabtaxi-reaffirms-focus-on-sea-raises-us65mil-in-series-c",
+          "note": "Total raised then ~$90M.",
+          "lead_investors": [
+            "Tiger Global Management"
+          ],
+          "participants": [
+            "Hillhouse Capital",
+            "Vertex Venture Holdings",
+            "GGV Capital",
+            "Qunar"
+          ]
+        },
+        {
+          "id": "grab-2014-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2014-12-03",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/12/03/softbank-invests-250m-in-grabtaxi-ubers-archrival-in-southeast-asia/",
+          "note": "SoftBank sole investor, became largest shareholder; no valuation in announcement.",
+          "lead_investors": [
+            "SoftBank"
+          ]
+        },
+        {
+          "id": "grab-2015-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2015-08-19",
+          "amount": 350000000,
+          "currency": "USD",
+          "source": "https://www.grab.com/sg/press/others/grabtaxi-receives-over-us350-million-in-additional-funding/",
+          "note": "Company said over $350M; numeric amount is the announced floor. First $200M tranche (Jul 2015) is part of this round. Cumulative then ~$700M.",
+          "lead_investors": [
+            "Coatue Management"
+          ],
+          "participants": [
+            "China Investment Corporation",
+            "Didi Kuaidi",
+            "SoftBank",
+            "Tiger Global Management"
+          ]
+        },
+        {
+          "id": "grab-2016-series-f",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2016-09-20",
+          "amount": 750000000,
+          "currency": "USD",
+          "valuation": 3000000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2016/09/19/grab-raises-750-million/",
+          "note": "$3B post-money valuation reported from a source close to the company, not company-announced. Cumulative then over $1.4B.",
+          "lead_investors": [
+            "SoftBank"
+          ]
+        },
+        {
+          "id": "grab-2017-series-g",
+          "stage": "Series G",
+          "stage_normalised": "Series G",
+          "announced_on": "2017-07-24",
+          "amount": 2500000000,
+          "currency": "USD",
+          "valuation": 6000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.theasianbanker.com/press-releases/grab-announces-didi-chuxing-and-softbank-as-lead-investors-for-current-round-of-financing",
+          "note": "Announced as up to $2.5B ($2B from co-leads plus $500M anticipated from others), later treated as closed at $2.5B; ~$6B valuation reported.",
+          "lead_investors": [
+            "SoftBank Group",
+            "Didi Chuxing"
+          ],
+          "participants": [
+            "Toyota Tsusho",
+            "Hyundai",
+            "Emtek"
+          ]
+        },
+        {
+          "id": "grab-2018-series-h",
+          "stage": "Series H",
+          "stage_normalised": "Series H",
+          "event_on": "2018-06",
+          "event_on_source": "https://www.grab.com/sg/press/others/invesco-invests-additional-us300-million-in-grab/",
+          "amount": 4800000000,
+          "currency": "USD",
+          "valuation": 14000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.grab.com/sg/press/others/invesco-invests-additional-us300-million-in-grab/",
+          "note": "Rolling round Jun 2018–Jul 2019, entered once at the $4.8B company-confirmed subtotal (Jun 2019) plus an undisclosed Experian tranche; tranches incl. Toyota $1B and SoftBank Vision Fund $1.46B are not separate rounds. Valuation over $14B reported by FT.",
+          "lead_investors": [
+            "Toyota Motor Corporation"
+          ],
+          "participants": [
+            "SoftBank Vision Fund",
+            "Invesco",
+            "OppenheimerFunds",
+            "Ping An Capital",
+            "Mirae Asset-Naver Asia Growth Fund",
+            "Booking Holdings",
+            "Hyundai",
+            "Kia",
+            "Yamaha Motor",
+            "Microsoft",
+            "Experian Ventures"
+          ]
+        },
+        {
+          "id": "grab-2020-strategic-mufg",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-02-25",
+          "amount": 856000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/02/25/grab-takes-856m-gojek-rumours/",
+          "note": "MUFG $706M plus TIS $150M; databases label it Series I but no company announcement uses that label. Cumulative then ~$8.3B.",
+          "lead_investors": [
+            "Mitsubishi UFJ Financial Group"
+          ],
+          "participants": [
+            "TIS Inc."
+          ]
+        },
+        {
+          "id": "grab-2021-term-loan",
+          "stage": "Term loan",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-02-01",
+          "amount": 2000000000,
+          "currency": "USD",
+          "source": "https://s205.q4cdn.com/179588156/files/doc_news/2021/02/Grab-Closes-US-2-Billion-Term-Loan-Facility.pdf",
+          "note": "$2B senior secured term loan, upsized from $750M; debt, not equity.",
+          "lead_investors": [
+            "JPMorgan"
+          ],
+          "participants": [
+            "Barclays",
+            "Deutsche Bank",
+            "HSBC",
+            "Mizuho",
+            "MUFG",
+            "Standard Chartered"
+          ]
+        },
+        {
+          "id": "grab-2021-spac-listing",
+          "stage": "SPAC listing (PIPE)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-04-13",
+          "amount": 4000000000,
+          "currency": "USD",
+          "valuation": 39600000000,
+          "valuation_currency": "USD",
+          "source": "https://agfundernews.com/grab-confirms-record-breaking-40bn-spac-deal-archrival-gojek-nears-18bn-merger",
+          "note": "More than $4B PIPE plus ~$500M SPAC cash (~$4.5B gross proceeds); $39.6B initial pro-forma equity value company-announced. Listed NASDAQ GRAB 2 Dec 2021.",
+          "lead_investors": [
+            "Altimeter Capital Management"
+          ],
+          "participants": [
+            "BlackRock",
+            "Counterpoint Global",
+            "T. Rowe Price",
+            "Fidelity International",
+            "Janus Henderson",
+            "Mubadala",
+            "Temasek",
+            "Nuveen"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2012-listed-2021",
+          "label": "Founded 2012, listed 2021",
+          "value": "Grab was founded in 2012 as GrabTaxi (MyTeksi) by Anthony Tan and Tan Hooi Ling and listed on NASDAQ in December 2021 via merger with Altimeter Growth Corp.",
+          "source": "https://agfundernews.com/grab-confirms-record-breaking-40bn-spac-deal-archrival-gojek-nears-18bn-merger",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Grace (Grace Money Co.) is a consumer-finance company offering a lending platform that lets individuals borrow at low interest rates using their stock holdings as collateral. It is a Better Tomorrow Ventures portfolio company, tagged as a Mint Accelerator company on BTV's partnerships page, and PitchBook records an early-stage VC deal for Grace on 1 July 2025 with BTV as investor, for an undisclosed amount. Its own site lists Grace Money Co. at 169 Madison Ave, New York.",
@@ -81515,9 +82263,116 @@
       "hq_city": "Chicago",
       "hq_country": "United States",
       "name": "Groupon",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.groupon.com/"
+      "website": "https://www.groupon.com/",
+      "funding_rounds": [
+        {
+          "id": "groupon-2007-seed-the-point",
+          "stage": "Seed (predecessor The Point)",
+          "stage_normalised": "Unknown",
+          "event_on": "2007",
+          "event_on_source": "https://allthingsd.com/20091202/lets-make-a-deal-groupon-nabs-30-million-in-funding/",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20091202/lets-make-a-deal-groupon-nabs-30-million-in-funding/",
+          "note": "Predecessor-company seed for The Point, which pivoted to Groupon in November 2008; exact month uncertain.",
+          "lead_investors": [
+            "Eric Lefkofsky"
+          ]
+        },
+        {
+          "id": "groupon-2008-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2008-01",
+          "event_on_source": "https://allthingsd.com/20091202/lets-make-a-deal-groupon-nabs-30-million-in-funding/",
+          "amount": 4800000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20091202/lets-make-a-deal-groupon-nabs-30-million-in-funding/",
+          "note": "Confirmed retrospectively in Dec 2009 coverage; month uncertain (some timelines say Dec 2008), participants beyond NEA uncertain.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ]
+        },
+        {
+          "id": "groupon-2009-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2009-12-02",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20091202/lets-make-a-deal-groupon-nabs-30-million-in-funding/",
+          "note": "Described as Groupon's second round, apparently excluding the $1M angel seed.",
+          "lead_investors": [
+            "Accel Partners"
+          ],
+          "participants": [
+            "New Enterprise Associates"
+          ]
+        },
+        {
+          "id": "groupon-2010-growth",
+          "stage": "Growth round (often labelled Series C)",
+          "stage_normalised": "Growth",
+          "announced_on": "2010-04-19",
+          "amount": 135000000,
+          "currency": "USD",
+          "valuation": 1350000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2010/04/18/its-official-groupon-announces-that-1-35-billion-valuation-round/",
+          "note": "DST supplied the majority; part of proceeds provided liquidity to employees and early investors. $1.35B valuation confirmed by TechCrunch from multiple sources, not in company release.",
+          "lead_investors": [
+            "Digital Sky Technologies"
+          ],
+          "participants": [
+            "Battery Ventures"
+          ]
+        },
+        {
+          "id": "groupon-2011-late-stage",
+          "stage": "Late-stage round (Series G preferred)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-01-10",
+          "amount": 950000000,
+          "currency": "USD",
+          "valuation": 4750000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2011/01/10/groupon-raises-like-a-billion-dollars/",
+          "note": "~$500M closed Dec 2010 is included in the $950M completed 10 Jan 2011; much provided liquidity. $4.75B valuation TechCrunch-reported; issued amount later reported ~$946M.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Battery Ventures",
+            "Greylock Partners",
+            "Kleiner Perkins Caufield & Byers",
+            "Mail.ru Group",
+            "Maverick Capital",
+            "Silver Lake",
+            "Technology Crossover Ventures"
+          ]
+        },
+        {
+          "id": "groupon-2011-ipo",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2011-11-03",
+          "amount": 700000000,
+          "currency": "USD",
+          "valuation": 12700000000,
+          "valuation_currency": "USD",
+          "source": "https://investor.groupon.com/press-releases/press-release-details/2011/Groupon-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+          "note": "NASDAQ GRPN priced 3 Nov 2011 at $20/share; $700M gross excl. over-allotment, $658M proceeds to Groupon before expenses per prospectus."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "launch-2008",
+          "label": "Launch and model",
+          "value": "Groupon was cofounded by Andrew Mason, Eric Lefkofsky and Brad Keywell in 2008 and headquartered in Chicago, offering deep discounts through a group-buying model that evolved from Mason's earlier venture The Point.",
+          "source": "https://money.britannica.com/money/Groupon",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Grove AI built an AI-powered participant relationship management platform for clinical trials, centred on Grace, a multilingual 24/7 AI agent that prescreens patients, answers trial questions and schedules appointments to cut enrolment time from weeks to minutes. It was founded by former Stanford Medicine engineers and raised a $4.9 million seed round in January 2025. Hippocratic AI acquired Grove AI in January 2026, and the company now sits within Hippocratic AI's life sciences division.",
@@ -81604,9 +82459,110 @@
       "hq_city": "Chicago",
       "hq_country": "United States",
       "name": "Grubhub",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://www.lsvp.com/companies/grubhub.md",
-      "website": "https://grubhub.com/"
+      "website": "https://grubhub.com/",
+      "funding_rounds": [
+        {
+          "id": "grubhub-2007-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2007-11",
+          "event_on_source": "https://techcrunch.com/2009/03/23/food-delivery-service-grubhub-secures-2-million-in-series-b-funding/",
+          "amount": 1100000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/03/23/food-delivery-service-grubhub-secures-2-million-in-series-b-funding/",
+          "note": "First capital round closed Nov 2007; source says funding came through Amicus and Origin, lead wording uncertain.",
+          "lead_investors": [
+            "Amicus Capital",
+            "Origin Ventures"
+          ]
+        },
+        {
+          "id": "grubhub-2009-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2009-03-23",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/03/23/food-delivery-service-grubhub-secures-2-million-in-series-b-funding/",
+          "note": "Co-led by Origin Ventures and Leo Capital.",
+          "lead_investors": [
+            "Origin Ventures",
+            "Leo Capital"
+          ],
+          "participants": [
+            "Amicus Capital"
+          ]
+        },
+        {
+          "id": "grubhub-2010-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2010-11-09",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://techli.com/grubhub-secures-11-million-in-investment-led-by-benchmark-capital/272/",
+          "note": "Company release stated $14.1M raised to date; no other participants named.",
+          "lead_investors": [
+            "Benchmark Capital"
+          ]
+        },
+        {
+          "id": "grubhub-2011-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2011-03-09",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/03/09/exclusive-food-delivery-search-engine-grubhub-raises-20-million/",
+          "note": "Stated $34M raised to date.",
+          "lead_investors": [
+            "DAG Ventures"
+          ],
+          "participants": [
+            "Benchmark Capital"
+          ]
+        },
+        {
+          "id": "grubhub-2011-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2011-09-20",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/09/20/food-delivery-search-engine-grubhub-raises-50m-buys-campusfood-and-allmenus/",
+          "note": "Last private VC round; total funding then $84M. Announced alongside Dotmenu acquisition, whose price is not part of the round.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Mesirow Financial",
+            "Benchmark Capital",
+            "Greenspring Associates",
+            "DAG Ventures"
+          ]
+        },
+        {
+          "id": "grubhub-2014-ipo",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2014-04-04",
+          "amount": 104000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1594109/000156459015001303/R8.htm",
+          "note": "NYSE GRUB; $104M is gross primary proceeds (4M shares at $26), net $94.9M. Secondary shares excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-2004",
+          "label": "Founding",
+          "value": "Grubhub was founded in 2004 by Matt Maloney and Mike Evans and won the University of Chicago Booth New Venture Challenge in 2006 before listing on the NYSE under GRUB in April 2014.",
+          "source": "https://news.uchicago.edu/story/grubhub-chicago-booth-startup-winner-goes-public",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Gryps is an AI-powered data platform for construction capital project owners that connects, organises and analyses project and facility data drawn from more than 30 siloed enterprise systems, supporting document management, compliance tracking and project-health insights for universities, hospitals, government agencies and large infrastructure programmes. The company was founded through the Pear VC accelerator and raised $1.5 million in 2021; Pear VC remains an investor.",
@@ -82184,9 +83140,179 @@
       "hq_city": "Torrance",
       "hq_country": "United States",
       "name": "Hadrian",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-14",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.hadrian.co"
+      "website": "https://www.hadrian.co",
+      "funding_rounds": [
+        {
+          "id": "hadrian-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-04-15",
+          "amount": 9500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/04/15/hadrian-is-building-the-factories-of-the-future-for-rocket-ships-and-advanced-manufacturing/",
+          "note": "No lead designated in source.",
+          "participants": [
+            "Lux Capital",
+            "Founders Fund",
+            "Construct Capital"
+          ]
+        },
+        {
+          "id": "hadrian-2022-series-a",
+          "stage": "Series A and Series A-Prime (combined)",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-31",
+          "amount": 90000000,
+          "currency": "USD",
+          "source": "https://www.cnbc.com/2022/03/31/machining-start-up-hadrian-raises-90-million-from-andreesen-lux.html",
+          "note": "$90M combined Series A/A-Prime headline; do not split or add tranche amounts. No exact valuation disclosed.",
+          "lead_investors": [
+            "Lux Capital",
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Lachy Groom",
+            "Caffeinated Capital",
+            "Founders Fund",
+            "Construct Capital",
+            "137 Ventures"
+          ]
+        },
+        {
+          "id": "hadrian-2024-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-02-21",
+          "amount": 117000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/02/21/hadrian-automations-ceo-wants-to-defy-history-and-revitalize-american-industry/",
+          "note": "Completed Dec 2023, announced Feb 2024; $117M mixed equity and debt incl. ~$25M debt. No lead named.",
+          "participants": [
+            "RTX Ventures",
+            "Construct Capital",
+            "WCM",
+            "Bracket Capital",
+            "Shrug Capital",
+            "Lux Capital",
+            "Andreessen Horowitz",
+            "Founders Fund",
+            "Silent Ventures",
+            "Cubit Capital",
+            "Caffeinated Capital",
+            "Tru Arrow Partners"
+          ]
+        },
+        {
+          "id": "hadrian-2025-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-07-17",
+          "amount": 260000000,
+          "currency": "USD",
+          "source": "https://www.hadrian.co/blog/series-c",
+          "note": "$260M new capital plus a Morgan Stanley-arranged factory-expansion loan facility; equity/debt split undisclosed, loan not added separately.",
+          "lead_investors": [
+            "Founders Fund",
+            "Lux Capital"
+          ],
+          "participants": [
+            "Altimeter Capital",
+            "1789 Capital",
+            "Andreessen Horowitz",
+            "Construct Capital",
+            "137 Ventures"
+          ]
+        },
+        {
+          "id": "hadrian-2026-series-c-extension",
+          "stage": "Series C extension",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-01-09",
+          "amount_text": "Undisclosed",
+          "valuation": 1600000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/hadrian-partners-with-t-rowe-price-to-accelerate-the-reindustrialization-of-america-302657125.html",
+          "note": "Amount raised not disclosed; $1.6B valuation disclosed. Extension after Series C, not part of the July 2025 $260M.",
+          "lead_investors": [
+            "T. Rowe Price Associates"
+          ],
+          "participants": [
+            "Altimeter Capital",
+            "D1 Capital Partners",
+            "StepStone Group",
+            "1789 Capital",
+            "Founders Fund",
+            "Lux Capital",
+            "Andreessen Horowitz",
+            "Construct Capital"
+          ]
+        },
+        {
+          "id": "hadrian-2026-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-08-06",
+          "amount": 1370000000,
+          "currency": "USD",
+          "valuation": 7870000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/hadrian-raises-1-37b-series-d-to-build-highly-automated-factories-to-accelerate-americas-industrial-renewal-302844408.html",
+          "note": "New equity financing at $7.87B valuation.",
+          "lead_investors": [
+            "WCM Investment Management",
+            "Washington Harbour Partners",
+            "Valor Equity Partners",
+            "137 Ventures",
+            "Baillie Gifford",
+            "JPMorganChase Strategic Investment Group"
+          ],
+          "participants": [
+            "1789 Capital",
+            "Morgan Stanley Wealth Management",
+            "Apollo",
+            "T. Rowe Price Associates",
+            "CapitalG",
+            "Andreessen Horowitz",
+            "Founders Fund",
+            "Lux Capital",
+            "Altimeter Capital",
+            "Construct Capital"
+          ]
+        },
+        {
+          "id": "hadrian-2026-revolving-credit",
+          "stage": "Revolving credit facility",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-08-14",
+          "amount": 360000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/hadrian-closes-360-million-revolving-credit-facility-to-accelerate-the-buildout-of-its-us-manufacturing-footprint-302851834.html",
+          "note": "Debt facility capacity, not equity and not necessarily drawn.",
+          "lead_investors": [
+            "Morgan Stanley Senior Funding"
+          ],
+          "participants": [
+            "Western Alliance Bank",
+            "J.P. Morgan",
+            "First Citizens Bank",
+            "Customers Bank",
+            "HSBC Ventures USA",
+            "Axos Bank",
+            "Texas Capital Securities"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "factory-4-2026",
+          "label": "Factory 4 submarine production",
+          "value": "Hadrian opened its 2.2-million-square-foot Factory 4 in Cherokee, Alabama, on 20 March 2026 to mass-produce components for Virginia-class and Columbia-class submarines, combining $900M of Navy investment with $1.5B in private capital.",
+          "source": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4439992/advanced-shipbuilding-factory-of-the-future-opens-in-alabama/",
+          "reviewed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "description": "Hadron is a decentralised-finance infrastructure company whose programmable proprietary automated market maker (propAMM) primitive on the Solana blockchain lets market makers and asset issuers deploy their own AMM pools: each pool quotes around a price feed its operator pushes on-chain, with spreads set by trade size and flow source, and pools are routed through aggregators including Jupiter, Titan and OKX from launch. The company came through Alliance's ALL16 accelerator cohort, raising US$500,000 from Alliance in March 2026, and Coinbase Ventures is an investor, listing Hadron in its portfolio as 'Programmable prop AMMs on Solana'. Its team has backgrounds at the Solana Foundation, Alchemy and MathWorks, and its pools quote assets including stablecoins, liquid staking tokens, tokenised stocks and gold.",
