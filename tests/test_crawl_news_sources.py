@@ -2000,6 +2000,32 @@ ADDED_NEWSROOMS = [
     {'id': 'credit-benchmark-news',
      'name': 'Credit Benchmark',
      'url': 'https://www.creditbenchmark.com/research/in-the-press/'},
+    # Eighty-seventh #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Credit Karma's press-releases archive
+    # (creditkarma.com/about/releases) is its dated
+    # first-party index, leading with 20 Oct 2026
+    # Credit Karma Tax launch, 23 Jul 2026 debt
+    # clarity and 7 May 2026 financial invisibility.
+    # Cresta's press-releases listing
+    # (cresta.com/press) is its dated first-party
+    # index, leading with 8 Dec 2026 Cresta Wave
+    # products, 12 Nov 2026 Journey Intelligence and
+    # 11 Nov 2026 Japan launch. Checked and not
+    # added: CreditBook (only stale 2023/Mar 2024
+    # MSME index posts, no dated listing), Creditop
+    # (no own-domain listing), Credora (blog now on
+    # credora.network, not corpus credora.io, after
+    # RedStone acquisition), Credyt (SEO guide blog,
+    # no company news).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'credit-karma-news', 'name': 'Credit Karma',
+     'url': 'https://www.creditkarma.com/about/releases'},
+    {'id': 'cresta-news', 'name': 'Cresta',
+     'url': 'https://cresta.com/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
