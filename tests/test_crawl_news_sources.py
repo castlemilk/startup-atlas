@@ -1513,6 +1513,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://coinswitch.co/building-blocks/bulletin-board/'},
     {'id': 'collective-health-news', 'name': 'Collective Health',
      'url': 'https://collectivehealth.com/newsroom/'},
+    # Seventieth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Collectly's blog (collectly.co/blog, "The
+    # latest news, tips and advice") carries its
+    # dated first-party announcements alongside
+    # general articles — the 9 Jul 2026 Epic
+    # Showroom launch and 30 Apr 2026 Sunbit
+    # partnership near the top, the Pledge Health
+    # acquisition and $29M Series A further down.
+    # Collibra's press-releases listing
+    # (collibra.com/company/newsroom/press-releases)
+    # is its dated first-party release index, 55
+    # releases current to 3 Dec 2026. Checked in
+    # this pass and deliberately not added:
+    # Collective Retreats' press page is stale
+    # third-party coverage; Collective.work has no
+    # own-domain news listing; College Pulse's blog
+    # is survey-research reports, not company
+    # announcements. Candidates from these sources
+    # stay review-only and unattributed until
+    # article evidence matches, per the existing
+    # frontier tests.
+    {'id': 'collectly-news', 'name': 'Collectly',
+     'url': 'https://www.collectly.co/blog'},
+    {'id': 'collibra-news', 'name': 'Collibra',
+     'url': 'https://www.collibra.com/company/newsroom/press-releases'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
