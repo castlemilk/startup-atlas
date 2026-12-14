@@ -1658,6 +1658,37 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.complyance.com/resource-type/blog'},
     {'id': 'conduit-news', 'name': 'Conduit',
      'url': 'https://www.conduit.xyz/blog'},
+    # Seventy-fifth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # ConfigHub's Blog and News listing
+    # (confighub.com/news) carries dated first-party
+    # entries, leading with 5 Nov 2026 'No human in
+    # the loop? Agents manage a Sveltos fleet in
+    # ConfigHub' and 1 Oct 2026 'Is my configuration
+    # repo a database?' (a segregated 'In the press'
+    # section sits below the first-party listing).
+    # Confluent's press-release listing
+    # (confluent.io/press-releases/) is its dated
+    # first-party release index, current to 4 Nov
+    # 2026 (Streamhouse Architecture) and 30 Jul 2026
+    # (East Japan Railway adoption). Checked in this
+    # pass and deliberately not added: Confida
+    # (confida.ai) and ConfigAI (configai.co) show no
+    # blog/news listing; Confide (getconfide.com) is
+    # the messaging app, no longer maintained from
+    # 15 Dec 2026, with no news listing (the GRC
+    # company of the same name is a different
+    # company); Conflixis releases run via
+    # BusinessWire with no own-domain news listing;
+    # Conduit Tech has no website in the corpus.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'confighub-news', 'name': 'ConfigHub',
+     'url': 'https://confighub.com/news'},
+    {'id': 'confluent-news', 'name': 'Confluent',
+     'url': 'https://www.confluent.io/press-releases/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
