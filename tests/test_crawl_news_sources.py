@@ -1689,6 +1689,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://confighub.com/news'},
     {'id': 'confluent-news', 'name': 'Confluent',
      'url': 'https://www.confluent.io/press-releases/'},
+    # Seventy-sixth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Consensys's blog listing (consensys.com/blog)
+    # is its dated first-party news/article index,
+    # leading with 10 Dec 2026 'Our PQAI Commitment
+    # for Lineth', 7 Dec 2026 'Our Post-Quantum
+    # Commitment to Enterprise Besu' and 2 Nov 2026
+    # Sovereign Network Interoperability press
+    # release (older material sits at consensys.io;
+    # corpus website is consensys.com).
+    # Constantinople's insights listing
+    # (cxnpl.com/resources/insights) carries its
+    # first-party articles, leading with
+    # 'Introducing Constantinople: The fabric for
+    # banking's AI era'. Checked in this pass and
+    # deliberately not added: Constance Therapeutics
+    # (constancetherapeutics.com) has only two items
+    # under /news/ with Webflow template suffixes in
+    # the page titles — too thin to register.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'consensys-news', 'name': 'Consensys',
+     'url': 'https://consensys.com/blog'},
+    {'id': 'constantinople-news', 'name': 'Constantinople',
+     'url': 'https://www.cxnpl.com/resources/insights'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
