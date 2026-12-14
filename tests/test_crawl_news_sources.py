@@ -1976,6 +1976,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://createmedicines.com/#news'},
     {'id': 'creatio-news', 'name': 'Creatio',
      'url': 'https://www.creatio.com/company/news'},
+    # Eighty-sixth #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Crediflow AI's blog listing (crediflow.ai/blog)
+    # is its dated first-party index, leading with
+    # 27 Oct 2026 'AI Tools for Private Credit and
+    # Direct Lenders', 7 Oct 2026 Flow Credit Memo
+    # launch and 16 Sep 2026 Finance Connect
+    # membership. Credit Benchmark's News & Press
+    # listing (creditbenchmark.com/research/
+    # in-the-press/) is its dated first-party index,
+    # leading with 3 Dec 2026 Novellus collaboration,
+    # 25 Nov 2026 Risk.net award and 19 Nov 2026
+    # 2027 default-risk outlook. Checked and not
+    # added: CreatorDAO (homepage only, no dated
+    # first-party listing).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'crediflow-ai-news', 'name': 'Crediflow AI',
+     'url': 'https://www.crediflow.ai/blog'},
+    {'id': 'credit-benchmark-news',
+     'name': 'Credit Benchmark',
+     'url': 'https://www.creditbenchmark.com/research/in-the-press/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
