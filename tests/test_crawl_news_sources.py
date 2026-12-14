@@ -1332,6 +1332,27 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.cloudtrucks.com/blog/company-news'},
     {'id': 'cloudera-news', 'name': 'Cloudera',
      'url': 'https://www.cloudera.com/about/news-and-blogs.html'},
+    # Sixty-third #82 expansion, verified live on 2026-12-14
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): Clove's News blog
+    # category (/blog/categories/news, heading "News") is a
+    # single first-party announcements listing — its main blog
+    # mixes guides and product posts, so only the category is
+    # registered. Clover Health's investor Financial Releases
+    # listing (investors.cloverhealth.com/news-and-events/
+    # financial-releases) is its dated press-release listing,
+    # current to its 2 Dec 2026 Clover Assistant diabetes-care
+    # study release; its /about-us/press/ page carries only
+    # stale 2020-2021 in-the-news items and directs readers to
+    # the investor site. Clova was checked and deliberately
+    # not added: joinclova.com publishes no first-party
+    # news/press listing. Candidates from these sources stay
+    # review-only and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'clove-news', 'name': 'Clove',
+     'url': 'https://clove.kitchen/blog/categories/news'},
+    {'id': 'clover-health-news', 'name': 'Clover Health',
+     'url': 'https://investors.cloverhealth.com/news-and-events/financial-releases'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
