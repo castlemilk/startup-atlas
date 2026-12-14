@@ -4,6 +4,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -893,6 +894,50 @@ class SeedTests(unittest.TestCase):
             generated_at=stored['generated_at'],
             source_revision=stored['source_revision'])
         self.assertEqual(stored, built)
+
+
+class FocusedRegistryRebuildTests(unittest.TestCase):
+    def test_pinned_rebuild_uses_builder_and_matches_real_founder_backfill(self):
+        # Existing public record from #1577 is the positive control. Removing
+        # its source identifier reproduces the exact name-only registry row.
+        original = er.load_registry()
+        person_id = 'person:joshua-reeves'
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            data = root / 'data'
+            data.mkdir()
+            for file in (ROOT / 'data').iterdir():
+                if file.name not in {'identity.json', 'startup-research.json'}:
+                    (data / file.name).symlink_to(file)
+            research = json.loads((ROOT / 'data' / 'startup-research.json').read_text())
+            gusto, = [x for x in research['startups'] if x['name'] == 'Gusto']
+            founder, = [x for x in gusto['founders'] if x['name'] == 'Joshua Reeves']
+            del founder['linkedin']
+            del founder['socials']
+            (data / 'startup-research.json').write_text(json.dumps(research))
+            target = data / 'identity.json'
+            target.write_text(json.dumps(original))
+            with patch.object(er, 'ROOT', root):
+                er.main(['--preserve-build-metadata'])
+                rebuilt = er.load_registry()
+            self.assertEqual(rebuilt['entities'][person_id]['identity_basis'], 'name-only')
+            self.assertEqual(rebuilt['generated_at'], original['generated_at'])
+            self.assertEqual(rebuilt['source_revision'], original['source_revision'])
+            self.assertEqual(rebuilt['entities'].keys(), original['entities'].keys())
+            self.assertEqual([key for key in original['entities']
+                              if rebuilt['entities'][key] != original['entities'][key]],
+                             [person_id])
+            self.assertEqual(rebuilt['merges'], original['merges'])
+
+    def test_pinned_rebuild_requires_existing_metadata_and_cannot_unmerge(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(er, 'ROOT', Path(temp)):
+            for args in (['--preserve-build-metadata'],
+                         ['--preserve-build-metadata', 'unmerge',
+                          'person:a', 'person:b', '--by', 'tester']):
+                with self.assertRaises(SystemExit) as error:
+                    er.main(args)
+                self.assertEqual(error.exception.code, 2)
+            self.assertFalse((Path(temp) / 'data').exists())
 
 
 class RegistryDriftTests(unittest.TestCase):

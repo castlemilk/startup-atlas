@@ -1068,6 +1068,10 @@ def main(argv=None):
         prog='entity_resolution.py',
         description='Regenerate data/identity.json from the reviewed '
                     'data files.')
+    parser.add_argument(
+        '--preserve-build-metadata', action='store_true',
+        help='Reuse the existing registry rebuild timestamp and source revision '
+             'so a targeted data change does not rewrite unrelated records.')
     subparsers = parser.add_subparsers(dest='command')
     unmerge_parser = subparsers.add_parser(
         'unmerge',
@@ -1082,13 +1086,26 @@ def main(argv=None):
     unmerge_parser.add_argument('--reason', default=None,
                                 help='Why the merge was wrong (audit trail)')
     args = parser.parse_args(argv)
+    target = ROOT / 'data' / 'identity.json'
+    metadata = {}
+    if args.preserve_build_metadata:
+        if args.command is not None:
+            parser.error('--preserve-build-metadata is only for a plain rebuild')
+        try:
+            previous = load_registry(target)
+            metadata = {key: previous[key]
+                        for key in ('generated_at', 'source_revision')}
+        except (OSError, ValueError, KeyError, TypeError):
+            parser.error('--preserve-build-metadata requires an existing valid registry')
+        if not all(isinstance(value, str) and value.strip()
+                   for value in metadata.values()):
+            parser.error('--preserve-build-metadata requires existing build metadata')
     if args.command == 'unmerge':
         record = record_unmerge(ROOT / 'data', args.from_id, args.to_id,
                                 decided_by=args.by, reason=args.reason)
         print(f"Recorded unmerge {record['from']} -/-> {record['to']} "
               f"in {ROOT / 'data' / UNMERGES_FILENAME}")
-    registry = build_registry()
-    target = ROOT / 'data' / 'identity.json'
+    registry = build_registry(**metadata)
     target.write_text(
         json.dumps(registry, ensure_ascii=False, indent=2) + '\n',
         encoding='utf-8')
