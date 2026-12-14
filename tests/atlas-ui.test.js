@@ -21,6 +21,20 @@ test('shared entity rows escape untrusted labels and do not treat missing source
   assert.match(html,/data-kind="startup"/);
 });
 
+test('directory artwork prefers the approved bundle and never borrows a company mark for a person', () => {
+  const html = (kind, name, logo) => renderEntityRow({id: kind + ':test', kind, name, logo});
+  assert.match(html('partner', '8VC', 'https://cdn.example/older-mark.png'),
+    /src="\.\/assets\/logos\/8vc\.svg"/);
+  assert.match(html('startup', 'Unmapped company', './assets/logos/example.svg'),
+    /src="\.\/assets\/logos\/example\.svg"/);
+  assert.doesNotMatch(html('person', '8VC'), /entity-row-image/);
+  assert.match(html('person', '8VC', './assets/portraits/example.webp'),
+    /src="\.\/assets\/portraits\/example\.webp"/);
+  assert.match(html('partner', 'Unmapped firm', 'https://cdn.example/press.png'),
+    /src="https:\/\/cdn\.example\/press\.png"/);
+  assert.doesNotMatch(html('startup', 'Unmapped company', '../assets/logos/example.svg'), /entity-row-image/);
+});
+
 test('wireframe masthead keeps one active real route and all navigation destinations', () => {
   for (const active of ['directory','treemap','graph']) {
     const html=renderAtlasMasthead(active);

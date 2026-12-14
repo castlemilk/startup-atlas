@@ -1,3 +1,4 @@
+import { graphArtwork } from './graph-artwork.js';
 import { marketNames, escapeHtml as esc, sourceUrl, marketLabel, filterOpportunities, filterLeads } from './logic.js';
 import { logoFor, logoClassFor } from './logos.js?v=3';
 import { partnerRelationships } from './relationships.js';
@@ -273,7 +274,7 @@ function orderEntities(entities, sort) {
 
 function identityMark(item, {inspector=false}={}) {
   const initials=item.name.trim().split(/\s+/).slice(0,2).map(part=>part[0]||'').join('').toUpperCase();
-  const image=sourceUrl(item.logo) || logoFor(item.name);
+  const { url: image }=graphArtwork(item);
   const mark=inspector ? 'directory-inspector-mark' : 'entity-row-mark';
   const portfolioLogo=image && item.logo_source==='https://www.airtree.vc/companies';
   const framing=image===paddedCanvaWordmark ? ' directory-canva-mark' : portfolioLogo ? ' directory-portfolio-logo' : '';

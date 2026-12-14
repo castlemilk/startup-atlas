@@ -1,6 +1,6 @@
 import { escapeHtml as esc, sourceUrl } from './logic.js';
 import { entityHref, kindName } from './graph-model.js';
-import { logoFor } from './logos.js';
+import { graphArtwork } from './graph-artwork.js';
 import { renderIcon } from './atlas-icons.js';
 import { explorationHref, readExploration } from './atlas-exploration.js';
 import { installWorkspace } from './atlas-workspace.js';
@@ -175,7 +175,7 @@ function renderSourceCoverage({profile, founders, funding}) {
 /** Shared directory specimen; labels never imply verification beyond the source. */
 export function renderEntityRow(item, connections = null, options = {}) {
   const initials = item.name.trim().split(/\s+/).slice(0, 2).map(part => part[0] || '').join('').toUpperCase();
-  const logo = sourceUrl(item.logo) || logoFor(item.name);
+  const { url: logo } = graphArtwork(item);
   const summary = item.summary || (item.kind === 'partner' ? 'Research lead; identity and relationships may need review.' : 'Further profile details are being researched.');
   const href = sourceUrl(item.source);
   const count = Number.isInteger(connections) && connections >= 0 ? `<span>${connections} recorded ${connections === 1 ? 'connection' : 'connections'}</span>` : '';
