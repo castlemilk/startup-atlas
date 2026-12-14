@@ -1540,6 +1540,32 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.collectly.co/blog'},
     {'id': 'collibra-news', 'name': 'Collibra',
      'url': 'https://www.collibra.com/company/newsroom/press-releases'},
+    # Seventy-first #82 expansion, verified live on
+    # 2026-12-14 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Comanche Biopharma's news-and-events page
+    # (comanchebiopharma.com/news-and-events) carries
+    # its dated first-party press-release index —
+    # 2 Dec 2025 leadership appointments, 8 Apr 2025
+    # EMA orphan-drug designation, 17 Jan 2024 $75M
+    # Series B close. comma.ai's blog
+    # (blog.comma.ai, a subdomain of its corpus
+    # website comma.ai) is its dated first-party
+    # listing, current to the 5 Dec 2026 balltoss
+    # post and the 23 Oct 2026 openpilot 0.11.2
+    # release. Checked in this pass and deliberately
+    # not added: Colossus, Comeet, Comfy Workflows
+    # and CommandK have no website in the corpus;
+    # Comento (comento.kr) and Command Zero
+    # (cmdzero.io) have no own-domain news/blog
+    # listing. Candidates from these sources stay
+    # review-only and unattributed until article
+    # evidence matches, per the existing frontier
+    # tests.
+    {'id': 'comanche-biopharma-news', 'name': 'Comanche Biopharma',
+     'url': 'https://comanchebiopharma.com/news-and-events'},
+    {'id': 'comma-ai-news', 'name': 'comma.ai',
+     'url': 'https://blog.comma.ai/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
