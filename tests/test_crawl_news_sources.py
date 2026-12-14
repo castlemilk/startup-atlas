@@ -1411,6 +1411,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://codeclimate.com/blog-category/company-updates'},
     {'id': 'codecademy-news', 'name': 'Codecademy',
      'url': 'https://www.codecademy.com/resources/blog/category/news'},
+    # Sixty-sixth #82 expansion, verified live on 2026-12-14
+    # (UTC) on the companies' own domains (matching
+    # data/startup-research.json websites): CodeRabbit's
+    # Newsroom (coderabbit.ai/newsroom) is a dated
+    # first-party listing of its releases and stories,
+    # current to its 23 Nov 2026 survey release and
+    # carrying its 12 Aug 2026 Series C announcement;
+    # third-party coverage entries link off-host and are
+    # left alone by the same-host traversal. CodeSignal's
+    # Press Releases listing (codesignal.com/newsroom/
+    # press-releases/) is a dated first-party release
+    # listing, current to its 10 Nov 2026 release.
+    # Checked in this pass and deliberately not added:
+    # Codefresh has no website in research data;
+    # CodeCombat's blog mixes education and product
+    # content with no clean news category; CodeHS
+    # publishes a product changelog, not a news/press
+    # listing. Candidates from these sources stay
+    # review-only and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'coderabbit-news', 'name': 'CodeRabbit',
+     'url': 'https://www.coderabbit.ai/newsroom'},
+    {'id': 'codesignal-news', 'name': 'CodeSignal',
+     'url': 'https://codesignal.com/newsroom/press-releases/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
