@@ -221718,6 +221718,377 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:clickhouse:series-e:500000000",
+      "kind": "fact",
+      "subject": "startup:clickhouse",
+      "subject_key": "clickhouse:series-e:500000000",
+      "candidates": [],
+      "evidence": [
+        "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+        "https://clickhouse.com/company/news"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:56Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "fa336d650869404e24f651eeeddf951cab160e3c6ce9f55237335bae11399cea",
+      "draft_round": {
+        "startup": "ClickHouse",
+        "amount": 500000000.0,
+        "currency": null,
+        "stage": "Series E",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e"
+      }
+    },
+    {
+      "id": "fact:coderabbit:value:announced-valuation:1500000000:2026-08",
+      "kind": "fact",
+      "subject": "startup:coderabbit",
+      "subject_key": "coderabbit:value:announced-valuation:1500000000:2026-08",
+      "candidates": [],
+      "evidence": [
+        "https://www.coderabbit.ai/newsroom",
+        "https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "fc6b591b149e6c7bc07e83c38939d28843a4ea40829fe80241d6a7038b012632",
+      "draft_value": {
+        "startup": "CodeRabbit",
+        "amount": 1500000000.0,
+        "currency": null,
+        "date": "2026-08-12",
+        "event": "announced_valuation",
+        "stage": null,
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management"
+      }
+    },
+    {
+      "id": "fact:collective-health:series-c:81000000",
+      "kind": "fact",
+      "subject": "startup:collective-health",
+      "subject_key": "collective-health:series-c:81000000",
+      "candidates": [],
+      "evidence": [
+        "https://collectivehealth.com/announcements/series-c/",
+        "https://collectivehealth.com/newsroom/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:56Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "6363533eb1f027f5283e5830a76476f5aba90a19a3361c2b9009a9c3786c487e",
+      "draft_round": {
+        "startup": "Collective Health",
+        "amount": 81000000.0,
+        "currency": null,
+        "stage": "Series C",
+        "date": "2015-10-20",
+        "date_basis": "article-publication",
+        "source_url": "https://collectivehealth.com/announcements/series-c/"
+      }
+    },
+    {
+      "id": "fact:collectly:unknown:29000000",
+      "kind": "fact",
+      "subject": "startup:collectly",
+      "subject_key": "collectly:unknown:29000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.collectly.co/blog",
+        "https://www.collectly.co/blog/collectly-series-a-29m-funding"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-14T21:18:56Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "e0be74d62b56b0612eebc8dfbec4e71ffd12f130f9c8addebd37a7b7e589a6c9",
+      "draft_round": {
+        "startup": "Collectly",
+        "amount": 29000000.0,
+        "currency": null,
+        "stage": null,
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.collectly.co/blog/collectly-series-a-29m-funding"
+      }
+    },
+    {
+      "id": "fact:comanche-biopharma:series-b:75000000",
+      "kind": "fact",
+      "subject": "startup:comanche-biopharma",
+      "subject_key": "comanche-biopharma:series-b:75000000",
+      "candidates": [],
+      "evidence": [
+        "https://comanchebiopharma.com/comanche-biopharma-closes-oversubscribed-75-million-series-b-financing-to-advance-mission-to-develop-and-make-globally-available-the-first-treatment-targeting-a-root-cause-of-preeclampsia",
+        "https://comanchebiopharma.com/news-and-events"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "3cfb1b36169f331063af1ea9b397d19314e5ab0f164b18b380840447a9e7824e",
+      "draft_round": {
+        "startup": "Comanche Biopharma",
+        "amount": 75000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://comanchebiopharma.com/comanche-biopharma-closes-oversubscribed-75-million-series-b-financing-to-advance-mission-to-develop-and-make-globally-available-the-first-treatment-targeting-a-root-cause-of-preeclampsia",
+        "lead_investor": "New Enterprise Associates",
+        "lead_investors": [
+          "New Enterprise Associates",
+          "NEA",
+          "GV"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:complyance:series-a:20000000",
+      "kind": "fact",
+      "subject": "startup:complyance",
+      "subject_key": "complyance:series-a:20000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.complyance.com/resource-type/blog",
+        "https://www.complyance.com/resources/complyance-raises-20m"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "531c0d87cf377c05b188c77b11b8aaa20298436504fad839d37530e36a244a19",
+      "draft_round": {
+        "startup": "Complyance",
+        "amount": 20000000.0,
+        "currency": null,
+        "stage": "Series A",
+        "date": "2026-02-11",
+        "date_basis": "article-publication",
+        "source_url": "https://www.complyance.com/resources/complyance-raises-20m",
+        "lead_investor": "GV",
+        "lead_investors": [
+          "GV",
+          "Google Ventures",
+          "Google"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:confluent:series-d:125000000",
+      "kind": "fact",
+      "subject": "startup:confluent",
+      "subject_key": "confluent:series-d:125000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.confluent.io/press-release/confluent-propels-data-architecture-into-event-streaming-era-with-125-million-series-d/",
+        "https://www.confluent.io/press-releases/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "7857c4828aaa57de76cfb88cf51a5a5729d7b0094640aa5600e7464c1b73cc45",
+      "draft_round": {
+        "startup": "Confluent",
+        "amount": 125000000.0,
+        "currency": null,
+        "stage": "Series D",
+        "date": "2019-01-23",
+        "date_basis": "article-publication",
+        "source_url": "https://www.confluent.io/press-release/confluent-propels-data-architecture-into-event-streaming-era-with-125-million-series-d/",
+        "lead_investor": "Sequoia Capital",
+        "lead_investors": [
+          "Sequoia Capital",
+          "Sequoia"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:confluent:series-e:250000000",
+      "kind": "fact",
+      "subject": "startup:confluent",
+      "subject_key": "confluent:series-e:250000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.confluent.io/press-release/confluent-series-e-round-project-metamorphosis/",
+        "https://www.confluent.io/press-releases/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b686363a78cd15861e741cec5794e264736108913002ade8f1ee52b958e6816d",
+      "draft_round": {
+        "startup": "Confluent",
+        "amount": 250000000.0,
+        "currency": null,
+        "stage": "Series E",
+        "date": "2020-04-21",
+        "date_basis": "article-publication",
+        "source_url": "https://www.confluent.io/press-release/confluent-series-e-round-project-metamorphosis/",
+        "lead_investor": "Coatue",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:convex:series-b:57000000",
+      "kind": "fact",
+      "subject": "startup:convex",
+      "subject_key": "convex:series-b:57000000",
+      "candidates": [],
+      "evidence": [
+        "https://news.convex.dev/",
+        "https://news.convex.dev/convex-raises-57m/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "17c04b5ad774b360e866ac5c9aa4977cec2171e1c70ccd46cb9430da20e0daca",
+      "draft_round": {
+        "startup": "Convex",
+        "amount": 57000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": "2026-08-04",
+        "date_basis": "article-publication",
+        "source_url": "https://news.convex.dev/convex-raises-57m/",
+        "lead_investor": "Insight Partners",
+        "participants": [
+          "Spark Capital",
+          "a16z"
+        ],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:cotool:seed:7400000",
+      "kind": "fact",
+      "subject": "startup:cotool",
+      "subject_key": "cotool:seed:7400000",
+      "candidates": [],
+      "evidence": [
+        "https://www.cotool.ai/blog",
+        "https://www.cotool.ai/blog/announcing-our-seed-round"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "44f9194c1ac0b4117a20636012786deda570fab89d0d8bc0cf32ccb43a2117c2",
+      "draft_round": {
+        "startup": "Cotool",
+        "amount": 7400000.0,
+        "currency": null,
+        "stage": "Seed",
+        "date": "2026-03-05",
+        "date_basis": "article-publication",
+        "source_url": "https://www.cotool.ai/blog/announcing-our-seed-round",
+        "lead_investor": "Andreessen Horowitz",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:cowboy-space-corporation:series-b:275000000",
+      "kind": "fact",
+      "subject": "startup:cowboy-space-corporation",
+      "subject_key": "cowboy-space-corporation:series-b:275000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.cowboyspace.com/news",
+        "https://www.cowboyspace.com/news/introducing-cowboy-space-series-b"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "c61826da0a2f10ee9df662833b1218f2b0a7841168ceb769f8692dba59d2204f",
+      "draft_round": {
+        "startup": "Cowboy Space Corporation",
+        "amount": 275000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.cowboyspace.com/news/introducing-cowboy-space-series-b"
+      }
+    },
+    {
+      "id": "startup-lead:matchbox",
+      "kind": "startup-lead",
+      "subject": "startup:matchbox",
+      "subject_key": "matchbox",
+      "candidates": [],
+      "evidence": [
+        "https://www.startmate.com/portfolio",
+        "https://www.startmate.com/portfolio-companies/matchbox"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-14T21:18:57Z",
+      "run": "66",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b2b84d28b3f0c2dbd01a9cffb74ac85adf3d54d2b3f7775410225d05477e5fd6",
+      "mentions": {
+        "partners": [
+          "Startmate"
+        ],
+        "website": null
+      }
     }
   ]
 }
