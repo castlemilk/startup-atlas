@@ -222092,6 +222092,566 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:agent:series-a:9300000",
+      "kind": "fact",
+      "subject": "startup:agent",
+      "subject_key": "agent:series-a:9300000",
+      "candidates": [],
+      "evidence": [
+        "https://www.cypress.io/blog/category/Company",
+        "https://www.cypress.io/blog/weve-raised-9-3-million-in-our-series-a-round"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:13Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "bc7fbfba52f292c9bd1499baf13435165f345bc52af6e3c44a6ee7183a27706c",
+      "draft_round": {
+        "startup": "Agent",
+        "amount": 9300000.0,
+        "currency": null,
+        "stage": "Series A",
+        "date": "2019-06-19",
+        "date_basis": "article-publication",
+        "source_url": "https://www.cypress.io/blog/weve-raised-9-3-million-in-our-series-a-round"
+      }
+    },
+    {
+      "id": "fact:custodia-bank:series-a:37000000",
+      "kind": "fact",
+      "subject": "startup:custodia-bank",
+      "subject_key": "custodia-bank:series-a:37000000",
+      "candidates": [],
+      "evidence": [
+        "https://custodiabank.com/press/",
+        "https://custodiabank.com/press/series-a/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:13Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "51ba690a99841a5c20f2c5f9c050e7ce6a502c8b846c2a05f32de9d3308e12a5",
+      "draft_round": {
+        "startup": "Custodia Bank",
+        "amount": 37000000.0,
+        "currency": null,
+        "stage": "Series A",
+        "date": "2021-03-25",
+        "date_basis": "article-publication",
+        "source_url": "https://custodiabank.com/press/series-a/"
+      }
+    },
+    {
+      "id": "fact:cx2:series-a:31000000",
+      "kind": "fact",
+      "subject": "startup:cx2",
+      "subject_key": "cx2:series-a:31000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.cx2.com/newsroom",
+        "https://www.cx2.com/newsroom/announcing-our-31m-series-a"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:13Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "25cd01ecf712917c3c8726efe470ed28d029a20f6960d1b4746a379af0018de7",
+      "draft_round": {
+        "startup": "CX2",
+        "amount": 31000000.0,
+        "currency": null,
+        "stage": "Series A",
+        "date": "2025-11-05",
+        "date_basis": "article-publication",
+        "source_url": "https://www.cx2.com/newsroom/announcing-our-31m-series-a"
+      }
+    },
+    {
+      "id": "fact:cyera:series-b:100000000",
+      "kind": "fact",
+      "subject": "startup:cyera",
+      "subject_key": "cyera:series-b:100000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.cyera.com/newsroom/press-releases",
+        "https://www.cyera.com/press-releases/cyera-secures-100-million-series-b-investment-to-become-the-data-security-platform-enabling-the-ai-revolution"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:13Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "253e66cf05f077fb85d0246982b1fc3e5c4f40029ed00d94e7ce1ddd41f3220e",
+      "draft_round": {
+        "startup": "Cyera",
+        "amount": 100000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.cyera.com/press-releases/cyera-secures-100-million-series-b-investment-to-become-the-data-security-platform-enabling-the-ai-revolution"
+      }
+    },
+    {
+      "id": "fact:cyera:value:announced-valuation:300000000:undated",
+      "kind": "fact",
+      "subject": "startup:cyera",
+      "subject_key": "cyera:value:announced-valuation:300000000:undated",
+      "candidates": [],
+      "evidence": [
+        "https://www.cyera.com/newsroom/press-releases",
+        "https://www.cyera.com/press-releases/data-security-leader-cyera-secures-300-million-in-series-d-funding-reaching-a-3-billion-valuation"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-15T21:19:16Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4ca292bbef5218689484021ecaa57682c7de134053c129965bf9bb614bed0451",
+      "draft_value": {
+        "startup": "Cyera",
+        "amount": 300000000.0,
+        "currency": null,
+        "date": null,
+        "event": "announced_valuation",
+        "stage": "Series D",
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://www.cyera.com/press-releases/data-security-leader-cyera-secures-300-million-in-series-d-funding-reaching-a-3-billion-valuation"
+      }
+    },
+    {
+      "id": "fact:dagger:series-a:20000000",
+      "kind": "fact",
+      "subject": "startup:dagger",
+      "subject_key": "dagger:series-a:20000000",
+      "candidates": [],
+      "evidence": [
+        "https://dagger.io/blog/",
+        "https://dagger.io/blog/series-a/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:13Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "680a763a7873663793ee42eca4b586be07ccb588cdd863d0f8c3a2293568b228",
+      "draft_round": {
+        "startup": "Dagger",
+        "amount": 20000000.0,
+        "currency": null,
+        "stage": "Series A",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://dagger.io/blog/series-a/",
+        "lead_investor": "Redpoint Ventures",
+        "lead_investors": [
+          "Redpoint Ventures",
+          "Redpoint"
+        ],
+        "participants": [
+          "Y Combinator",
+          "Nat Friedman",
+          "Brian Stevens",
+          "Google",
+          "Google Cloud"
+        ],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:dandelion-energy:series-c:40000000",
+      "kind": "fact",
+      "subject": "startup:dandelion-energy",
+      "subject_key": "dandelion-energy:series-c:40000000",
+      "candidates": [],
+      "evidence": [
+        "https://dandelionenergy.com/category/post",
+        "https://dandelionenergy.com/dandelion-energy-closes-40m-series-c-funding-round-to-expand-geothermal-offerings-nationwide"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:13Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0301a4728d5b41d172bdfbb82e79ab46e8275ccf5f7a8a2012c158ef5575a726",
+      "draft_round": {
+        "startup": "Dandelion Energy",
+        "amount": 40000000.0,
+        "currency": null,
+        "stage": "Series C",
+        "date": "2024-09-24",
+        "date_basis": "article-publication",
+        "source_url": "https://dandelionenergy.com/dandelion-energy-closes-40m-series-c-funding-round-to-expand-geothermal-offerings-nationwide",
+        "lead_investor": "GV",
+        "lead_investors": [
+          "GV",
+          "GV (Google Ventures)",
+          "Google Ventures",
+          "Google",
+          "Collaborative Fund",
+          "LENX",
+          "Breakthrough Energy Ventures",
+          "NGP"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:darwinbox:unknown:140",
+      "kind": "fact",
+      "subject": "startup:darwinbox",
+      "subject_key": "darwinbox:unknown:140",
+      "candidates": [],
+      "evidence": [
+        "https://newsroom.darwinbox.com/press-release",
+        "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-15T21:19:14Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "3c77482393d96a47590ff5d9e2e535536090828ef3848f9951a3eea5dad456fe",
+      "draft_round": {
+        "startup": "Darwinbox",
+        "amount": 140.0,
+        "currency": null,
+        "stage": null,
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox",
+        "lead_investor": "Partners Group",
+        "lead_investors": [
+          "Partners Group",
+          "KKR"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:deck:series-a:12000000",
+      "kind": "fact",
+      "subject": "startup:deck",
+      "subject_key": "deck:series-a:12000000",
+      "candidates": [],
+      "evidence": [
+        "https://deck.co/blog",
+        "https://deck.co/blog/deck-raises-12m-series-a-to-open-the-webs-data"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:14Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "de82666f508469e793e18ae97abff53a2fba997d121e8e598f0438cde07ba599",
+      "draft_round": {
+        "startup": "Deck",
+        "amount": 12000000.0,
+        "currency": null,
+        "stage": "Series A",
+        "date": "2025-04-22",
+        "date_basis": "article-publication",
+        "source_url": "https://deck.co/blog/deck-raises-12m-series-a-to-open-the-webs-data"
+      }
+    },
+    {
+      "id": "fact:defense-unicorns:series-b:136000000",
+      "kind": "fact",
+      "subject": "startup:defense-unicorns",
+      "subject_key": "defense-unicorns:series-b:136000000",
+      "candidates": [],
+      "evidence": [
+        "https://defenseunicorns.com/defense-unicorns-raises-136-million-series-b/",
+        "https://defenseunicorns.com/news/"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:14Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "270391c6e1bec27a07a5448ac587592c4a212ac8a8f20756aef575f547ea7240",
+      "draft_round": {
+        "startup": "Defense Unicorns",
+        "amount": 136000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": "2026-01-12",
+        "date_basis": "article-publication",
+        "source_url": "https://defenseunicorns.com/defense-unicorns-raises-136-million-series-b/",
+        "lead_investor": "Bain Capital",
+        "participants": [
+          "Ansa Capital",
+          "Sapphire",
+          "Valor Equity Partners",
+          "AVP",
+          "Uncorrelated Ventures"
+        ],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:distance-technologies:seed:10000000",
+      "kind": "fact",
+      "subject": "startup:distance-technologies",
+      "subject_key": "distance-technologies:seed:10000000",
+      "candidates": [],
+      "evidence": [
+        "https://distance.tech/news",
+        "https://distance.tech/news/distance-technologies-closes-oversubscribed-eur10m-seed-round-led-by-gv-google-ventures"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:14Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "bd2013a85c4d0c761968241868007b90f96f4fcc1ea7e1c90004d0231db9e1a2",
+      "draft_round": {
+        "startup": "Distance Technologies",
+        "amount": 10000000.0,
+        "currency": "EUR",
+        "stage": "Seed",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://distance.tech/news/distance-technologies-closes-oversubscribed-eur10m-seed-round-led-by-gv-google-ventures",
+        "lead_investor": "GV",
+        "lead_investors": [
+          "GV",
+          "GV (Google Ventures)",
+          "Google Ventures",
+          "Google"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:doppel:series-d:150000000",
+      "kind": "fact",
+      "subject": "startup:doppel",
+      "subject_key": "doppel:series-d:150000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.doppel.com/blog",
+        "https://www.doppel.com/series-d"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:14Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "912cdb81768f798f7e840a91fb83f074fb010b5b11448bf69f0feae158278341",
+      "draft_round": {
+        "startup": "Doppel",
+        "amount": 150000000.0,
+        "currency": null,
+        "stage": "Series D",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.doppel.com/series-d"
+      }
+    },
+    {
+      "id": "fact:doppel:value:announced-valuation:1250000000:2026-12",
+      "kind": "fact",
+      "subject": "startup:doppel",
+      "subject_key": "doppel:value:announced-valuation:1250000000:2026-12",
+      "candidates": [],
+      "evidence": [
+        "https://www.doppel.com/blog",
+        "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-15T21:19:16Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "def11431df7db1bfd6f22215226df9528186a7fb7d1485b3c0228984194683e9",
+      "draft_value": {
+        "startup": "Doppel",
+        "amount": 1250000000.0,
+        "currency": null,
+        "date": "2026-12-15",
+        "event": "announced_valuation",
+        "stage": "Series D",
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://www.doppel.com/company/press-releases/doppel-raises-150m-series-d-at-over-1b-valuation"
+      }
+    },
+    {
+      "id": "fact:doppel:value:announced-valuation:1250000000:undated",
+      "kind": "fact",
+      "subject": "startup:doppel",
+      "subject_key": "doppel:value:announced-valuation:1250000000:undated",
+      "candidates": [],
+      "evidence": [
+        "https://www.doppel.com/blog",
+        "https://www.doppel.com/series-d"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-15T21:19:16Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "912cdb81768f798f7e840a91fb83f074fb010b5b11448bf69f0feae158278341",
+      "draft_value": {
+        "startup": "Doppel",
+        "amount": 1250000000.0,
+        "currency": null,
+        "date": null,
+        "event": "announced_valuation",
+        "stage": "Series D",
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://www.doppel.com/series-d"
+      }
+    },
+    {
+      "id": "fact:doss:series-b:55000000",
+      "kind": "fact",
+      "subject": "startup:doss",
+      "subject_key": "doss:series-b:55000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.doss.com/company/news",
+        "https://www.doss.com/company/news/doss-raises-55m-series-b"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:15Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "e584c29407e44c28df923eff29bdce82f4418c036a8b2cfadc76ddbb6dd682e8",
+      "draft_round": {
+        "startup": "DOSS",
+        "amount": 55000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": "2026-03-24",
+        "date_basis": "article-publication",
+        "source_url": "https://www.doss.com/company/news/doss-raises-55m-series-b",
+        "lead_investor": "Madrona",
+        "lead_investors": [
+          "Madrona",
+          "Premji Invest",
+          "Commerce Ventures",
+          "Intuit Ventures",
+          "General Catalyst",
+          "Contrary",
+          "Contrary Capital",
+          "Mintaka",
+          "Pathlight VC"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:dotfile:series-a:12000000",
+      "kind": "fact",
+      "subject": "startup:dotfile",
+      "subject_key": "dotfile:series-a:12000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.dotfile.com/resources",
+        "https://www.dotfile.com/resources/dotfile-raises-12-million-series-a"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:15Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "20a3630eb575276f6b7587c5302c83cde0245978cab624344398bbd626978939",
+      "draft_round": {
+        "startup": "Dotfile",
+        "amount": 12000000.0,
+        "currency": null,
+        "stage": "Series A",
+        "date": "2026-12-08",
+        "date_basis": "article-publication",
+        "source_url": "https://www.dotfile.com/resources/dotfile-raises-12-million-series-a",
+        "lead_investor": "Proofpoint Capital",
+        "lead_investors": [
+          "Proofpoint Capital",
+          "Companyon Ventures"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:dropzone-ai:series-b:37000000",
+      "kind": "fact",
+      "subject": "startup:dropzone-ai",
+      "subject_key": "dropzone-ai:series-b:37000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.dropzone.ai/newsroom/dropzone-ai-closes-2025-with-11x-arr-growth-fortune-cyber-60-recognition-and-37m-series-b",
+        "https://www.dropzone.ai/newsroom/press-releases"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-15T21:19:15Z",
+      "run": "67",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "216b08a60582a80b7dfe8796e2e579259521de6d4661f57c2458575fe1f7a133",
+      "draft_round": {
+        "startup": "Dropzone AI",
+        "amount": 37000000.0,
+        "currency": null,
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.dropzone.ai/newsroom/dropzone-ai-closes-2025-with-11x-arr-growth-fortune-cyber-60-recognition-and-37m-series-b",
+        "lead_investor": "Theory Ventures",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
     }
   ]
 }
