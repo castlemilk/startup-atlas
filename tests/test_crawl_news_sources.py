@@ -2793,6 +2793,37 @@ ADDED_NEWSROOMS = [
      'url': 'https://distance.tech/news'},
     {'id': 'district-news', 'name': 'District',
      'url': 'https://blog.district.net/'},
+    # One-hundred-seventeenth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): Distyl AI's blog (distyl.ai/blog) is
+    # its dated first-party news index, leading with
+    # the 1 Dec 2026 Self-Improvement Without
+    # Gradients post and carrying dated entries
+    # including the 17 Nov 2026 Context Views post;
+    # its news category carries the Google Cloud
+    # partnership announcement. Docker's blog
+    # (docker.com/blog) is its dated first-party news
+    # index, leading with the 9 Dec 2026 Ito.ai
+    # joining Docker announcement and the 1 Dec 2026
+    # Docker VMM GA announcement. Checked and not
+    # added: Diverge Health (no own-domain news/blog
+    # index), District Cover (blog is four category
+    # landing pages dated Feb 2026, no article
+    # index), Divibank (blog carries only an old
+    # intern post), Divide and Divvy Homes (no
+    # website), DIY.org (parent-guide SEO blog),
+    # DLDB (no blog/news index), DNAnexus (press
+    # index leads with Jul 2025 featured items; the
+    # Dec 2026 releases are not listed on it), Do
+    # (no website). Candidates from these sources
+    # stay review-only and unattributed until article
+    # evidence matches, per the existing frontier
+    # tests.
+    {'id': 'distyl-ai-news', 'name': 'Distyl AI',
+     'url': 'https://www.distyl.ai/blog'},
+    {'id': 'docker-news', 'name': 'Docker, Inc.',
+     'url': 'https://www.docker.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
