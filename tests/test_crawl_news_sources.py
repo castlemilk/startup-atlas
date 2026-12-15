@@ -2735,6 +2735,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.digitalocean.com/blog'},
     {'id': 'digits-news', 'name': 'Digits',
      'url': 'https://digits.com/blog/'},
+    # One-hundred-fifteenth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): Disco's Press & News index
+    # (disconetwork.com/press) is its dated
+    # first-party announcement index, leading with
+    # the 1 Oct 2026 CommentSold DiscoBeat partner
+    # release and the 28 Jul 2026 leadership-team
+    # expansion. Discord's blog (discord.com/blog)
+    # is its first-party index, leading with the
+    # 2026 Checkpoint post and carrying dated
+    # entries including 'Discord Patch Notes:
+    # November 9, 2026' and 'Discord Update:
+    # October 22, 2026'. Checked and not added:
+    # DimensionalOS (homepage links only GitHub,
+    # Discord and docs; no blog/news index), DIMO
+    # (resources listing is SEO how-to guides, no
+    # company news), Diode (blog root redirects to
+    # the latest article; undated nav, no dated
+    # index). Diraq is already in the registry.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'disco-news',
+     'name': 'Disco (commerce media network)',
+     'url': 'https://disconetwork.com/press'},
+    {'id': 'discord-news', 'name': 'Discord',
+     'url': 'https://discord.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
