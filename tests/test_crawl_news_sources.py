@@ -2387,6 +2387,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.datarobot.com/newsroom/press/'},
     {'id': 'dbt-labs-news', 'name': 'dbt Labs',
      'url': 'https://www.getdbt.com/blog'},
+    # One-hundred-first #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Dealpath's News category
+    # (dealpath.com/resources/resources-categories/news/)
+    # is its dated first-party milestones/media index,
+    # leading with CRE's Aspiring Leaders of 2026
+    # (GlobeSt, 2 Jun 2026) and carrying the Avison Young
+    # Dealpath Connect release (6 May 2026) and the
+    # Cushman & Wakefield partnership (6 Mar 2026).
+    # Decagon's Blog (decagon.ai/blog) is its dated
+    # first-party index, leading with How we built
+    # adherence-bench (11 Dec 2026) and carrying the
+    # Arcus launch (3 Dec 2026) and Missions (12 Nov
+    # 2026). Between dbt Labs and Dealpath in
+    # research-file order: Dealops (pricing-guide blog
+    # posts only, no dated announcement index). Between
+    # Dealpath and Decagon: DeBank (no own-domain news
+    # or blog index; announcements via its Stream
+    # social layer).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'dealpath-news', 'name': 'Dealpath',
+     'url': 'https://www.dealpath.com/resources/resources-categories/news/'},
+    {'id': 'decagon-news', 'name': 'Decagon',
+     'url': 'https://decagon.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
