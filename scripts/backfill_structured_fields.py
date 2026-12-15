@@ -24,7 +24,19 @@
   SAFE joined on the same basis on 2026-11-27: the NRFC stated Emesent's
   A$15 million July 2026 component verbatim as a SAFE note round, and a
   SAFE is a distinct recorded instrument (a convertible note, not a
-  priced equity stage), not a guess.
+  priced equity stage), not a guess. Angel, Public offering, SPAC and
+  Token sale joined on 2026-12-16 on the same basis: the C10
+  thin-record slices had landed 338 rounds whose descriptive stage
+  labels ("Seed (undisclosed)", "Debt facility", "Follow-on public
+  offering", "Equity round (reported as Series D)") all sat at Unknown,
+  failing the stage guard in tests/test_stage_normalisation.py. The
+  normaliser now reads a descriptive label's stated stage — a leading
+  Seed/Pre-Seed/Angel, an unambiguous single Series mention, an
+  explicit debt facility/loan, a stated secondary, merger, public
+  offering, SPAC combination or token sale — while combined rounds
+  ("Seed and Series A"), generic descriptors ("Venture round",
+  "Strategic investment (undisclosed)") and guarded Series mentions
+  (post-/pre-/mislabelled/database-labelled) stay Unknown.
 - Opportunity ``deadline`` + controlled status: ``deadline`` is an ISO
   date or null, extracted only when exactly one date parses unambiguously
   from the status text — or, when the status carries no date, from an
@@ -63,7 +75,8 @@ CONTROLLED_STAGES = (
     'Pre-Seed', 'Seed', 'Pre-Series A', 'Series A', 'Series B', 'Series C',
     'Series D', 'Series E', 'Series F', 'Series G', 'Series H', 'Bridge',
     'Grant', 'Debt', 'Crowdfunding', 'IPO', 'Acquisition', 'Accelerator',
-    'Growth', 'Secondary', 'SAFE', 'Spin-out', 'Unknown',
+    'Growth', 'Secondary', 'SAFE', 'Spin-out', 'Angel', 'Public offering',
+    'SPAC', 'Token sale', 'Unknown',
 )
 
 CONTROLLED_STATUSES = (
@@ -168,6 +181,27 @@ def parse_hq(value):
 
 
 _SERIES_RE = re.compile(r"(?i)^series\s+([A-H])(?:\+|[-\s].*)?$")
+_COMBINED_STAGE_RE = re.compile(
+    r"(?i)\b(?:seed|angel|pre-seed)\s*(?:and|\+|/)\s*"
+    r"(?:seed|series|angel|private token)\b")
+_SERIES_MENTION_RE = re.compile(r"(?i)\bseries\s+([A-H])(?:\d|\+|-\d)?\b")
+_SERIES_GUARD_RE = re.compile(
+    r"(?i)\b(?:post|pre|before|mislabelled|mislabel|called|often|later|"
+    r"database|combined)\b|labelled series|and series|\+ series|/ series")
+_LEADING_EARLY_STAGE_RE = re.compile(r"(?i)^(seed|pre-seed|angel)\b")
+_PRE_SEED_RE = re.compile(r"(?i)^pre[- ]?seed\b")
+_SEED_RE = re.compile(
+    r"(?i)^(seed|strategic seed|early seed|initial seed|extended seed)\b")
+_ANGEL_RE = re.compile(r"(?i)^angel\b")
+_SAFE_RE = re.compile(r"(?i)^safe\b")
+_SECONDARY_RE = re.compile(r"(?i)\b(?:secondary|tender offer)\b")
+_PUBLIC_OFFERING_RE = re.compile(r"(?i)public offering|follow-on offering")
+_TOKEN_SALE_RE = re.compile(r"(?i)token (?:sale|purchase|public sale)|presale")
+_MERGER_RE = re.compile(
+    r"(?i)\bmerger\b|majority[- ]stake sale|asset sale|partial divestiture")
+_DEBT_RE = re.compile(
+    r"(?i)\bdebt\b|credit facility|credit line|term loan|"
+    r"line of credit|ppp loan")
 _STAGE_EXACT = {
     'pre-seed': 'Pre-Seed', 'pre seed': 'Pre-Seed', 'preseed': 'Pre-Seed',
     'pre-seed extension': 'Pre-Seed', 'pre seed extension': 'Pre-Seed',
@@ -181,6 +215,10 @@ _STAGE_EXACT = {
     'acquisition': 'Acquisition', 'acquired': 'Acquisition',
     # Investment into the acquiring company, not consideration for the sale.
     'acquisition-related investment (stage undisclosed)': 'Unknown',
+    # "Early seed backing" describes timing; the spelling itself states
+    # the round stage was undisclosed, so it must not read as Seed.
+    'early seed backing (round stage undisclosed)': 'Unknown',
+    'angel': 'Angel', 'angel round': 'Angel',
     'pre-series a': 'Pre-Series A', 'pre series a': 'Pre-Series A',
     'accelerator': 'Accelerator', 'accelerator round': 'Accelerator',
     'growth': 'Growth', 'growth round': 'Growth',
@@ -220,6 +258,53 @@ def normalise_stage(stage):
         return 'IPO'
     if 'acqui' in lowered:
         return 'Acquisition'
+    # Descriptive labels from the C10 thin-record slices state their
+    # stage inside a longer label ("Seed (undisclosed)", "Debt
+    # facility", "Equity round (reported as Series D)"). Read the
+    # stated stage; never infer one the label does not state.
+    # A disputed stage is not a stated stage.
+    if 'disputed' in lowered:
+        return 'Unknown'
+    # A combined round states two stages, so no single stage applies
+    # (the "Series A+Series B" precedent).
+    if _COMBINED_STAGE_RE.search(text) or 'combined' in lowered \
+            or 'a/b' in lowered:
+        return 'Unknown'
+    # An unambiguous single Series mention, unless the label guards it
+    # (post-/pre-Series, mislabelled, database-labelled, "later
+    # Series A") or a leading Seed/Pre-Seed/Angel is the stated stage
+    # and the Series mention only explains the label's history.
+    mentions = {m.upper() for m in _SERIES_MENTION_RE.findall(text)}
+    if len(mentions) == 1 and not _SERIES_GUARD_RE.search(text) \
+            and not _LEADING_EARLY_STAGE_RE.match(text):
+        return f"Series {mentions.pop()}"
+    if _PRE_SEED_RE.match(text):
+        return 'Pre-Seed'
+    if _SEED_RE.match(text) or lowered == 'series seed' \
+            or 'seed extension' in lowered \
+            or lowered.startswith('investment (seed'):
+        return 'Seed'
+    if _ANGEL_RE.match(text):
+        return 'Angel'
+    if 'y combinator' in lowered:
+        return 'Accelerator'
+    if _SAFE_RE.match(text):
+        return 'SAFE'
+    if _SECONDARY_RE.search(text) \
+            and not re.search(r'(?i)partially|incl\.', text):
+        return 'Secondary'
+    if _PUBLIC_OFFERING_RE.search(text):
+        return 'Public offering'
+    if 'spac' in lowered:
+        return 'SPAC'
+    if _TOKEN_SALE_RE.search(text):
+        return 'Token sale'
+    if _MERGER_RE.search(text):
+        return 'Acquisition'
+    # Explicit debt instruments; a mixed equity-and-debt label states
+    # no single stage and stays Unknown.
+    if _DEBT_RE.search(text) and 'equity' not in lowered:
+        return 'Debt'
     return 'Unknown'
 
 
