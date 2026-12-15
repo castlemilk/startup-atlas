@@ -2615,6 +2615,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.depict.ai/updates'},
     {'id': 'deputy-news', 'name': 'Deputy',
      'url': 'https://news.deputy.com/gb'},
+    # One-hundred-tenth #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # DerivaDEX Learn (learn.derivadex.com) is its
+    # dated first-party updates index, leading with
+    # 'What a Transaction Must Mean on a Derivatives
+    # Exchange' (4 Jun 2026) and carrying the
+    # Proposal #13 Guarded Launch II announcement
+    # (23 Jan 2026). Descope's newsroom
+    # (www.descope.com/newsroom) is its dated
+    # first-party press index, leading with the
+    # nine 2026 Top Workplaces awards (18 Nov 2026)
+    # and carrying the Envoy delegated sign-in
+    # announcement (4 Nov 2026). DermaScan was
+    # checked and not added: no own-domain blog/news
+    # index found. Candidates from these sources
+    # stay review-only and unattributed until article
+    # evidence matches, per the existing frontier
+    # tests.
+    {'id': 'derivadex-news', 'name': 'DerivaDEX',
+     'url': 'https://learn.derivadex.com/'},
+    {'id': 'descope-news', 'name': 'Descope',
+     'url': 'https://www.descope.com/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
