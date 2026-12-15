@@ -89731,8 +89731,86 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "EverString",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.lsvp.com/companies/everstring.md"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.lsvp.com/companies/everstring.md",
+      "funding_rounds": [
+        {
+          "id": "everstring-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1650000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/entrepreneur/everstring-picks-up-12m-to-hire-more-data-scientists-to-predict-business-leads",
+          "note": "Exact seed date unverified; reported August 2014 as raised before Series A; cumulative $1.65M.",
+          "participants": [
+            "Sequoia Capital",
+            "IDG Ventures"
+          ]
+        },
+        {
+          "id": "everstring-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-08-12",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/entrepreneur/everstring-picks-up-12m-to-hire-more-data-scientists-to-predict-business-leads",
+          "note": "Cumulative $13.65M, reported as approximately $13.7M including seed.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "IDG Ventures"
+          ]
+        },
+        {
+          "id": "everstring-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-10-13",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://www.demandgenreport.com/financial-news/everstring-gains-65-million-in-funding-expands-predictive-ad-targeting-offerings/3478/",
+          "note": "Cumulative $78.65M, reported as approximately $78.7M.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "IDG Ventures",
+            "Lakestar"
+          ]
+        },
+        {
+          "id": "everstring-acquisition-2020",
+          "stage": "Acquisition by ZoomInfo",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2020-11-05",
+          "amount_text": "Undisclosed",
+          "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-acquires-everstring-expand-company-contact-data",
+          "note": "Acquisition, not an equity financing; terms undisclosed.",
+          "participants": [
+            "ZoomInfo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2012 and led by co-founders Vincent Yang, J.J. Kardwell and Chao Wang.",
+          "source": "https://www.mrweb.com/drno/printable/pn21635.htm",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By its 2020 acquisition: 100 million company records, 70 million professional profiles and over 120 million business locations; customers included Snowflake and Staples.",
+          "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-acquires-everstring-expand-company-contact-data",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Evervault is a developer-first platform for encrypting and orchestrating sensitive data without handling it in plaintext. Its card-payments solution combines encryption with 3D Secure authentication, network tokens and card data enrichment in a single integration, helping companies reduce PCI compliance scope. Index Ventures led its $16 million Series A in 2020, and it later raised a $25 million Series B led by Ribbit Capital, bringing total funding to $46 million.",
@@ -89744,9 +89822,85 @@
         }
       ],
       "name": "Evervault",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://evervault.com"
+      "website": "https://evervault.com",
+      "funding_rounds": [
+        {
+          "id": "evervault-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-10-16",
+          "amount_text": "$3.2 million",
+          "source": "https://techcrunch.com/2019/10/16/evervault-raises-3-2m-from-sequoia-kleiner-for-an-api-to-build-apps-with-privacy-baked-in/",
+          "note": "Dublin HQ at announcement; bare-$ amount, so amount_text.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Kleiner Perkins",
+            "Frontline",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "evervault-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-05-21",
+          "amount_text": "$16.4 million",
+          "source": "https://evervault.com/blog/evervault-announces-series-a",
+          "note": "Dublin HQ; bare-$ amount, so amount_text. Company announced $16.4M (Index reported $16M, total over $19M); cumulative about $19.6M on company figures.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Kleiner Perkins",
+            "Frontline",
+            "Jeff Weiner",
+            "Dylan Field",
+            "Kevin Hartz",
+            "Olivier Pomel",
+            "Alex Stamos"
+          ]
+        },
+        {
+          "id": "evervault-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-03-05",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260305028054/en/Evervault-Raises-%2425M-in-Series-B-Financing-to-Deliver-End-to-End-Encryption-for-Highly-Sensitive-Data?ref=connectingthedotsinfin.tech",
+          "note": "New York-headquartered by announcement, so numeric USD. Stated total funding $46M, above the $44.6M sum of announced rounds.",
+          "lead_investors": [
+            "Ribbit Capital"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Sequoia Capital",
+            "Kleiner Perkins",
+            "Operator Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Shane Curran (founder/CEO), originally based in Dublin, Ireland.",
+          "source": "https://evervault.com/blog/evervault-announces-series-a",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "March 2026: hundreds of global customers including Ramp, Rippling and Uniswap; over 4x year-over-year revenue growth, over $5bn transaction volume processed and over 100 million encrypted tokens generated each month.",
+          "source": "https://www.businesswire.com/news/home/20260305028054/en/Evervault-Raises-%2425M-in-Series-B-Financing-to-Deliver-End-to-End-Encryption-for-Highly-Sensitive-Data?ref=connectingthedotsinfin.tech",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Everyday Devices is a consumer hardware company described by Founders, Inc. as building 'little computers that make people smile'. PitchBook describes it as a developer of tactile artificial-intelligence wearables designed for consumer entertainment and utility, with Founders, Inc. as its investor.",
@@ -89811,9 +89965,102 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Everyrealm",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio/",
-      "website": "https://www.everyrealm.com/"
+      "website": "https://www.everyrealm.com/",
+      "funding_rounds": [
+        {
+          "id": "everyrealm-strategic-2021",
+          "stage": "Strategic investment (as Republic Realm)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-06-30",
+          "amount_text": "Undisclosed",
+          "source": "https://blockworks.com/news/galaxy-interactive-bets-on-digital-real-estate-with-republic-realm-partnership",
+          "note": "Pre-spinout strategic investment in Republic Realm (former name); size undisclosed — reported $10M was the investment vehicle, not the amount.",
+          "lead_investors": [
+            "Galaxy Interactive"
+          ]
+        },
+        {
+          "id": "everyrealm-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 6300000,
+          "currency": "USD",
+          "source": "https://boardroom.tv/crypto-metaverse-vc-roundup/",
+          "note": "Closed October 2021, exact day unverified; formerly Republic Realm, spun out of Republic."
+        },
+        {
+          "id": "everyrealm-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-02-10",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://techfundingnews.com/with-60m-women-led-metaverse-startup-closes-the-largest-funding-round-ever/",
+          "note": "Announced with rebrand from Republic Realm and spinout from Republic (Republic remained minority investor); valuation undisclosed, described as hundreds of millions.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "NGC Ventures",
+            "Dragonfly Capital",
+            "Hashed",
+            "Lightspeed Venture Partners",
+            "Griffin Gaming Partners",
+            "Liberty City Ventures",
+            "Dapper Labs",
+            "Brevan Howard",
+            "Animoca Brands",
+            "Valor Equity Partners",
+            "Foresight Ventures"
+          ]
+        },
+        {
+          "id": "everyrealm-debt-2022",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2022-02-25",
+          "amount_text": "~$7.4 million (estimated)",
+          "source": "https://boardroom.tv/crypto-metaverse-vc-roundup/",
+          "note": "Labelled debt: estimated $7.4M per SEC filing, closed 25 February 2022, so amount_text."
+        },
+        {
+          "id": "everyrealm-series-a-extension-2022",
+          "stage": "Series A extension",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-23",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://decrypt.co/95810/will-smith-the-weeknd-back-nft-metaverse-land-investor-everyrealm",
+          "note": "Extension increment only; cumulative Series A $60M to $62.5M.",
+          "participants": [
+            "The Weeknd",
+            "Will Smith (Dreamers VC)",
+            "Marc Anthony",
+            "Mario Götze",
+            "NAV",
+            "Hannah Bronfman"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 as Republic Realm within Republic by Janine Yorio, TJ Kawamura, Julia Schwartz, Jesse Stein and Kostas Ketikidis; HQ New York.",
+          "source": "https://sphere-art.com/en/dialogues/172/Everyrealm-is-Shaping-the-Metaverse-With-Holdings-in-Diverse-Metaverse-Platforms-and-Over-100-Metaverse-Real-Estate-Projects",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At February 2022 Series A: holdings in 25 metaverse platforms, more than 100 metaverse real-estate projects and over 3,000 NFTs owned.",
+          "source": "https://techfundingnews.com/with-60m-women-led-metaverse-startup-closes-the-largest-funding-round-ever/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Tharsis Labs Ltd. is the core development company behind Evmos, the Ethereum Virtual Machine-compatible Layer 1 blockchain in the Cosmos ecosystem, and built the Ethermint library (later evmOS) that lets the EVM run on the Cosmos SDK. Evmos began as a community-funded initiative after Cosmos Hub governance proposition 44 granted funding to Tharsis in April 2021, and the chain launched on mainnet in spring 2022. In November 2022 Tharsis Labs announced a $27M seed token sale led by Polychain Capital with participation from Coinbase Ventures, Galaxy, Huobi, HashKey, Circle Ventures and Asymmetric. The Evmos network itself was shut down after governance proposal #331 passed in May 2026, with block production halting at block height 37,318,000.",
@@ -90160,8 +90407,117 @@
       "hq_city": "Indianapolis",
       "hq_country": "United States",
       "name": "ExactTarget",
-      "reviewed_at": "2026-12-08",
-      "source": "https://sapphireventures.com/companies/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://sapphireventures.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "exacttarget-seed-2000",
+          "stage": "Seed (friends and family)",
+          "stage_normalised": "Unknown",
+          "amount": 200000,
+          "currency": "USD",
+          "source": "https://www.ibj.com/articles/37518-rapid-rise-of-exacttarget-uplifting-for-young-techies",
+          "note": "Founded late 2000 in Indianapolis; first $200,000 from friends and family; exact date unverified."
+        },
+        {
+          "id": "exacttarget-series-a-2004",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://clickz.com/execs-accounts-for-july-21-2004/78334/",
+          "note": "Announced July 2004; exact day unverified.",
+          "lead_investors": [
+            "Insight Venture Partners"
+          ]
+        },
+        {
+          "id": "exacttarget-growth-2009",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2009-05-06",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/05/06/despite-recession-exacttarget-raises-a-whopping-70-million-for-marketing-software/",
+          "note": "Raised after withdrawing December 2007 IPO filing, for international expansion.",
+          "lead_investors": [
+            "Battery Ventures"
+          ],
+          "participants": [
+            "Scale Venture Partners",
+            "Montagu Newhall"
+          ]
+        },
+        {
+          "id": "exacttarget-growth-nov-2009",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2009-11-20",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.ibj.com/articles/14899-exacttarget-lands-another-75m-in-funding",
+          "note": "$75M since October 2009 ($5M in October plus $70M round on 20 Nov per SEC records); $145M raised in 2009 in total.",
+          "lead_investors": [
+            "Technology Crossover Ventures"
+          ]
+        },
+        {
+          "id": "exacttarget-growth-2011",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2011-04-25",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/04/25/marketing-software-giant-exacttarget-raises-30-million-revenue-up-50-percent/",
+          "note": "Reported total funding up to $208M; 2010 revenue $134M.",
+          "lead_investors": [
+            "Technology Crossover Ventures"
+          ],
+          "participants": [
+            "Battery Ventures",
+            "Scale Venture Partners",
+            "Greenspring Associates"
+          ]
+        },
+        {
+          "id": "exacttarget-ipo-2012",
+          "stage": "IPO (NYSE: ET)",
+          "stage_normalised": "IPO",
+          "announced_on": "2012-03-21",
+          "amount": 161500000,
+          "currency": "USD",
+          "source": "https://www.ibj.com/articles/33376-exacttarget-raises-161-5m-in-initial-public-offering",
+          "note": "Priced at $19 per share for 8.5 million shares; NYSE debut 22 March 2012."
+        },
+        {
+          "id": "exacttarget-acquisition-2013",
+          "stage": "Acquisition by Salesforce",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2013-06-04",
+          "amount_text": "Approximately $2.5 billion",
+          "source": "https://www.sec.gov/Archives/edgar/data/1108524/000119312513246170/d548951dex991.htm",
+          "note": "Definitive agreement at $33.75 per share cash, transaction valued at approximately $2.5bn, so amount_text; completed July 2013.",
+          "participants": [
+            "Salesforce.com"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded December 2000 in Indianapolis, Indiana by Scott Dorsey, Chris Baggott and Peter McCormick.",
+          "source": "https://indyencyclopedia.org/exacttarget/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By July 2013 used by more than 6,000 companies including Coca-Cola, Gap and Nike; 2012 revenue $292.3M, up 41%.",
+          "source": "https://investor.salesforce.com/news/news-details/2013/Salesforcecom-Completes-Acquisition-of-ExactTarget/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Excellent is an employee experience (EX) design platform for people leaders, providing EX design courses, masterclass content, community, tools and templates, consultant connections and an accreditation pathway. It began as Employee Experience Design School (EXDS), an on-demand course in design thinking for building great workplaces. Blackbird led its NZ$2 million pre-seed round, announced in 2022, alongside Icehouse Ventures and K1W1.",
@@ -90198,7 +90554,86 @@
       "hq_country": "United States",
       "website": "https://www.exowatt.com",
       "source": "https://a16z.com/investment-list/",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-15",
+      "funding_rounds": [
+        {
+          "id": "exowatt-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-04-22",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2024042205/exowatt-launches-with-20-million-to-modernize-data-center-power-for-the-ai-era/",
+          "note": "Announced on emergence from stealth; demand backlog over 500 MW for US data centres reported at launch.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Atomic",
+            "Sam Altman"
+          ]
+        },
+        {
+          "id": "exowatt-series-a-2025",
+          "stage": "Series A (equity + debt)",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-04-22",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2025/04/22/3065427/0/en/Exowatt-Closes-70-Million-in-Series-A-Funding-to-Deploy-and-Scale-the-Exowatt-P3.html",
+          "note": "Labelled mixed: $35M equity plus $35M debt from HSBC Innovation Banking and other lenders; cumulative $90M.",
+          "lead_investors": [
+            "Felicis"
+          ],
+          "participants": [
+            "HSBC Innovation Banking",
+            "Andreessen Horowitz",
+            "8090 Industries",
+            "Starwood Capital",
+            "Thrive Capital",
+            "MCJ Collective",
+            "MVP Ventures",
+            "StepStone Group",
+            "Atomic"
+          ]
+        },
+        {
+          "id": "exowatt-series-a-extension-2025",
+          "stage": "Series A extension",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-11-13",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20251112677469/en/Exowatt-Raises-Additional-%2450-Million-to-Accelerate-U.S.-Rollout-of-Dispatchable-Solar-for-the-AI-Era",
+          "note": "Extension increment only; cumulative $140M in under two years.",
+          "lead_investors": [
+            "MVP Ventures",
+            "8090 Industries"
+          ],
+          "participants": [
+            "Felicis",
+            "The Florida Opportunity Fund",
+            "DeepWork Capital",
+            "StepStone",
+            "Atomic",
+            "Bay Bridge Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2023 by Hannan Happi (formerly Hannan Parvizian), CEO, and Atomic CEO Jack Abraham; headquartered in Miami, Florida.",
+          "source": "https://www.globenewswire.com/news-release/2025/04/22/3065427/0/en/Exowatt-Closes-70-Million-in-Series-A-Funding-to-Deploy-and-Scale-the-Exowatt-P3.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Commercial pipeline demand backlog exceeding 90 GWh spanning US data centres and energy developers, reported November 2025.",
+          "source": "https://www.exowatt.com/blog/50m-in-additional-funding-to-accelerate-u-s-dispatchable-solar-for-the-ai-era",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "name": "Expedock",
@@ -90221,7 +90656,56 @@
       "hq_country": "United States",
       "website": "https://www.expedock.com",
       "source": "https://pear.vc/companies/",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-15",
+      "funding_rounds": [
+        {
+          "id": "expedock-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-02-04",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://e27.co/ai-powered-supply-chain-solutions-firm-expedock-bags-us4m-led-by-early-backer-of-facebook-airbnb-20210204/",
+          "note": "US$4M seed, including US$2.5M from Neo CEO Ali Partovi.",
+          "lead_investors": [
+            "Ali Partovi (Neo)"
+          ]
+        },
+        {
+          "id": "expedock-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-08-10",
+          "amount": 13500000,
+          "currency": "USD",
+          "source": "https://www.insightpartners.com/ideas/expedock-raises-13-5m-series-a-led-by-insight-partners-to-solve-and-accelerate-the-global-supply-chain/",
+          "note": "Cumulative $17.5M after 12x growth in 2021.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Motion Ventures",
+            "Pear",
+            "Neo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2019 by King Alandy Dy (CEO), Rui Aguiar (CTO), Jeff Tan (COO) and Jig Young (CPO).",
+          "source": "https://www.motion.vc/content-hub/founders-spotlight-series-expedock",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Supported by freight forwarders including Kuehne+Nagel, CMA CGM, Maersk and CEVA Logistics, alongside nearly 100 mid-market businesses.",
+          "source": "https://www.motion.vc/content-hub/founders-spotlight-series-expedock",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "name": "Expel",
@@ -90410,7 +90894,60 @@
       "hq_country": "United States",
       "website": "https://experiment.com",
       "source": "https://slow.co/portfolio/",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-15",
+      "funding_rounds": [
+        {
+          "id": "experiment-accelerator-2013",
+          "stage": "Accelerator (Y Combinator W13, as Microryza)",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2013/02/25/microryza-yc/",
+          "note": "Y Combinator Winter 2013 batch as Microryza; amount undisclosed.",
+          "participants": [
+            "Y Combinator",
+            "Start Fund",
+            "500 Startups"
+          ]
+        },
+        {
+          "id": "experiment-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1200000,
+          "currency": "USD",
+          "source": "https://www.inc.com/chris-matyszczyk/what-you-can-learn-from-a-3-minute-speech-that-raised-1-2-million.html",
+          "note": "Raised following Cindy Wu's Y Combinator Demo Day pitch in 2013, while still named Microryza; exact date unverified."
+        },
+        {
+          "id": "experiment-seed-extension-2014",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://strictlyvc.com/2014/02/06/strictlyvc-february-6-2014/",
+          "note": "Undisclosed additional seed reported February 2014 on relaunch as Experiment.com; may overlap the 2013 seed syndicate.",
+          "participants": [
+            "Y Combinator",
+            "Index Ventures",
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2012 as Microryza by Cindy Wu, Denny Luan and Skander Mzali; renamed Experiment in February 2014.",
+          "source": "https://artsci.washington.edu/news/2014-01/alums-launch-new-model-research-funding",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "$12,718,617 pledged across 1,433 funded research projects, with a 48.03% success rate, as reported September 2026.",
+          "source": "https://healthcarediscovery.ai/companies/experiment/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "name": "Expert360",
@@ -90429,7 +90966,86 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "source": "https://www.airtree.vc/companies/expert360",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-15",
+      "funding_rounds": [
+        {
+          "id": "expert360-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1000000,
+          "currency": "AUD",
+          "source": "https://en.wikipedia.org/wiki/Expert360",
+          "note": "First round of A$1M raised at end of 2013 from investors in Australia, New York and Hong Kong; exact date unverified."
+        },
+        {
+          "id": "expert360-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-07-20",
+          "amount": 4100000,
+          "currency": "AUD",
+          "source": "https://e27.co/frontier-ventures-leads-us3-1m-series-round-australias-expert360-20150720/",
+          "note": "Oversubscribed AU$4.1M (US$3.1M) Series A.",
+          "lead_investors": [
+            "Frontier Ventures"
+          ],
+          "participants": [
+            "Rampersand",
+            "Allan Moss"
+          ]
+        },
+        {
+          "id": "expert360-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-07-24",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/07/24/australias-expert360-raises-10m-for-its-freelance-consultant-marketplace/",
+          "note": "Explicit US$10M (reported as $13M in Australian coverage); total funding $21M as reported.",
+          "lead_investors": [
+            "AirTree Ventures"
+          ],
+          "participants": [
+            "Frontier Ventures"
+          ]
+        },
+        {
+          "id": "expert360-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount_text": "$12 million",
+          "source": "https://www.equiround.com/blog/expert360-debt-waterfall/",
+          "note": "Reported February 2020 from existing investors; bare-$ Sydney HQ, so amount_text; cumulative roughly $30M."
+        },
+        {
+          "id": "expert360-acquisition-2026",
+          "stage": "Acquisition by Swipejobs",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Approximately A$16 million (reported, disputed)",
+          "source": "https://www.startupresearcher.com/news/swipejobs-acquires-expert360-for-aud-16-million",
+          "note": "Acquisition September 2026 at a reported approximately A$16M, a figure the founder disputed, so amount_text; almost $30M raised since 2013.",
+          "participants": [
+            "Swipejobs"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in Sydney in 2013 by former Bain & Company consultants Bridget Loudon (later Loudon-Harris) and Emily Yue.",
+          "source": "https://en.wikipedia.org/wiki/Expert360",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Annualised revenue of A$140M reported at end of Q1 2026, with over A$1.1bn in projects processed since inception.",
+          "source": "https://www.startupresearcher.com/news/ai-powered-talent-marketplace-expert360-is-up-for-sale",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "explaino is an AI platform for enterprise knowledge transfer that transforms complex documents, presentations and process knowledge into clear visual explanations and explainer videos in minutes. Originally founded as FAST AI Movies, the company targets onboarding, compliance, software training and internal communication, and reports customers including Sparkassen, Schneider Electric, AOK and Coop. It is backed by EWOR and exited-unicorn founders.",
@@ -90467,9 +91083,103 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "Exponent Energy",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.lsvp.com/companies/exponent.md",
-      "website": "https://exponent.energy"
+      "website": "https://exponent.energy",
+      "funding_rounds": [
+        {
+          "id": "exponent-energy-pre-series-a-2021",
+          "stage": "Pre-Series A",
+          "stage_normalised": "Pre-Series A",
+          "announced_on": "2021-12-08",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://tradebrains.in/features/biz-exponent-energy-fundraising/",
+          "note": "Explicit USD 5M; cumulative reported as $6M.",
+          "lead_investors": [
+            "YourNest VC"
+          ],
+          "participants": [
+            "3one4 Capital",
+            "AdvantEdge VC",
+            "Motherson Group"
+          ]
+        },
+        {
+          "id": "exponent-energy-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "$13 million",
+          "source": "https://inc42.com/buzz/ev-rapid-charging-startup-exponent-energy-bags-26-4-mn-from-eight-roads-ventures-others/",
+          "note": "August 2022; Bengaluru HQ and bare-$ amount, so amount_text; exact day unverified.",
+          "lead_investors": [
+            "Lightspeed"
+          ],
+          "participants": [
+            "YourNest VC",
+            "3one4 Capital",
+            "AdvantEdge VC"
+          ]
+        },
+        {
+          "id": "exponent-energy-series-b-2023",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 2200000000,
+          "currency": "INR",
+          "source": "https://inc42.com/buzz/ev-rapid-charging-startup-exponent-energy-bags-26-4-mn-from-eight-roads-ventures-others/",
+          "note": "INR 220 crore ($26.4M) in December 2023; cumulative $44.4M; exact day unverified.",
+          "lead_investors": [
+            "Eight Roads Ventures"
+          ],
+          "participants": [
+            "TDK Ventures",
+            "Lightspeed",
+            "YourNest VC",
+            "3one4 Capital",
+            "AdvantEdge VC",
+            "Pawan Munjal family office"
+          ]
+        },
+        {
+          "id": "exponent-energy-series-b2-extension-2026",
+          "stage": "Series B2 (extension)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-06-10",
+          "amount": 2000000000,
+          "currency": "INR",
+          "source": "https://www.newspointapp.com/english/trending/ev-charging-startup-exponent-energy-nets-200-cr-to-accelerate-rd-inc42/articleshow/14504820a060fb8ffce6678940555f3808d25998",
+          "note": "Extension increment only: INR 200 crore ($21.1M); cumulative $65.7M; a March 2026 INR 182 crore filing was this round, not a separate increment.",
+          "lead_investors": [
+            "360 ONE Asset",
+            "TDK Ventures"
+          ],
+          "participants": [
+            "Hitachi Ventures",
+            "Eight Roads Ventures",
+            "Lightspeed",
+            "3one4 Capital",
+            "AdvantEdge VC",
+            "YourNest"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2020 by Arun Vinayak and Sanjay Byalal, both formerly at Ather Energy.",
+          "source": "https://inc42.com/buzz/exponent-energy-raises-5-mn-in-pre-series-a-funding-round/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "More than 150 charging stations, over 2,500 vehicles, over 1 million charging sessions and about 50 million kilometres driven by December 2025.",
+          "source": "https://www.quintaearth.com/stories/exponent-energy-e-pack",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Exposure is a visual storytelling and publishing platform that lets photographers, brands, sports teams, nonprofits and other organisations create and share photo and video stories with customisable layouts, rich text and media embedding. Operated by Exposure Labs, Inc., the platform grew out of the Elepath product studio and is now based in Atlanta. Slow Ventures and Social Starts participated in its early seed funding.",
@@ -90514,8 +91224,61 @@
         }
       ],
       "name": "Extra (credit-building debit card)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "extra-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://pitchbook.com/profiles/company/264553-93",
+          "note": "Database-only amount excluded; no primary announcement found."
+        },
+        {
+          "id": "extra-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "Undisclosed",
+          "source": "https://pitchbook.com/profiles/company/264553-93",
+          "note": "Database-only amount excluded; no primary announcement found."
+        },
+        {
+          "id": "extra-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount_text": "Undisclosed",
+          "source": "https://pitchbook.com/profiles/company/264553-93",
+          "note": "Database-only amount excluded; no primary announcement found."
+        },
+        {
+          "id": "extra-acquisition-2024",
+          "stage": "Acquisition by Orchard",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://settervc.com/company/extra-debit-card",
+          "note": "Acquired by Orchard in 2024; terms undisclosed in sourced reporting (database-only figure excluded).",
+          "participants": [
+            "Orchard"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Max Hellerstein, Cyrus Summerlin and Biren Shah.",
+          "source": "https://www.dwolla.com/spotlight/extra-credit-building",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Nearly 200,000 people had become Extra members building credit with the Extra Debit Card.",
+          "source": "https://www.linkedin.com/company/extracard",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Extraordinary Money, also known as XMO, is a Melbourne AI-native consumer finance startup building a predictive financial model intended to anticipate future financial decisions rather than only surface historical spending, with AI agents able to act on a user's behalf. The company raised A$4 million in pre-seed funding co-led by Airtree Ventures and Triple Bubble, with Arconic Capital and angel investors participating. It was applying for an Australian Financial Services Licence and an Australian Credit Licence ahead of a planned Australian launch.",
@@ -90594,8 +91357,152 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Eyeview",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "eyeview-seed-2008",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2008-11-17",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2008/11/17/eyeview-raises-seed-round-for-flash-tutorials-that-convert/",
+          "note": "Seed amount undisclosed; founded in Israel.",
+          "lead_investors": [
+            "Lightspeed Gemini Internet Lab"
+          ],
+          "participants": [
+            "Gigi Levy"
+          ]
+        },
+        {
+          "id": "eyeview-series-a-extension-2011",
+          "stage": "Series A (second tranche / extension)",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-05-01",
+          "amount_text": "$1 million",
+          "source": "https://en.globes.co.il/en/article-1000641739",
+          "note": "Extension tranche only; cumulative $6M including an earlier $5M round. Israel-based at the time and bare-$ amount, so amount_text.",
+          "participants": [
+            "Innovation Endeavors",
+            "Gemini Israel Funds",
+            "Lightspeed Ventures",
+            "Gigi Levy"
+          ]
+        },
+        {
+          "id": "eyeview-series-b-2012",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2012-01-10",
+          "amount_text": "$5.2 million",
+          "source": "https://techcrunch.com/2012/01/10/eyeview-raises-5-2-million-for-personalized-video-ads-and-theyre-pretty-nifty/",
+          "note": "Israel-based at the time and bare-$ amount, so amount_text.",
+          "lead_investors": [
+            "Nauta Capital"
+          ],
+          "participants": [
+            "Gemini Israel Funds",
+            "Lightspeed Ventures",
+            "Innovation Endeavors"
+          ]
+        },
+        {
+          "id": "eyeview-series-c-2013",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2013-07-31",
+          "amount_text": "$8.1 million",
+          "source": "https://techcrunch.com/2013/07/31/personalized-video-ad-platform-eyeview-raises-8-1m/",
+          "note": "Cumulative $19.4M; bare-$ amount with Israel roots, so amount_text.",
+          "lead_investors": [
+            "Marker"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Gemini Israel Funds",
+            "Nauta Capital"
+          ]
+        },
+        {
+          "id": "eyeview-series-d-2014",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2014-11-18",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://en.globes.co.il/en/article-personalized-video-ad-platform-eyeview-raises-15m-1000987159",
+          "note": "Cumulative $34.4M; New York HQ by this round, so numeric USD.",
+          "lead_investors": [
+            "Marker LLC"
+          ]
+        },
+        {
+          "id": "eyeview-series-d-additional-2016",
+          "stage": "Series D (additional)",
+          "stage_normalised": "Series D",
+          "announced_on": "2016-06-15",
+          "amount": 21500000,
+          "currency": "USD",
+          "source": "https://en.globes.co.il/en/article-israeli-video-marketing-co-eyeview-raises-215m-1001132335",
+          "note": "Additional Series D financing; cumulative $56.8M.",
+          "lead_investors": [
+            "Qumra Capital"
+          ],
+          "participants": [
+            "Marker LLC",
+            "Innovation Endeavors",
+            "Nauta Capital",
+            "Gemini Israel Ventures",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "eyeview-equity-debt-2018",
+          "stage": "Equity and debt financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-07-19",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://rss.globenewswire.com/news-release/2018/07/19/1539751/0/en/eyeview-raises-an-additional-20m-in-funding-to-continue-building-and-scaling-its-proprietary-1-to-1-creative-technology-and-data-assets.html",
+          "note": "Labelled combined equity and debt; cumulative reported elsewhere as $78.15M.",
+          "participants": [
+            "Qumra Capital",
+            "Innovation Endeavors",
+            "Nauta Capital",
+            "Gemini Israel Ventures",
+            "Israel Secondary Fund"
+          ]
+        },
+        {
+          "id": "eyeview-acquisition-2020",
+          "stage": "Acquisition (asset sale after shutdown)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2020-01-23",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2020/01/23/aki-acquires-eyeviews-ad-personalization-tech/",
+          "note": "Shutdown December 2019 after running out of cash; Aki Technologies acquired Eyeview technology/assets January 2020 on undisclosed terms.",
+          "participants": [
+            "Aki Technologies"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2007 by Oren Harnevo, Tal Riesenfeld and Gal Barnea.",
+          "source": "https://en.globes.co.il/en/article-israeli-video-marketing-co-eyeview-raises-215m-1001132335",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Tripled revenue since its previous funding round by June 2016, with Fortune 1000 clients including P&G, Walgreens, Honda and Priceline.",
+          "source": "https://en.globes.co.il/en/article-israeli-video-marketing-co-eyeview-raises-215m-1001132335",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "ezCater is a Boston-based online marketplace and workplace food platform that connects businesses with a nationwide network of restaurants and caterers. Companies use it to order catering for meetings and events, run recurring employee meal programmes and manage food spend with centralised invoicing and budget controls. Lightspeed led its US$150 million round in April 2019, and in October 2026 Uber agreed to acquire ezCater in an all-cash deal expected to close in the coming months, with the ezCater brand and site continuing to operate.",
@@ -90613,9 +91520,156 @@
       "hq_city": "Boston",
       "hq_country": "United States",
       "name": "ezCater",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.ezcater.com/"
+      "website": "https://www.ezcater.com/",
+      "funding_rounds": [
+        {
+          "id": "ezcater-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 2700000,
+          "currency": "USD",
+          "source": "https://techfundingnews.com/uber-to-acquire-ezcater-for-2-3b-to-take-on-doordash-in-workplace-catering/",
+          "note": "Raised in 2011 after bootstrapping from 2007; exact date unverified."
+        },
+        {
+          "id": "ezcater-growth-2014",
+          "stage": "Growth capital",
+          "stage_normalised": "Growth",
+          "announced_on": "2014-04-15",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/04/15/ezcater-4m/",
+          "note": "Cumulative $6.5M.",
+          "participants": [
+            "Jill Preotle",
+            "Chris Cuddy",
+            "LaunchPad Venture Group",
+            "Breton Capital Management"
+          ]
+        },
+        {
+          "id": "ezcater-series-c-2015",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2015-10-06",
+          "amount": 28000000,
+          "currency": "USD",
+          "source": "https://www.ezcater.com/company/press-release/ezcater-closes-28m-funding-round-leadership-position-nationwide-marketplace-business-catering/",
+          "note": "Cumulative $35M.",
+          "lead_investors": [
+            "Insight Venture Partners"
+          ]
+        },
+        {
+          "id": "ezcater-growth-2017",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-01-11",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.ezcater.com/company/press-release/ezcater-raises-35m-iconiq-capital-insight-venture-partners-strengthening-position-leading-online-marketplace-21b-business-catering-market/",
+          "note": "Cumulative $70M.",
+          "lead_investors": [
+            "ICONIQ Capital"
+          ],
+          "participants": [
+            "Insight Venture Partners"
+          ]
+        },
+        {
+          "id": "ezcater-series-d-2018",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-06-19",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 700000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2018/06/18/ezcater-raises-100m-as-it-looks-to-own-office-catered-meals-around-the-world/",
+          "note": "Cumulative about $170M; valuation reported around $700M.",
+          "lead_investors": [
+            "Wellington Management Company"
+          ],
+          "participants": [
+            "ICONIQ Capital",
+            "Insight Venture Partners"
+          ]
+        },
+        {
+          "id": "ezcater-series-d1-2019",
+          "stage": "Series D-1",
+          "stage_normalised": "Series D",
+          "amount": 150000000,
+          "currency": "USD",
+          "valuation": 1250000000,
+          "valuation_currency": "USD",
+          "source": "https://news.crunchbase.com/news/catering-marketplace-ezcater-reaches-unicorn-status-with-150m-funding-round",
+          "note": "Cumulative $320M; exact date unverified in sourced reporting.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "GIC"
+          ],
+          "participants": [
+            "Light Street Capital",
+            "Wellington Management",
+            "ICONIQ Capital",
+            "Insight Partners",
+            "Quadrille Capital"
+          ]
+        },
+        {
+          "id": "ezcater-series-d2-extension-2021",
+          "stage": "Series D-2 (extension)",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-12-15",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 1600000000,
+          "valuation_currency": "USD",
+          "source": "https://builtin.com/articles/ezcater-raises-100m-1b-valuation-hiring-softbank",
+          "note": "Extension increment; cumulative $425M; post-money valuation $1.6bn.",
+          "lead_investors": [
+            "SoftBank Vision Fund 2"
+          ],
+          "participants": [
+            "Quadrille Capital",
+            "GIC",
+            "ICONIQ Growth",
+            "Insight Partners",
+            "Invus"
+          ]
+        },
+        {
+          "id": "ezcater-acquisition-2026",
+          "stage": "Acquisition by Uber (agreed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-10-06",
+          "amount_text": "$2.3 billion (agreed, pending close)",
+          "source": "https://www.businesswire.com/news/home/20261006655239/en/Uber-to-Acquire-ezCater-as-it-Brings-Catering-to-Uber-Eats",
+          "note": "All-cash transaction valued at $2.3bn, so amount_text; expected to close in coming months subject to approvals at announcement.",
+          "participants": [
+            "Uber Technologies"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in 2007 by Stefania Mallett and Briscoe Rodgers.",
+          "source": "https://en.wikipedia.org/wiki/EzCater",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over $2.5bn in gross bookings over the trailing twelve months to October 2026, growing high-teens year over year.",
+          "source": "https://www.businesswire.com/news/home/20261006655239/en/Uber-to-Acquire-ezCater-as-it-Brings-Catering-to-Uber-Eats",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Ezra Climate, now operating as Ezra, is an AI-powered finance platform and debt advisory service for companies building real assets. Its platform and deal team help asset-backed businesses in sectors such as solar, energy storage, EV charging and data centres raise US$20 million-plus of debt and project finance, matching them with lenders and running the raise, while its AI tools streamline sourcing, evaluation and due diligence for private credit deals in energy and infrastructure. The company was formerly known as Ezra Climate and raised an US$8 million seed round led by Congruent Ventures in March 2026.",
