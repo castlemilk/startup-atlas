@@ -95,10 +95,6 @@ STAGE_LESS_SPELLINGS = {
     # the stage was undisclosed, exactly like
     # "Funding round (stage undisclosed)".
     'First financing (stage undisclosed)',
-    # Arctic Wolf round added by PR #1311: convertible notes are a
-    # debt instrument, not an equity stage; the 2022 notes issuance
-    # names no round stage.
-    'Convertible notes (debt)',
     # Boom Supersonic round added by PR #1355 (8 Dec 2026): a strategic
     # investment is a corporate participation, not a priced equity
     # stage; the backfill records no named round stage.
@@ -139,6 +135,169 @@ STAGE_LESS_SPELLINGS = {
     'Stage undisclosed',
     'Strategic funding',
     'Series I',
+    # Descriptive labels landed by the C10 thin-record slices through
+    # 15 Dec 2026 (338 rounds at Unknown failing this guard): the
+    # normaliser now reads the stage a label states (leading
+    # Seed/Pre-Seed/Angel, an unambiguous Series mention, explicit
+    # debt/secondary/merger/public-offering/SPAC/token-sale labels),
+    # and the spellings below are the remainder — generic financing
+    # descriptors, strategic-investment labels (intent, not a stage),
+    # combined rounds stating two stages, mixed equity-and-debt
+    # labels, and guarded Series mentions (post-/mislabelled/
+    # database-labelled) that state no single priced equity stage.
+    # 'Convertible notes (debt)' left this set in the same change: a
+    # label that states (debt) states its instrument, exactly like
+    # 'Debt facility', so it now normalises to Debt.
+    '4.75% Convertible Subordinated Notes due 2006 (Rule 144A)',
+    'Additional angel/seed round',
+    'Additional financing',
+    'Additional funding (first close)',
+    'Additional funding (stage unnamed)',
+    'Additional funding (undisclosed, no stage label)',
+    'Angel / seed round',
+    'Angel and Series A (combined total)',
+    'Bank funding (type unspecified, pre-Series A)',
+    'Combined Series A and Series B',
+    'Convertible note',
+    'Corporate round (SF Express)',
+    'Current round (amount undisclosed)',
+    'Down round (cramdown, no stage announced)',
+    'Down round (reported)',
+    'Early funding (multiple rounds combined)',
+    'Early round (stage not announced)',
+    'Early round (unlabelled in source)',
+    'Early rounds before Series D (cumulative)',
+    'Equity and debt financing',
+    'Equity and venture debt financing',
+    'Equity financing',
+    'Equity funding',
+    'Equity investment',
+    'Equity offering (SEC Form D)',
+    'Extension / strategic raise (unlabelled as reported)',
+    'Extension round',
+    'Extension to 2023 round',
+    'Financing',
+    'Financing (debt + equity)',
+    'Financing (no letter announced)',
+    'Financing (no stage label, amount undisclosed)',
+    'Financing (private placement of convertible preferred stock)',
+    'Financing round',
+    'First external financing',
+    'First funding round',
+    'First institutional round',
+    'First round',
+    'First round (as Cohere Networks)',
+    'First round (labelled Series A in databases)',
+    'First round (later Series A)',
+    'First venture round',
+    'Follow-on financing (strategic, unlabelled)',
+    'Formation round (strategic, unpriced convertible notes)',
+    'Funding',
+    'Funding (stage undisclosed, cumulative to launch)',
+    'Funding round (SEC filing, partial/amended offering)',
+    'Funding round (incl. employee cash-out/secondary)',
+    'Funding round (no series label announced)',
+    'Funding round (post-Series H; often mislabelled Series H)',
+    'Funding round (unlabelled)',
+    'Funding round (unlabelled; reported elsewhere as Series A-II / Series B)',
+    'Funding round incl. loan (stage undisclosed)',
+    'Initial funding',
+    'Initial funding (AdaptiveBlue)',
+    'Initial round',
+    'Internal round',
+    'Investment',
+    'Investment (SoftBank Vision Fund)',
+    'Investment (no stage label announced)',
+    'Investment (no stage label announced, undisclosed)',
+    'Investment round',
+    'Late-stage private investment (preferred stock)',
+    'Late-stage private investment (two-part)',
+    'Later-stage VC (database-only)',
+    'Majority investment',
+    'Majority investment (undisclosed)',
+    'Matched funding (Maori Development Fund)',
+    'New capital (mixed equity, customer-value and warehouse)',
+    'New funding (no series label announced)',
+    'New funding (unlabelled)',
+    'Predecessor (Linguee) pre-seed + seed (undisclosed)',
+    'Private equity majority recapitalisation',
+    'Private financing',
+    'Private investment (tranche of open round)',
+    'Private placement',
+    'Private placement / PIPE',
+    'Recapitalisation financing',
+    'Recapitalisation round',
+    'Round (unlabelled)',
+    'Second round',
+    'Second strategic investment (MEXC Ventures)',
+    'Second venture round',
+    'Second-round financing',
+    'Seed + Series A (combined announcement)',
+    'Seed + Series A (combined early funding)',
+    'Seed + Series A (combined)',
+    'Seed / Series A / strategic (cumulative disclosed total)',
+    'Seed and Series A',
+    'Seed and Series A (combined announcement)',
+    'Seed and Series A (combined)',
+    'Seed and private token sale (combined)',
+    'Seed/angel',
+    'Series A/B combined (disclosed on emergence from stealth)',
+    'Shutdown',
+    'Step-up funding',
+    'Strategic (token-linked contribution)',
+    'Strategic collaboration',
+    'Strategic convertible preferred investment',
+    'Strategic equity investment',
+    'Strategic equity investment (Honda)',
+    'Strategic equity investment (UBS, undisclosed amount)',
+    'Strategic equity round',
+    'Strategic extension (undisclosed)',
+    'Strategic financing',
+    'Strategic investment (CVC, undisclosed)',
+    'Strategic investment (Express Employment Professionals)',
+    'Strategic investment (MEXC Ventures)',
+    'Strategic investment (MUFG, undisclosed)',
+    'Strategic investment (Nikkei)',
+    'Strategic investment (SoftBank Vision Fund)',
+    'Strategic investment (Square)',
+    'Strategic investment (Xero)',
+    'Strategic investment (as Republic Realm)',
+    'Strategic investment (no series label announced)',
+    'Strategic investment (ongoing round)',
+    'Strategic investment (tranche of open round)',
+    'Strategic investment (undisclosed)',
+    'Strategic investment (undisclosed, post-Series D)',
+    'Strategic investment (with Caffeine Studios JV)',
+    'Strategic investments (post-Series C)',
+    'Strategic minority investment',
+    'Strategic round',
+    'Strategic stake (undisclosed)',
+    'Synthetic royalty funding agreement (contingent)',
+    'Third round',
+    'Third venture round',
+    'Two early rounds (cumulative)',
+    'Venture round',
+    'Venture round (database-only)',
+    'Venture round (labelled Series B in databases)',
+    'Venture round (partially secondary)',
+    'Venture round (second funding round)',
+    'Venture round (stage not disclosed)',
+    'Venture round (stage undisclosed)',
+    'Venture round (unlabelled in press)',
+    'Venture round (unlabelled)',
+    'Venture round, initial close (undisclosed)',
+    'Zero Coupon Convertible Subordinated Notes due 2023 (private placement)',
+    # Slice AN rounds landed in PR #1725 (16 Dec 2026) while this fix
+    # was being prepared: generic/strategic descriptors and a literal
+    # 'Unknown', none stating a priced equity stage.
+    'Early funding (KfW ERP-Startfonds)',
+    'Strategic capital increase',
+    'BMW-Daimler Your Now joint venture (strategic)',
+    'Strategic investment (Roche)',
+    'Strategic convertible note (Exact Sciences)',
+    'Strategic equity instrument / convertible note (Roche)',
+    'Unknown',
+    'Strategic investment (Tata Motors)',
 }
 
 
@@ -185,6 +344,48 @@ class NormaliserSpellingTests(unittest.TestCase):
             'Acquisition of a subsidiary'), 'Acquisition')
         self.assertEqual(backfill.normalise_stage(
             'Growth equity (numbered stage not disclosed)'), 'Growth')
+
+    def test_descriptive_labels_read_their_stated_stage(self):
+        # C10 thin-record slices landed descriptive labels verbatim;
+        # each states its stage inside the label.
+        cases = {
+            'Seed (undisclosed)': 'Seed',
+            'Seed (called Series A at announcement)': 'Seed',
+            'Pre-seed (undisclosed)': 'Pre-Seed',
+            'Angel': 'Angel',
+            'Angel (convertible note)': 'Angel',
+            'Series A1': 'Series A',
+            'Series A+ (extension)': 'Series A',
+            'Equity round (reported as Series D)': 'Series D',
+            'Financing (retrospectively Series C)': 'Series C',
+            'Strategic investment (Series C continuation, undisclosed)':
+                'Series C',
+            'Debt facility': 'Debt',
+            'Convertible notes (debt)': 'Debt',
+            'Employee tender offer (secondary, undisclosed)': 'Secondary',
+            'Follow-on public offering': 'Public offering',
+            'SPAC merger / PIPE': 'SPAC',
+            'CoinList token sale': 'Token sale',
+            'All-stock merger with Fivetran (undisclosed)': 'Acquisition',
+            'Y Combinator Winter 2019': 'Accelerator',
+            'SAFE financing': 'SAFE',
+        }
+        for label, expected in cases.items():
+            with self.subTest(label=label):
+                self.assertEqual(backfill.normalise_stage(label), expected)
+
+    def test_combined_and_guarded_labels_stay_unknown(self):
+        for label in ('Seed and Series A', 'Angel / seed round',
+                      'Combined Series A and Series B',
+                      'Funding round (post-Series H; often mislabelled '
+                      'Series H)',
+                      'Venture round (labelled Series B in databases)',
+                      'First round (later Series A)',
+                      'Equity and debt financing',
+                      'Strategic investment (undisclosed)',
+                      'Venture round'):
+            with self.subTest(label=label):
+                self.assertEqual(backfill.normalise_stage(label), 'Unknown')
 
     def test_stage_less_spellings_stay_unknown(self):
         for spelling in STAGE_LESS_SPELLINGS:
