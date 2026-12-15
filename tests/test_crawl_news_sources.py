@@ -2193,6 +2193,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://cymbal.co/blog'},
     {'id': 'cyngn-news', 'name': 'Cyngn',
      'url': 'https://www.cyngn.com/pr'},
+    # Ninety-fourth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cypress's Company blog category
+    # (cypress.io/blog/category/Company) is its
+    # first-party company-announcement index, leading
+    # with its Cypress Cloud systems post, the
+    # Aug 2026 security-incident record and the
+    # Cypress Cloud MCP general-availability post,
+    # and carrying its $40M Series B announcement.
+    # Cytely's news index (cytely.io/resources/news)
+    # is its first-party announcement listing,
+    # leading with its Science Exchange verified-
+    # supplier and SLAS2027 Innovation AveNEW posts,
+    # and carrying its Oct 2025 funding announcement.
+    # Checked and not added: Cypher (crypto neobank)
+    # (blog stale, acquired by Nium/wound down),
+    # Cypherock (SEO blog), Cyphort (no website in
+    # corpus), D2G Oncology and D3 Global (no
+    # own-domain news listing found).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cypress-news', 'name': 'Cypress',
+     'url': 'https://www.cypress.io/blog/category/Company'},
+    {'id': 'cytely-news', 'name': 'Cytely',
+     'url': 'https://www.cytely.io/resources/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
