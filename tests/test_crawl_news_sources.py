@@ -2572,6 +2572,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://merchants.deliveroo.com/news-and-insights'},
     {'id': 'delve-bio-news', 'name': 'Delve Bio',
      'url': 'https://www.delve.bio/company/newsroom/'},
+    # One-hundred-eighth #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Demand-Genius's blog (demand-genius.com/blog) is
+    # its dated first-party index, leading with the
+    # GEO partner red-flags post (9 Dec 2026) and
+    # carrying its Funding Announcement (27 Mar 2025).
+    # Dentio's blog (dentio.com/en/blog/) is its dated
+    # first-party index, leading with the Black Week
+    # item (23 Nov 2026) and the Entteri partnership
+    # (18 Nov 2026), and carrying the Andreessen
+    # Horowitz pre-seed announcement (27 Jan 2026).
+    # Between Delve Bio and Dentio in research-file
+    # order, checked and not added: Demox Labs (no
+    # own-domain blog/news index found), Denali
+    # Therapeutics (investor news index returns 403
+    # to the fetcher).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'demand-genius-news', 'name': 'Demand-Genius',
+     'url': 'https://demand-genius.com/blog'},
+    {'id': 'dentio-news', 'name': 'Dentio',
+     'url': 'https://dentio.com/en/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
