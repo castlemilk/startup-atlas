@@ -2596,6 +2596,25 @@ ADDED_NEWSROOMS = [
      'url': 'https://demand-genius.com/blog'},
     {'id': 'dentio-news', 'name': 'Dentio',
      'url': 'https://dentio.com/en/blog/'},
+    # One-hundred-ninth #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Depict's Updates index (www.depict.ai/updates) is
+    # its dated first-party index, leading with the
+    # Actionable Insights release (11 Dec 2026) and
+    # carrying its Q4 2026 / Q1 2027 roadmap item
+    # (12 Nov 2026). Deputy's newsroom
+    # (news.deputy.com/gb) is its dated first-party
+    # press index, leading with the founders' return
+    # as interim co-CEOs (13 Nov 2026) and carrying
+    # the 1 Billion Shifts milestone (24 Mar 2026).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'depict-news', 'name': 'Depict',
+     'url': 'https://www.depict.ai/updates'},
+    {'id': 'deputy-news', 'name': 'Deputy',
+     'url': 'https://news.deputy.com/gb'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
