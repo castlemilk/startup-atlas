@@ -2966,6 +2966,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.drenbio.com/news.html'},
     {'id': 'dropzone-ai-news', 'name': 'Dropzone AI',
      'url': 'https://www.dropzone.ai/newsroom/press-releases'},
+    # One-hundred-twenty-third #82 expansion,
+    # verified live on 2026-12-15 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # DualEntry's blog (dualentry.com/blog) is
+    # its dated first-party index, leading with
+    # a Company & Product Airwallex announcement
+    # and dated entries through Dec 2026.
+    # Duffel's blog (duffel.com/blog) is its
+    # dated first-party index, leading with
+    # Nov 2026 (Katanox), Oct 2026 (Robinhood)
+    # and Sep 2026 announcements. Checked and
+    # not added: DSRV (no own-domain blog/news
+    # index found), DuckDuckGo (official blog
+    # on spreadprivacy.com, not its listed
+    # duckduckgo.com domain), DueDeal
+    # (operations guide blog). Candidates from
+    # these sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'dualentry-news', 'name': 'DualEntry',
+     'url': 'https://www.dualentry.com/blog'},
+    {'id': 'duffel-news', 'name': 'Duffel',
+     'url': 'https://duffel.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
