@@ -2491,6 +2491,35 @@ ADDED_NEWSROOMS = [
      'url': 'https://deepnote.com/blog'},
     {'id': 'deepset-news', 'name': 'deepset',
      'url': 'https://www.deepset.ai/news'},
+    # One-hundred-fifth #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Defense Unicorns' Latest News
+    # (defenseunicorns.com/news/) is its dated
+    # first-party index, leading with a December 2026
+    # item and carrying its CMMC solution launch
+    # (October 2026) and $350M IDIQ award
+    # (September 2026). Defined Networking's Blog
+    # (defined.net/blog/) is its dated first-party
+    # index, leading with Enroll a whole fleet with
+    # one join key (3 Dec 2026) and carrying its
+    # Nebula system-DNS post (12 Nov 2026). Between
+    # deepset and Defense Unicorns in research-file
+    # order: DeepTrust (no own-domain blog/news
+    # index), Deeptune (joining Mercor; homepage
+    # links out, no blog index), Deepr (no blog/news
+    # index), Deeto (marketing blog now on
+    # deeto.com, not its research-file website).
+    # Between Defense Unicorns and Defined
+    # Networking: Deferred (eng-blog and resource
+    # posts undated, no dated index).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'defense-unicorns-news', 'name': 'Defense Unicorns',
+     'url': 'https://defenseunicorns.com/news/'},
+    {'id': 'defined-networking-news', 'name': 'Defined Networking',
+     'url': 'https://www.defined.net/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
