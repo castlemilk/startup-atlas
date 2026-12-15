@@ -20625,9 +20625,63 @@
       ],
       "hq_city": "San Francisco",
       "name": "Darwinium",
-      "reviewed_at": "2026-12-01",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.blackbird.vc/portfolio/darwinium",
-      "website": "https://www.darwinium.com"
+      "website": "https://www.darwinium.com",
+      "funding_rounds": [
+        {
+          "id": "darwinium-2022-seed",
+          "stage": "Seed (initial funding)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-11-03",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.darwinium.com/resources/news/darwinium-secures-an-initial-10m-funding-round",
+          "note": "Explicitly announced as $10 million USD, so recorded numeric despite Sydney/London offices. Database-only angel round excluded.",
+          "lead_investors": [
+            "Blackbird",
+            "Airtree"
+          ],
+          "participants": [
+            "Naval Ravikant",
+            "Jeff Fagnan"
+          ]
+        },
+        {
+          "id": "darwinium-2023-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-10-18",
+          "amount": 18000000,
+          "currency": "USD",
+          "source": "https://www.darwinium.com/resources/news/darwinium-raises-18-million-to-accelerate-global-adoption",
+          "note": "Announced from San Francisco after the April 2023 HQ relocation there, so USD. Company said total investment reached $26 million, which does not reconcile with $10M + $18M = $28M; round sizes recorded as announced and the cumulative flagged inconsistent. Accomplice named as a seed investor here though absent from the seed announcement; no separate extension press-verified.",
+          "lead_investors": [
+            "U.S. Venture Partners"
+          ],
+          "participants": [
+            "Blackbird",
+            "Airtree Ventures",
+            "Accomplice"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Darwinium was founded in 2021 by a team led by co-founder and CEO Alisdair Faulkner, formerly co-founder and chief product officer of ThreatMetrix; corporate HQ relocated to San Francisco in 2023, with Sydney and London offices.",
+          "source": "https://finovate.com/fraud-prevention-platform-darwinium-secures-18-million-in-series-a-funding/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By the October 2023 Series A Darwinium said its edge-based fraud platform was adopted worldwide across fintech, eCommerce, financial services and gaming, and it was a Representative Vendor in Gartner's 2022 Market Guide for Online Fraud Detection.",
+          "source": "https://www.darwinium.com/resources/news/darwinium-raises-18-million-to-accelerate-global-adoption",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Energy provider helping New York City businesses beat their utility bill with free, plug-in batteries.",
@@ -68615,9 +68669,86 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Darwin Homes",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://pear.vc/companies/",
-      "website": "https://darwinhomes.com/"
+      "website": "https://darwinhomes.com/",
+      "funding_rounds": [
+        {
+          "id": "darwin-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2019",
+          "event_on_source": "https://builtin.com/articles/darwin-homes-raises-15m-series-a",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/darwin-homes-raises-15m-series-a",
+          "note": "Reported retrospectively in Series A coverage; investors not stated in press and database-only extra early rounds excluded (contemporary cumulative after Series A was $19 million)."
+        },
+        {
+          "id": "darwin-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-01-25",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://greatink.com/press-releases/darwin-homes-raises-15m-to-ease-single-family-rental-business",
+          "note": "Cumulative $19 million to date stated, not the round size.",
+          "lead_investors": [
+            "Canvas Ventures"
+          ],
+          "participants": [
+            "Camber Creek",
+            "Khosla Ventures",
+            "Wave Capital",
+            "Pear Ventures",
+            "Silicon Valley Bank",
+            "Tony Xu",
+            "Ryan Graves",
+            "Andrew Marks"
+          ]
+        },
+        {
+          "id": "darwin-2023-pagaya-acquisition",
+          "stage": "Acquisition by Pagaya Technologies (stock)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2023-01-11",
+          "amount": 18000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20230111005176/en/",
+          "note": "Completed 5 Jan 2023, announced 11 Jan 2023; Darwin became a wholly owned Pagaya subsidiary for approximately $18 million in Pagaya stock per Pagaya SEC disclosure. Separate ~$10 million employee cash/equity awards are compensation, not consideration.",
+          "lead_investors": [
+            "Pagaya Technologies"
+          ]
+        },
+        {
+          "id": "darwin-2025-evernest-divestiture",
+          "stage": "Partial divestiture: retail property-management division to Evernest (undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-11-25",
+          "amount_text": "undisclosed",
+          "source": "https://www.evernest.co/evernest-newsroom/evernest-acquires-retail-property-management-division-of-darwin-homes",
+          "note": "Divisional sale only, not acquisition of the whole company: management agreements for over 500 homes across Austin, San Antonio, Dallas and Houston; amount undisclosed. Darwin retained other activities including its brokerage.",
+          "lead_investors": [
+            "Evernest"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Darwin Homes was started in Austin in 2018 by Ryan Broderick and Zachary Kinloch, both early DoorDash executives.",
+          "source": "https://therealdeal.com/national/2021/02/01/softbanks-miami-bet-the-startup-backed-by-lizzo-and-a-rod/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "In September 2021 Darwin reported over 2,200 single-family homes under management, with another 1,600 expected online in Q4 through institutional owners; it was acquired by Pagaya in January 2023 and sold its retail division to Evernest in November 2025.",
+          "source": "https://greatink.com/press-releases/darwin-homes-launches-property-and-asset-management-platform-for-institutional-investors-in-sfr-market",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Darwinbox is a Hyderabad-based, cloud-based human capital management platform that covers the full employee lifecycle for enterprises, including recruitment, onboarding, core HR, payroll, travel and expenses, performance management, engagement and people analytics. Founded in 2015, it became a unicorn with its $72 million Series D led by Technology Crossover Ventures in January 2022 and raised a further $140 million in a round co-led by Partners Group and KKR in 2025. It serves over a thousand enterprise customers across Asia, the Middle East and North America from its global headquarters in Hyderabad.",
@@ -68851,9 +68982,59 @@
       "hq_city": "Tallinn",
       "hq_country": "Estonia",
       "name": "Dashbird",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://dashbird.io/"
+      "website": "https://dashbird.io/",
+      "funding_rounds": [
+        {
+          "id": "dashbird-2018-seed",
+          "stage": "Seed (undisclosed)",
+          "stage_normalised": "Unknown",
+          "event_on": "2018-04",
+          "event_on_source": "https://dashbird.io/blog/looking-forward-to-2019/",
+          "amount_text": "undisclosed",
+          "source": "https://dashbird.io/blog/looking-forward-to-2019/",
+          "note": "Closed April 2018; amount undisclosed in Dashbird's own announcement, so database $800,000 figure excluded. Tallinn HQ.",
+          "participants": [
+            "Passion Capital",
+            "Icebreaker.vc",
+            "Lift99"
+          ]
+        },
+        {
+          "id": "dashbird-2020-seed",
+          "stage": "Seed (second, as announced)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-04-15",
+          "amount_text": "$2.1 million",
+          "source": "https://dashbird.io/blog/serveless-monitoring-startup-raises-2-million/",
+          "note": "Second seed-labelled round, not a Series A. Tallinn HQ and bare-$ reporting, so amount as text; EU-Startups reported ~€1.9 million for the same round, not a separate round. Database-only 2021/2023 rounds excluded.",
+          "lead_investors": [
+            "Paladin Capital Group"
+          ],
+          "participants": [
+            "Passion Capital",
+            "Icebreaker.vc",
+            "Lemonade Stand"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dashbird was founded in Tallinn, Estonia in 2017 by Taavi Rehemägi (CEO), Mikk Kirštein and Annika Helendi, and opened a London office at the start of 2020.",
+          "source": "https://www.paladincapgroup.com/paladin-portfolio-company-dashbird-raises-2-1m-and-releases-new-features-for-operating-cloud-based-serverless-apps/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the 2020 seed Dashbird reported over 7,000 AWS customers/users registered, including NewStore, Shamrock Trading Corporation and Meltwater.",
+          "source": "https://www.paladincapgroup.com/paladin-portfolio-company-dashbird-raises-2-1m-and-releases-new-features-for-operating-cloud-based-serverless-apps/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dasient was a cloud-based web anti-malware company that protected websites, ad networks and publishers against web malware and malvertising, scanning URLs and sites for malicious content. Founded in Sunnyvale in 2008 by former Google personnel and funded by Google Ventures among others, it was acquired by Twitter in January 2012, after which it wound down its standalone business and its team joined Twitter's revenue engineering team.",
@@ -69008,8 +69189,68 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Datacoral",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.madrona.com/companies/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.madrona.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "datacoral-2017-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2017",
+          "event_on_source": "https://techcrunch.com/2018/11/08/datacoral-raises-10m-series-a-for-its-data-infrastructure-service/",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/11/08/datacoral-raises-10m-series-a-for-its-data-infrastructure-service/",
+          "note": "Described retrospectively in November 2018 Series A coverage; exact date not press-verified.",
+          "lead_investors": [
+            "Social Capital"
+          ]
+        },
+        {
+          "id": "datacoral-2018-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-11-08",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/11/08/datacoral-raises-10m-series-a-for-its-data-infrastructure-service/",
+          "note": "Seed plus Series A totalled $14 million cumulative, not an extra round; database valuation excluded.",
+          "lead_investors": [
+            "Madrona Venture Group"
+          ],
+          "participants": [
+            "Social Capital"
+          ]
+        },
+        {
+          "id": "datacoral-2021-cloudera-acquisition",
+          "stage": "Acquisition by Cloudera (undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-06-01",
+          "amount_text": "undisclosed",
+          "source": "https://www.cloudera.com/about/news-and-blogs/press-releases/2021-06-01-cloudera-agrees-to-acquire-saas-companies-datacoral-and-cazena.html",
+          "note": "Agreed 1 Jun 2021 alongside Cazena, closing expected by 31 Jul 2021; Datacoral price undisclosed individually. Cloudera SEC aggregate $57.8 million cash covered Cazena and Datacoral combined and is not assigned to Datacoral alone.",
+          "lead_investors": [
+            "Cloudera"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Datacoral was founded in 2016 in San Francisco by Raghotham 'Raghu' Murthy, who had helped build Facebook's data infrastructure.",
+          "source": "https://www.cloudera.com/about/news-and-blogs/press-releases/2021-06-01-cloudera-agrees-to-acquire-saas-companies-datacoral-and-cazena.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the Cloudera acquisition Datacoral offered over 80 connectors, with customers including Greenhouse, Substack, Frame.io, Betterment and Flexport.",
+          "source": "https://www.cloudera.com/about/news-and-blogs/press-releases/2021-06-01-cloudera-agrees-to-acquire-saas-companies-datacoral-and-cazena.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DataFleets was a privacy-preserving data platform that let data scientists build analytics and machine-learning models on sensitive, distributed data without moving or exposing the raw data, using federated learning and other privacy-enhancing computation. Founded in 2018 and backed by Lightspeed Venture Partners and the Stanford-StartX fund among others in a US$4.5 million seed round, it was acquired by LiveRamp in February 2021 and its technology was integrated into LiveRamp's Safe Haven data collaboration platform, retiring the DataFleets brand.",
@@ -69420,9 +69661,61 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "Datanyze",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.datanyze.com"
+      "website": "https://www.datanyze.com",
+      "funding_rounds": [
+        {
+          "id": "datanyze-2014-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-08-26",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://dataconomy.com/2014/08/27/datanyze-lands-2m-seed-funding-expansion-on-cards-to-cater-to-larger-client-base/",
+          "note": "Only press-verifiable primary round found; database seed valuation excluded.",
+          "lead_investors": [
+            "IDG Ventures"
+          ],
+          "participants": [
+            "Google Ventures",
+            "Mark Cuban",
+            "AngelList",
+            "Gil Penchina",
+            "Neeraj Agrawal",
+            "Jeff Epstein",
+            "Kyle York"
+          ]
+        },
+        {
+          "id": "datanyze-2018-zoominfo-acquisition",
+          "stage": "Acquisition by ZoomInfo (undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-09-26",
+          "amount_text": "undisclosed",
+          "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfos-acquisition-of-datanyze-enables-real-time-delivery-of-technographic-data-10481",
+          "note": "Financial terms explicitly undisclosed; database purchase-price estimates excluded.",
+          "lead_investors": [
+            "ZoomInfo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Datanyze was founded in San Mateo in 2012 by Ilya Semin (CEO) and Ben Sardella.",
+          "source": "https://venturebeat.com/business/this-startup-tells-you-when-companies-try-your-competitors-software-and-is-growing-25-a-month",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "In early 2014 Datanyze claimed ~25% monthly growth approaching $1 million annual revenue; by the 2018 ZoomInfo acquisition its technographic data covered over 35 million companies.",
+          "source": "https://www.zoominfo.com/newsroom/press-releases/zoominfos-acquisition-of-datanyze-enables-real-time-delivery-of-technographic-data-10481",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DataPad was a collaborative data-discovery and visualisation platform built on the Python/pandas stack, letting teams pull data into one place, explore datasets and build interactive visualisations and dashboards. It raised a $1.7 million seed round in May 2014 backed by Andreessen Horowitz, Google Ventures, Accel, SV Angel and Ludlow Ventures. Cloudera acquired DataPad's technology assets and team on 30 September 2014 and the standalone service was shut down.",
@@ -69868,8 +70161,99 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Datorama",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "datorama-2012-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2012",
+          "event_on_source": "https://en.globes.co.il/en/article-1000867187",
+          "amount": 750000,
+          "currency": "USD",
+          "source": "https://en.globes.co.il/en/article-1000867187",
+          "note": "Private investors, identified retrospectively in Series A coverage; exact date not announced. NY HQ with Tel Aviv R&D; amount reported in USD coverage."
+        },
+        {
+          "id": "datorama-2013-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-07-31",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://en.globes.co.il/en/article-1000867187",
+          "note": "Cumulative $3.75 million including the seed, not the round size. Later summaries calling this the seed conflict with contemporary coverage.",
+          "lead_investors": [
+            "Cedar Fund"
+          ],
+          "participants": [
+            "Innovation Endeavors"
+          ]
+        },
+        {
+          "id": "datorama-2014-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-09-29",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://en.globes.co.il/en/article-marketing-data-co-datorama-raises-15m-1000975160",
+          "note": "Co-led by Marker and Innovation Endeavors.",
+          "lead_investors": [
+            "Marker LLC",
+            "Innovation Endeavors"
+          ],
+          "participants": [
+            "Cedar Fund"
+          ]
+        },
+        {
+          "id": "datorama-2016-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-09-12",
+          "amount": 32000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/press-release/datorama-raises-32-million-in-new-funding-led-by-lightspeed-venture-partners-2157366.htm",
+          "note": "Company-stated cumulative $50 million after the round (rounds sum $50.75 million; rounding), not the Series C size. Valuation explicitly not disclosed.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Marker LLC",
+            "Innovation Endeavors"
+          ]
+        },
+        {
+          "id": "datorama-2018-salesforce-acquisition",
+          "stage": "Acquisition by Salesforce (undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-07-16",
+          "amount_text": "undisclosed (press reported >$800 million)",
+          "source": "https://www.calcalistech.com/ctech/articles/0,7340,L-3742414,00.html",
+          "note": "Definitive agreement 16 Jul 2018, completed 20 Aug 2018; Salesforce did not disclose terms. Press reported over $800 million cash (~$850 million estimates), recorded as undisclosed, not company-confirmed.",
+          "lead_investors": [
+            "Salesforce"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Datorama was founded in 2012 by Ran Sarig, Efi Cohen and Katrin Ribant, headquartered in New York with major R&D in Tel Aviv.",
+          "source": "https://en.globes.co.il/en/article-1000867187",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the Salesforce acquisition Datorama served over 3,000 global agencies and brands with about 400 employees across 17 offices; Salesforce completed the acquisition in August 2018.",
+          "source": "https://en.globes.co.il/en/article-salesforce-buys-israeli-co-datorama-1001246333",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Datos IO was a cloud data protection and management company whose RecoverX platform provided application-aware backup and recovery for NoSQL databases and big data file systems in cloud-native and multi-cloud environments. Founded in 2014 and headquartered in San Jose, California, it was acquired by Rubrik in February 2018 for an undisclosed sum and continued as a Rubrik business unit led by its co-founder.",
@@ -70018,9 +70402,118 @@
       "hq_city": "Philadelphia",
       "hq_country": "United States",
       "name": "dbt Labs",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.getdbt.com"
+      "website": "https://www.getdbt.com",
+      "funding_rounds": [
+        {
+          "id": "dbt-2020-series-a",
+          "stage": "Series A (combined seed + Series A)",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-04-22",
+          "amount": 12900000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/04/22/fishtown-analytics-raises-12-9m-series-a-for-its-open-source-analytics-engineering-tool/",
+          "note": "As Fishtown Analytics; described as technically a combined seed and Series A, so a separate database $1.5 million seed is not counted. Amplify named co-lead in local coverage.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Amplify Partners"
+          ]
+        },
+        {
+          "id": "dbt-2020-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-11-11",
+          "amount": 29500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/11/11/fishtown-analytics-raises-29-5m-series-b-for-its-data-engineering-platform/",
+          "note": "Valuation not disclosed in coverage.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Amplify Partners"
+          ]
+        },
+        {
+          "id": "dbt-2021-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-06-30",
+          "amount": 150000000,
+          "currency": "USD",
+          "valuation": 1500000000,
+          "valuation_currency": "USD",
+          "source": "https://technical.ly/startups/dbt-labs-series-c/",
+          "note": "Announced with the rename from Fishtown Analytics to dbt Labs; $1.5 billion valuation stated by CEO.",
+          "lead_investors": [
+            "Altimeter",
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Amplify Partners"
+          ]
+        },
+        {
+          "id": "dbt-2022-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2022-02-24",
+          "amount": 222000000,
+          "currency": "USD",
+          "valuation": 4200000000,
+          "valuation_currency": "USD",
+          "source": "https://www.getdbt.com/blog/dbt-labs-raises-222m-in-series-d-funding-at-4-2b-valuation-led-by-altimeter-with-participation-from-databricks-and-snowflake",
+          "note": "Four priced rounds total $414.4 million cumulative. Strategic participants Databricks, Salesforce Ventures and Snowflake.",
+          "lead_investors": [
+            "Altimeter"
+          ],
+          "participants": [
+            "Amplify Partners",
+            "Andreessen Horowitz",
+            "Sequoia Capital",
+            "Coatue",
+            "Tiger Global",
+            "ICONIQ Growth",
+            "GV",
+            "GIC",
+            "Databricks",
+            "Salesforce Ventures",
+            "Snowflake"
+          ]
+        },
+        {
+          "id": "dbt-2025-fivetran-merger",
+          "stage": "All-stock merger with Fivetran (undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-10-13",
+          "amount_text": "undisclosed",
+          "source": "https://www.fivetran.com/press/fivetran-and-dbt-labs-unite-to-set-the-standard-for-open-data-infrastructure-2025",
+          "note": "Definitive agreement 13 Oct 2025, completed 1 Jun 2026; financial terms undisclosed, not a priced round and $4.2 billion Series D valuation is not a merger valuation. Combined-company ARR figures are not dbt alone.",
+          "lead_investors": [
+            "Fivetran"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "dbt Labs was founded in Philadelphia in 2016 as Fishtown Analytics by Tristan Handy, Drew Banin and Connor McArthur, renaming to dbt Labs in June 2021.",
+          "source": "https://www.hpcwire.com/bigdatawire/2022/04/29/meet-2022-datanami-person-to-watch-tristan-handy/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "dbt Labs surpassed $100 million ARR and 5,000 customers in February 2025; after the June 2026 Fivetran merger, over 100,000 data teams used dbt.",
+          "source": "https://www.getdbt.com/blog/dbt-labs-100m-arr-milestone",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dealops is an AI-powered pricing and quoting (CPQ) platform for revenue operations, deal-desk and go-to-market finance teams at AI and enterprise software companies, replacing static legacy CPQ tools with real-time, AI-driven pricing recommendations, rapid approvals and pricing experimentation for usage-based, hybrid and outcome-based models. Pear VC led its seed funding; in August 2025 the company announced US$7 million across seed and pre-seed rounds co-led by Pear VC and General Catalyst. It reports having processed over US$1 billion in revenue for customers including Plaid and Airwallex, and remains independent and operating.",
@@ -70164,9 +70657,170 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Decagon",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://decagon.ai"
+      "website": "https://decagon.ai",
+      "funding_rounds": [
+        {
+          "id": "decagon-2024-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-06-18",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://decagon.ai/blog/series-a",
+          "note": "Announced with Series A at stealth exit; headline $35 million was seed plus Series A combined, not a $35 million Series A.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "decagon-2024-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-06-18",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://decagon.ai/blog/series-a",
+          "note": "See seed note on the combined $35 million headline.",
+          "lead_investors": [
+            "Accel"
+          ],
+          "participants": [
+            "A*",
+            "Elad Gil",
+            "Aaron Levie",
+            "Howie Liu",
+            "Matt MacInnis",
+            "Aaref Hilaly",
+            "Mike Vernal",
+            "Frederic Kerrest",
+            "Jack Altman",
+            "Ed Hallen"
+          ]
+        },
+        {
+          "id": "decagon-2024-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-10-15",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://decagon.ai/blog/series-b",
+          "note": "Cumulative $100 million after the round, not the round size; valuation number not disclosed (database $650 million excluded).",
+          "lead_investors": [
+            "Bain Capital Ventures"
+          ],
+          "participants": [
+            "Elad Gil",
+            "A*",
+            "Accel",
+            "BOND Capital",
+            "ACME Capital"
+          ]
+        },
+        {
+          "id": "decagon-2025-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-06-23",
+          "amount": 131000000,
+          "currency": "USD",
+          "valuation": 1500000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250623894798/en/Decagon-Raises-%24131M-at-%241.5B-Valuation-to-Deliver-Concierge-Customer-Experience-with-AI-Agents",
+          "note": "Cumulative $231 million after the round, not the round size.",
+          "lead_investors": [
+            "Accel",
+            "Andreessen Horowitz Growth Fund"
+          ],
+          "participants": [
+            "A*",
+            "Bain Capital Ventures",
+            "BOND",
+            "Avra",
+            "Forerunner",
+            "Ribbit Capital"
+          ]
+        },
+        {
+          "id": "decagon-2025-tcapital-strategic",
+          "stage": "Strategic investment (undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-11-10",
+          "amount_text": "undisclosed",
+          "source": "https://www.businesswire.com/news/home/20251110484211/en/Decagon-Announces-Commercial-Pilot-with-Deutsche-Telekom-and-Strategic-Investment-from-T.Capital-to-Fuel-Enterprise-Growth",
+          "note": "T.Capital (Deutsche Telekom) strategic investment alongside a commercial pilot; amount undisclosed.",
+          "lead_investors": [
+            "T.Capital"
+          ]
+        },
+        {
+          "id": "decagon-2026-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-01-28",
+          "amount": 250000000,
+          "currency": "USD",
+          "valuation": 4500000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260128580542/en/Decagons-Valuation-Triples-to-$4.5-Billion-as-it-Ushers-in-the-Age-of-AI-Concierge",
+          "note": "Five priced primary rounds total $481 million excluding the undisclosed strategic and the tender.",
+          "lead_investors": [
+            "Coatue Management",
+            "Index Ventures"
+          ],
+          "participants": [
+            "ChemistryVC",
+            "Definition Capital",
+            "Starwood Capital",
+            "Andreessen Horowitz",
+            "A*",
+            "Accel",
+            "Avra",
+            "Bain Capital Ventures",
+            "Elad Gil",
+            "T.Capital",
+            "Forerunner",
+            "Ribbit Capital"
+          ]
+        },
+        {
+          "id": "decagon-2026-tender",
+          "stage": "Employee tender offer (secondary, undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-03-04",
+          "amount_text": "undisclosed",
+          "valuation": 4500000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2026/03/04/decagon-completes-first-tender-offer-at-4-5b-valuation/",
+          "note": "Secondary liquidity for over 300 employees at the $4.5 billion Series D valuation; not primary capital and amount undisclosed.",
+          "participants": [
+            "Coatue",
+            "Index Ventures",
+            "Andreessen Horowitz",
+            "Definition Capital",
+            "Forerunner",
+            "Ribbit Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Decagon was founded in 2023 in San Francisco by Jesse Zhang (CEO) and Ashwin Sreenivas (President).",
+          "source": "https://decagon.ai/about",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Decagon grew from zero to eight-figure ARR during 2024 and signed over 100 new enterprise customers during 2025; its March 2026 tender covered over 300 employees.",
+          "source": "https://www.businesswire.com/news/home/20260128580542/en/Decagons-Valuation-Triples-to-$4.5-Billion-as-it-Ushers-in-the-Age-of-AI-Concierge",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Decentraland is a 3D virtual world platform built on the Ethereum blockchain, in which users can buy virtual plots of land (LAND) as NFTs using the MANA cryptocurrency, and create, experience and sell content, wearables and other in-world items. It opened to the public on 20 February 2020 and is overseen by the nonprofit Decentraland Foundation, established in 2020, while governance over key smart contracts and policy rests with the Decentraland DAO, in which MANA and LAND holders vote. The record is for the platform itself; the Foundation is the operating legal entity evidenced for it.",
@@ -70329,9 +70983,169 @@
         }
       ],
       "name": "Deel",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.deel.com"
+      "website": "https://www.deel.com",
+      "funding_rounds": [
+        {
+          "id": "deel-2019-seed",
+          "stage": "Seed (undisclosed)",
+          "stage_normalised": "Unknown",
+          "event_on": "2019",
+          "event_on_source": "https://techcrunch.com/2022/04/14/hear-deels-14m-winning-pitch-to-a16z-on-techcrunch-live/",
+          "amount_text": "undisclosed",
+          "source": "https://techcrunch.com/2022/04/14/hear-deels-14m-winning-pitch-to-a16z-on-techcrunch-live/",
+          "note": "Y Combinator 2019; amount and syndicate not press-verified, database early-tranche figures excluded.",
+          "participants": [
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "deel-2020-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-05-21",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://www.pymnts.com/news/b2b-payments/2020/deel-raises-14m-in-series-a-for-remote-worker-payroll-services/",
+          "note": "Valuation not stated.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "deel-2020-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-09-09",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/deel-raises-30-million-in-series-b-funding-to-break-the-confines-of-geographically-concentrated-workforces-enabling-businesses-to-legally-hire-anyone-anywhere-in-the-world",
+          "note": "Total funding after exceeded $48 million cumulative including seed and Series A; $48 million was not the Series B size despite later profile errors.",
+          "lead_investors": [
+            "Spark Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "deel-2021-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-04-21",
+          "amount": 156000000,
+          "currency": "USD",
+          "valuation": 1250000000,
+          "valuation_currency": "USD",
+          "source": "https://markets.financialcontent.com/pennwell.dental/article/bizwire-2021-4-21-deel-the-leading-platform-for-global-hiring-and-payments-raises-156m-reaching-unicorn-status",
+          "note": "Unicorn round at $1.25 billion valuation.",
+          "lead_investors": [
+            "YC Continuity Fund",
+            "Andreessen Horowitz",
+            "Spark Capital"
+          ],
+          "participants": [
+            "Dara Khosrowshahi",
+            "Lachy Groom",
+            "Jeffrey Katzenberg",
+            "Jeff Wilke",
+            "Anthony Schiller"
+          ]
+        },
+        {
+          "id": "deel-2021-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-10-18",
+          "amount": 425000000,
+          "currency": "USD",
+          "valuation": 5500000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211018005567/en/Deel-Raises-%24425M-in-Series-D-Funding-to-Continue-Transforming-the-Future-of-Work",
+          "note": "Cumulative equity over $630 million after, not the round size. Deel's announcement names Coatue as sole lead; later DST co-lead summaries not used.",
+          "lead_investors": [
+            "Coatue"
+          ],
+          "participants": [
+            "Altimeter Capital",
+            "Andreessen Horowitz",
+            "YC Continuity Fund",
+            "Spark Capital",
+            "Green Bay Ventures",
+            "Neo"
+          ]
+        },
+        {
+          "id": "deel-2022-extension",
+          "stage": "Extension / strategic raise (unlabelled as reported)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-05-11",
+          "amount": 50000000,
+          "currency": "USD",
+          "valuation": 12000000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2022/05/11/fueled-by-the-remote-work-revolution-deel-more-than-doubles-valuation-to-12b-with-new-raise/",
+          "note": "Reported May 2022 with Emerson Collective as new investor; Deel confirmed the $12 billion valuation only in January 2023. Primary-versus-secondary composition disputed in secondary reporting and not split here; no lead clearly established.",
+          "participants": [
+            "Emerson Collective",
+            "Andreessen Horowitz",
+            "Spark Capital",
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "deel-2025-secondary",
+          "stage": "Secondary share sale (not primary financing)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-02-04",
+          "amount": 300000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250204857924/en/Deel-Announces-New-Anchor-Investors-and-Financial-Milestone/",
+          "note": "Close to $300 million bought from early investors by General Catalyst and a sovereign investor (reported as Mubadala); proceeds to sellers, not company capital. Reported $12.6 billion valuation was not in Deel's announcement.",
+          "participants": [
+            "General Catalyst",
+            "Mubadala Investment Company"
+          ]
+        },
+        {
+          "id": "deel-2025-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2025-10-16",
+          "amount": 300000000,
+          "currency": "USD",
+          "valuation": 17300000000,
+          "valuation_currency": "USD",
+          "source": "https://www.deel.com/blog/new-investment-valuation/",
+          "note": "Distinct from the February 2025 ~$300 million secondary; Deel's post names Ribbit, Andreessen Horowitz and Coatue as co-leads.",
+          "lead_investors": [
+            "Ribbit Capital",
+            "Andreessen Horowitz",
+            "Coatue Management"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Green Bay Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Deel was started in 2019 by Alex Bouaziz and Shuo Wang (some profiles also name Ofer Simon), San Francisco-based and remote-first.",
+          "source": "https://techcrunch.com/2023/01/23/remote-work-revolution-helps-deel-reach-295m-in-arr/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the October 2025 Series E Deel had passed $1 billion ARR, processed $22 billion payroll annually and served over 35,000 customers and 1.5 million workers in over 150 countries.",
+          "source": "https://www.deel.com/blog/new-investment-valuation/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Deep Sentinel is a security company that combines AI-powered cameras with 24/7 live human guard monitoring for homes and businesses. Its system analyses video on site to detect potential threats, and its remote guards can intervene in real time, speak to intruders and contact police, with the aim of stopping crime before it happens rather than recording it after the fact.",
@@ -70578,9 +71392,96 @@
       "hq_city": "Cologne",
       "hq_country": "Germany",
       "name": "DeepL",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.deepl.com"
+      "website": "https://www.deepl.com",
+      "funding_rounds": [
+        {
+          "id": "deepl-2009-linguee-btov",
+          "stage": "Predecessor (Linguee) pre-seed + seed (undisclosed)",
+          "stage_normalised": "Unknown",
+          "event_on": "2009",
+          "event_on_source": "https://slator.com/benchmark-capital-takes-13-6-stake-in-deepl-as-usage-explodes/",
+          "amount_text": "undisclosed",
+          "source": "https://slator.com/benchmark-capital-takes-13-6-stake-in-deepl-as-usage-explodes/",
+          "note": "btov sole investor in Linguee's 2009 pre-seed and 2010 seed, before DeepL Translator; amounts undisclosed and not a DeepL-branded seed.",
+          "lead_investors": [
+            "btov"
+          ]
+        },
+        {
+          "id": "deepl-2018-benchmark",
+          "stage": "Investment (no stage label announced, undisclosed)",
+          "stage_normalised": "Unknown",
+          "event_on": "2018-11-11",
+          "event_on_source": "https://slator.com/benchmark-capital-takes-13-6-stake-in-deepl-as-usage-explodes/",
+          "amount_text": "undisclosed",
+          "source": "https://slator.com/benchmark-capital-takes-13-6-stake-in-deepl-as-usage-explodes/",
+          "note": "Finalised 11 Nov 2018 per filings; Benchmark took a 13.6% stake, amount undisclosed. Database Series A labels/tranche splits not used.",
+          "lead_investors": [
+            "Benchmark Capital"
+          ]
+        },
+        {
+          "id": "deepl-2023-financing",
+          "stage": "Financing (no stage label, amount undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-01-11",
+          "amount_text": "undisclosed",
+          "valuation": 1000000000,
+          "valuation_currency": "EUR",
+          "source": "https://www.taylorwessing.com/en/insights-and-events/news/media-centre/press-releases/2023/01/taylor-wessing-advises-deepl",
+          "note": "Amount undisclosed by agreement (press estimates $100-125 million / €100 million not encoded); confirmed €1 billion valuation. Database series letters conflict and are not used.",
+          "lead_investors": [
+            "IVP"
+          ],
+          "participants": [
+            "Bessemer Venture Partners",
+            "Atomico",
+            "WiL",
+            "Benchmark",
+            "btov"
+          ]
+        },
+        {
+          "id": "deepl-2024-investment",
+          "stage": "Investment (no stage label announced)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-05-22",
+          "amount": 300000000,
+          "currency": "USD",
+          "valuation": 2000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20240522689624/en/DeepL-Announces-%24300-Million-Investment-at-%242-Billion-Valuation-Fueled-by-Global-Demand-for-AI-Language-Solutions",
+          "note": "Adviser Taylor Wessing explicitly stated USD$300 million at USD$2 billion, so recorded USD despite Cologne HQ. 'Over $400 million raised' cumulative includes the undisclosed 2023 round.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "ICONIQ Growth",
+            "Teachers' Venture Growth",
+            "IVP",
+            "Atomico",
+            "WiL"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "DeepL was founded in 2017 by CEO Jaroslaw 'Jarek' Kutylowski in Cologne, Germany, growing out of Linguee.",
+          "source": "https://www.businesswire.com/news/home/20240522689624/en/DeepL-Announces-%24300-Million-Investment-at-%242-Billion-Valuation-Fueled-by-Global-Demand-for-AI-Language-Solutions",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the May 2024 financing over 100,000 businesses, governments and organisations in 63 markets used DeepL, with over 900 employees.",
+          "source": "https://www.businesswire.com/news/home/20240522689624/en/DeepL-Announces-%24300-Million-Investment-at-%242-Billion-Valuation-Fueled-by-Global-Demand-for-AI-Language-Solutions",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Deeplify builds an AI-powered platform for industrial inspection and asset integrity management, digitising non-destructive testing workflows for safety-critical infrastructure such as pipelines. Its platform connects raw sensor and inspection data to automated defect detection, analysis and audit-ready reporting. The Bochum company raised a €2 million pre-seed round in March 2026 led by D11Z Ventures, with EWOR among the participants.",
@@ -70644,9 +71545,73 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Deepnote",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://deepnote.com"
+      "website": "https://deepnote.com",
+      "funding_rounds": [
+        {
+          "id": "deepnote-2020-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-02-06",
+          "amount_text": "$3.8 million",
+          "source": "https://techcrunch.com/2020/02/06/deepnote-raises-3-8m-to-build-a-better-data-science-platform/",
+          "note": "Bare-$ reporting with Prague team roots, so amount as text despite SF HQ claim.",
+          "lead_investors": [
+            "Index Ventures",
+            "Accel"
+          ],
+          "participants": [
+            "Y Combinator",
+            "Credo Ventures",
+            "Greg Brockman",
+            "Dylan Field",
+            "Elad Gil",
+            "Naval Ravikant",
+            "Daniel Gross",
+            "Lachy Groom"
+          ]
+        },
+        {
+          "id": "deepnote-2022-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-01-31",
+          "amount_text": "$20 million",
+          "source": "https://www.businesswire.com/news/home/20220131005531/en/5138870/Deepnote-Raises-20-Million-Series-A-Led-by-Index-Ventures-and-Accel-to-Help-Data-Science-Teams-Do-Their-Best-Work",
+          "note": "Total funding $23.8 million stated was cumulative seed plus Series A. Bare-$ as text; no later press-verified priced round found.",
+          "lead_investors": [
+            "Index Ventures",
+            "Accel"
+          ],
+          "participants": [
+            "Y Combinator",
+            "Credo Ventures",
+            "Greg Brockman",
+            "Dylan Field",
+            "Elad Gil",
+            "Naval Ravikant",
+            "Daniel Gross",
+            "Lachy Groom"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Deepnote was founded in 2019 by Jakub Jurovych, Jan Matas and Filip Stollar, remote-first with HQ in San Francisco.",
+          "source": "https://www.businesswire.com/news/home/20220131005531/en/5138870/Deepnote-Raises-20-Million-Series-A-Led-by-Index-Ventures-and-Accel-to-Help-Data-Science-Teams-Do-Their-Best-Work",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Deepnote reports 600,000 users and use at 96 of the top 100 universities, acquired competitor Hyperquery, and open-sourced its core notebook format under Apache 2.0 in November 2025.",
+          "source": "https://deepnote.com/about",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DeepScribe builds ambient AI software that captures natural clinician-patient conversations and generates structured clinical notes, which sync into electronic health record systems. Introduced in 2019, its AI medical scribe is aimed particularly at specialty care such as oncology, and the company now packages its offering as an ambient operating system for clinical documentation. It remains operating and headquartered in San Francisco.",
@@ -70692,9 +71657,63 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "deepset",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.deepset.ai"
+      "website": "https://www.deepset.ai",
+      "funding_rounds": [
+        {
+          "id": "deepset-2022-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-04-28",
+          "amount_text": "$14 million",
+          "source": "https://www.businesswire.com/news/home/20220428005187/en/deepset-Raises-%2414-Million-Series-A-Led-By-GV-for-Advanced-NLP-Platform",
+          "note": "Berlin HQ, bare-$ as text. Total raised $15.6 million implied ~$1.6 million prior 2021 funding whose exact terms are database-only and not encoded.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Harpoon Ventures",
+            "System.One",
+            "Lunar Ventures",
+            "Acequia Capital"
+          ]
+        },
+        {
+          "id": "deepset-2023-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-08-09",
+          "amount_text": "$30 million",
+          "source": "https://www.deepset.ai/news/funding-announcement-balderton-capital",
+          "note": "Berlin HQ, bare-$ as text. Cumulative $46 million stated was total capital, not the round size; database valuations excluded.",
+          "lead_investors": [
+            "Balderton Capital"
+          ],
+          "participants": [
+            "GV",
+            "Harpoon Ventures",
+            "System.One",
+            "Lunar Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "deepset was founded in 2018 in Berlin, Germany by Milos Rusic, Malte Pietsch and Timo Möller.",
+          "source": "https://www.businesswire.com/news/home/20220428005187/en/deepset-Raises-%2414-Million-Series-A-Led-By-GV-for-Advanced-NLP-Platform",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By April 2022 thousands of organisations used deepset's Haystack framework with about 30 employees and customers including Airbus; the team grew to 50 by August 2023.",
+          "source": "https://techcrunch.com/2022/04/28/deepset-raises-14m-to-help-companies-build-nlp-apps/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DeepTrust provides call security software that analyses live voice and video calls on employee devices to detect social engineering, voice phishing (vishing), deepfakes and impersonation in real time. When a risk is detected, employees receive in-call guidance and, if the risk persists, security teams receive an alert with call context. The company is listed by Founders, Inc. with the tagline 'Combat vishing. Identify deepfakes.'",
