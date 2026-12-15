@@ -43,9 +43,13 @@ reviewed description keeps the original wording — for example,
 | No amount in the text | `status: unparsed`. |
 
 The crawl itself does not yet know a page's HQ country, so bare `$` in crawl
-output stays `ambiguous` until a reviewer supplies context. Threading HQ
-country (from the partner profile or Wikidata) into the crawler is a
-follow-up; the normaliser already accepts it as `context_country`.
+output stays `ambiguous`. The review-queue builder resolves it when drafting
+a fact: it threads the startup's recorded `hq_country` from
+`data/startup-research.json` into the draft, stamps the assumption as
+`currency_basis`, and marks the draft explicitly ambiguous when the HQ
+country cannot resolve a bare `$` (#1732). Threading HQ country into the
+crawler itself remains a follow-up; the normaliser already accepts it as
+`context_country`.
 
 ## FX rates: live first, committed fallback, always stamped
 
