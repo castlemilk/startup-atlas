@@ -2936,6 +2936,36 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.draftwise.com/blog'},
     {'id': 'drata-news', 'name': 'Drata',
      'url': 'https://drata.com/about/news'},
+    # One-hundred-twenty-second #82 expansion,
+    # verified live on 2026-12-15 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Dren Bio's news page (drenbio.com/news.html)
+    # is its dated first-party press-release
+    # index, leading with the 29 Oct 2026
+    # $350 million financing announcement and
+    # carrying dated releases through 2025.
+    # Dropzone AI's press-releases page
+    # (dropzone.ai/newsroom/press-releases) is
+    # its dated first-party press-release index,
+    # leading with 2 Nov 2026 and 29 Jul 2026
+    # entries and carrying dated releases
+    # through 2026. Checked and not added:
+    # Dream Games, Dream Technologies, DreamPark,
+    # Doctor Now and Drill Creative (no
+    # own-domain blog/news index found),
+    # Dreambound (SEO guide blog), DreamForge
+    # (no own-domain news index), Driver AI
+    # (undated blog), Dream Voyage Inc., Dremio,
+    # DRiP (Drip Labs), Drishti and DroneDeploy
+    # (no website). Candidates from these
+    # sources stay review-only and unattributed
+    # until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'dren-bio-news', 'name': 'Dren Bio',
+     'url': 'https://www.drenbio.com/news.html'},
+    {'id': 'dropzone-ai-news', 'name': 'Dropzone AI',
+     'url': 'https://www.dropzone.ai/newsroom/press-releases'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
