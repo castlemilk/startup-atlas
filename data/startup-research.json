@@ -77278,9 +77278,74 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Genie AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://genieai.co"
+      "website": "https://genieai.co",
+      "funding_rounds": [
+        {
+          "id": "genie-ai-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-07-23",
+          "amount": 1200000,
+          "currency": "GBP",
+          "source": "https://techcrunch.com/2019/07/23/genie-ai/",
+          "note": "£2M headline comprised £1.2M equity plus an £800k UK Government grant recorded separately; company timeline says the seed closed June 2018, July 2019 is the announcement. Undisclosed Entrepreneur First pre-seed is excluded.",
+          "lead_investors": [
+            "Connect Ventures"
+          ],
+          "participants": [
+            "Lord Neuberger",
+            "Jun Wang"
+          ]
+        },
+        {
+          "id": "genie-ai-2019-ukri-grant",
+          "stage": "UK Government grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2019-07-23",
+          "amount": 800000,
+          "currency": "GBP",
+          "source": "https://techcrunch.com/2019/07/23/genie-ai/",
+          "note": "Non-equity grant announced alongside the seed; later ~£1M total Innovate UK grant mentions have no discrete verifiable additional grant round.",
+          "lead_investors": [
+            "UK Research and Innovation"
+          ]
+        },
+        {
+          "id": "genie-ai-2024-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2024-10",
+          "event_on_source": "https://www.genieai.co/blog/genie-ai-raises-17-8-million-to-build-agentic-legal-ai",
+          "amount": 17800000,
+          "currency": "USD",
+          "source": "https://www.genieai.co/blog/genie-ai-raises-17-8-million-to-build-agentic-legal-ai",
+          "note": "$17.8M (£13.3M); brought total funding to over $20M. No press-verifiable Series B found; an aggregator claim of a 2026 £70M Series B is excluded.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Khosla Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2017-london",
+          "label": "Founded",
+          "value": "Genie AI is a London legal-AI company founded by Rafie Faruq and Nitish Mutha; it began in July 2017 and joined Entrepreneur First that November.",
+          "source": "https://www.genieai.co/about-us",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "agentic-legal-editor",
+          "label": "Product",
+          "value": "Genie AI's agentic legal editor drafts, reviews and negotiates contracts in a docx-compatible editor, spanning 120+ jurisdictions at its Series A announcement.",
+          "source": "https://www.genieai.co/blog/genie-ai-raises-17-8-million-to-build-agentic-legal-ai",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Genie Mobility builds fully autonomous delivery e-bikes for dense city streets, designed to run at up to 28 mph in bike lanes and traffic and positioned between slow sidewalk delivery robots and delivery vans. The company targets food delivery and urban last-mile logistics operators. PitchBook records an early-stage venture deal for the company in October 2025 with Founders, Inc. as an investor, with the amount undisclosed.",
@@ -77313,9 +77378,64 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Geniebook",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://geniebook.com"
+      "website": "https://geniebook.com",
+      "funding_rounds": [
+        {
+          "id": "geniebook-2019-pre-series-a",
+          "stage": "Pre-Series A",
+          "stage_normalised": "Pre-Series A",
+          "event_on": "2019",
+          "event_on_source": "https://east.vc/news/press-release/geniebook-seriesa-fund",
+          "amount": 1100000,
+          "currency": "USD",
+          "source": "https://east.vc/news/press-release/geniebook-seriesa-fund",
+          "note": "Verified retrospectively via the October 2021 Series A release; no 2019 announcement found. Database 'Seed, 15 May 2019' label/date excluded.",
+          "lead_investors": [
+            "Apricot Capital"
+          ]
+        },
+        {
+          "id": "geniebook-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-10-19",
+          "amount": 16600000,
+          "currency": "USD",
+          "source": "https://east.vc/news/press-release/geniebook-seriesa-fund",
+          "note": "Led by East Ventures' growth fund and Lightspeed, supported by named angel investors; a database-only Titan Capital participation and a 2023 secondary transaction are excluded.",
+          "lead_investors": [
+            "East Ventures",
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "John Danner",
+            "Gaurav Munjal",
+            "Roman Saini",
+            "Kunal Bahl",
+            "Rohit Bansal",
+            "Alvin Tse",
+            "Linh Pham Giang"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2017-singapore",
+          "label": "Founded",
+          "value": "Geniebook was founded in 2017 by Neo Zhizhong and Alicia Cheong and is headquartered in Singapore.",
+          "source": "https://east.vc/news/press-release/geniebook-seriesa-fund",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "products",
+          "label": "Products",
+          "value": "Geniebook's online learning platform covers English, Mathematics and Science through GenieSmart AI worksheets, GenieClass live classes and GenieAsk teacher chat; it had over 150,000 Southeast Asian users in October 2021.",
+          "source": "https://east.vc/news/press-release/geniebook-seriesa-fund",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Genies is an American avatar technology company that lets users create fully personalised AI avatars and avatar ecosystems, and offers an avatar software development kit and tools for developers, brands and talent to build avatar experiences and digital goods. The company raised a $65 million Series B round led by BOND in May 2021. In April 2022 it raised a $150 million Series C round led by Silver Lake, with participation from BOND, NEA and Tamarack Global.",
@@ -77811,8 +77931,78 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Genoox",
-      "reviewed_at": "2026-12-08",
-      "source": "https://upwest.vc/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://upwest.vc/portfolio",
+      "funding_rounds": [
+        {
+          "id": "genoox-2017-seed-series-a",
+          "stage": "Seed + Series A (combined)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-07-11",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/07/11/genoox-raises-6m-to-make-genetic-data-analysis-more-accessible-for-clinics/",
+          "note": "$6M is the combined seed (Inimiti) and Series A (Glilot) total with the split undisclosed, recorded once. A database-only 2014 accelerator seed is excluded.",
+          "lead_investors": [
+            "Glilot Capital Partners"
+          ],
+          "participants": [
+            "Inimiti Capital Partners"
+          ]
+        },
+        {
+          "id": "genoox-2018-funding",
+          "stage": "Funding round (unlabelled)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-05-15",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/05/15/genoox-raises-6m-to-help-physicians-better-diagnose-patients-with-genomic-data/",
+          "note": "No stage label in press; database 'Early VC' labelling is not adopted.",
+          "lead_investors": [
+            "Triventures"
+          ],
+          "participants": [
+            "Inimiti Capital Partners",
+            "Glilot Capital Partners"
+          ]
+        },
+        {
+          "id": "genoox-2021-round",
+          "stage": "Round (unlabelled)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-06-01",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/genoox-accelerates-genomic-data-community-platform-expansion-with-8m-round-and-appointment-of-new-board-chair-301301802.html",
+          "note": "No stage label in the company release; database Series B label/date and a database-only 2023 $12M 'Series C' are excluded. Total raised was reported as $26M at acquisition versus $20M of press rounds, implying later undisclosed capital not recorded.",
+          "lead_investors": [
+            "IN Venture"
+          ],
+          "participants": [
+            "Infinity Medical",
+            "Inimiti Capital Partners",
+            "Glilot Capital Partners",
+            "Triventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2014",
+          "label": "Founded",
+          "value": "Genoox was founded in 2014 by Amir Trabelsi and Moshe Einhorn and was headquartered in Tel Aviv at acquisition.",
+          "source": "https://en.globes.co.il/en/article-qiagen-buys-israeli-ai-software-co-genoox-1001510153",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "qiagen-acquisition-2025",
+          "label": "Acquisition",
+          "value": "QIAGEN agreed in May 2025 to acquire Genoox for $70M cash plus up to $10M in milestone payments.",
+          "source": "https://en.globes.co.il/en/article-qiagen-buys-israeli-ai-software-co-genoox-1001510153",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Genre.ai is an AI-native production studio led by filmmaker PJ Accetturo that produces viral and cinematic AI-generated advertising and entertainment content. Its Kalshi commercial, made with AI generation tools, aired during the 2025 NBA Finals and drew wide attention. The studio's site showcases later brand work for clients including Popeyes, Nectar, DreamCloud, Ownwell and Levels, plus the original fantasy project Nexus.",
@@ -78150,9 +78340,45 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "GetHarley",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://getharley.com"
+      "website": "https://getharley.com",
+      "funding_rounds": [
+        {
+          "id": "getharley-2023-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-06-06",
+          "amount": 52000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/06/06/getharley-a-skincare-telehealth-consultation-platform-raises-52m/",
+          "note": "$52M (£42M). Press verifies about $15M raised before this round in aggregate, but the seed/Series A split is database-only and conflicting, so no prior rounds are recorded.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Headline",
+            "Visionaries Club",
+            "Village Global"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2019-london",
+          "label": "Founded",
+          "value": "GetHarley was founded in London in 2019 by Charmaine Chow.",
+          "source": "https://techcrunch.com/2023/06/06/getharley-a-skincare-telehealth-consultation-platform-raises-52m/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "skincare-telehealth",
+          "label": "Product",
+          "value": "GetHarley connects consumers with skincare clinicians for online consultations and personalised medical-grade skincare plans; it had about 100,000 active users in June 2023.",
+          "source": "https://techcrunch.com/2023/06/06/getharley-a-skincare-telehealth-consultation-platform-raises-52m/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "GetMega was a Bengaluru-based real-money gaming platform (operated by Megashots Internet Private Limited) offering skill-based card games such as rummy and poker, plus casual and trivia games, played for cash stakes through its mobile app. It raised $9 million in a Series A round in 2021 from Accel India and Nexus Ventures, followed by a $15 million Series B round in 2021 in which Hashed invested alongside Accel and Nexus. GetMega later announced it was closing operations, including Mega Rummy and Mega Poker, with user withdrawals ending on 15 January 2025.",
@@ -78170,9 +78396,58 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "GetMega",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://www.getmega.com"
+      "website": "https://www.getmega.com",
+      "funding_rounds": [
+        {
+          "id": "getmega-2021-angel-series-a",
+          "stage": "Angel and Series A (combined total)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-03-16",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://yourstory.com/2021/03/youtube-users-influencer-tanmay-bhat-getmega-social-real-money-gaming-platform",
+          "note": "Combined angel + Series A cumulative figure as reported in press, recorded once; database seed/Series A splits conflict with it and are excluded.",
+          "participants": [
+            "Nexus Venture Partners",
+            "Accel Partners"
+          ]
+        },
+        {
+          "id": "getmega-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-09-06",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://entrackr.com/2021/09/exclusive-south-korean-vc-firm-hashed-leads-15-mn-round-in-getmega/",
+          "note": "$15M (Rs 113 crore), raised in tranches across May, June and September 2021 per regulatory filings; recorded as one round.",
+          "lead_investors": [
+            "Hashed Venture Fund"
+          ],
+          "participants": [
+            "Nexus Ventures",
+            "Accel India"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "launched-2018-bengaluru",
+          "label": "Founded",
+          "value": "GetMega was launched in early 2018 in Bengaluru by Mayank Kumar and Lokesh Jangid as a skill-based social real-money gaming platform.",
+          "source": "https://entrackr.com/2021/09/exclusive-south-korean-vc-firm-hashed-leads-15-mn-round-in-getmega/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "closure-2025",
+          "label": "Closure",
+          "value": "GetMega announced it was closing operations, including Mega Rummy and Mega Poker, with withdrawals not possible after 15 January 2025.",
+          "source": "https://www.getmega.com/earn-money/what-are-the-top-10-apps-to-earn-money-while-playing-games/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Gfycat was a user-generated short-video and GIF hosting platform that converted uploaded videos into short, silent, looping HTML5 clips, growing to tens of millions of monthly users. It raised a $10 million seed round in September 2016 led by Alsop Louie Partners, with Pear Ventures and the Stanford StartX Fund participating. Snap Inc. acquired Gfycat in May 2020, and the service was shut down on September 1, 2023, with all hosted content and user data deleted.",
@@ -78250,9 +78525,107 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Ghost (inventory marketplace)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.usv.com/companies/",
-      "website": "https://ghst.io"
+      "website": "https://ghst.io",
+      "funding_rounds": [
+        {
+          "id": "ghost-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2021-11",
+          "event_on_source": "https://eniacvc.medium.com/ghost-comes-out-of-stealth-854fa5e0ffeb",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://eniacvc.medium.com/ghost-comes-out-of-stealth-854fa5e0ffeb",
+          "note": "Co-led by Eniac and Equal Ventures; some databases mislabel this round Series A.",
+          "lead_investors": [
+            "Equal Ventures",
+            "Eniac Ventures"
+          ]
+        },
+        {
+          "id": "ghost-2022-series-a",
+          "stage": "Series A (equity)",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-07-19",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/07/19/ghost-marketplace-buyers-unsold-products/",
+          "note": "Equity portion closed June 2022 alongside a separate $7M debt facility; later '$20M Series A' references combine the two and are not double-counted.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Eniac Ventures",
+            "Human Capital",
+            "Flexport"
+          ]
+        },
+        {
+          "id": "ghost-2022-debt",
+          "stage": "Debt facility",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-07-19",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/07/19/ghost-marketplace-buyers-unsold-products/",
+          "note": "Debt to act as factor/intermediary purchasing receivables, announced with the Series A."
+        },
+        {
+          "id": "ghost-2023-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-08-21",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.cathaycapital.com/ghost-raises-30-million-to-help-brands-and-retailers-move-surplus-inventory/",
+          "note": "Company stated $68M raised to date, which does not reconcile with the $55M sum of announced rounds including debt; rounds are transcribed as announced without forcing the total.",
+          "lead_investors": [
+            "Cathay Innovation"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "Equal Ventures",
+            "Eniac Ventures"
+          ]
+        },
+        {
+          "id": "ghost-2024-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2024-10-15",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/ghost-trusted-partner-for-the-worlds-best-brands-and-retailers-raises-40-million-series-c-led-by-l-catterton-302276328.html",
+          "note": "Existing investors Union Square Ventures, Cathay Innovation, Equal Ventures and Eniac participated.",
+          "lead_investors": [
+            "L Catterton"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "Cathay Innovation",
+            "Equal Ventures",
+            "Eniac Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2021-los-angeles",
+          "label": "Founded",
+          "value": "Ghost was started in 2021 in Los Angeles by Josh Kaplan and Dee Murthy, who had previously worked together at Five Four Group.",
+          "source": "https://techcrunch.com/2022/07/19/ghost-marketplace-buyers-unsold-products/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "members-2024",
+          "label": "Members",
+          "value": "Ghost reported more than 6,000 members across apparel, footwear, beauty and home goods in October 2024.",
+          "source": "https://www.prnewswire.com/news-releases/ghost-trusted-partner-for-the-worlds-best-brands-and-retailers-raises-40-million-series-c-led-by-l-catterton-302276328.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Ghost builds Core, a $3,499 screenless personal AI computer designed to run AI agents locally on user-owned hardware, with an Nvidia RTX Pro 4000 Blackwell GPU, its own file system and browser, and preinstalled local models. The company emerged from stealth in October 2026 after about a year of building and announced an $11 million seed round led by Andreessen Horowitz, with participation from Abstract, Audacious Ventures, SV Angel and Nova.",
@@ -79527,9 +79900,32 @@
       ],
       "hq_country": "United States",
       "name": "Glidian",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://glidian.com"
+      "website": "https://glidian.com",
+      "profile_facts": [
+        {
+          "key": "founded-2016",
+          "label": "Founded",
+          "value": "Glidian was founded in 2016 by Robert Romano, Ashish Dua and Maxwell Wu to streamline prior authorisation for medications and procedures.",
+          "source": "https://www.vcbeathealth.com/article/53378",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "infinx-acquisition-2025",
+          "label": "Acquisition",
+          "value": "Infinx announced its acquisition of Glidian on 17 March 2025 on undisclosed terms; Glidian handled over one million authorisations a year for more than 92,000 providers.",
+          "source": "https://www.infinx.com/glidian-joins-infinx-to-advance-prior-authorization-automation-and-expand-market-reach/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "no-verifiable-rounds",
+          "label": "Funding",
+          "value": "No press, company or SEC announcement of a Glidian funding round was verified, so no round is recorded; database-only totals and a reported 2019 seed are excluded.",
+          "source": "https://www.infinx.com/glidian-joins-infinx-to-advance-prior-authorization-automation-and-expand-market-reach/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "AI creative platform, operated by Spellcasters, Inc., that began as an open sandbox where creators chained generative models into reusable workflows and relaunched in 2026 as a creative super agent: a single chat interface with virtually every major image, video, audio and music model built in, plus a library of proven creative workflows ('Skills'). Glif raised a $17.5M seed round in April 2026 led by Andreessen Horowitz with participation from Union Square Ventures.",
@@ -79772,9 +80168,62 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Glorify (Christian devotional app)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://glorify-app.com"
+      "website": "https://glorify-app.com",
+      "funding_rounds": [
+        {
+          "id": "glorify-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-12-02",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/glorify-announces-40m-in-series-a-funding-from-a16z-softbank-latin-america-fund-kris-jenner-michael-buble-michael-ovitz-jason-derulo-and-more-301435773.html",
+          "note": "Bare $ treated as USD: UK reporting converts the Series B to £30.3M and the company states $84.6M raised after Series B.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "SoftBank Latin America Fund",
+            "K5 Global",
+            "Kris Jenner",
+            "Corey Gamble",
+            "Michael Ovitz",
+            "Michael Bublé",
+            "Jason Derulo"
+          ]
+        },
+        {
+          "id": "glorify-2022-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-03-08",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.co.uk/news-releases/softbank-latin-america-fund-doubles-down-on-glorify-with-infusion-of-40m-in-series-b-funding-809607375.html",
+          "note": "Brought stated total raised to $84.6M, implying about $4.6M pre-Series A capital whose split is database-only and conflicting, so it is not recorded. Not glorify.com, a different company.",
+          "lead_investors": [
+            "SoftBank Latin America Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2020-london",
+          "label": "Founded",
+          "value": "Glorify was co-founded in 2020 by Ed Beccle and Henry Costa and is headquartered in London.",
+          "source": "https://www.prnewswire.com/news-releases/glorify-announces-40m-in-series-a-funding-from-a16z-softbank-latin-america-fund-kris-jenner-michael-buble-michael-ovitz-jason-derulo-and-more-301435773.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "users-2022",
+          "label": "Users",
+          "value": "Glorify served over 2.2 million users with more than 20 million Daily Worships completed as of March 2022.",
+          "source": "https://www.prnewswire.co.uk/news-releases/softbank-latin-america-fund-doubles-down-on-glorify-with-infusion-of-40m-in-series-b-funding-809607375.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Glossbird is a Minneapolis-based indie game studio creating wellness-focused games for underserved player audiences, including women, seniors, BIPOC and LGBTQ+ players. Its titles include Fitment, a cozy mobile micro-workout game, and NOODS, a desktop companion and productivity app; the studio also offers gamification consulting. Glossbird was a member of a16z's Talent x Opportunity (TxO) Fall 2023 cohort.",
@@ -79989,9 +80438,61 @@
         }
       ],
       "name": "Glow Protocol",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.usv.com/companies/",
-      "website": "https://glow.org"
+      "website": "https://glow.org",
+      "funding_rounds": [
+        {
+          "id": "glow-2023-seed",
+          "stage": "Seed (unannounced)",
+          "stage_normalised": "Unknown",
+          "event_on": "2023",
+          "event_on_source": "https://lattice.fund/blog/investing-in-glow",
+          "amount_text": "undisclosed",
+          "source": "https://lattice.fund/blog/investing-in-glow",
+          "note": "Existence and Lattice's participation disclosed retrospectively in October 2024; amount, lead and other participants were not published, so no amount is recorded.",
+          "participants": [
+            "Lattice"
+          ]
+        },
+        {
+          "id": "glow-2024-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-10-31",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://cointelegraph.com/news/depin-glow-secures-30-million-framework-ventures-usv",
+          "note": "Blended round: $6.5M funding for the company plus $23.5M of solar investment, recorded once at the $30M headline. GLW token rewards to solar farms are protocol emissions, not a token sale.",
+          "lead_investors": [
+            "Framework Ventures",
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Lattice Ventures",
+            "Protocol Labs",
+            "Hack VC",
+            "HF0",
+            "Alliance DAO"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founder-david-vorick",
+          "label": "Founder",
+          "value": "Glow was founded by David Vorick, previously of Sia; its beta launched in 2023 with solar farms in the US and India.",
+          "source": "https://www.framework.ventures/writings/fortune-framework-ventures-leads-glow-raise-solar-project",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "solar-farms-2024",
+          "label": "Network",
+          "value": "Glow had 63 operational solar farms and 365 MWh produced at its October 2024 announcement, targeting growth from 5 MW to 600 MW in 18 months.",
+          "source": "https://www.framework.ventures/writings/fortune-framework-ventures-leads-glow-raise-solar-project",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Glow is a women's reproductive-health platform whose family of apps — the Glow fertility and ovulation tracker, Glow Nurture, Glow Baby and Eve by Glow — uses data science to predict fertility windows and support users from period tracking through pregnancy and parenting. Founded in 2013 out of Max Levchin's HVF incubator, it raised $6 million in 2013 from Founders Fund and Andreessen Horowitz and a $17 million Series B in 2014 led by Formation 8 with participation from Founders Fund and Andreessen Horowitz; Slow Ventures is also a backer.",
@@ -81263,9 +81764,94 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Goodfire",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.goodfire.com"
+      "website": "https://www.goodfire.com",
+      "funding_rounds": [
+        {
+          "id": "goodfire-2024-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-08-15",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20240815380275/en/Goodfire-Raises-%247M-to-Break-Open-the-Black-Box-of-Generative-AI-Models",
+          "note": "Plus unnamed angel investors.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Menlo Ventures",
+            "South Park Commons",
+            "Work-Bench",
+            "Juniper Ventures",
+            "Mythos Ventures",
+            "Bluebirds Capital"
+          ]
+        },
+        {
+          "id": "goodfire-2025-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-04-17",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/goodfire-raises-50m-series-a-to-advance-ai-interpretability-research-302431030.html",
+          "note": "Announced less than a year after founding; database figures around $52M are excluded in favour of the announced $50M.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Anthropic",
+            "B Capital",
+            "Work-Bench",
+            "Wing Venture Capital",
+            "South Park Commons"
+          ]
+        },
+        {
+          "id": "goodfire-2026-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-02-05",
+          "amount": 150000000,
+          "currency": "USD",
+          "valuation": 1250000000,
+          "valuation_currency": "USD",
+          "source": "https://www.lelezard.com/en/news-22105012.html",
+          "note": "Company release reprint (PR Newswire original, 5 February 2026) stating a $1.25B valuation; announced cumulative funding across three rounds is $207M, not the $209M database figure.",
+          "lead_investors": [
+            "B Capital"
+          ],
+          "participants": [
+            "Juniper Ventures",
+            "Menlo Ventures",
+            "Lightspeed Venture Partners",
+            "South Park Commons",
+            "Wing Venture Capital",
+            "DFJ Growth",
+            "Salesforce Ventures",
+            "Eric Schmidt"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "san-francisco-pbc",
+          "label": "Company",
+          "value": "Goodfire is a San Francisco-based public benefit corporation and mechanistic-interpretability research lab building tools to understand, edit and debug AI models.",
+          "source": "https://www.businesswire.com/news/home/20240815380275/en/Goodfire-Raises-%247M-to-Break-Open-the-Black-Box-of-Generative-AI-Models",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "co-founders-ember",
+          "label": "Founders",
+          "value": "Goodfire's co-founders are Eric Ho, Dan Balsam and Tom McGrath, who founded DeepMind's interpretability team; its flagship platform is Ember.",
+          "source": "https://www.prnewswire.com/news-releases/goodfire-raises-50m-series-a-to-advance-ai-interpretability-research-302431030.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Goody is a gifting platform that lets consumers and businesses send gifts as easily as a text, without needing the recipient's address; recipients can swap gifts and enter their own shipping details, and the business product is now its main focus. It raised about US$32 million in 2021 across a US$4 million seed led by Index Ventures, a Series A involving NEA, and a US$15 million round led by SoftBank's Latin America Fund. The company remains operating, ranking on the 2025 Inc. 5000 list.",
@@ -84035,9 +84621,62 @@
       "hq_city": "Zurich",
       "hq_country": "Switzerland",
       "name": "Gravis Robotics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://pear.vc/companies/",
-      "website": "https://gravisrobotics.com/"
+      "website": "https://gravisrobotics.com/",
+      "funding_rounds": [
+        {
+          "id": "gravis-2025-funding",
+          "stage": "Funding round (unlabelled)",
+          "stage_normalised": "Unknown",
+          "event_on": "2025-11",
+          "event_on_source": "https://www.gravisrobotics.com/press-release",
+          "amount": 23000000,
+          "currency": "USD",
+          "source": "https://www.gravisrobotics.com/press-release",
+          "note": "USD 23M with no stage label in the company release (some press calls it seed; normalised Seed because the 2026 round is the Series A). A database-only ~$4M 2023 seed is excluded.",
+          "lead_investors": [
+            "IQ Capital",
+            "Zacua Ventures"
+          ],
+          "participants": [
+            "Pear VC",
+            "Imad",
+            "Sunna Ventures",
+            "Armada Investment",
+            "Holcim MAQER Ventures"
+          ]
+        },
+        {
+          "id": "gravis-2026-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-08-17",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.gravisrobotics.com/series-a",
+          "note": "SoftBank is the only investor named, reported as sole investor; a $1B valuation is press-reported rather than stated by the company, so it is not recorded.",
+          "lead_investors": [
+            "SoftBank"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "eth-zurich-spinout-2022",
+          "label": "Founded",
+          "value": "Gravis Robotics was founded in late 2022 in Zurich as an ETH Zurich spinout by Ryan Luke Johns and Dominic Jud.",
+          "source": "https://www.gravisrobotics.com/press-release",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "gravis-rack",
+          "label": "Product",
+          "value": "Gravis builds the Gravis Rack retrofit autonomy kit and operator copilot for existing excavators and heavy machinery, with about 80 employees and deployments on four continents as of August 2026.",
+          "source": "https://ethz.ch/en/news-and-events/eth-news/news/2026/08/200-million-for-autonomous-excavators.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Greatly Health is a New York-based health technology company delivering virtual integrative oncology care for cancer patients. Its platform, based on a program developed and clinically validated at Memorial Sloan Kettering Cancer Center, offers live expert-led group sessions in exercise, nutrition, yoga, tai chi and mindfulness alongside personalised care planning, symptom tracking and coaching. In April 2026 it raised a $4 million seed round co-led by Pear VC and Commonweal Ventures.",
@@ -85407,9 +86046,65 @@
       ],
       "hq_country": "United States",
       "name": "Gym Class",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://gymclass.com"
+      "website": "https://gymclass.com",
+      "funding_rounds": [
+        {
+          "id": "gym-class-2022-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-08-02",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220802005448/en/Breakthrough-VR-Basketball-App-Gym-Class-Closes-%248-Million-in-Seed-Round-Led-by-Andreessen-Horowitz",
+          "note": "Database-only figures ($8.05M seed, a $5M 2024 Series A) are excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Y Combinator",
+            "Founders Inc.",
+            "Balaji Srinivasan",
+            "Zaza Pachulia"
+          ]
+        },
+        {
+          "id": "gym-class-2022-top-up",
+          "stage": "Seed top-up (new investors)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-10-13",
+          "amount_text": "undisclosed; total funding nearly $9M",
+          "source": "https://www.sportsbusinessjournal.com/Daily/Closing-Bell/2022/10/13/VR-Basketball-App/",
+          "note": "Undisclosed top-up two months after the seed that brought total funding to nearly $9M; no amount is imputed. A 2023 NBA licensing-linked equity stake of undisclosed size is recorded as a fact, not a round.",
+          "participants": [
+            "GSW Sports Ventures",
+            "Kevin Durant",
+            "Andre Iguodala",
+            "Lonzo Ball",
+            "Danny Green",
+            "Rich Kleiman",
+            "Rudy Cline-Thomas",
+            "Aneel Ranadive"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "irl-studios-founded",
+          "label": "Founded",
+          "value": "Gym Class is built by IRL Studios, founded by Matthew Harris, Justin Hubert and Paul Katsen; the company release says founded in 2019, while databases say 2021.",
+          "source": "https://www.businesswire.com/news/home/20220802005448/en/Breakthrough-VR-Basketball-App-Gym-Class-Closes-%248-Million-in-Seed-Round-Led-by-Andreessen-Horowitz",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "nba-licensing-2023",
+          "label": "NBA deal",
+          "value": "Gym Class signed a multiyear NBA licensing deal in February 2023 covering licensed courts and apparel on a revenue-share basis, with the NBA taking an equity stake of undisclosed size.",
+          "source": "https://www.sportsbusinessjournal.com/Daily/Issues/2023/02/09/Technology/nba-gym-class-vr/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Hackermeter was a technical-recruiting platform that sought to replace resume screening with coding challenges: developers completed timed challenges and received a score based on speed, code efficiency and challenge difficulty, which employers could use to identify candidates, including playback of applicants' code keystroke by keystroke. A Y Combinator Summer 2013 company listed among Andreessen Horowitz's investments, it launched publicly in August 2013 and was acquired by Pinterest in October 2013, about two months after launch, for undisclosed terms; Pinterest shut the platform down and its co-founders joined Pinterest as engineers.",
