@@ -2112,6 +2112,37 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.crusoe.ai/resources/newsroom'},
     {'id': 'cur8-news', 'name': 'CUR8',
      'url': 'https://www.cur8.earth/blog'},
+    # Ninety-first #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Custodia Bank's press page
+    # (custodiabank.com/press/) is its dated
+    # first-party press-release index, leading with
+    # 19 Oct 2026 Participate & Hazel tokenized-deposit
+    # loan payment, then the Hazel unified-token
+    # infrastructure release and its tokenized-deposit
+    # launch releases. CX2's newsroom
+    # (cx2.com/newsroom) is its first-party
+    # announcement index, leading with 30 Oct 2026
+    # ACS counter-drone partnership and 1 Oct 2026
+    # Vadris SDR launch, and carrying its $31m
+    # Series A announcement.
+    # Checked and not added: Curie.Bio (no own-domain
+    # news listing found), Curio/Curv (no website in
+    # corpus), Curtsy (blog is fashion editorial),
+    # Curve Health (press page mixes undated
+    # third-party coverage, blog stale May 2024),
+    # Cut+Dry (success stories/insights, no dated
+    # announcement index), Cutover (blog-and-news
+    # leads with insights/guides), Cutr/Cuttable
+    # (no dated announcement index found).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'custodia-bank-news', 'name': 'Custodia Bank',
+     'url': 'https://custodiabank.com/press/'},
+    {'id': 'cx2-news', 'name': 'CX2',
+     'url': 'https://www.cx2.com/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
