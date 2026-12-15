@@ -86418,8 +86418,73 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Graft",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "graft-2022-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2022-05-10",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2022/05/10/2440065/0/en/Graft-Launches-to-Bring-Modern-AI-to-Everyone-With-4-5-Million-Pre-Seed-Funding-Led-by-GV.html",
+          "note": "San Francisco HQ, remote-first at launch. Not Graft Concepts (iPhone cases) or architecture firms named GRAFT.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "NEA",
+            "Essence VC",
+            "Formulate Ventures",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "graft-2023-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-07-26",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/07/26/graft-is-building-an-ai-development-platform-for-the-masses/",
+          "note": "Brought cumulative announced funding to $14.5M including the pre-seed; that cumulative figure is not a separate round.",
+          "lead_investors": [
+            "Radical Ventures"
+          ],
+          "participants": [
+            "GV"
+          ]
+        },
+        {
+          "id": "graft-2024-seed-extension",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-05-23",
+          "amount_text": "undisclosed",
+          "source": "https://alumniventuresgroup.medium.com/alumni-ventures-invests-in-graft-e2bad2e32e1b",
+          "note": "Alumni Ventures announced its investment 23 May 2024 in an undisclosed mini round alongside unnamed investors; total raised was then just over $15M. No amount charted; no Series A announcement verified.",
+          "participants": [
+            "Alumni Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Graft was founded by Adam Oliner (former head of machine learning at Slack) with Maria Kazandjieva, Eric Schkufza, Mick Hakobyan, Irina Calciu and Brian Calvert.",
+          "source": "https://www.globenewswire.com/news-release/2022/05/10/2440065/0/en/Graft-Launches-to-Bring-Modern-AI-to-Everyone-With-4-5-Million-Pre-Seed-Funding-Led-by-GV.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "acquisition",
+          "label": "Operations",
+          "value": "On 21 October 2025 You.com announced acquisition of the Graft team and technology on undisclosed terms; Oliner became You.com Field CTO and co-founder Eric Schkufza joined as Senior Principal Engineer.",
+          "source": "https://you.com/resources/you-com-welcomes-graft-to-accelerate-enterprise-ai-search-infrastructure",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Consumer accessories company behind the Leverage iPhone case, a bumper-style case with a quick-release latch and interchangeable backplates for plain, card-holder and customised designs. A Y Combinator Summer 2013 company, it is listed as an EXIT on Andreessen Horowitz's consumer portfolio and is recorded as dissolved; it is unrelated to the later AI company Graft.",
@@ -86434,8 +86499,46 @@
         }
       ],
       "name": "Graft Concepts",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "graft-concepts-2013-accelerator",
+          "stage": "Accelerator (Y Combinator S13)",
+          "stage_normalised": "Accelerator",
+          "event_on": "2013",
+          "event_on_source": "https://www.ycombinator.com/companies/graft-concepts/jobs",
+          "amount_text": "undisclosed",
+          "source": "https://www.ycombinator.com/companies/graft-concepts/jobs",
+          "note": "YC Summer 2013 company, listed in San Francisco and now inactive. No company-specific amount announced, so programme-standard terms are not charted; database-only investor listings (including a16z) are unverified and excluded. Not the current graftconcepts.com site or Graft the AI platform.",
+          "participants": [
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "leverage-case",
+          "label": "Product",
+          "value": "Co-founder Anthony Ko described Leverage as a 'Swiss army knife' iPhone case: a latched bumper frame with interchangeable backplates, priced at $40 plain and $50 with a card holder at the time.",
+          "source": "https://techcrunch.com/2013/08/19/graft-concepts-wants-to-be-the-swiss-army-knife-of-iphone-cases/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "sales",
+          "label": "Operations",
+          "value": "By August 2013 Graft Concepts had sold 45,000 cases and was in talks with retail stores.",
+          "source": "https://www.ycombinator.com/blog/graft-concepts-yc-s13-is-the-swiss-army-knife-of-iphone-cases",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "status",
+          "label": "Operations",
+          "value": "Y Combinator currently lists Graft Concepts as inactive, with a team size of two and no jobs posted.",
+          "source": "https://www.ycombinator.com/companies/graft-concepts/jobs",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Healthcare company developing multi-cancer early detection tests, best known for Galleri, a blood test that screens for signals shared by more than 50 cancer types using next-generation sequencing, machine learning and population-scale clinical studies. Formed by Illumina in 2016 with over $100 million in Series A financing in which GV participated, it later raised a Series B of over $900 million in its first close, was reacquired by Illumina in 2021 under an $8 billion cash-and-stock deal, and was spun out again in June 2024 to trade independently on Nasdaq as GRAL.",
@@ -86996,9 +87099,44 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Greatly Health",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://pear.vc/companies/",
-      "website": "https://www.greatlyhealth.com/"
+      "website": "https://www.greatlyhealth.com/",
+      "funding_rounds": [
+        {
+          "id": "greatly-health-2026-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-04-30",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/greatly-health-raises-4m-to-expand-access-to-evidence-based-integrati-1162394",
+          "note": "New York City HQ. Co-led seed; unnamed strategic investors are not attributed. No earlier priced round announcement verified.",
+          "lead_investors": [
+            "Pear VC",
+            "Commonweal Ventures"
+          ],
+          "participants": [
+            "Flare Capital Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Greatly Health was founded by Chip Stine (co-founder/CEO) alongside Jun Mao, MD, MSCE, Chief of Integrative Medicine and Wellness at Memorial Sloan Kettering, and Robert Daly, MD, MBA, an MSK attending physician; MSK, Mao and Daly hold financial interests.",
+          "source": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/greatly-health-raises-4m-to-expand-access-to-evidence-based-integrati-1162394",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "platform",
+          "label": "Product",
+          "value": "Its virtual integrative-oncology programme offers live expert-led exercise, yoga, tai chi and mindfulness group sessions, personalised care planning, symptom tracking and coaching, based on a model developed and clinically validated at Memorial Sloan Kettering.",
+          "source": "https://pulse2.com/greatly-health-4-million-raised-to-scale-evidence-based-integrative-cancer-care-platform/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Green Labs (Greenlabs, 그린랩스) is a Seoul-based South Korean agritech company that digitises the agricultural value chain from production to distribution. Its Farm Morning platform gives farmers farm-management tools, agricultural information and access to supplies, while its B2B distribution services connect farmers with food buyers. Founded in 2017, the company underwent a major restructuring in 2023 after financial difficulties, with BRV Capital Management and Skylake becoming its largest shareholders.",
@@ -87020,9 +87158,86 @@
       "hq_city": "Seoul",
       "hq_country": "South Korea",
       "name": "Green Labs",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://greenlabs.co.kr/"
+      "website": "https://greenlabs.co.kr/",
+      "funding_rounds": [
+        {
+          "id": "green-labs-2020-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2020-05",
+          "event_on_source": "https://brunch.co.kr/@bidulgi2dbs/64",
+          "amount": 6500000000,
+          "currency": "KRW",
+          "source": "https://brunch.co.kr/@bidulgi2dbs/64",
+          "note": "Seoul HQ (Greenlabs). Amount explicitly in won; co-investors named with no single lead. A reported pre-Series A could not be reconciled across sources (KRW 2-4 billion) and is excluded, as is a KRW 7 billion credit-guarantee facility.",
+          "participants": [
+            "Magna Investment",
+            "Mainstreet Investment",
+            "Huayi Investment"
+          ]
+        },
+        {
+          "id": "green-labs-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-01-21",
+          "amount_text": "$18 million",
+          "source": "https://www.financemagnates.com/thought-leadership/green-labs-completes-18m-series-b-led-by-hashed/",
+          "note": "Seoul-HQ company, so the bare-$ figure is kept as amount_text. Coverage put cumulative raised at $28 million, which is not a round size.",
+          "lead_investors": [
+            "Hashed"
+          ]
+        },
+        {
+          "id": "green-labs-2022-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-01-20",
+          "amount": 170000000000,
+          "currency": "KRW",
+          "source": "https://globalaginvesting.com/south-koreas-greenlabs-approaches-unicorn-status-140m-series-c/",
+          "note": "Amount explicitly KRW 170 billion (reported as about US$140 million). SK Square's KRW 35 billion strategic investment announced 27 December 2021 sits inside this total and is not double-counted; cumulative US$170M to date is not a round.",
+          "lead_investors": [
+            "BRV Capital Management"
+          ],
+          "participants": [
+            "SkyLake Incuvest",
+            "SK Square"
+          ]
+        },
+        {
+          "id": "green-labs-2023-debt",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "announced_on": "2023-03-30",
+          "amount": 50000000000,
+          "currency": "KRW",
+          "source": "https://techcrunch.com/2023/03/30/green-labs-secures-38-4m-in-debt-financing-about-a-month-after-conducting-layoff/",
+          "note": "Debt from existing investors, labelled not charted as equity. Amount explicitly KRW 50 billion (reported as US$38.4 million).",
+          "participants": [
+            "BRV Capital Management",
+            "Skylake Incuvest"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders-products",
+          "label": "Founders",
+          "value": "Green Labs was founded in Seoul in 2017 by Scott Sungwoo Choi, Charlie Sanghoon Shin (co-founder/CEO) and Luke Donghyun Ahn; its Farm Morning platform gives farmers AI-based crop and farm-management tools and Sinsun Market is a B2B fresh-produce marketplace.",
+          "source": "https://techcrunch.com/2022/01/20/south-koreas-agtech-startup-greenlabs-raises-140m-series-c-to-accelerate-global-expansion/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "restructuring",
+          "label": "Operations",
+          "value": "In February 2023 Green Labs laid off around 70% of its workforce (about 350 people, to roughly 150) after overstretching expansion and running low on cash, a month before its KRW 50 billion debt financing.",
+          "source": "https://techcrunch.com/2023/03/30/green-labs-secures-38-4m-in-debt-financing-about-a-month-after-conducting-layoff/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Greenlight (Greenlight Financial Technology) is an Atlanta-based family fintech company whose app and Mastercard debit card help parents teach children and teenagers to earn, save, spend and invest. Parents set flexible spending controls, automate allowance and chores, and receive real-time notifications of their children's money activity. The company was founded in 2014 and publicly launched its card and app in 2017; a16z led its $260 million Series D in 2021.",
@@ -87175,9 +87390,46 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Greether",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.greether.com/"
+      "website": "https://www.greether.com/",
+      "funding_rounds": [
+        {
+          "id": "greether-2024-accelerator",
+          "stage": "Accelerator (a16z Talent x Opportunity Spring 2024)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2024-03-01",
+          "amount_text": "undisclosed",
+          "source": "https://a16z.com/introducing-talent-x-opportunity-spring-24-cohort/",
+          "note": "San Francisco HQ. Cohort announced 1 March 2024; programme-standard per-team investment is not charted as a company round. Earlier Mercury Raise First Check (2022) and an Expedia Open World Accelerator non-equity grant (2023) are likewise programme/grant support; Greether said in April 2023 it had begun pre-seed fundraising but no announced close was verified, and database-only investor listings are excluded.",
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founder",
+          "label": "Founders",
+          "value": "Greether was founded in 2021 by Vanessa Karel (CEO) after a challenging solo-travel experience in Morocco during the pandemic.",
+          "source": "https://a16z.com/introducing-talent-x-opportunity-spring-24-cohort/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Greether connects women travellers with verified local women guides ('Greeters') who meet them, provide a tailored local experience and act as a point of contact during their stay.",
+          "source": "https://mercury.com/blog/first-check-companies",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By June 2022 Greether reported users in over 80 countries and 400 cities, with bookings in 8 countries; PhocusWire named it a Hot 25 Travel Startup for 2024.",
+          "source": "https://mercury.com/blog/first-check-companies",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Greg is an intelligent plant-care app built by Gregarious, Inc., a public benefit corporation. The app uses machine learning, based in part on species, pot, location, sun exposure and home environment, to tell users exactly when and how much to water their plants and to remind them when care is due. Greg launched publicly in 2020 and later added plant identification (PlantVision) and a community feed.",
@@ -87191,9 +87443,46 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Greg (Gregarious)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://greg.app"
+      "website": "https://greg.app",
+      "funding_rounds": [
+        {
+          "id": "greg-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-05-27",
+          "amount": 5400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/05/27/greg-an-app-for-plant-lovers-grows-5-4-million-in-seed-funding/",
+          "note": "New York HQ (Gregarious, Inc.). Only publicly announced round verified; database-only second-round counts are excluded.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "First Round Capital",
+            "Elie Seidman",
+            "Eliza Blank",
+            "Darryl Cheng"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "public-benefit",
+          "label": "Founders",
+          "value": "Gregarious, Inc. was founded as a public benefit corporation whose charter covers plant-life research, planetary stewardship and opportunities for life to thrive; CEO/co-founder Alex Ross previously directed engineering at Tinder, where he created its Trust & Safety team.",
+          "source": "https://techcrunch.com/2021/05/27/greg-an-app-for-plant-lovers-grows-5-4-million-in-seed-funding/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "app",
+          "label": "Product",
+          "value": "Greg is a machine-learning plant-care app giving tailored watering recommendations by species, location, sun exposure and window proximity; it launched publicly in October 2020 and reported 50,000 monthly active users by May 2021.",
+          "source": "https://techcrunch.com/2021/05/27/greg-an-app-for-plant-lovers-grows-5-4-million-in-seed-funding/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Grego AI builds an AI system, called Deep Invariant Analysis, that searches entire codebases for deep, logic-based vulnerabilities in smart contracts and blockchain protocols that human auditors and conventional tools miss. The company emerged from stealth in May 2026 saying its system had found confirmed live vulnerabilities in protocols including Ethereum, Uniswap, Lido, Chainlink, Aave and Polygon, and had prevented a $27.7 million exploit, earning a $250,000 bug bounty. Newtopia VC lists Grego AI in its portfolio and describes it as its newest investment at the time of its August newsletter.",
@@ -87208,9 +87497,42 @@
         }
       ],
       "name": "Grego AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://newtopia.vc/portfolio/",
-      "website": "https://grego.ai"
+      "website": "https://grego.ai",
+      "funding_rounds": [
+        {
+          "id": "grego-ai-2026-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-05-12",
+          "amount_text": "undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/grego-ai-prevents-a-27-7m-attack-with-an-ai-reasoning-breakthrough-that-no-frontier-lab-has-achieved-302768644.html",
+          "note": "Announced on emergence from stealth; amount undisclosed so nothing charted. The $250,000 in the same release is a bug bounty, not funding. HQ reporting conflicts (Miami in press, San Francisco on LinkedIn); database-only investors excluded.",
+          "lead_investors": [
+            "cyber•Fund"
+          ],
+          "participants": [
+            "Guillermo Rauch"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Grego AI was founded in 2024 by Justus Hanna (CEO), a top-30 globally ranked bug bounty hunter, and Gregorio Maspero (CTO), a national mathematics olympiad gold medalist.",
+          "source": "https://www.prnewswire.com/news-releases/grego-ai-prevents-a-27-7m-attack-with-an-ai-reasoning-breakthrough-that-no-frontier-lab-has-achieved-302768644.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "deep-invariant-analysis",
+          "label": "Product",
+          "value": "Its Deep Invariant Analysis ingests an entire codebase, maps modules and dependencies, tests invariants across interaction layers, and uses autonomous sub-agents with sandboxed proof-of-concept exploits to confirm or kill candidate vulnerabilities; the company claims it prevented a $27.7 million exploit in an unnamed major blockchain protocol.",
+          "source": "https://www.prnewswire.com/news-releases/grego-ai-prevents-a-27-7m-attack-with-an-ai-reasoning-breakthrough-that-no-frontier-lab-has-achieved-302768644.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Gremlin is a reliability and chaos-engineering platform that lets engineering teams safely inject controlled failures — such as latency, CPU spikes and host or network failures — into their systems to find and fix reliability risks before they cause outages. The company came out of stealth in December 2017 with a Series A led by Index Ventures and Amplify Partners, and later raised a Series B led by Redpoint Ventures. Its founders previously built failure-injection systems at Amazon and Netflix.",
@@ -87299,8 +87621,44 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Greply (Streem)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "greply-streem-2014-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-04-25",
+          "amount": 875000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/04/25/streem-seed-funding/",
+          "note": "Greply, Inc. operating as Streem (Y Combinator S12). The $875,000 announced at Streem Drive's launch includes Y Combinator among the sources; no separate accelerator cheque or database tranche split is added. Not the Portland AR Streem or Australian media-monitoring Streem.",
+          "participants": [
+            "Y Combinator",
+            "500 Startups",
+            "Start Fund",
+            "IronFire Capital",
+            "Arbor Ventures",
+            "Andres Barreto"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Streem was founded by Ritik Malhotra (co-founder/CEO) and Tanooj Luthra and was part of Y Combinator's Summer 2012 class.",
+          "source": "https://venturebeat.com/entrepreneur/box-acquires-streem-so-you-dont-have-to-keep-filling-your-local-disk-with-cloud-based-files",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "acquisition",
+          "label": "Operations",
+          "value": "Box announced its acquisition of Streem on 16 June 2014 for undisclosed cash-and-stock terms; Streem's four team members joined Box and its product was subsumed into Box's offerings.",
+          "source": "https://techcrunch.com/2014/06/16/box-acquires-yc-backed-streem/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Grepr is an observability company whose Intelligent Observability Data Engine sits in the telemetry stream between agents and observability platforms, using machine learning to separate signal from noise and cut log and telemetry volume — the company claims by around 80–95% — while preserving raw data in customer-owned S3 storage in open Apache Iceberg and Parquet formats for search and backfill. It later added Grepr AI, a harness for proactive operational agents that run on live telemetry. Grepr is headquartered in San Francisco and its team includes veterans of AppDynamics, Imply and New Relic.",
@@ -87476,9 +87834,64 @@
       ],
       "hq_country": "Australia",
       "name": "Gridsight",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.airtree.vc/companies",
-      "website": "https://gridsight.ai"
+      "website": "https://gridsight.ai",
+      "funding_rounds": [
+        {
+          "id": "gridsight-2025-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-04-08",
+          "amount": 7500000,
+          "currency": "AUD",
+          "source": "https://energytransitionventures.com/airtree-leads-4-5m-series-a-in-sydney-ai-firm-gridsight/",
+          "note": "Sydney HQ, founded 2020. Australian coverage's bare-$ figure is AUD (also reported as about US$4.5 million), recorded in AUD. No amount-disclosed seed verified.",
+          "lead_investors": [
+            "Airtree Ventures"
+          ],
+          "participants": [
+            "Energy Transition Ventures",
+            "Aera VC",
+            "Pat Cummins"
+          ]
+        },
+        {
+          "id": "gridsight-2026-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-09-01",
+          "amount": 26000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html",
+          "note": "Explicitly US$26 million in the company release; Australian coverage reports the same round as A$36 million — not double-counted.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Galvanize",
+            "Airtree Ventures",
+            "Energy Transition Ventures",
+            "Aera VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Gridsight was co-founded in Sydney in 2020 by Brendan Banfield (CEO), Kurt Walkom and Hugh Chan.",
+          "source": "https://www.overnightsuccess.vc/p/12th-april-2025",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "platform-customers",
+          "label": "Product",
+          "value": "Its AI-powered Foundational Grid Model gives utilities a dynamic digital-twin view of what distribution networks can carry, where and when; customers span Australia, New Zealand, the US and UK, including Xcel Energy and United Illuminating, and Endeavour Energy used it to double household solar export limits from 5 kW to 10 kW.",
+          "source": "https://www.prnewswire.com/news-releases/gridsight-raises-26m-series-b-to-unlock-electric-grid-capacity-and-affordability-302866161.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Gridsnap is a US games studio in a16z Speedrun cohort SR002 that builds interactive, community-driven worlds powered by user-generated content. It operates as a UEFN (Unreal Editor for Fortnite) studio, crafting fan-centric games, dynamic branded integrations inside Fortnite, and tools for creators, and has partnered with licensing marketplace Negosh to offer brands Fortnite activations.",
@@ -87486,8 +87899,31 @@
       "founders": [],
       "hq_country": "United States",
       "name": "Gridsnap",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "profile_facts": [
+        {
+          "key": "uefn-studio",
+          "label": "Product",
+          "value": "Gridsnap is a UEFN (Unreal Editor for Fortnite) studio founded in 2024 making immersive, fan-centric games, branded integrations and creator tools; in February 2025 it partnered with Negosh to offer brands Fortnite IP and marketing integrations.",
+          "source": "https://negosh.com/blog/global-partnership-marketplace-negosh-and-uefn-studio-gridsnap-partner-up-to-offer-its-500-brands-an-opportunity-to-expand-their-ip-marketing-strategy-into-fortnite/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "stop-dead",
+          "label": "Operations",
+          "value": "Gridsnap Games LLC developed Stop Dead, a first-person telekinetic brawler published by Rogue Games and launched 5 October 2023, with Mike Moore named creative lead; continuity between that entity and the UEFN studio is not explicitly confirmed in a primary source.",
+          "source": "https://www.gamedeveloper.com/press-release/cant-stop-wont-stop-comic-inspired-telekinetic-headrush-stop-dead-speeds-with-high-velocity-onto-pc-october-5",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "no-verifiable-rounds",
+          "label": "Funding",
+          "value": "No publicly announced, amount-disclosed equity round was verified in press, company or VC sources, so no round is recorded: a16z Speedrun SR002 membership appears only in secondary listings (programme-standard terms not charted), and Gridsnap Games LLC received an Epic MegaGrant in 2023 of undisclosed amount, which is a grant, not equity.",
+          "source": "https://www.unrealengine.com/blog/epic-megagrants-2023-recap",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Gritt (also styled Gritt Robotics) is a US construction-robotics company building a physical-AI system to accelerate infrastructure buildout, initially utility-scale solar construction. Its robotic arms and AI attach to existing jobsite equipment such as skid steers and forklifts to pick, place, assemble and transport materials with millimetre precision in unstructured outdoor conditions. The company launched publicly in July 2026 with $32.4 million across pre-seed and a $26 million Series A led by Obvious Ventures, with Union Square Ventures participating.",
@@ -87503,9 +87939,59 @@
       ],
       "hq_country": "United States",
       "name": "Gritt",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.usv.com/companies/",
-      "website": "https://gritt.ai/"
+      "website": "https://gritt.ai/",
+      "funding_rounds": [
+        {
+          "id": "gritt-2026-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2026-07-21",
+          "amount_text": "undisclosed",
+          "source": "https://www.gritt.ai/news/gritt-launches-physical-ai",
+          "note": "Disclosed retrospectively at the 21 July 2026 launch as part of US$32.4M pre-seed plus Series A combined; the pre-seed amount, date and lead were not separately announced (the $6.4M residual is arithmetic only), so nothing is charted. Previous investors named in the release are recorded as participants. A conflicting US$34M total in derived coverage is unreconciled and excluded.",
+          "participants": [
+            "First Round Capital",
+            "Climactic",
+            "Congruent Ventures",
+            "VSC Ventures"
+          ]
+        },
+        {
+          "id": "gritt-2026-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-07-21",
+          "amount": 26000000,
+          "currency": "USD",
+          "source": "https://www.gritt.ai/news/gritt-launches-physical-ai",
+          "note": "San Francisco Bay Area HQ (Belmont at launch, later South San Francisco).",
+          "lead_investors": [
+            "Obvious Ventures"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "Active Impact Investments"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Gritt was founded by Puneet Puri (CEO/co-founder) and Vishal Dugar (CTO/co-founder), Carnegie Mellon-trained roboticists, with a founding team drawn from Stanford and MIT robotics and AI programmes.",
+          "source": "https://www.gritt.ai/news/gritt-launches-physical-ai",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "product-operations",
+          "label": "Product",
+          "value": "Gritt builds robotic arms and AI attachments for existing jobsite equipment such as skid steers and forklifts, starting with utility-scale solar panel installation; it reported tens of thousands of panels placed autonomously with zero breakages, 2.8 GW of contracted solar installation over 18 months, and a November 2026 deployment partnership with MasTec.",
+          "source": "https://www.gritt.ai/news/gritt-launches-physical-ai",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Groma (GromaCorp, Inc.) is a Boston-based, vertically integrated real-estate investment, development and management company that issues GromaCoin (GRO), an onchain token where each coin is a tokenised share in the Groma Real Estate Trust, a US-regulated REIT owning income-producing residential properties. Founded in 2020, it originally focused on acquiring and improving small multi-family housing in Greater Boston and now positions GRO as a way for anyone to own a fraction of US real estate; in November 2026 it announced a Solana launch of GRO planned for Q1 2027 with Forward Industries. Coinbase Ventures' portfolio describes it as 'Helping everyone own a bit of the world around them with GromaCoin, the real estate coin.'",
@@ -87593,9 +88079,32 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Groove Health",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://designerfund.com/companies",
-      "website": "https://www.groovehealth.com/"
+      "website": "https://www.groovehealth.com/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Groove Health was founded by Patrick Weiss (CEO) and Justin Wang; Designer Fund lists it at pre-seed stage and Amboy Street Ventures lists a 2026 seed entry, neither disclosing amount or lead.",
+          "source": "https://www.amboystreet.vc/portfolio",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Groove Health provides clinician-led remote care for adults over 65 with osteoporosis, osteopenia, sarcopenia and arthritis, working from home with a licensed physical therapist and supervising physician, covered by Medicare; it has served California since 2023 with referring physicians at UCSF and is adding other states.",
+          "source": "https://www.groovehealth.com/about",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "no-verifiable-rounds",
+          "label": "Funding",
+          "value": "No publicly announced round with a verifiable amount, date and lead was found, so no round is recorded: VC portfolio pages evidence undisclosed pre-seed/seed investments and AARP AgeTech Collaborative Summer 2026 participation without terms, and database-only seed listings are excluded. The Chicago medication-adherence Groove Health (rebranded EveryDose in 2022) is a different company whose rounds are not attributed here.",
+          "source": "https://designerfund.com/companies-v2",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Grounded Plants, trading as Grounded, is a Washington, DC plant shop and wellness brand launched on Earth Day 2020. It sells and ships houseplants nationwide, offers corporate gifting and planterior design services, and in 2024 opened a flagship space in Anacostia combining a plant shop, café and wellness studio. The brand frames houseplant ownership as a route to mindfulness, mental health and reconnection with nature.",
