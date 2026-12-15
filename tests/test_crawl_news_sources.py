@@ -2520,6 +2520,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://defenseunicorns.com/news/'},
     {'id': 'defined-networking-news', 'name': 'Defined Networking',
      'url': 'https://www.defined.net/blog/'},
+    # One-hundred-sixth #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Definitive's Blog (definitive.fi/blog) is its
+    # dated first-party index, carrying How Moonshot
+    # Built Auto Sell on Definitive Flash (Dec 2026),
+    # the Night Desk Flash item (Oct 2026) and the
+    # Matcha Flash case study (Sep 2026). Degreed's
+    # Newsroom (degreed.com/experience/newsroom/) is
+    # its dated first-party index, leading with
+    # Degreed Agents (6 Oct 2026) and carrying its
+    # Chief Product Officer appointment (27 May 2026).
+    # Between Definitive and Degreed in research-file
+    # order: Deft Robotics (no own-domain blog/news
+    # index found; site carries product and careers
+    # pages only).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'definitive-news', 'name': 'Definitive',
+     'url': 'https://www.definitive.fi/blog'},
+    {'id': 'degreed-news', 'name': 'Degreed',
+     'url': 'https://degreed.com/experience/newsroom/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
