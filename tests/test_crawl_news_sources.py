@@ -2076,6 +2076,35 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.crossriver.com/newsroom'},
     {'id': 'crossmint-news', 'name': 'Crossmint',
      'url': 'https://www.crossmint.com/resources'},
+    # Ninetieth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Crusoe Energy's newsroom
+    # (crusoe.ai/resources/newsroom) is its dated
+    # first-party announcement index, leading with
+    # 8 Dec 2026 United Way of Abilene housing
+    # partnership, 2 Dec 2026 Waabi autonomous-truck
+    # partnership and 23 Nov 2026 Abilene STEM
+    # scholarships. Culture Amp's newsroom
+    # (cultureamp.com/company/newsroom) is its dated
+    # first-party news index, leading with 11 Dec
+    # 2026 retention benchmark, 11 Nov 2026 2027
+    # predictions and 28 Oct 2026 Enso launch.
+    # Checked and not added: Crowd Cow (press kit
+    # stale, latest releases 2018-2019), Crux (blog
+    # is undated insights/analysis, no dated
+    # announcement index), CryptoQuant (blog is
+    # on-chain research, media page is third-party
+    # citations), Cuenca (no own-domain news
+    # listing found).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'crusoe-energy-news',
+     'name': 'Crusoe Energy',
+     'url': 'https://www.crusoe.ai/resources/newsroom'},
+    {'id': 'culture-amp-news', 'name': 'Culture Amp',
+     'url': 'https://www.cultureamp.com/company/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
