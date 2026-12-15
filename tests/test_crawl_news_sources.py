@@ -2990,6 +2990,31 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.dualentry.com/blog'},
     {'id': 'duffel-news', 'name': 'Duffel',
      'url': 'https://duffel.com/blog'},
+    # One-hundred-twenty-fourth #82 expansion,
+    # verified live on 2026-12-15 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Duna's newsroom (duna.com/news) is its
+    # first-party index, leading with two
+    # 9 Dec 2026 entries (RegTech100 for 2027,
+    # Future of Compliance podcast) ahead of
+    # Oct 2026 announcements. Dune Analytics'
+    # blog (dune.com/blog) is its dated
+    # first-party index, leading with Nov 2026
+    # market-data and SOC 2 entries and dated
+    # NEWS entries through 2026. Checked and
+    # not added: Antidote (formerly Duku AI)
+    # (listed website duku.ai now resolves to
+    # getantidote.com, no blog/news index on
+    # the listed domain). Candidates from
+    # these sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'duna-news', 'name': 'Duna',
+     'url': 'https://duna.com/news'},
+    {'id': 'dune-analytics-news',
+     'name': 'Dune Analytics',
+     'url': 'https://dune.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
