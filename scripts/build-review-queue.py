@@ -254,6 +254,12 @@ THEME_LABEL_TOKENS = frozenset({
     "analytics", "automation", "iot", "semiconductors", "materials",
     "therapeutics", "diagnostics", "devices", "computing", "networks",
     "developer", "devtools", "tools", "and", "the", "of", "for",
+    # Navigation/category words harvested as leads (#1729): portfolio
+    # filter/FAQ pages ("faq", "ecosystem", "frontier-tech") profile
+    # other companies. "frontier" only counts inside a multi-token
+    # label (see is_theme_or_category_label), so a lone Frontier
+    # still survives as a possible company name.
+    "faq", "ecosystem", "frontier", "tech",
 })
 
 
@@ -280,7 +286,8 @@ def is_theme_or_category_label(name):
     if is_theme_label(name):
         return True
     tokens = re.findall(r"[a-z0-9]+", str(name).casefold())
-    return len(tokens) == 1 and tokens[0] in THEME_LABEL_TOKENS
+    return (len(tokens) == 1 and tokens[0] in THEME_LABEL_TOKENS
+            and tokens[0] != "frontier")
 
 
 def is_numeric_only_name(name):
@@ -781,6 +788,18 @@ def _new_entry(entry_id, kind, subject, subject_key, candidates, evidence,
     }
 
 
+def _value_key_without_month(subject_key):
+    """Value-fact subject key minus its month segment, or None.
+
+    Keys read ``<startup>:value:<event>:<amount>:<YYYY-MM|undated>``;
+    anything else is not a value fact and returns None.
+    """
+    match = re.fullmatch(
+        r"(.+:value:[a-z-]+:\d+):(?:\d{4}-\d{2}|undated)",
+        str(subject_key or ""))
+    return match.group(1) if match else None
+
+
 def add_entry(queue, entry):
     """Add ``entry`` unless dedup blocks it.
 
@@ -806,6 +825,22 @@ def add_entry(queue, entry):
                         ":value:announced-valuation:", 1) == key[1]
                     and existing.get("evidence_fingerprint")
                     == entry["evidence_fingerprint"]):
+                return False
+            # Duplicate valuation, dated vs undated (#1729): the same
+            # company+event+amount queued twice when one source page
+            # carries a date and another does not (Doppel's $1.25B from
+            # its press release and its /series-d page). Subject keys
+            # differ only in the trailing month segment; a pending or
+            # approved twin blocks the second. Two differently-dated
+            # observations stay separate — they may be distinct events.
+            if (key[0] == existing["kind"] == "fact"
+                    and existing["status"] in ("pending", "approved")
+                    and _value_key_without_month(key[1]) is not None
+                    and _value_key_without_month(key[1])
+                    == _value_key_without_month(existing["subject_key"])
+                    and ("undated" in (key[1].rsplit(":", 1)[-1],
+                                       existing["subject_key"]
+                                       .rsplit(":", 1)[-1]))):
                 return False
             # Cross-run duplicate (#1385): the same company harvested
             # under a name variant in a later run (capi after
@@ -1316,6 +1351,30 @@ def common_word_without_exact_naming(item):
         and not _article_names_subject(item)
 
 
+def source_mismatch_without_title_naming(item):
+    """True when a company newsroom's article is stamped on another firm.
+
+    News sources are company newsrooms/blogs (#1729): Cypress's own
+    blog announcing its Series A was attributed to a tracked startup
+    named "Agent" because that word was the only tracked name in the
+    evidence excerpts. When the source names a different company than
+    the attributed startup, the title itself must name the startup —
+    a body-text mention is not attribution evidence. Items without a
+    source name (older artifacts, trade press) are unaffected.
+    """
+    source = (item.get("source_name") or "").strip()
+    startup = (item.get("startup") or "").strip()
+    if not source or not startup:
+        return False
+    if item.get("attribution") == "source-newsroom":
+        return False
+    if slug(source) == slug(startup):
+        return False
+    title = item.get("title") or ""
+    return not re.search(r"(?<!\w)" + re.escape(startup) + r"(?!\w)",
+                         title, re.I)
+
+
 def _title_lead_window(title):
     """Text the headline itself puts after "led by", or None.
 
@@ -1436,7 +1495,9 @@ def _draft_round(item, investors=None):
         text = mention.get("mention") or ""
         normalised = mention.get("normalised") or {}
         value = normalised.get("value")
-        if type(value) not in (int, float) or not (0 < value < float("inf")) or not text or text not in title:
+        # Floor (#1729): a sub-$1,000 "round" is an unscaled figure
+        # ("$140 Mn" read as 140) or a price, never a funding round.
+        if type(value) not in (int, float) or not (1000 <= value < float("inf")) or not text or text not in title:
             continue
         before = title.lower().split(text.lower(), 1)[0]
         if ("valuation" in before[-30:] or _value_event_for_mention(title, text)
@@ -1613,7 +1674,8 @@ def produce_facts(artifact_dir, data_dir, run):
         # for common-word names (#1441) the article does not name
         # in exact capitalised brand form.
         if numeric_name_without_newsroom(item) \
-                or common_word_without_exact_naming(item):
+                or common_word_without_exact_naming(item) \
+                or source_mismatch_without_title_naming(item):
             continue
         draft = _draft_round(item, investors)
         if draft is None:
@@ -1672,6 +1734,21 @@ def _value_event_for_mention(title, mention_text):
     valuation_signal = (
         "valuation" in before_tail or "valued at" in before_tail
         or "valuing" in before_tail or after_signal)
+    # Round size is not a valuation (#1729): "$300M Series D at a
+    # valuation of $3B" / "valuation triples as X raises $300M" — an
+    # amount the title itself binds to a stage/funding noun, or to a
+    # raise verb, is the round's size even when a valuation signal
+    # for a different figure sits nearby. Only a valuation word
+    # directly after the amount ("$3B valuation") overrides this.
+    if valuation_signal and not after_basis:
+        if re.match(r"\s*(?:in\s+)?(?:series\s+[a-z]\b|pre-seed\b|"
+                    r"seed\b|funding\b|financing\b|investment\b|"
+                    r"round\b)", after_lower):
+            return None
+        if re.search(r"\b(?:raises?|raised|secures?|secured|closes?|"
+                     r"closed|lands?|bags?)\s+(?:an?\s+)?$",
+                     before_tail):
+            return None
     cap_tail = _signal_tail(before, 60).lower()
     if "market cap" in cap_tail or "market capitalisation" in cap_tail \
             or "market capitalization" in cap_tail:
@@ -1828,7 +1905,8 @@ def produce_value_facts(artifact_dir, data_dir, run):
         # for common-word names (#1441) the article does not name
         # in exact capitalised brand form.
         if numeric_name_without_newsroom(item) \
-                or common_word_without_exact_naming(item):
+                or common_word_without_exact_naming(item) \
+                or source_mismatch_without_title_naming(item):
             continue
         seen = set()
         for mention in item.get("amount_mentions", []):
@@ -1836,6 +1914,8 @@ def produce_value_facts(artifact_dir, data_dir, run):
             normalised = mention.get("normalised") or {}
             if normalised.get("value") is None or not text:
                 continue
+            if type(normalised["value"]) not in (int, float) or not (1000 <= normalised["value"] < float("inf")):
+                continue  # unscaled figure / price, not a valuation (#1729)
             classified = _value_event_for_mention(title, text)
             if classified is None:
                 continue
@@ -2175,7 +2255,10 @@ def produce_startup_leads(artifact_dir, data_dir, run, exclude_slugs=()):
             continue
         # Theme/category pages are not companies (#460): a name made
         # only of taxonomy words labels a page profiling other firms.
-        if is_theme_label(name):
+        # The single-token form counts too (#1729): this producer used
+        # the two-token is_theme_label, so lone "Enterprise"/"Fintech"/
+        # "Ecosystem"/"FAQ" filter labels queued as leads.
+        if is_theme_or_category_label(name):
             continue
         rows_by_name[name].append(row)
     # Same-name companies are distinct leads (#487): when one name's

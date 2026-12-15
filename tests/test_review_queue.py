@@ -1984,6 +1984,32 @@ class SocialProducerTests(unittest.TestCase):
             "recorded_urls": ["https://www.linkedin.com/in/cliffobrecht"]})
 
 
+
+class ExtractionDefect1729LeadTests(unittest.TestCase):
+    def test_category_words_are_not_leads(self):
+        guard = queue_mod.is_theme_or_category_label
+        for name in ("FAQ", "Ecosystem", "Enterprise", "Fintech",
+                     "Frontier Tech", "frontier-tech"):
+            self.assertTrue(guard(name), name)
+        # Genuine common-word companies from the same pages survive.
+        for name in ("DEV", "Electric", "Elion", "Inversion", "Frontier"):
+            self.assertFalse(guard(name), name)
+
+    def test_source_mismatch_needs_title_naming(self):
+        item = {"startup": "Agent", "source_name": "Cypress",
+                "attribution": "article-evidence",
+                "title": "Announcing our $9.3M Series A"}
+        self.assertTrue(
+            queue_mod.source_mismatch_without_title_naming(item))
+        item["title"] = "Agent raises $9.3M Series A"
+        self.assertFalse(
+            queue_mod.source_mismatch_without_title_naming(item))
+        item = {"startup": "Cypress", "source_name": "Cypress",
+                "attribution": "article-evidence",
+                "title": "Announcing our $9.3M Series A"}
+        self.assertFalse(
+            queue_mod.source_mismatch_without_title_naming(item))
+
 if __name__ == "__main__":
     unittest.main()
 
