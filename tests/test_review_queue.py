@@ -1240,6 +1240,10 @@ class NewsDraftTests(FixtureCase):
             "startup": "Aidoc", "stage": "Series E", "amount": 150000000,
             "currency": None, "date": "2026-04-29",
             "date_basis": "article-publication", "source_url": positive["url"],
+            # #1732: a bare "$" with no HQ context is explicitly
+            # ambiguous on the draft, not a silent null.
+            "currency_basis":
+                "bare $ ambiguous: no HQ-country context recorded",
         })
 
     def _partly_news_candidate(self):
@@ -1567,6 +1571,153 @@ class NewsDraftTests(FixtureCase):
         draft = next(d for d in self._drafts(added)
                      if d["amount"] == 200000000.0)
         self.assertNotIn("lead_investor", draft)
+
+    # --- #1732 fact-extraction defects -------------------------------
+
+    def _investors(self, *names):
+        return {name.casefold(): name for name in names}
+
+    def _fact_item(self, startup, title, mention, value, currency,
+                   hint, evidence):
+        return {
+            "startup": startup, "title": title,
+            "url": "https://example.com/news/item",
+            "published_hint": hint,
+            "publication_date_state": "reported" if hint else "missing",
+            "amount_mentions": [{"mention": mention, "normalised": {
+                "value": value, "currency": currency}}],
+            "evidence": {"funding_stage": [{
+                "text": evidence,
+                "source": "https://example.com/news/item"}]}}
+
+    def test_dateline_supplies_date_markup_lacks(self):
+        # Cyera (#1732): the source states 27 Jun 2023 in its wire
+        # dateline but carries no usable page markup date.
+        item = self._fact_item(
+            "Cyera", "Cyera Raises $100M Series B", "$100M", 100000000.0,
+            None, "",
+            "SAN MATEO, Calif., June 27, 2023 /PRNewswire/ -- Cyera "
+            "today announced a $100 million Series B investment led "
+            "by Accel.")
+        draft = queue_mod._draft_round(
+            item, self._investors("Accel"), "United States")
+        self.assertEqual(draft["date"], "2023-06-27")
+        self.assertEqual(draft["date_basis"], "article-dateline")
+        self.assertEqual(draft["currency"], "USD")
+        self.assertIn("assumed", draft["currency_basis"])
+
+    def test_dateline_beats_republication_markup_date(self):
+        # CX2 (#1732): markup publish date is the newsroom page's
+        # republication timestamp; the article's own dateline is the
+        # announcement date and wins.
+        item = self._fact_item(
+            "CX2", "CX2 Announces $31M Series A", "$31M", 31000000.0,
+            None, "2025-11-05",
+            "EL SEGUNDO, Calif., May 13, 2025 -- CX2 today announced "
+            "a $31M Series A led by Accel.")
+        draft = queue_mod._draft_round(
+            item, self._investors("Accel"), "United States")
+        self.assertEqual(draft["date"], "2025-05-13")
+        self.assertEqual(draft["date_basis"], "article-dateline")
+
+    def test_day_month_dateline_and_alias_leads_collapse(self):
+        # Distance Technologies (#1732): "24 September, 2024" dateline
+        # missed, and GV / GV (Google Ventures) / Google Ventures /
+        # Google queued as four leads for one firm.
+        item = self._fact_item(
+            "Distance Technologies",
+            "Distance Technologies Closes €10M Seed Round, Led by GV "
+            "(Google Ventures)",
+            "€10M", 10000000.0, "EUR", "",
+            "24 September, 2024 – Helsinki – Distance Technologies "
+            "today announced it has closed a Seed round of €10M. "
+            "GV led this seed round.")
+        draft = queue_mod._draft_round(item, self._investors(
+            "GV", "GV (Google Ventures)", "Google Ventures", "Google"),
+            "Finland")
+        self.assertEqual(draft["date"], "2024-09-24")
+        self.assertEqual(draft["currency"], "EUR")
+        self.assertNotIn("currency_basis", draft)
+        self.assertEqual(draft["lead_investor"], "GV")
+        self.assertNotIn("lead_investors", draft)
+
+    def test_participant_bio_and_alias_noise_not_extracted(self):
+        # Dagger (#1732): "Google"/"Google Cloud" came from a
+        # participant's former-employer bio; "Redpoint" duplicated
+        # "Redpoint Ventures".
+        item = self._fact_item(
+            "Dagger", "Announcing our $20M Series A from Redpoint "
+            "Ventures", "$20M", 20000000.0, None, "",
+            "Dagger today announce the closing of a $20 million "
+            "Series A investment led by Redpoint Ventures, with "
+            "participation from Y Combinator, Nat Friedman (former "
+            "CEO, Github), Brian Stevens (former CTO, Google Cloud "
+            "and former CTO, Red Hat).")
+        draft = queue_mod._draft_round(item, self._investors(
+            "Redpoint Ventures", "Redpoint", "Y Combinator",
+            "Nat Friedman", "Brian Stevens", "Google", "Google Cloud"),
+            "United States")
+        self.assertEqual(draft["lead_investor"], "Redpoint Ventures")
+        self.assertNotIn("lead_investors", draft)
+        self.assertEqual(draft["participants"], [
+            "Y Combinator", "Nat Friedman", "Brian Stevens"])
+
+    def test_co_lead_window_stops_at_new_investors(self):
+        # DOSS (#1732): co-leads are Madrona and Premji Invest; the
+        # "as new investors" and "continued investment from" clauses
+        # name participants, not more leads.
+        item = self._fact_item(
+            "DOSS", "DOSS Raises $55M Series B", "$55M", 55000000.0,
+            None, "2026-03-24",
+            "DOSS raised a $55M Series B, co-led by Madrona and "
+            "Premji Invest, with Greyhound, Commerce Ventures, and "
+            "Intuit Ventures as new investors, and continued "
+            "investment from General Catalyst, Contrary Capital, "
+            "Mintaka, and Pathlight VC.")
+        draft = queue_mod._draft_round(item, self._investors(
+            "Madrona", "Premji Invest", "Greyhound", "Commerce "
+            "Ventures", "Intuit Ventures", "General Catalyst",
+            "Contrary", "Contrary Capital", "Mintaka", "Pathlight VC"),
+            "United States")
+        self.assertEqual(draft["lead_investors"],
+                         ["Madrona", "Premji Invest"])
+        self.assertEqual(draft["participants"], [
+            "Greyhound", "Commerce Ventures", "Intuit Ventures",
+            "General Catalyst", "Contrary Capital", "Mintaka",
+            "Pathlight VC"])
+
+    def test_bare_dollar_resolved_from_recorded_hq_country(self):
+        # #1732: produce_facts threads the recorded HQ country into
+        # the draft, so a US firm's bare "$" resolves to USD with the
+        # assumption stamped (docs/CURRENCY.md).
+        research = json.loads(
+            (self.data_dir / "startup-research.json").read_text())
+        research["startups"].append(
+            {"name": "Airwallex", "hq_country": "United States"})
+        write_json(self.data_dir / "startup-research.json", research)
+        self._append_news(self._series_f_candidate(
+            "Airwallex raised a $200 million Series F round."))
+        _, added, _ = self.build()
+        draft = next(d for d in self._drafts(added)
+                     if d["amount"] == 200000000.0)
+        self.assertEqual(draft["currency"], "USD")
+        self.assertEqual(
+            draft["currency_basis"],
+            "bare $ read as USD from United States HQ context "
+            "(assumed)")
+
+    def test_bare_dollar_stays_explicitly_ambiguous_without_hq_rule(self):
+        # Dotfile (#1732) is Paris-HQ: a bare "$" cannot resolve from
+        # French context, and the draft must say so.
+        item = self._fact_item(
+            "Dotfile", "Dotfile Raises $12M Series A", "$12M",
+            12000000.0, None, "2026-01-15",
+            "Dotfile today announced a $12M Series A.")
+        draft = queue_mod._draft_round(item, {}, "France")
+        self.assertIsNone(draft["currency"])
+        self.assertEqual(
+            draft["currency_basis"],
+            "bare $ ambiguous: France HQ context does not resolve it")
 
 
 class PersonLinkedinTests(FixtureCase):
