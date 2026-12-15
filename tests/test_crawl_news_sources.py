@@ -2889,6 +2889,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.doss.com/company/news'},
     {'id': 'dotfile-news', 'name': 'Dotfile',
      'url': 'https://www.dotfile.com/resources'},
+    # One-hundred-twentieth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): Doubleword's blog
+    # (blog.doubleword.ai) is its dated first-party
+    # news index, leading with the 2 Dec 2026
+    # Sovereign Token Service contract announcement
+    # and carrying dated entries through Nov 2026.
+    # Dovetail's blog (dovetail.com/blog) is its
+    # dated first-party news index, leading with
+    # 10 Dec 2026 and 4 Dec 2026 entries and the
+    # 6 Nov 2026 Dovetail One launch. Checked and
+    # not added: Dots (Playdots), Dotty (Dottyland)
+    # and DoubleClick (no website), Double
+    # (formerly Keeper) (no own-domain blog/news
+    # index found), Double Robotics (press stories
+    # stale, latest 2023). Candidates from these
+    # sources stay review-only and unattributed
+    # until article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'doubleword-news', 'name': 'Doubleword',
+     'url': 'https://blog.doubleword.ai/'},
+    {'id': 'dovetail-news', 'name': 'Dovetail',
+     'url': 'https://dovetail.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
