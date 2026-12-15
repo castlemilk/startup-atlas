@@ -77175,9 +77175,191 @@
       "hq_city": "American Fork",
       "hq_country": "United States",
       "name": "Domo",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.ivp.com/portfolio",
-      "website": "https://www.domo.com"
+      "website": "https://www.domo.com",
+      "funding_rounds": [
+        {
+          "id": "domo-2011-angel",
+          "stage": "Angel / seed round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-07-13",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20110713/meet-domo-the-latest-chapter-in-the-josh-james-saga/",
+          "note": "Raised May 2011, publicly confirmed at 13 Jul 2011 launch; exact May day not found, announced_on is launch-disclosure date. Angel rolled into Series A for $43M cumulative headline - do not also encode $43M. Marc Benioff and John Thompson also reported as angel participants.",
+          "participants": [
+            "SV Angel",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "domo-2011-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-07-13",
+          "amount": 33000000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20110713/meet-domo-the-latest-chapter-in-the-josh-james-saga/",
+          "note": "$43M cumulative including prior $10M angel round. Benchmark partner Matt Cohler led and joined board.",
+          "lead_investors": [
+            "Benchmark Capital"
+          ]
+        },
+        {
+          "id": "domo-2012-series-a1",
+          "stage": "Series A-1 (Series A extension)",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-01-31",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20120131/josh-james-startup-domo-says-arigato-to-ivp-in-20-million-funding-round/",
+          "note": "Extension on Series A terms, not a new lettered round; cumulative $63M. Implied valuation only 'upward of a couple hundred million' - not encoded.",
+          "lead_investors": [
+            "Institutional Venture Partners"
+          ]
+        },
+        {
+          "id": "domo-2013-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2013-03-11",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://www.vcnewsdaily.com/access/getarticle.php?aid=lkqbqwdpdz",
+          "note": "Cumulative more than $125M. GGV identified as lead by TechCrunch/AllThingsD. $310M post-money was source-reported, not company-stated - not encoded.",
+          "lead_investors": [
+            "GGV Capital"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "Bezos Expeditions",
+            "Aneel Bhusri",
+            "David Duffield",
+            "Founders Fund",
+            "Mercato Partners",
+            "Institutional Venture Partners",
+            "Fraser Bullock",
+            "Cougar Capital"
+          ]
+        },
+        {
+          "id": "domo-2014-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-02-05",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/access/getarticle.php?aid=knyrlwnydx",
+          "note": "Cumulative more than $250M. $825M post-money reported by TechCrunch/Re/code, not in company release - not encoded.",
+          "lead_investors": [
+            "TPG Growth"
+          ],
+          "participants": [
+            "Dragoneer Investment Group",
+            "Fidelity Investments",
+            "Morgan Stanley Investment Management",
+            "salesforce.com",
+            "T. Rowe Price",
+            "Viking Global Investors",
+            "GGV Capital",
+            "Greylock Partners",
+            "Institutional Venture Partners",
+            "Mercato Partners"
+          ]
+        },
+        {
+          "id": "domo-2015-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2015-04-08",
+          "amount": 200000000,
+          "currency": "USD",
+          "valuation": 2000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2015/04/08/1080488/0/en/domo-closes-200-million-at-2-billion-valuation-in-financing-round-led-by-blackrock.html",
+          "note": "Company-stated $2B valuation; cumulative more than $450M. Database/Form D ~$235M Jul 2015 overlaps this round - do not double-count.",
+          "lead_investors": [
+            "BlackRock"
+          ],
+          "participants": [
+            "Capital Group",
+            "Glynn Capital Management",
+            "GGV Capital"
+          ]
+        },
+        {
+          "id": "domo-2016-series-d-extension",
+          "stage": "Series D extension",
+          "stage_normalised": "Series D",
+          "announced_on": "2016-03-22",
+          "amount": 131000000,
+          "currency": "USD",
+          "valuation": 2000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.finsmes.com/2016/03/domo-raises-131m-in-series-d-funding-launches-50m-vc-fund.html",
+          "note": "Extension/top-up of 2015 Series D at sustained $2B valuation; no single lead named, BlackRock also reported as a source of funds. Cumulative >$330M Series D, >$590M total. Separate $50M app-developer fund is Domo investing in others - excluded.",
+          "participants": [
+            "Capital Group",
+            "GGV Capital",
+            "Glynn Capital Management",
+            "Credit Suisse"
+          ]
+        },
+        {
+          "id": "domo-2017-series-d2-extension",
+          "stage": "Series D2 Extension",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-04-27",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 2300000000,
+          "valuation_currency": "USD",
+          "source": "https://vcnewsdaily.com/access/getarticle.php?aid=lxrtbjfjkp",
+          "note": "$100M closed at $2.3B post-money (company release); $200M was planned round size/filing target, not closed amount. Participants unnamed European/Asian family offices. Cumulative close to $700M. Database-only Oct/Dec 2017 Series D tranches excluded.",
+          "lead_investors": [
+            "BlackRock"
+          ]
+        },
+        {
+          "id": "domo-2018-ipo",
+          "stage": "Initial public offering",
+          "stage_normalised": "IPO",
+          "announced_on": "2018-06-28",
+          "amount": 193200000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2018/06/28/1531452/21453/en/domo-inc-announces-pricing-of-initial-public-offering.html?print=1",
+          "note": "Priced 28 Jun 2018: 9.2M Class B shares at $21 = $193.2M gross pre-overallotment; Nasdaq trading began 29 Jun 2018; overallotment fully exercised (10.58M shares). ~$511M IPO valuation press-reported, not company-stated - not encoded. Underwriters are not investors."
+        },
+        {
+          "id": "domo-2026-acquisition-progress",
+          "stage": "Acquisition (asset purchase by Progress Software, announced)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-07-22",
+          "amount_text": "$400M cash purchase price (asset purchase, announced)",
+          "source": "https://www.globenewswire.com/news-release/2026/07/22/3331727/0/en/Progress-Software-to-Acquire-Domo-s-AI-and-Data-Platform-Business.html",
+          "note": "Asset purchase of substantially all assets/assumed liabilities incl. AI/data platform, announced 22 Jul 2026, expected close within Progress fiscal year ending 30 Nov 2026 subject to approvals; acquisition, not funding - not charted plain.",
+          "lead_investors": [
+            "Progress Software"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Josh James founded Domo in 2010 (sole named founder; previously co-founded Omniture, taken public 2006 and sold to Adobe).",
+          "source": "https://www.nasdaq.com/press-release/domo-announces-ceo-transition:-john-mellor-steps-down-as-ceo-succeeded-by-domo",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Cloud AI/business-intelligence data platform headquartered in American Fork, Utah; more than 2,600 customer organisations as of 31 Jan 2025, $317.0M revenue FY ended 31 Jan 2025 (SEC 10-K).",
+          "source": "https://www.sec.gov/Archives/edgar/data/1505952/000150595225000045/domo-20250131.htm",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Donde Search built an AI-powered visual discovery platform for e-commerce, using computer vision and natural language processing to let shoppers search and browse products by visual characteristics rather than text alone. It launched in 2014 as a consumer-facing fashion discovery app before pivoting to a SaaS product for retailers. In July 2021 Donde was acquired by Shopify for a reported $50.7 million deal price, and its team formed the basis of Shopify's Tel Aviv R&D centre; it no longer operates as an independent company.",
@@ -77202,9 +77384,107 @@
         }
       ],
       "name": "DoNotPay",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://donotpay.com"
+      "website": "https://donotpay.com",
+      "funding_rounds": [
+        {
+          "id": "donotpay-2017-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-11-06",
+          "amount": 1100000,
+          "currency": "USD",
+          "source": "https://www.legalfutures.co.uk/latest-news/legal-chatbot-pioneer-receives-1m-investment-pursue-goal-making-access-law-free",
+          "note": "Announced as seed; Browder later called a16z/Greylock backing the preseed when announcing 2019 seed. Do not merge with 2019 seed. Database-only accelerator/grant/secondary entries excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "Wilson Sonsini"
+          ]
+        },
+        {
+          "id": "donotpay-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-07-03",
+          "amount": 4600000,
+          "currency": "USD",
+          "source": "https://pulse2.com/donotpay-robot-lawyer-raises-4-6-million/",
+          "note": "Browder announced $4.6M seed 3 Jul 2019, Felicis lead. TechCrunch later described $3.5M seed led by Felicis in Apr 2019 - earlier close/report of same seed, do not double-count.",
+          "lead_investors": [
+            "Felicis Ventures"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Founders Fund",
+            "Highland Capital",
+            "Tuesday Capital",
+            "Coatue"
+          ]
+        },
+        {
+          "id": "donotpay-2020-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-06-23",
+          "amount": 12000000,
+          "currency": "USD",
+          "valuation": 80000000,
+          "valuation_currency": "USD",
+          "source": "https://www.legalfutures.co.uk/latest-news/donotpay-targets-uk-expansion-after-12m-investment",
+          "note": "$80M valuation stated; cumulative $17.7M after round ($1.1M+$4.6M+$12M). Day One Ventures also reported as participant by Fortune/Sourcery.",
+          "lead_investors": [
+            "Coatue"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Founders Fund",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "donotpay-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-07-30",
+          "amount": 10000000,
+          "currency": "USD",
+          "valuation": 210000000,
+          "valuation_currency": "USD",
+          "source": "https://news.bloomberglaw.com/private-equity/robo-lawyer-valued-at-210-million-with-backing-from-andreessen",
+          "note": "Bloomberg reported 30 Jul 2021, Browder quoted ~$210M valuation; no lead named, none inferred despite database claims. Announced rounds sum $27.7M cumulative; later $24M cumulative press figure conflicts and is not used.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Lux Capital",
+            "Tribe Capital",
+            "Day One Ventures",
+            "Felicis Ventures",
+            "Sam Bankman-Fried",
+            "Balaji Srinivasan",
+            "Daniel Dines",
+            "DST Global"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Joshua Browder founded DoNotPay in 2015 while a Stanford student, initially to contest parking tickets.",
+          "source": "https://www.fastcompany.com/91112580/donotpay-now-profitable",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Apr 2024: profitable, more than 200,000 subscribers (~70% retained at least a year), seven full-time employees and seven contractors, first dividend over $1M paid.",
+          "source": "https://www.fastcompany.com/91112580/donotpay-now-profitable",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DoorDash is a local-commerce and delivery platform connecting consumers with restaurants, grocery, convenience and retail merchants, fulfilled by independent Dashers. Founded at Stanford in 2013 as PaloAltoDelivery.com and incorporated as DoorDash the same year, it is now a public company listed on Nasdaq (DASH) and headquartered in San Francisco. It operates the DoorDash marketplace alongside Wolt and Deliveroo in dozens of countries.",
@@ -77558,9 +77838,78 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Doorstead",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://www.doorstead.com"
+      "website": "https://www.doorstead.com",
+      "funding_rounds": [
+        {
+          "id": "doorstead-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-10-07",
+          "amount": 3300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/10/07/doorstead-property-management/",
+          "note": "Co-led seed; some databases date release 8 Oct 2019, TechCrunch published 7 Oct. Database-only $1.5M Series A1 and May 2020 PPP debt excluded.",
+          "lead_investors": [
+            "M13",
+            "Silicon Valley Data Capital"
+          ],
+          "participants": [
+            "Venture Reality Fund",
+            "SOMA Capital"
+          ]
+        },
+        {
+          "id": "doorstead-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-04-15",
+          "amount": 12500000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210415005332/en/Doorstead-a-Full-Service-Property-Manager-That-Provides-Cash-Flow-Certainty-to-Residential-Landlords-with-Its-Upfront-Rental-Guarantee-Raises-%2412.5-Million-in-Series-A-Funding",
+          "note": "Oversubscribed; other participants described only as unnamed operating executives from Opendoor, Uber and DocuSign.",
+          "lead_investors": [
+            "Madrona Venture Group"
+          ]
+        },
+        {
+          "id": "doorstead-2023-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-01-06",
+          "amount": 21500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/01/06/proptech-doorstead-closes-on-21-5m-to/",
+          "note": "$37M cited is cumulative since inception, not round size. Announced alongside acquisition of Knox Financial Massachusetts/Boston portfolio (Doorstead as acquirer, not funding). Company post names Avanta/MetaProp as new investors without naming lead; TechCrunch says Avanta led.",
+          "lead_investors": [
+            "Avanta Ventures"
+          ],
+          "participants": [
+            "MetaProp",
+            "M13",
+            "Madrona Venture Group",
+            "Eric Wu",
+            "Tom Willerer"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded Apr 2019 by Ryan Waliany (previously led a growth/AI team at Uber) and Jennifer Bronzo (family ran a construction and real estate firm).",
+          "source": "https://www.doorstead.com/blog/were-excited-to-announce-doorsteads-21m-series-b-funding-and-acquisition-of-knox-financials-massachusetts-portfolio",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Jan 2023: over 2,000 property owners, properties collectively valued over $1.5B generating over $50M annualised rent across 30,000+ rental offers, eight metro regions, 400+ home-service professionals; consistent 3x YoY growth claimed.",
+          "source": "https://www.doorstead.com/blog/were-excited-to-announce-doorsteads-21m-series-b-funding-and-acquisition-of-knox-financials-massachusetts-portfolio",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "dope.security is an endpoint security company whose Fly Direct secure web gateway runs on an organisation's endpoints rather than routing traffic through cloud stopover data centres. It raised a $16 million Series A led by GV in March 2023, bringing total funding to $20 million, and also operates from Cork, Ireland. Its founder previously worked in the secure web gateway market at Symantec and Forcepoint.",
@@ -77574,9 +77923,60 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "dope.security",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://dope.security"
+      "website": "https://dope.security",
+      "funding_rounds": [
+        {
+          "id": "dope-security-2022-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-09-14",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220914005144/en/",
+          "note": "Announced on emergence from stealth as '$4M in funding' (release does not say seed; described as seed in later coverage, Boldstart partnered Jun 2021). Preface participant per TechCrunch Series A reporting. Database Jul 2021 $3.95M seed is same capital double-counted - excluded; Tribe/TechOperators database-only excluded. HQ Mountain View, California, so USD numeric.",
+          "lead_investors": [
+            "boldstart ventures"
+          ],
+          "participants": [
+            "Preface Ventures"
+          ]
+        },
+        {
+          "id": "dope-security-2023-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-03-22",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20230322005098/en/dope.security-Lands-$16M-in-Funding-for-Fly-Direct-Secure-Web-Gateway",
+          "note": "$16M round, not cumulative: release states total raised $20M ($4M+$16M). Valuation explicitly not disclosed; database $19.7M/$23.9M totals and $64M valuation excluded. No later announced round found.",
+          "lead_investors": [
+            "Google Ventures (GV)"
+          ],
+          "participants": [
+            "boldstart ventures",
+            "Preface Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Kunal Agarwal (Founder & CEO), formerly of Symantec and Forcepoint, where he worked on secure web gateways.",
+          "source": "https://techcrunch.com/2022/09/14/dope-security-stealth/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Headquartered Mountain View, California; fly-direct endpoint-based Secure Web Gateway (dope.swg) performing checks on-device instead of via stopover datacentres; customers included PlanSource and Success Academies as of Jul 2024.",
+          "source": "https://www.networkworld.com/article/3479582/dope-security-puts-a-new-spin-on-secure-web-gateways.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Doppel is an AI-native social engineering defence platform that protects organisations and brands from impersonation, phishing, deepfakes and fraud, unifying digital risk protection, email security and human risk management. It later raised a $35 million Series B in May 2025 and a $70 million Series C in November 2025, both led by Bessemer Venture Partners. It serves more than 300 organisations.",
@@ -77753,9 +78153,47 @@
       "hq_city": "Miami",
       "hq_country": "United States",
       "name": "Dorsia",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://dorsia.com/"
+      "website": "https://dorsia.com/",
+      "funding_rounds": [
+        {
+          "id": "dorsia-2025-seed-series-a",
+          "stage": "Seed and Series A (combined)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-02-14",
+          "amount": 50400000,
+          "currency": "USD",
+          "source": "https://refreshmiami.com/news/investors-bet-50-4m-on-miami-based-dorsia-a-member-based-reservation-platform-for-top-venues/",
+          "note": "Combined seed and Series A total announced together; $50.4M is not the Series A alone and the individual split was not disclosed in the announcement, so recorded once to avoid double-counting. $146M valuation reported via Bloomberg, not company-stated, so not recorded as valuation. Database-only $12.6M/$37.8M split and later $54M backed figure (no announced priced round) excluded.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Invus Group",
+            "Naomi Gleit",
+            "Jon Neman",
+            "Mario Carbone",
+            "David Grutman"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Marc Lotenberg (founder and CEO), with co-founders Joshua Stern and Gabriella Shteiman.",
+          "source": "https://www.aventuramagazine.com/reservations-rewired-with-dorsia/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Company states it grew 480% in 2025 and operates across 400+ venues in 26 cities.",
+          "source": "https://job-boards.greenhouse.io/dorsia/jobs/5241283007",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DOSS is an AI-native operations cloud for the physical economy, positioned as an adaptive alternative to legacy ERP. Its platform sits around a company's existing general ledger and manages inventory, orders, procurement and fulfilment in a single system with real-time visibility and automated workflows. It serves consumer-goods and other inventory-driven businesses.",
@@ -77773,9 +78211,82 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "DOSS",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://doss.com/"
+      "website": "https://doss.com/",
+      "funding_rounds": [
+        {
+          "id": "doss-seed-undisclosed",
+          "stage": "Seed (undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://contrary.com/blog/investing-in-doss",
+          "note": "Undisclosed amount, do not chart as priced: Contrary disclosed retrospectively in Apr 2025 that it led the seed (dated late 2022 by Contrary Research); no announced amount or exact date. Database-only $5.4M seed figure excluded.",
+          "lead_investors": [
+            "Contrary"
+          ]
+        },
+        {
+          "id": "doss-2025-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-04-15",
+          "amount": 18000000,
+          "currency": "USD",
+          "source": "https://www.doss.com/company/news/announcing-our-18m-series-a",
+          "note": "$18M is the round size, not cumulative; company declined to comment on valuation, none recorded.",
+          "lead_investors": [
+            "Theory Ventures"
+          ],
+          "participants": [
+            "Contrary",
+            "General Catalyst",
+            "Bloomberg Beta",
+            "20Sales"
+          ]
+        },
+        {
+          "id": "doss-2026-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-03-24",
+          "amount": 55000000,
+          "currency": "USD",
+          "source": "https://www.doss.com/company/news/doss-raises-55m-series-b",
+          "note": "$55M is the round size, not cumulative; press $73M cumulative is Series A+B, company careers page $78M total implies ~$5M undisclosed seed. No company-stated valuation; database valuations excluded.",
+          "lead_investors": [
+            "Madrona",
+            "Premji Invest"
+          ],
+          "participants": [
+            "Greyhound Capital",
+            "Commerce Ventures",
+            "Intuit Ventures",
+            "Theory Ventures",
+            "General Catalyst",
+            "Contrary Capital",
+            "Mintaka",
+            "Pathlight VC",
+            "47th Street Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Francisco in 2022 by Wiley Jones (co-founder and CEO) and Arnav Mishra (co-founder and CTO).",
+          "source": "https://research.contrary.com/report/doss",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "In 2025 DOSS grew revenue more than 10x and expanded from 10 to over 70 customers including Eight Sleep and Verve Coffee; platform processed 8.6 billion workflow events per day by Mar 2026.",
+          "source": "https://theoryvc.com/blog-posts/doss-series-b-announcement",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DotProduct develops high-performance, easy-to-use mobile 3D scanning software and handheld capture kits for professional field work. Its Dot3D platform performs real-time 3D reconstruction on iOS, Android and Windows devices, using built-in LiDAR, Intel RealSense cameras and its own DPI kits. It is used in engineering, construction, forensics, utilities and other fields that need accurate spatial data on site.",
@@ -77817,9 +78328,82 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "Dotfile",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hexa.com/companies",
-      "website": "https://dotfile.com/"
+      "website": "https://dotfile.com/",
+      "funding_rounds": [
+        {
+          "id": "dotfile-2023-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-02-07",
+          "amount": 2500000,
+          "currency": "EUR",
+          "source": "https://www.hexa.com/blog/news/dotfile-ef-21-raises-eu2-5m-to-build-the-modern-compliance-operating-system-for-fintech",
+          "note": "Explicit EUR 2.5M seed; unnamed fintech founders/business angels also participated. Database-only undisclosed Jun 2022 round excluded.",
+          "lead_investors": [
+            "V13 INVEST (FDJ fund delegated to Serena)"
+          ],
+          "participants": [
+            "Kima Ventures",
+            "Pareto Holdings",
+            "Super Capital",
+            "Upscalers",
+            "Polymatter Ventures"
+          ]
+        },
+        {
+          "id": "dotfile-2024-funding",
+          "stage": "Funding round (unlabelled)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-09-23",
+          "amount": 6000000,
+          "currency": "EUR",
+          "source": "https://seaya.vc/seaya-ventures-leads-a-e6-million-round-in-dotfile-to-automate-regulatory-compliance-with-ai/",
+          "note": "Explicit EUR 6M round not labelled Seed/Series A/extension by Seaya or Dotfile (some databases say Seed); EUR 6M is round size, cumulative EUR 8.5M.",
+          "lead_investors": [
+            "Seaya Ventures"
+          ],
+          "participants": [
+            "Serena Capital",
+            "Hexa"
+          ]
+        },
+        {
+          "id": "dotfile-2026-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-12-08",
+          "amount_text": "$12M (bare-$; Paris HQ)",
+          "source": "https://www.dotfile.com/resources/dotfile-raises-12-million-series-a",
+          "note": "Paris HQ bare-$ kept as text (European press ~EUR 11.04M); $12M is round size not cumulative (secondary ~$22M cumulative). No valuation disclosed.",
+          "lead_investors": [
+            "Proofpoint Capital",
+            "Companyon Ventures"
+          ],
+          "participants": [
+            "Seaya Ventures",
+            "Serena Capital",
+            "Hexa"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Paris in 2021 within the Hexa startup studio (formerly eFounders) by Vasco Alexandre (CEO) and Titouan Benoit.",
+          "source": "https://www.dotfile.com/ai-info",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "As of Dec 2026, Dotfile said it worked with more than 100 financial institutions across 15 countries; over 80% of revenue from outside France, US over one-third.",
+          "source": "https://www.dotfile.com/resources/dotfile-raises-12-million-series-a",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dots, legally Playdots, Inc., was a New York City mobile game studio that originated in the betaworks startup studio and created the minimalist puzzle games Dots, Two Dots and Dots & Co., which together passed 100 million downloads. Take-Two Interactive acquired the studio in 2020, and the studio was closed in 2022 after Take-Two's acquisition of Zynga.",
@@ -77893,8 +78477,121 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "DoubleClick",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "doubleclick-1997-financing",
+          "stage": "Financing (private placement of convertible preferred stock)",
+          "stage_normalised": "Unknown",
+          "announced_on": "1997-06-16",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.adweek.com/brand-marketing/iq-news-deadline-23526/",
+          "note": "Recapitalisation, not plain primary equity: SEC filings report $39.8M net proceeds, of which $25.0M redeemed shares from existing stockholders. Adweek 16 Jun 1997 said it had closed the prior week; no lead stated. Jan 1996 $575K formation issuance and $5M related-party Bozell borrowings converted Dec 1997 excluded (not separately announced priced rounds).",
+          "participants": [
+            "Greylock Management",
+            "Bain Capital",
+            "ABS Capital",
+            "Canaan Partners",
+            "Weiss, Peck & Greer Venture Partners",
+            "Venrock Associates"
+          ]
+        },
+        {
+          "id": "doubleclick-1998-ipo",
+          "stage": "Initial public offering",
+          "stage_normalised": "IPO",
+          "announced_on": "1998-02-25",
+          "amount": 62500000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1049480/000095011702000680/a32236.txt",
+          "note": "IPO, labelled not charted plain. Priced $17/share, first traded 20 Feb 1998; amount is approx. net proceeds received 25 Feb 1998 (4,025,000 shares incl. over-allotment, gross ~$68.4M). Goldman Sachs was lead underwriter, not an investor."
+        },
+        {
+          "id": "doubleclick-1998-follow-on",
+          "stage": "First follow-on offering of common stock",
+          "stage_normalised": "Unknown",
+          "announced_on": "1998-12-10",
+          "amount": 93700000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1049480/000095011702000680/a32236.txt",
+          "note": "Follow-on/secondary public offering, labelled not charted plain. Amount is approx. net proceeds (2,875,000 shares at $34.44 incl. over-allotment); planned sale reported 19 Nov 1998, date is receipt of proceeds."
+        },
+        {
+          "id": "doubleclick-1999-convertible-notes",
+          "stage": "4.75% Convertible Subordinated Notes due 2006 (Rule 144A)",
+          "stage_normalised": "Unknown",
+          "announced_on": "1999-03-16",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1049480/000095011702000680/a32236.txt",
+          "note": "Debt/convertible notes, labelled not charted plain. $250M principal, approx. $244.7M net proceeds; exact closing day filing-dependent (16-22 Mar 1999)."
+        },
+        {
+          "id": "doubleclick-2000-follow-on",
+          "stage": "Follow-on offering of common stock",
+          "stage_normalised": "Unknown",
+          "announced_on": "2000-02-24",
+          "amount": 502900000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1049480/000095011702000680/a32236.txt",
+          "note": "Follow-on/secondary, labelled not charted plain. Amount is approx. net proceeds to DoubleClick only from its 5,733,411 shares at $90.25; further 1,766,589 shares sold by existing stockholders excluded. Announced early Feb 2000, date is receipt of proceeds."
+        },
+        {
+          "id": "doubleclick-2003-convertible-notes",
+          "stage": "Zero Coupon Convertible Subordinated Notes due 2023 (private placement)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2003-06-23",
+          "amount": 135000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1049480/000090310004000066/prospectussup_no3.txt",
+          "note": "Debt/refinancing, labelled not charted plain: $135M principal issued while simultaneously redeeming the 4.75% notes due 2006, not incremental growth equity."
+        },
+        {
+          "id": "doubleclick-2005-acquisition-hellman-friedman",
+          "stage": "Acquisition by Hellman & Friedman (take-private)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2005-04-25",
+          "amount_text": "~$1.1B (all-cash take-private)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1049480/000095012305004912/y08177defa14a.htm",
+          "note": "Acquisition/take-private, labelled not charted plain. All-cash $8.50/share, approx. $1.1B aggregate consideration; completed Jul 2005.",
+          "lead_investors": [
+            "Hellman & Friedman"
+          ],
+          "participants": [
+            "JMI Equity"
+          ]
+        },
+        {
+          "id": "doubleclick-2007-acquisition-google",
+          "stage": "Acquisition by Google",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2007-04-13",
+          "amount_text": "$3.1B (cash acquisition)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1288776/000119312507084483/dex991.htm",
+          "note": "Acquisition, labelled not charted plain. $3.1B cash definitive agreement announced 13 Apr 2007, payable to Hellman & Friedman, JMI Equity and management; closed 11 Mar 2008.",
+          "lead_investors": [
+            "Google"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 1995-96 by Kevin J. O'Connor and Dwight A. Merriman, combining their Internet Advertising Network with Poppe Tyson's DoubleClick division.",
+          "source": "https://www.encyclopedia.com/books/politics-and-business-magazines/doubleclick-inc",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At Google's Apr 2007 acquisition announcement: New York HQ, 17 offices/development hubs, 15 data centres, over 1,200 employees, billions of digital communications delivered daily.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1288776/000119312507084483/dex991.htm",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Double Robotics produces telepresence robots, including the Double and Double 3, a self-driving two-wheeled videoconferencing robot that gives remote workers and students a physical presence in hybrid offices and classrooms. The Y Combinator-backed company began shipping its iPad-based telepresence robots in 2013.",
@@ -77912,9 +78609,40 @@
       "hq_city": "Burlingame",
       "hq_country": "United States",
       "name": "Double Robotics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.doublerobotics.com/"
+      "website": "https://www.doublerobotics.com/",
+      "funding_rounds": [
+        {
+          "id": "double-robotics-2012-seed-tranche",
+          "stage": "Investment (seed tranche)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2012-09-21",
+          "amount": 250000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/09/21/grishin-makes-first-250k-investment-in-disrupt-hardware-alley-company-double-robotics/",
+          "note": "Grishin Robotics tranche only, not full seed: CEO later said $2M raised in 2012 from SK Ventures, Grishin, Y Combinator and angels (cumulative, not charted separately to avoid double-counting; NVIDIA put total seed at $1.8M). Database-only 2014 $1.9M, YC amount, planned 2017 Series A (never reported closed), PPP debt and undisclosed secondary excluded.",
+          "lead_investors": [
+            "Grishin Robotics"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by David Cann (software, design and iOS) and Marc DeVidts (hardware, electrical and embedded systems).",
+          "source": "https://blogs.solidworks.com/products/solidworks/the-value-of-a-body-double-during-the-coronavirus-pandemic/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By Jan 2017 the company said it had sold more than 8,000 telepresence robots worldwide since 2013, over $20M sales revenue, 70% enterprise customers including 40 of the Fortune 100, operating profitably.",
+          "source": "https://venturebeat.com/mobile/double-robotics-says-it-has-sold-8000-robots-and-generated-20-million-in-sales-since-2013",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Doubleword, formerly TitanML, is a London-based company that provides a self-hosted AI inference platform for enterprises. Its platform lets organisations deploy and manage open-source, proprietary or fine-tuned AI models in their own environments without building or maintaining complex inference infrastructure.",
@@ -78058,9 +78786,77 @@
       "hq_city": "Menlo Park",
       "hq_country": "United States",
       "name": "Doxel",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://doxel.ai"
+      "website": "https://doxel.ai",
+      "funding_rounds": [
+        {
+          "id": "doxel-2018-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-01-23",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/ai/doxel-uses-robots-and-ai-to-keep-big-construction-projects-on-track",
+          "note": "Database-only Dec 2015 pre-seed/accelerator and later secondary excluded, no priced public announcement found.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Alchemist Accelerator",
+            "Pear Ventures",
+            "SV Angel",
+            "Steelhead Ventures"
+          ]
+        },
+        {
+          "id": "doxel-2020-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-01-01",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/08/11/doxel-raises-40m-from-insight-a16z-to-become-the-waze-for-construction/",
+          "note": "No contemporaneous announcement found; retrospectively disclosed 11 Aug 2021 as raised in early 2020, so 1 Jan 2020 is an approximate placeholder, not an announced date. No lead disclosed; database dates conflict (Dec 2019-Feb 2020) and database valuation excluded.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Vladimir Tenev"
+          ]
+        },
+        {
+          "id": "doxel-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-08-11",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=277669",
+          "note": "$56.5M in announcement is cumulative total funding, not the round amount (reconciles $4.5M + $12M + $40M). Valuation undisclosed (over 4x Series A only); database valuation excluded.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Amplo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Saurabh Ladha (co-founder and CEO) and Robin Singh (co-founder and CTO).",
+          "source": "https://techcrunch.com/2021/08/11/doxel-raises-40m-from-insight-a16z-to-become-the-waze-for-construction/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Tracked more than 3 billion sq ft of construction, incl. 18 of the top 30 general contractors by volume and 14 of the top 20 data-centre developers, across 100+ data-centre and 80+ healthcare projects.",
+          "source": "https://doxel.ai/company",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DPanda (legal entity Klip Solutions Pvt. Ltd.) is an Indian commerce distribution and embedded-finance platform that helps convert publisher platforms and other surfaces into micro-e-commerce sites, letting brands sell to shoppers at the point of inspiration. Its current offering also spans brand distribution including on India's ONDC network, multi-lender EMI checkout and retailer lending infrastructure.",
@@ -78164,9 +78960,119 @@
       "hq_city": "San Diego",
       "hq_country": "United States",
       "name": "Drata",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://svangel.com/portfolio",
-      "website": "https://drata.com"
+      "website": "https://drata.com",
+      "funding_rounds": [
+        {
+          "id": "drata-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-01-13",
+          "amount": 3200000,
+          "currency": "USD",
+          "source": "https://drata.com/blog/announcing-seed-round",
+          "note": "Announced on emergence from stealth.",
+          "lead_investors": [
+            "Cowboy Ventures"
+          ],
+          "participants": [
+            "Leaders Fund",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "drata-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-06-23",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://drata.com/blog/announcing-series-a",
+          "note": "Series A.",
+          "lead_investors": [
+            "GGV Capital"
+          ],
+          "participants": [
+            "Silicon Valley CISO Investments",
+            "Okta Ventures",
+            "Basis Set Ventures",
+            "Cowboy Ventures",
+            "Leaders Fund",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "drata-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-11-08",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/drata-reaches-unicorn-status-with-100m-in-series-b-funding-301418232.html",
+          "note": "Company-stated $1B valuation.",
+          "lead_investors": [
+            "ICONIQ Growth"
+          ],
+          "participants": [
+            "Alkeon Capital",
+            "Salesforce Ventures",
+            "GGV Capital",
+            "Cowboy Ventures",
+            "Leaders Fund",
+            "Satya Nadella"
+          ]
+        },
+        {
+          "id": "drata-2022-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-12-07",
+          "amount": 200000000,
+          "currency": "USD",
+          "valuation": 2000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/dratas-valuation-rises-to-2-billion-with-200-million-series-c-funding-301696704.html?ref=ai-360.online",
+          "note": "Company-stated valuation doubled to $2B. ~$328.2M often quoted is cumulative across all four rounds, not a round. Database-only Feb 2025 $126.83M 'Series Junior' excluded, no public announcement; Feb 2025 SafeBase deal was Drata acquiring, not funding.",
+          "lead_investors": [
+            "ICONIQ Growth",
+            "GGV Capital"
+          ],
+          "participants": [
+            "Alkeon Capital",
+            "Salesforce Ventures",
+            "Cowboy Ventures",
+            "S Ventures",
+            "Silicon Valley CISO Investments",
+            "FOG Ventures",
+            "Jeff Weiner",
+            "Frank Slootman",
+            "Jennifer Tejada",
+            "Amit Agarwal",
+            "Olivier Pomel",
+            "Jonathan Rubinstein",
+            "Satya Nadella"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched 2020 by Adam Markowitz (CEO), Daniel Marashlian (CTO) and Troy Markowitz (COO), after building Portfolium together.",
+          "source": "https://drata.com/about",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "8,000+ global customers, 30+ frameworks supported, 3,000+ trust centres created and 15.7M evidence items processed daily (company about page).",
+          "source": "https://drata.com/about",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dream Games is an Istanbul-based mobile games studio founded by former Peak Games executives, focused on high-quality, long-lasting casual puzzle games. Its first title, the match-3 game Royal Match (launched 2021), became one of the world's highest-grossing mobile puzzle games, and it followed with Royal Kingdom in 2024.",
@@ -78196,9 +79102,117 @@
       "hq_city": "Istanbul",
       "hq_country": "Turkey",
       "name": "Dream Games",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.dreamgames.com"
+      "website": "https://www.dreamgames.com",
+      "funding_rounds": [
+        {
+          "id": "dream-games-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-11-20",
+          "amount_text": "$7.5M (bare-$; Istanbul HQ)",
+          "source": "https://www.balderton.com/news/dream-games-raises-7-5m-seed-round-to-create-high-quality-puzzle-games/",
+          "note": "Istanbul HQ, bare-$ kept as text (no explicit USD in investor announcement).",
+          "lead_investors": [
+            "Makers Fund"
+          ],
+          "participants": [
+            "Balderton Capital"
+          ]
+        },
+        {
+          "id": "dream-games-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-01",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.gamedeveloper.com/business/turkish-mobile-studio-dream-games-nets-50-million-in-funding",
+          "note": "Explicit USD 50M corroborated by Invest in Turkiye. $57.5M total raised at announcement is cumulative incl. seed; database $57.5M Series A and $200M valuation excluded.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Balderton Capital",
+            "Makers Fund"
+          ]
+        },
+        {
+          "id": "dream-games-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-06-30",
+          "amount": 155000000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210630005241/en/Turkey%E2%80%99s-Dream-Games-Raises-155-Million-with-a-1-Billion-Valuation-in-a-Series-B-Round-Led-by-Index-Ventures-and-Makers-Fund",
+          "note": "Company-announced $1B valuation; explicit USD 155M / USD 1B corroborated by Invest in Turkiye, hence numeric USD despite Istanbul HQ.",
+          "lead_investors": [
+            "Index Ventures",
+            "Makers Fund"
+          ],
+          "participants": [
+            "Balderton Capital",
+            "IVP",
+            "Kora"
+          ]
+        },
+        {
+          "id": "dream-games-2022-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-01-18",
+          "amount": 255000000,
+          "currency": "USD",
+          "valuation": 2750000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220118005712/en/Dream-Games-Raises-%24255m-at-%242.75bn-Valuation-as-Royal-Match-Becomes-One-of-the-Worlds-Top-Grossing-Mobile-Games",
+          "note": "Company-announced $2.75B valuation; explicit USD corroborated by Invest in Turkiye. $468M in announcement is cumulative total funding, not the round amount.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Makers Fund",
+            "BlackRock",
+            "IVP",
+            "Kora",
+            "Balderton Capital"
+          ]
+        },
+        {
+          "id": "dream-games-2025-strategic-cvc",
+          "stage": "Strategic investment (CVC, undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-05-01",
+          "amount_text": "Undisclosed (strategic equity + debt)",
+          "source": "https://tech.eu/2025/05/01/dream-games-secures-investment-from-cvc-to-accelerate-global-expansion/",
+          "note": "Strategic/secondary/debt, labelled not charted plain: CVC sole equity partner providing liquidity/exits for initial VC partners, combined with Blackstone-managed and other debt financing; amount undisclosed. Press ~$2-2.5B package / ~$5B valuation not company-stated, not recorded; database 'Series D' label excluded.",
+          "lead_investors": [
+            "CVC"
+          ],
+          "participants": [
+            "Blackstone (debt financing)"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Istanbul in 2019 by Soner Aydemir, Ikbal Namli, Hakan Saglam, Eren Sengul and Serdar Yilmaz, former Peak Games colleagues; Aydemir is co-founder and CEO.",
+          "source": "https://tech.eu/2025/05/01/dream-games-secures-investment-from-cvc-to-accelerate-global-expansion/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By May 2025 Royal Match had surpassed $3B lifetime revenue from nearly 300M downloads; second title Royal Kingdom launched Nov 2024.",
+          "source": "https://tech.eu/2025/05/01/dream-games-secures-investment-from-cvc-to-accelerate-global-expansion/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dream Technologies, which operates as Dream, develops 'built world models' — AI trained on more than 100 million square feet of permitted, constructed buildings to automate the design and engineering of the built world. The company also serves as architect of record on construction projects, producing drawing sets a general contractor can build from, starting with architecture, engineering and construction (AEC). It emerged from stealth in October 2026 with a $17 million seed round led by Andreessen Horowitz.",
