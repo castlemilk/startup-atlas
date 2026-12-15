@@ -81346,9 +81346,113 @@
       ],
       "hq_country": "United States",
       "name": "dYdX",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://dydx.exchange"
+      "website": "https://dydx.exchange",
+      "funding_rounds": [
+        {
+          "id": "dydx-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2000000,
+          "currency": "USD",
+          "valuation": 10000000,
+          "valuation_currency": "USD",
+          "source": "https://antonio-dydx.medium.com/the-history-of-dydx-so-far-68bf46789f86",
+          "note": "Closed December 2017; founder history reports $2M at $10M valuation; exact day not stated so none encoded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Polychain Capital"
+          ],
+          "participants": [
+            "Kindred Ventures",
+            "Abstract Ventures",
+            "Brian Armstrong",
+            "Fred Ehrsam",
+            "Elad Gil"
+          ]
+        },
+        {
+          "id": "dydx-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 10000000,
+          "currency": "USD",
+          "valuation": 40000000,
+          "valuation_currency": "USD",
+          "source": "https://antonio-dydx.medium.com/the-history-of-dydx-so-far-68bf46789f86",
+          "note": "Closed October 2018; founder history reports $10M at $40M valuation; exact day not stated so none encoded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Polychain Capital"
+          ]
+        },
+        {
+          "id": "dydx-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-01-26",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/tech/2021/01/26/big-guns-back-10m-investment-in-defis-dydx",
+          "note": "Brought cumulative funding to $22M; amount is this round only.",
+          "lead_investors": [
+            "Three Arrows Capital",
+            "DeFiance Capital"
+          ],
+          "participants": [
+            "Wintermute",
+            "Hashed",
+            "GSR",
+            "SCP",
+            "Scalar Capital",
+            "Spartan Group",
+            "RockTree Capital",
+            "Andreessen Horowitz",
+            "Polychain Capital"
+          ]
+        },
+        {
+          "id": "dydx-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-06-15",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2021/06/15/crypto-derivatives-platform-dydx-raises-65m-in-paradigm-led-series-c",
+          "note": "Brought cumulative funding to $87M; amount is this round only.",
+          "lead_investors": [
+            "Paradigm"
+          ],
+          "participants": [
+            "CMS Holdings",
+            "CMT Digital",
+            "Electric Capital",
+            "HashKey Capital",
+            "StarkWare Industries",
+            "Andreessen Horowitz",
+            "Polychain Capital",
+            "Three Arrows Capital",
+            "Wintermute"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Antonio Juliano, a former Coinbase and Uber software engineer, founded dYdX in July 2017.",
+          "source": "https://techcrunch.com/2017/12/19/dydx-is-a-decentralized-protocol-for-cryptocurrency-derivatives/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "dYdX facilitated approximately $1.6 trillion in cumulative trading volume across all protocol versions through the end of 2025.",
+          "source": "https://www.thestreet.com/crypto/press-releases/dydx-foundation-hosts-january-analyst-call-with-guest-segment-from-wintermute",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dynamic Labs (Dynamic) is a multi-chain wallet infrastructure platform that lets developers embed non-custodial wallets, wallet-based authentication and onboarding into their applications via a unified SDK. Its tools cover embedded wallets, connections to hundreds of external wallets, passkey authentication and stablecoin payment flows for fintechs, exchanges and Web3 protocols.",
@@ -81364,8 +81468,79 @@
       ],
       "hq_country": "United States",
       "name": "Dynamic Labs",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "dynamic-labs-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-06-29",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://www.coinspeaker.com/dynamic-7-5m-seed-funding-by-a16z/",
+          "note": "Seed round announced June 2022.",
+          "lead_investors": [
+            "Andreessen Horowitz (a16z)"
+          ],
+          "participants": [
+            "Breyer Capital",
+            "Solana Ventures",
+            "Circle Ventures",
+            "Chapter One",
+            "Hypersphere",
+            "Castle Island Ventures"
+          ]
+        },
+        {
+          "id": "dynamic-labs-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-12-13",
+          "amount": 13500000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/business/2023-12-13-dynamic-labs-secures-13-5-million-of-series-a-funding-in-round-led-by-a16z-crypto-267208",
+          "note": "Brought cumulative funding to $21M including the $7.5M seed; amount is this round only.",
+          "lead_investors": [
+            "a16z crypto",
+            "Founders Fund"
+          ],
+          "participants": [
+            "Castle Island Ventures",
+            "Breyer Capital",
+            "Nikil Viswanathan",
+            "Joe Lau"
+          ]
+        },
+        {
+          "id": "dynamic-labs-acquisition-fireblocks-2025",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-10-23",
+          "amount_text": "Undisclosed",
+          "source": "https://www.theblock.co/news/deals/2025-10-23-fireblocks-crypto-authentication-dynamic-web3-375939",
+          "note": "Labelled acquisition, not funding raised: acquired by Fireblocks; terms officially undisclosed, reported at around $90M.",
+          "participants": [
+            "Fireblocks"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Itai Turbahn (CEO) and Yoni Goldberg (CTO), MIT alumni who previously worked together at Juul Labs.",
+          "source": "https://www.coinspeaker.com/dynamic-7-5m-seed-funding-by-a16z/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By its October 2025 acquisition, Dynamic had set up over 50 million onchain accounts for applications including Kraken, Stripe and zerohash.",
+          "source": "https://www.theblock.co/news/deals/2025-10-23-fireblocks-crypto-authentication-dynamic-web3-375939",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dyno Therapeutics is a techbio company applying artificial intelligence and high-throughput in vivo experimentation to engineer adeno-associated virus (AAV) capsids for gene therapy. Its CapsidMap platform discovers and optimises capsids that outperform current in vivo gene-delivery vectors, and it partners with gene therapy developers including Astellas, Novartis, Roche and Sarepta.",
@@ -81399,9 +81574,63 @@
       "hq_city": "Watertown",
       "hq_country": "United States",
       "name": "Dyno Therapeutics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://dynotx.com"
+      "website": "https://dynotx.com",
+      "funding_rounds": [
+        {
+          "id": "dyno-therapeutics-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-05-11",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/dyno-therapeutics-emerges-from-stealth-to-transform-gene-therapy-using-artificial-intelligence",
+          "note": "Closed in late 2018 (company timeline: November 2018) and disclosed on emerging from stealth on 2020-05-11.",
+          "lead_investors": [
+            "Polaris Partners",
+            "CRV"
+          ]
+        },
+        {
+          "id": "dyno-therapeutics-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-06",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.synbiobeta.com/read/dyno-therapeutics-closes-100-million-series-a-financing-led-by-andreessen-horowitz-to-accelerate-ai-powered-gene-therapy-platform",
+          "note": "Cumulative disclosed equity funding $109M including the $9M seed; a database-only additional $2M seed tranche was excluded as unverified in press sources.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Casdin Capital",
+            "GV",
+            "Obvious Ventures",
+            "Lux Capital",
+            "Polaris Partners",
+            "CRV",
+            "KdT Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Eric Kelsic, George Church, Alan Crane, Sam Sinai, Adrian Veres and Tomas Bjorklund.",
+          "source": "https://www.biospace.com/dyno-therapeutics-emerges-from-stealth-to-transform-gene-therapy-using-artificial-intelligence",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Partnerships with Novartis, Sarepta, Roche and Astellas; Roche expanded its CNS partnership in October 2024 with a $50M upfront payment and licensed a first Dyno capsid in January 2025 for $7M.",
+          "source": "https://www.dynotx.com/about",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "E-3 Tech (E3Tech) is an a16z-backed holding / private investment company that acquires and grows traditional, services-based businesses by applying artificial intelligence and programmatic M&A while preserving the acquired firms' leadership and autonomy. Its flagship platform is Sylvan Inc., a multi-trade construction services company, which in November 2025 combined with mechanical contractor Andy J. Egan Co.",
@@ -81594,9 +81823,124 @@
       ],
       "hq_country": "United States",
       "name": "EarnIn",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.earnin.com"
+      "website": "https://www.earnin.com",
+      "funding_rounds": [
+        {
+          "id": "earnin-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-07-22",
+          "amount": 4100000,
+          "currency": "USD",
+          "source": "https://www.invc.news/activehours-announces-4-1m-in-seed-funding/",
+          "note": "Announced as Activehours following the May 2014 public app launch.",
+          "lead_investors": [
+            "Ribbit Capital",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "earnin-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-01-09",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/01/09/activehours-which-makes-every-day-a-payday-just-raised-22-million-in-series-a-funding/",
+          "note": "Announced as Activehours; company release described the $22M as a combination of debt and equity, labelled accordingly.",
+          "lead_investors": [
+            "Matrix Partners"
+          ],
+          "participants": [
+            "March Capital Partners",
+            "Ribbit Capital",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "earnin-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-09-21",
+          "amount": 39000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/09/21/activehours-raises-39-million-for-its-new-take-on-cash-advances/",
+          "note": "Announced as Activehours; brought cumulative funding to nearly $65M, amount is this round only.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Matrix Partners",
+            "Ribbit Capital",
+            "March Capital Partners"
+          ]
+        },
+        {
+          "id": "earnin-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-12-20",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/12/20/earnin-raises-125m-to-help-workers-track-and-cash-out-wages-in-real-time/",
+          "note": "Previously raised $65M; cumulative venture funding approximately $190M after this round, amount is this round only.",
+          "lead_investors": [
+            "DST Global",
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Spark Capital",
+            "Matrix Partners",
+            "March Capital Partners",
+            "Coatue Management",
+            "Ribbit Capital"
+          ]
+        },
+        {
+          "id": "earnin-debt-mufg-2025",
+          "stage": "Debt facility",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-09-02",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/mufg-announces-75-million-financing-for-earnin-302543940.html",
+          "note": "Labelled debt, not equity: senior secured revolving credit facility with MUFG as sole lender; facility size encoded.",
+          "lead_investors": [
+            "MUFG"
+          ]
+        },
+        {
+          "id": "earnin-debt-cross-river-2025",
+          "stage": "Debt facility",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-09-10",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://www.crossriver.com/newsroom/cross-river-provides-150-million-credit-facility-to-earnin-to-expand-access-to-on-demand-pay",
+          "note": "Labelled debt, not equity: senior secured revolving credit facility; Cross River sole senior secured lender and administrative agent; facility size encoded.",
+          "lead_investors": [
+            "Cross River Bank"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ram Palaniappan founded the company as Activehours; it later rebranded to Earnin and then EarnIn.",
+          "source": "https://venturebeat.com/commerce/earnin-raises-125-million-for-payday-advance-platform-without-fees",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Used by more than 3.8 million employees accessing over $15 billion in earnings, with 1.3 million active Cash Out users (reported February 2025).",
+          "source": "https://research.contrary.com/report/earnin",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Earth AI is a vertically integrated mineral exploration company that uses its AI-powered Mineral Targeting Platform, trained on continent-wide remote sensing, geophysical and geochemical data, to predict locations of critical and clean-energy metal deposits. It validates targets with its proprietary mobile low-disturbance drilling technology, then develops or sells the resulting mining projects. Blackbird and AirTree backed its seed round.",
@@ -81698,9 +82042,64 @@
       ],
       "hq_city": "Lehi",
       "hq_country": "United States",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.easypost.com"
+      "website": "https://www.easypost.com",
+      "funding_rounds": [
+        {
+          "id": "easypost-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-06-06",
+          "amount": 850000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/06/06/easypost-a-stripe-for-shipping-raises-850k-seed-round-sees-transactions-doubling-every-month/",
+          "note": "Seed round announced by TechCrunch; later private rounds reported only by conflicting databases were omitted as unverified.",
+          "participants": [
+            "Y Combinator",
+            "SV Angel",
+            "Start Fund",
+            "CrunchFund",
+            "Mesa+",
+            "Andreas Resch",
+            "Kevin Barenblat",
+            "Lars Kamp",
+            "Ullas Naik",
+            "Shawn Bercuson",
+            "Rahul Vohra"
+          ]
+        },
+        {
+          "id": "easypost-spac-2026",
+          "stage": "SPAC business combination (announced)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-11-18",
+          "amount_text": "~$211M expected net cash proceeds if no redemptions; not yet closed",
+          "valuation": 479000000,
+          "valuation_currency": "USD",
+          "source": "https://www.morningstar.com/news/business-wire/20261118748771/easypost-the-leading-shipping-ai-and-api-platform-for-modern-commerce-to-go-public-on-nasdaq-through-business-combination-with-american-drive-acquisition-company",
+          "note": "Labelled announced SPAC combination, not closed funding: definitive business combination with American Drive Acquisition Company; expected net cash proceeds of about $211M assuming no redemptions, closing expected H1 2027.",
+          "participants": [
+            "American Drive Acquisition Company"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jarrett Streebin and Jon Calhoun",
+          "source": "https://techcrunch.com/2013/06/06/easypost-a-stripe-for-shipping-raises-850k-seed-round-sees-transactions-doubling-every-month/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "12,000+ active customers, 100,000+ shippers connected to 100+ carriers, $107 million revenue in 2025 and on track for 800M+ packages in 2026",
+          "source": "https://www.morningstar.com/news/business-wire/20261118748771/easypost-the-leading-shipping-ai-and-api-platform-for-modern-commerce-to-go-public-on-nasdaq-through-business-combination-with-american-drive-acquisition-company",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "name": "Eaze",
@@ -81767,9 +82166,116 @@
       ],
       "hq_city": "Kirkland",
       "hq_country": "United States",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://www.echodyne.com"
+      "website": "https://www.echodyne.com",
+      "funding_rounds": [
+        {
+          "id": "echodyne-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-12-19",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.echodyne.com/newsroom/echodyne-announces-15-million-series-a-led-by-bill-gates-and-madrona-venture-group",
+          "note": "Initial Series A as an Intellectual Ventures spin-out.",
+          "lead_investors": [
+            "Bill Gates",
+            "Madrona Venture Group"
+          ],
+          "participants": [
+            "Vulcan Capital",
+            "Lux Capital",
+            "The Kresge Foundation"
+          ]
+        },
+        {
+          "id": "echodyne-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-05-22",
+          "amount": 29000000,
+          "currency": "USD",
+          "source": "https://www.echodyne.com/newsroom/echodyne-gets-29m-from-nea-bill-gates-and-others-to-boost-radar-for-drones",
+          "note": "Series B led by NEA.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ],
+          "participants": [
+            "Bill Gates",
+            "Madrona Venture Group",
+            "The Kresge Foundation",
+            "Vulcan Capital"
+          ]
+        },
+        {
+          "id": "echodyne-additional-2019",
+          "stage": "Additional financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-09-11",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.echodyne.com/newsroom/echodyne-raises-20-million-from-new-and-existing-investors-for-commercial-production-and-market-expansion",
+          "note": "Additional $20 million financing round; company did not label it a new priced series in the release.",
+          "participants": [
+            "Bill Gates",
+            "Madrona Ventures",
+            "NEA",
+            "Vulcan Capital",
+            "Lux Capital",
+            "Vanedge Capital"
+          ]
+        },
+        {
+          "id": "echodyne-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-06-13",
+          "amount": 135000000,
+          "currency": "USD",
+          "source": "https://www.echodyne.com/newsroom/echodyne-closes-135-million-to-expand-distribution-production-and-development-across-defense-security-and-autonomous-machine-markets",
+          "note": "Series C; brought total investment to about $195 million, so $135 million is the increment only.",
+          "lead_investors": [
+            "Baillie Gifford",
+            "Bill Gates"
+          ],
+          "participants": [
+            "Northrop Grumman Corporation",
+            "NEA",
+            "Madrona Ventures",
+            "Vulcan Capital",
+            "Vanedge Capital"
+          ]
+        },
+        {
+          "id": "echodyne-acquisition-shield-2026",
+          "stage": "Acquisition (announced)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-11-05",
+          "amount_text": "$4.8B at closing + up to $500M contingent",
+          "source": "https://shield.ai/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation/",
+          "note": "Labelled announced acquisition, not funding raised: definitive agreement for Shield to acquire Echodyne; $4.8 billion at closing plus up to $500 million contingent on performance targets, closing expected early 2027.",
+          "participants": [
+            "Shield AI"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Eben Frankenberg and Tom Driscoll",
+          "source": "https://www.echodyne.com/newsroom/echodyne-announces-15-million-series-a-led-by-bill-gates-and-madrona-venture-group",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "MESA radars integrated into counter-drone and security systems used in more than 40 countries",
+          "source": "https://www.washingtontechnology.com/companies/2026/11/shield-ai-acquires-radar-maker-echodyne-53-billion-deal/417086/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Eclypsium is a hardware, firmware and software supply-chain security company whose platform identifies, verifies and fortifies firmware in laptops, servers, network gear and connected devices. It monitors device fleets for threats, vulnerabilities and compromised firmware below the operating system, helping enterprises and governments trust their device supply chains.",
@@ -81787,9 +82293,127 @@
       "hq_city": "Portland",
       "hq_country": "United States",
       "name": "Eclypsium",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://eclypsium.com"
+      "website": "https://eclypsium.com",
+      "funding_rounds": [
+        {
+          "id": "eclypsium-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-12-04",
+          "amount": 8750000,
+          "currency": "USD",
+          "source": "https://eclypsium.com/press-release/firmware-security-leader-eclypsium-raises-8-75m-series-a/",
+          "note": "Oversubscribed Series A; any earlier seed reported only in databases was omitted as unverified.",
+          "lead_investors": [
+            "Madrona Venture Group"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Intel Capital",
+            "Ubiquity Ventures"
+          ]
+        },
+        {
+          "id": "eclypsium-funding-2020",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-10-01",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://eclypsium.com/press-release/eclypsium-announces-13m-funding-round/",
+          "note": "Oversubscribed round bringing total funding to $25 million; $13 million is the increment only.",
+          "participants": [
+            "AV8 Ventures",
+            "TransLink Capital",
+            "Mindset Ventures",
+            "Alumni Ventures Group",
+            "Ridgeline Partners",
+            "Intel Capital",
+            "Madrona Venture Group",
+            "Andreessen Horowitz",
+            "Ubiquity Ventures"
+          ]
+        },
+        {
+          "id": "eclypsium-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-10-04",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.intelcapital.com/eclypsium-raises-series-b-to-protect-the-digital-supply-chain-as-attacks-grow/",
+          "note": "Series B bringing total funding to $50 million; $25 million is the increment only.",
+          "lead_investors": [
+            "Ten Eleven Ventures"
+          ],
+          "participants": [
+            "KDDI Open Innovation Fund",
+            "J-Ventures",
+            "Andreessen Horowitz",
+            "Madrona Venture Group",
+            "Alumni Ventures",
+            "AV8 Ventures",
+            "Intel Capital",
+            "Mindset Ventures",
+            "Oregon Venture Fund",
+            "Translink Capital",
+            "Ubiquity Ventures"
+          ]
+        },
+        {
+          "id": "eclypsium-series-c-2025",
+          "stage": "Series C (equity and debt)",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-01-28",
+          "amount": 45000000,
+          "currency": "USD",
+          "source": "https://eclypsium.com/press-release/eclypsium-strengthens-its-supply-chain-security-leadership-with-series-c-funding/",
+          "note": "Oversubscribed Series C combining equity and debt; brought total equity funding to $85 million, so $45 million is the round increment only.",
+          "participants": [
+            "Qualcomm Ventures",
+            "Pavilion Capital",
+            "Singtel Innov8",
+            "Sixty Degree Capital",
+            "Ten Eleven Ventures",
+            "Andreessen Horowitz",
+            "Madrona"
+          ]
+        },
+        {
+          "id": "eclypsium-strategic-2026",
+          "stage": "Strategic financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-03-19",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://eclypsium.com/press-release/eclypsium-secures-25m-strategic-investment-to-accelerate-leadership-in-supply-chain-security-for-it-infrastructure/",
+          "note": "Additional strategic financing bringing total funding to over $100 million; $25 million is the increment only.",
+          "lead_investors": [
+            "PEAK6 Strategic Capital"
+          ],
+          "participants": [
+            "Ten Eleven Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Yuriy Bulygin and Alex Bazhaniuk",
+          "source": "https://eclypsium.com/company/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Near 200% net new ARR growth in fiscal 2023, more than doubling ending ARR with over 130% net revenue retention",
+          "source": "https://eclypsium.com/press-release/eclypsium-achieves-record-growth-in-2023-fueled-by-supply-chain-security-demand-and-key-partnership-expansions/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Eco is a stablecoin infrastructure company building software for onchain money movement, including Eco Routes, a network for moving and swapping stablecoins across blockchains for developers and institutions. It began as a consumer digital wallet combining dollar savings, spending rewards and payments (and launched the Beam self-custody wallet) before focusing on stablecoin liquidity and settlement infrastructure.",
@@ -82007,9 +82631,138 @@
       "hq_city": "Cambridge",
       "hq_country": "United States",
       "name": "Editas Medicine",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.editasmedicine.com"
+      "website": "https://www.editasmedicine.com",
+      "funding_rounds": [
+        {
+          "id": "editas-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-11-25",
+          "amount": 43000000,
+          "currency": "USD",
+          "source": "https://mcgovern.mit.edu/2013/11/25/editas-medicine-to-develop-new-class-of-genome-editing-therapeutics/",
+          "note": "Series A financing.",
+          "lead_investors": [
+            "Flagship Ventures",
+            "Polaris Partners",
+            "Third Rock Ventures"
+          ],
+          "participants": [
+            "Partners Innovation Fund"
+          ]
+        },
+        {
+          "id": "editas-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-08-10",
+          "amount": 120000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2015/08/10/editas-modifies-investor-base-in-120m-round/",
+          "note": "Series B bringing total funding to more than $160 million; $120 million is the increment only.",
+          "lead_investors": [
+            "Bng0"
+          ],
+          "participants": [
+            "Google Ventures",
+            "Deerfield Management",
+            "Viking Global Investors",
+            "Fidelity Management & Research Company",
+            "T. Rowe Price",
+            "Jennison Associates",
+            "Khosla Ventures",
+            "EcoR1 Capital",
+            "Casdin Capital",
+            "Omega Funds",
+            "Cowen Private Investments",
+            "Alexandria Venture Investments",
+            "Flagship Ventures",
+            "Polaris Partners",
+            "Third Rock Ventures",
+            "Partners Innovation Fund"
+          ]
+        },
+        {
+          "id": "editas-ipo-2016",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2016-02-02",
+          "amount": 94400000,
+          "currency": "USD",
+          "valuation": 571000000,
+          "valuation_currency": "USD",
+          "source": "https://globalventuring.com/blog/2016/02/03/editas-raises-94m-in-2016s-first-us-ipo/",
+          "note": "Labelled IPO (Nasdaq: EDIT): 5.9 million shares at $16.00; gross proceeds $94.4 million."
+        },
+        {
+          "id": "editas-follow-on-2017",
+          "stage": "Public offering",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-03-16",
+          "amount": 90000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000110465917017627/a17-7516_7ex99d1.htm",
+          "note": "Post-IPO underwritten offering; gross proceeds expected about $90 million."
+        },
+        {
+          "id": "editas-follow-on-2020",
+          "stage": "Public offering",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-06-23",
+          "amount": 187500000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000104746920003852/a2241966z424b5.htm",
+          "note": "Post-IPO offering of 6,000,000 shares at $31.25; $187.5 million base gross proceeds before any greenshoe exercise."
+        },
+        {
+          "id": "editas-follow-on-2021",
+          "stage": "Public offering",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-01-20",
+          "amount": 231000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000110465921006336/tm213310d4_ex99-1.htm",
+          "note": "Post-IPO offering; gross proceeds expected about $231 million before greenshoe."
+        },
+        {
+          "id": "editas-follow-on-2023",
+          "stage": "Public offering",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-06-14",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000155837023011141/edit-20230614xex99d2.htm",
+          "note": "Post-IPO offering; gross proceeds expected about $125 million before greenshoe."
+        },
+        {
+          "id": "editas-follow-on-2026",
+          "stage": "Public offering with warrants",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-05-26",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2026/05/26/3301169/0/en/Editas-Medicine-Announces-Pricing-of-Up-to-319-4-Million-Public-Offering.html",
+          "note": "Post-IPO offering of shares and accompanying warrants; $125 million gross proceeds assuming no warrant exercise, with up to about $194.4 million additional contingent warrant proceeds excluded from amount."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jennifer Doudna, Feng Zhang, George Church, David R. Liu and J. Keith Joung",
+          "source": "https://en.wikipedia.org/wiki/Editas_Medicine",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Lead in vivo candidate EDIT-401 showed about 90% or greater mean reductions in LDL-C, Lp(a) and ApoB in non-human primates, with Phase 1/2 data update expected Q1 2027 and cash runway into H2 2028",
+          "source": "https://www.sec.gov/Archives/edgar/data/1650664/000165066426000082/editasmedicinepressrelease.htm",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Edmodo was an educational technology platform for K-12 schools that let teachers share content, distribute quizzes and assignments, and communicate with students, colleagues and parents. It was acquired by NetDragon in 2018. The platform was shut down on 22 September 2022.",
@@ -82027,8 +82780,126 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "Edmodo",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.usv.com/companies/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.usv.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "edmodo-acquisition-fusion-project-2010",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2010-02-10",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/edmodo-microblogging-platform-for-educators-merges-with-revolution-learnings-fusion-project-84022217.html",
+          "note": "Labelled acquisition, not funding raised: acquired by Revolution Learning's Fusion Project; merged company continued as Edmodo. Revolution Learning later became Learn Capital, described elsewhere as Edmodo's seed investor, so no separate seed round is counted.",
+          "participants": [
+            "Fusion Project",
+            "Revolution Learning"
+          ]
+        },
+        {
+          "id": "edmodo-series-a-2010",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2010-12-07",
+          "amount_text": "Undisclosed",
+          "source": "https://hackeducation.com/2010/12/07/edmodo-announces-1-million-users-funding-from-union-ventures",
+          "note": "Union Square Ventures investment announced with 1 million registered users; amount not disclosed in contemporary reporting. Database figures for this round conflict and are excluded.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Learn Capital"
+          ]
+        },
+        {
+          "id": "edmodo-series-b-2011",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2011-12-08",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/12/08/greylock-and-benchmark-lead-15m-round-in-the-facebook-for-classrooms-edmodo/",
+          "note": "Series B co-led by Greylock Partners and Benchmark Capital.",
+          "lead_investors": [
+            "Greylock Partners",
+            "Benchmark Capital"
+          ]
+        },
+        {
+          "id": "edmodo-series-c-2012",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-07-19",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/07/19/nea-leads-educational-network-edmodos-25-million-series-c/",
+          "note": "Series C led by New Enterprise Associates; cumulative funding reached $47.5 million, amount is this round only.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "Benchmark Capital",
+            "Union Square Ventures",
+            "Learn Capital"
+          ]
+        },
+        {
+          "id": "edmodo-series-d-2014",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2014-08-06",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.edsurge.com/news/2014-08-06-edmodo-raises-30m-round-led-by-index-ventures",
+          "note": "Series D led by Index Ventures with KDDI Open Innovation Fund participating; cumulative funding reached about $87 million, amount is this round only. A database-only Series E in 2015 was not independently verified and is excluded.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "KDDI Open Innovation Fund"
+          ]
+        },
+        {
+          "id": "edmodo-acquisition-netdragon-2018",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-04-08",
+          "amount": 137500000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/netdragon-signs-agreement-to-acquire-edmodo-to-create-the-largest-global-learning-community-300626053.html",
+          "note": "Labelled acquisition, not funding raised: NetDragon agreed to acquire 100% of Edmodo for US$137.5 million in cash and shares of NetDragon's education subsidiary.",
+          "participants": [
+            "NetDragon Websoft Holdings"
+          ]
+        },
+        {
+          "id": "edmodo-shutdown-2022",
+          "stage": "Shutdown",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-08-15",
+          "event_on": "2022-09-22",
+          "event_on_source": "https://www.edsurge.com/news/2022-08-16-popular-k-12-tool-edmodo-shuts-down",
+          "source": "https://www.edsurge.com/news/2022-08-16-popular-k-12-tool-edmodo-shuts-down",
+          "note": "Shutdown announced in August 2022; platform closed on 2022-09-22. Not a funding round."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jeff O'Hara and Nic Borg, founded in September 2008",
+          "source": "https://www.prnewswire.com/news-releases/edmodo-microblogging-platform-for-educators-merges-with-revolution-learnings-fusion-project-84022217.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "More than 65 million users in 370,000 schools worldwide by 2016; platform shut down in September 2022",
+          "source": "https://www.edsurge.com/news/2016-06-21-can-edmodo-turn-virality-into-profitability",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Edra is an enterprise AI platform that automatically learns how a business operates from its existing systems, tickets, logs and messages, and turns that operational knowledge into executable playbooks. Its AI agents then automate tasks reliably and transparently across enterprise applications. The company emerged from stealth in March 2026 with a Series A led by Sequoia Capital, with 8VC participating.",
@@ -82152,9 +83023,140 @@
       ],
       "hq_country": "United States",
       "name": "eHealth",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://ehealthinsurance.com/"
+      "website": "https://ehealthinsurance.com/",
+      "funding_rounds": [
+        {
+          "id": "ehealth-first-round",
+          "stage": "First round",
+          "stage_normalised": "Unknown",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.ehealthinsurance.com/content/articles/Call_Center.shtml",
+          "note": "By September 1999 eHealthInsurance was backed by $12 million from Kleiner Perkins Caufield & Byers and Weiss, Peck & Greer; exact announcement date not verified so none encoded.",
+          "participants": [
+            "Kleiner Perkins Caufield & Byers",
+            "Weiss, Peck & Greer"
+          ]
+        },
+        {
+          "id": "ehealth-second-round",
+          "stage": "Second round",
+          "stage_normalised": "Unknown",
+          "amount": 42000000,
+          "currency": "USD",
+          "source": "https://www.hrhub.com/doc/ehealthinsurancecom-snares-42-million-in-seco-0001",
+          "note": "Second-round financing of $42 million with new investors Goldman Sachs, Dell Computer and The Sprout Group; exact announcement date not verified, reported around late 1999.",
+          "participants": [
+            "Goldman Sachs",
+            "Dell Computer",
+            "The Sprout Group",
+            "Kleiner Perkins Caufield & Byers",
+            "Weiss, Peck & Greer Venture Partners"
+          ]
+        },
+        {
+          "id": "ehealth-third-round-2001",
+          "stage": "Third round",
+          "stage_normalised": "Unknown",
+          "amount": 32000000,
+          "currency": "USD",
+          "valuation": 100000000,
+          "valuation_currency": "USD",
+          "source": "https://knowledge.wharton.upenn.edu/article/vip-patels-treatment-plan-for-the-e-health-insurance-business/",
+          "note": "Third venture round of $32 million in January 2001, led by QuestMark Partners and The Sprout Group at a reported $100 million valuation; cumulative venture funding was about $85 million, amount is this round only.",
+          "lead_investors": [
+            "QuestMark Partners",
+            "The Sprout Group"
+          ]
+        },
+        {
+          "id": "ehealth-ipo-2006",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2006-10-13",
+          "amount": 70200000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1333493/000119312507033059/dex991.htm",
+          "note": "Labelled IPO (NASDAQ: EHTH): 5,750,000 shares at $14 per share; amount shown is approximately $70.2 million net proceeds. Trading began 2006-10-13."
+        },
+        {
+          "id": "ehealth-follow-on-2019",
+          "stage": "Follow-on public offering",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-01-28",
+          "amount": 126200000,
+          "currency": "USD",
+          "source": "https://news.ehealthinsurance.com/news/ehealth-inc-announces-closing-of-public-offering-of-common-stock-and-full-exercise-of-the-underwriters-option-to-purchase-additional-shares",
+          "note": "Follow-on offering of 2,760,000 shares at $48.50, including full underwriters' option; amount shown is approximately $126.2 million net proceeds. Priced 2019-01-23, closing announced 2019-01-28."
+        },
+        {
+          "id": "ehealth-follow-on-2020",
+          "stage": "Follow-on public offering",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-03-06",
+          "amount": 227500000,
+          "currency": "USD",
+          "source": "https://news.ehealthinsurance.com/news/ehealth-inc-announces-closing-of-public-offering-of-common-stock-and-full-exercise-of-the-underwriters-option-to-purchase-additional-shares-6793145",
+          "note": "Follow-on offering of 2,070,000 shares at $115.00, including full underwriters' option; amount shown is approximately $227.5 million net proceeds. Priced 2020-03-03, closing announced 2020-03-06."
+        },
+        {
+          "id": "ehealth-hig-strategic-2021",
+          "stage": "Strategic convertible preferred investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-01-29",
+          "amount": 225000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1333493/000133349321000006/ex991strategicinvestmentan.htm",
+          "note": "Strategic investment, labelled not charted plain: H.I.G. Capital affiliate agreed to invest $225 million via convertible preferred stock, representing about 8% of common stock as-converted; closed 2021-04-30.",
+          "lead_investors": [
+            "H.I.G. Capital"
+          ]
+        },
+        {
+          "id": "ehealth-blue-torch-term-loan-2022",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2022-02-28",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1333493/000133349322000016/ehth-20220228.htm",
+          "note": "Labelled debt, not equity: $70 million secured term loan with Blue Torch Finance as agent; an earlier Royal Bank of Canada credit agreement was terminated in connection with this loan and is not counted separately.",
+          "lead_investors": [
+            "Blue Torch Finance"
+          ]
+        },
+        {
+          "id": "ehealth-comvest-revolver-2026",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2026-01-06",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1333493/000133349326000003/ex991pressreleasefinancing.htm",
+          "note": "Labelled debt/refinancing, not equity: $125 million asset-based revolving credit facility with Manulife | Comvest, closed 2025-12-31 and announced 2026-01-06; proceeds repaid about $70 million outstanding under the Blue Torch loan, so not fully incremental capital.",
+          "lead_investors": [
+            "Manulife | Comvest Credit Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vip Patel, founder and chairman; company started in 1997",
+          "source": "https://knowledge.wharton.upenn.edu/article/vip-patels-treatment-plan-for-the-e-health-insurance-business/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Licensed in every US state and District of Columbia, offering thousands of health insurance plans from approximately 200 insurance companies (2022)",
+          "source": "https://news.ehealthinsurance.com/news/ehealth-celebrates-25-years-of-helping-consumers-find-the-right-health-coverage-for-their-changing-needs",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Eigen Technologies is a London-based intelligent document processing company whose no-code AI platform extracts answers and structured data from complex documents for financial services and insurance firms. It was acquired by contract lifecycle management company Sirion in June 2024, and its document AI technology was folded into Sirion's platform.",
@@ -82172,8 +83174,83 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Eigen Technologies",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.dawncapital.com/companies"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.dawncapital.com/companies",
+      "funding_rounds": [
+        {
+          "id": "eigen-technologies-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-06-11",
+          "amount": 13000000,
+          "currency": "GBP",
+          "source": "https://legaltechnology.com/eigen-technologies-raises-13m-17-5m-series-a-funding-from-goldman-and-temasek/",
+          "note": "GBP 13 million Series A (reported as $17.5 million) co-led by Goldman Sachs Principal Strategic Investments and Temasek; numeric amount in GBP. Co-founder Jonathan Feuer had been sole investor since formation; no separate seed amount was disclosed.",
+          "lead_investors": [
+            "Goldman Sachs Principal Strategic Investments",
+            "Temasek"
+          ]
+        },
+        {
+          "id": "eigen-technologies-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-11-14",
+          "amount": 29000000,
+          "currency": "GBP",
+          "source": "https://www.uktechnews.info/2019/11/14/eigen-technologies-secures-29-million-series-b-investment-from-lakestar-dawn-capital-temasek-and-goldman-sachs/",
+          "note": "GBP 29 million Series B (reported as $37 million) co-led by Lakestar and Dawn Capital; cumulative funding reached GBP 43 million ($55 million), amount is this round only in GBP.",
+          "lead_investors": [
+            "Lakestar",
+            "Dawn Capital"
+          ],
+          "participants": [
+            "Temasek",
+            "Goldman Sachs Growth Equity"
+          ]
+        },
+        {
+          "id": "eigen-technologies-series-b-extension-2020",
+          "stage": "Series B extension",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-03-13",
+          "amount": 4500000,
+          "currency": "EUR",
+          "source": "https://ing.com/news/2020/03/boosting-the-power-of-machine-learning.html",
+          "note": "Extension: EUR 4.5 million ING Ventures investment (reported as $5 million) forming part of the Series B, taking that round to US$42 million and total raised to over US$60 million; amount is the incremental extension only in EUR.",
+          "lead_investors": [
+            "ING Ventures"
+          ]
+        },
+        {
+          "id": "eigen-technologies-acquisition-sirion-2024",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-06-06",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2024/06/06/sirion-now-valued-around-1b-acquires-eigen-in-enterprise-ai-tooling-consolidation-play/",
+          "note": "Labelled acquisition, not funding raised: acquired by Sirion on undisclosed terms. Later backers and database-only later-stage/mezzanine entries had no verifiable announced rounds and are excluded; TechCrunch put total raised at just over $80 million.",
+          "participants": [
+            "Sirion"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dr Lewis Z. Liu (co-founder and CEO) and Jonathan Feuer (co-founder and chairman)",
+          "source": "https://www.artificiallawyer.com/2018/06/11/goldman-sachs-temasek-put-17-5m-into-eigen-legal-ai-company/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Almost half of all global systemically important banks used Eigen by 2024, with clients/partners including Goldman Sachs, ING, Citi, BNP Paribas and Deloitte",
+          "source": "https://www.silicon.co.uk/press-release/sirion-acquires-ai-pioneer-eigen-technologies-to-accelerate-document-ai-capabilities",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "EigenLayer is an Ethereum restaking protocol built by Eigen Labs that lets staked ETH and liquid staking tokens be re-pledged to secure additional decentralised services (Actively Validated Services). Since 2025 Eigen Labs has presented the platform under the broader EigenCloud brand, with EigenLayer as its underlying restaking layer.",
@@ -82187,9 +83264,92 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "EigenLayer",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.eigencloud.xyz"
+      "website": "https://www.eigencloud.xyz",
+      "funding_rounds": [
+        {
+          "id": "eigenlayer-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 14500000,
+          "currency": "USD",
+          "source": "https://www.linkedin.com/posts/eigenlabsorg_happy-to-announce-that-eigenlabs-the-team-activity-7046953844961918976-SSkC",
+          "note": "$14.5 million seed round in August 2022 led by Polychain Capital and Ethereal Ventures; exact announcement day not verified so none encoded.",
+          "lead_investors": [
+            "Polychain Capital",
+            "Ethereal Ventures"
+          ],
+          "participants": [
+            "Figment Capital",
+            "dao5",
+            "Robot Ventures",
+            "P2P Validator"
+          ]
+        },
+        {
+          "id": "eigenlayer-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-03-28",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2023/03/28/staking-protocol-eigenlayer-raises-50m-amid-crypto-winter",
+          "note": "$50 million Series A for Eigen Labs led by Blockchain Capital. Pre-close valuation reporting was not confirmed as final terms, so no valuation encoded.",
+          "lead_investors": [
+            "Blockchain Capital"
+          ],
+          "participants": [
+            "Electric Capital",
+            "Polychain Capital",
+            "Hack VC",
+            "Finality Capital Partners",
+            "Coinbase Ventures"
+          ]
+        },
+        {
+          "id": "eigenlayer-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-02-22",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.eigenlabs.org/blog/accelerating-ethereum-together-a16z-crypto-x-eigen-labs/",
+          "note": "$100 million raised from a16z crypto, reported as a Series B with a16z as sole investor.",
+          "lead_investors": [
+            "a16z crypto"
+          ]
+        },
+        {
+          "id": "eigenlayer-token-purchase-2025",
+          "stage": "Token purchase",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-06-17",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2025-06-17-a16z-crypto-eigen-token-eigencloud-358511",
+          "note": "Labelled token purchase, not an equity round: a16z crypto purchased an additional $70 million of EIGEN tokens to support the EigenCloud launch.",
+          "lead_investors": [
+            "a16z crypto"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sreeram Kannan, founder of Eigen Labs (founded 2021), former University of Washington professor",
+          "source": "https://www.geekwire.com/2024/crypto-startup-eigenlayer-led-by-a-former-univ-of-washington-professor-raises-100m-from-a16z/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "About $11.7 billion total value locked in June 2025, down from a peak of over $20 billion in June 2024",
+          "source": "https://www.theblock.co/news/deals/2025-06-17-a16z-crypto-eigen-token-eigencloud-358511",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Eightfold AI is a talent intelligence platform that uses deep-learning AI to help enterprises hire, retain and develop employees by matching people to roles based on skills and potential. Its platform spans talent acquisition, talent management and workforce planning, and it is backed by Lightspeed and IVP among others.",
