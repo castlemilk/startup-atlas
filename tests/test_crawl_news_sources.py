@@ -2355,6 +2355,38 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.databricks.com/blog/tag/news'},
     {'id': 'dataiku-news', 'name': 'Dataiku',
      'url': 'https://www.dataiku.com/company/news'},
+    # One-hundredth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # DataRobot's Press Releases index
+    # (datarobot.com/newsroom/press/) is its dated
+    # first-party announcement index, leading with
+    # the 17 Nov 2026 Dell Technologies sovereign
+    # agentic AI release and carrying the 13 Oct
+    # 2026 Etisalat UAE partnership and 22 Jul 2026
+    # AI control release. dbt Labs' Blog
+    # (getdbt.com/blog) is its dated first-party
+    # index, leading with What's new in dbt:
+    # November 2026 (17 Nov 2026) and carrying the
+    # 20 Oct 2026 dbt State free-plan post. Between
+    # Dataiku and DataRobot in research-file order:
+    # Dataleap (undated docs changelog only),
+    # Dataline Labs (no news listing), Datanomik
+    # and Datanyze (SEO guide blogs, no dated
+    # announcement index), DataPad (no website).
+    # Between DataRobot and dbt Labs: DataSnipper
+    # (undated resource-centre listing), DataStax,
+    # Datorama, Datos IO, Datrium, Datum Source
+    # and Daze (no website), Datum (no news
+    # listing on datum.co), Daydream (announcements
+    # via LinkedIn/Substack, no own-domain index).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'datarobot-news', 'name': 'DataRobot',
+     'url': 'https://www.datarobot.com/newsroom/press/'},
+    {'id': 'dbt-labs-news', 'name': 'dbt Labs',
+     'url': 'https://www.getdbt.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
