@@ -44,9 +44,10 @@ REVISION=os.environ.get('GITHUB_SHA')
 MAX_FETCH_WORKERS=8
 # Absolute safety ceilings independent of HTTP headers or CI outputs. The
 # 2,300-startup snapshot was 33,562,624 bytes of SQLite and 11,657,742
-# bytes of graph JSON. Keep headroom
+# bytes of graph JSON; by 15 Dec 2026 (2,687 startups, C10 slice AF) the
+# graph reached 16,882,379 bytes, past the old 16 MiB ceiling. Keep headroom
 # for corpus growth; receipt-backed fetches still use the exact built size.
-DATA_LIMITS={'data/graph.json': 16 * 1024**2, 'data/atlas.sqlite': 48 * 1024**2}
+DATA_LIMITS={'data/graph.json': 24 * 1024**2, 'data/atlas.sqlite': 48 * 1024**2}
 RECEIPT_ENV='ATLAS_PAGES_DATA_RECEIPT'
 STYLESHEETS=('design-tokens.css','atlas-ui.css','landing.css','directory.css','treemap.css','graph.css','entity.css','profile.css','design-workbench.css','design-token-reference.css','design-recipes.css','design-aesthetic-tokens.css','design-aesthetic.css','signal-controls.css','atlas-sdk.css')
 KIT_DOCS=('DESIGN.md','UX-CONTRACT.md','EXPLORER-VIEWS.md','DESIGN-LAB.md','DESIGN-DIRECTION.md','COMPONENTS.md','TOKENS.md','IMPLEMENTATION-RECIPES.md','VIEW-DIRECTION-STUDIES.md','AESTHETIC-DIRECTION.md','SIGNAL-COMPONENTS.md','REFERENCE-EXTRACTION.md','UI-SDK.md')
