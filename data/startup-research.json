@@ -91598,8 +91598,220 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Fab.com",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "fab-com-angel-2010",
+          "stage": "Angel (as Fabulis)",
+          "stage_normalised": "Unknown",
+          "amount": 1250000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/12/13/social-network-for-gay-men-fabulis-rebrands-to-fab-com-raises-1-75-million/",
+          "note": "Angel financing raised before December 2010 while named Fabulis; exact date unverified."
+        },
+        {
+          "id": "fab-com-seed-2010",
+          "stage": "Seed (reported as Series A, as Fabulis)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2010-12-13",
+          "amount": 1750000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/12/13/social-network-for-gay-men-fabulis-rebrands-to-fab-com-raises-1-75-million/",
+          "note": "Cumulative nearly $3M including earlier angel round; pre-pivot Fabulis financing, later rounds re-used Series A label.",
+          "participants": [
+            "First Round Capital",
+            "The Washington Post Company",
+            "Baroda Ventures",
+            "Zelkova Ventures"
+          ]
+        },
+        {
+          "id": "fab-com-seed-2011",
+          "stage": "Seed (early-stage)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-07-11",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/07/11/fab-com-claims-to-be-profitable-on-1-3m-in-revenue-after-30-days-raises-1m/",
+          "note": "Raised around June 2011 pivot to design flash sales.",
+          "participants": [
+            "Ashton Kutcher",
+            "SV Angel",
+            "SoftTech VC",
+            "First Round Capital",
+            "Baroda Ventures",
+            "The Washington Post Company"
+          ]
+        },
+        {
+          "id": "fab-com-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-07-26",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/07/26/fab-com-hits-350000-members-raises-8-million-to-celebrate/",
+          "note": "Cumulative about $11.6M.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "First Round Capital",
+            "Baroda Ventures",
+            "The Washington Post Company",
+            "Jason Goldberg",
+            "SoftTech VC",
+            "SV Angel",
+            "Ashton Kutcher",
+            "Guy Oseary and A-Grade Investments",
+            "Zelkova Ventures"
+          ]
+        },
+        {
+          "id": "fab-com-series-b-2011",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 40000000,
+          "currency": "USD",
+          "valuation": 200000000,
+          "valuation_currency": "USD",
+          "source": "https://www.fastcompany.com/1835757/fabcom-ready-set-reset",
+          "note": "December 2011; exact day unverified; cumulative over $51M; reported $200M valuation.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "fab-com-series-c-2012",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-07-18",
+          "amount": 105000000,
+          "currency": "USD",
+          "valuation": 600000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2012/07/18/fab-seals-the-deal-on-105-million-in-new-funding/",
+          "note": "Cumulative nearly $160M; reported $600M valuation.",
+          "lead_investors": [
+            "Atomico"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Menlo Ventures",
+            "First Round Capital",
+            "Baroda Ventures",
+            "ru-Net Technology Partners (RTP)",
+            "Pinnacle Ventures",
+            "Docomo Capital",
+            "Mayfield Fund",
+            "Troy Carter"
+          ]
+        },
+        {
+          "id": "fab-com-series-c-extension-2012",
+          "stage": "Series C extension",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-11-02",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2012/11/02/fab-looks-to-russia-for-15m/",
+          "note": "Extension increment only, November 2012.",
+          "participants": [
+            "VTB Capital",
+            "Phenomen Ventures"
+          ]
+        },
+        {
+          "id": "fab-com-strategic-2012",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2012-12-19",
+          "amount_text": "Seven figures (undisclosed)",
+          "source": "https://www.medianama.com/2012/12/223-times-internet-invests-in-us-based-ecommerce-venture-fab-com/",
+          "note": "Labelled strategic: seven-figure amount, exact sum undisclosed, December 2012.",
+          "participants": [
+            "Times Internet"
+          ]
+        },
+        {
+          "id": "fab-com-series-d-2013",
+          "stage": "Series D (first tranche)",
+          "stage_normalised": "Series D",
+          "announced_on": "2013-06-18",
+          "amount": 150000000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2013/06/18/fab-grabs-150-million-from-tencent-andreessen-horowitz-and-others-at-1b-valuation-and-is-raising-another-100m-more/",
+          "note": "First tranche of larger Series D; cumulative $310M; reported $1bn valuation.",
+          "participants": [
+            "Tencent",
+            "Itochu Technology Ventures",
+            "Atomico",
+            "Andreessen Horowitz",
+            "Menlo Ventures",
+            "RTP Capital",
+            "Pinnacle Ventures",
+            "Lars Hinrichs",
+            "Docomo Capital"
+          ]
+        },
+        {
+          "id": "fab-com-series-d-extension-singtel-2013",
+          "stage": "Series D extension (strategic)",
+          "stage_normalised": "Series D",
+          "announced_on": "2013-07-31",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/07/31/eyeing-potential-growth-in-asia-fab-raises-10m-from-singaporean-telecommunications-giant-singtel/",
+          "note": "Extension increment only; cumulative $320M.",
+          "participants": [
+            "SingTel Innov8"
+          ]
+        },
+        {
+          "id": "fab-com-series-d-extension-itochu-2013",
+          "stage": "Series D extension (strategic)",
+          "stage_normalised": "Series D",
+          "announced_on": "2013-08-12",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/08/12/after-retrenching-in-europe-fab-raises-another-5m-from-itochu-corp-in-series-d-expansion-aims-for-japan-jv-by-2014/",
+          "note": "Extension increment only; cumulative about $325M-$336M as reported.",
+          "participants": [
+            "ITOCHU Corporation"
+          ]
+        },
+        {
+          "id": "fab-com-acquisition-2015",
+          "stage": "Acquisition by PCH International",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2015-03-03",
+          "amount_text": "Undisclosed (reported ~$15 million cash and stock)",
+          "source": "https://www.medianama.com/2015/03/223-internet-darling-fab-coms-tumultuous-ride-ends-after-pch-acquires-it/",
+          "note": "Acquisition of digital/ecommerce assets, not an equity financing; officially undisclosed, reported about $15M in cash and stock, so amount_text.",
+          "participants": [
+            "PCH International"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded February 2010 in New York by Jason Goldberg and chief designer Bradford Shellhammer, originally as Fabulis; pivoted to Fab.com design flash sales in June 2011.",
+          "source": "https://en.wikipedia.org/wiki/Fab_(website)",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over 5 million members by July 2012, selling 3.4 products a minute; $200M+ revenue run rate reported at June 2013 Series D.",
+          "source": "https://venturebeat.com/business/fab-funding",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fable Food is an Australian food technology company producing plant-based meat alternatives made from shiitake mushrooms, which make up roughly two-thirds of its ingredient list and are minimally processed to keep a meaty texture and umami flavour. Its products include pulled mushroom meat substitutes, burgers and a shiitake ingredient for blending with conventional meat, sold through supermarkets including Woolworths, Coles and Harris Farm and foodservice customers in Australia, the United States, the United Kingdom and Singapore. Blackbird Ventures led its A$6.5 million seed round in 2021.",
@@ -91935,8 +92147,100 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Factual",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "factual-seed-2010",
+          "stage": "Seed (angel)",
+          "stage_normalised": "Unknown",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/12/08/factual-25-million/",
+          "note": "About $2M from angels earlier in 2010, only half previously disclosed; exact date unverified."
+        },
+        {
+          "id": "factual-series-a-2010",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2010-12-08",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/12/08/factual-25-million/",
+          "note": "Cumulative about $27M including angel seed.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Index Ventures"
+          ],
+          "participants": [
+            "SV Angel",
+            "Michael Ovitz"
+          ]
+        },
+        {
+          "id": "factual-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-12-10",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/factual-gets-35m-global-expansion-and-product-development",
+          "note": "Cumulative $62M since 2008 launch.",
+          "participants": [
+            "Altpoint Ventures",
+            "Andreessen Horowitz",
+            "Data Collective",
+            "Haystack Partners",
+            "Heritage Group",
+            "Index Ventures",
+            "Miramar Ventures",
+            "Tamarisk Global",
+            "Upfront Ventures"
+          ]
+        },
+        {
+          "id": "factual-growth-2018",
+          "stage": "Growth (party round)",
+          "stage_normalised": "Growth",
+          "announced_on": "2018-09-05",
+          "amount": 42000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/09/05/factual-funding/",
+          "note": "No lead investor (party round); cumulative $104M.",
+          "participants": [
+            "Upfront Ventures",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "factual-merger-2020",
+          "stage": "Merger with Foursquare",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-04-06",
+          "amount_text": "Undisclosed (all-stock merger)",
+          "source": "https://techcrunch.com/2020/04/06/foursquare-merges-with-factual/",
+          "note": "All-stock merger, not an equity financing; terms undisclosed; combined company kept Foursquare name.",
+          "participants": [
+            "Foursquare"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2008 by Gil Elbaz, who earlier co-founded Applied Semantics (acquired by Google and became AdSense); launched October 2009, headquartered in Los Angeles.",
+          "source": "https://techcrunch.com/2010/12/08/factual-25-million/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At April 2020 Foursquare merger the combined location datasets spanned more than 500 million devices, 25 million opted-in always-on users and over 14 billion user-confirmed check-ins.",
+          "source": "https://techcrunch.com/2020/04/06/foursquare-merges-with-factual/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fair Supply is an Australian ESG-risk intelligence company whose SaaS platform gives corporates and institutional investors visibility over environmental and social risk across their supply chains and investment portfolios, including modern slavery, Scope 3 carbon emissions, biodiversity exposure and water-use risk. Its proprietary software maps tens of billions of global supply-chain connections up to ten tiers deep, and the company produced world-first modern slavery and extinction-risk footprints. Airtree led its A$6.3 million Series A in December 2022.",
@@ -92410,9 +92714,202 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Fanatics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.fanaticsinc.com"
+      "website": "https://www.fanaticsinc.com",
+      "funding_rounds": [
+        {
+          "id": "fanatics-growth-2012",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2017/08/09/softbank-to-funnel-1bn-into-fanatics/",
+          "note": "April 2012, exact day unverified; first major round after Michael Rubin bought back the sports business from eBay/GSI Commerce in 2011.",
+          "participants": [
+            "Insight Venture Partners",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "fanatics-debt-2012",
+          "stage": "Debt (line of credit)",
+          "stage_normalised": "Unknown",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2017/08/09/softbank-to-funnel-1bn-into-fanatics/",
+          "note": "Labelled debt: $75M line of credit alongside 2012 equity round, not equity.",
+          "lead_investors": [
+            "Bank of America"
+          ]
+        },
+        {
+          "id": "fanatics-growth-2013",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "amount": 170000000,
+          "currency": "USD",
+          "valuation": 3100000000,
+          "valuation_currency": "USD",
+          "source": "https://globalventuring.com/blog/2017/08/09/softbank-to-funnel-1bn-into-fanatics/",
+          "note": "June 2013, exact day unverified; $3.1bn post-money valuation.",
+          "participants": [
+            "Temasek",
+            "Alibaba"
+          ]
+        },
+        {
+          "id": "fanatics-growth-2015",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "amount": 300000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2017/08/09/softbank-to-funnel-1bn-into-fanatics/",
+          "note": "August 2015, exact day unverified.",
+          "participants": [
+            "Silver Lake"
+          ]
+        },
+        {
+          "id": "fanatics-growth-2017",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2017-09-06",
+          "amount": 1000000000,
+          "currency": "USD",
+          "valuation": 4500000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2017/09/06/given-an-assist-sports-e-commerce-giant-fanatics-closes-that-1-billion-round-led-by-softbank/",
+          "note": "Cumulative roughly $1.6bn equity; $4.5bn valuation.",
+          "lead_investors": [
+            "SoftBank Vision Fund"
+          ],
+          "participants": [
+            "National Football League",
+            "Major League Baseball",
+            "National Hockey League",
+            "Major League Soccer",
+            "NFL Players Association"
+          ]
+        },
+        {
+          "id": "fanatics-series-e-2020",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2020-08-13",
+          "amount": 350000000,
+          "currency": "USD",
+          "valuation": 6200000000,
+          "valuation_currency": "USD",
+          "source": "https://frontofficesports.com/article/fanatics-350-million-raise/",
+          "note": "Cumulative about $1.5bn raised since 2011 as reported (pre-2011/credit excluded); $6.2bn valuation.",
+          "lead_investors": [
+            "Fidelity Management & Research Co.",
+            "Thrive Capital"
+          ],
+          "participants": [
+            "Franklin Templeton Investments",
+            "Neuberger Berman Group"
+          ]
+        },
+        {
+          "id": "fanatics-growth-2021-03",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2021-03-24",
+          "amount": 320000000,
+          "currency": "USD",
+          "valuation": 12800000000,
+          "valuation_currency": "USD",
+          "source": "https://www.sportspro.com/news/fanatics-funding-round-valuation-merchandise-silver-lake-mlb/",
+          "note": "$12.8bn valuation.",
+          "lead_investors": [
+            "Silver Lake"
+          ],
+          "participants": [
+            "Fidelity",
+            "Neuberger Berman",
+            "Franklin Templeton",
+            "Thrive Capital",
+            "Blackstone",
+            "Major League Baseball"
+          ]
+        },
+        {
+          "id": "fanatics-growth-2021-08",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "amount": 325000000,
+          "currency": "USD",
+          "valuation": 18000000000,
+          "valuation_currency": "USD",
+          "source": "https://frontofficesports.com/newsletter/fos-pm-fanatics-valuation-soars-to-18b/",
+          "note": "August 2021, exact day unverified; $18bn valuation. Separate September 2021 $350M Fanatics Trading Cards subsidiary round excluded as subsidiary financing.",
+          "participants": [
+            "Major League Baseball",
+            "SoftBank",
+            "Roc Nation",
+            "Silver Lake"
+          ]
+        },
+        {
+          "id": "fanatics-growth-2022-03",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-04-06",
+          "amount": 1500000000,
+          "currency": "USD",
+          "valuation": 27000000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2022/04/06/fanatics-raises-1-5b-at-a-27b-valuation-as-it-evolves-into-a-digital-sports-platform/",
+          "note": "Closed March 2022, announced 6 April 2022; NFL single biggest investor with $320M; $27bn valuation; projected $5bn revenue for 2022.",
+          "participants": [
+            "National Football League",
+            "Major League Baseball",
+            "National Hockey League",
+            "Fidelity",
+            "BlackRock",
+            "MSD Partners"
+          ]
+        },
+        {
+          "id": "fanatics-growth-2022-12",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-12-06",
+          "amount": 700000000,
+          "currency": "USD",
+          "valuation": 31000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.casino.org/news/fanatics-raised-700-million-lifting-valuation-to-31-billion/",
+          "note": "About $700M common stock for strategic M&A; roughly two-thirds from new investors; $31bn valuation, last priced round found.",
+          "lead_investors": [
+            "Clearlake Capital"
+          ],
+          "participants": [
+            "LionTree",
+            "Silver Lake",
+            "Fidelity",
+            "SoftBank"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 1995 as Football Fanatics in Jacksonville, Florida by brothers Alan and Mitch Trager; modern company built from 2011 by Michael Rubin, who bought back the licensed-sports business after eBay acquired his GSI Commerce.",
+          "source": "https://matrixbcg.com/blogs/brief-history/fanatics",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "$8.1bn revenue in 2024, up 15% year over year, across commerce, collectibles (Topps) and betting & gaming.",
+          "source": "https://www.teardown.ai/companies/fanatics",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "FanCraze is an Indian digital collectibles platform for cricket fans, offering officially licensed cricket NFTs (Crictos), fantasy-style games and a trading marketplace built on the Flow blockchain. The company, formerly known as Faze Technologies and legally FanCraze Software Private Limited, partnered with the International Cricket Council (ICC) as its official NFT ecosystem partner. It was founded in 2021 and is based in Mumbai, India.",
@@ -92785,9 +93282,96 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fathom (medical coding)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://fathomhealth.com/"
+      "website": "https://fathomhealth.com/",
+      "funding_rounds": [
+        {
+          "id": "fathom-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "Undisclosed",
+          "source": "https://inforcapital.com/companies/fathom-health/",
+          "note": "Database-only amount excluded (databases report $15M in May 2019 led by Tarsadia; no primary/press announcement found), so amount_text.",
+          "lead_investors": [
+            "Tarsadia"
+          ]
+        },
+        {
+          "id": "fathom-accelerator-2021",
+          "stage": "Accelerator (Cedars-Sinai Accelerator)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2021-02-18",
+          "amount": 50000,
+          "currency": "USD",
+          "source": "https://www.newswise.com/articles/cedars-sinai-accelerator-goes-virtual",
+          "note": "Sixth Cedars-Sinai Accelerator class; program provides $50,000 investment.",
+          "participants": [
+            "Cedars-Sinai Accelerator"
+          ]
+        },
+        {
+          "id": "fathom-strategic-inflect-2022",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-04-25",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20220425005693/en/Fathom-Secures-Investment-From-Vituitys-Inflect-Health",
+          "note": "Labelled strategic; amount undisclosed.",
+          "participants": [
+            "Inflect Health (Vituity)"
+          ]
+        },
+        {
+          "id": "fathom-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-11-09",
+          "amount": 46000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20221109005415/en/Fathom-Secures-46M-Series-B-Financing/",
+          "note": "Cumulative $61M total funding.",
+          "lead_investors": [
+            "Alkeon Capital",
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Cedars-Sinai",
+            "Inflect Health",
+            "ApolloMD",
+            "Founders Fund",
+            "Tarsadia"
+          ]
+        },
+        {
+          "id": "fathom-strategic-cvs-2026",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-05-04",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20260504086674/en/Fathom-Secures-Strategic-Investment-From-CVS-Health-Ventures-to-Accelerate-Enterprise-Wide-Autonomous-Coding",
+          "note": "Labelled strategic; amount undisclosed.",
+          "participants": [
+            "CVS Health Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in San Francisco by Andrew Lockhart (CEO) and Christopher Bockman (CTO).",
+          "source": "https://www.newswise.com/articles/cedars-sinai-accelerator-goes-virtual",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over 95% live coding automation for emergency department encounters across hundreds of clients, reported August 2022; named #1 for Reducing the Cost of Care in KLAS 2025 Emerging Solutions Top 20.",
+          "source": "https://www.businesswire.com/news/home/20220803005255/en/Fathom-Sets-Highest-Industry-Automation-Rate-With-96-Live-Coding-Automation-For-Emergency-Departments",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fathom, operated by Fathom Video Inc., is an AI meeting intelligence platform that records, transcribes, summarises and analyses meetings on Zoom, Google Meet and Microsoft Teams, surfacing key moments, decisions and action items. It is the 'Fathom Video' listed by Rackhouse Ventures, which was a seed investor, and is unrelated to the healthcare medical-coding company also named Fathom. Superhuman (formerly Grammarly) announced its acquisition of Fathom in September 2026.",
@@ -92997,9 +93581,129 @@
       "hq_city": "Coimbra",
       "hq_country": "Portugal",
       "name": "Feedzai",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.feedzai.com"
+      "website": "https://www.feedzai.com",
+      "funding_rounds": [
+        {
+          "id": "feedzai-seed-2011",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$2.3 million",
+          "source": "https://globalventuring.com/blog/2021/03/25/feedzai-to-fight-financial-crime/",
+          "note": "Portugal HQ at announcement; bare-$ amount, so amount_text. Exact date unverified; another timeline reports $1.9M seed.",
+          "participants": [
+            "EDP",
+            "Espírito Santo Ventures",
+            "Novabase Capital"
+          ]
+        },
+        {
+          "id": "feedzai-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "$2.4 million",
+          "source": "https://globalventuring.com/blog/2021/03/25/feedzai-to-fight-financial-crime/",
+          "note": "Portugal-founded, expanding to US; bare-$ amount, so amount_text. Exact date unverified; TechCrunch later rounded this to $2M.",
+          "participants": [
+            "Sapphire Ventures",
+            "Data Collective"
+          ]
+        },
+        {
+          "id": "feedzai-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-05-18",
+          "amount": 17500000,
+          "currency": "USD",
+          "source": "https://www.oakhcft.com/news/feedzai-raises-17-5m-in-series-b-round-led-by-oak-hc-ft-to-expand-fraud-prevention-solutions",
+          "note": "San Mateo HQ by announcement, so numeric USD. Cumulative more than $22M.",
+          "lead_investors": [
+            "Oak HC/FT"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "Espírito Santo Ventures"
+          ]
+        },
+        {
+          "id": "feedzai-strategic-2016",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2016-10-19",
+          "amount_text": "Undisclosed",
+          "source": "https://www.feedzai.com/pressrelease/citi-ventures-makes-strategic-investment-in-feedzai/",
+          "note": "Labelled strategic investment; amount undisclosed.",
+          "participants": [
+            "Citi Ventures"
+          ]
+        },
+        {
+          "id": "feedzai-series-c-2017",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-10-17",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.feedzai.com/pressrelease/feedzai-raises-50-million-in-series-c-funding-as-ai-fraud-prevention-platform-expands-globally/",
+          "note": "Led by an undisclosed investor; cumulative $82M.",
+          "participants": [
+            "Sapphire Ventures"
+          ]
+        },
+        {
+          "id": "feedzai-series-d-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-03-24",
+          "amount": 200000000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2021/03/24/feedzai-raises-200m-at-a-1b-valuation-for-ai-tools-to-fight-financial-fraud/",
+          "note": "San Mateo-based by announcement; valuation over $1bn; cumulative about $282M.",
+          "lead_investors": [
+            "KKR"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "Citi Ventures"
+          ]
+        },
+        {
+          "id": "feedzai-growth-2025",
+          "stage": "Investment round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-10-02",
+          "amount_text": "Approximately $75 million",
+          "source": "https://aap.com.au/aapreleases/cision20251002ae88885/",
+          "note": "Lisbon-dateline announcement of approximately $75M at valuation over $2bn, so amount_text; not labelled Series E in the release (databases label it Series E).",
+          "participants": [
+            "Lince Capital",
+            "Iberis Capital",
+            "Explorer Investments",
+            "Oxy Capital",
+            "Buenavista Equity Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Coimbra, Portugal in 2011 by Nuno Sebastião, Pedro Bizarro and Paulo Marques.",
+          "source": "https://edp.com/en/media/edp-stories/feedzai-how-build-unicorn",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "October 2025: doubled outcomes to more than $2bn in losses prevented and 20M+ analyst hours saved; selected by the ECB as first-ranked tenderer for digital-euro central fraud detection.",
+          "source": "https://aap.com.au/aapreleases/cision20251002ae88885/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Feeld (originally launched as 3nder, also called Thrinder) is a location-based dating app for iOS and Android aimed at people interested in ethical non-monogamy, polyamory, kink and other alternative relationship models. It is developed by Feeld Ltd., an independent, fully remote company founded in London in 2014. Haatch made Feeld's first seed investment in 2014, when it was still called 3nder.",
@@ -93083,9 +93787,85 @@
       "hq_city": "Oakland",
       "hq_country": "United States",
       "name": "Felt",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://designerfund.com/companies",
-      "website": "https://felt.com"
+      "website": "https://felt.com",
+      "funding_rounds": [
+        {
+          "id": "felt-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-08-10",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/08/10/felt-raised-4-5-million-to-get-you-to-think-in-maps/",
+          "note": "Oakland-based at announcement.",
+          "lead_investors": [
+            "Bain Capital Ventures"
+          ],
+          "participants": [
+            "Designer Fund",
+            "Allison Pickens",
+            "Akshay Kothari",
+            "Dylan Field",
+            "John Lilly",
+            "Julia Hartz",
+            "Kevin Hartz",
+            "Keval Desai"
+          ]
+        },
+        {
+          "id": "felt-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-05-31",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/31/felt-maps-15-million-series-a/",
+          "note": "Cumulative $19.5M; public beta launch.",
+          "lead_investors": [
+            "Footwork"
+          ],
+          "participants": [
+            "Bain Capital Ventures",
+            "Moxxie Ventures",
+            "Designer Fund"
+          ]
+        },
+        {
+          "id": "felt-growth-2025",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-07-15",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://felt.com/blog/15m-raise-to-transform-enterprise-gis-with-ai",
+          "note": "Unlabelled in company announcement (databases variously call it Series A2/Series B); cumulative $34.5M.",
+          "lead_investors": [
+            "Energize Capital"
+          ],
+          "participants": [
+            "Bain Capital Ventures",
+            "Footwork VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Oakland in March 2021 by Sam Hashemi and Can Duruk.",
+          "source": "https://techcrunch.com/2021/08/10/felt-raised-4-5-million-to-get-you-to-think-in-maps/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "July 2025 customers included MSCI, Arevon, Cambridge Systematics, INTENT and County of Santa Barbara Department of Public Works.",
+          "source": "https://felt.com/blog/15m-raise-to-transform-enterprise-gis-with-ai",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fenris Creations is an Icelandic video game developer based in Reykjavík, best known for EVE Online, the persistent science-fiction sandbox MMORPG launched in 2003, and the EVE Vanguard and EVE Frontier titles. It was founded in 1997 as Loki margmiðlun and was long known as CCP Games (Crowd Control Productions); a16z's investment list carries it under the name \"Fenris Games\" and a16z led a 2023 investment in the company. After being acquired by Pearl Abyss in 2018, it was sold back to its management on 1 May 2026 and announced on 6 May 2026 that it would operate under the new name Fenris Creations.",
@@ -93722,8 +94502,91 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Firebase",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.usv.com/companies/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.usv.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "firebase-accelerator-2011",
+          "stage": "Accelerator (Y Combinator S11, as Envolve)",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2012/05/22/firebase-funding/",
+          "note": "Y Combinator Summer 2011 as Envolve; unannounced 2011 round from YC/Start Fund/SV Angel and others, amount undisclosed (implied in $1.4M cumulative after seed).",
+          "participants": [
+            "Y Combinator",
+            "Start Fund",
+            "SV Angel",
+            "Ken Thom",
+            "Inspovation Ventures"
+          ]
+        },
+        {
+          "id": "firebase-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-05-22",
+          "amount": 1100000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/05/22/firebase-funding/",
+          "note": "Cumulative $1.4M including the earlier unannounced round.",
+          "lead_investors": [
+            "Flybridge Capital Partners"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "New Enterprise Associates",
+            "Data Collective",
+            "Founder Collective",
+            "Amr Awadallah",
+            "Brian Shire",
+            "Lucas Nealan",
+            "Adam Nash",
+            "Michael Tanne"
+          ]
+        },
+        {
+          "id": "firebase-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-06-20",
+          "amount": 5600000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/06/20/firebase-series-a/",
+          "note": "Cumulative about $7M.",
+          "participants": [
+            "Union Square Ventures",
+            "Flybridge Capital Partners"
+          ]
+        },
+        {
+          "id": "firebase-acquisition-2014",
+          "stage": "Acquisition by Google",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2014-10-21",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2014/10/21/google-acquires-firebase-to-help-developers-build-better-realtime-apps/",
+          "note": "Acquisition, not an equity financing; terms undisclosed.",
+          "participants": [
+            "Google"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2011 by James Tamplin and Andrew Lee, evolving from their Envolve real-time chat startup (Y Combinator S11); Firebase launched publicly April 2012.",
+          "source": "https://foundercollective.com/blog/how-to-build-a-product-loved-by-millions-and-get-acquired-by-google-the-firebase-story-2/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Almost 110,000 registered developers at Google acquisition in October 2014.",
+          "source": "https://techcrunch.com/2014/10/21/google-acquires-firebase-to-help-developers-build-better-realtime-apps/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fireblocks is a digital asset infrastructure company that provides institutions with MPC-based custody, transfer, settlement, payments and tokenization technology for cryptocurrencies and other blockchain assets. Founded by former Check Point cybersecurity specialists, it emerged from stealth in June 2019 and serves banks, exchanges, payment providers and fintechs. Index Ventures is among its investors, participating in its January 2022 Series E round.",
@@ -93903,8 +94766,108 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Firebolt",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.dawncapital.com/companies"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.dawncapital.com/companies",
+      "funding_rounds": [
+        {
+          "id": "firebolt-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.calcalistech.com/ctechnews/article/anq8b3yg3",
+          "note": "Seed existence/leadership sourced in press; database-only $5M amount excluded, so Undisclosed. Exact date unverified; cumulative totals ($269M vs $264M for A–C) imply about $5M.",
+          "lead_investors": [
+            "Zeev Ventures",
+            "TLV Partners"
+          ]
+        },
+        {
+          "id": "firebolt-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-12-09",
+          "amount_text": "$37 million",
+          "source": "https://techcrunch.com/2020/12/09/firebolt-raises-37m-to-take-on-snowflake-amazon-and-google-with-a-new-approach-to-data-warehousing/",
+          "note": "Tel Aviv HQ at announcement; bare-$ amount, so amount_text. Emerged from stealth with about 12 large enterprise customers.",
+          "lead_investors": [
+            "Zeev Ventures"
+          ],
+          "participants": [
+            "TLV Partners",
+            "Bessemer Venture Partners",
+            "Angular Ventures"
+          ]
+        },
+        {
+          "id": "firebolt-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-06-24",
+          "amount_text": "$127 million",
+          "source": "https://www.prnewswire.com/news-releases/firebolt-ignites-growth-with-a-127-million-series-b-funding-empowers-engineers-to-deliver-sub-second-analytics-experiences-301319240.html",
+          "note": "Tel Aviv-dateline announcement; bare-$ amount, so amount_text. All-equity; cumulative $164M.",
+          "lead_investors": [
+            "Dawn Capital",
+            "K5 Global"
+          ],
+          "participants": [
+            "Zeev Ventures",
+            "TLV Partners",
+            "Bessemer Venture Partners",
+            "Angular Ventures"
+          ]
+        },
+        {
+          "id": "firebolt-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-01-26",
+          "amount_text": "$100 million",
+          "source": "https://techcrunch.com/2022/01/26/firebolt-a-data-warehouse-startup-raises-100m-at-a-1-4b-valuation-for-faster-cheaper-analytics-on-large-data-sets/",
+          "note": "Israel-rooted/Tel Aviv HQ; bare-$ amount, so amount_text. Valuation $1.4bn; cumulative nearly $270M.",
+          "lead_investors": [
+            "Alkeon Capital"
+          ],
+          "participants": [
+            "Sozo Ventures",
+            "Glynn Capital",
+            "Zeev Ventures",
+            "Angular Ventures",
+            "Dawn Capital",
+            "Bessemer Venture Partners",
+            "K5 Global",
+            "TLV Partners"
+          ]
+        },
+        {
+          "id": "firebolt-acquisition-2026",
+          "stage": "Acquisition by MongoDB",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-11-16",
+          "amount_text": "Approximately $164 million (net cash)",
+          "source": "https://www.autobound.ai/companies/mongodb/8-k/mongodb-acquired-firebolt-in-november-2026-for-net-cash-687bc0dc",
+          "note": "Acquisition completed 16 November 2026 (announced 17 November); approximately $164M net cash consideration (net of about $85M cash acquired per 10-Q reporting), so amount_text.",
+          "participants": [
+            "MongoDB"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2019 in Tel Aviv by Eldad Farkash, Saar Bitner and Ariel Yaroshevich, alumni of Sisense.",
+          "source": "https://techcrunch.com/2022/01/26/firebolt-a-data-warehouse-startup-raises-100m-at-a-1-4b-valuation-for-faster-cheaper-analytics-on-large-data-sets/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "About 12 large enterprise customers at December 2020 stealth exit, mostly US-based by Series B; headcount doubled to 100 in the six months to June 2021.",
+          "source": "https://techcrunch.com/2020/12/09/firebolt-raises-37m-to-take-on-snowflake-amazon-and-google-with-a-new-approach-to-data-warehousing/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Firefly Health is a virtual-first healthcare company offering advanced primary care, behavioral health and virtual specialty care, later packaged as a clinically integrated health plan for employers and individuals. It closed a $40 million Series B led by Andreessen Horowitz (a16z) in April 2021. Included Health signed a definitive agreement to acquire Firefly Health in July 2026, with PitchBook recording the acquisition in October 2026; financial terms were not disclosed.",
@@ -93979,9 +94942,116 @@
       ],
       "hq_country": "United States",
       "name": "Fireworks AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://fireworks.ai"
+      "website": "https://fireworks.ai",
+      "funding_rounds": [
+        {
+          "id": "fireworks-ai-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-03-27",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.citybiz.co/article/536791/fireworks-ai-raises-25m-series-a/",
+          "note": "Announced March 2024; some later reporting says the round was raised earlier and disclosed then.",
+          "lead_investors": [
+            "Benchmark"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Databricks Ventures",
+            "Frank Slootman",
+            "Alexandr Wang"
+          ]
+        },
+        {
+          "id": "fireworks-ai-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-07-11",
+          "amount": 52000000,
+          "currency": "USD",
+          "valuation": 552000000,
+          "valuation_currency": "USD",
+          "source": "https://fireworks.ai/blog/fireworks-series-b-funding-sequoia",
+          "note": "Cumulative $77M.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "NVIDIA",
+            "AMD",
+            "MongoDB Ventures",
+            "Benchmark",
+            "Databricks Ventures"
+          ]
+        },
+        {
+          "id": "fireworks-ai-series-c-2025",
+          "stage": "Series C (primary and secondary)",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-10-28",
+          "amount": 250000000,
+          "currency": "USD",
+          "valuation": 4000000000,
+          "valuation_currency": "USD",
+          "source": "https://fireworks.ai/blog/fireworks-ai-series-c-funding",
+          "note": "Labelled primary plus secondary (reported about $230M primary / $20M secondary); cumulative over $327M.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Index Ventures",
+            "Evantic"
+          ],
+          "participants": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "fireworks-ai-series-d-2026",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-07-16",
+          "amount": 1505000000,
+          "currency": "USD",
+          "valuation": 17500000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260716264405/en/Fireworks-Raises-a-%241.5-Billion-Series-D-to-Lead-the-Specialized-Intelligence-Revolution",
+          "note": "Cumulative over $1.83bn including the Series C secondary component.",
+          "lead_investors": [
+            "Atreides Management",
+            "Index Ventures",
+            "TCV"
+          ],
+          "participants": [
+            "Evantic Capital",
+            "Lightspeed Venture Partners",
+            "NVIDIA",
+            "20VC",
+            "Bessemer Venture Partners",
+            "Insight Partners",
+            "Lone Pine Capital",
+            "Menlo Ventures",
+            "Ontario Teachers' Pension Plan"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2022 by Lin Qiao (CEO, formerly head of PyTorch at Meta) with Dmytro Dzhulgakov, Benny Chen, Chenyu Zhao, Dmytro Ivchenko, James Reed and Pawel Garbacki.",
+          "source": "https://en.wikipedia.org/wiki/Fireworks_AI",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "July 2026: over $1bn annualised revenue run rate and more than 40 trillion tokens served per day (company-reported).",
+          "source": "https://www.businesswire.com/news/home/20260716264405/en/Fireworks-Raises-a-%241.5-Billion-Series-D-to-Lead-the-Specialized-Intelligence-Revolution",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Firmable is an Australian B2B sales intelligence platform that provides locally verified company and contact data, buying signals and sales-engagement tools for businesses across Australia, New Zealand and the Asia-Pacific region. It launched with a $9 million seed investment led by AirTree in 2023. Its founders previously worked together at Aconex, which was acquired by Oracle.",
@@ -94130,8 +95200,116 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fitbit",
-      "reviewed_at": "2026-12-08",
-      "source": "https://sapphireventures.com/companies"
+      "reviewed_at": "2026-12-15",
+      "source": "https://sapphireventures.com/companies",
+      "funding_rounds": [
+        {
+          "id": "fitbit-series-a-2008",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2008-10-10",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2008/10/10/fitbit-raises-healthy-2-million-from-true-ventures-and-softtech-vc/",
+          "note": "First institutional round.",
+          "lead_investors": [
+            "True Ventures"
+          ],
+          "participants": [
+            "SoftTech VC"
+          ]
+        },
+        {
+          "id": "fitbit-series-b-2010",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2010-09-10",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/09/10/fitbit-8-million",
+          "note": "SEC filing showed $8M sold of a Series B targeted at $9M; later described as an approximately $9M round, so the filed increment is charted.",
+          "lead_investors": [
+            "Foundry Group"
+          ],
+          "participants": [
+            "True Ventures",
+            "SoftTech VC"
+          ]
+        },
+        {
+          "id": "fitbit-series-c-2012",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-01-24",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/01/24/fitness-tracker-fitbit-raises-12m-to-market-new-wi-fi-enabled-smart-scale-aria/",
+          "note": "Cumulative about $22M on filed increments.",
+          "participants": [
+            "Foundry Group",
+            "True Ventures",
+            "SoftTech VC",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "fitbit-series-d-2013",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2013-08-13",
+          "amount": 43000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/08/13/fitbit-43m/",
+          "note": "Cumulative about $65M on filed increments (reported as $66M total venture funding).",
+          "participants": [
+            "Qualcomm Ventures",
+            "SAP Ventures",
+            "SoftBank Capital",
+            "Foundry Group",
+            "True Ventures"
+          ]
+        },
+        {
+          "id": "fitbit-ipo-2015",
+          "stage": "IPO (NYSE: FIT)",
+          "stage_normalised": "IPO",
+          "announced_on": "2015-06-17",
+          "amount": 420885000,
+          "currency": "USD",
+          "valuation": 4100000000,
+          "valuation_currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1447599/000119312515227173/d875679d424b4.htm",
+          "note": "Primary proceeds to Fitbit after underwriting discounts, before expenses (22,387,500 shares at $20); gross offering $731.5M including 14,187,500 secondary shares from selling stockholders, excluded here; priced at a valuation of about $4.1bn."
+        },
+        {
+          "id": "fitbit-acquisition-2019",
+          "stage": "Acquisition by Google",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2019-11-01",
+          "amount_text": "Approximately $2.1 billion",
+          "source": "https://techcrunch.com/2021/01/14/googles-fitbit-acquisition-is-official/",
+          "note": "Agreed 1 November 2019 at $7.35 per share in cash, completed 14 January 2021; acquisition price, so amount_text.",
+          "participants": [
+            "Google"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Francisco in 2007 (as Healthy Metrics Research) by James Park (CEO) and Eric Friedman (CTO).",
+          "source": "https://en.wikipedia.org/wiki/Fitbit?useskin=vector",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Revenue peaked at $2.17bn in 2016 with 23.2 million active users; over 120 million devices sold and 29 million users in over 100 countries by the Google acquisition.",
+          "source": "https://startups.rip/company/fitbit",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fitbod is a strength-training app that uses machine learning and data analytics to build personalised daily workout routines based on a user's goals, fitness level, available equipment and past performance. Launched on iOS in 2015, with an Android version released in 2020, it is headquartered in San Francisco.",
@@ -94253,9 +95431,133 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Fiverr",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.squarepeg.vc/portfolio/fiverr",
-      "website": "https://www.fiverr.com"
+      "website": "https://www.fiverr.com",
+      "funding_rounds": [
+        {
+          "id": "fiverr-seed-2010",
+          "stage": "Seed (angel)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://qumracapital.com/content/articles/my-last-board-meeting-at-fiverr",
+          "note": "Original angel group led by Jonathan Kolber and Guy Gamzu; database-only $1M figure excluded, so amount undisclosed. Tel Aviv, Israel HQ.",
+          "participants": [
+            "Jonathan Kolber",
+            "Guy Gamzu"
+          ]
+        },
+        {
+          "id": "fiverr-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "$4 million",
+          "source": "https://greatmemos.com/memos/bessemer-fiverr.pdf",
+          "note": "Israel HQ and bare-$ amount, so amount_text. Bessemer's January 2011 memo: $4M round at $14M pre-money (Bessemer $2.9M primary plus a $600k secondary purchase from founders, excluded); press later reported a $5M Series A, apparently including the earlier angel money. Exact close date unverified.",
+          "lead_investors": [
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "Jonathan Kolber",
+            "Guy Gamzu"
+          ]
+        },
+        {
+          "id": "fiverr-series-b-2012",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2012-05-03",
+          "amount_text": "$15 million",
+          "source": "https://techcrunch.com/2012/05/03/task-based-marketplace-fiverr-raises-15m-from-accel-and-bessemer/",
+          "note": "Israel HQ and bare-$ amount, so amount_text; cumulative $20M.",
+          "lead_investors": [
+            "Accel Partners"
+          ],
+          "participants": [
+            "Bessemer Venture Partners"
+          ]
+        },
+        {
+          "id": "fiverr-series-c-2014",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-08-11",
+          "amount_text": "$30 million",
+          "source": "https://www.globenewswire.com/news-release/2014/08/11/1061893/0/en/Fiverr-Raises-30-Million-to-Fuel-Global-Growth-of-World-s-Largest-Marketplace-for-Services.html",
+          "note": "Israel HQ and bare-$ amount, so amount_text; cumulative $50M.",
+          "lead_investors": [
+            "Qumra Capital"
+          ],
+          "participants": [
+            "Bessemer Venture Partners",
+            "Accel Partners"
+          ]
+        },
+        {
+          "id": "fiverr-series-d-2015",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2015-11-11",
+          "amount_text": "$60 million",
+          "source": "https://en.globes.co.il/en/article-israeli-online-freelance-services-co-fiverr-raises-60m-1001080423",
+          "note": "Israel HQ and bare-$ amount, so amount_text; cumulative $110M private funding.",
+          "lead_investors": [
+            "Square Peg Capital"
+          ],
+          "participants": [
+            "Bessemer Venture Partners",
+            "Accel",
+            "Qumra Capital"
+          ]
+        },
+        {
+          "id": "fiverr-ipo-2019",
+          "stage": "IPO (NYSE: FVRR)",
+          "stage_normalised": "IPO",
+          "announced_on": "2019-06-13",
+          "amount": 110526318,
+          "currency": "USD",
+          "valuation": 650000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2019/06/13/fiverr-ipo/",
+          "note": "Gross primary proceeds: 5,263,158 shares at $21 (reported as about $111M raised), before the underwriters' option; valuation about $650M at pricing."
+        },
+        {
+          "id": "fiverr-follow-on-2020",
+          "stage": "Follow-on public offering",
+          "stage_normalised": "Unknown",
+          "amount": 120000000,
+          "currency": "USD",
+          "source": "https://digitalmedianet.com/fiverr-announces-pricing-of-follow-on-offering/",
+          "note": "Post-IPO primary offering of 2,000,000 shares at $60 in May 2020 (not a secondary sale); exact pricing date unverified in source."
+        },
+        {
+          "id": "fiverr-convertible-debt-2020",
+          "stage": "Convertible senior notes (debt)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-10-08",
+          "amount": 460000000,
+          "currency": "USD",
+          "source": "https://en.globes.co.il/en/article-fiverr-raising-400-in-0-convertible-notes-issue-1001345085",
+          "note": "Labelled debt: 0% convertible senior notes due 2025, $400M priced plus $60M option exercised in full, $460M closed 13 October 2020."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Tel Aviv, Israel in 2010 by Micha Kaufman (CEO) and Shai Wininger.",
+          "source": "https://matrixbcg.com/blogs/brief-history/fiverr",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "2025 revenue $430.9M (2024: $391.5M) with 3.1 million annual active buyers at end-2025, down from 3.6 million a year earlier.",
+          "source": "https://listopedia.io/company/fiverr/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fivestars is a loyalty and marketing platform for local and small businesses, combining payments, rewards, promotions and automated marketing so merchants can drive repeat visits. It was acquired by the global payments company SumUp in October 2021 in a US$317 million cash-and-stock deal (a deal price, not a valuation), and its product was later marketed as Fivestars by SumUp and then as SumUp Connect.",
@@ -94579,9 +95881,107 @@
       "hq_city": "Denver",
       "hq_country": "United States",
       "name": "Flatfile",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://designerfund.com/companies",
-      "website": "https://flatfile.com"
+      "website": "https://flatfile.com",
+      "funding_rounds": [
+        {
+          "id": "flatfile-pre-seed-2019",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/flatfile-pursues-intelligent-data-importing-with-2-million-round",
+          "note": "Reported September 2019; exact day unverified.",
+          "lead_investors": [
+            "Afore Capital"
+          ],
+          "participants": [
+            "Founder Collective",
+            "Designer Fund",
+            "Liquid 2 Ventures",
+            "Gradient Ventures"
+          ]
+        },
+        {
+          "id": "flatfile-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-06-10",
+          "amount": 7600000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/06/10/flatfile-scores-7-6m-seed-investment-to-simplify-data-onboarding/",
+          "note": "Cumulative $9.7M.",
+          "lead_investors": [
+            "Two Sigma Ventures"
+          ],
+          "participants": [
+            "Afore Capital",
+            "Designer Fund",
+            "Gradient Ventures",
+            "HNVR",
+            "Work Life Ventures",
+            "Quiet Capital",
+            "Basecamp Fund",
+            "Soma Capital"
+          ]
+        },
+        {
+          "id": "flatfile-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-10",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210310005153/en/Flatfile-Raises-35-Million-in-Series-A-Funding-Led-by-Scale-Venture-Partners",
+          "note": "Cumulative nearly $45M.",
+          "lead_investors": [
+            "Scale Venture Partners"
+          ],
+          "participants": [
+            "Workday Ventures",
+            "Afore Capital",
+            "Gradient Ventures",
+            "Two Sigma Ventures"
+          ]
+        },
+        {
+          "id": "flatfile-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-09-27",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/09/27/document-onboarding-startup-flatfile-nabs-50m-from-investors-including-workday/",
+          "note": "Cumulative $94.7M.",
+          "lead_investors": [
+            "Tiger Global"
+          ],
+          "participants": [
+            "Gradient Ventures",
+            "Scale Venture Partners",
+            "Workday Ventures",
+            "Afore Capital",
+            "Two Sigma Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2018 by David Boskovic (CEO) and Eric Crane (COO), who met the data-import problem while working at Envoy; headquartered in Denver, Colorado.",
+          "source": "https://www.saastr.com/saastr-ai-app-of-the-week-flatfile-ai-powered-data-migration/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "500 companies and thousands of developers on the platform at the September 2022 Series B, with customers including ClickUp, Square, AstraZeneca and Spotify.",
+          "source": "https://techcrunch.com/2022/09/27/document-onboarding-startup-flatfile-nabs-50m-from-investors-including-workday/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Flatiron Health is a New York-based health technology company focused on oncology. It built an oncology-specific electronic health record (OncoEMR) and a platform that curates clinical data from community oncology practices and academic medical centers into real-world evidence and analytics for cancer care providers, researchers and life-science companies. Founded in 2012 by Nat Turner and Zach Weinberg, who had previously sold Invite Media to Google, it raised a $175 million Series C led by Roche in 2016, and in 2018 Roche agreed to acquire all outstanding shares of Flatiron Health for an additional $1.9 billion (a deal price, not a valuation); Flatiron continues to operate as an independent affiliate within the Roche Group.",
