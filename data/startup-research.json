@@ -75365,9 +75365,68 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "GAIB",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://gaib.ai"
+      "website": "https://gaib.ai",
+      "funding_rounds": [
+        {
+          "id": "gaib-2024-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-12-06",
+          "amount_text": "$5 million",
+          "source": "https://blog.gaib.ai/gaib-raises-5m-pre-seed-to-build-the-first-economic-layer-for-ai-compute/",
+          "note": "Bare $ for a Singapore-HQ company, kept as amount_text. Database valuations/dates excluded; token/TGE and AID vault deposits are not funding rounds.",
+          "lead_investors": [
+            "Hack VC",
+            "Faction",
+            "Hashed"
+          ],
+          "participants": [
+            "The Spartan Group",
+            "L2IV",
+            "CMCC Global",
+            "Animoca Brands",
+            "IVC",
+            "MH Ventures",
+            "Presto Labs",
+            "J17",
+            "IDG Blockchain",
+            "280 Capital",
+            "Aethir",
+            "NEAR Foundation"
+          ]
+        },
+        {
+          "id": "gaib-2025-strategic",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-08-01",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://blog.gaib.ai/gaib-raises-10m-to-accelerate-onchain-ai-infrastructure-led-by-amber-group/",
+          "note": "Explicitly $10M USD; strategic round with proceeds deployed into tokenized GPU assets, not a labelled VC stage. Other Asia-based investors unnamed.",
+          "lead_investors": [
+            "Amber Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "economic-layer-ai-compute",
+          "label": "Product",
+          "value": "GAIB builds an economic layer for AI compute by tokenizing enterprise-grade GPUs and their yields, enabling GPU collateralisation and yield access.",
+          "source": "https://blog.gaib.ai/gaib-raises-5m-pre-seed-to-build-the-first-economic-layer-for-ai-compute/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "aid-synthetic-dollar",
+          "label": "Product",
+          "value": "GAIB's AID is an AI synthetic dollar with sAID staking; Kony Kwong is CEO and co-founder.",
+          "source": "https://blog.gaib.ai/gaib-raises-10m-to-accelerate-onchain-ai-infrastructure-led-by-amber-group/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Customer success and product experience platform that helps subscription businesses retain customers, drive product adoption and grow recurring revenue by unifying customer data and flagging churn risk. Founded as JBara Software and renamed Gainsight in 2013; Lightspeed led its $52 million Series E in 2017, and Vista Equity Partners took a majority stake in November 2020.",
@@ -75790,9 +75849,60 @@
       "hq_city": "El Segundo",
       "hq_country": "United States",
       "name": "Gallatin AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.8vc.com/companies",
-      "website": "https://gallatin.ai"
+      "website": "https://gallatin.ai",
+      "funding_rounds": [
+        {
+          "id": "gallatin-2025-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-04-08",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.gallatin.ai/news/gallatin-seriesseed-defenselogistics",
+          "note": "Emerged from stealth; incubated through 8VC Build. The 2026 Series A release retrospectively dates the seed financing to 2024; April 2025 is the announcement. Some coverage mislabels it pre-seed.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "Silent Ventures",
+            "Moonshots Capital",
+            "Timeless Partners",
+            "Banter Capital"
+          ]
+        },
+        {
+          "id": "gallatin-2026-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-10-08",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.gallatin.ai/news/series-a-announcement",
+          "note": "No lead named in the announcement (backed by 8VC, Silent Ventures and others). Company-stated $70M total raised does not reconcile with $15M + $50M announced rounds; no extra round is imputed.",
+          "participants": [
+            "8VC",
+            "Silent Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2024",
+          "label": "Founded",
+          "value": "Gallatin AI was founded in 2024 by Woody Glier, Daniel Buchmueller and Brian Ballard and incubated through 8VC Build.",
+          "source": "https://www.gallatin.ai/news/gallatin-seriesseed-defenselogistics",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "navigator-platform",
+          "label": "Product",
+          "value": "Gallatin's Navigator is an AI-native sustainment and logistics decision-support platform, headquartered in El Segundo with Washington DC and Austin offices and deployed with US Army and Air Force customers.",
+          "source": "https://www.gallatin.ai/news/series-a-announcement",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "AI platform for manufacturers that connects and unifies data from ERPs, email, files and other systems and automates manufacturing back-office workflows — quoting, accounts payable/receivable, procurement, inventory and scheduling. Pear lists it as an 'AI workforce for your manufacturing back offices' and 'the operating system for autonomous factories'.",
@@ -75912,9 +76022,64 @@
       "hq_city": "Ivry-sur-Seine",
       "hq_country": "France",
       "name": "Gama Space",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.ewor.com/our-startups",
-      "website": "https://www.gamaspace.com"
+      "website": "https://www.gamaspace.com",
+      "funding_rounds": [
+        {
+          "id": "gama-2022-first-round",
+          "stage": "First funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-03-22",
+          "amount": 2000000,
+          "currency": "EUR",
+          "source": "https://tech.eu/2022/03/22/french-space-exploration-startup-gama-raises-2-million-to-deploy-solar-sail",
+          "note": "€2M as stated in European press (TechCrunch rendered $2M). Bpifrance/CNES public-sector co-investment; no grant/debt split stated. Labelled seed in some coverage, pre-seed in other.",
+          "lead_investors": [
+            "Bpifrance",
+            "CNES"
+          ],
+          "participants": [
+            "Possible Ventures",
+            "Kima Ventures",
+            "Nicolas Pinto",
+            "Marie Outtier",
+            "Romain Afflelou"
+          ]
+        },
+        {
+          "id": "gama-2026-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-11-12",
+          "amount": 15000000,
+          "currency": "EUR",
+          "source": "https://techfundingnews.com/gama-15m-seed-satellite-solar-arrays-wing/",
+          "note": "€15M as announced; US conversions (~$16.6M) not recorded. No lead named in announcement coverage.",
+          "participants": [
+            "Transition Ventures",
+            "Planet A",
+            "Draper Associates",
+            "Manta Ray Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founded",
+          "value": "Gama was founded by Andrew Nutter, Thibaud Elziere and Louis de Gouyon Matignon (who left in 2024); founded year is reported as 2020 in 2022 coverage and 2022 in 2026 coverage.",
+          "source": "https://techcrunch.com/2022/03/21/french-aerospace-company-gama-raises-2m-to-develop-a-solar-sail-spacecraft/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "wing-solar-array",
+          "label": "Product",
+          "value": "After the Gama Alpha solar-sail demonstration launched in 2023, Gama pivoted to Wing, an ultra-light deployable solar array for satellites; its first Wing production line is at Ivry-sur-Seine.",
+          "source": "https://techfundingnews.com/gama-15m-seed-satellite-solar-arrays-wing/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Gamebeast is a LiveOps and data-insights platform for developers of user-generated-content games, initially on Roblox, providing no-code tools for live game updates, A/B testing, analytics and audience segmentation without shipping new builds. Founded in 2023, it came through a16z's SPEEDRUN accelerator and in September 2024 announced a $3.7 million pre-seed round led by J2 Ventures with participation from a16z SPEEDRUN.",
@@ -75928,9 +76093,45 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Gamebeast",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://gamebeast.gg"
+      "website": "https://gamebeast.gg",
+      "funding_rounds": [
+        {
+          "id": "gamebeast-2024-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-09-18",
+          "amount": 3700000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/09/18/the-22-year-old-building-roblox-developer-tools-to-make-gaming-more-efficient/",
+          "note": "Only verifiable announced round. Database Series A/seed entries conflate a different Web3 company (Game Beast, rebranded Ephyra) and are excluded.",
+          "lead_investors": [
+            "J2 Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz Speedrun",
+            "The Mini Fund",
+            "Le Zhang"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2023",
+          "label": "Founded",
+          "value": "Gamebeast was founded in late 2023 by Zander Brumbaugh; it graduated from a16z Games Speedrun in March 2024 and grew from 4 to 16 staff by September 2024.",
+          "source": "https://techcrunch.com/2024/09/18/the-22-year-old-building-roblox-developer-tools-to-make-gaming-more-efficient/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "liveops-platform",
+          "label": "Product",
+          "value": "Gamebeast is a no-code LiveOps and data-insights platform for Roblox and user-generated-content game developers, working with 40+ developers at its pre-seed announcement.",
+          "source": "https://techcrunch.com/2024/09/18/the-22-year-old-building-roblox-developer-tools-to-make-gaming-more-efficient/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "GamerXSociety is a gaming rewards platform that converts gameplay across PlayStation, Xbox and Steam into real-world perks, discounts and rewards from brand partners, while giving brands first-party consumer insights; it also runs gaming events and esports activations and reports a network of more than 200,000 players. Founder Jeff Ivory was selected for Andreessen Horowitz's Talent x Opportunity (TxO) Fall 2024 cohort.",
@@ -77211,9 +77412,65 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "Generalist AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.8vc.com/companies/generalist",
-      "website": "https://generalistai.com"
+      "website": "https://generalistai.com",
+      "funding_rounds": [
+        {
+          "id": "generalist-2026-series-b",
+          "stage": "Series B (reported label)",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-06-04",
+          "amount": 400000000,
+          "currency": "USD",
+          "valuation": 2000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.therobotreport.com/generalist-raises-400m-to-scale-its-general-purpose-ai-models/",
+          "note": "Company announced $400M new funding at a $2B valuation; Series B label is press-reported. Database-only $12.5M seed and $128M Series A splits are excluded; the round brought total funding to over $500M.",
+          "lead_investors": [
+            "Radical Ventures"
+          ],
+          "participants": [
+            "8VC",
+            "Union Square Ventures",
+            "Hanabi Capital",
+            "Norwest",
+            "NVIDIA",
+            "Boldstart Ventures",
+            "Spark Capital",
+            "Bezos Expeditions",
+            "NFDG"
+          ]
+        },
+        {
+          "id": "generalist-2026-series-b-extension",
+          "stage": "Series B extension (press-reported)",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-08-25",
+          "amount_text": "nearly $200 million (press-reported)",
+          "source": "https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b-valuation-sources-say/",
+          "note": "Press-reported from a regulatory filing and unnamed sources; not confirmed by the company. Nearly $200M fresh capital taking the Series B to $600M at a reported $3B valuation; no amount is charted.",
+          "lead_investors": [
+            "8VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2024",
+          "label": "Founded",
+          "value": "Generalist AI was founded in 2024 in San Mateo by Pete Florence, Andy Zeng and Andrew Barry to build embodied foundation models for general-purpose robots.",
+          "source": "https://www.therobotreport.com/generalist-raises-400m-to-scale-its-general-purpose-ai-models/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "gen-models",
+          "label": "Product",
+          "value": "Generalist released GEN-0 in November 2025, pretrained on over 270,000 hours of real-world manipulation data, and GEN-1 in April 2026.",
+          "source": "https://generalistai.com/blog/gen-0",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Genesis AI is a full-stack physical AI and robotics company building GENE, a universal robotics foundation model, together with its own dexterous robotic hardware, a physics-based simulation platform and its Eno general-purpose robot. It emerged from stealth in July 2025 with a $105 million seed round co-led by Eclipse Ventures and Khosla Ventures. In November 2026 it raised a $500 million Series A round co-led by Premji Invest, Khosla Ventures and Eclipse.",
@@ -77229,9 +77486,73 @@
         }
       ],
       "name": "Genesis AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.khoslaventures.com/portfolio",
-      "website": "https://www.genesis.ai"
+      "website": "https://www.genesis.ai",
+      "funding_rounds": [
+        {
+          "id": "genesis-ai-2025-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-07-01",
+          "amount_text": "$105 million",
+          "source": "https://techcrunch.com/2025/07/01/genesis-ai-launches-with-105m-seed-funding-from-eclipse-khosla-to-build-ai-models-for-robots/",
+          "note": "Bare $ for a Paris/San Carlos dual-HQ company, kept as amount_text. Emerged from stealth with this round.",
+          "lead_investors": [
+            "Eclipse",
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Bpifrance",
+            "HSG",
+            "Eric Schmidt",
+            "Xavier Niel"
+          ]
+        },
+        {
+          "id": "genesis-ai-2026-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-11-17",
+          "amount_text": "$500 million",
+          "source": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+          "note": "Bare $ for a dual-HQ company, kept as amount_text; announced at a $3.5B post-money valuation.",
+          "lead_investors": [
+            "Premji Invest",
+            "Khosla Ventures",
+            "Eclipse"
+          ],
+          "participants": [
+            "Durable Capital Partners",
+            "T. Rowe Price Associates",
+            "Bpifrance",
+            "HSG",
+            "NVIDIA",
+            "AMD Ventures",
+            "Zoom",
+            "Samsung Next",
+            "Ericsson",
+            "Eric Schmidt",
+            "Xavier Niel"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "co-founders",
+          "label": "Founded",
+          "value": "Genesis AI was co-founded by Zhou Xian and Théophile Gervet, who met as Carnegie Mellon robotics graduate students; Gervet was previously a Mistral AI research scientist.",
+          "source": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "eno-robot",
+          "label": "Product",
+          "value": "Genesis AI unveiled Eno, its first general-purpose robot operated by the GENE robotics foundation model, in June 2026, targeting customer deployments by end of 2026.",
+          "source": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Genesis Global (listed by GV simply as Genesis) is a financial markets software company whose low-code application platform lets financial institutions build, automate and extend applications for capital markets far faster than conventional development. It raised a $45 million Series B in 2021 led by Accel, with GV among the new investors. In 2022 it raised a $200 million Series C led by Tiger Global Management, with Accel, GV, Illuminate Financial, Insight Partners and Salesforce Ventures participating.",
@@ -78939,7 +79260,93 @@
       "founded_year": 2023,
       "website": "https://gimletlabs.ai",
       "source": "https://sapphireventures.com/companies",
-      "reviewed_at": "2026-12-08"
+      "reviewed_at": "2026-12-15",
+      "funding_rounds": [
+        {
+          "id": "gimlet-2025-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-10-22",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2025/10/22/3171079/0/en/Gimlet-Labs-Emerges-from-Stealth-with-8-Figure-Revenues-Fundamentally-Shifting-the-Paradigm-in-How-Agentic-AI-Workloads-Are-Run-and-Opening-Up-New-Compute-Capacity.html",
+          "note": "Emerged from stealth with eight-figure revenues. A database $12.3M/2023 seed entry is superseded by this announcement.",
+          "lead_investors": [
+            "Factory"
+          ],
+          "participants": [
+            "Jon Feiber",
+            "Dylan Field",
+            "Amarjit Gill",
+            "Akshay Kothari",
+            "Nick McKeown",
+            "Raghu Raghuram",
+            "Lip-Bu Tan"
+          ]
+        },
+        {
+          "id": "gimlet-2026-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-03-23",
+          "amount": 80000000,
+          "currency": "USD",
+          "source": "https://gimletlabs.ai/blog/announcing-series-a",
+          "note": "Brought total raised to $92M. A secondary ~$980M valuation is not in the company announcement and is excluded.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "Eclipse",
+            "Factory",
+            "Prosperity7",
+            "Triatomic"
+          ]
+        },
+        {
+          "id": "gimlet-2026-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-09-04",
+          "amount": 300000000,
+          "currency": "USD",
+          "valuation": 3000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2026/09/04/3356707/0/en/now-valued-at-3-billion-gimlet-labs-raises-300-million-in-series-b-led-by-andreessen-horowitz-for-industry-s-first-multi-silicon-inference-cloud-for-agentic-ai.html",
+          "note": "Brought total funding to $392M at a stated $3B valuation.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "M12",
+            "Arm",
+            "Menlo Ventures",
+            "Factory",
+            "Eclipse",
+            "Prosperity7",
+            "Triatomic",
+            "Tiger Global Management",
+            "Wing Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "pixie-team",
+          "label": "Founded",
+          "value": "Gimlet Labs' co-founders Zain Asgar, Michelle Nguyen, Omid Azizi, Natalie Serrino and James Bartlett were the team behind Pixie, acquired by New Relic; the company is headquartered in San Francisco.",
+          "source": "https://sapphireventures.com/blog/gimlet-labs-series-b-multi-silicon-inference/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "multi-silicon-cloud",
+          "label": "Product",
+          "value": "Gimlet Cloud is a multi-silicon inference cloud that decomposes agentic AI workloads and routes each stage to right-sized GPUs, SRAM-centric accelerators or CPUs.",
+          "source": "https://gimletlabs.ai/blog/announcing-series-b",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "name": "Giphy",
@@ -79554,9 +79961,65 @@
         }
       ],
       "name": "Giza",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.gizatech.xyz"
+      "website": "https://www.gizatech.xyz",
+      "funding_rounds": [
+        {
+          "id": "giza-2023-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2023-07-11",
+          "amount_text": "$3 million",
+          "source": "https://www.businesswire.com/news/home/20230711269424/en/Giza-Raises-3M-Pre-Seed-Led-by-CoinFund-to-Bring-Artificial-Intelligence-to-Web3-Smart-Contracts",
+          "note": "Bare $ for a non-US-HQ company (Gizatech AG), kept as amount_text. A database $3.29M figure is excluded.",
+          "lead_investors": [
+            "CoinFund"
+          ],
+          "participants": [
+            "Arrington Capital",
+            "StarkWare",
+            "TA Ventures",
+            "Rand Hindi",
+            "Julien Bouteloup"
+          ]
+        },
+        {
+          "id": "giza-2025-seed",
+          "stage": "Seed (additional private funding)",
+          "stage_normalised": "Unknown",
+          "event_on": "2025-05",
+          "event_on_source": "https://chainwire.org/2025/05/20/giza-announces-giza-token-generation-event-to-power-omnichain-autonomous-agents/",
+          "amount_text": "$2.2 million (reported); $5.2 million cumulative private funding",
+          "source": "https://chainwire.org/2025/05/20/giza-announces-giza-token-generation-event-to-power-omnichain-autonomous-agents/",
+          "note": "The company's $5.2M private-funding figure is cumulative ($3M pre-seed + ~$2.2M reported May 2025 round), not a separate $5.2M round; database '$5.2M Series A' entries double-count and are excluded. The $GIZA token generation event is a token event, not a funding round.",
+          "lead_investors": [
+            "CoinFund"
+          ],
+          "participants": [
+            "Base Ecosystem Fund",
+            "Arrington Capital",
+            "Echo",
+            "Re7 Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "arma-agent",
+          "label": "Product",
+          "value": "Giza's flagship ARMA stablecoin yield-optimisation agent launched on Base in January 2025 and had optimised over $30M across 100,000+ autonomous trades by May 2025.",
+          "source": "https://chainwire.org/2025/05/20/giza-announces-giza-token-generation-event-to-power-omnichain-autonomous-agents/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "leadership",
+          "label": "Founders",
+          "value": "Giza's 2025 leadership was Renç Korzay (CEO), Fran Algaba (CTO) and Cem Dagdelen (CPO).",
+          "source": "https://www.kucoin.com/blog/hk-kucoin-ama-with-giza-giza-the-rise-of-non-custodial-algorithmic-agents-in-decentralized-finance",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Tallinn-based climate-tech startup that uses AI modelling and tissue cultivation to accelerate the growth of tree seedlings for more resilient and diverse forest ecosystems, backed by Icebreaker.vc at pre-seed. It later launched Grant, an AI-powered assistant that helps landowners in England understand and apply for tree-related grants covering woodland, hedgerows and agroforestry.",
@@ -80285,9 +80748,74 @@
       "hq_city": "Gurugram",
       "hq_country": "India",
       "name": "GlobalFair",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://myglobalfair.com"
+      "website": "https://myglobalfair.com",
+      "funding_rounds": [
+        {
+          "id": "globalfair-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-02-08",
+          "amount_text": "$2 million",
+          "source": "https://yourstory.com/2021/02/funding-alert-globalfair-seed-round-saama-capital-india-quotient",
+          "note": "Bare $ for a Gurugram-HQ company, kept as amount_text.",
+          "lead_investors": [
+            "Saama Capital",
+            "India Quotient"
+          ],
+          "participants": [
+            "Shashank Kumar",
+            "Harshil Mathur",
+            "Kunal Shah",
+            "Harsh Shah",
+            "Farooq Adam"
+          ]
+        },
+        {
+          "id": "globalfair-2022-series-a-equity",
+          "stage": "Series A (equity portion)",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-10-20",
+          "amount_text": "$12 million equity",
+          "source": "https://techcrunch.com/2022/10/20/globalfair-secures-new-cash-to-simplify-procuring-construction-materials/",
+          "note": "Equity portion of a combined $20M Series A package ($12M equity + $8M debt recorded separately); bare $ kept as amount_text. Brought total raised to $22M.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Saama Capital",
+            "India Quotient",
+            "AUM Ventures",
+            "Stride Ventures"
+          ]
+        },
+        {
+          "id": "globalfair-2022-series-a-debt",
+          "stage": "Series A debt portion",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-10-20",
+          "amount_text": "$8 million debt",
+          "source": "https://techcrunch.com/2022/10/20/globalfair-secures-new-cash-to-simplify-procuring-construction-materials/",
+          "note": "Debt portion of the combined $20M Series A package, not equity."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "launched-2020",
+          "label": "Founded",
+          "value": "GlobalFair was launched in 2020 by Shaily Garg and Ashish Chandra as a B2B marketplace for ready-to-install building materials for US construction contractors.",
+          "source": "https://techcrunch.com/2022/10/20/globalfair-secures-new-cash-to-simplify-procuring-construction-materials/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "supply-base",
+          "label": "Operations",
+          "value": "At its Series A, GlobalFair worked with hundreds of US contractors on multifamily and hospitality projects, with supply concentrated in India, Vietnam and Southeast Asia.",
+          "source": "https://techcrunch.com/2022/10/20/globalfair-secures-new-cash-to-simplify-procuring-construction-materials/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Glorify is a London-based Christian devotional and well-being app offering daily worship structure, guided meditation, audio Bible passages, prayers and Christian music for a global subscription audience. It closed a $40 million Series A in December 2021 led by Andreessen Horowitz (a16z), with participation from SoftBank Latin America Fund and K5 Global, and a further $40 million Series B in March 2022 led by SoftBank Latin America Fund.",
@@ -85299,9 +85827,68 @@
       "hq_city": "Boston",
       "hq_country": "United States",
       "name": "Groma",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.groma.com/"
+      "website": "https://www.groma.com/",
+      "funding_rounds": [
+        {
+          "id": "groma-2022-debt-facility",
+          "stage": "Three-part debt facility",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-08-29",
+          "amount": 41500000,
+          "currency": "USD",
+          "source": "https://www.needhambank.com/about/news/groma-and-needham-bank-partner-to-finance-multi-family-investments-in-boston-ma",
+          "note": "Property/operating debt facility financing multifamily acquisition and rehabilitation, not equity.",
+          "lead_investors": [
+            "Needham Bank"
+          ]
+        },
+        {
+          "id": "groma-2023-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2023-06",
+          "event_on_source": "https://republic.com/groma",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://republic.com/groma",
+          "note": "Operating-company (GromaCorp) Series A closed mid-2023 per co-founder interview; no lead or participant list announced. Conflicting database variants ($29.8M/$20M, $80M valuation) and GromaREIT property-vehicle capital are excluded."
+        },
+        {
+          "id": "groma-2026-strategic-equity",
+          "stage": "Strategic equity round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-09-01",
+          "amount": 17500000,
+          "currency": "USD",
+          "source": "https://groma.substack.com/p/groma-announces-strategic-equity",
+          "note": "Oversubscribed equity round (described by a participant as a Series A extension), not a token sale; no lead named. Property-vehicle equity and credit facilities are excluded.",
+          "participants": [
+            "Coinbase Ventures",
+            "F-Prime",
+            "Valor Equity Partners",
+            "Castle Island Ventures",
+            "L1D AG"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "mini-multi",
+          "label": "Product",
+          "value": "Groma focuses on mini-multi rental buildings of 2–20 units; its ecosystem passed 150 buildings across Greater Boston and Providence by September 2026 and 175 properties by December 2026.",
+          "source": "https://groma.substack.com/p/groma-announces-strategic-equity",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "gromacoin",
+          "label": "Product",
+          "value": "GromaCoin (GRO) is an ERC-3643 token representing fractional ownership of Groma's property ecosystem, described in September 2026 as 86 million coins valued at $1.07 each.",
+          "source": "https://groma.substack.com/p/groma-announces-strategic-equity",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Groove Health is a clinician-led remote care program for adults over 65 living with osteoporosis, osteopenia, sarcopenia and arthritis. Members work from home with a licensed physical therapist and a supervising physician on personalised strength, balance and bone-density programs, with care covered by Medicare in California. Designer Fund describes it as remote, evidence-based movement and exercise programs from certified specialists to reduce pain and build strength and mobility.",
@@ -85485,8 +86072,45 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Grove AI",
-      "reviewed_at": "2026-12-08",
-      "source": "https://pear.vc/companies/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://pear.vc/companies/",
+      "funding_rounds": [
+        {
+          "id": "grove-ai-2025-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-01-07",
+          "amount": 4900000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250107054287/en/Grove-Secures-%244.9-Million-to-Transform-Clinical-Trials-with-Agentic-AI",
+          "note": "Only announced funding round found.",
+          "lead_investors": [
+            "A*"
+          ],
+          "participants": [
+            "Afore Capital",
+            "LifeX Ventures",
+            "Pear VC",
+            "Upfront Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "grace-agent",
+          "label": "Product",
+          "value": "Grove AI's Grace was a multilingual 24/7 AI clinical-research agent that prescreened participants, scheduled appointments and coordinated trial logistics.",
+          "source": "https://www.businesswire.com/news/home/20250107054287/en/Grove-Secures-%244.9-Million-to-Transform-Clinical-Trials-with-Agentic-AI",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "hippocratic-acquisition-2026",
+          "label": "Acquisition",
+          "value": "Hippocratic AI acquired Grove AI in January 2026 on undisclosed terms, bringing Grace into its life-sciences division; co-founders Tran Le and Sohit Gatiganti were former Stanford Medicine AI researchers.",
+          "source": "https://www.fiercehealthcare.com/ai-and-machine-learning/jpm26-hippocratic-ai-acquires-grove-ai-taps-life-sciences-leaders-focus",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Grow Inc (styled GROW Inc) is an Australian fintech that provides technology and administration services to superannuation funds and fund managers. It began as the consumer super fund GROW Super, then pivoted to administration, building DLTA, a registry platform on distributed ledger technology that powers its Member Online and Admin Online products for clients including HESTA and Vanguard Super. MUFG Pension & Market Services agreed in 2026 to acquire the company, a deal the ACCC cleared in October 2026.",
@@ -86493,9 +87117,32 @@
       "founded_year": 2025,
       "founders": [],
       "name": "Hadron",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://hadron.fi"
+      "website": "https://hadron.fi",
+      "profile_facts": [
+        {
+          "key": "programmable-propamm",
+          "label": "Product",
+          "value": "Hadron lets token teams deploy their own proprietary automated market maker on Solana, with pools available through major Solana DEX aggregators from launch.",
+          "source": "https://en.theblockbeats.news/news/61633",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "alliance-all16",
+          "label": "Programme",
+          "value": "Hadron's founders were reported in March 2026 as coming from the Solana Foundation and Alchemy, and Hadron was one of 18 projects in Alliance's ALL16 cohort.",
+          "source": "https://en.theblockbeats.news/news/61633",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "no-verifiable-rounds",
+          "label": "Funding",
+          "value": "No press, company or VC announcement of a Hadron funding round was verified, so no round is recorded; database-only Alliance/Coinbase Ventures figures are excluded, though Coinbase Ventures lists Hadron in its portfolio.",
+          "source": "https://www.coinbase.com/ventures/portfolio",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Haedal Protocol is a liquid staking protocol built on the Sui blockchain, letting users stake SUI and receive the liquid staking token haSUI so they can earn staking rewards while staying active in Sui DeFi. The protocol went live on Sui mainnet in September 2023. In January 2025 it closed a seed funding round (amount undisclosed in the announcement) with participation from Hashed, OKX Ventures, Animoca Ventures, Comma3 Ventures and the Sui Foundation, and its HAEDAL token was listed in April 2025. Hashed lists Haedal in its portfolio.",
