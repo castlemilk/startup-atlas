@@ -2265,6 +2265,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://dagster.io/blog'},
     {'id': 'daily-news', 'name': 'Daily',
      'url': 'https://www.daily.co/blog'},
+    # Ninety-seventh #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Damora Therapeutics' investor-relations News
+    # Releases index (ir.damoratx.com/news-and-events/
+    # news-releases) is its dated first-party release
+    # index, leading with 1 Dec 2026 and 5 Nov 2026
+    # inducement-grant releases and the 4 Nov 2026
+    # third-quarter results release. Dandelion
+    # Energy's post archive (dandelionenergy.com/
+    # category/post) is its dated first-party index,
+    # leading with the 1 Oct 2026 Vermont Gas
+    # geothermal partnership and 23 Sep 2026 Virginia
+    # post, and carrying its $40M Series C close.
+    # Daily Harvest was checked and not added: its
+    # blog is recipe/nutrition SEO content, with
+    # announcements issued via PR Newswire. Both
+    # additions are the next alphabetical successors
+    # to Daily after that skip.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'damora-therapeutics-news',
+     'name': 'Damora Therapeutics',
+     'url': 'https://ir.damoratx.com/news-and-events/news-releases'},
+    {'id': 'dandelion-energy-news',
+     'name': 'Dandelion Energy',
+     'url': 'https://dandelionenergy.com/category/post'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
