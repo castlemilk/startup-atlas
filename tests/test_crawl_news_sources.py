@@ -2170,6 +2170,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://cygnvs.com/resource-type/press-releases/'},
     {'id': 'cyera-news', 'name': 'Cyera',
      'url': 'https://www.cyera.com/press-releases'},
+    # Ninety-third #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cymbal's blog (cymbal.co/blog) is its dated
+    # first-party announcement index, leading with
+    # 31 Oct 2026 1015 Folsom customer story, 20 Oct
+    # 2026 Cymbal Agent private beta, 23 Sep 2026
+    # Instagram DMs and 2 Sep 2026 Cymbal MCP beta.
+    # Cyngn's press-releases index (cyngn.com/pr) is
+    # its first-party press-release listing, with
+    # dated releases including 26 Oct 2026 SOC 2
+    # Type II examination, 12 Oct 2026 DriveMod
+    # EasyLaunch and 9 Oct 2026 autonomous fleet
+    # footprint expansion.
+    # Checked and not added: Cymbal (blockchain
+    # explorer) (no website in corpus).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cymbal-news', 'name': 'Cymbal',
+     'url': 'https://cymbal.co/blog'},
+    {'id': 'cyngn-news', 'name': 'Cyngn',
+     'url': 'https://www.cyngn.com/pr'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
