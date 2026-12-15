@@ -66140,8 +66140,115 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Cumulus Networks",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "cumulus-2013-seed-series-a",
+          "stage": "Seed + Series A (combined early funding)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2013-06-19",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20130619/cumulus-networks-comes-out-of-stealth-with-linux-for-data-center-networks/",
+          "note": "Stealth-exit disclosure: over $15 million raised to that point across an earlier seed (~$1.8 million reported Mar 2012) and the Andreessen Horowitz-led Series A; combined cumulative figure, not Series A alone, and the seed is not counted separately. Later cumulative totals reconcile: $15M + $36M + $35M + $43M = $129M.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Battery Ventures",
+            "Peter Wagner",
+            "Ed Bugnion",
+            "Diane Greene",
+            "Mendel Rosenblum"
+          ]
+        },
+        {
+          "id": "cumulus-2014-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "event_on": "2014",
+          "event_on_source": "https://www.networkworld.com/article/943476/cumulus-tweaks-executive-lineup.html",
+          "amount": 36000000,
+          "currency": "USD",
+          "source": "https://www.networkworld.com/article/943476/cumulus-tweaks-executive-lineup.html",
+          "note": "No standalone Series B release found; press-verified retrospectively ($51 million in two rounds, $36 million Series B). Exact date not press-verified; database Jan 2014 dates coincide with the Dell partnership and are not used. Analyst valuation estimates not recorded.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Battery Ventures",
+            "Andreessen Horowitz",
+            "Diane Greene",
+            "Mendel Rosenblum"
+          ]
+        },
+        {
+          "id": "cumulus-2016-series-c",
+          "stage": "Series C (down round)",
+          "stage_normalised": "Series C",
+          "event_on": "2016-01",
+          "event_on_source": "https://venturebeat.com/dev/cumulus-networks-raises-a-35-million-down-round",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/dev/cumulus-networks-raises-a-35-million-down-round",
+          "note": "Reported by 21 Jan 2016, exact day not press-verified; CEO confirmed a down round versus two years earlier, valuation undisclosed. Cumulative after: $86 million.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Battery Ventures",
+            "Sequoia Capital",
+            "SV Angel",
+            "Wing Venture Capital",
+            "Top Tier Capital"
+          ]
+        },
+        {
+          "id": "cumulus-2018-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-01-23",
+          "amount": 43000000,
+          "currency": "USD",
+          "source": "https://siliconangle.com/2018/01/23/cumulus-networks-lands-43m-funding-investors-bet-shift-open-networks/",
+          "note": "Led by Telstra Ventures, a prior customer; brought company-announced cumulative total to $129 million (some press/database totals of ~$134 million appear to double-count the early seed).",
+          "lead_investors": [
+            "Telstra Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Battery Ventures",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "cumulus-2020-nvidia-acquisition",
+          "stage": "Acquisition by NVIDIA (strategic, undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2020-05-04",
+          "amount_text": "undisclosed",
+          "source": "https://techcrunch.com/2020/05/04/nvidia-acquires-cumulus-networks/",
+          "note": "Acquisition announced 4 May 2020, joined NVIDIA networking unit by 16 Jun 2020; price undisclosed.",
+          "lead_investors": [
+            "NVIDIA"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Cumulus Networks was founded in 2010 by JR Rivers and Nolan Leake, headquartered in Mountain View, California (Sunnyvale at launch), building Cumulus Linux for bare-metal data-centre switches.",
+          "source": "https://venturebeat.com/dev/cumulus-networks-raises-a-35-million-down-round",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the NVIDIA acquisition close in June 2020 Cumulus had over 2,000 customers across 130 hardware platforms, up from 375 customers in January 2016 and over 800 in January 2018.",
+          "source": "https://blogs.nvidia.com/blog/2020/06/16/cumulus-programming-networks/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "CUR8 (legal name CUR8 Earth Limited) is a carbon-removals intelligence and market-making platform that performs due diligence on carbon removal suppliers and builds curated, diversified portfolios of high-quality removal credits — spanning nature-based, hybrid and engineered methods — for corporate buyers pursuing net zero. It raised a £5.3M (about $6.5M) pre-seed led by GV in May 2023 and a seed round led by Airbus Ventures in September 2025. The company remains operating from London.",
@@ -66403,9 +66510,204 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Current (fintech)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://current.com"
+      "website": "https://current.com",
+      "funding_rounds": [
+        {
+          "id": "current-2017-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-03-07",
+          "amount": 3600000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/03/07/current-wants-to-digitize-your-kids-allowance-with-an-app-and-a-debit-card/",
+          "note": "Seed for the teen debit-card product; database-only 2015 pre-seed excluded.",
+          "lead_investors": [
+            "Expa",
+            "Human Ventures"
+          ],
+          "participants": [
+            "Future Perfect Ventures"
+          ]
+        },
+        {
+          "id": "current-2017-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-10-25",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/10/25/current-raises-5m-for-its-debit-card-for-teens-that-parents-control-with-an-app/",
+          "note": "Some republications dated 26 Oct 2017.",
+          "lead_investors": [
+            "QED Investors"
+          ],
+          "participants": [
+            "Cota Capital"
+          ]
+        },
+        {
+          "id": "current-2018-series-a-extension",
+          "stage": "Series A extension (strategic)",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-02-27",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/02/27/teen-debit-card-current-raises-1-million-more-from-fifth-third-capital/",
+          "note": "Extension, not a new series; amount learned by TechCrunch rather than disclosed by Current. Brought Series A to $6 million and cumulative to $10 million.",
+          "lead_investors": [
+            "Fifth Third Capital"
+          ]
+        },
+        {
+          "id": "current-2019-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-10-24",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/current-raises-20-million-in-series-b-funding-expands-partnership-with-visa-and-surpasses-500-000-customers-300944923.html",
+          "note": "Cumulative $45 million stated, not the round size, implying prior unannounced capital beyond the press-verified rounds; not reconstructed from databases. Wellington lead is press-reported; the release does not say 'led'.",
+          "lead_investors": [
+            "Wellington Management Company"
+          ],
+          "participants": [
+            "Galaxy Digital EOS VC Fund",
+            "CMFG Ventures",
+            "QED Investors",
+            "Expa",
+            "Elizabeth Street Ventures"
+          ]
+        },
+        {
+          "id": "current-2020-additional-funding",
+          "stage": "Additional funding (undisclosed, no stage label)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-06-17",
+          "amount_text": "undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/current-sees-record-growth-as-it-surpasses-one-million-members-raises-additional-funding-301078456.html",
+          "note": "Undisclosed amount from Foundation Capital with no stage label announced; database 'Series B extension' label not used.",
+          "participants": [
+            "Foundation Capital"
+          ]
+        },
+        {
+          "id": "current-2020-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-11-24",
+          "amount": 131000000,
+          "currency": "USD",
+          "valuation": 750000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/current-announces-131-million-in-series-c-funding-surpasses-2-million-members-301179755.html",
+          "note": "Cumulative over $180 million stated; company $750 million valuation used over a conflicting secondary $740 million figure.",
+          "lead_investors": [
+            "Tiger Global Management"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "Avenir",
+            "Foundation Capital",
+            "Wellington Management Company",
+            "QED Investors"
+          ]
+        },
+        {
+          "id": "current-2021-mrbeast-strategic",
+          "stage": "Strategic investment (undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-04-26",
+          "amount_text": "undisclosed",
+          "source": "https://www.tubefilter.com/2021/04/26/mrbeast-invests-current-banking-app-giveaway/",
+          "note": "Partnership-linked strategic investment by Jimmy Donaldson (MrBeast); amount undisclosed, not an announced priced round.",
+          "lead_investors": [
+            "Jimmy Donaldson"
+          ]
+        },
+        {
+          "id": "current-2021-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-04-27",
+          "amount": 220000000,
+          "currency": "USD",
+          "valuation": 2200000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/current-triples-valuation-to-2-2-billion-raises-220-million-in-series-d-funding-301277610.html",
+          "note": "Cumulative over $400 million stated, not the round size.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Tiger Global Management",
+            "TQ Ventures",
+            "Avenir",
+            "Sapphire Ventures",
+            "Foundation Capital",
+            "Wellington Management",
+            "Expa"
+          ]
+        },
+        {
+          "id": "current-2024-new-capital",
+          "stage": "New capital (mixed equity, customer-value and warehouse)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-12-13",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/current-announces-record-breaking-growth-in-2024-secures-additional-capital-to-accelerate-scale-product-innovation-302331300.html",
+          "note": "$200 million of 'new capital' with no stage label and an undisclosed split: General Catalyst participated via its Customer Value strategy and Cross River extended warehouse funding, so this is not plain equity. Database 'Series D-II' label not used. Press cumulative after: over $600 million.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Wellington Management",
+            "Avenir",
+            "General Catalyst",
+            "Cross River"
+          ]
+        },
+        {
+          "id": "current-2026-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2026-06-11",
+          "amount": 80000000,
+          "currency": "USD",
+          "valuation": 1500000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/current-secures-80-million-series-e-at-1-5-billion-valuation-following-third-consecutive-year-of-70-growth-302797260.html",
+          "note": "Explicitly equity financing; down round versus the $2.2 billion Series D valuation. Concurrent Cross River warehouse expansion and General Catalyst Customer Value extension were undisclosed and are not included in the $80 million.",
+          "lead_investors": [
+            "Springcoast Partners"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Tiger Global Management",
+            "Avenir",
+            "Foundation Capital",
+            "Wellington Management",
+            "Sapphire Ventures",
+            "QED Investors"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Current (Finco Services, Inc.) was co-founded in 2015 by Stuart Sopp (CEO) and Trevor Marshall (CTO) and is headquartered in New York.",
+          "source": "https://corporate.review.visa.com/en/sites/visa-perspectives/innovation/fintech-founder-current.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "In June 2026 Current reported a third consecutive year of over 70% growth and was advancing toward profitability in 2026; its app listing in December 2026 claimed over 6 million members.",
+          "source": "https://www.prnewswire.com/news-releases/current-secures-80-million-series-e-at-1-5-billion-valuation-following-third-consecutive-year-of-70-growth-302797260.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Cursor is the AI-first code editor and coding agent built by Anysphere, Inc., a fork of Visual Studio Code rebuilt around AI so developers can edit code, search codebases, run commands and complete programming tasks from natural-language instructions. Anysphere was founded in 2022 by four MIT students, launched Cursor publicly in March 2023, and raised rounds including a $60 million Series A led by Andreessen Horowitz in 2024 and a $2.3 billion Series D round in November 2025 (round sizes, not valuations). SpaceX acquired Anysphere in an all-stock deal at an implied equity value of about $60 billion that was announced on 16 June 2026 and closed on 14 August 2026, and Cursor continues to operate as a wholly owned SpaceX subsidiary under its own brand.",
@@ -66585,9 +66887,46 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Curtsy",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://curtsyapp.com"
+      "website": "https://curtsyapp.com",
+      "funding_rounds": [
+        {
+          "id": "curtsy-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-01-20",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/01/20/curtsy-a-clothing-resale-app-aimed-at-gen-z-women-raises-11-million-series-a/",
+          "note": "Only press/company-verifiable priced round found; closed late 2020. Cumulative $14.5 million including over two prior rounds (investors incl. CRV, SV Angel, Kevin Durant) with no separable press dates or amounts, so prior rounds are not entered individually; database seed splits and a $44 million valuation excluded.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Y Combinator",
+            "FJ Labs",
+            "1984 Ventures",
+            "Josh Breinlinger"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Curtsy's company announcement names David Oates, William Ault, Clara Agnes Ault and Eli Allen as founders; it is a Y Combinator company headquartered in San Francisco, with earlier reporting identifying Sara Kiparizoska as an original founder who left for medical school.",
+          "source": "https://www.businesswire.com/news/home/20210121005230/en/Curtsy-Raises-%2411M-To-Scale-Clothing-Resell-App-for-Gen-Z",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the Series A Curtsy had several hundred thousand buyers and sellers, a $25 million GMV run rate at the late-2020 close, about 30% average monthly growth and 85,000 item sales in October 2020.",
+          "source": "https://techcrunch.com/2021/01/20/curtsy-a-clothing-resale-app-aimed-at-gen-z-women-raises-11-million-series-a/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Curv was a provider of cloud-based infrastructure for digital asset security, using multiparty computation to protect digital assets and wallets for institutions, based in Tel Aviv, Israel. PayPal agreed to acquire Curv in March 2021 to expand its cryptocurrency and digital assets initiatives, and completed the acquisition on 5 April 2021, with Curv joining PayPal's blockchain, crypto and digital currencies unit. Curv no longer operates as an independent company; the acquisition terms were not disclosed by PayPal.",
@@ -66605,8 +66944,88 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Curv",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.coinbase.com/ventures/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.coinbase.com/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "curv-2019-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-02-26",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/curv-launches-revolutionary-cryptography-for-blockchain-to-keep-digital-assets-secure-eliminates-private-keys-300802132.html",
+          "note": "Company release states headquarters in New York with R&D in Tel Aviv; amount explicitly reported as USD, so recorded numeric despite the Tel Aviv base.",
+          "lead_investors": [
+            "Team8",
+            "Digital Currency Group"
+          ],
+          "participants": [
+            "Flybridge Capital",
+            "Jump Capital",
+            "Monex Group",
+            "Liberty City Ventures"
+          ]
+        },
+        {
+          "id": "curv-2020-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-07-01",
+          "amount": 23000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/curv-raises-23m-series-a-round-launches-tx-to-accelerate-institutional-adoption-of-digital-assets-301086477.html",
+          "note": "No lead named in the company announcement; cumulative after $29.5 million. Amount explicitly reported as USD.",
+          "participants": [
+            "CommerzVentures",
+            "Coinbase Ventures",
+            "Digital Currency Group",
+            "Team8",
+            "Digital Garage Lab Fund"
+          ]
+        },
+        {
+          "id": "curv-2020-series-a-extension",
+          "stage": "Series A extension (additional investors, undisclosed)",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-10-22",
+          "amount_text": "undisclosed",
+          "source": "https://www.coindesk.com/business/2020/10/22/franklin-templeton-joins-series-a-round-for-crypto-custodian-curv",
+          "note": "Additional Series A closing with Franklin Templeton and Illuminate Financial Management; amount undisclosed. Reports of a $30 million total raised conflict with the $29.5 million prior cumulative and may be rounding, so no extension amount is encoded; summaries phrasing $30 million as the Series A size are unsupported.",
+          "participants": [
+            "Franklin Templeton",
+            "Illuminate Financial Management"
+          ]
+        },
+        {
+          "id": "curv-2021-paypal-acquisition",
+          "stage": "Acquisition by PayPal (strategic, undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-03-08",
+          "amount_text": "undisclosed",
+          "source": "https://newsroom.paypal-corp.com/2021-03-08-PayPal-to-Acquire-Curv",
+          "note": "Announced 8 Mar 2021, completed April 2021; financial terms not disclosed and press price rumours are not recorded. Curv joined PayPal's blockchain, crypto and digital currencies group.",
+          "lead_investors": [
+            "PayPal Holdings"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Curv was founded in 2018 by Itay Malinger (CEO) and Dan Yadlin (CTO), headquartered in New York with R&D in Tel Aviv per its 2020 releases; PayPal described it as Tel Aviv-based in 2021.",
+          "source": "https://www.prnewswire.com/news-releases/curv-raises-23m-series-a-round-launches-tx-to-accelerate-institutional-adoption-of-digital-assets-301086477.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By July 2020 Curv's infrastructure was used by dozens of customers globally including Franklin Templeton, eToro and Genesis, with 32 employees; it ceased independence on the PayPal acquisition in April 2021.",
+          "source": "https://www.prnewswire.com/news-releases/curv-raises-23m-series-a-round-launches-tx-to-accelerate-institutional-adoption-of-digital-assets-301086477.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Curve Health is a digital health company delivering 'senior care without walls' for skilled nursing facilities, combining telemedicine, health information exchange, predictive analytics and smart billing on a platform built on the earlier Call9 technology. It was founded in April 2020 by emergency physician Timothy Peck, raised a $6 million seed round led by Lightspeed Venture Partners in 2020 and a $12 million Series A in 2022, and remains operating. It is not Curve, the UK card-aggregation fintech.",
@@ -66689,9 +67108,78 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Cutover",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://cutover.com"
+      "website": "https://cutover.com",
+      "funding_rounds": [
+        {
+          "id": "cutover-2016-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2016-06",
+          "event_on_source": "https://venturebeat.com/business/cutover-raises-17-million-for-cloud-workplace-orchestration-tools",
+          "amount_text": "$2.5 million",
+          "source": "https://venturebeat.com/business/cutover-raises-17-million-for-cloud-workplace-orchestration-tools",
+          "note": "Mentioned retrospectively in Series A coverage; no standalone seed release or named investors found. London HQ, so bare-$ amount recorded as text."
+        },
+        {
+          "id": "cutover-2019-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-11-12",
+          "amount_text": "$17 million",
+          "source": "https://www.prnewswire.co.uk/news-releases/cutover-raises-17-million-to-accelerate-enterprise-transformation-and-operational-excellence-818826432.html",
+          "note": "Brought total raised to around $20 million cumulative, not the round size. Barclays Bank joined the round later (announced 3 Jun 2020, cheque undisclosed) — not a second $17 million round. London HQ, so bare-$ amount recorded as text.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Sussex Place Ventures",
+            "Contour Ventures",
+            "Partnership Fund for New York",
+            "Outrun Ventures",
+            "Barclays Bank"
+          ]
+        },
+        {
+          "id": "cutover-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-03-03",
+          "amount_text": "$35 million",
+          "source": "https://www.businesswire.com/news/home/20210325005555/en/Cutover-Closes-Final-Wave-of-%2435m-Series-B-Financing-With-Partnership-Fund-for-New-York-City-and-Outrun-Ventures-Completing-the-Investment-Round",
+          "note": "Announced 3 Mar 2021 with a final-wave close on 25 Mar 2021 — the same round, not an additional $35 million. London HQ at the time, so bare-$ amount recorded as text; database-only mezzanine/debt entries excluded.",
+          "lead_investors": [
+            "Eldridge"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Sussex Place Ventures",
+            "Contour Ventures",
+            "Partnership Fund for New York City",
+            "Outrun Ventures",
+            "Cris Conde",
+            "Gokul Rajaram",
+            "Andy Brown"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Cutover (formally Godesic Ltd.) was founded in 2013 by Ky Nichol with co-founders including Marcus Wildsmith; London-based with a New York office. Founding-year reports conflict (2013 best supported; 2014 and 2015 also appear).",
+          "source": "https://www.thestack.technology/startup-cutover-series-b-one-to-watch/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "In December 2025 Cutover was an inaugural AWS Resilience Software Competency launch partner, used by many large financial institutions including five of the largest asset managers and three of the largest US banks.",
+          "source": "https://cutover.com/blog/cutover-recognized-as-leading-launch-partner-for-awss-resilience-software-competency",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Cutr is a Dutch interior-production platform that connects architects, interior designers, design-and-build firms and contractors with a vetted network of more than 250 European manufacturing partners for custom wood-based commercial and residential interiors, handling quoting, production matching, project management, delivery and installation end to end. It was founded in 2021, went through Y Combinator in 2022, and counts Andreessen Horowitz among its investors. The company remains independent and operating.",
@@ -66785,8 +67273,138 @@
       "hq_city": "Denver",
       "hq_country": "United States",
       "name": "CyberGRX",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "cybergrx-2016-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-07-14",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.darkreading.com/cyber-risk/third-party-cyber-risk-management-platform-company-cybergrx-closes-9m-series-a-funding",
+          "note": "Presented as initial funding; no earlier press-verifiable seed.",
+          "lead_investors": [
+            "Allegis Capital"
+          ],
+          "participants": [
+            "Blackstone",
+            "TenEleven Ventures",
+            "Rally Ventures",
+            "GV",
+            "MassMutual Ventures"
+          ]
+        },
+        {
+          "id": "cybergrx-2017-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-04-18",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/cybergrx-20m-series-b",
+          "note": "Round size, not cumulative (cumulative $29 million after Series A and B).",
+          "lead_investors": [
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "Aetna Ventures",
+            "Allegis Capital",
+            "ClearSky",
+            "GV",
+            "MassMutual Ventures",
+            "Rally Ventures",
+            "TenEleven Ventures"
+          ]
+        },
+        {
+          "id": "cybergrx-2018-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-11-28",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.securityweek.com/cyber-risk-exchange-startup-cybergrx-raises-30-million/amp/",
+          "note": "Cumulative equity $59 million stated, consistent with the three priced rounds.",
+          "lead_investors": [
+            "Scale Venture Partners"
+          ],
+          "participants": [
+            "Aetna Ventures",
+            "AllegisCyber",
+            "Bessemer Venture Partners",
+            "The Blackstone Group",
+            "ClearSky",
+            "GV",
+            "MassMutual Ventures",
+            "TenEleven Ventures"
+          ]
+        },
+        {
+          "id": "cybergrx-2019-telstra-strategic",
+          "stage": "Strategic stake (undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-06-26",
+          "amount_text": "undisclosed",
+          "source": "https://ffnews.com/news/telstra-ventures-investment-in-cybergrx-profiled-in-the-australian",
+          "note": "Telstra Ventures strategic stake; amount undisclosed and press speculation of US$5-10 million is not company-confirmed. Databases label it Series C/C-II; press did not.",
+          "lead_investors": [
+            "Telstra Ventures"
+          ]
+        },
+        {
+          "id": "cybergrx-2019-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2019-12-10",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/cybergrx-raises-40-m",
+          "note": "Company said cumulative equity reached $100 million; the four priced rounds total $99 million, so the cumulative appears rounded and/or includes a small Telstra amount.",
+          "lead_investors": [
+            "ICONIQ Capital"
+          ],
+          "participants": [
+            "AllegisCyber",
+            "Bessemer Venture Partners",
+            "The Blackstone Group",
+            "ClearSky",
+            "GV",
+            "MassMutual Ventures",
+            "Scale Venture Partners",
+            "TenEleven Ventures"
+          ]
+        },
+        {
+          "id": "cybergrx-2023-processunity-acquisition",
+          "stage": "Acquisition by ProcessUnity (undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2023-07-12",
+          "amount_text": "undisclosed",
+          "source": "https://www.marlinequity.com/news/marlin-portfolio-company-processunity-acquires-cybergrx/",
+          "note": "CyberGRX merged into ProcessUnity, a Marlin Equity Partners portfolio company, with existing shareholders retaining a minority stake in the combined company; price undisclosed.",
+          "lead_investors": [
+            "ProcessUnity"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "CyberGRX was founded in 2015 by Fred Kneip in Denver, Colorado.",
+          "source": "https://builtin.com/articles/cybergrx-colorado-tech-careers-diversity",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the Series D in December 2019 the CyberGRX exchange included over 54,000 companies; it was acquired by and merged into ProcessUnity in July 2023.",
+          "source": "https://www.securityweek.com/cyber-risk-management-firm-cybergrx-raises-40-million/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Cyera is an AI-native data security company whose platform discovers, classifies and governs sensitive data across cloud, SaaS, on-premises and AI environments, extending into data loss prevention, identity and AI-agent governance. Founded by veterans of Israel's Talpiot programme and Unit 8200, it is headquartered in New York City with its main research and development centre in Tel Aviv. It remains an independent, privately held company and has grown partly through acquisitions of smaller Israeli security startups.",
@@ -66808,9 +67426,227 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Cyera",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.cyera.com"
+      "website": "https://www.cyera.com",
+      "funding_rounds": [
+        {
+          "id": "cyera-2021-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2021",
+          "event_on_source": "https://www.calcalistech.com/ctechnews/article/skfsmugqq",
+          "amount_text": "$4.2-5 million reported",
+          "source": "https://www.calcalistech.com/ctechnews/article/skfsmugqq",
+          "note": "Exact date not press-disclosed. Amount conflicts between reports ($4.2 million in Nov 2026 coverage versus $5 million in Mar 2022), so recorded as text; do not double-count with the $60 million stealth figure, which was cumulative including this seed.",
+          "lead_investors": [
+            "Cyberstarts"
+          ]
+        },
+        {
+          "id": "cyera-2022-series-a",
+          "stage": "Series A (stealth launch)",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-29",
+          "amount": 56000000,
+          "currency": "USD",
+          "source": "https://www.cyera.com/press-releases/cyera-launches-from-stealth-with-60m-to-identify-secure-and-remediate-cloud-data-security-risks",
+          "note": "Company headline announced $60 million at stealth launch, cumulative including the seed; the Series A itself was $56 million. Accel later said it co-led the Series A, a minor conflict with Cyera naming Sequoia as lead.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Accel",
+            "Cyberstarts",
+            "René Bonvanie"
+          ]
+        },
+        {
+          "id": "cyera-2023-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-06-27",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.cyera.com/press-releases/cyera-secures-100-million-series-b-investment-to-become-the-data-security-platform-enabling-the-ai-revolution",
+          "note": "Cumulative $160 million stated; a $500 million valuation appeared only in Calcalist reporting and is not recorded.",
+          "lead_investors": [
+            "Accel"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Cyberstarts",
+            "Redpoint Ventures"
+          ]
+        },
+        {
+          "id": "cyera-2024-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2024-04-09",
+          "amount": 300000000,
+          "currency": "USD",
+          "valuation": 1400000000,
+          "valuation_currency": "USD",
+          "source": "https://www.cyera.com/press-releases/data-security-leader-cyera-raises-300-million-at-1-4-billion-valuation",
+          "note": "Cumulative $460 million stated.",
+          "lead_investors": [
+            "Coatue"
+          ],
+          "participants": [
+            "Spark Capital",
+            "Georgian",
+            "AT&T Ventures",
+            "Sequoia Capital",
+            "Accel",
+            "Redpoint Ventures",
+            "Cyberstarts"
+          ]
+        },
+        {
+          "id": "cyera-2024-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2024-11-20",
+          "amount": 300000000,
+          "currency": "USD",
+          "valuation": 3000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.cyera.com/press-releases/data-security-leader-cyera-secures-300-million-in-series-d-funding-reaching-a-3-billion-valuation",
+          "note": "Cumulative $760 million stated.",
+          "lead_investors": [
+            "Accel",
+            "Sapphire Ventures"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Redpoint Ventures",
+            "Coatue",
+            "Georgian"
+          ]
+        },
+        {
+          "id": "cyera-2025-series-e",
+          "stage": "Series E (incl. reported secondary component)",
+          "stage_normalised": "Series E",
+          "announced_on": "2025-06-11",
+          "amount": 540000000,
+          "currency": "USD",
+          "valuation": 6000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250611435058/en/AI-Native-Security-Leader-Cyera-Doubles-Customer-Base-in-Six-Months-Reaching-%246-Billion-Valuation",
+          "note": "Cumulative over $1.3 billion stated. Calcalist reported about $100 million of the $540 million was secondary sales to early employees and founders; Cyera's release does not split primary and secondary.",
+          "lead_investors": [
+            "Georgian",
+            "Greenoaks",
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Accel",
+            "Coatue",
+            "Cyberstarts",
+            "Redpoint Ventures",
+            "Sapphire Ventures",
+            "Sequoia Capital",
+            "Spark Capital"
+          ]
+        },
+        {
+          "id": "cyera-2026-series-f",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2026-01-08",
+          "amount": 400000000,
+          "currency": "USD",
+          "valuation": 9000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.cyera.com/press-releases/cyera-raises-400m-to-meet-rapidly-growing-demand-for-ai-security-among-enterprises",
+          "note": "Cumulative over $1.7 billion stated; some databases date the round Dec 2025, announcement was 8 Jan 2026.",
+          "lead_investors": [
+            "Blackstone"
+          ],
+          "participants": [
+            "Accel",
+            "Coatue",
+            "Cyberstarts",
+            "Georgian",
+            "Greenoaks",
+            "Lightspeed Venture Partners",
+            "Redpoint Ventures",
+            "Sapphire Ventures",
+            "Sequoia Capital",
+            "Spark Capital"
+          ]
+        },
+        {
+          "id": "cyera-2026-employee-tender",
+          "stage": "Employee tender offer (secondary, undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-02-04",
+          "amount_text": "undisclosed",
+          "source": "https://www.cyera.com/press-releases/cyera-announces-employee-tender-offer-backed-to-by-cyberstarts-employee-liquidity-fund",
+          "note": "Secondary liquidity for employees, not primary capital; tender size undisclosed (the $300 million figure in coverage is the Cyberstarts Employee Liquidity Fund size, not the tender).",
+          "lead_investors": [
+            "Cyberstarts Employee Liquidity Fund"
+          ],
+          "participants": [
+            "Evolution Equity Partners"
+          ]
+        },
+        {
+          "id": "cyera-2026-series-g",
+          "stage": "Series G",
+          "stage_normalised": "Series G",
+          "announced_on": "2026-06-10",
+          "amount": 600000000,
+          "currency": "USD",
+          "valuation": 12000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
+          "note": "Cumulative over $2.3 billion stated; aggregator reports of a separate $300 million round at the same valuation are not a distinct round.",
+          "lead_investors": [
+            "Evolution Equity Partners"
+          ],
+          "participants": [
+            "Cyberstarts",
+            "Temasek",
+            "Accel",
+            "AT&T Ventures",
+            "Blackstone",
+            "Coatue",
+            "Spark Capital"
+          ]
+        },
+        {
+          "id": "cyera-2026-series-g-extension",
+          "stage": "Series G extension",
+          "stage_normalised": "Series G",
+          "announced_on": "2026-09-22",
+          "amount": 400000000,
+          "currency": "USD",
+          "source": "https://www.cyera.com/press-releases/cyera-announces-400-million-investment-from-goldman-sachs-to-build-the-trust-layer-for-the-agentic-enterprise",
+          "note": "Extension, not a Series H; sole named investor was Growth Equity at Goldman Sachs Alternatives. Press reported a valuation above $12 billion; Cyera boilerplate said $12 billion. A reported ~$800 million round at ~$20 billion in late 2026 was talks only, not announced closed, and is excluded.",
+          "lead_investors": [
+            "Goldman Sachs Alternatives"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Cyera was founded in 2021 by Yotam Segev (CEO) and Tamar Bar-Ilan (CTO), headquartered in New York with a development centre in Tel Aviv; some later sources name a third co-founder.",
+          "source": "https://en.globes.co.il/en/article-cyera-raises-540m-at-6b-valuation-1001512567",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the June 2026 Series G Cyera said it had tripled ARR three years in a row with over 1,500 employees across 18 countries and five acquisitions completed; it completed the $1 billion Oasis Security acquisition in September 2026.",
+          "source": "https://www.cyera.com/press-releases/cyera-raises-600-million-at-12-billion-valuation-to-continue-building-the-trust-layer-for-the-ai-era",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "CYGNVS is a guided cyber crisis preparedness and response platform that gives organisations a secure, out-of-band command centre to prepare for, practise and manage cyber crises with legal, compliance, forensics and insurance stakeholders. It emerged from stealth in January 2023 backed by a $55 million Series A led by Andreessen Horowitz, with Stone Point Ventures and EOS Venture Partners participating. The company remains independent and privately held, headquartered in Silicon Valley with offices in Canada, India and Ireland.",
@@ -66943,9 +67779,95 @@
       "hq_city": "Atlanta",
       "hq_country": "United States",
       "name": "Cypress (Cypress.io)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.cypress.io"
+      "website": "https://www.cypress.io",
+      "funding_rounds": [
+        {
+          "id": "cypress-2016-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "event_on": "2016-01",
+          "event_on_source": "https://www.hypepotamus.com/cypress-io/",
+          "amount": 600000,
+          "currency": "USD",
+          "source": "https://www.hypepotamus.com/cypress-io/",
+          "note": "Reported 27 Jan 2016 as raised that January; exact day not verified and database Dec 2015 dating not used.",
+          "participants": [
+            "Tech Square Ventures",
+            "BLH Venture Partners",
+            "BIP Capital"
+          ]
+        },
+        {
+          "id": "cypress-2018-seed",
+          "stage": "Seed (second, as announced)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-06-26",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.cypress.io/blog/4-million-more-means-more-features-and-jobs",
+          "note": "Announced as seed funding despite the earlier seed; not relabelled Series A. A database-only ~$910,000 seed in 2017 is excluded.",
+          "lead_investors": [
+            "Las Olas Venture Capital",
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "Tech Square Ventures",
+            "BLH Ventures",
+            "Buckhead Investment Partners"
+          ]
+        },
+        {
+          "id": "cypress-2019-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-06-19",
+          "amount": 9300000,
+          "currency": "USD",
+          "source": "https://www.cypress.io/blog/weve-raised-9-3-million-in-our-series-a-round",
+          "note": "No other participants named in the company post.",
+          "lead_investors": [
+            "Bessemer Venture Partners"
+          ]
+        },
+        {
+          "id": "cypress-2020-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-12-16",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/cypressio-raises-40m-in-series-b-to-deliver-the-next-era-of-software-testing-301194275.html",
+          "note": "No valuation stated in the release; a $255 million figure in secondary summaries could not be verified and is not recorded. Total raised topped $54 million by Dec 2020, implying additional early capital beyond the press-verified rounds.",
+          "lead_investors": [
+            "OpenView Venture Partners"
+          ],
+          "participants": [
+            "Bessemer Venture Partners",
+            "Las Olas Venture Capital",
+            "Battery Ventures",
+            "Sapphire Ventures",
+            "Stripes"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Cypress.io was founded by Brian Mann with Jennifer Shehane as co-founder, headquartered in Atlanta, Georgia; founding year reports conflict between 2014 (development began) and 2015.",
+          "source": "https://www.hypepotamus.com/cypress-raises-series-a-bessemer/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Cypress's company About page reports over 6 million weekly downloads, over 51,000 GitHub stars and over 1.5 million dependent repositories.",
+          "source": "https://www.cypress.io/about-us",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Cytely is a Lund-based deeptech startup whose smart-microscopy platform turns standard laboratory microscopes into real-time data engines, using AI-powered autonomous targeting and data-driven microscopy developed at Lund University to quantify cellular events in minutes rather than months. The company raised a €3M seed round in October 2025 led by Ugly Duckling Ventures with participation from Icebreaker VC, and its platform is in use at research institutions including Lund University. It remains an independent, operating company.",
@@ -67050,9 +67972,83 @@
       "hq_city": "Los Altos",
       "hq_country": "United States",
       "name": "Daffy",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://daffy.org"
+      "website": "https://daffy.org",
+      "funding_rounds": [
+        {
+          "id": "daffy-2020-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-09-30",
+          "amount": 4800000,
+          "currency": "USD",
+          "source": "https://digitalmedianet.com/technology-veteran-and-longtime-investor-adam-nash-reinvents-charitable-giving-with-the-launch-of-daffy-the-donor-advised-fund-for-you/",
+          "note": "Raised late 2020 for Aside, Inc., the tech company behind Daffy (the Daffy Charitable Fund is a 501(c)(3) sponsor); amount disclosed as over $4.8 million at the Sep 2021 launch, so the numeric figure is a floor. Backer list expanded between the Dec 2020 founder post and the launch release with no separate extension announced, treated as one seed.",
+          "lead_investors": [
+            "Ribbit Capital"
+          ],
+          "participants": [
+            "XYZ Venture Capital",
+            "Coinbase Ventures",
+            "Gina Bianchini",
+            "Amy Chang",
+            "Walter Cruttenden",
+            "Dylan Field",
+            "Todd Goldberg",
+            "Minnie Ingersoll",
+            "Aaron Levie",
+            "John Lilly",
+            "Gokul Rajaram",
+            "Mike Schroepfer",
+            "Leonard Speiser",
+            "James Tamplin",
+            "Rahul Vohra",
+            "Liza Wang",
+            "Mauria Finley",
+            "Josh Reeves",
+            "Tomer London",
+            "Eric Wu"
+          ]
+        },
+        {
+          "id": "daffy-2022-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-02-08",
+          "amount": 17100000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/02/08/daffy-aims-to-make-it-easy-and-cheap-for-anyone-to-funnel-money-to-a-donor-advised-fund-with-a-few-phone-taps/",
+          "note": "Series A for Aside, Inc.; cumulative after about $21.9 million, which some secondary sites mislabel as the Series A size. A database-only 2025 option/warrant entry is excluded.",
+          "lead_investors": [
+            "Ribbit Capital"
+          ],
+          "participants": [
+            "XYZ Capital",
+            "Coinbase Ventures",
+            "Reid Hoffman",
+            "Aaron Levie",
+            "Amy Chang",
+            "John Lilly"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Daffy was co-founded in 2020 by Adam Nash (CEO, formerly Wealthfront president/CEO) and Alejandro Crosa, launched 30 Sep 2021 and headquartered in Los Altos, California.",
+          "source": "https://www.daffy.org/about",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By its fifth birthday on 30 Sep 2026 Daffy members had put aside over $2 billion in charitable assets and sent out over $500 million in donations, passing 100,000 donations in May 2026; these are member donor-advised-fund assets, not company revenue.",
+          "source": "https://www.daffy.org/resources/birthday-2026",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Daily is a developer platform for real-time voice, video and AI, providing WebRTC infrastructure, cross-platform SDKs and Pipecat, its open-source framework for building voice and multimodal AI agents. On 29 October 2026 Deepgram announced it is acquiring Daily; the Daily team is joining Deepgram, which will continue to sell, support and develop Daily's products, and Pipecat will remain open source under a new independent Pipecat Foundation. The acquisition price was not disclosed.",
@@ -67070,9 +68066,120 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Daily (Daily.co)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.groundup.vc/portfolio",
-      "website": "https://www.daily.co"
+      "website": "https://www.daily.co",
+      "funding_rounds": [
+        {
+          "id": "daily-2016-early-round",
+          "stage": "Early round (stage not announced)",
+          "stage_normalised": "Unknown",
+          "event_on": "2016",
+          "event_on_source": "https://techcrunch.com/2020/05/04/daily-co-raises-4-6m-video-chat-api-service/",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/05/04/daily-co-raises-4-6m-video-chat-api-service/",
+          "note": "Reported retrospectively in May 2020 as a 2016 round; no stage label announced in press, so database pre-seed/seed labels and exact dates are not used. Y Combinator Winter 2016 participation is company-confirmed but no Daily-specific cheque amount is press-stated."
+        },
+        {
+          "id": "daily-2020-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-05-04",
+          "amount": 4600000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/05/04/daily-co-raises-4-6m-video-chat-api-service/",
+          "note": "Closed Jan 2020, announced May 2020; Daily later explicitly called this its seed round, despite some databases labelling it Series A.",
+          "lead_investors": [
+            "Freestyle"
+          ],
+          "participants": [
+            "Moxxie",
+            "Slack Fund",
+            "SV Angel",
+            "April Underwood",
+            "Sarah Imbach",
+            "Ellen Levy",
+            "Elizabeth Weil",
+            "Haystack",
+            "TenOneTen",
+            "Root VC"
+          ]
+        },
+        {
+          "id": "daily-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-09",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.daily.co/blog/daily-announces-a-15m-series-a-led-by-lachy-groom/",
+          "note": "$22 million stated was the cumulative total, not the round size.",
+          "lead_investors": [
+            "Lachy Groom"
+          ],
+          "participants": [
+            "Tiger Global",
+            "Worklife Fund"
+          ]
+        },
+        {
+          "id": "daily-2021-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-11-10",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.daily.co/blog/announcing-our-40m-series-b/",
+          "note": "Valuation explicitly not shared; $60 million total stated was cumulative and rounded.",
+          "lead_investors": [
+            "Renegade Partners"
+          ],
+          "participants": [
+            "Heritage Group",
+            "Cendana Capital",
+            "Sean Rose",
+            "Lachy Groom",
+            "Tiger Global",
+            "Freestyle Ventures",
+            "Slack Fund",
+            "Root VC",
+            "Moxxie",
+            "Haystack Ventures",
+            "Todd & Rahul's Angel Fund",
+            "David Eckstein",
+            "Aston Motes"
+          ]
+        },
+        {
+          "id": "daily-2026-deepgram-acquisition",
+          "stage": "Acquisition by Deepgram (undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-10-29",
+          "amount_text": "undisclosed",
+          "source": "https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/",
+          "note": "Announced as Deepgram acquiring Daily with price undisclosed and no closing date in the sources reviewed; Deepgram to continue Daily products and Pipecat to remain open source under a new independent Pipecat Foundation.",
+          "lead_investors": [
+            "Deepgram"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Daily was co-founded by Kwindla Hultman Kramer and Nina Kuruvilla; founding year is generally given as 2016 (Y Combinator Winter 2016) though some reports say 2015. The company is fully remote with a San Francisco founding team.",
+          "source": "https://www.daily.co/company/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At the October 2026 Deepgram announcement, Daily's Pipecat framework had over 200 integrations and almost 400 contributors.",
+          "source": "https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Daily Harvest is a direct-to-consumer food company selling frozen, plant-based smoothies, harvest bowls, flatbreads, soups and other pre-portioned meals and snacks built on organic fruits and vegetables, delivered across the contiguous United States and also sold in retail. In May 2025 Chobani acquired Daily Harvest for undisclosed terms; the brand continues to operate as part of the Chobani family, with founder Rachel Drori remaining involved.",
@@ -68570,8 +69677,176 @@
       "hq_city": "Santa Clara",
       "hq_country": "United States",
       "name": "DataStax",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "datastax-2010-seed-note",
+          "stage": "Seed (note)",
+          "stage_normalised": "Unknown",
+          "event_on": "2010-04",
+          "event_on_source": "https://www.sramanamitra.com/2014/01/11/building-an-open-source-software-company-around-cassandra-seed-funded-by-rackspace-jonathan-ellis-and-matt-pfeil-founders-of-datastax-part-2/",
+          "amount_text": "just under $100,000 (seed note)",
+          "source": "https://www.sramanamitra.com/2014/01/11/building-an-open-source-software-company-around-cassandra-seed-funded-by-rackspace-jonathan-ellis-and-matt-pfeil-founders-of-datastax-part-2/",
+          "note": "Seed note from Rackspace of just under $100,000 per a 2014 founder interview, undisclosed contemporaneously; not plain equity and not recorded as an exact $100,000.",
+          "lead_investors": [
+            "Rackspace"
+          ]
+        },
+        {
+          "id": "datastax-2010-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "event_on": "2010",
+          "event_on_source": "https://www.networkworld.com/article/752228/opensource-subnet-datastax-wants-to-make-cassandra-the-best-nosql-of-them-all.html",
+          "amount": 2700000,
+          "currency": "USD",
+          "source": "https://www.networkworld.com/article/752228/opensource-subnet-datastax-wants-to-make-cassandra-the-best-nosql-of-them-all.html",
+          "note": "Exact announced date not press-verified; founder interview puts it about 85 days after the April 2010 formation as Riptano. Database exact dates and extra investors excluded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "datastax-2011-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2011-09-21",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/datastax-lands-11-million-to-further-the-nosql-data-store-revolution",
+          "note": "Announcement date; founder later recalled closing in June/July 2011.",
+          "lead_investors": [
+            "Crosslink Capital"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "datastax-2012-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-10-01",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/entrepreneur/datastax-funding",
+          "note": "Announced 1 Oct 2012 with bookings up over 400% that year.",
+          "lead_investors": [
+            "Meritech Capital Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Crosslink Capital"
+          ]
+        },
+        {
+          "id": "datastax-2013-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2013-07-23",
+          "amount": 45000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/07/23/with-ipo-in-its-sights-datastax-raises-45m-for-fast-growing-nosql-database-platform/",
+          "note": "Total to date $84 million stated, not the round size; announced $45 million used over database $45.3 million.",
+          "lead_investors": [
+            "Scale Venture Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Crosslink Capital",
+            "Meritech Capital Partners",
+            "DFJ Growth",
+            "Next World Capital"
+          ]
+        },
+        {
+          "id": "datastax-2014-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2014-09-04",
+          "amount": 106000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2014/09/04/918734/0/en/DataStax-Raises-106-Million.html",
+          "note": "Brought total to $190 million. Valuation reported as in excess of $830 million, not an exact post-money figure, so no numeric valuation is recorded.",
+          "lead_investors": [
+            "Kleiner Perkins Caufield & Byers"
+          ],
+          "participants": [
+            "ClearBridge Investments",
+            "Cross Creek Advisors",
+            "Wasatch Funds",
+            "PremjiInvest",
+            "Comcast Ventures",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "datastax-2021-goldman-investment",
+          "stage": "Growth investment (undisclosed, no stage label)",
+          "stage_normalised": "Growth",
+          "announced_on": "2021-05-13",
+          "amount_text": "undisclosed",
+          "source": "https://www.thestack.technology/datastax-goldman-sachs-investment/",
+          "note": "Undisclosed Goldman Sachs growth investment with no series label announced; database Series F amounts and valuations are filing-derived and excluded from numeric fields.",
+          "lead_investors": [
+            "Goldman Sachs"
+          ]
+        },
+        {
+          "id": "datastax-2022-goldman-investment",
+          "stage": "Growth investment (no stage label)",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-06-15",
+          "amount": 115000000,
+          "currency": "USD",
+          "valuation": 1600000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220615005304/en/DataStax-Secures-115-Million-Investment-Led-by-Goldman-Sachs-Asset-Management",
+          "note": "No series letter announced, despite database Series F/G labels; press reported a $1.6 billion valuation, a 33% premium over the prior year's round. Cumulative totals citing databases are not company-stated.",
+          "lead_investors": [
+            "Goldman Sachs Asset Management"
+          ],
+          "participants": [
+            "RCM Private Markets",
+            "EDB Investments",
+            "Crosslink Capital",
+            "Meritech Capital Partners",
+            "OnePrime Capital"
+          ]
+        },
+        {
+          "id": "datastax-2025-ibm-acquisition",
+          "stage": "Acquisition by IBM (undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-02-25",
+          "amount_text": "undisclosed",
+          "source": "https://newsroom.ibm.com/2025-02-25-ibm-to-acquire-datastax,-deepening-watsonx-capabilities-and-addressing-generative-ai-data-needs-for-the-enterprise",
+          "note": "Intent announced 25 Feb 2025 and closed 28 May 2025; price undisclosed in IBM/DataStax announcements and database acquisition prices excluded. No IPO occurred.",
+          "lead_investors": [
+            "IBM"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "DataStax was founded in April 2010 as Riptano in Austin, Texas by Jonathan Ellis and Matt Pfeil, former Rackspace engineers who worked on Apache Cassandra; it later headquartered in Santa Clara, California.",
+          "source": "https://newsroom.ibm.com/2025-02-25-ibm-to-acquire-datastax,-deepening-watsonx-capabilities-and-addressing-generative-ai-data-needs-for-the-enterprise",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "At IBM's February 2025 announcement DataStax had hundreds of customers including FedEx, Capital One, The Home Depot and Verizon; the acquisition closed 28 May 2025 with Astra DB, Hyper-Converged Database and Langflow joining IBM watsonx.",
+          "source": "https://newsroom.ibm.com/2025-02-25-ibm-to-acquire-datastax,-deepening-watsonx-capabilities-and-addressing-generative-ai-data-needs-for-the-enterprise",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Datorama was a cloud-based, AI-powered marketing intelligence and analytics platform that integrated marketers' siloed data sources into a single source of truth for reporting and decision-making. Founded in 2012 and headquartered in New York with a major R&D centre in Tel Aviv, it was acquired by Salesforce under a definitive agreement announced on 16 July 2018 (reported at over $800 million) and its technology now ships as Salesforce Marketing Cloud Intelligence.",
@@ -73556,9 +74831,90 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Dagster Labs",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://dagster.io"
+      "website": "https://dagster.io",
+      "funding_rounds": [
+        {
+          "id": "dagster-2017-seed",
+          "stage": "Seed (undisclosed)",
+          "stage_normalised": "Unknown",
+          "event_on": "2017",
+          "event_on_source": "https://techcrunch.com/2023/05/24/elementl-raises-33m-series-b-for-its-data-orchestration-platform-based-on-dagster/",
+          "amount_text": "undisclosed",
+          "source": "https://techcrunch.com/2023/05/24/elementl-raises-33m-series-b-for-its-data-orchestration-platform-based-on-dagster/",
+          "note": "Retrospective mention only: TechCrunch referred to a 2017 seed round with Pete Hunt as an investor, amount undisclosed in press; the year predates the company's stated 2018 founding. Database $1.8 million seed entries are excluded as conflicting and database-only.",
+          "participants": [
+            "Pete Hunt"
+          ]
+        },
+        {
+          "id": "dagster-2021-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-11-16",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://dagster.io/blog/decade-of-data",
+          "note": "Index Ventures led with Sequoia participating; fuller participant lists in secondary profiles were not press/company-verified.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "dagster-2023-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-05-24",
+          "amount": 33000000,
+          "currency": "USD",
+          "source": "https://dagster.io/blog/elementl-series-b",
+          "note": "Cumulative $48.8 million stated, not the round size; filing-derived $33.4 million figures differ from the announced $33 million. No valuation stated.",
+          "lead_investors": [
+            "Georgian"
+          ],
+          "participants": [
+            "8VC",
+            "Human Capital",
+            "Hanover",
+            "Sequoia Capital",
+            "Index Ventures",
+            "Amplify Partners",
+            "Slow Ventures"
+          ]
+        },
+        {
+          "id": "dagster-2026-prefect-acquisition",
+          "stage": "Acquisition by Prefect (undisclosed)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-07-13",
+          "amount_text": "undisclosed",
+          "source": "https://www.businesswire.com/news/home/20260713065285/en/Prefect-Acquires-Dagster-Uniting-the-Two-Leading-Modern-Orchestrators",
+          "note": "Prefect agreed to acquire Dagster Labs; price undisclosed. Combined company expected to operate as Prefect from Aug 2026 with Dagster and Dagster+ continuing under existing names and licence, and about 40 Dagster staff joining.",
+          "lead_investors": [
+            "Prefect"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dagster Labs was founded as Elementl in 2018 by Nick Schrock in San Francisco; seed investor Pete Hunt became CEO in November 2022 and the company renamed to Dagster Labs in August 2023.",
+          "source": "https://dagster.io/blog/elementl-series-b",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "The July 2026 Prefect acquisition announcement said the combined suite served thousands of data teams (a combined Prefect plus Dagster figure), with Dagster continuing and about 40 staff joining Prefect.",
+          "source": "https://www.businesswire.com/news/home/20260713065285/en/Prefect-Acquires-Dagster-Uniting-the-Two-Leading-Modern-Orchestrators",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Elevaate was a UK retail-technology company whose platform let brands bid for sponsored search and product-ad placement on retailers' e-commerce sites, monetising supplier marketing spend across retailer properties and the wider web. Founded in 2014 and backed by Haatch and Notion Capital, it was acquired by US digital promotions company Quotient Technology in 2018.",
