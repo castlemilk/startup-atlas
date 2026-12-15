@@ -2050,6 +2050,32 @@ ADDED_NEWSROOMS = [
      'url': 'https://cribl.io/news/'},
     {'id': 'criteo-news', 'name': 'Criteo',
      'url': 'https://www.criteo.com/news/'},
+    # Eighty-ninth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Cross River Bank's newsroom
+    # (crossriver.com/newsroom) is its dated
+    # first-party press-release index, leading with
+    # the 10 Dec 2026 Skyfire Know Your Agent pilot
+    # and the 23 Nov 2026 LendingUSA Bitcoin-secured
+    # loans launch. Crossmint's resources listing
+    # (crossmint.com/resources) is its dated
+    # first-party announcement index, leading with
+    # 8 Dec 2026 post-quantum readiness, 2 Dec 2026
+    # quorum signers and 18 Nov 2026 Menta launch.
+    # Checked and not added: Crossbeam (press page
+    # stale since Nov 2024), CrossCourtAI (insights
+    # is a market newsletter, not company news),
+    # Crossing Minds (team joined OpenAI; no longer
+    # operating independently).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cross-river-bank-news',
+     'name': 'Cross River Bank',
+     'url': 'https://www.crossriver.com/newsroom'},
+    {'id': 'crossmint-news', 'name': 'Crossmint',
+     'url': 'https://www.crossmint.com/resources'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
