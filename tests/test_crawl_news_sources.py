@@ -2824,6 +2824,46 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.distyl.ai/blog'},
     {'id': 'docker-news', 'name': 'Docker, Inc.',
      'url': 'https://www.docker.com/blog/'},
+    # One-hundred-eighteenth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): DoorDash's news index
+    # (about.doordash.com/en-us/news) is its dated
+    # first-party announcement index, leading with
+    # the 15 Dec 2026 American Airlines AAdvantage
+    # benefit announcement and carrying dated
+    # entries including the 14 Dec 2026 Perry Ellis
+    # partnership and the 7 Dec 2026 Wing drone
+    # delivery expansion. Doppel's blog
+    # (doppel.com/blog) is its dated first-party
+    # news index, leading with the 11 Dec 2026
+    # phishing-lure research post and carrying
+    # dated Company entries including the 2 Dec
+    # 2026 Agentic Investigations launch. Checked
+    # and not added: Doctor On Demand and Doctronic
+    # (health/medication SEO guide blogs),
+    # DayOneDream (DOD) (no own-domain blog/news
+    # index), DODO Exchange (blog stale, latest
+    # Feb 2025), Doeat, DogVacay and Donde Search
+    # (no website), Dollar Shave Club (grooming
+    # guide blog), Dolly Card (card-payment guide
+    # blog, no company announcements), Dolomite
+    # (no own-domain blog/news index), Domino Data
+    # Lab (blog and press index cards undated),
+    # Domo (acquired by Progress Software; sale
+    # completed and company renamed), DoNotPay
+    # (no own-domain blog/news index), Doppler
+    # (secrets management) (blog index cards
+    # undated, SEO guides), Doorstead (rental
+    # market guide blog), dope.security
+    # (competitor comparison/outage SEO blog).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'doordash-news', 'name': 'DoorDash',
+     'url': 'https://about.doordash.com/en-us/news'},
+    {'id': 'doppel-news', 'name': 'Doppel',
+     'url': 'https://www.doppel.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
