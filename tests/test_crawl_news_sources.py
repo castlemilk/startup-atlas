@@ -2913,6 +2913,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://blog.doubleword.ai/'},
     {'id': 'dovetail-news', 'name': 'Dovetail',
      'url': 'https://dovetail.com/blog/'},
+    # One-hundred-twenty-first #82 expansion,
+    # verified live on 2026-12-15 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # DraftWise's blog (draftwise.com/blog) is its
+    # dated first-party news index, leading with
+    # 17 Nov 2026 and 12 Nov 2026 entries and the
+    # 26 Oct 2026 Jones Day partnership
+    # announcement. Drata's newsroom
+    # (drata.com/about/news) is its dated
+    # first-party press-release index, leading
+    # with the 16 Sep 2026 agentic third-party
+    # risk management announcement and carrying
+    # dated releases through 2026. Checked and
+    # not added: Draftboard and Draper (SEO guide
+    # blogs), Drakula (no website). Candidates
+    # from these sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'draftwise-news', 'name': 'DraftWise',
+     'url': 'https://www.draftwise.com/blog'},
+    {'id': 'drata-news', 'name': 'Drata',
+     'url': 'https://drata.com/about/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
