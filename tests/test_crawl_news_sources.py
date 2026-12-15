@@ -2241,6 +2241,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.daffy.org/resources/categories/whats-new-on-daffy'},
     {'id': 'dagger-news', 'name': 'Dagger',
      'url': 'https://dagger.io/blog/'},
+    # Ninety-sixth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Dagster Labs' blog (dagster.io/blog) is its
+    # dated first-party announcement index, leading
+    # with 11 Dec 2026 How to Test Data Pipelines in
+    # Python, 7 Dec 2026 Airflow 3 comparison and
+    # 19 Nov 2026 Snowflake Marketplace post, and
+    # carrying the 13 Jul 2026 Prefect acquisition
+    # letter; the brand and blog remain active after
+    # that acquisition. Daily's blog (daily.co/blog)
+    # is its first-party announcement index, leading
+    # with the Deepgram acquisition announcement
+    # (29 Oct 2026) and 15 Oct 2026 PhoneLLM Alpha 2,
+    # with the service continuing under Deepgram.
+    # Both are the immediate alphabetical successors
+    # to Dagger; none skipped.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'dagster-labs-news', 'name': 'Dagster Labs',
+     'url': 'https://dagster.io/blog'},
+    {'id': 'daily-news', 'name': 'Daily',
+     'url': 'https://www.daily.co/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
