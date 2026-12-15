@@ -69,8 +69,11 @@ BARE_DOLLAR_COUNTRIES = {"AU": "AUD", "NZ": "NZD", "SG": "SGD", "CA": "CAD", "US
 
 MAGNITUDES = {
     "k": 1e3, "thousand": 1e3,
-    "m": 1e6, "million": 1e6,
-    "b": 1e9, "billion": 1e9,
+    # "Mn"/"Bn" are the standard abbreviations in Indian/South-Asian
+    # press releases ("$140 Mn", #1729); without them the figure was
+    # read unscaled (140, not 140,000,000).
+    "m": 1e6, "mn": 1e6, "million": 1e6,
+    "b": 1e9, "bn": 1e9, "billion": 1e9,
 }
 
 QUALIFIERS = {
@@ -89,7 +92,7 @@ SPACED_US_DOLLAR_MARKER = r"(?-i:US) +\$"
 _MARKER = rf"(?:{SPACED_US_DOLLAR_MARKER}|A\$|AU\$|US\$|USD\$|S\$|SG\$|NZ\$|C\$|CA\$|HK\$|[€£¥₹\$]|USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)"
 _TRAILING_CODE = re.compile(r"^\s+(USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)\b", re.I)
 _QUAL = r"(?:~|approx(?:imately)?|about|around|roughly|over|more than|at least|above|exceeding|up to|less than|under|below|at most)"
-_MAG = r"(?:thousand|million|billion|[kKmMbB])"
+_MAG = r"(?:thousand|million|billion|[mM][nN]|[bB][nN]|[kKmMbB])"
 _WORDCUR = r"(?:dollars?|euros?|pounds?|yen|yuan|renminbi|rupees?)"
 
 # One amount: [qualifier] [marker] number [magnitude] [currency word].

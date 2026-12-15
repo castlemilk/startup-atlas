@@ -1691,7 +1691,7 @@ def extract_amount_mentions(parts,url,context_country=None,rate_bundle=None):
     pattern = re.compile(
         r'(?<!\w)(?:' + spaced_us
         + rf'USD\$|US\$|AU\$|A\$|NZ\$|CA\$|C\$|HK\$|SG\$|S\$|(?:{common_codes})\s*|[$£€])'
-        + rf'\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|[kmb]\b))?(?:\s+{suffix_codes}\b)?',
+        + rf'\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|mn\b|bn\b|[kmb]\b))?(?:\s+{suffix_codes}\b)?',
         re.I)
     found=[]; seen=set()
     for raw in parts:
@@ -3684,7 +3684,7 @@ NEWS_PRIORITY = re.compile(r'\b(fund(?:ing|ed|raise)?|rais(?:e|es|ed|ing)|series
 NEWS_SERIES = re.compile(r'\bseries\s+[a-z](?:\d+)?\b', re.I)
 
 NEWS_RD_AWARD = re.compile(r'\b(?:r\s*&\s*d|research and development)\s+award\b', re.I)
-NEWS_CASH_AMOUNT = re.compile(r'[$€£]\s*\d(?:[\d,.]*\d)?\s*(?:[kmb]\b|million\b|billion\b|thousand\b)', re.I)
+NEWS_CASH_AMOUNT = re.compile(r'[$€£]\s*\d(?:[\d,.]*\d)?\s*(?:[kmb]\b|mn\b|bn\b|million\b|billion\b|thousand\b)', re.I)
 
 
 def _issuer_rd_award_link(label, name):
