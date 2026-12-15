@@ -2686,6 +2686,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://dexterity.ai/blog'},
     {'id': 'dfns-news', 'name': 'DFNS',
      'url': 'https://dfns.co/blog'},
+    # One-hundred-thirteenth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): Dialogue's News and releases index
+    # (nowdialogue.com/news.html) is its dated
+    # first-party release index, carrying 'One theme,
+    # or all of them' (16 Nov 2026) and 'The AI
+    # Shopping Assistant is live' (3 Nov 2026).
+    # Digital Diagnostics' Insights index
+    # (www.digitaldiagnostics.com/resources/insights/)
+    # is its dated first-party index, carrying the
+    # TIME World's Top HealthTech Companies of 2026
+    # post (18 Sep 2026). Checked and not added:
+    # Dgraph Labs and Dharma and Digit (no website),
+    # DHI-AI (no own-domain blog/news index), Dia&Co
+    # (fashion style/SEO blog), Dialog (SEO comparison
+    # guides), Dialpad (announcements index cards
+    # undated), Diem (updates stale, wound down
+    # Jan 2022), Digg (no own-domain blog/news index).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'dialogue-news', 'name': 'Dialogue',
+     'url': 'https://nowdialogue.com/news.html'},
+    {'id': 'digital-diagnostics-news',
+     'name': 'Digital Diagnostics',
+     'url': 'https://www.digitaldiagnostics.com/resources/insights/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
