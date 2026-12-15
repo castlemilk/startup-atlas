@@ -2543,6 +2543,35 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.definitive.fi/blog'},
     {'id': 'degreed-news', 'name': 'Degreed',
      'url': 'https://degreed.com/experience/newsroom/'},
+    # One-hundred-seventh #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Deliveroo's News and Insights index
+    # (merchants.deliveroo.com/news-and-insights) is its
+    # dated first-party index, carrying dated Deliveroo
+    # news items including its FIFA World Cup
+    # Tournament Supporter item (17 Nov 2025) and
+    # What's new on Deliveroo: September 2025
+    # (28 Sep 2025). Delve Bio's Newsroom
+    # (delve.bio/company/newsroom/) is its dated
+    # first-party index, leading with the Quest
+    # Diagnostics item (14 Dec 2026) and the Delve
+    # Detect Plasma launch (14 Oct 2026).
+    # Between Degreed and Delve Bio in research-file
+    # order, checked and not added: dejavu and
+    # Delicious (no website), Delabs Games (no
+    # own-domain blog/news index found), Delighted
+    # and Deliverr (no website), Delivus (no
+    # own-domain blog/news index found), Delphia
+    # Therapeutics (news index cards undated),
+    # Delphix (no website).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'deliveroo-news', 'name': 'Deliveroo',
+     'url': 'https://merchants.deliveroo.com/news-and-insights'},
+    {'id': 'delve-bio-news', 'name': 'Delve Bio',
+     'url': 'https://www.delve.bio/company/newsroom/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
