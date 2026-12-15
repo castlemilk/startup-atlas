@@ -1241,7 +1241,14 @@ def _known_investors(data_dir):
 _LEAD_ANCHOR_RE = re.compile(r"\bled by\b", re.I)
 _PARTICIPANT_ANCHOR_RE = re.compile(
     r"\b(?:with participation from|participation from|joined by|backed by"
-    r"|investors? (?:including|include)|alongside)\b", re.I)
+    r"|investors? (?:including|include)|alongside"
+    # #1732: DOSS's syndicate was phrased "co-led by Madrona and Premji
+    # Invest, with Greyhound, … as new investors, and continued
+    # investment from …" — with no recognised participant anchor the
+    # lead window swallowed every participant as a co-lead.
+    r"|continued investment from|additional investments? from"
+    r"|new investors? (?:including|include))\b"
+    r"|,\s+with\s+(?=[^.;]{0,160}?\bas new investors?\b)", re.I)
 _ROUND_CONTEXT_RE = re.compile(
     r"\b(?:rais\w+|round|funding|capital|seed|series|pre-seed|investment)\b",
     re.I)
@@ -1264,8 +1271,15 @@ def _extract_draft_investors(item, investors):
     named after "participation from" is never misread as a co-lead.
     Sentences flagged as boilerplate ("existing investors include …")
     are skipped entirely, so an about-the-company backer list is never
-    mistaken for this round's syndicate. Returns (leads, participants)
-    in article order; both empty when nothing qualifies.
+    mistaken for this round's syndicate. Parenthesised text is blanked
+    before matching (#1732): it carries participant bios ("Brian
+    Stevens (former CTO, Google Cloud …)") and name expansions
+    ("GV (Google Ventures)"), neither of which names a syndicate
+    member. A match contained inside a longer match is dropped, so
+    recorded aliases of one firm ("Redpoint" inside "Redpoint
+    Ventures", "Contrary" inside "Contrary Capital") never queue as
+    separate investors. Returns (leads, participants) in article
+    order; both empty when nothing qualifies.
     """
     if not investors:
         return [], []
@@ -1293,10 +1307,29 @@ def _extract_draft_investors(item, investors):
                 stop = anchors[position + 1][0] \
                     if position + 1 < len(anchors) else len(sentence)
                 window = sentence[end:stop]
+                # Blank parentheticals, preserving offsets (#1732).
+                while True:
+                    blanked = re.sub(
+                        r"\([^()]*\)",
+                        lambda m: " " * len(m.group(0)), window)
+                    if blanked == window:
+                        break
+                    window = blanked
+                matches = []
+                for canonical, pattern in patterns:
+                    match = pattern.search(window)
+                    if match:
+                        matches.append((match.start(), match.end(),
+                                        canonical))
+                # Drop aliases contained in a longer match (#1732).
                 named = sorted(
-                    ((pattern.search(window).start(), canonical)
-                     for canonical, pattern in patterns
-                     if pattern.search(window)),
+                    ((start, canonical)
+                     for start, stop_, canonical in matches
+                     if not any(other_start <= start
+                                and stop_ <= other_stop
+                                and (other_stop - other_start)
+                                > (stop_ - start)
+                                for other_start, other_stop, _ in matches)),
                     key=lambda pair: pair[0])
                 for _, canonical in named:
                     target = leads if is_lead else participants
@@ -1410,6 +1443,145 @@ def _reported_publication_day(item):
     return None
 
 
+_MONTH_NUMBERS = {name: number for number, name in enumerate(
+    "january february march april may june july august september "
+    "october november december".split(), start=1)}
+_MONTH_NUMBERS.update({name[:3]: number
+                       for name, number in list(_MONTH_NUMBERS.items())})
+_MONTH_NAME = (r"(?:January|February|March|April|May|June|July|August|"
+               r"September|October|November|December|Jan|Feb|Mar|Apr|Jun|"
+               r"Jul|Aug|Sep|Oct|Nov|Dec)\.?")
+_DATELINE_RE = re.compile(
+    r"(?:(?P<month_first>" + _MONTH_NAME + r")\s+(?P<day_first>\d{1,2}),?\s+"
+    r"(?P<year_first>\d{4})"
+    r"|(?P<day_second>\d{1,2})\s+(?P<month_second>" + _MONTH_NAME + r"),?\s+"
+    r"(?P<year_second>\d{4}))"
+    # A wire dateline is set off from the release body: "/PRNewswire/ --",
+    # "– Helsinki –", "—" or a full stop after the date.
+    r"(?=\s*(?:/[^/]{0,40}/)?\s*(?:--|—|–|-|\.))", re.I)
+_DATELINE_VERB_RE = re.compile(
+    r"\b(?:today announced|announced|announces|has closed|closed|"
+    r"raised|raises|secured|secures)\b", re.I)
+
+
+def _article_dateline(item, stage=None, mention_text=None):
+    """Announcement date stated in the article's own lead, or None.
+
+    Page markup dates are republication timestamps as often as
+    announcement dates (#1732: CX2's newsroom page carries a Nov 2025
+    publish date for a round announced in May 2025), and many issuers
+    state the date only in the wire dateline ("SAN MATEO, Calif.,
+    June 27, 2023 /PRNewswire/ -- Cyera today announced …", "24
+    September, 2024 – Helsinki – Distance Technologies today
+    announced …"), which markup-only extraction missed entirely. A
+    dateline is accepted only near the start of an evidence excerpt
+    that names the startup, carries an announcement verb just after
+    the date, and names this round's stage (or the amount mention) —
+    so a retrospective mention of an earlier round cannot restamp
+    this draft. Conflicting datelines yield None.
+    """
+    name = (item.get("startup") or "").strip()
+    if not name:
+        return None
+    name_re = re.compile(r"(?<!\w)" + re.escape(name) + r"(?!\w)", re.I)
+    days = set()
+    for excerpts in (item.get("evidence") or {}).values():
+        for excerpt in excerpts:
+            text = excerpt.get("text") or ""
+            if not name_re.search(text):
+                continue
+            if stage:
+                if not re.search(r"(?<!\w)" + re.escape(stage) + r"(?!\w)",
+                                 text, re.I):
+                    continue
+            elif mention_text and mention_text not in text:
+                continue
+            for match in _DATELINE_RE.finditer(text[:200]):
+                if not _DATELINE_VERB_RE.search(
+                        text[match.end():match.end() + 220]):
+                    continue
+                month = (match.group("month_first")
+                         or match.group("month_second"))
+                day = (match.group("day_first")
+                       or match.group("day_second"))
+                year = (match.group("year_first")
+                        or match.group("year_second"))
+                try:
+                    days.add(calendar_date(
+                        int(year),
+                        _MONTH_NUMBERS[month.strip().rstrip(".").lower()],
+                        int(day)).isoformat())
+                except (ValueError, KeyError):
+                    continue
+    return next(iter(days)) if len(days) == 1 else None
+
+
+def _draft_date(item, stage=None, mention_text=None):
+    """(date, date_basis): the article dateline wins over page markup.
+
+    The dateline is the announcement date the issuer states; markup
+    ``article:published_time`` is a page timestamp that a newsroom
+    migration silently rewrites (#1732). Markup remains the fallback
+    when the article states no dateline.
+    """
+    dateline = _article_dateline(item, stage, mention_text)
+    if dateline:
+        return dateline, "article-dateline"
+    date = _reported_publication_day(item)
+    return date, "article-publication" if date else None
+
+
+# Bare "$" resolved from the firm's HQ country (docs/CURRENCY.md):
+# only countries whose dollar is unambiguous in context. Mirrors
+# scripts/currency.py BARE_DOLLAR_COUNTRIES, keyed by the country
+# names startup-research.json records in ``hq_country``.
+_BARE_DOLLAR_HQ = {
+    "australia": "AUD", "au": "AUD",
+    "new zealand": "NZD", "nz": "NZD",
+    "singapore": "SGD", "sg": "SGD",
+    "canada": "CAD", "ca": "CAD",
+    "united states": "USD", "united states of america": "USD",
+    "usa": "USD", "us": "USD",
+}
+_BARE_DOLLAR_MENTION_RE = re.compile(
+    r"^\s*(?:~|about|around|over|up to)?\s*\$\s*\d", re.I)
+
+
+def _hq_countries(data_dir):
+    """Recorded HQ country by startup name (casefolded)."""
+    research = load_json(Path(data_dir) / "startup-research.json", None) or {}
+    return {(startup.get("name") or "").casefold(): startup.get("hq_country")
+            for startup in research.get("startups", [])
+            if startup.get("name") and startup.get("hq_country")}
+
+
+def _draft_currency(mention_text, normalised, hq_country=None):
+    """(currency, currency_basis) for a draft amount (#1732).
+
+    An explicit marker's currency stands as parsed. A bare "$" — which
+    the crawl leaves ambiguous because it does not know the firm's HQ
+    country — is resolved here from the recorded HQ country per
+    docs/CURRENCY.md, with the assumption written on the draft; when
+    the HQ country cannot resolve it the draft says so explicitly
+    instead of carrying a silent null.
+    """
+    normalised = normalised or {}
+    currency = normalised.get("currency")
+    if currency:
+        assumption = normalised.get("assumption")
+        return currency, f"assumed: {assumption}" if assumption else None
+    if not _BARE_DOLLAR_MENTION_RE.match(mention_text or ""):
+        return None, None
+    code = _BARE_DOLLAR_HQ.get((hq_country or "").strip().casefold())
+    if code:
+        return code, (f"bare $ read as {code} from {hq_country} "
+                      f"HQ context (assumed)")
+    if hq_country:
+        return None, (f"bare $ ambiguous: {hq_country} HQ context "
+                      f"does not resolve it")
+    return None, "bare $ ambiguous: no HQ-country context recorded"
+
+
 def _is_split_growth_total(item, headline):
     """Keep an issuer's reconciled package headline out of the round lane.
 
@@ -1473,7 +1645,7 @@ def _is_fundraise_target(title, money):
         for match in positions)
 
 
-def _draft_round(item, investors=None):
+def _draft_round(item, investors=None, hq_country=None):
     """Draft funding round from a news item, or None when not a round.
 
     Requires a funding signal in the title and an amount mention that
@@ -1508,6 +1680,10 @@ def _draft_round(item, investors=None):
         if (not normalised.get("qualifier") and not normalised.get("assumption")
                 and _is_split_growth_total(item, amount)):
             return None
+        # Resolve a bare "$" only after the split-total check, which
+        # compares normalised currencies as the crawl parsed them.
+        amount["currency"], amount["currency_basis"] = _draft_currency(
+            text, normalised, hq_country)
         break
     if amount is None:
         return None
@@ -1518,16 +1694,18 @@ def _draft_round(item, investors=None):
             if stage.lower().startswith("series") else stage.title()
         stage = {"Pre-Seed": "Pre-Seed", "Seed": "Seed",
                  "Bridge": "Bridge"}.get(stage, stage)
-    date = _reported_publication_day(item)
+    date, date_basis = _draft_date(item, stage, amount["mention"])
     draft = {
         "startup": item.get("startup") or "",
         "amount": amount["value"],
         "currency": amount["currency"],
         "stage": stage,
         "date": date,
-        "date_basis": "article-publication" if date else None,
+        "date_basis": date_basis,
         "source_url": item.get("url") or "",
     }
+    if amount.get("currency_basis"):
+        draft["currency_basis"] = amount["currency_basis"]
     if investors:
         leads, participants = _extract_draft_investors(item, investors)
         # Headline check (#1000): when the title itself names the lead
@@ -1662,6 +1840,7 @@ def produce_facts(artifact_dir, data_dir, run):
     """
     news = load_artifact(artifact_dir, "news").get("candidates", [])
     investors = _known_investors(data_dir)
+    hq_countries = _hq_countries(data_dir)
     registry = load_json(Path(data_dir) / "startup-news-sources.json", {}) or {}
     sources = {source["id"]: source for source in registry.get("sources", [])}
     recorded = _reviewed_rounds_by_company(data_dir)
@@ -1677,7 +1856,9 @@ def produce_facts(artifact_dir, data_dir, run):
                 or common_word_without_exact_naming(item) \
                 or source_mismatch_without_title_naming(item):
             continue
-        draft = _draft_round(item, investors)
+        draft = _draft_round(
+            item, investors,
+            hq_countries.get((item.get("startup") or "").casefold()))
         if draft is None:
             draft = _dated_issuer_round(item, sources)
         if draft is None or _repeats_reviewed_series(draft, recorded):
@@ -1844,7 +2025,7 @@ def _already_recorded(events, event, amount, currency, date, source,
     return False
 
 
-def _draft_value(item, mention, event, approximate):
+def _draft_value(item, mention, event, approximate, hq_country=None):
     """Draft valuation/listing fact from a news item and one mention."""
     title = item.get("title") or ""
     normalised = mention.get("normalised") or {}
@@ -1863,12 +2044,15 @@ def _draft_value(item, mention, event, approximate):
             exchange = {"NASDAQ": "Nasdaq"}.get(
                 ticker_match.group(1), ticker_match.group(1))
             ticker = ticker_match.group(2)
-    date = _reported_publication_day(item)
-    return {
+    date, date_basis = _draft_date(item, stage, mention.get("mention"))
+    currency, currency_basis = _draft_currency(
+        mention.get("mention"), normalised, hq_country)
+    draft = {
         "startup": item.get("startup") or "",
         "amount": normalised.get("value"),
-        "currency": normalised.get("currency"),
+        "currency": currency,
         "date": date,
+        "date_basis": date_basis,
         "event": event,
         "stage": stage,
         "exchange": exchange,
@@ -1876,6 +2060,9 @@ def _draft_value(item, mention, event, approximate):
         "approximate": approximate,
         "source_url": item.get("url") or "",
     }
+    if currency_basis:
+        draft["currency_basis"] = currency_basis
+    return draft
 
 
 def produce_value_facts(artifact_dir, data_dir, run):
@@ -1891,6 +2078,7 @@ def produce_value_facts(artifact_dir, data_dir, run):
     """
     news = load_artifact(artifact_dir, "news").get("candidates", [])
     recorded = _recorded_value_events(data_dir)
+    hq_countries = _hq_countries(data_dir)
     entries = []
     for item in news:
         title = item.get("title") or ""
@@ -1920,7 +2108,9 @@ def produce_value_facts(artifact_dir, data_dir, run):
             if classified is None:
                 continue
             event, approximate = classified
-            draft = _draft_value(item, mention, event, approximate)
+            draft = _draft_value(
+                item, mention, event, approximate,
+                hq_countries.get((item.get("startup") or "").casefold()))
             dedup_key = (draft["startup"], event,
                          int(round(draft["amount"])))
             if dedup_key in seen:

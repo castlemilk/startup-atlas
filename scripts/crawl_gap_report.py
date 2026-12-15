@@ -209,7 +209,8 @@ def approved_funding_reconciliation(graph, queue):
 
         def compatible_day(row):
             return (not draft.get('date') or (
-                draft.get('date_basis') == 'article-publication'
+                draft.get('date_basis') in ('article-publication',
+                                            'article-dateline')
                 and draft['date'] == row.get('announced_on')))
 
         valid_amount = type(amount) in (int, float) and 0 < amount < float('inf')
