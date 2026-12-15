@@ -2414,6 +2414,31 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.dealpath.com/resources/resources-categories/news/'},
     {'id': 'decagon-news', 'name': 'Decagon',
      'url': 'https://decagon.ai/blog'},
+    # One-hundred-second #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Decentraland's Blog (decentraland.org/blog) is its
+    # dated first-party announcements index, leading
+    # with the Creator Fund launch (11 Nov 2026) and
+    # carrying Halloweeks 2026 (5 Oct 2026) and the
+    # Epic Games Store launch (30 Mar 2026). Deck's Blog
+    # (deck.co/blog) is its dated first-party index,
+    # carrying the Routines announcement (3 Dec 2026)
+    # and its $12M Series A post (22 Apr 2025) alongside
+    # knowledge-base posts. Between Decentraland and
+    # Deck in research-file order: Decibel Therapeutics
+    # and Decide (no website), Decima2 (decima.co.uk
+    # blog is marketing-approach content, no
+    # announcement index), Decisionly (no own-domain
+    # blog or news index; announcements via LinkedIn
+    # and trade press).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'decentraland-news', 'name': 'Decentraland',
+     'url': 'https://decentraland.org/blog'},
+    {'id': 'deck-news', 'name': 'Deck',
+     'url': 'https://deck.co/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
