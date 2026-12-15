@@ -2467,6 +2467,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.deepcell.com/blog'},
     {'id': 'deepl-news', 'name': 'DeepL',
      'url': 'https://app.deepl.com/en/blog'},
+    # One-hundred-fourth #82 expansion, verified live
+    # on 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Deepnote's Blog (deepnote.com/blog) is its dated
+    # first-party index, leading with Meet agentic
+    # apps (updated 19 Nov 2026) and carrying How data
+    # teams are actually building the context layer
+    # (updated 1 Sep 2026). deepset's News
+    # (deepset.ai/news) is its dated first-party press
+    # index, leading with its govdigital framework
+    # contract post (30 Nov 2026) and carrying its
+    # NVIDIA reference architecture post (21 Oct
+    # 2026). Between DeepL and Deepnote in
+    # research-file order: Deeplify (no own-domain
+    # blog/news index), DeepMap (no website). Between
+    # Deepnote and deepset: DeepScribe (news index
+    # cards undated).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'deepnote-news', 'name': 'Deepnote',
+     'url': 'https://deepnote.com/blog'},
+    {'id': 'deepset-news', 'name': 'deepset',
+     'url': 'https://www.deepset.ai/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
