@@ -2220,6 +2220,27 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.cypress.io/blog/category/Company'},
     {'id': 'cytely-news', 'name': 'Cytely',
      'url': 'https://www.cytely.io/resources/news'},
+    # Ninety-fifth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Daffy's What's New category
+    # (daffy.org/resources/categories/whats-new-on-daffy)
+    # is its first-party company-announcement index,
+    # leading with its DAF to DAF, Daffy + Frec and
+    # Daffy Turns 5 ($2B charitable assets) posts.
+    # Dagger's blog (dagger.io/blog/) is its dated
+    # first-party announcement index, leading with
+    # 10 Nov 2026 Dagger for GitLab, 4 Nov 2026
+    # Dagger for Entire, 29 Oct 2026 Dagger for
+    # GitHub and 23 Oct 2026 Dagger 1.0 beta, and
+    # carrying its $20M Series A announcement.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'daffy-news', 'name': 'Daffy',
+     'url': 'https://www.daffy.org/resources/categories/whats-new-on-daffy'},
+    {'id': 'dagger-news', 'name': 'Dagger',
+     'url': 'https://dagger.io/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
