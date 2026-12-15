@@ -3015,6 +3015,30 @@ ADDED_NEWSROOMS = [
     {'id': 'dune-analytics-news',
      'name': 'Dune Analytics',
      'url': 'https://dune.com/blog'},
+    # One-hundred-twenty-fifth #82 expansion,
+    # verified live on 2026-12-15 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Duo Security's blog (duo.com/blog) is its
+    # dated first-party index, leading with
+    # 2 Dec 2026 and 1 Dec 2026 entries ahead
+    # of Nov 2026 product and industry-news
+    # posts. Duolingo's announcements hub
+    # (blog.duolingo.com/hub/announcements/,
+    # a subdomain of its listed duolingo.com
+    # website) is its dated first-party index,
+    # leading with the 9 Dec 2026 learning
+    # trends and highlights entry ahead of
+    # Oct, Aug and Jul 2026 announcements.
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'duo-security-news',
+     'name': 'Duo Security',
+     'url': 'https://duo.com/blog'},
+    {'id': 'duolingo-news', 'name': 'Duolingo',
+     'url': 'https://blog.duolingo.com/hub/announcements/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
