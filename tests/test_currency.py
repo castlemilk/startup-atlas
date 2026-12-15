@@ -268,3 +268,12 @@ class CrawlWiringTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MnBnMagnitudeTests(unittest.TestCase):
+    def test_mn_bn_scale(self):
+        # #1729: Darwinbox "$140 Mn" was read unscaled as 140.
+        self.assertEqual(currency.parse_amount("$140 Mn")["value"], 140000000.0)
+        self.assertEqual(currency.parse_amount("$1.25 Bn")["value"], 1250000000.0)
+        self.assertEqual(currency.parse_amount("US$140mn")["value"], 140000000.0)
+        self.assertEqual(currency.parse_amount("€300mn")["value"], 300000000.0)

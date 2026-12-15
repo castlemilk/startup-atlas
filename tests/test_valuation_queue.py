@@ -360,5 +360,42 @@ class BuildIntegrationTests(ValueFixture):
         self.assertIn("listed_market_cap (NYSE: PATH)", summary)
 
 
+
+class ExtractionDefect1729Tests(ValueFixture):
+    def test_round_size_is_not_a_valuation(self):
+        # Cyera shape: $300M Series D reaching a $3B valuation.
+        for title, amount in (
+            ("Cyera raises $300 million Series D at a valuation of "
+             "$3 billion", "$300 million"),
+            ("Cyera valuation triples as it raises $300 million in "
+             "Series D funding", "$300 million"),
+            ("Cyera announces $300 million in Series D funding, "
+             "valuation now $3 billion", "$300 million"),
+        ):
+            with self.subTest(title=title):
+                self.assertIsNone(
+                    queue_mod._value_event_for_mention(title, amount))
+        # The valuation figure itself still classifies.
+        self.assertEqual(queue_mod._value_event_for_mention(
+            "Cyera raises $300 million Series D at a $3 billion "
+            "valuation", "$3 billion"),
+            ("announced_valuation", False))
+
+    def test_dated_undated_valuation_dedupes_in_queue(self):
+        dated = next(e for e in self.produce()
+                     if e["subject"] == "startup:revolut")
+        undated = dict(dated)
+        undated["id"] = dated["id"].rsplit(":", 1)[0] + ":undated"
+        undated["subject_key"] = (
+            dated["subject_key"].rsplit(":", 1)[0] + ":undated")
+        queue = {"entries": [dated]}
+        self.assertFalse(queue_mod.add_entry(queue, undated))
+        # A differently-dated observation is a distinct event.
+        other = dict(undated)
+        other["id"] = dated["id"].rsplit(":", 1)[0] + ":2022-01"
+        other["subject_key"] = (
+            dated["subject_key"].rsplit(":", 1)[0] + ":2022-01")
+        self.assertTrue(queue_mod.add_entry(queue, other))
+
 if __name__ == "__main__":
     unittest.main()
