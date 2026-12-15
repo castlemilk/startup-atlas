@@ -2638,6 +2638,32 @@ ADDED_NEWSROOMS = [
      'url': 'https://learn.derivadex.com/'},
     {'id': 'descope-news', 'name': 'Descope',
      'url': 'https://www.descope.com/newsroom'},
+    # One-hundred-eleventh #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): Descript's blog index
+    # (www.descript.com/blog/articles) is its dated
+    # first-party articles index, carrying the
+    # product-update post 'Descript updates: Animate
+    # text, layouts, search, and skills' (published
+    # 3 Nov 2026). DevZero's blog (www.devzero.io/blog)
+    # is its dated first-party index, carrying
+    # 'DevZero Doesn't Tax Your Savings' (3 Aug 2026)
+    # and the resilience/autoscaler post (8 May 2026).
+    # Checked and not added: Design.com (SEO maker/tag
+    # pages, no blog/news index), Desmos (Des-blog
+    # stale, latest posts 2024), Deteqt and DevAI
+    # (no own-domain blog/news index; press-wire
+    # only), Determined AI (no website), Devoted
+    # Health (resources index is undated wellness
+    # content; press releases have no dated index).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'descript-news', 'name': 'Descript',
+     'url': 'https://www.descript.com/blog/articles'},
+    {'id': 'devzero-news', 'name': 'DevZero',
+     'url': 'https://www.devzero.io/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
