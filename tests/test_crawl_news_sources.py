@@ -2763,6 +2763,36 @@ ADDED_NEWSROOMS = [
      'url': 'https://disconetwork.com/press'},
     {'id': 'discord-news', 'name': 'Discord',
      'url': 'https://discord.com/blog'},
+    # One-hundred-sixteenth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): Distance Technologies' news index
+    # (distance.tech/news) is its dated first-party
+    # announcement index, leading with two
+    # 14 Dec 2026 releases (AGC Automotive Europe
+    # hybrid windshield HUD and the SENOP
+    # computational optics collaboration) and
+    # carrying dated entries back to its 2024
+    # launch. District's blog (blog.district.net)
+    # is its first-party news index, leading with
+    # the 16 Nov 2026 Android Seller App livestream
+    # update and carrying dated entries including
+    # the 28 May 2026 Gary Vaynerchuk partnership
+    # and the 6 May 2026 GA launch with $14.7M seed
+    # announcement. Checked and not added:
+    # Dishpatch (The Feed latest dated entry
+    # 24 Mar 2025, stale), Dispatch (robotics) and
+    # Distelli (no website), Distributional (blog
+    # is a selected archive; product sunset in the
+    # Jul 2026 pivot to Talaria Scientific).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'distance-technologies-news',
+     'name': 'Distance Technologies',
+     'url': 'https://distance.tech/news'},
+    {'id': 'district-news', 'name': 'District',
+     'url': 'https://blog.district.net/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
