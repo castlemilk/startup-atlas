@@ -2143,6 +2143,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://custodiabank.com/press/'},
     {'id': 'cx2-news', 'name': 'CX2',
      'url': 'https://www.cx2.com/newsroom'},
+    # Ninety-second #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # CYGNVS's press-releases index
+    # (cygnvs.com/resource-type/press-releases/) is
+    # its first-party press-release listing, with
+    # dated releases including 8 Dec 2026 Winter 2026
+    # Intellyx Digital Innovator, 3 Dec 2026 CRN
+    # Stellar Startup and 19 Nov 2026 Outage
+    # Communications Hub. Cyera's press-releases
+    # index (cyera.com/press-releases) is its
+    # first-party company-announcements listing,
+    # with dated releases including 30 Nov 2026
+    # AWS strategic collaboration agreement and
+    # 10 Nov 2026 platform expansion at datasecAI.
+    # Checked and not added: Cyber (formerly
+    # CyberConnect) blog mixes ecosystem/editorial
+    # posts and its latest announcement is Feb 2026,
+    # CyberGRX (no website in corpus), Cyble
+    # (already registered earlier in the registry).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'cygnvs-news', 'name': 'CYGNVS',
+     'url': 'https://cygnvs.com/resource-type/press-releases/'},
+    {'id': 'cyera-news', 'name': 'Cyera',
+     'url': 'https://www.cyera.com/press-releases'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
