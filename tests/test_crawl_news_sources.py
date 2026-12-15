@@ -2664,6 +2664,28 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.descript.com/blog/articles'},
     {'id': 'devzero-news', 'name': 'DevZero',
      'url': 'https://www.devzero.io/blog'},
+    # One-hundred-twelfth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): Dexterity's blog (dexterity.ai/blog)
+    # is its dated first-party index, carrying the
+    # FedEx Hagerstown deployment post (30 Jul 2026)
+    # and 'Introducing Instinct' (14 Apr 2026). DFNS's
+    # blog (dfns.co/blog) is its dated first-party
+    # index, carrying 'Policies for Initiators'
+    # (15 Dec 2026) and 'Welcome Kevin Blackwell'
+    # (14 Dec 2026). Checked and not added: DFINITY
+    # Foundation (no own-domain blog/news index
+    # found; announcements via third parties/social),
+    # DFlow (blog articles exist but no dated index
+    # verified). Candidates from these sources stay
+    # review-only and unattributed until article
+    # evidence matches, per the existing frontier
+    # tests.
+    {'id': 'dexterity-news', 'name': 'Dexterity',
+     'url': 'https://dexterity.ai/blog'},
+    {'id': 'dfns-news', 'name': 'DFNS',
+     'url': 'https://dfns.co/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
