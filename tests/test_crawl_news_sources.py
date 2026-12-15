@@ -2076,6 +2076,42 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.crossriver.com/newsroom'},
     {'id': 'crossmint-news', 'name': 'Crossmint',
      'url': 'https://www.crossmint.com/resources'},
+    # Ninetieth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Crusoe Energy's newsroom
+    # (crusoe.ai/resources/newsroom) is its dated
+    # first-party announcement index, leading with
+    # 8 Dec 2026 United Way of Abilene housing
+    # partnership, 2 Dec 2026 Waabi autonomous-truck
+    # partnership and 23 Nov 2026 Abilene STEM
+    # scholarships. CUR8's blog (cur8.earth/blog)
+    # is its dated first-party announcement index,
+    # leading with 19 Nov 2026 voluntary carbon
+    # market, 12 Nov 2026 Carbon at Risk and 2 Nov
+    # 2026 Navigate launch, and carrying its funding
+    # announcements (2 Mar 2026 Acario investment,
+    # 22 Sep 2025 Airbus Ventures seed).
+    # Checked and not added: Crowd Cow (press kit
+    # stale, latest releases 2018-2019), Crux (blog
+    # is undated insights/analysis, no dated
+    # announcement index), CryptoQuant (blog is
+    # on-chain research, media page is third-party
+    # citations), Cuenca (no own-domain news
+    # listing found), Culture Amp (already
+    # registered), CUR8 news page (undated
+    # third-party coverage), Currencycloud (own
+    # press archive stale under Visa), Current
+    # (press resources off corpus domain, undated
+    # in-the-news list), Cursor (rebranded).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'crusoe-energy-news',
+     'name': 'Crusoe Energy',
+     'url': 'https://www.crusoe.ai/resources/newsroom'},
+    {'id': 'cur8-news', 'name': 'CUR8',
+     'url': 'https://www.cur8.earth/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
