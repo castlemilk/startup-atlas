@@ -38020,9 +38020,32 @@
         }
       ],
       "name": "Study Notes",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.apstudynotes.org/about/",
-      "website": "https://www.apstudynotes.org/"
+      "website": "https://www.apstudynotes.org/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Started in 2006 by Feross Aboukhadijeh when he was a junior in high school.",
+          "source": "https://www.apstudynotes.org/about/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AP study guides/notes site used by millions of students in all 50 U.S. states; a StartX company.",
+          "source": "https://www.apstudynotes.org/about/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "no-verifiable-rounds",
+          "label": "No verifiable rounds",
+          "value": "No funding round or accelerator cheque found in press or company sources as of Dec 2026; StartX, its accelerator, is zero-equity/no-fees, consistent with a bootstrapped site, so no rounds are recorded rather than inventing one.",
+          "source": "https://startx.com/pages/careers",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "AptDeco is a New York peer-to-peer managed marketplace for buying and selling preowned furniture, handling pricing suggestions, secure payment, scheduling, pickup, delivery and assembly through its own delivery team, starting in New York City and expanding across the U.S. Northeast and beyond. It is a Y Combinator Winter 2014 (W14) company; investors include 645 Ventures, Initialized Capital, Comcast Ventures and HearstLab, and its SEC Form C (Wefunder) filings disclose priced rounds of $3,434,261 in October 2017 and $3,525,551 in April 2019, plus later Regulation CF crowdfunding raises. The marketplace is operating and live at aptdeco.com.",
@@ -45179,9 +45202,126 @@
       "hq_city": "Ho Chi Minh City",
       "hq_country": "Vietnam",
       "name": "Sky Mavis",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://skymavis.com/"
+      "website": "https://skymavis.com/",
+      "funding_rounds": [
+        {
+          "id": "sky-mavis-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-11-07",
+          "amount": 1465000,
+          "currency": "USD",
+          "source": "https://www.animocabrands.com/announcement/animoca-brands-leads-investment-round-into-sky-mavis-maker-of-axie-infinity",
+          "note": "US$1.465 million round; Animoca itself took US$420,000 in cash and scrip.",
+          "lead_investors": [
+            "Animoca Brands"
+          ],
+          "participants": [
+            "Hashed",
+            "Pangea Blockchain Fund",
+            "ConsenSys",
+            "500 Startups"
+          ]
+        },
+        {
+          "id": "sky-mavis-token-sale-public-2020",
+          "stage": "AXS public token sale (Binance Launchpad)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2020-10-27",
+          "amount_text": "$2.97 million (token sale)",
+          "source": "https://forklog.com/en/what-is-axie-infinity-axs/",
+          "note": "Token sale, not equity: AXS sold via Binance Launchpad at $0.10, netting about $2.97 million. Bare-$ figure, so amount_text used.",
+          "participants": [
+            "Binance Launchpad"
+          ]
+        },
+        {
+          "id": "sky-mavis-token-sale-strategic-2020",
+          "stage": "AXS strategic token sale",
+          "stage_normalised": "Token sale",
+          "announced_on": "2020-11-19",
+          "amount_text": "$860,000 (token sale)",
+          "source": "https://www.nasdaq.com/articles/nft-game-axie-infinity-raises-$860k-in-governance-token-sale-2020-11-19",
+          "note": "Token sale, not equity: strategic sale of AXS governance tokens led by Delphi Digital. Bare-$ figure, so amount_text used.",
+          "lead_investors": [
+            "Delphi Digital"
+          ]
+        },
+        {
+          "id": "sky-mavis-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-11",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://decrypt.co/70554/ethereum-nft-game-axie-infinity-mark-cuban-alexis-ohanian?amp=1",
+          "note": "To scale Axie Infinity; participants also included Mark Cuban, Alexis Ohanian, Kevin Lin and DeFi Alliance among others.",
+          "lead_investors": [
+            "Libertus Capital"
+          ],
+          "participants": [
+            "Collab+Currency",
+            "Animoca Brands",
+            "BlockTower Capital",
+            "DeFi Alliance"
+          ]
+        },
+        {
+          "id": "sky-mavis-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-10-05",
+          "amount": 152000000,
+          "currency": "USD",
+          "source": "https://blog.axieinfinity.com/p/seriesb",
+          "note": "US$152M round at a reported about $3 billion valuation, to grow Axie Infinity and the Ronin scaling network.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Accel",
+            "Paradigm"
+          ]
+        },
+        {
+          "id": "sky-mavis-ronin-hack-round-2022",
+          "stage": "Growth (Ronin hack reimbursement)",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-04-06",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://blog.axieinfinity.com/p/funding",
+          "note": "Announced 6 Apr 2022 as a $150M USD round led by Binance to reimburse Ronin bridge hack victims, but company later updated that it scaled the round back and only raised $11M, reimbursing users mainly from its own balance sheet; amount records the $11M actually raised.",
+          "lead_investors": [
+            "Binance"
+          ],
+          "participants": [
+            "Animoca Brands",
+            "a16z",
+            "Dialectic",
+            "Paradigm",
+            "Accel"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founding team: Trung Thanh Nguyen (CEO), Aleksander Leonard Larsen (COO), Jeffrey Zirlin (Growth Lead), Tu Doan (Art Director/Game Designer) and Andy Ho (CTO).",
+          "source": "https://www.accel.com/news/enabling-the-blockchain-game-revolution-our-investment-in-sky-mavis.md",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Axie Infinity reached 2M daily active users by Oct 2021 and was the top revenue-generating crypto protocol after Ethereum at that time; player numbers later fell sharply after the 2022 Ronin hack and token crash.",
+          "source": "https://www.accel.com/news/enabling-the-blockchain-game-revolution-our-investment-in-sky-mavis.md",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Axilon builds an AI operating system for industrial environments. Its Prophet platform maps a plant's machines and systems into one dynamic model — and creates digital clones of industrial operations — so AI can support root-cause analysis, operator support, fault detection and change testing without stopping production.",
@@ -51415,9 +51555,67 @@
       ],
       "hq_country": "Philippines",
       "name": "Sovrun",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.sovrun.org/"
+      "website": "https://www.sovrun.org/",
+      "funding_rounds": [
+        {
+          "id": "sovrun-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-10-01",
+          "amount_text": "$2 million",
+          "source": "https://games.gg/news/breeder-dao-rebrands-to-sovrun/",
+          "note": "As BreederDAO; month-only date, announced set to first of month (October 2021). Amount reported in later summaries; contemporaneous TechCrunch coverage called the seed undisclosed."
+        },
+        {
+          "id": "sovrun-series-a-token-sale-2022",
+          "stage": "Series A (token sale)",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-01-25",
+          "amount_text": "$10 million",
+          "source": "https://techcrunch.com/2022/01/25/this-startup-newly-funded-by-a16z-is-producing-nfts-as-if-they-were-widgets/",
+          "note": "Series A via token sale, not plain equity; Philippines-based, so bare-$ amount kept as text.",
+          "lead_investors": [
+            "Andreessen Horowitz (a16z)",
+            "Delphi Digital"
+          ],
+          "participants": [
+            "Hashed",
+            "Com2uS",
+            "Morningstar Ventures",
+            "Mechanism Capital",
+            "Sfermion",
+            "The LAO",
+            "Emfarsis"
+          ]
+        },
+        {
+          "id": "sovrun-public-token-sale-2022",
+          "stage": "Public token sale (Copper TLA)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2022-04-26",
+          "amount_text": "Undisclosed",
+          "source": "https://tokeninsight.com/en/news/breederdao-will-conduct-token-launch-auction-tla-on-copper",
+          "note": "BREED token launch auction on Copper, 26-29 Apr 2022; public token sale, not equity. No reliable primary raised figure found; aggregator/database figures excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Renz Chong, Jeth Ang and Nicolo Odulio.",
+          "source": "https://techcrunch.com/2022/01/25/this-startup-newly-funded-by-a16z-is-producing-nfts-as-if-they-were-widgets/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Rebranded from BreederDAO to Sovrun on 3 Dec 2024, expanding from web3 gaming asset creation to self-expanding game ecosystems / autonomous worlds.",
+          "source": "https://www.globenewswire.com/news-release/2024/12/03/2990894/0/en/Sovrun-Rebrands-from-BreederDAO-Paving-a-New-Era-for-Onchain-Gaming-Autonomous-Worlds.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Breef is an online agency marketplace that connects brands with vetted marketing and creative agencies. Its platform streamlines planning, scoping, pitching and paying for agency projects, and includes a payment product, Breef(Pay), that lets brands fund agency work over time.",
@@ -90193,8 +90391,59 @@
         }
       ],
       "name": "Tharsis Labs",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.coinbase.com/en-in/ventures/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.coinbase.com/en-in/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "tharsis-labs-grant-2021",
+          "stage": "Grant (Cosmos Hub Proposal 44)",
+          "stage_normalised": "Grant",
+          "announced_on": "2021-04-01",
+          "amount_text": "100,000 ATOM",
+          "source": "https://forum.cosmos.network/t/proposal-44-accepted-advancing-ethermint-gtm-and-engineering-plan-for-the-ethermint-chain/4554",
+          "note": "Community-pool grant to fund Ethermint development and launch an Ethermint chain; month-only date (April 2021), announced set to first of month. Grant in ATOM, not equity.",
+          "lead_investors": [
+            "Cosmos Hub community pool"
+          ]
+        },
+        {
+          "id": "tharsis-labs-seed-token-sale-2022",
+          "stage": "Seed (token sale)",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-11-03",
+          "amount": 27000000,
+          "currency": "USD",
+          "source": "https://www.headlinesoftoday.com/topic/press-releases/evmos-closes-27m-token-sale-to-accelerate-development-of-the-cross-ecosystem-dapp-platform.html",
+          "note": "Evmos core developer Tharsis Labs seed funding via token sale, not plain equity.",
+          "lead_investors": [
+            "Polychain Capital"
+          ],
+          "participants": [
+            "Galaxy",
+            "Huobi",
+            "HashKey",
+            "Coinbase Ventures",
+            "Circle Ventures",
+            "Asymmetric"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Evmos founders Federico Kunze Küllmer, Akash Khosla and Nic Z.; Tharsis Labs was the developer team initially funded by Cosmos Hub Proposition 44 in April 2021.",
+          "source": "https://www.circle.com/blog/founder-story-federico-kunze-kullmer-from-evmos",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Evmos shut down in May 2026: governance proposal 331 passed with about 99.8% in favour and nodes halted at block height 37,318,000 around 18 May 2026.",
+          "source": "https://rpcscan.tech/announcements/evmos-shutdown",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Evokoa Inc. is a San Francisco research and engineering company building infrastructure that lets people and AI agents work in the same place, on the same files, at the same time. Its main product is FlashDrive, a shared cloud drive for teams and AI agents that mounts like a local folder and connects over MCP, and it also maintains the open-source projects pgGraph and pgContext, a Postgres AI search engine in line with the database-context work Founders, Inc. lists it for. Evokoa grew out of the founders' earlier systems work on Polygres, a serverless graph and vector layer rebuilt from Postgres in Rust, and WonderSearch. The company is backed by Founders, Inc. and is in Y Combinator's Fall 2026 batch.",
@@ -93997,9 +94246,126 @@
       "hq_city": "Miami",
       "hq_country": "United States",
       "name": "Félix Pago",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://newtopia.vc/portfolio/",
-      "website": "https://felixpago.com"
+      "website": "https://felixpago.com",
+      "funding_rounds": [
+        {
+          "id": "felix-pago-pre-seed-unknown",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/05/28/felix-pago-raises-15-5-million-to-help-latino-workers-send-money-home-via-whatsapp/",
+          "note": "$2.5 million pre-seed round preceding the 2023 extension; exact announcement date not given in source, so announced omitted.",
+          "participants": [
+            "HTwenty",
+            "Contour Venture Partners",
+            "MELI Capital"
+          ]
+        },
+        {
+          "id": "felix-pago-pre-seed-extension-2023",
+          "stage": "Pre-Seed extension",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2023-01-01",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2024/05/28/felix-pago-raises-15-5-million-to-help-latino-workers-send-money-home-via-whatsapp/",
+          "note": "Pre-seed extension led by Switch Ventures in 2023; amount not disclosed in source. Year-only date, shown as 1 Jan.",
+          "lead_investors": [
+            "Switch Ventures"
+          ]
+        },
+        {
+          "id": "felix-pago-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-05-28",
+          "amount": 15500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/05/28/felix-pago-raises-15-5-million-to-help-latino-workers-send-money-home-via-whatsapp/",
+          "note": "WhatsApp-based remittances for Latino workers in the US sending money to Latin America, using USDC rails.",
+          "lead_investors": [
+            "Castle Island Ventures"
+          ],
+          "participants": [
+            "Switch Ventures",
+            "HTwenty",
+            "Contour Venture Partners",
+            "MELI Capital"
+          ]
+        },
+        {
+          "id": "felix-pago-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-04-08",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://ffnews.com/news/felix-raises-75-million-series-b-led-by-qed-investors-to-foster-financial-inclusion-in-latin-america",
+          "note": "Described as $75 million in equity and growth financing; split between equity and growth/debt components not disclosed.",
+          "lead_investors": [
+            "QED Investors"
+          ],
+          "participants": [
+            "Monashees",
+            "Switch Ventures",
+            "Castle Island Ventures",
+            "HTwenty",
+            "General Catalyst Customer Value Fund",
+            "Endeavor Catalyst"
+          ]
+        },
+        {
+          "id": "felix-pago-series-c-2026",
+          "stage": "Series C (equity)",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-09-01",
+          "amount": 87000000,
+          "currency": "USD",
+          "source": "https://unchainedcrypto.com/felix-raises-200-million-in-a16z-led-round-to-take-stablecoin-rails-beyond-remittances/",
+          "note": "Equity portion of a $200 million financing package; separate $113 million credit facility recorded as debt below, not equity.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "QED Investors",
+            "Castle Island Ventures",
+            "Switch Ventures",
+            "Contour Venture Partners",
+            "Endeavor Catalyst"
+          ]
+        },
+        {
+          "id": "felix-pago-debt-2026",
+          "stage": "Credit facility (debt)",
+          "stage_normalised": "Debt",
+          "announced_on": "2026-09-01",
+          "amount": 113000000,
+          "currency": "USD",
+          "source": "https://unchainedcrypto.com/felix-raises-200-million-in-a16z-led-round-to-take-stablecoin-rails-beyond-remittances/",
+          "note": "Credit facility from General Catalyst's Customer Value Fund, part of the $200 million Series C package; debt, not equity.",
+          "participants": [
+            "General Catalyst Customer Value Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2020 by Manuel Godoy and Bernardo García (Wharton MBA alumni), based in Miami.",
+          "source": "https://news.crunchbase.com/venture/fintech-whatsapp-remittance-startup-felix-raises-200m-a16z-general-catalyst/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Sep 2026 had processed more than $8 billion in transactions for over six million people since founding, with revenue growing more than 2.5x over the prior year (company-reported).",
+          "source": "https://unchainedcrypto.com/felix-raises-200-million-in-a16z-led-round-to-take-stablecoin-rails-beyond-remittances/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Felk is a cybersecurity-as-a-service company for fast-growing SaaS companies, pairing AI-powered security tooling with human security specialists. Its platform includes a web application firewall (Shield) and a DMARC reporting dashboard, and its managed service covers web and infrastructure security, email security, identity and access management, threat intelligence, incident response and compliance support. Haatch's portfolio page describes it as helping businesses secure and monitor their web infrastructure, founded in 2024 with Haatch investing in 2025.",
@@ -98880,9 +99246,76 @@
       ],
       "hq_country": "United States",
       "name": "Superorder (formerly Forward Kitchens)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://slow.co/portfolio",
-      "website": "https://www.superorder.com"
+      "website": "https://www.superorder.com",
+      "funding_rounds": [
+        {
+          "id": "superorder-yc-s19-2019",
+          "stage": "Accelerator (YC S19 standard deal)",
+          "stage_normalised": "Accelerator",
+          "amount": 150000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/09/28/y-combinator-is-changing-up-the-way-it-invests/",
+          "note": "Y Combinator Summer 2019 cohort (per 2021 seed coverage); standard deal from Winter 2019 was $150,000 for 7% equity. Labelled accelerator cheque, not a priced round; reported $12.5M cumulative at Series A appears to exclude it.",
+          "lead_investors": [
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "superorder-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-08-25",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/08/25/forward-kitchens-cooks-up-2-5m-to-transform-existing-kitchens-into-digital-storefronts/",
+          "note": "Announced as Forward Kitchens; no lead investor named.",
+          "participants": [
+            "Y Combinator",
+            "Floodgate",
+            "Slow Ventures",
+            "SV Angel",
+            "Michael Seibel",
+            "Ram Shriram",
+            "Jonathan Swanson"
+          ]
+        },
+        {
+          "id": "superorder-series-a-2023",
+          "stage": "Series A and angel round",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-09-15",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://restauranttechnologynews.com/2023/09/superorder-lands-10-million-for-its-generative-ai-and-order-management-technology-solutions-for-restaurants/",
+          "note": "Announced with rebrand from Forward Kitchens to Superorder; brought cumulative reported raise to $12.5 million (seed + Series A).",
+          "lead_investors": [
+            "Foundation Capital"
+          ],
+          "participants": [
+            "Michael Seibel",
+            "Kyle Vogt",
+            "Daniel Kan"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2019 by Raghav Poddar, a Columbia University graduate; YC Summer 2019 cohort.",
+          "source": "https://pulse2.com/superorder-10-million-funding/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "YC lists Superorder as active (S2019, New York City) with restaurant partners including Marco's Pizza, KFC, Pizza Hut, Wow Bao and Del Taco.",
+          "source": "https://www.ycombinator.com/companies/industry/food-tech",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Found (legal name Indie Technologies, Inc.) is an all-in-one financial platform for self-employed people and small business owners, combining business banking, automatic bookkeeping and expense tracking, tax estimation and set-aside, invoicing and contractor payments in a single app, with banking services provided through Lead Bank and a Found Mastercard business debit card. The company raised a $60 million Series B led by Founders Fund in 2022, with participation from Lightspeed Venture Partners and Sequoia Capital, and a $50 million Series C led by Sequoia in 2024.",
@@ -102061,15 +102494,95 @@
       "hq_city": "Seoul",
       "hq_country": "South Korea",
       "name": "Future Kitchen",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.hashed.com/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.hashed.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "future-kitchen-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-06-28",
+          "amount": 3000000000,
+          "currency": "KRW",
+          "source": "https://koreatechdesk.com/hashed-funds-korean-startup-future-kitchen-robot-kitchen-service/",
+          "note": "Hashed-led seed for the unmanned robot-kitchen platform spun out of FuturePlay's company-building programme; source renders the total as '$3 billion', i.e. KRW 3 billion (databases record about $2.65M); date per PitchBook.",
+          "lead_investors": [
+            "Hashed"
+          ],
+          "participants": [
+            "Nongshim",
+            "Nongshim Engineering",
+            "Stonebridge Ventures"
+          ]
+        },
+        {
+          "id": "future-kitchen-series-a-2023",
+          "stage": "Series A (strategic)",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-01-26",
+          "amount_text": "Undisclosed",
+          "source": "https://koreatechdesk.com/bonchon-international-makes-strategic-investment-in-future-kitchen-for-its-unmanned-automated-kitchen-technology",
+          "note": "Strategic investment by Bonchon International, amount confidential/undisclosed, with PoC to supply chicken-cooking automation to Bonchon stores; PitchBook labels a 25 Jan 2023 early-stage VC (Series A) round and also lists KB Investment among investors (database-only).",
+          "participants": [
+            "Bonchon International"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Established in Seoul, South Korea (founded 2020/21) as a company-building spin-off of accelerator FuturePlay; Kim Hyun-cheol was co-CEO at seed stage and Han Sang-kwon CEO by 2023; individual founders not named in press.",
+          "source": "https://koreatechdesk.com/hashed-funds-korean-startup-future-kitchen-robot-kitchen-service/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Opened 'Chicken de Chef' pop-up in Songdo, Incheon in 2021 with Neubility robot delivery; MVP robot system at What A Crisp Garosu-gil from July 2022 ran with one chef at 25 birds/hour, verified over 2,500+ customer sales, with a 45/hour second version in development.",
+          "source": "https://koreatechdesk.com/bonchon-international-makes-strategic-investment-in-future-kitchen-for-its-unmanned-automated-kitchen-technology",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Future Nostalgia Studios is a consumer app studio building 'experiences with character'. Its products include Pocket Frens, a virtual rescue-dog pet simulation game in which players' habit tracking and daily goals shape the life and confidence of their in-game dog, and Kindred: Live Your Fanfiction, an AI roleplay and interactive storytelling app.",
       "name": "Future Nostalgia Studios",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://fnstudios.app"
+      "website": "https://fnstudios.app",
+      "funding_rounds": [
+        {
+          "id": "future-nostalgia-studios-unknown-2024",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://pitchbook.com/profiles/company/596056-33",
+          "note": "Early-stage VC, undisclosed: no press-announced round, date or amount found; PitchBook (profile updated 16 Sep 2024) records an accelerator/incubator deal and an early-stage VC deal with Andreessen Horowitz, GameBCN, GFR Fund and Ulu Ventures as investors, and a16z's investment list and GFR Fund's portfolio confirm backing — amount undisclosed, database/portfolio-only, so no numeric amount or announced date recorded.",
+          "participants": [
+            "Andreessen Horowitz",
+            "GFR Fund",
+            "Ulu Ventures",
+            "GameBCN"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founder names not publicly disclosed in sources found; founded 2023 (PitchBook, as Pocket Frens), small Europe-based team (Barcelona/GameBCN orbit) with a San Francisco developer address; Pocket Frens and Kindred: Live Your Fanfiction are its titles.",
+          "source": "https://fundraisingfox.com/companies/future-nostalgia",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Pocket Frens (virtual rescue-dog pet sim with habit tracking) reached 10,000+ Google Play downloads by Jan 2026 and was still updating in May 2026; second title Kindred announced closure on 12 December 2026.",
+          "source": "https://apps.apple.com/ca/app/kindred-live-your-fanfiction/id6751842366",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Future Primitive is an on-chain product studio building primitives for decentralised communities. It is the company behind ERC-6551, the Token Bound Account standard that gives every NFT its own smart contract account on EVM chains, and has since expanded into consumer hardware products such as Checkpoint photo booths. It raised an $8 million seed round in 2024 with participation from a16z Crypto, Kindred Ventures and Hashed, and joined a16z's Crypto Startup Accelerator (CSX) Fall 2024 cohort.",
@@ -102091,9 +102604,45 @@
       "hq_city": "Vancouver",
       "hq_country": "Canada",
       "name": "Future Primitive",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://futureprimitive.xyz"
+      "website": "https://futureprimitive.xyz",
+      "funding_rounds": [
+        {
+          "id": "future-primitive-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-01-01",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techfundingnews.com/a-photo-booth-startup-just-hit-a-million-users-heres-why-a16z-backed-it/",
+          "note": "$8 million raised in 2024 (only the year is sourced, so 1 Jan is a placeholder); also joined a16z Crypto Startup Accelerator Fall 2024, whose minimum $500K cheque may overlap with the seed and is not counted separately; no lead named.",
+          "participants": [
+            "a16z Crypto",
+            "Kindred Ventures",
+            "Hashed Ventures",
+            "SevenX Ventures",
+            "Archetype",
+            "PTC Crypto"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded late 2021 (Vancouver/New York) by Benny Giang (ex-Dapper Labs, ERC-721 co-author), Steve Jang (Kindred Ventures) and Jayden Windle; Giang and Windle co-authored ERC-6551 token-bound accounts in 2023.",
+          "source": "https://techfundingnews.com/a-photo-booth-startup-just-hit-a-million-users-heres-why-a16z-backed-it/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Flagship Checkpoint photo booth passed one million users across 90+ locations in nine cities by Apr 2026, with brand partners including Nike, A24, Universal Music Group and MoMA PS1; revenue undisclosed, team of fourteen.",
+          "source": "https://techfundingnews.com/a-photo-booth-startup-just-hit-a-million-users-heres-why-a16z-backed-it/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Futurestream.tv is a ticketed live-streaming platform that lets artists and creators monetize live performances and events, taking control of their content, audience and revenue. It hosted virtual concerts for artists including DaBaby, DJ Sneak and Roger Sanchez, and was part of the first cohort of a16z's Talent x Opportunity (TxO) initiative. Its website no longer resolves and the platform appears to have ceased operating.",
@@ -102107,8 +102656,40 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Futurestream.tv",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "futurestream-tv-pre-seed-2020",
+          "stage": "Pre-Seed (a16z TxO accelerator)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2020-10-30",
+          "amount": 100000,
+          "currency": "USD",
+          "source": "https://a16z.com/announcing-txos-first-cohort/",
+          "note": "Accelerator cheque: one of seven TxO cohort Alpha finalists each nominated for a $100K investment from the Tides Foundation-sponsored TxO donor-advised fund; no later funding found.",
+          "participants": [
+            "a16z Talent x Opportunity (TxO)",
+            "Tides Foundation"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2020 in Los Angeles by Javier Laval, serial entrepreneur previously behind shoe brand Android Homme, with music-industry background building promotional teams for Nas and Notorious B.I.G.",
+          "source": "https://a16z.com/announcing-txos-first-cohort/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Ticketed livestreaming platform for live music had already hosted virtual concerts for DJ Sneak, Roger Sanchez and DaBaby by Oct 2020; no operating presence or later funding found thereafter (defunct).",
+          "source": "https://a16z.com/announcing-txos-first-cohort/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Futureverse was an AI and metaverse technology and content company formed in December 2022 by merging a group of Web3 companies (including Altered State Machine, Non-Fungible Labs and Sylo) to build infrastructure, protocols and content for an open, interoperable metaverse, centred on The Root Network blockchain. In July 2023 it raised a $54 million Series A led by 10T Holdings with participation from Ripple. Futureverse Corporation Limited entered receivership and voluntary administration on 30 September 2025 and was placed into liquidation in December 2025.",
@@ -102134,8 +102715,62 @@
       "hq_city": "Auckland",
       "hq_country": "New Zealand",
       "name": "Futureverse",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.airtree.vc/companies"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.airtree.vc/companies",
+      "funding_rounds": [
+        {
+          "id": "futureverse-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-07-18",
+          "amount_text": "$54 million",
+          "source": "https://www.prnewswire.com/news-releases/futureverse-raises-54-million-series-a-to-scale-metaverse-infrastructure-and-introduce-ai-to-the-metaverse-301879447.html",
+          "note": "Roll-up of 11 Web3 companies including Altered State Machine, Non-Fungible Labs and Sylo; predecessor-company raises are not counted here as Futureverse increments. Bare-$ figure for NZ-headquartered company, so amount_text used.",
+          "lead_investors": [
+            "10T Holdings"
+          ],
+          "participants": [
+            "Ripple"
+          ]
+        },
+        {
+          "id": "futureverse-strategic-equity-swap-2024",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-06-28",
+          "amount_text": "$5 million equity swap (proposed)",
+          "source": "https://gamesbeat.com/futureverse-teams-up-with-animoca-brands-on-metaverse-blockchain-tech/",
+          "note": "MoU for mutual equity swap valued at $5 million, subject to definitive agreements and board approvals; Animoca to subscribe at a $754 million Futureverse valuation. Not counted as cash funding.",
+          "participants": [
+            "Animoca Brands"
+          ]
+        },
+        {
+          "id": "futureverse-acquisition-candy-digital-2025",
+          "stage": "Acquisition of Candy Digital",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-04-16",
+          "amount_text": "Undisclosed",
+          "source": "https://decrypt.co/315024/futureverse-acquires-candy-digital-dc-comics-netflix?amp=1",
+          "note": "Acquired digital collectibles platform Candy Digital (4M+ collectibles, 1.5M accounts; MLB/Netflix/DC Comics IP); financial terms not disclosed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Aaron McDonald, Shara Senderoff, Marco Brondani and Daniel Gillespie, formed via roll-up/merger of eight (later 11) Web3 companies including Altered State Machine, Non-Fungible Labs and Sylo.",
+          "source": "https://www.prnewswire.com/news-releases/futureverse-announces-merger-of-eight-web3-companies-with-united-goal-of-creating-an-open-metaverse-ecosystem-301704394.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Entered voluntary administration and receivership on 30 Sep 2025 (secured lender 50T Holdings); business assets sold Nov 2025 for USD$4.35 million and creditors placed the company into liquidation in Dec 2025.",
+          "source": "https://app.companiesoffice.govt.nz/companies/app/service/services/documents/56B774BE788C42A69EF7D1B1B6EACC9C",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Fyto builds automated cropping systems that cultivate the aquatic plant lemna (duckweed) on farms — initially commercial dairy farms — using its GrowGrid growbeds and autonomous Harvester machines. The systems recover nutrients from farm waste streams and produce protein-rich feed, fertilizer and soil products with fewer resources than conventional crops. The company was launched out of MIT and in July 2022 raised a $15 million Series A led by GV.",
@@ -102149,9 +102784,59 @@
       "hq_city": "Petaluma",
       "hq_country": "United States",
       "name": "Fyto",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://fyto.us"
+      "website": "https://fyto.us",
+      "funding_rounds": [
+        {
+          "id": "fyto-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-07-07",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/07/07/fyto-combines-automation-robotics-so-aquatic-superplants-can-grow-almost-anywhere/",
+          "note": "Automated aquatic-plant (lemna) production for feed/food/soil health; company said total raised reached $18 million with this round, implying about $3 million prior undisclosed early funding not separately itemised here.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "AgFunder",
+            "Refactor Capital",
+            "First Star Ventures",
+            "Bolt"
+          ]
+        },
+        {
+          "id": "fyto-grant-2023",
+          "stage": "Grant (CDFA CLIM3ATE-RP)",
+          "stage_normalised": "Grant",
+          "announced_on": "2023-06-08",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.farms.com/news/cdfa-awards-4-1-million-for-climate-smart-dairy-and-livestock-research-projects-195455.aspx",
+          "note": "California Department of Food and Agriculture grant for 'Aquatic Crop Production as a Nutrient-to-Feed Solution for California Dairies', demonstrating a commercial-scale automated aquatic crop farm; grant, not equity.",
+          "participants": [
+            "California Department of Food and Agriculture"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded/launched out of MIT in 2019 by Jason Prapas (founder and CEO).",
+          "source": "https://techcrunch.com/2022/07/07/fyto-combines-automation-robotics-so-aquatic-superplants-can-grow-almost-anywhere/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Demonstrated commercial-scale lemna production on a Tulare, CA dairy over 12+ months, expanding to 3.3 acres and harvesting over 1 million lbs of fresh duckweed grown on dairy digestate (2024 to mid-2025).",
+          "source": "https://www.cdfa.ca.gov/oars/research/docs/Final_Report_aquatic_crop_production_FYTO_2026.pdf",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "g8keep is an EVM token launchpad built on the Base network that lets teams deploy ERC-20 tokens with built-in protections against sniping bots, malicious deployers and unfair launches, including a 15-minute post-launch snipe-protection window, permanently locked initial liquidity and an ongoing share of trading fees for token creators. In August 2024 it raised a $1.25 million pre-seed round with participation from Coinbase Ventures, Robot Ventures and the Base Ecosystem Fund.",
