@@ -74557,9 +74557,71 @@
       "hq_city": "Zurich",
       "hq_country": "Switzerland",
       "name": "DFINITY Foundation",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://dfinity.org"
+      "website": "https://dfinity.org",
+      "funding_rounds": [
+        {
+          "id": "dfinity-2017-seed-token",
+          "stage": "Seed (token crowdsale, CHF)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-02-01",
+          "amount_text": "3.9M Swiss francs (token crowdsale)",
+          "source": "https://forklog.com/en/what-is-dfinity/",
+          "note": "Public seed token crowdsale (DFN, later ICP), paid largely in BTC/ETH; contributors received token allocations, not equity. No exact day found; Swiss foundation, amount kept as text."
+        },
+        {
+          "id": "dfinity-2018-strategic-token",
+          "stage": "Strategic (token-linked contribution)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-02-07",
+          "amount_text": "$61M (bare-$, token-linked; incl. ecosystem venture fund)",
+          "source": "https://www.coindesk.com/markets/2018/02/07/blockchain-project-raises-61-million-from-a16z-polychain-capital",
+          "note": "Token-linked, not equity; only ~$21M for development, rest (~$40M) to DFINITY Ecosystem Venture Fund co-managed with Polychain. Swiss HQ bare-$ kept as text; database $21M Dec 2017 row is a split of this round, excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Polychain Capital"
+          ]
+        },
+        {
+          "id": "dfinity-2018-presale-token",
+          "stage": "Presale (private token sale)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-08-29",
+          "amount_text": "$102M (bare-$, private token sale)",
+          "source": "https://techcrunch.com/2018/08/29/dfinity/",
+          "note": "Never announced as a Series round; valuation not disclosed at announcement (later $2B retrospective not recorded). Cumulative just over $195M incl. appreciation of 2017 seed crypto. Database $97M row is a split, excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Polychain Capital"
+          ],
+          "participants": [
+            "SV Angel",
+            "Aspect Ventures",
+            "Village Global",
+            "Multicoin Capital",
+            "Scalar Capital",
+            "Amino Capital",
+            "KR1"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dominic Williams began DFINITY in 2015; DFINITY Foundation formed in Zug, Switzerland, Oct 2016, Williams as President.",
+          "source": "https://identitysupport.dfinity.org/hc/en-us/articles/27207388448788-Internet-Computer-History",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Internet Computer Genesis mainnet launched 10 May 2021 with 48 independent data centres and 1,300 nodes.",
+          "source": "https://decrypt.co/70175/get-set-for-a-wild-ride-dfinitys-dom-williams-on-the-launch-of-the-internet-computer?amp=1",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DFlow is a Solana-based trading infrastructure company that operates a decentralised order-flow marketplace and DEX aggregation protocol, routing trades from wallets and trading applications to market makers and liquidity venues for best execution. It later added tokenised prediction-market access via Kalshi. MoonPay acquired DFlow in May 2026, and it continues to operate under its own brand as MoonPay's Solana execution layer.",
@@ -74573,9 +74635,67 @@
       "hq_city": "Chicago",
       "hq_country": "United States",
       "name": "DFlow",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://dflow.net"
+      "website": "https://dflow.net",
+      "funding_rounds": [
+        {
+          "id": "dflow-2022-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-04-02",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://paragraph.com/@141545/decentralized-order-flow-marketplace-dflow",
+          "note": "Closed 31 Mar 2022, announced 2 Apr 2022.",
+          "lead_investors": [
+            "Multicoin Capital",
+            "Framework Ventures"
+          ],
+          "participants": [
+            "Cumberland",
+            "Parataxis Capital",
+            "PetRock Capital"
+          ]
+        },
+        {
+          "id": "dflow-2023-funding",
+          "stage": "Funding round (unlabelled)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-04-25",
+          "amount": 5500000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2023/04/25/defi-protocol-dflow-raises-55m-to-bring-purchase-order-flow-to-crypto",
+          "note": "Not announced as Series A; cumulative $7.5M. MoonPay acquisition May 2026 (reported ~$100M all-stock, officially undisclosed) is M&A, not funding.",
+          "lead_investors": [
+            "Framework Ventures"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Circle Ventures",
+            "Cumberland",
+            "Wintermute Ventures",
+            "Spartan Group",
+            "ZeePrime"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021; founder/CEO Nitesh Nath, ex-quantitative researcher at DRW in Chicago.",
+          "source": "https://www.coindesk.com/business/2023/04/25/defi-protocol-dflow-raises-55m-to-bring-purchase-order-flow-to-crypto",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "By May 2026: over $50B cumulative trading volume since Apr 2025, over 1M active traders and 500+ apps.",
+          "source": "https://dflow.net/blog/moonpay",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DFNS is a crypto wallet-infrastructure company providing wallet-as-a-service and digital-asset core banking infrastructure to banks, fintechs and enterprises. Its platform uses multi-party computation (MPC) key management to create, manage and sign transactions for wallets across many blockchains. It was founded in Paris in 2020 and is SOC 2 and ISO certified.",
@@ -74593,9 +74713,72 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "DFNS",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://dfns.co"
+      "website": "https://dfns.co",
+      "funding_rounds": [
+        {
+          "id": "dfns-2022-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-04-13",
+          "amount": 12300000,
+          "currency": "EUR",
+          "source": "https://presse.bpifrance.fr/dfns-leve-12-3-me-en-seed-pour-securiser-les-actifs-numeriques-des-fintechs-et-des-banques",
+          "note": "Paris HQ: primary Bpifrance figure EUR 12.3M; company/CoinDesk presented as $13.5M. Database-only pre-seed/accelerator ~EUR 910K excluded.",
+          "lead_investors": [
+            "White Star Capital"
+          ],
+          "participants": [
+            "Hashed",
+            "Susquehanna",
+            "Semantic Ventures",
+            "Coinbase Ventures",
+            "ABN AMRO Ventures",
+            "Bpifrance",
+            "Ryan Selkis",
+            "Xavier Niel"
+          ]
+        },
+        {
+          "id": "dfns-2025-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-01-14",
+          "amount_text": "$16M (bare-$; Paris HQ)",
+          "source": "https://www.businesswire.com/news/home/20250114288142/en/Dfns-Secures-16M-to-Expand-its-Crypto-Wallet-Infrastructure-for-Finance/",
+          "note": "Paris HQ bare-$ kept as text (euro variants EUR 13.7-15.4M circulate); cumulative $30M boilerplate is not a round. Database-only 2023 $4.4M/secondaries excluded.",
+          "lead_investors": [
+            "Further Ventures"
+          ],
+          "participants": [
+            "White Star Capital",
+            "Hashed",
+            "Semantic Ventures",
+            "Techstars",
+            "Bpifrance",
+            "Motive Partners",
+            "Wintermute",
+            "Motier Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded Aug 2020 in Paris by Clarisse Hagege and Christopher Grilhault des Fontaines.",
+          "source": "https://21x.eu/21x-announces-collaboration-with-dfns-to-enable-institutional-grade-digital-asset-management-for-its-participants/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "IBM Digital Asset Haven, developed with Dfns, announced Oct 2025; Dfns platform had created 15 million wallets for over 250 clients.",
+          "source": "https://newsroom.ibm.com/ibm-digital-asset-haven",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dgraph Labs built Dgraph, an open-source, distributed and horizontally scalable graph database designed for real-time queries over highly connected data at terabyte scale, with a GraphQL-native API. Dgraph Labs was acquired by Hypermode in 2023, and in October 2025 Istari Digital acquired the Dgraph software from Hypermode, becoming the project's steward. No valuation figure is recorded for either transaction.",
@@ -74607,8 +74790,102 @@
       ],
       "hq_country": "United States",
       "name": "Dgraph Labs",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.blackbird.vc/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.blackbird.vc/portfolio",
+      "funding_rounds": [
+        {
+          "id": "dgraph-2016-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2016-05-17",
+          "amount": 1100000,
+          "currency": "USD",
+          "source": "https://reprototype.com/ex-googler-startup-dgraph-labs-raises-us1-1-million-in-seed-funding-round-to-build-industrys-first-open-source-native-and-distributed-graph-database/",
+          "note": "Explicitly US$1.1M in GlobeNewswire release.",
+          "lead_investors": [
+            "Bain Capital Ventures",
+            "Blackbird Ventures"
+          ],
+          "participants": [
+            "Mike Cannon-Brookes",
+            "Mark Cummins"
+          ]
+        },
+        {
+          "id": "dgraph-2017-seed-increment",
+          "stage": "Seed (increment to $3M cumulative)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-12-19",
+          "amount": 1900000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/12/19/dgraph-raises-3m-for-its-open-source-distributed-graph-database-hits-1-0-release/",
+          "note": "Announced $3M cumulative including prior US$1.1M; $1.9M is the new increment, not a $3M round.",
+          "lead_investors": [
+            "Bain Capital Ventures"
+          ],
+          "participants": [
+            "Mike Cannon-Brookes",
+            "Blackbird Ventures",
+            "AirTree Ventures"
+          ]
+        },
+        {
+          "id": "dgraph-2019-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-07-31",
+          "amount": 11500000,
+          "currency": "USD",
+          "source": "https://discuss.dgraph.io/t/how-dgraph-labs-raised-series-a-dgraph-blog/4843",
+          "note": "Nearly $15M total raised at announcement is cumulative.",
+          "lead_investors": [
+            "Redpoint Ventures"
+          ],
+          "participants": [
+            "Bain Capital Ventures",
+            "Blackbird Ventures",
+            "Grok Ventures",
+            "AirTree Ventures"
+          ]
+        },
+        {
+          "id": "dgraph-2022-seed-refinancing",
+          "stage": "Seed re-financing (post-Series A)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-07-20",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/popular-open-source-graphql-company-dgraph-secures-6m-in-seed-round-with-new-leadership-301589818.html?ref=hackernoon.com",
+          "note": "Announced as seed re-financing with new leadership, not Series B. Hypermode (2023) and Istari Digital Dgraph-software (2025) acquisitions undisclosed, not funding.",
+          "lead_investors": [
+            "Venrock",
+            "Uncorrelated Ventures"
+          ],
+          "participants": [
+            "Abstract Ventures",
+            "HackVC",
+            "SaxeCap",
+            "Liquid2 Ventures",
+            "DJ Patil"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2016 by Manish Jain (ex-Google Web Search/Knowledge Graph), project started late 2015 in Australia, moved to US Dec 2017.",
+          "source": "https://techcrunch.com/2017/12/19/dgraph-raises-3m-for-its-open-source-distributed-graph-database-hits-1-0-release/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "May 2021: over 16,000 GitHub stars and 11M Docker downloads.",
+          "source": "https://www.businesswire.com/news/home/20210526005221/en/Dgraph-Rises-to-the-Top-Graph-Database-on-GitHub-With-11-G2-Badges-and-11M-Downloads/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Decentralised Gaming Ventures (DGV) is a Singapore-based Web3 game venture builder that aims to reinvent game publishing through digital ownership. It supports Southeast Asian indie game studios with capital, mentorship, co-development and access to intellectual property, and runs the DGPals gaming ecosystem and the Cargo Studio incubator. Hashed led a seven-figure investment in the company in June 2023.",
@@ -74716,9 +74993,184 @@
       "hq_city": "San Ramon",
       "hq_country": "United States",
       "name": "Dialpad",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.dialpad.com"
+      "website": "https://www.dialpad.com",
+      "funding_rounds": [
+        {
+          "id": "dialpad-2011-series-a",
+          "stage": "Series A (as Firespotter Labs)",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-05-04",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/05/04/google-voice-ceo-craig-walker-launches-firespotter-a-google-ventures-funded-incubator/",
+          "note": "As Firespotter Labs; later Switch Communications, renamed Dialpad Mar 2016. Retrospective $5M claim not used.",
+          "lead_investors": [
+            "Google Ventures"
+          ]
+        },
+        {
+          "id": "dialpad-2012-series-b",
+          "stage": "Series B (as Firespotter Labs)",
+          "stage_normalised": "Series B",
+          "announced_on": "2012-07-19",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/07/19/firespotter-labs-makers-of-uberconference-raise-15-million-from-andreessen-horowitz-google-ventures/",
+          "note": "As Firespotter Labs.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Google Ventures"
+          ]
+        },
+        {
+          "id": "dialpad-2015-series-c",
+          "stage": "Series C strategic (as Switch Communications)",
+          "stage_normalised": "Series C",
+          "announced_on": "2015-05-19",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/05/19/switch-35m/",
+          "note": "As Switch Communications. Series C $52M in databases is this plus 2017 follow-on combined.",
+          "lead_investors": [
+            "Amasia Associates"
+          ],
+          "participants": [
+            "Felicis Ventures",
+            "SoftBank",
+            "Work-Bench Ventures",
+            "Andreessen Horowitz",
+            "Google Ventures"
+          ]
+        },
+        {
+          "id": "dialpad-2017-series-c-follow-on",
+          "stage": "Series C follow-on",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-09-28",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.dialpad.com/press/bill-maris-section-32-new-investor/",
+          "note": "Cumulative $70M at announcement; no lead stated in company release, Section 32 new investor.",
+          "participants": [
+            "Section 32",
+            "Andreessen Horowitz",
+            "Amasia Associates",
+            "Felicis Ventures",
+            "GV"
+          ]
+        },
+        {
+          "id": "dialpad-2018-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-07-17",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/07/17/dialpad-dials-up-50m-series-d-led-by-iconiq/",
+          "note": "Series D.",
+          "lead_investors": [
+            "ICONIQ Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Amasia Associates",
+            "Scale Venture Partners",
+            "Section 32",
+            "Work-Bench Ventures"
+          ]
+        },
+        {
+          "id": "dialpad-2020-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2020-10-06",
+          "amount": 100000000,
+          "currency": "USD",
+          "valuation": 1200000000,
+          "valuation_currency": "USD",
+          "source": "https://www.newswire.ca/news-releases/dialpad-raises-100m-at-1-2b-valuation-goes-all-in-on-ai-powered-communications-819005281.html",
+          "note": "Over $1.2B valuation stated. Series E $126M in databases is cumulative incl. extensions below.",
+          "lead_investors": [
+            "OMERS Growth Equity"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "GV",
+            "ICONIQ Capital",
+            "Felicis Ventures",
+            "Section 32",
+            "Work-Bench Ventures"
+          ]
+        },
+        {
+          "id": "dialpad-2020-series-e-extension",
+          "stage": "Series E extension (SoftBank)",
+          "stage_normalised": "Series E",
+          "announced_on": "2020-12-21",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20201221005422/en/Dialpad-Raises-Additional-10M-from-SoftBank-Corp.-to-Accelerate-Product-Expansion-in-Japan-and-APAC",
+          "note": "Sole-investor extension.",
+          "lead_investors": [
+            "SoftBank Corp."
+          ]
+        },
+        {
+          "id": "dialpad-2021-series-e-tmobile",
+          "stage": "Series E strategic tranche (T-Mobile, undisclosed)",
+          "stage_normalised": "Series E",
+          "announced_on": "2021-03-11",
+          "amount_text": "Undisclosed (multi-million dollar)",
+          "source": "https://www.dialpad.com/au/press/dialpad-marks-ten-year-anniversary/",
+          "note": "Multi-million dollar, amount undisclosed; do not infer from $126M cumulative.",
+          "lead_investors": [
+            "T-Mobile Ventures"
+          ]
+        },
+        {
+          "id": "dialpad-2021-series-f",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2021-12-16",
+          "amount": 170000000,
+          "currency": "USD",
+          "valuation": 2200000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211216005248/en/",
+          "note": "Cumulative $418M stated. Dec 2022 database $50M Series F is false (internal AI R&D commitment); later database secondaries excluded.",
+          "lead_investors": [
+            "ICONIQ Capital"
+          ],
+          "participants": [
+            "Amasia Associates",
+            "GV",
+            "OMERS Growth Equity",
+            "Work-Bench Ventures",
+            "Section 32",
+            "T-Mobile Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2011 as Firespotter Labs by Craig Walker with Brian Peterson, John Rector and Alex Cornell; renamed Dialpad Mar 2016.",
+          "source": "https://techcrunch.com/2011/05/04/google-voice-ceo-craig-walker-launches-firespotter-a-google-ventures-funded-incubator/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Surpassed $300M ARR in Oct 2024 and $350M ARR with 40,000+ business customers by Apr 2026.",
+          "source": "https://www.dialpad.com/press/dialpad-surpasses-usd300m-in-annual-recurring-revenue/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Diem (originally Libra) was a permissioned blockchain-based stablecoin payment system announced by Facebook in June 2019 and governed by the Diem Association, a membership consortium. After sustained regulatory opposition it never launched publicly; on 31 January 2022 the association sold its intellectual property and other payment-network assets to Silvergate Capital for aggregate consideration of about $182 million in stock and cash, and the association and its subsidiaries then began winding down. Silvergate later wrote off its Diem investment and was itself shut down in 2023, so Diem is defunct.",
@@ -74790,8 +75242,116 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Digit",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "digit-2014-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-12-16",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/12/16/digit-2-5m-seed/",
+          "note": "PitchBook-only $560K Seed-1 excluded.",
+          "lead_investors": [
+            "Baseline Ventures"
+          ],
+          "participants": [
+            "Freestyle Capital",
+            "Upside Partnership",
+            "Google Ventures",
+            "Operative Capital",
+            "Garry Tan",
+            "Alexis Ohanian"
+          ]
+        },
+        {
+          "id": "digit-2015-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-05-05",
+          "amount": 11300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/05/05/automated-savings-startup-digit-raises-11-3m-from-general-catalyst/",
+          "note": "Cumulative $13.8M.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Baseline Ventures",
+            "Google Ventures",
+            "Hans Morris"
+          ]
+        },
+        {
+          "id": "digit-2016-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-06-02",
+          "amount": 22500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/06/02/digit-adds-a-22-5-million-series-b-to-its-savings-account/",
+          "note": "Cumulative $36.3M.",
+          "lead_investors": [
+            "Ribbit Capital"
+          ],
+          "participants": [
+            "Google Ventures",
+            "General Catalyst",
+            "Baseline Ventures",
+            "Freestyle Capital"
+          ]
+        },
+        {
+          "id": "digit-2019-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2019-09-30",
+          "amount": 27500000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2019/10/02/digit-digs-into-series-c-round/",
+          "note": "Cumulative $63.8M; no valuation in press (database valuations conflict, excluded). PitchBook mezzanine/debt rows excluded.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Citi Ventures",
+            "GV",
+            "Ribbit Capital",
+            "Freestyle Capital",
+            "Financial Venture Studio"
+          ]
+        },
+        {
+          "id": "digit-2021-acquisition",
+          "stage": "Acquisition by Oportun",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-12-22",
+          "amount_text": "~$211.1M (cash + equity, completed)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1538716/000153871621000248/pressrelease12-22x21.htm",
+          "note": "Completed 22 Dec 2021 at ~$211.1M (announced ~$212.9M cash+equity); $238M press figure not used over SEC primary.",
+          "lead_investors": [
+            "Oportun"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2013 in San Francisco by Ethan Bloch, Michael Murray, Todd Larsen and Chris Wilson; public launch Feb 2015.",
+          "source": "https://venturebeat.com/entrepreneur/digit-grabs-2-5m-to-save-you-money-without-you-noticing",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Nov 2021: 600,000 paying members, $7B cumulatively saved since 2015, over $300M debt paid off.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1538716/000153871621000239/yosemitepressreleasenov2021.htm",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Digital Diagnostics, formerly IDx, is a pioneering autonomous AI diagnostics company whose flagship product LumineticsCore (formerly IDx-DR) was the first autonomous AI system De Novo authorised by the FDA, diagnosing diabetic retinopathy and diabetic macular edema at the point of care without specialist interpretation. The company, originally founded by ophthalmologist and computer engineer Michael Abramoff, has expanded from eye disease into a broader point-of-care autonomous diagnostics platform, acquiring Boston-based 3Derm Systems in 2020. It remains a privately held, operating company.",
@@ -74813,9 +75373,66 @@
       "hq_city": "Coralville",
       "hq_country": "United States",
       "name": "Digital Diagnostics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.8vc.com/companies",
-      "website": "https://www.digitaldiagnostics.com"
+      "website": "https://www.digitaldiagnostics.com",
+      "funding_rounds": [
+        {
+          "id": "digital-diagnostics-2018-series-a",
+          "stage": "Series A (as IDx)",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-09-26",
+          "amount": 33000000,
+          "currency": "USD",
+          "source": "https://www.digitaldiagnostics.com/ai-diagnostics-company-digital-diagnostics-secures-significant-funding-from-8vc-optum-ventures/",
+          "note": "As IDx (renamed Digital Diagnostics Aug 2020). Pre-Series A ~$22M angel aggregate since 2010 is cumulative, not a dated round; PitchBook seed/early rows excluded.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "Optum Ventures",
+            "Alpha Edison",
+            "Heritage Provider Network"
+          ]
+        },
+        {
+          "id": "digital-diagnostics-2022-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-08-23",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.digitaldiagnostics.com/digital-diagnostics-closes-75-million-series-b-funding-round-led-by-kkr/",
+          "note": "Cumulative more than $130M incl. angel aggregate.",
+          "lead_investors": [
+            "KKR"
+          ],
+          "participants": [
+            "Cedar Pine",
+            "Kinderhook Industries",
+            "8VC",
+            "Optum Ventures",
+            "OSF Ventures",
+            "University of Iowa"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2010 by Dr Michael D. Abramoff as a University of Iowa spinout (as IDx).",
+          "source": "https://www.digitaldiagnostics.com/digital-diagnostics-formerly-idx-expands-global-impact-of-healthcare-autonomous-ai-with-acquisition-of-3derm-systems-inc/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Apr 2018 FDA De Novo authorisation for IDx-DR (now LumineticsCore), first autonomous AI diagnostic authorised in any field.",
+          "source": "https://www.prnewswire.com/news-releases/fda-permits-marketing-of-artificial-intelligence-based-device-to-detect-certain-diabetes-related-eye-problems-300628218.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Digital Metal, Inc. is an Austin-based metal casting foundry and digital manufacturing platform — a different company from the Swedish binder-jetting firm of the same name (see notes). Customers upload a STEP or similar 3D file and receive an instant quote and design-for-manufacturing feedback for investment-cast parts in alloys including A356 aluminium and stainless steels, with one-piece minimum orders and lead times quoted in days. The company is operating, casting from its Austin foundry.",
@@ -75081,9 +75698,69 @@
       ],
       "hq_country": "United States",
       "name": "DIMO",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://variant.fund/portfolio",
-      "website": "https://dimo.org"
+      "website": "https://dimo.org",
+      "funding_rounds": [
+        {
+          "id": "dimo-2022-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-02-15",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220215005524/en/Digital-Infrastructure-Inc.-Announces-9-Million-of-Funding-to-Further-Support-Development-of-DIMO-Network-App-Ecosystem/",
+          "note": "Lead ambiguous in release (led by list of eight); CoinFund first-named. $DIMO token allocation to capital partners is not a separate token sale.",
+          "lead_investors": [
+            "CoinFund"
+          ],
+          "participants": [
+            "Variant Fund",
+            "Slow Ventures",
+            "Table Management",
+            "Wonder Ventures",
+            "Streamr",
+            "Stratos Technologies",
+            "Lattice"
+          ]
+        },
+        {
+          "id": "dimo-2024-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-01-16",
+          "amount": 11500000,
+          "currency": "USD",
+          "source": "https://www.coinfund.io/insights/the-dawn-of-depin-leading-the-series-a-in-dimos-open-platform-for-car-apps",
+          "note": "Announced rounds sum $20.5M vs $22M cumulative claim; gap not invented as a round. Database $12M/valuations excluded.",
+          "lead_investors": [
+            "CoinFund"
+          ],
+          "participants": [
+            "Slow Ventures",
+            "Consensys Mesh",
+            "Borderless Capital",
+            "Table Management",
+            "Rick Wagoner"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 by Andy Chatham, Alex Rawitz, Rob Solomon and Yevgeny Khessin.",
+          "source": "https://www.coinfund.io/insights/founders-corner-dimo-the-depin-force-driving-the-future-of-mobility",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Network grew from ~3,000 to 33,000+ cars in 2023 (220M+ miles); 180,000+ vehicles claimed Jun 2025.",
+          "source": "https://pulse2.com/digital-infrastructure-11-5-million-funding/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Diode Computers is an AI-powered circuit-board design and manufacturing company: it turns customer requirements into custom printed circuit board designs written as code, checks them against fabrication rules, and assembles boards in-house in Brooklyn for robotics, aerospace, medical-device and other hardware customers. It is distinct from the unrelated blockchain-secured networking company at diode.io. The company is active and private; it went through Y Combinator's Summer 2024 batch and in 2025 raised an $11.4 million Series A led by Andreessen Horowitz (a16z).",
@@ -75633,9 +76310,169 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "DNAnexus",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.dnanexus.com"
+      "website": "https://www.dnanexus.com",
+      "funding_rounds": [
+        {
+          "id": "dnanexus-2009-series-a",
+          "stage": "First round (later Series A)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2009-08-03",
+          "amount": 1550000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/2009/08/03/dnanexus-raises-155m-for-dna-sequencing/",
+          "note": "First Round provided bulk; other early investors confirmed only by 2011, not assigned here.",
+          "lead_investors": [
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "dnanexus-2011-series-b",
+          "stage": "Second-round financing (Series B)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-10-12",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.fiercebiotech.com/biotech/dnanexus-secures-15-million-funding-led-by-google-ventures-and-tpg-biotech",
+          "note": "Company said second-round funding, not Series B.",
+          "lead_investors": [
+            "Google Ventures",
+            "TPG Biotech"
+          ],
+          "participants": [
+            "First Round Capital",
+            "SoftTech VC",
+            "K9 Ventures",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "dnanexus-2014-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-01-03",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.fiercebiotech.com/it/dnanexus-secures-15-million-series-c-financing-to-accelerate-commercialization-of-its-enterprise",
+          "note": "Cumulative $31.6M. PitchBook-only 2014/2017 debt rows excluded.",
+          "lead_investors": [
+            "Claremont Creek Ventures",
+            "Google Ventures",
+            "TPG Biotech",
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "dnanexus-2015-strategic",
+          "stage": "Strategic investment (Series D per press)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2015-04-22",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://blog.dnanexus.com/2015-04-22-dnanexus-expands-its-global-network-for-genomic-medicine-to-china?hs_amp=true",
+          "note": "Announced as strategic investment and alliance; sole investor via WuXi NextCODE.",
+          "lead_investors": [
+            "WuXi PharmaTech"
+          ]
+        },
+        {
+          "id": "dnanexus-2018-financing",
+          "stage": "Financing (no letter announced)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-01-02",
+          "amount": 58000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/bay-area-s-dnanexus-scores-58m-to-accelerate-expansion",
+          "note": "Letter inconsistent across databases (E/F); cumulative ~$105M.",
+          "lead_investors": [
+            "Foresite Capital"
+          ],
+          "participants": [
+            "Microsoft",
+            "GV",
+            "TPG Biotech",
+            "WuXi NextCODE",
+            "Claremont Creek Ventures",
+            "MidCap Financial"
+          ]
+        },
+        {
+          "id": "dnanexus-2019-financing",
+          "stage": "Financing (debt + equity)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-02-06",
+          "amount": 68000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/dnanexus-completes-68-million-financing",
+          "note": "Not pure equity: Innovatus provided debt and equity, split undisclosed; cumulative ~$173M.",
+          "participants": [
+            "GV",
+            "Foresite Capital",
+            "TPG Biotech",
+            "WuXi NextCODE",
+            "Claremont Creek Ventures",
+            "Innovatus Capital Partners"
+          ]
+        },
+        {
+          "id": "dnanexus-2020-financing",
+          "stage": "Financing (Series G per press)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-06-09",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20200609005217/en/DNAnexus-Completes-%24100-Million-Financing",
+          "note": "Valuation explicitly not disclosed; cumulative totals conflict across press.",
+          "lead_investors": [
+            "Perceptive Advisors",
+            "Northpond Ventures"
+          ],
+          "participants": [
+            "GV",
+            "Foresite Capital",
+            "TPG Capital",
+            "First Round Capital",
+            "Regeneron Pharmaceuticals"
+          ]
+        },
+        {
+          "id": "dnanexus-2022-financing",
+          "stage": "Financing (no letter announced)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-03-08",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.dnanexus.com/press/dnanexus-secures-200-million-funding",
+          "note": "No valuation announced (database ~$600M excluded); PitchBook-only 2021 Series H and 2024 debt excluded.",
+          "lead_investors": [
+            "Blackstone Growth"
+          ],
+          "participants": [
+            "Northpond Ventures",
+            "GV",
+            "Perceptive Advisors",
+            "Innovatus Capital Partners",
+            "Foresite Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2009 as Stanford spinout by Andreas Sundquist with professors Arend Sidow and Serafim Batzoglou.",
+          "source": "https://aws.amazon.com/blogs/aws/hot-startups-on-aws-october-2017/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "UK Biobank Research Analysis Platform, enabled by DNAnexus/AWS, launched Sep 2021 covering 500,000 participants.",
+          "source": "https://www.ukbiobank.ac.uk/news/innovative-cloud-based-research-analysis-platform-launched-to-increase-scale-and-accessibility-of-resource/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Do, operating as Do.com, was an enterprise meeting-productivity platform that let users prepare agendas, take and share notes, assign tasks and send meeting summaries. Incubated at SherpaFoundry and launched in July 2014, it was based in San Francisco. In February 2017 Do announced it had been acquired; TechCrunch identified the buyer as Amazon Web Services, which folded it into Amazon Chime, and Do closed its standalone web and mobile service at the end of that month.",
@@ -76393,9 +77230,221 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "DoorDash",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://pear.vc/companies/doordash/",
-      "website": "https://www.doordash.com"
+      "website": "https://www.doordash.com",
+      "funding_rounds": [
+        {
+          "id": "doordash-2013-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-09-30",
+          "amount": 2400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/09/30/door-dash-raises-2-4m/",
+          "note": "YC accelerator cheque and 2017 bridge are unverified/retrospective, excluded.",
+          "lead_investors": [
+            "Khosla Ventures",
+            "Charles River Ventures"
+          ],
+          "participants": [
+            "SV Angel",
+            "Paul Buchheit",
+            "Andy Rachleff",
+            "Pejman Mar Ventures"
+          ]
+        },
+        {
+          "id": "doordash-2014-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-05-22",
+          "amount": 17300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/05/22/doordash-17-3m-sequoia/",
+          "note": "Series A.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Khosla Ventures",
+            "Charles River Ventures",
+            "Pejman Mar Ventures"
+          ]
+        },
+        {
+          "id": "doordash-2015-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-03-27",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.privateequityinternational.com/kpcb-leads-series-b-round-for-doordash/",
+          "note": "~$600M valuation reported, not company-confirmed, not recorded.",
+          "lead_investors": [
+            "Kleiner Perkins Caufield & Byers"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Khosla Ventures",
+            "Charles River Ventures"
+          ]
+        },
+        {
+          "id": "doordash-2016-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-03-22",
+          "amount": 127000000,
+          "currency": "USD",
+          "source": "https://www.mobileworldlive.com/old_latest-stories/doordash-raises-127m/",
+          "note": "~$700M post reported; per-share down round vs Series B.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Kleiner Perkins Caufield & Byers",
+            "Khosla Ventures",
+            "Y Combinator Continuity",
+            "Wellcome Trust"
+          ]
+        },
+        {
+          "id": "doordash-2018-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-03-01",
+          "amount": 535000000,
+          "currency": "USD",
+          "valuation": 1400000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2018/03/01/doordash-series-d/",
+          "note": "$1.4B post press-reported.",
+          "lead_investors": [
+            "SoftBank Vision Fund"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "GIC",
+            "Wellcome Trust"
+          ]
+        },
+        {
+          "id": "doordash-2018-series-e",
+          "stage": "Growth round (later Series E)",
+          "stage_normalised": "Growth",
+          "announced_on": "2018-08-16",
+          "amount": 250000000,
+          "currency": "USD",
+          "valuation": 4000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/doordash-raises-250-million-from-coatue-management-and-dst-global-at-4-billion-valuation-300698555.html",
+          "note": "Duplicate Apr 2018 database $250M entry excluded.",
+          "lead_investors": [
+            "Coatue Management",
+            "DST Global"
+          ]
+        },
+        {
+          "id": "doordash-2019-series-f",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2019-02-21",
+          "amount": 400000000,
+          "currency": "USD",
+          "valuation": 7100000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2019/02/21/doordash-series-f/",
+          "note": "Contemporary $400M used over later $350M restatement.",
+          "lead_investors": [
+            "Temasek",
+            "Dragoneer Investment Group"
+          ],
+          "participants": [
+            "SoftBank Vision Fund",
+            "DST Global",
+            "Coatue Management",
+            "GIC",
+            "Sequoia Capital",
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "doordash-2019-series-g",
+          "stage": "Series G",
+          "stage_normalised": "Series G",
+          "announced_on": "2019-05-23",
+          "amount": 600000000,
+          "currency": "USD",
+          "valuation": 12600000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2019/05/23/doordash-now-valued-at-12-6b-shoots-for-the-moon/",
+          "note": "No lead named in announcement.",
+          "participants": [
+            "Darsana Capital",
+            "Sands Capital",
+            "Coatue Management",
+            "Dragoneer Investment Group",
+            "DST Global",
+            "Sequoia Capital",
+            "SoftBank Vision Fund",
+            "Temasek"
+          ]
+        },
+        {
+          "id": "doordash-2019-series-g-extension",
+          "stage": "Series G extension",
+          "stage_normalised": "Series G",
+          "announced_on": "2019-11-13",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/venture/doordash-said-to-seek-100m-more-at-similar-valuation-to-its-12-6b-series-g/",
+          "note": "Series G total $700M; mislabelled Series H in some databases.",
+          "lead_investors": [
+            "T. Rowe Price Group"
+          ]
+        },
+        {
+          "id": "doordash-2020-series-h",
+          "stage": "Series H",
+          "stage_normalised": "Series H",
+          "announced_on": "2020-06-18",
+          "amount": 400000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/06/18/after-ipo-delays-doordash-confirms-400m-raise/",
+          "note": "Nearly $16B valuation (company corrected flat $16B). Feb 2020 $340M convertible notes are debt, not equity round.",
+          "lead_investors": [
+            "Durable Capital Partners",
+            "Fidelity Management & Research"
+          ]
+        },
+        {
+          "id": "doordash-2020-ipo",
+          "stage": "IPO (NYSE: DASH, all primary)",
+          "stage_normalised": "IPO",
+          "announced_on": "2020-12-08",
+          "amount": 3366000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/doordash-announces-pricing-of-initial-public-offering-301188949.html",
+          "note": "33M Class A shares at $102, all primary, no secondary, no greenshoe option; gross $3.366B."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2013 by Stanford students Tony Xu, Evan Moore, Andy Fang and Stanley Tang, beginning as PaloAltoDelivery in YC summer 2013.",
+          "source": "https://www.gsb.stanford.edu/insights/doordash-ceo-solving-problems-time-starved-people",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Nov 2020 S-1: over 900M orders since 2013, 18M+ consumers, 390,000+ merchants, ~50% US category share Oct 2020.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1792789/000119312520292381/d752207ds1.htm",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Doppler is a secrets-management company whose SecretOps platform gives development teams a central source of truth for API keys, credentials, environment variables and database URLs across local development and production. It raised a $6.5 million round led by GV in March 2021 and a $20 million Series A led by CRV in April 2022. Its product syncs secrets to cloud and CI infrastructure and is delivered through a dashboard and CLI.",
@@ -76411,9 +77460,87 @@
         }
       ],
       "name": "Doppler (secrets management)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://doppler.com"
+      "website": "https://doppler.com",
+      "funding_rounds": [
+        {
+          "id": "doppler-2020-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-10-06",
+          "amount": 2300000,
+          "currency": "USD",
+          "source": "https://www.doppler.com/blog/press-release",
+          "note": "YC W19 amount and undisclosed pre-seed excluded (no announcement); onchain Doppler is a different company.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Kleiner Perkins",
+            "Abstract Ventures",
+            "Soma Capital",
+            "Aaron Levie",
+            "Peter Thiel",
+            "Nat Friedman"
+          ]
+        },
+        {
+          "id": "doppler-2021-venture",
+          "stage": "Venture round (unlabelled)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-03-04",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/universal-secrets-manager-innovator-unveils-doppler-share-and-new-enterprise-features-as-customer-demand-soars-301240605.html",
+          "note": "No stage label announced; cumulative $8.8M.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Y Combinator",
+            "Addition",
+            "BoxGroup",
+            "Peak State",
+            "Chapter One"
+          ]
+        },
+        {
+          "id": "doppler-2022-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-04-27",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.doppler.com/blog/series-a-announcement",
+          "note": "Cumulative $28.8M; no announced round after Apr 2022 found.",
+          "lead_investors": [
+            "CRV"
+          ],
+          "participants": [
+            "GV",
+            "Sequoia Capital",
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2018 by Brian Vallelunga (ex-Uber) with co-founder Thomas Piccirello (ex-BlackRock), met after YC Winter 2019.",
+          "source": "https://techcrunch.com/2022/04/27/doppler-lands-20m-to-help-companies-manage-their-app-secrets/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Apr 2022: 16,000 organisations and over 1.5B secrets managed per month.",
+          "source": "https://techcrunch.com/2022/04/27/doppler-lands-20m-to-help-companies-manage-their-app-secrets/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Doorstead is a San Francisco property management company that offers landlords an upfront guaranteed rental rate and a guaranteed start date before a tenant is placed, alongside full-service management including rent-readiness, showings, tenant screening, inspections and maintenance. It raised a $21.5 million Series B in January 2023 led by Avanta Ventures, bringing total funding to $37 million, and acquired Knox Financial's Massachusetts portfolio.",
@@ -76467,9 +77594,126 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Doppel",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://doppel.com"
+      "website": "https://doppel.com",
+      "funding_rounds": [
+        {
+          "id": "doppel-2022-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-05-24",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/ftx-ventures-leads-5m-seed-round-for-nft-trust-layer-doppel-301554125.html",
+          "note": "Then NFT-fraud product.",
+          "lead_investors": [
+            "FTX Ventures"
+          ],
+          "participants": [
+            "Solana Ventures",
+            "Polygon Studios",
+            "OpenSea Ventures",
+            "Dapper Labs",
+            "SV Angel",
+            "South Park Commons",
+            "Script Capital",
+            "Spartan Group"
+          ]
+        },
+        {
+          "id": "doppel-2024-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-01-23",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://www.doppel.com/company/press-releases/doppel-secures-14-million-series",
+          "note": "Cumulative $19M stated; PitchBook $18.8M is cumulative, excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Strategic Cyber Ventures",
+            "South Park Commons",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "doppel-2025-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-05-02",
+          "amount": 35000000,
+          "currency": "USD",
+          "valuation": 205000000,
+          "valuation_currency": "USD",
+          "source": "https://www.doppel.com/company/press-releases/doppel-raises-35-million-series-b",
+          "note": "Cumulative $54.4M stated (implies ~$0.4M extra tranche, not encoded separately).",
+          "lead_investors": [
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "9Yards Capital",
+            "Sozo Ventures",
+            "Andreessen Horowitz",
+            "South Park Commons",
+            "Strategic Cyber Ventures",
+            "Script Capital"
+          ]
+        },
+        {
+          "id": "doppel-2025-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-11-19",
+          "amount": 70000000,
+          "currency": "USD",
+          "amount_text": "$70M at over $600M valuation",
+          "source": "https://www.doppel.com/company/press-releases/doppel-raises-series-c-to-meet-rising-demand-for-ai-driven-social-engineering-defense",
+          "note": "Valuation over $600M (not exact); cumulative $124M. Database-only Series D excluded, no announcement found.",
+          "lead_investors": [
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "George Kurtz",
+            "NTT DOCOMO Ventures",
+            "Aurum Partners",
+            "Andreessen Horowitz",
+            "South Park Commons",
+            "9Yards Capital",
+            "Sozo Ventures"
+          ]
+        },
+        {
+          "id": "doppel-2026-strategic-mufg",
+          "stage": "Strategic investment (MUFG, undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-09-24",
+          "amount_text": "Undisclosed",
+          "source": "https://www.doppel.com/company/press-releases/mufg-innovation-partners-becomes-strategic-investor-doppel",
+          "note": "Amount undisclosed, no letter; not a Series C extension.",
+          "lead_investors": [
+            "MUFG Innovation Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded Feb 2022 by ex-Uber engineers Kevin Tian and Rahul Madduluri, initially for NFT fraud detection.",
+          "source": "https://techcrunch.com/2022/05/24/doppel-helps-nft-projects-spot-scams-fraud-counterfeit-crypto-yuga-dapper/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Operations",
+          "value": "Surpassed 300 customers globally Sep 2026 after record Q2 2026 enterprise adds; 3x YoY ARR at Nov 2025 Series C.",
+          "source": "https://www.doppel.com/company/press-releases/mufg-innovation-partners-becomes-strategic-investor-doppel",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dorado Motorsports is a San Francisco-based maker of full-size electric dirt bikes, trading as Dorado. Its Redtail EX, launched earlier as the V3, is built around a swappable 7.2 kWh battery with a claimed 80-plus miles of trail range and an 80 mph top speed. The company designs and builds its bikes in the United States for trail and off-road riders.",
