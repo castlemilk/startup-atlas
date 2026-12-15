@@ -2713,6 +2713,28 @@ ADDED_NEWSROOMS = [
     {'id': 'digital-diagnostics-news',
      'name': 'Digital Diagnostics',
      'url': 'https://www.digitaldiagnostics.com/resources/insights/'},
+    # One-hundred-fourteenth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): DigitalOcean's blog
+    # (www.digitalocean.com/blog) is its dated
+    # first-party index, carrying 'Build, ship, and
+    # debug apps with DigitalOcean Harness Runtime
+    # and App Platform' (published 9 Dec 2026).
+    # Digits' blog (digits.com/blog/) is its dated
+    # first-party index, carrying 'Meet your
+    # digits—the first accounting agents you can
+    # count on' (published 7 Dec 2026). Checked and
+    # not added: Digital Metal, Inc. (only an undated
+    # DFM guide under /blog/, no dated blog/news
+    # index), Digital Surgery (no website).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'digitalocean-news', 'name': 'DigitalOcean',
+     'url': 'https://www.digitalocean.com/blog'},
+    {'id': 'digits-news', 'name': 'Digits',
+     'url': 'https://digits.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
