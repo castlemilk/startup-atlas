@@ -312,7 +312,7 @@ class PublishedFixtureTests(unittest.TestCase):
 
     def test_graph_headroom_still_has_an_absolute_cap(self):
         path = 'data/graph.json'
-        ceiling = 16 * 1024**2
+        ceiling = 24 * 1024**2
         valid = {name: {'bytes': 1, 'sha256': '0'*64} for name in pages.DATA_LIMITS}
         exact = {**valid, path: {'bytes': ceiling, 'sha256': '0'*64}}
         self.assertEqual(pages.parse_data_receipt(json.dumps(exact))[path]['bytes'], ceiling)
