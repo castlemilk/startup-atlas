@@ -2864,6 +2864,31 @@ ADDED_NEWSROOMS = [
      'url': 'https://about.doordash.com/en-us/news'},
     {'id': 'doppel-news', 'name': 'Doppel',
      'url': 'https://www.doppel.com/blog'},
+    # One-hundred-nineteenth #82 expansion, verified
+    # live on 2026-12-15 (UTC) on the companies' own
+    # domains (matching data/startup-research.json
+    # websites): DOSS's news index
+    # (doss.com/company/news) is its dated
+    # first-party announcement index, leading with
+    # the 14 Oct 2026 next-generation platform
+    # announcement and carrying dated entries
+    # including the 24 Mar 2026 $55M raise. Dotfile's
+    # blog (dotfile.com/resources) is its dated
+    # first-party news index, carrying the 8 Dec
+    # 2026 $12 million raise announcement and dated
+    # partnership and product entries. Checked and
+    # not added: Dorado Motorsports (no own-domain
+    # blog/news index), Dorsia (no own-domain
+    # blog/news index), DotProduct (blog index
+    # cards undated, latest entries from the Dot3D
+    # 6.0 era). Candidates from these sources stay
+    # review-only and unattributed until article
+    # evidence matches, per the existing frontier
+    # tests.
+    {'id': 'doss-news', 'name': 'DOSS',
+     'url': 'https://www.doss.com/company/news'},
+    {'id': 'dotfile-news', 'name': 'Dotfile',
+     'url': 'https://www.dotfile.com/resources'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
