@@ -79436,8 +79436,149 @@
       "hq_city": "Santa Clara",
       "hq_country": "United States",
       "name": "Dremio",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-15",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "dremio-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-07-19",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.dremio.com/press-releases/announcing-dremio/",
+          "note": "Announced on exiting stealth; company said it had raised over $15M from Lightspeed and Redpoint, and its Series B release put pre-Series B funding at $15M ($40M total after $25M Series B). Conflict: some databases report a $12M Series A in Sep 2015; encoded $15M per company totals.",
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Redpoint Ventures"
+          ]
+        },
+        {
+          "id": "dremio-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-01-23",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.dremio.com/press-releases/dremio-raises-25-million-series-b/",
+          "note": "Closed $25M Series B; cumulative funding $40M.",
+          "lead_investors": [
+            "Norwest Venture Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Redpoint Ventures"
+          ]
+        },
+        {
+          "id": "dremio-series-b-extension-cisco",
+          "stage": "Series B extension",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-07-31",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.dremio.com/press-releases/dremio-expands-funding/",
+          "note": "Extension: Cisco Investments investment extended Series B from $25M to $30M (increment $5M encoded); cumulative funding $45M.",
+          "participants": [
+            "Cisco Investments"
+          ]
+        },
+        {
+          "id": "dremio-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-03-26",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.dremio.com/press-releases/dremio-closes-70-million-in-growth-funding/",
+          "note": "Closed $70M Series C.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Cisco Investments",
+            "Lightspeed Venture Partners",
+            "Norwest Venture Partners",
+            "Redpoint Ventures"
+          ]
+        },
+        {
+          "id": "dremio-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-01-06",
+          "amount": 135000000,
+          "currency": "USD",
+          "valuation": 1000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210106005256/en/Dremio-Raises-135-Million-in-Series-D-Funding-to-Drive-Data-Lake-Transformation-for-Global-Enterprises",
+          "note": "Raised $135M Series D at a company-stated $1B valuation.",
+          "lead_investors": [
+            "Sapphire Ventures"
+          ],
+          "participants": [
+            "Insight Partners",
+            "Lightspeed Venture Partners",
+            "Norwest Venture Partners",
+            "Redpoint Ventures",
+            "Cisco Investments"
+          ]
+        },
+        {
+          "id": "dremio-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2022-01-25",
+          "amount": 160000000,
+          "currency": "USD",
+          "valuation": 2000000000,
+          "valuation_currency": "USD",
+          "source": "https://www.dremio.com/press-releases/dremio-doubles-valuation-to-2-billion-with-160m-investment-towards-reinventing-sql-for-data-lakes/",
+          "note": "Closed $160M Series E at a company-stated $2B valuation. Conflict: cumulative totals reported as both ~$410M and $421.5M; encoded rounds sum to $410M.",
+          "lead_investors": [
+            "Adams Street Partners"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "Insight Partners",
+            "Lightspeed Venture Partners",
+            "Norwest Venture Partners",
+            "Cisco Investments",
+            "StepStone Group",
+            "DTCP"
+          ]
+        },
+        {
+          "id": "dremio-acquisition-sap",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-05-04",
+          "event_on": "2026-07-06",
+          "event_on_source": "https://news.sap.com/2026/05/sap-to-acquire-dremio-unify-sap-and-non-sap-data-power-agentic-ai/",
+          "amount_text": "Undisclosed",
+          "source": "https://news.sap.com/2026/05/sap-to-acquire-dremio-unify-sap-and-non-sap-data-power-agentic-ai/",
+          "note": "SAP agreed to acquire Dremio; terms not disclosed. SAP announced completion on 2026-07-06. Not a funding round.",
+          "participants": [
+            "SAP SE"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2015 by Tomer Shiran and Jacques Nadeau.",
+          "source": "https://www.sdxcentral.com/news/sap-bets-on-dremio-to-create-a-single-open-enterprise-data-platform/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "SAP completed its acquisition of Dremio on 6 July 2026; Dremio's lakehouse platform was described by SAP as serving enterprise customers including Shell, TD Bank and Michelin among thousands of organisations.",
+          "source": "https://news.sap.com/2026/07/sap-completes-dremio-acquisition/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dren Bio is a privately held, clinical-stage biopharmaceutical company developing first-in-class antibody therapeutics for cancer, autoimmune and other serious diseases. Its Targeted Myeloid Engager and Phagocytosis Platform is a multispecific antibody technology designed to deplete pathogenic cells and other disease-causing agents by engaging a phagocytic receptor selectively expressed on myeloid cells. Its lead clinical program is dibotatug (DR-01), a CD94-targeting monoclonal antibody, and its platform program DR-0201 was acquired by Sanofi in May 2025.",
@@ -79454,9 +79595,173 @@
       ],
       "hq_country": "United States",
       "name": "Dren Bio",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.8vc.com/companies",
-      "website": "https://www.drenbio.com/"
+      "website": "https://www.drenbio.com/",
+      "funding_rounds": [
+        {
+          "id": "dren-bio-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-10-16",
+          "event_on": "2019",
+          "event_on_source": "https://www.businesswire.com/news/home/20201016005599/en/Dren-Bio-announces-a-%2460M-Series-A-financing",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20201016005599/en/Dren-Bio-announces-a-%2460M-Series-A-financing",
+          "note": "Previously closed $6M seed financing in 2019, disclosed in the Series A announcement.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "Mission BioCapital"
+          ]
+        },
+        {
+          "id": "dren-bio-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-10-16",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20201016005599/en/Dren-Bio-announces-a-%2460M-Series-A-financing",
+          "note": "Closed $60M Series A; cumulative committed funding over $66M including seed.",
+          "lead_investors": [
+            "SR One",
+            "Taiho Ventures"
+          ],
+          "participants": [
+            "8VC",
+            "Mission BioCapital",
+            "BVF Partners",
+            "HBM Healthcare Investments",
+            "Alexandria Venture Investments"
+          ]
+        },
+        {
+          "id": "dren-bio-pfizer-collaboration",
+          "stage": "Strategic collaboration",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-01-11",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.drenbio.com/news.html",
+          "note": "Pfizer research collaboration and licence agreement: $25M upfront cash payment (not equity), with over $1B in potential total payments plus royalties. Not a funding round.",
+          "participants": [
+            "Pfizer"
+          ]
+        },
+        {
+          "id": "dren-bio-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-06-14",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://www.drenbio.com/news.html",
+          "note": "Completed $65M Series B; company said total capital received to date exceeded $156M including the Pfizer upfront payment.",
+          "lead_investors": [
+            "Aisling Capital",
+            "HBM Healthcare Investments"
+          ],
+          "participants": [
+            "Pfizer",
+            "ArrowMark Partners",
+            "Revelation Partners",
+            "SR One",
+            "8VC",
+            "Taiho Ventures",
+            "BVF Partners",
+            "Mission BioCapital",
+            "Alexandria Venture Investments"
+          ]
+        },
+        {
+          "id": "dren-bio-novartis-strategic-equity",
+          "stage": "Strategic equity investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-07-24",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.drenbio.com/news.html",
+          "note": "Novartis strategic collaboration: $150M total upfront consideration including a $25M equity investment (equity increment encoded), plus up to $2.85B in milestones and royalties.",
+          "participants": [
+            "Novartis Pharma AG"
+          ]
+        },
+        {
+          "id": "dren-bio-sanofi-dr0201-acquisition",
+          "stage": "Asset acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-03-20",
+          "event_on": "2025-05-27",
+          "event_on_source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312525058478/d909698dex991.htm",
+          "amount": 600000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1121404/000119312525058478/d909698dex991.htm",
+          "note": "Sanofi agreed to acquire the DR-0201 program via Dren Bio affiliate Dren-0201 for $600M upfront plus up to $1.3B in milestones; completed 2025-05-27. Asset/program acquisition, not a company acquisition or funding round.",
+          "participants": [
+            "Sanofi"
+          ]
+        },
+        {
+          "id": "dren-bio-sanofi-collaboration-2025",
+          "stage": "Strategic collaboration",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-12-15",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.drenbio.com/news.html",
+          "note": "Expanded Sanofi collaboration for next-generation B-cell depletion therapy: $100M upfront cash payment, up to $1.7B in milestones, plus a US profit/loss-share co-funding option. Not a funding round.",
+          "participants": [
+            "Sanofi"
+          ]
+        },
+        {
+          "id": "dren-bio-private-financing-2026",
+          "stage": "Private financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-10-29",
+          "amount": 350000000,
+          "currency": "USD",
+          "source": "https://www.drenbio.com/news.html",
+          "note": "Closed oversubscribed $350M private financing (no series letter disclosed) to advance dibotatug toward regulatory submission and commercial launch.",
+          "lead_investors": [
+            "Juvia Group",
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Mirae Asset Capital Life Science",
+            "General Catalyst",
+            "Cormorant Asset Management",
+            "OrbiMed",
+            "8VC",
+            "SR One",
+            "Taiho Ventures",
+            "Mission BioCapital",
+            "HBM Healthcare Investments",
+            "BVF Partners",
+            "Aisling Capital",
+            "ArrowMark Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in 2019 by Nenad Tomasevic (CEO) and John Wesley (CFO).",
+          "source": "https://www.businesswire.com/news/home/20201016005599/en/Dren-Bio-announces-a-%2460M-Series-A-financing",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Lead candidate dibotatug (DR-01) is in late-stage development, with more than 300 patients dosed in its Phase 1/2 study in cytotoxic T-cell lymphoma and large granular lymphocytic leukaemia as of Oct 2026.",
+          "source": "https://www.drenbio.com/news.html",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Drill Creative, Inc. is a game studio building innovative and unique user-generated content (UGC) experiences, including games built for Fortnite using Unreal Editor for Fortnite (UEFN). The company's own website states it is currently building in stealth mode. It appears in Andreessen Horowitz's investment list and in the a16z speedrun SR002 cohort.",
@@ -79562,8 +79867,175 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "DroneDeploy",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.airtree.vc/companies"
+      "reviewed_at": "2026-12-15",
+      "source": "https://www.airtree.vc/companies",
+      "funding_rounds": [
+        {
+          "id": "dronedeploy-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-09-19",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.suasnews.com/2014/09/dronedeploy-raises-2m-to-launch-to-cloud-control-for-commercial-drones/",
+          "note": "Raised $2M seed led by SoftTech VC.",
+          "lead_investors": [
+            "SoftTech VC"
+          ],
+          "participants": [
+            "Data Collective",
+            "Redpoint Ventures",
+            "Draper Fisher Jurvetson",
+            "AngelPad"
+          ]
+        },
+        {
+          "id": "dronedeploy-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-03-31",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://dronelife.com/2015/03/31/dronedeploy-announces-9m-series-a-exits-beta/",
+          "note": "Raised $9M Series A; cumulative funding $11M including seed.",
+          "lead_investors": [
+            "Emergence Capital"
+          ],
+          "participants": [
+            "SoftTech VC",
+            "Data Collective",
+            "AngelPad"
+          ]
+        },
+        {
+          "id": "dronedeploy-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-08-24",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.highalpha.com/news/dronedeploy-raises-20-million-help-business-put-drones-work",
+          "note": "Raised $20M Series B; cumulative funding $31M.",
+          "lead_investors": [
+            "Scale Venture Partners"
+          ],
+          "participants": [
+            "High Alpha Capital"
+          ]
+        },
+        {
+          "id": "dronedeploy-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-06-26",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.suasnews.com/2018/06/dronedeploy-raises-25m-of-series-c-funding-to-bring-drones-to-every-job-site/",
+          "note": "Raised $25M Series C; cumulative equity investment over $56M.",
+          "lead_investors": [
+            "Invenergy Future Fund"
+          ],
+          "participants": [
+            "AirTree Ventures",
+            "Scale Venture Partners",
+            "Uncork Capital",
+            "Emergence Capital",
+            "AngelPad"
+          ]
+        },
+        {
+          "id": "dronedeploy-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2019-11-13",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.dronedeploy.com/blog/new-series-funding-announcement",
+          "note": "Closed $35M Series D; cumulative funding $90M.",
+          "lead_investors": [
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "Energize Ventures",
+            "AirTree Ventures",
+            "Emergence Capital",
+            "Scale Venture Partners",
+            "Uncork Capital"
+          ]
+        },
+        {
+          "id": "dronedeploy-series-e",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2021-02-04",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://dronedj.com/2021/02/04/dronedeploy-raises-50-million-in-series-e/",
+          "note": "Raised $50M Series E; company-stated cumulative fundraising $142M (encoded rounds sum to $141M, difference is rounding/other).",
+          "lead_investors": [
+            "Energize Ventures",
+            "AirTree Ventures"
+          ],
+          "participants": [
+            "Bessemer Venture Partners",
+            "Scale Venture Partners",
+            "Emergence Capital",
+            "AngelPad",
+            "Uncork Capital",
+            "Frontline Ventures"
+          ]
+        },
+        {
+          "id": "dronedeploy-strategic-2025",
+          "stage": "Strategic financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-09-09",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.dronedeploy.com/blog/dronedeploy-hits-break-even-raises-strategic-15m-to-fuel-construction-progress-ai-product",
+          "note": "Strategic $15M from existing investors, announced alongside reaching break-even; earmarked for AI and robotics products.",
+          "lead_investors": [
+            "Emergence Capital",
+            "Scale Venture Partners"
+          ],
+          "participants": [
+            "AirTree Ventures",
+            "Bessemer Venture Partners",
+            "Uncork Capital"
+          ]
+        },
+        {
+          "id": "dronedeploy-acquisition-procore",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-07-29",
+          "event_on": "2026-09-09",
+          "event_on_source": "https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite",
+          "amount": 845000000,
+          "currency": "USD",
+          "source": "https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite",
+          "note": "Procore agreed to acquire DroneDeploy for approximately $845M in cash, subject to adjustments; completed 2026-09-09, making DroneDeploy a wholly-owned Procore subsidiary. Not a funding round.",
+          "participants": [
+            "Procore Technologies"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Mike Winn, Nick Pilkington and Jono Millin; graduated from AngelPad in May 2013.",
+          "source": "https://www.suasnews.com/2014/09/dronedeploy-raises-2m-to-launch-to-cloud-control-for-commercial-drones/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Used on over 3 million jobsites across more than 180 countries as of the July 2026 Procore acquisition announcement; reached break-even in Sep 2025.",
+          "source": "https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dropzone AI builds autonomous AI agents for security operations centres that investigate security alerts, triage Tier 1 work and support threat hunting alongside human analysts. Its AI SOC analyst replicates the techniques of experienced analysts so security teams can investigate a far larger share of alerts. Madrona participated in its $37 million Series B in July 2025, led by Theory Ventures.",
@@ -79576,9 +80048,95 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Dropzone AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://www.dropzone.ai"
+      "website": "https://www.dropzone.ai",
+      "funding_rounds": [
+        {
+          "id": "dropzone-ai-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-08-08",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.dropzone.ai/newsroom/dropzone-ai-raises-3-5m-in-seed-funding-to-reinforce-the-frontlines-of-security-operations-using-llms",
+          "note": "Closed $3.5M seed. Conflict: some company-timeline summaries list a $5.6M 2023 seed; the announced round and the $57.4M cumulative total after Series B support $3.5M.",
+          "lead_investors": [
+            "Decibel Partners"
+          ],
+          "participants": [
+            "Pioneer Square Ventures Fund",
+            "Oliver Friedrichs",
+            "Jon Oberheide",
+            "Jesse Rothstein"
+          ]
+        },
+        {
+          "id": "dropzone-ai-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-04-25",
+          "amount": 16850000,
+          "currency": "USD",
+          "source": "https://www.dropzone.ai/newsroom/dropzone-ai-raises-16-85-million-series-a-to-equip-cyber-defenders-with-24-7-generative-ai-powered-autonomous-investigations",
+          "note": "Raised $16.85M Series A.",
+          "lead_investors": [
+            "Theory Ventures"
+          ],
+          "participants": [
+            "Decibel Partners",
+            "Pioneer Square Ventures",
+            "In-Q-Tel"
+          ]
+        },
+        {
+          "id": "dropzone-ai-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-07-17",
+          "amount": 37000000,
+          "currency": "USD",
+          "source": "https://www.dropzone.ai/newsroom/dropzone-ai-37m-series-b-funding-ai-soc-agents",
+          "note": "Raised $37M Series B; cumulative funding $57.4M across seed, Series A and Series B.",
+          "lead_investors": [
+            "Theory Ventures"
+          ],
+          "participants": [
+            "Madrona",
+            "Decibel Ventures",
+            "Pioneer Square Labs",
+            "In-Q-Tel"
+          ]
+        },
+        {
+          "id": "dropzone-ai-leidos-strategic",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-03-10",
+          "amount_text": "Undisclosed",
+          "source": "https://www.leidos.com/insights/leidos-dropzone-ai-accelerate-federal-agencies-cyber-responses",
+          "note": "Leidos made a strategic investment of undisclosed size as part of a federal SOC partnership.",
+          "participants": [
+            "Leidos"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Edward Wu, founder and CEO.",
+          "source": "https://www.dropzone.ai/newsroom/dropzone-ai-raises-3-5m-in-seed-funding-to-reinforce-the-frontlines-of-security-operations-using-llms",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Grew ARR 11x in 2025 with AI SOC analysts processing alerts in production for over 300 enterprises, per its Jan 2026 year-end announcement.",
+          "source": "https://www.businesswire.com/news/home/20260115943406/en/Dropzone-AI-Closes-2025-with-11x-ARR-Growth-Fortune-Cyber-60-Recognition-and-$37M-Series-B",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DSRV is a South Korean blockchain infrastructure company and a government-recognised Virtual Asset Service Provider (VASP). It operates validator infrastructure across more than 70 blockchain networks and offers staking, custody, high-performance RPC services and stablecoin payment infrastructure for institutions and developers. Its services are aimed at financial institutions and businesses building on-chain services.",
@@ -79616,9 +80174,58 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "DualEntry",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.dualentry.com"
+      "website": "https://www.dualentry.com",
+      "funding_rounds": [
+        {
+          "id": "dualentry-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.dualentry.com/careers",
+          "note": "Company careers page says DualEntry raised an $8M pre-seed round halfway through 2024, led by Contrary; no exact announcement date was found. Conflict: Contrary Research and secondary reporting describe a $6 million seed round in May 2024 led by Contrary with Carya Venture Partners and Ludlow Ventures; the company-stated $8M pre-seed figure is encoded here.",
+          "lead_investors": [
+            "Contrary"
+          ]
+        },
+        {
+          "id": "dualentry-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-10-02",
+          "amount": 90000000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2025100203/dualentry-raises-a-90-million-series-a-from-lightspeed-venture-partners-khosla-ventures-and-gv-google-ventures-/",
+          "note": "Announced on emergence from stealth; the $90 million is the Series A increment, with the company stating total funding of over $100 million raised in the prior 15 months (which does not cleanly reconcile with the $8M pre-seed plus $90M Series A). A valuation of approximately $415 million was reported by Reuters/TechCrunch but was not stated in the company announcement, so no valuation is encoded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "GV (Google Ventures)",
+            "Contrary",
+            "Vesey Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2024 by Santiago Nestares and Benedict Dohmen, who previously built the Benitago Group e-commerce aggregator.",
+          "source": "https://techfundingnews.com/dualentry-launches-90m-series-a-ai-native-erp/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its October 2025 launch from stealth, DualEntry said its platform had processed $100 billion worth of journal entries, signed thousands of global users ranging from $5 million-revenue companies to NYSE-listed businesses, and counted Slash and Trillion Digital as customers.",
+          "source": "https://www.vcaonline.com/news/2025100203/dualentry-raises-a-90-million-series-a-from-lightspeed-venture-partners-khosla-ventures-and-gv-google-ventures-/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DuckDuckGo is an American internet privacy company whose flagship product is a private search engine that does not track users' searches. It has expanded beyond search into a privacy browser, browser extensions, email protection and other tools designed to block tracking and protect personal information online. The company is privately held and independent, and Union Square Ventures led its first outside investment round in October 2011.",
@@ -79632,9 +80239,80 @@
       "hq_city": "Paoli",
       "hq_country": "United States",
       "name": "DuckDuckGo",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.usv.com/portfolio",
-      "website": "https://duckduckgo.com"
+      "website": "https://duckduckgo.com",
+      "funding_rounds": [
+        {
+          "id": "duckduckgo-first-round-2011",
+          "stage": "First funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-10-13",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2011/10/13/union-square-ventures-invests-in-alternative-search-engine-duckduckgo/",
+          "note": "First outside investment after founder self-funding; financial terms were not disclosed at announcement. A $3 million figure appears only in later database-derived reporting, so the amount is encoded as undisclosed.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Scott Banister",
+            "Jim Young",
+            "Jeff Miller",
+            "Joshua Schachter",
+            "Kal Vepuri",
+            "Joshua Stylman",
+            "Peter Hershberg"
+          ]
+        },
+        {
+          "id": "duckduckgo-omers-investment-2018",
+          "stage": "Venture round (second funding round)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-08-21",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.searchenginejournal.com/duckduckgo-receives-10m-financing-to-expand-global-impact/266199/",
+          "note": "US$10 million investment from OMERS Ventures, announced alongside the partnership on 21 August 2018; DuckDuckGo was already profitable and took the capital to expand internationally. No round label (e.g. Series B) was used in the announcement.",
+          "lead_investors": [
+            "OMERS Ventures"
+          ]
+        },
+        {
+          "id": "duckduckgo-secondary-investment-2020",
+          "stage": "Mainly secondary investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-06-16",
+          "amount_text": "Over $100 million (mainly secondary)",
+          "source": "https://www.spreadprivacy.com/duckduckgrowing/",
+          "note": "Mainly secondary investment of over $100 million completed at the end of 2020 and disclosed by the company on 16 June 2021, creating early liquidity for employees and early investors; encoded as amount_text because only a floor ('over $100 million') was stated, and it is not primary funding into the company.",
+          "participants": [
+            "OMERS Ventures",
+            "Thrive",
+            "GP Bullhound",
+            "Impact America Fund",
+            "Brian Acton",
+            "Tim Berners-Lee",
+            "Freada Kapor Klein",
+            "Mitch Kapor"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Gabriel Weinberg, who self-funded DuckDuckGo from its 2008 launch until its first outside investment in October 2011 and remains founder and CEO.",
+          "source": "https://techcrunch.com/2011/10/13/union-square-ventures-invests-in-alternative-search-engine-duckduckgo/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "DuckDuckGo said in June 2021 that it had been profitable since 2014 with revenue exceeding $100 million a year, an estimated 70-100 million users, and 50M+ app downloads in the prior 12 months.",
+          "source": "https://www.spreadprivacy.com/duckduckgrowing/",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "DueDeal (legal entity DueDeal Limited) is a London-based company providing an AI-powered platform that automates document collection, extraction and underwriting workflows for lenders, brokers and investors, with a focus on merchant cash advance (MCA) and small-business lending. Its platform runs deals from submission through underwriting, funding, servicing and renewals on a single record, including a three-way audit of bank statements. EWOR lists it among its startups, built by EWOR fellow Othman Kabbaj.",
@@ -79676,9 +80354,75 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Duffel",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://duffel.com"
+      "website": "https://duffel.com",
+      "funding_rounds": [
+        {
+          "id": "duffel-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-08-31",
+          "amount_text": "$4.7 million (currency as reported)",
+          "source": "https://techcrunch.com/2018/08/31/yc-backed-travel-startup-duffel-inks-4-7m-round-led-by-blossom-capital-but-stays-coy-on-the-details/",
+          "note": "Seed round announced while Duffel was in the Y Combinator S18 cohort; UK-headquartered company and the announcement gives a bare-$ figure, so the amount is encoded as amount_text. Kima Ventures and Y Combinator are named as backers in later reporting but not in this announcement; any Y Combinator accelerator cheque is database-only and excluded.",
+          "lead_investors": [
+            "Blossom Capital"
+          ],
+          "participants": [
+            "Crankstart Foundation",
+            "Index Ventures"
+          ]
+        },
+        {
+          "id": "duffel-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-06-18",
+          "amount_text": "$21.5 million (currency as reported)",
+          "source": "https://www.indexventures.com/perspectives/duffel-raises-215m-to-reinvent-global-travel-booking/",
+          "note": "Series A announced by Index Ventures on 18 June 2019 (press coverage followed on 19 June); UK-headquartered company and the announcement gives a bare-$ figure, so the amount is encoded as amount_text.",
+          "lead_investors": [
+            "Benchmark"
+          ],
+          "participants": [
+            "Blossom Capital",
+            "Index Ventures"
+          ]
+        },
+        {
+          "id": "duffel-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-10-28",
+          "amount_text": "$30 million (currency as reported)",
+          "source": "https://techcrunch.com/2019/10/28/duffel-raises-30m-led-by-index-ventures-to-disintermediate-legacy-travel-platforms/",
+          "note": "Series B increment of $30 million as reported, bringing cumulative funding to about $56 million; UK-headquartered company and the announcement gives a bare-$ figure, so the amount is encoded as amount_text. No later funding round has been announced; reporting in 2025-2026 still describes the 2019 Series B as Duffel's last raise.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Benchmark Capital",
+            "Blossom Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in London in 2017 by Steve Domin and Tom Bates, former early GoCardless employees, together with Vincent Pastor.",
+          "source": "https://techcrunch.com/2018/08/31/yc-backed-travel-startup-duffel-inks-4-7m-round-led-by-blossom-capital-but-stays-coy-on-the-details/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Partner Katanox announced in 2026 that Duffel had surpassed $1bn in total transaction value run rate, with its platform connecting to 500+ airlines and 1.6M hotel properties (Duffel's own site more conservatively states 300+ airlines).",
+          "source": "https://www.katanox.com/blog/duffel-and-katanox-join-forces-to-bring-hotel-bookings-payments-and-financing-into-a-single-flow-for-travel-sellers-and-suppliers",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Antidote, founded as Duku AI, builds autonomous software-testing agents that simulate real customer journeys in a real browser, detect critical breakages early and eliminate manual test maintenance for product and engineering teams. The company was founded at Antler in London in 2025 and has since rebranded from Duku AI to Antidote, describing itself as building the verification layer for software. Haatch invested in 2025.",
@@ -79716,9 +80460,61 @@
       "hq_city": "Amsterdam",
       "hq_country": "Netherlands",
       "name": "Duna",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://duna.com/"
+      "website": "https://duna.com/",
+      "funding_rounds": [
+        {
+          "id": "duna-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-05-06",
+          "amount": 10700000,
+          "currency": "EUR",
+          "source": "https://duna.com/news/duna-announces-10m-seed-round-led-by-index-ventures",
+          "note": "Seed round led by Index Ventures with Puzzle Ventures participating, alongside a named group of angel backers including Frank Slootman, Claire Hughes Johnson and Adriaan Mol; no prior fundraising had been disclosed.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Puzzle Ventures"
+          ]
+        },
+        {
+          "id": "duna-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-02-05",
+          "amount": 30000000,
+          "currency": "EUR",
+          "source": "https://www.businesswire.com/news/home/20260205654367/en/Duna-Built-by-Stripe-Veterans-Raises-€30-Million-CapitalG-led-Series-A-to-Solve-Business-Identity-For-The-Internet",
+          "note": "Series A increment of €30 million led by CapitalG, bringing Duna's cumulative funding to more than €40 million including the €10.7 million seed.",
+          "lead_investors": [
+            "CapitalG"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Puzzle Ventures",
+            "Frank Slootman"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched in 2023 by Stripe alumni Duco van Lanschot, formerly Stripe's head of Benelux and DACH, and David Schreiber, who ran Stripe's core card payment platform business unit.",
+          "source": "https://www.businesswire.com/news/home/20260205654367/en/Duna-Built-by-Stripe-Veterans-Raises-€30-Million-CapitalG-led-Series-A-to-Solve-Business-Identity-For-The-Internet",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "As of February 2026 Duna's AI-native business identity platform served large banks, fintechs and platforms including Plaid, CCV (Fiserv), Moss, Bol and SVEA bank, with customers reporting 10.6x faster onboarding and 4.8x productivity gains.",
+          "source": "https://www.businesswire.com/news/home/20260205654367/en/Duna-Built-by-Stripe-Veterans-Raises-€30-Million-CapitalG-led-Series-A-to-Solve-Business-Identity-For-The-Internet",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dune (formerly Dune Analytics) is a community-powered blockchain data platform that lets users query, visualise and share on-chain data using SQL. It indexes data from many blockchains and provides dashboards, APIs and data connectors for analysts, developers and institutions. Hashed participated in its seed round and Union Square Ventures in its Series A.",
@@ -79736,9 +80532,99 @@
       "hq_city": "Oslo",
       "hq_country": "Norway",
       "name": "Dune Analytics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://dune.com/"
+      "website": "https://dune.com/",
+      "funding_rounds": [
+        {
+          "id": "dune-analytics-pre-seed-2019",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "$250,000 (currency as reported)",
+          "source": "https://dune.com/blog/started-from-the-bottom",
+          "note": "Raised March 2019 and disclosed retrospectively by the founders; exact announcement date and investors not stated, and Binance accelerator acceptance preceded it but is not stated to have funded this round. Oslo HQ and bare-$ source, so amount_text only."
+        },
+        {
+          "id": "dune-analytics-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-09-23",
+          "amount_text": "$2 million (currency as reported)",
+          "source": "https://dune.com/blog/seed-round",
+          "note": "Announced 23 Sep 2020; founders later said it was raised in August 2020 and that nobody led/priced it, conflicting with the announcement naming Dragonfly Capital as lead. Yearn gave a separate no-strings grant. Oslo HQ and bare-$ source, so amount_text only.",
+          "lead_investors": [
+            "Dragonfly Capital"
+          ],
+          "participants": [
+            "Multicoin Capital",
+            "Hashed",
+            "Semantic Ventures",
+            "Coinbase Ventures",
+            "Digital Currency Group",
+            "Alameda Research",
+            "CoinGecko",
+            "Stani Kulechov",
+            "Matteo Leibowitz",
+            "Calvin Liu",
+            "Stefan George",
+            "Anthony Sassano",
+            "Luis Cuende",
+            "Jake Brukhman",
+            "Jason Choi",
+            "Ryan Sean Adams",
+            "Regan Bozman"
+          ]
+        },
+        {
+          "id": "dune-analytics-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-08-12",
+          "amount_text": "$8 million (currency as reported)",
+          "source": "https://dune.com/blog/series-a",
+          "note": "Announced 12 Aug 2021; founders later said it was raised in May 2021. Oslo HQ and bare-$ source, so amount_text only.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Redpoint Ventures",
+            "Dragonfly Capital",
+            "Multicoin Capital"
+          ]
+        },
+        {
+          "id": "dune-analytics-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-02-02",
+          "amount_text": "$69,420,000 (currency as reported)",
+          "source": "https://www.prnewswire.com/news-releases/dune-analytics-closes-69-420-000-series-b-led-by-coatue-301473567.html",
+          "note": "Announced 2 Feb 2022; founders later said it was raised in November 2021. Increment only, not the roughly $80 million cumulative total reported at the time. Same source states a $1 billion valuation (currency as reported); Oslo HQ and bare-$ source, so amount_text only and no numeric valuation.",
+          "lead_investors": [
+            "Coatue"
+          ],
+          "participants": [
+            "Multicoin Capital",
+            "Dragonfly Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Fredrik Haga (co-founder and CEO) and Mats Olsen (co-founder and CTO at the Series B announcement); founded in Oslo, Norway in 2018.",
+          "source": "https://www.prnewswire.com/news-releases/dune-analytics-closes-69-420-000-series-b-led-by-coatue-301473567.html",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "As of its mid-2025 company post, Dune reported historical data across more than 100 chains, over 1.5 million datasets hosted, and more than 1 million monthly active users.",
+          "source": "https://dune.com/blog/dune-a-new-home-for-your-dashboards",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Duo Security is a secure-access company best known for easy-to-use multi-factor authentication, device trust and identity security tools. Founded in Ann Arbor, it joined Cisco in 2018 and continues to operate under its own Duo brand as part of Cisco Security. Note: duo.com still operates under its own brand post-acquisition, so the website is kept.",
@@ -79756,9 +80642,155 @@
       "hq_city": "Ann Arbor",
       "hq_country": "United States",
       "name": "Duo Security",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://duo.com/"
+      "website": "https://duo.com/",
+      "funding_rounds": [
+        {
+          "id": "duo-security-seed-2010",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://concentratemedia.com/tag/venture-capital/page/16/",
+          "note": "Initial seed raised in 2010; exact announcement date not verifiable from an opened primary/press source, so no day is encoded. Some later recaps mislabel this as Series A.",
+          "participants": [
+            "True Ventures",
+            "Resonant Venture Partners"
+          ]
+        },
+        {
+          "id": "duo-security-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-02-28",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://concentratemedia.com/tag/venture-capital/page/16/",
+          "note": "Increment only; the $6 million figure in some coverage was cumulative funding after this round. A University of Michigan profile also names True Ventures as a lead, but contemporaneous coverage names Google Ventures as lead.",
+          "lead_investors": [
+            "Google Ventures"
+          ],
+          "participants": [
+            "True Ventures",
+            "Resonant Venture Partners"
+          ]
+        },
+        {
+          "id": "duo-security-radar-strategic-2012",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://www.annarbor.com/business-review/ann-arbor-tech-company-duo-security-adds-industry-titan-to-board-of-directors/",
+          "note": "Radar Partners investment in August 2012 as Stratton Sclavos joined the board; exact announcement day not in the opened source, and the source does not call it a Series A extension, so it is labelled strategic rather than charted plain.",
+          "lead_investors": [
+            "Radar Partners"
+          ]
+        },
+        {
+          "id": "duo-security-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-09-22",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.darkreading.com/cyber-risk/duo-security-raises-12-million-in-series-b-funding-led-by-benchmark",
+          "note": "Company press release reported by Dark Reading.",
+          "lead_investors": [
+            "Benchmark"
+          ],
+          "participants": [
+            "Google Ventures",
+            "True Ventures",
+            "Radar Partners"
+          ]
+        },
+        {
+          "id": "duo-security-series-c-2015",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2015-04-14",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=197072",
+          "note": "Increment only; the approximately $48 million figure in the release was cumulative total funding.",
+          "lead_investors": [
+            "Redpoint Ventures"
+          ],
+          "participants": [
+            "Benchmark",
+            "Google Ventures",
+            "Radar Partners",
+            "True Ventures"
+          ]
+        },
+        {
+          "id": "duo-security-michigan-grant-2016",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2016-04-26",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://www.michiganbusiness.org/press-releases/2016/04/duo-security-inc.-expanding-in-ann-arbor-adding-jobs/",
+          "note": "Michigan Business Development Program performance-based grant approved by the Michigan Strategic Fund for the Ann Arbor expansion; non-equity grant funding, labelled as a grant and not charted as venture equity.",
+          "participants": [
+            "Michigan Strategic Fund"
+          ]
+        },
+        {
+          "id": "duo-security-series-d-2017",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2017-10-18",
+          "amount": 70000000,
+          "currency": "USD",
+          "valuation": 1170000000,
+          "valuation_currency": "USD",
+          "source": "https://www.indexventures.com/perspectives/duo-security-raises-70-million-earning-valuation-of-more-than-1-billion/",
+          "note": "Increment only; same source states $119 million total funding and a $1.17 billion post-money valuation. Workday participated as a new strategic partner within this round, not as a separate round.",
+          "lead_investors": [
+            "Meritech Capital Partners",
+            "Lead Edge Capital"
+          ],
+          "participants": [
+            "Geodesic Capital",
+            "Index Ventures",
+            "Redpoint Ventures",
+            "True Ventures",
+            "Workday"
+          ]
+        },
+        {
+          "id": "duo-security-cisco-acquisition-2018",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-08-02",
+          "amount": 2350000000,
+          "currency": "USD",
+          "source": "https://investor.cisco.com/news/news-details/2018/UPDATE---Cisco-Announces-Intent-to-Acquire-Duo-Security/default.aspx",
+          "note": "Labelled acquisition, not a plain funding round: Cisco announced intent to acquire Duo for $2.35 billion in cash and assumed equity awards on a fully diluted basis; completion was announced 1 Oct 2018.",
+          "participants": [
+            "Cisco"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2010 in Ann Arbor by Dug Song and Jon Oberheide.",
+          "source": "https://duo.com/about",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "More than 12,000 customers globally when Cisco announced its intent to acquire Duo in August 2018.",
+          "source": "https://investor.cisco.com/news/news-details/2018/UPDATE---Cisco-Announces-Intent-to-Acquire-Duo-Security/default.aspx",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Duolingo is a public educational technology company offering gamified language-learning courses, plus products including the Duolingo English Test and Duolingo ABC. It was founded at Carnegie Mellon University in Pittsburgh and is listed on Nasdaq. Union Square Ventures led its early Series A funding.",
@@ -79776,9 +80808,176 @@
       "hq_city": "Pittsburgh",
       "hq_country": "United States",
       "name": "Duolingo",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.usv.com/portfolio",
-      "website": "https://www.duolingo.com/"
+      "website": "https://www.duolingo.com/",
+      "funding_rounds": [
+        {
+          "id": "duolingo-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 3300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/09/17/duolingo-raises-15m-series-b-round-lead-by-nea-will-expand-to-more-languages-and-to-mobile-soon/",
+          "note": "First venture round, raised October 2011; exact announcement day is only in secondary/Crunchbase-derived material, so no day is encoded. Source explicitly says Duolingo never took angel funding, so there is no separate seed round; earlier MacArthur/NSF support was research/fellowship funding, not a company equity round.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "A-Grade Investments",
+            "Tim Ferriss"
+          ]
+        },
+        {
+          "id": "duolingo-series-b-2012",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2012-09-17",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/09/17/duolingo-raises-15m-series-b-round-lead-by-nea-will-expand-to-more-languages-and-to-mobile-soon/",
+          "note": "Increment only; cumulative funding after the round was $18.3 million.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ],
+          "participants": [
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "duolingo-series-c-2014",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-02-18",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/02/18/duolingo-raises-20m-series-c-round-led-by-kleiner-perkins-wants-to-dominate-online-language-learning/",
+          "note": "Previous investors joined but are unnamed in this source, so none are listed as participants.",
+          "lead_investors": [
+            "Kleiner Perkins Caufield & Byers"
+          ]
+        },
+        {
+          "id": "duolingo-series-d-2015",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2015-06-10",
+          "amount": 45000000,
+          "currency": "USD",
+          "valuation": 470000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2015/06/10/duolingo-raises-45-million-series-d-round-led-by-google-ventures-now-valued-at-470m/",
+          "note": "Increment only; $83.3 million was cumulative funding after the round. Same source states a valuation of around $470 million.",
+          "lead_investors": [
+            "Google Capital"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "New Enterprise Associates",
+            "Kleiner Perkins Caufield & Byers",
+            "Ashton Kutcher",
+            "Tim Ferriss"
+          ]
+        },
+        {
+          "id": "duolingo-series-e-2017",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2017-07-25",
+          "amount": 25000000,
+          "currency": "USD",
+          "valuation": 700000000,
+          "valuation_currency": "USD",
+          "source": "https://techcrunch.com/2017/07/25/duolingo-raises-25m-at-a-700m-valuation/",
+          "note": "Increment only; $108.3 million was cumulative funding. No participants are separately named in the source.",
+          "lead_investors": [
+            "Drive Capital"
+          ]
+        },
+        {
+          "id": "duolingo-series-f-2019",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2019-12-04",
+          "amount": 30000000,
+          "currency": "USD",
+          "valuation": 1500000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/duolingo-now-valued-at-1-5-billion-300968516.html",
+          "note": "Company announcement 4 Dec 2019; SEC prospectus says the shares were issued in November 2019. Increment only; the release's $138 million total is rounded cumulative funding (precisely $138.3 million).",
+          "lead_investors": [
+            "CapitalG"
+          ]
+        },
+        {
+          "id": "duolingo-series-g-2020",
+          "stage": "Series G",
+          "stage_normalised": "Series G",
+          "announced_on": "2020-04-27",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/04/27/understanding-duolingos-quiet-10m-raise/",
+          "note": "Quiet primary round reported 27 Apr 2020 from an SEC filing; the SEC prospectus labels it Series G. Valuation had increased from $1.5 billion but was not disclosed, so no valuation is encoded despite later $1.65 billion summaries. A larger concurrent secondary purchase by General Atlantic is excluded as Duolingo received no proceeds from it.",
+          "lead_investors": [
+            "General Atlantic"
+          ]
+        },
+        {
+          "id": "duolingo-series-h-2020",
+          "stage": "Series H",
+          "stage_normalised": "Series H",
+          "announced_on": "2020-11-18",
+          "amount": 35000000,
+          "currency": "USD",
+          "valuation": 2400000000,
+          "valuation_currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/duolingo-raises-35-million-to-fuel-continued-global-growth-301175316.html",
+          "note": "Final private round; the release does not use the Series H label or name a lead, but the SEC prospectus labels it Series H. Increment only; the release's $183 million is rounded cumulative funding (precisely $183.3 million). Concurrent secondary sales are excluded.",
+          "participants": [
+            "Durable Capital Partners LP",
+            "General Atlantic"
+          ]
+        },
+        {
+          "id": "duolingo-ipo-2021",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2021-07-27",
+          "amount_text": "IPO at $102.00/share; ~$455.5M gross primary proceeds incl. full greenshoe",
+          "source": "https://www.sec.gov/Archives/edgar/data/1562088/000162828021014753/duolingo424b4.htm",
+          "note": "Labelled IPO (Nasdaq: DUOL), not charted plain: priced 27 Jul 2021, trading expected 28 Jul 2021, closing 30 Jul 2021. Leads/participants are lead bookrunners/underwriters, not venture investors. Base offering: 3,700,000 primary + 1,406,113 secondary shares, plus 765,916-share option; gross primary proceeds ~$455.5M after full option exercise; no proceeds from secondary shares. Do not encode ~$521M base gross as money raised.",
+          "lead_investors": [
+            "Goldman Sachs & Co. LLC",
+            "Allen & Company LLC"
+          ],
+          "participants": [
+            "BofA Securities",
+            "Barclays",
+            "Evercore ISI",
+            "William Blair",
+            "KeyBanc Capital Markets",
+            "JMP Securities",
+            "Piper Sandler",
+            "Raymond James"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Luis von Ahn and Severin Hacker, who met at Carnegie Mellon University, where von Ahn was a computer-science professor and Hacker was his PhD student.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1562088/000162828021014753/duolingo424b4.htm",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Public Nasdaq-listed company; approximately 64.9 million daily active users and 153.1 million monthly active users for the three months ended 30 September 2026.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069692/duol-20260930.htm",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "Dupe (Dupe.com, operated by Carrot Cart, Inc.) is a shopping tool that finds cheaper lookalike alternatives — dupes — to products a shopper wants. Users paste a product URL, upload an image or use its browser extension/app, and Dupe searches thousands of retailers across furniture, home, fashion and beauty for similar items at lower prices. The company originally launched in 2021 as Carrot and later rebranded its consumer product to Dupe.",
@@ -79854,9 +81053,191 @@
       "hq_city": "Des Moines",
       "hq_country": "United States",
       "name": "Dwolla",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-15",
       "source": "https://www.usv.com/companies/",
-      "website": "https://www.dwolla.com"
+      "website": "https://www.dwolla.com",
+      "funding_rounds": [
+        {
+          "id": "dwolla-angel-2009",
+          "stage": "Angel",
+          "stage_normalised": "Unknown",
+          "amount": 250000,
+          "currency": "USD",
+          "source": "https://siliconprairienews.com/2010/11/dwolla-closes-1m-series-a-round-interview-with-founder-ben-milne/",
+          "note": "Completed November 2009; exact announcement date not stated, so no day is encoded. Investors undisclosed; founder Ben Milne said he was himself an investor in this seed/angel round. A later founder recollection put it at $200,000; the contemporaneous $250,000 is encoded."
+        },
+        {
+          "id": "dwolla-grant-2010",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "amount": 55000,
+          "currency": "USD",
+          "source": "https://phys.org/news/2010-12-dwolla-player-electronic-money.html",
+          "note": "Iowa Department of Economic Development grant reported by AP without a date; March 2010 dating comes from Finovate's retrospective round list, so no announcement day is encoded. Some aggregators say $50,000; the reported $55,000 is encoded. Labelled grant, not charted as venture equity.",
+          "participants": [
+            "Iowa Department of Economic Development"
+          ]
+        },
+        {
+          "id": "dwolla-series-a-2010",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2010-11-17",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://siliconprairienews.com/2010/11/dwolla-closes-1m-series-a-round-interview-with-founder-ben-milne/",
+          "note": "No lead designated in the source; both Iowa financial-services firms funded the round.",
+          "participants": [
+            "The Veridian Group",
+            "The Members Group (TMG)"
+          ]
+        },
+        {
+          "id": "dwolla-series-b-2012",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2012-02-07",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/02/07/dwolla-raises-5-million-in-series-b-from-union-square-ventures-others/",
+          "note": "Albert Wenger (Union Square Ventures) joined the board. Later April 2012 reporting revealed Ashton Kutcher/A-Grade Investments had also invested around this period, size undisclosed and initially kept secret; not encoded as a separate round.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Village Ventures",
+            "Thrive Capital",
+            "Artists and Instigators",
+            "Paige Craig"
+          ]
+        },
+        {
+          "id": "dwolla-series-c-2013",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2013-04-30",
+          "amount": 16500000,
+          "currency": "USD",
+          "source": "https://siliconprairienews.com/2013/04/dwolla-raises-16-5m-round-led-by-andreessen-horowitz-adds-sf-office/",
+          "note": "Scott Weiss (Andreessen Horowitz) joined the board; funded hiring and a San Francisco office.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Village Ventures",
+            "Thrive Capital",
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "dwolla-series-d-strategic-2014",
+          "stage": "Strategic (Series D)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2014-09-30",
+          "amount": 9700000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/09/30/payment-network-dwolla-picks-up-a-strategic-9-7m-led-by-cme-group/",
+          "note": "Announced as a strategic round led by new strategic investor CME Group (later press sometimes says CME Ventures, its venture arm, and calls the round Series D), so it is labelled strategic rather than charted plain. Cumulative total after the round was reported elsewhere as $32.5 million; increment only is encoded.",
+          "lead_investors": [
+            "CME Group"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Union Square Ventures",
+            "Village Ventures"
+          ]
+        },
+        {
+          "id": "dwolla-venture-2017",
+          "stage": "Venture round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-01-20",
+          "amount": 6850000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/01/20/payments-startup-dwolla-raises-6-85m-more-debuts-white-label-api/",
+          "note": "No series letter in the contemporaneous announcement (aggregator Series E labels not used). Increment only; cumulative total was just under $40 million, and some press rounds the increment to $6.9 million.",
+          "lead_investors": [
+            "Union Square Ventures",
+            "Foundry Group"
+          ],
+          "participants": [
+            "Next Level Ventures",
+            "Ludlow Ventures",
+            "High Alpha",
+            "Firebrand Ventures",
+            "Detroit Venture Partners"
+          ]
+        },
+        {
+          "id": "dwolla-venture-2018",
+          "stage": "Venture round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-02-12",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2018/02/14/dwolla-follows-investors-to-12m/",
+          "note": "No series letter announced (aggregator Series F labels not used); all existing investors. Source dated 14 Feb 2018 says the round closed 'on Monday' (12 Feb 2018), while some coverage is dated 13 Feb. Increment only; cumulative total was about $51 million.",
+          "lead_investors": [
+            "Foundry Group"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "Ludlow Ventures",
+            "Next Level Ventures",
+            "Firebrand Ventures",
+            "High Alpha"
+          ]
+        },
+        {
+          "id": "dwolla-venture-2021",
+          "stage": "Venture round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-07-21",
+          "amount": 21000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/dwolla-secures-21-million-to-spearhead-the-future-of-b2b-payments-301338090.html",
+          "note": "Company release calls it a $21 million venture round with no series letter (aggregator Series G labels not used). Increment only; cumulative capital raised to date was 'more than $70 million'. A claimed $62.1 million Series D in early 2024 at a $500 million valuation in May 2026 retrospectives has no contemporaneous announcement and contradicts the $72.4 million across nine rounds reported then, so it is excluded as unverified.",
+          "lead_investors": [
+            "Foundry Group"
+          ],
+          "participants": [
+            "Park West Asset Management LLC",
+            "Union Square Ventures",
+            "Detroit Venture Partners",
+            "Firebrand Ventures",
+            "Next Level Ventures",
+            "Jeremy Andrus"
+          ]
+        },
+        {
+          "id": "dwolla-nmi-acquisition-2026",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-05-19",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20260519889429/en/NMI-Acquires-Dwolla-Strengthening-Its-Embedded-Payments-Platform-With-Advanced-Money-Movement-Capabilities",
+          "note": "Labelled acquisition, not a plain funding round: NMI announced it had acquired Dwolla; financial terms were not disclosed.",
+          "participants": [
+            "NMI"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ben Milne and Shane Neuerburg (founded 2008).",
+          "source": "https://www.alleywatch.com/2021/07/the-weekly-notable-startup-funding-report-7-26-21/",
+          "reviewed_at": "2026-12-15"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Acquired by NMI, announced 19 May 2026 for undisclosed terms; more than 400 Dwolla customers and approximately 60 employees joined NMI, creating a combined business processing close to $700 billion in annual transaction volume.",
+          "source": "https://www.businesswire.com/news/home/20260519889429/en/NMI-Acquires-Dwolla-Strengthening-Its-Embedded-Payments-Platform-With-Advanced-Money-Movement-Capabilities",
+          "reviewed_at": "2026-12-15"
+        }
+      ]
     },
     {
       "description": "dYdX is a decentralized exchange for crypto derivatives, best known for perpetual futures trading with self-custody of funds. It began as Ethereum-based margin trading and lending contracts, ran on a StarkEx layer-2, and migrated in late 2023 to its own Cosmos-SDK appchain (dYdX Chain) with a fully decentralized validator-run order book.",
