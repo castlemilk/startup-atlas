@@ -2293,6 +2293,41 @@ ADDED_NEWSROOMS = [
     {'id': 'dandelion-energy-news',
      'name': 'Dandelion Energy',
      'url': 'https://dandelionenergy.com/category/post'},
+    # Ninety-eighth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Darwinbox's newsroom Press Release index
+    # (newsroom.darwinbox.com/press-release) is its
+    # dated first-party release index, leading with
+    # the 11 Nov 2026 Claude Connector launch and
+    # carrying its US$40M Teachers' Venture Growth
+    # (14 Aug 2025) and $140M Partners Group/KKR
+    # (5 Mar 2025) releases. DataHub's News index
+    # (datahub.com/news, "Latest News and Press
+    # Releases") is its dated first-party index,
+    # leading with the 12 Nov 2026 BigID partnership
+    # and carrying its $35M Series B announcement
+    # (20 May 2025). Dare Drop was checked and not
+    # added: its blog is influencer-marketing
+    # guides/lessons, not company announcements.
+    # Darwin Homes was checked and not added:
+    # blog.darwinhomes.com serves its homepage with
+    # no post index, and announcements issue via
+    # Pagaya/Business Wire since its 2023
+    # acquisition. Darwinium is already registered
+    # from an earlier expansion. Dashbird was
+    # checked and not added: its Updates archive
+    # stops in 2021. Both additions are the next
+    # alphabetical successors to Dandelion Energy
+    # after those skips (Dapper Labs and DarcMatter
+    # were already skipped in slice 97).
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'darwinbox-news', 'name': 'Darwinbox',
+     'url': 'https://newsroom.darwinbox.com/press-release'},
+    {'id': 'datahub-news', 'name': 'DataHub (Acryl Data)',
+     'url': 'https://datahub.com/news/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
