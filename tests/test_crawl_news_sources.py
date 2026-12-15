@@ -2328,6 +2328,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://newsroom.darwinbox.com/press-release'},
     {'id': 'datahub-news', 'name': 'DataHub (Acryl Data)',
      'url': 'https://datahub.com/news/'},
+    # Ninety-ninth #82 expansion, verified live on
+    # 2026-12-15 (UTC) on the companies' own domains
+    # (matching data/startup-research.json websites):
+    # Databricks' News blog-tag index
+    # (databricks.com/blog/tag/news) is its dated
+    # first-party announcement index, leading with
+    # the 10 Dec 2026 Genie for Financial Services
+    # post and carrying the 8 Dec 2026 UAE office
+    # expansion and 30 Nov 2026 Databricks Ventures
+    # investment in Empirical Security. Dataiku's
+    # Newsroom (dataiku.com/company/news) is its
+    # dated first-party index, leading with the
+    # 23 Nov 2026 IDC MarketScape Leader release
+    # and carrying the 27 Oct 2026 Headless launch.
+    # Databricks is a backfill: it sits immediately
+    # before Datacoral, DataFleets and DataGravity
+    # (none with a website in the research file)
+    # and DataHub in research-file order, and was
+    # missed by slice 98. Dataiku is the next
+    # alphabetical successor to DataHub.
+    # Candidates from these sources stay review-only
+    # and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'databricks-news', 'name': 'Databricks',
+     'url': 'https://www.databricks.com/blog/tag/news'},
+    {'id': 'dataiku-news', 'name': 'Dataiku',
+     'url': 'https://www.dataiku.com/company/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
