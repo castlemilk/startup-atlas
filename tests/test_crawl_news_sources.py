@@ -3113,6 +3113,31 @@ ADDED_NEWSROOMS = [
      'url': 'https://earendil.com/posts/'},
     {'id': 'echodyne-news', 'name': 'Echodyne',
      'url': 'https://www.echodyne.com/newsroom'},
+    # One-hundred-twenty-ninth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Eco's blog (eco.com/blog) is its dated
+    # first-party index, leading with a
+    # 15 Dec 2026 entry. Editas Medicine's
+    # newsroom (editasmedicine.com/newsroom/)
+    # is its dated first-party index, with
+    # press releases dated 9 Nov, 14 Oct and
+    # 8 Oct 2026. Checked and not added:
+    # Eclypsium (undated third-party mentions),
+    # ecton (no company news index), Eden Brew
+    # and Eden Workplace (undated/dormant
+    # editorial blog), Edgar/EdgeSpring/Edmodo
+    # (no website).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'eco-news', 'name': 'Eco',
+     'url': 'https://eco.com/blog'},
+    {'id': 'editas-medicine-news',
+     'name': 'Editas Medicine',
+     'url': 'https://www.editasmedicine.com/newsroom/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
