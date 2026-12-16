@@ -3061,6 +3061,28 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.duvo.ai/blog'},
     {'id': 'dwolla-news', 'name': 'Dwolla',
      'url': 'https://www.dwolla.com/updates/tag/company-news'},
+    # One-hundred-twenty-seventh #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Dyno Therapeutics' news index
+    # (dynotx.com/news) is its dated
+    # first-party index, leading with two
+    # 18 Nov 2026 GATC announcements ahead of
+    # 27 Oct and 5 Oct 2026 congress entries.
+    # E-Pal's official blog (blog.epal.gg) is
+    # its dated first-party index, leading
+    # with a 23 Sep 2026 entry ahead of
+    # 18 Jun and 11 Jun 2026 company posts.
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'dyno-therapeutics-news',
+     'name': 'Dyno Therapeutics',
+     'url': 'https://www.dynotx.com/news'},
+    {'id': 'e-pal-news', 'name': 'E-Pal',
+     'url': 'https://blog.epal.gg/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
