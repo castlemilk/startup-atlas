@@ -3507,6 +3507,31 @@ ADDED_NEWSROOMS = [
     {'id': 'fair-supply-news',
      'name': 'Fair Supply',
      'url': 'https://www.fairsupply.com/resources'},
+    # One-hundred-forty-fourth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Faire's newsroom index (faire.com/news)
+    # is its dated first-party index, leading
+    # with 4 Dec and 20 Nov 2026 entries.
+    # FalconX's newsroom index
+    # (falconx.io/newsroom) is its dated
+    # first-party index, leading with 19 Aug
+    # and 15 Jul 2026 entries. Checked and
+    # not added: Fairground (blog index
+    # exists but empty, "coming soon", no
+    # dated entries), fal (blog.fal.ai index
+    # cards undated). Candidates from these
+    # sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier
+    # tests.
+    {'id': 'faire-news',
+     'name': 'Faire',
+     'url': 'https://www.faire.com/news'},
+    {'id': 'falconx-news',
+     'name': 'FalconX',
+     'url': 'https://www.falconx.io/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
