@@ -94144,8 +94144,80 @@
       "hq_city": "Shenzhen",
       "hq_country": "China",
       "name": "FaceU",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "faceu-angel-2014",
+          "stage": "Angel",
+          "stage_normalised": "Angel",
+          "amount_text": "Undisclosed",
+          "source": "https://www.avcj.com/avcj/news/3008723/china-s-toutiao-acquires-vc-backed-selfie-app-faceu",
+          "note": "IDG angel round 2014, amount undisclosed in reliable sources; weak secondary RMB figures excluded.",
+          "participants": [
+            "IDG Capital"
+          ]
+        },
+        {
+          "id": "faceu-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "Undisclosed",
+          "source": "https://www.avcj.com/avcj/news/3008723/china-s-toutiao-acquires-vc-backed-selfie-app-faceu",
+          "note": "Series A 2014, amount undisclosed; AVCJ wording does not clearly split IDG/Lightspeed China across angel vs A.",
+          "participants": [
+            "IDG Capital",
+            "Lightspeed China Partners"
+          ]
+        },
+        {
+          "id": "faceu-funding-2016",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.avcj.com/avcj/news/3008723/china-s-toutiao-acquires-vc-backed-selfie-app-faceu",
+          "note": "2016 round from Lightspeed China and Meitu, amount undisclosed; Series B label not verified in press (inferred only from later Series C).",
+          "participants": [
+            "Lightspeed China Partners",
+            "Meitu"
+          ]
+        },
+        {
+          "id": "faceu-series-c-2017",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount_text": "$50 million",
+          "source": "https://globalventuring.com/blog/2018/02/20/toutiao-augments-holdings-with-300m-faceu-purchase/",
+          "note": "Oct 2017; bare $ for Chinese company, amount_text. Series C label via TechNode citing Crunchbase; investors undisclosed, rumoured Toutiao."
+        },
+        {
+          "id": "faceu-acquisition-2018",
+          "stage": "Acquisition (Toutiao/ByteDance)",
+          "stage_normalised": "Acquisition",
+          "amount_text": "USD 300 million (reported, not officially disclosed)",
+          "source": "https://kr-asia.com/toutiao-acquired-ar-based-selfie-app-faceu-to-keep-diversifying",
+          "note": "Feb 2018; terms not officially disclosed, USD 300M reported by 36Kr/local media, amount_text as reported.",
+          "lead_investors": [
+            "Toutiao (ByteDance)"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Guo Lie, former Tencent employee who previously founded MYOTee, via Shenzhen Lianmeng Technology.",
+          "source": "https://kr-asia.com/toutiao-acquired-ar-based-selfie-app-faceu-to-keep-diversifying",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "250 million registered users as of Oct 2017, mostly young women in China.",
+          "source": "https://globalventuring.com/blog/2018/02/20/toutiao-augments-holdings-with-300m-faceu-purchase/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Meta Platforms, Inc. is the US technology company founded at Harvard University in 2004 as TheFacebook and long known as Facebook, Inc., operator of the Facebook social network and the Messenger, Instagram and WhatsApp services, together with its Reality Labs virtual- and augmented-reality business. Headquartered in Menlo Park, California, the company listed on Nasdaq in its 2012 IPO and renamed itself Meta Platforms in October 2021. Andreessen Horowitz acquired pre-IPO Facebook shares in 2010, including secondary shares purchased from Accel Partners.",
@@ -94635,9 +94707,69 @@
       ],
       "hq_country": "Australia",
       "name": "Fair Supply",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.airtree.vc/companies",
-      "website": "https://www.fairsupply.com"
+      "website": "https://www.fairsupply.com",
+      "funding_rounds": [
+        {
+          "id": "fair-supply-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://onimpact.com.au/summit-prelude-the-catalytic-impact-of-the-minderoo-sif/",
+          "note": "2021 seed, amount and full syndicate undisclosed; bootstrapped 2019 to late 2021 per founders.",
+          "participants": [
+            "Minderoo Foundation"
+          ]
+        },
+        {
+          "id": "fair-supply-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-12-15",
+          "amount_text": "$6.3m",
+          "source": "https://www.fairsupply.com/articles/breaking-6-3m-series-a-round-led-by-airtree-alongside-tidal-minderoo-foundation-qic",
+          "note": "Bare $ in company source for Australian company, amount_text (not assumed A$/US$); database US$4.25M conversion excluded.",
+          "lead_investors": [
+            "Airtree Ventures"
+          ],
+          "participants": [
+            "Tidal Ventures",
+            "Minderoo Foundation",
+            "QIC"
+          ]
+        },
+        {
+          "id": "fair-supply-funding-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-02-17",
+          "amount_text": "Undisclosed",
+          "source": "https://www.fivevcapital.com/news/venture-capital-five-v-invests-in-fair-supply",
+          "note": "Five V investment announced Feb 2025 alongside Airtree and QIC; amount/stage/lead not stated in primary source. Secondary >$12M claims ambiguous round-vs-cumulative, excluded.",
+          "participants": [
+            "Five V Capital",
+            "Airtree Ventures",
+            "QIC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2019 by human-rights lawyer Kimberly Randle and supply-chain academic Dr Arne Geschke.",
+          "source": "https://www.fairsupply.com/articles/breaking-6-3m-series-a-round-led-by-airtree-alongside-tidal-minderoo-foundation-qic",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Dec 2022 had analysed over $750bn (as quoted) of procurement/investment data and mapped over 60 billion global supply chains; clients incl. AustralianSuper, QIC, R.M. Williams.",
+          "source": "https://www.fairsupply.com/articles/breaking-6-3m-series-a-round-led-by-airtree-alongside-tidal-minderoo-foundation-qic",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FairClaims was a Los Angeles-based online dispute resolution platform that offered a fully online alternative to small claims court and incumbent arbitration providers such as AAA and JAMS. Founded as ArbiClaims, it provided small claims arbitration for disputes under $25,000, FastTrack arbitration for higher-value disputes and digital mediation, with legally binding, enforceable outcomes. The company raised a $1.8 million seed round in 2017 from Fika Ventures, Crosslink Capital and Greycroft, and later counted Greenlight Re among its investors. FairClaims has permanently closed; its website carries its own closure notice, ending a 12-year run.",
@@ -95243,8 +95375,84 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Fan Controlled Football",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "fan-controlled-football-angel-preseed",
+          "stage": "Angel",
+          "stage_normalised": "Angel",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://forbeseuropes.uk/sites/timcasey/2022/01/12/fan-controlled-football-league-raises-40-million-series-a-funding-round-led-by-cryptocurrency-investors/",
+          "note": "Combined angel + pre-seed total before summer 2020 seed; may aggregate multiple financings, date/investors unverified. 2017 Indiegogo token pre-sale ($5.2M) unwound/refunded, excluded."
+        },
+        {
+          "id": "fan-controlled-football-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-09-22",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://gamesbeat.com/fan-controlled-football-raises-40m-for-specator-controlled-football-games/",
+          "note": "Closed Jun 2020, announced Sep 2020 without amount; $12M confirmed later by GamesBeat.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Verizon Ventures",
+            "Talis Capital",
+            "Correlation Ventures",
+            "Next10 Ventures",
+            "Basecamp Fund",
+            "Dave Finocchio",
+            "Alexis Ohanian"
+          ]
+        },
+        {
+          "id": "fan-controlled-football-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-01-12",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://gamesbeat.com/fan-controlled-football-raises-40m-for-specator-controlled-football-games/",
+          "note": "Crypto-led Series A.",
+          "lead_investors": [
+            "Animoca Brands",
+            "Delphi Digital"
+          ],
+          "participants": [
+            "Gemini Frontier Fund",
+            "6th Man Ventures",
+            "Jump Crypto",
+            "Red Beard Ventures",
+            "Spartan Capital",
+            "NGC Ventures",
+            "Lightspeed Venture Partners",
+            "Talis Capital",
+            "Verizon Ventures",
+            "Correlation Ventures",
+            "Basecamp Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Grant Cohen, Sohrob Farudi, Patrick Dees and Ray Austin.",
+          "source": "https://www.lx.com/culture/sports/fan-controlled-football-101-what-is-it-and-how-does-it-work/50781/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Played 2021 and 2022 seasons, paused planned 2023 season after crypto-downturn cash crunch; parent later apparently folded, formal dissolution unverified.",
+          "source": "https://www.sportsbusinessjournal.com/Journal/Issues/2023/06/19/Upfront/fan-controlled-football-league/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fanatics, Inc. is a global digital sports platform spanning licensed sports merchandise, trading cards and collectibles, sports betting and iGaming, live events and live commerce. Michael Rubin formed the modern company in Jacksonville, Florida in 2011 after buying back the sports e-commerce business from eBay/GSI Commerce; the business traces its roots to Football Fanatics, a Jacksonville retailer founded in 1995. Andreessen Horowitz invested in Fanatics alongside Insight Venture Partners in 2012.",
@@ -96114,8 +96322,51 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "Fashionara",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "fashionara-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-05-29",
+          "amount_text": "$4 million (reported retrospectively)",
+          "source": "https://www.techcircle.in/2016/05/27/exclusive-vc-backed-lifestyle-e-tailer-fashionara-shuts-shop",
+          "note": "Closed Feb-Mar 2012, announced May 2012 undisclosed; $4M retrospective figure, bare $ for Indian company, amount_text.",
+          "participants": [
+            "Helion Venture Partners",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "fashionara-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount_text": "$7-8 million (reported)",
+          "source": "https://www.techcircle.in/2016/05/27/exclusive-vc-backed-lifestyle-e-tailer-fashionara-shuts-shop",
+          "note": "Raised earlier in 2014, reported Jul 2014; $7-8M from people aware, not company-announced, amount_text. ~$15M cumulative then is not a round; conflicting $12M/$15-20M totals excluded.",
+          "participants": [
+            "Helion Venture Partners",
+            "Lightspeed Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Arun Sirdeshmukh (former Reliance Trends CEO) and Darpan Munjal (former Times Internet CTO).",
+          "source": "https://www.techcircle.in/2016/05/27/exclusive-vc-backed-lifestyle-e-tailer-fashionara-shuts-shop",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "FY2014-15 net sales Rs 32.86 crore with net loss Rs 32.13 crore; shut down by May 2016. Unsuccessful eBay acquisition talks were not a deal.",
+          "source": "https://www.techcircle.in/2016/05/27/exclusive-vc-backed-lifestyle-e-tailer-fashionara-shuts-shop",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fashivly is a US online personal styling service based in Charlotte, North Carolina — not an Indian company. Its human stylists build personalised, shoppable digital style guides and outfit libraries tailored to a client's body type, lifestyle, budget and style goals, delivered without in-person meetings. Fashivly was selected for Andreessen Horowitz's Talent x Opportunity (TxO) Fund Fall 2024 cohort.",
@@ -97198,9 +97449,119 @@
       "hq_city": "Reykjavík",
       "hq_country": "Iceland",
       "name": "Fenris Creations",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://fenris.com"
+      "website": "https://fenris.com",
+      "funding_rounds": [
+        {
+          "id": "fenris-private-offering-2000",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "$2.6 million",
+          "source": "https://en.wikipedia.org/wiki/Fenris_Creations",
+          "note": "Apr 2000 private offering organised by Kaupthing Bank, Icelandic private investors incl. Landssimi/Siminn; secondary source only, bare $ amount_text. Other 1999-2002 round unverified; prior $20M equity cited in 2012 is cumulative.",
+          "participants": [
+            "Kaupthing Bank",
+            "Landssimi Islands (Siminn)"
+          ]
+        },
+        {
+          "id": "fenris-convertible-bonds-2012",
+          "stage": "Debt (convertible bonds)",
+          "stage_normalised": "Debt",
+          "announced_on": "2012-08-09",
+          "amount_text": "$20 million",
+          "source": "https://techcrunch.com/2012/08/09/ccp-dust-514-funding/",
+          "note": "Convertible bonds from Icelandic institutional investors; bare $ amount_text."
+        },
+        {
+          "id": "fenris-growth-2015",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2015-11-12",
+          "amount_text": "$30 million",
+          "source": "https://techcrunch.com/2015/11/13/eve-online-maker-ccp-games-raises-30-million-for-vr-games/",
+          "note": "Growth equity via preference shares; bare $ amount_text.",
+          "lead_investors": [
+            "NEA"
+          ],
+          "participants": [
+            "Novator Partners"
+          ]
+        },
+        {
+          "id": "fenris-acquisition-2018",
+          "stage": "Acquisition (Pearl Abyss)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-09-06",
+          "amount_text": "up to $425 million ($225 million upfront + up to $200 million earnout; earnout reportedly not paid)",
+          "source": "https://gamesbeat.com/black-desert-online-creator-pearl-abyss-acquires-eve-online-maker-ccp-games-for-425-million/",
+          "note": "Announced Sep 2018, closed Oct 2018: $225M upfront plus up to $200M earnout; targets reportedly not reached, final price US$225M. Headline maximum in amount_text.",
+          "lead_investors": [
+            "Pearl Abyss"
+          ]
+        },
+        {
+          "id": "fenris-strategic-2023",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-03-21",
+          "amount_text": "$40M",
+          "source": "https://fenris.com/news/2023/ccp-games-has-secured-usd40m-led-by-andreessen-horowitz-for-an-innovative",
+          "note": "Project financing for new AAA EVE-universe blockchain game; reported not to give investors a stake in CCP/Pearl Abyss, not ordinary company equity. Bare $ amount_text despite USD in company headline slug.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Makers Fund",
+            "BITKRAFT",
+            "Kingsway Capital",
+            "Nexon",
+            "Hashed"
+          ]
+        },
+        {
+          "id": "fenris-management-buyout-2026",
+          "stage": "Acquisition (management buyout)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-05-06",
+          "amount": 120000000,
+          "currency": "USD",
+          "source": "https://fenris.com/news/2026/studio-behind-eve-online-goes-independent-rebrands-as-fenris-creations-enters-research-partnership-with-google-deepmind",
+          "note": "Management/long-term-investor buyback from Pearl Abyss announced 1 May 2026, independence/rebrand 6 May 2026; $120M USD cash + non-cash consideration per company.",
+          "lead_investors": [
+            "Fenris Creations management"
+          ]
+        },
+        {
+          "id": "fenris-strategic-google-2026",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-05-06",
+          "amount_text": "Undisclosed",
+          "source": "https://fenris.com/news/2026/studio-behind-eve-online-goes-independent-rebrands-as-fenris-creations-enters-research-partnership-with-google-deepmind",
+          "note": "Google minority investment alongside DeepMind research partnership, amount/percentage undisclosed; $120M figure is the buyback, not this stake.",
+          "lead_investors": [
+            "Google"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded Jun 1997 as Loki margmidlun by Reynir Hardarson, Thorolfur Beck Kristjonsson and Ivar Kristjansson; long known as CCP Games.",
+          "source": "https://en.wikipedia.org/wiki/Fenris_Creations",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "EVE Online launched May 2003; record Nov 2025 revenue and second-highest revenue quarter in EVE history in Q4 2025 before 2026 independence.",
+          "source": "https://www.pocketgamer.biz/eve-online-studio-ccp-rebrands-to-fenris-creations-as-google-takes-minority-stake/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Ferry Health (Ferry Health, Inc.) is an agentic AI platform that acts as a personal assistant for patients, handling healthcare administrative tasks on their behalf, starting with finding in-network medical providers and scheduling appointments — its AI agents call provider offices, verify insurance coverage and subspecialty fit, and book appointments. It partners with health systems, health plans and care-navigation vendors, is live across all 50 US states, and launched out of stealth on 16 September 2026 with a $9M seed round co-led by Andreessen Horowitz (a16z) and Index Ventures.",
@@ -101804,9 +102165,55 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "flatfair",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.flatfair.co.uk"
+      "website": "https://www.flatfair.co.uk",
+      "funding_rounds": [
+        {
+          "id": "flatfair-seed-early",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed (two seed raises before Series A)",
+          "source": "https://thenegotiator.co.uk/news/proptech/flatfair-fund-raising-series-a/",
+          "note": "Two seed/angel raises before Series A, amounts/dates undisclosed in press; database GBP 350K/GBP 1.35M figures excluded. Database-only Aug 2025 raise also excluded."
+        },
+        {
+          "id": "flatfair-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-08-14",
+          "amount": 9000000,
+          "currency": "GBP",
+          "source": "https://thenegotiator.co.uk/news/proptech/flatfair-fund-raising-series-a/",
+          "note": "GBP 9M in UK press, reported $11M internationally, same round.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Revolt Ventures",
+            "Adevinta Ventures",
+            "Greg Marsh",
+            "Jeremy Helsby",
+            "Taavet Hinrikus"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Franz Doerr, Daniel Jeczmien and Bartosz Alksnin; incorporated Nov 2016, launched 2017. Founders have since left; Gary Wright CEO since 2021.",
+          "source": "https://techround.co.uk/interviews/interview-with-franz-doerr-ceo-and-founder-of-flatfair/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over 10,000 tenancies registered by Aug 2019 (clients incl. Greystar, CBRE); by late 2026 trusted by 850+ agents/Build-to-Rent operators per company.",
+          "source": "https://www.paymentsdive.com/ex/mpt/news/deposit-free-rental-startup-flatfair-raises-11-million-led-by-index-ventures/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flatfile is a Denver-based software company whose AI-powered data exchange platform helps enterprises collect, onboard and migrate data from files, APIs, webhooks, databases and cloud storage. Its tools extract, map, clean, transform and validate messy file-based data into a target schema — through an embeddable spreadsheet-style importer (Portal) and collaborative workspaces — using AI mapping, real-time validation rules and automated fixes, so software and services teams can cut the time and developer effort spent on customer data imports. Customers include AstraZeneca, Square and Sage.",
@@ -104410,9 +104817,67 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Flow Specialty",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://flowspecialty.com"
+      "website": "https://flowspecialty.com",
+      "funding_rounds": [
+        {
+          "id": "flow-specialty-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20230417005052/en/Capitola-Secures-%2415.6M-in-Series-A-Funding-Round-Led-by-Munich-Re-Ventures-along-with-Lightspeed-Venture-Partners",
+          "note": "2021 seed as Capitola, month unverified in press; TriVentures participation ambiguous, excluded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "flow-specialty-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-04-17",
+          "amount": 15600000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20230417005052/en/Capitola-Secures-%2415.6M-in-Series-A-Funding-Round-Led-by-Munich-Re-Ventures-along-with-Lightspeed-Venture-Partners",
+          "note": "Led by Munich Re Ventures (not Lightspeed, which returned); $20.6M after round is cumulative.",
+          "lead_investors": [
+            "Munich Re Ventures"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "flow-specialty-acquisition-2026",
+          "stage": "Acquisition (ReSource Pro)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-06-24",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20260624251201/en/ReSource-Pro-Completes-Acquisition-of-Flow-Specialtys-AI-Technology-and-Team-Appoints-Founder-Sivan-Iram-to-Lead-AI-Factory",
+          "note": "Asset/team acquisition: technology, IP and core team (10 people incl. co-founders), terms undisclosed; not stated as whole-company share sale.",
+          "lead_investors": [
+            "ReSource Pro"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 in Mountain View by Sivan Iram (CEO), Naor Rosenberg (CTO) and Amit Ben Nathan (CPO).",
+          "source": "https://www.businesswire.com/news/home/20230417005052/en/Capitola-Secures-%2415.6M-in-Series-A-Funding-Round-Led-by-Munich-Re-Ventures-along-with-Lightspeed-Venture-Partners",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Rebranded Capitola to Flow Specialty Apr 2024 as specialty wholesale brokerage, later pivoted away before Jun 2026 ReSource Pro deal; Iram to lead its AI Factory.",
+          "source": "https://www.theinsurer.com/ti/news/resource-pro-buys-flow-specialty-assets-to-expand-ai-insurance-services-2026-06-24/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flow.bio is a British life-science data platform, developed by the software company Goodwright, that gives biology teams data infrastructure to store, curate, share and analyse biological data (genomics, transcriptomics and proteomics): it offers one-click analysis pipelines, a custom bio-database, hierarchical file permissions and interactive visualisations, structuring experimental data into ML-grade datasets and removing the need for early-stage biotechs to hire DevOps engineers and bioinformaticians. It grew out of academic collaborations including with the Francis Crick Institute, UCL and King's College London, and the company is an EWOR fellowship startup.",
@@ -104567,9 +105032,83 @@
       "hq_city": "Helsinki",
       "hq_country": "Finland",
       "name": "Flowhaven",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://flowhaven.com"
+      "website": "https://flowhaven.com",
+      "funding_rounds": [
+        {
+          "id": "flowhaven-pre-seed-2018",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.co.uk/news-releases/flowhaven-raises-5-2m-led-by-global-founders-capital-to-modernize-brand-licensing-relationship-management-838243431.html",
+          "note": "Icebreaker existing investor since 2018; amount undisclosed, database $326K excluded.",
+          "participants": [
+            "Icebreaker.vc"
+          ]
+        },
+        {
+          "id": "flowhaven-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-12-09",
+          "amount": 4750000,
+          "currency": "EUR",
+          "source": "https://www.prnewswire.co.uk/news-releases/flowhaven-raises-5-2m-led-by-global-founders-capital-to-modernize-brand-licensing-relationship-management-838243431.html",
+          "note": "EUR 4.75M explicit, also reported $5.2M same round; Business Finland grant/investment component noted in trade press.",
+          "lead_investors": [
+            "Global Founders Capital"
+          ],
+          "participants": [
+            "Icebreaker.vc",
+            "Business Finland"
+          ]
+        },
+        {
+          "id": "flowhaven-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-01-28",
+          "amount_text": "$16 million",
+          "source": "https://licensinginternational.org/news/brand-licensing-software-leader-flowhaven-secures-16m-led-by-sapphire-sport/",
+          "note": "Bare $ in company release for Finnish company, amount_text; $21.5M quoted is cumulative total.",
+          "lead_investors": [
+            "Sapphire Sport"
+          ],
+          "participants": [
+            "Global Founders Capital",
+            "Icebreaker.vc"
+          ]
+        },
+        {
+          "id": "flowhaven-growth-2026",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2026-04-07",
+          "amount_text": "Undisclosed",
+          "source": "https://www.riverside.ac/our-blog/our-investment-in-flowhaven",
+          "note": "Riverside Acceleration Capital investment announced Apr 2026, amount and instrument undisclosed (not assumed debt).",
+          "lead_investors": [
+            "Riverside Acceleration Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2016 by Kalle Torma (CEO, ex-Rovio licensing) and Timo Olkkola; still founder-led in 2026.",
+          "source": "https://flowhaven.com/resources/blog/flowhaven-story/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "400% YoY growth and ~100 customers incl. Nintendo, Games Workshop, Crunchyroll at Jan 2021; company claims 4,000+ users and $2B+ processed.",
+          "source": "https://licensinginternational.org/news/brand-licensing-software-leader-flowhaven-secures-16m-led-by-sapphire-sport/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flowstate makes software for allocating resources and managing costs in technical and other teams, treating employees, contractors and AI agents and copilots on one plan. Its platform covers allocations, effort reporting, cost forecasting, budgets, capitalisation and R&D tax claims, and tracks AI spend and adoption by person, team and project. Haatch invested in its pre-seed round in 2025.",
@@ -104611,9 +105150,62 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "FlowX.AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://flowx.ai"
+      "website": "https://flowx.ai",
+      "funding_rounds": [
+        {
+          "id": "flowx-ai-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-11-09",
+          "amount": 7350000,
+          "currency": "EUR",
+          "source": "https://www.eu-startups.com/2021/11/bucharest-based-flowx-ai-raises-e7-35-million-to-help-large-banks-and-enterprises-to-become-unbounded-from-legacy-tech/",
+          "note": "EUR 7.35M explicit, also reported $8.5M; TechCrunch $9M rounding not used.",
+          "lead_investors": [
+            "PortfoLion Capital Partners"
+          ],
+          "participants": [
+            "Day One Capital",
+            "SeedBlink"
+          ]
+        },
+        {
+          "id": "flowx-ai-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-05-22",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://thepaypers.com/fintech/news/flowxai-raises-usd-35-million-in-series-a-funding-round",
+          "note": "Explicit USD 35M; >$43M later profiles are cumulative seed+A. Database-only NAventures/V7 rounds excluded; no Series B found through Dec 2026.",
+          "lead_investors": [
+            "Dawn Capital"
+          ],
+          "participants": [
+            "PortfoLion Capital Partners",
+            "SeedBlink",
+            "Day One Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded late 2020 by Ioan Iacob (CEO), Serban Chiricescu (CTO) and Radu Cautis; product launched 2021.",
+          "source": "https://www.eu-startups.com/2021/11/bucharest-based-flowx-ai-raises-e7-35-million-to-help-large-banks-and-enterprises-to-become-unbounded-from-legacy-tech/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Bank clients incl. OTP Group, Banca Transilvania, Alpha Bank, later State Street and Legal & General; named OpenAI Select Partner Nov 2026, HQ New York with Bucharest engineering.",
+          "source": "https://www.flowx.ai/blog/flowx-ai-named-openai-select-partner",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flurry was a mobile analytics, monetisation and advertising company whose platform let app developers analyse consumer interactions with mobile applications and advertise and monetise within apps. It was acquired by Yahoo in July 2014; reported deal prices of roughly $200-300 million are acquisition prices, not a valuation. Yahoo sunset the Flurry Analytics platform on 15 March 2024.",
@@ -104778,8 +105370,54 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Flutter (gesture recognition)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "flutter-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-06-07",
+          "amount": 1400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/06/07/flutter-raises-1-4-million-seed-gesture-recognition-app/",
+          "note": "YC Winter 2012; no separate YC cheque encoded (amount not in primary report).",
+          "participants": [
+            "Andreessen Horowitz",
+            "NEA",
+            "Spring Ventures",
+            "Start Fund"
+          ]
+        },
+        {
+          "id": "flutter-acquisition-2013",
+          "stage": "Acquisition (Google)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2013-10-02",
+          "amount_text": "around $40 million (reported)",
+          "source": "https://techcrunch.com/2013/10/02/google-acquires-yc-backed-flutter-a-gesture-recognition-technology-startup/",
+          "note": "Terms undisclosed; around $40M reported, amount_text.",
+          "lead_investors": [
+            "Google"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Navneet Dalal and Mehul Nariyawala.",
+          "source": "https://techcrunch.com/2012/03/26/flutter-app-webcam-y-combinator/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "11,000 downloads in first 11 days and 400,000 gestures logged by Mar 2012; team continued research at Google after acquisition.",
+          "source": "https://techcrunch.com/2012/03/26/flutter-app-webcam-y-combinator/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flux is a browser-based, collaborative electronics design platform for printed circuit boards (PCBs), covering schematic capture, PCB layout, simulation, component libraries and manufacturing outputs. Its AI features, marketed as an AI hardware engineer, assist with component selection, schematic generation, design checks and routing from natural-language prompts. Flux has announced US$37 million in funding comprising a US$27 million Series B led by 8VC and a previously unannounced US$10 million Series A.",
@@ -105202,9 +105840,151 @@
       "hq_city": "Minneapolis",
       "hq_country": "United States",
       "name": "Flywheel (Flywheel.io)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.8vc.com/companies",
-      "website": "https://flywheel.io"
+      "website": "https://flywheel.io",
+      "funding_rounds": [
+        {
+          "id": "flywheel-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://tcbmag.com/flywheel-lands-15m-in-series-b-financing/",
+          "note": "$6M initial close Apr 2019, Series A total $8.5M per later press; implied $2.5M treated as part of same round, database entry excluded. Earlier angel/family-office financing unnamed."
+        },
+        {
+          "id": "flywheel-bridge-convertible",
+          "stage": "Convertible note bridge (debt)",
+          "stage_normalised": "Bridge",
+          "amount_text": "Undisclosed",
+          "source": "https://tcbmag.com/flywheel-lands-15m-in-series-b-financing/",
+          "note": "Convertible-note bridge between A and B per CEO, amount undisclosed; $21.1M filing figure combined B+notes, no subtraction-derived amount encoded."
+        },
+        {
+          "id": "flywheel-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-02-03",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://flywheel.io/news-events/flywheel-secures-15m-in-series-b-funding/",
+          "note": "Co-led Beringea and 8VC.",
+          "lead_investors": [
+            "Beringea",
+            "8VC"
+          ],
+          "participants": [
+            "Novartis dRx Capital",
+            "Hewlett Packard Enterprise",
+            "Great North Labs",
+            "iSelect",
+            "Argonautic Ventures"
+          ]
+        },
+        {
+          "id": "flywheel-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-09-15",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210915005083/en/5047437/Flywheel-Raises-22M-in-Series-C-Funding",
+          "note": "Initial $22M announcement; supported Radiologics acquisition (terms undisclosed, not recorded as funding).",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "iSelect",
+            "Argonautic Ventures",
+            "Beringea",
+            "Novartis dRx Capital",
+            "HPE Pathfinder",
+            "Spike Ventures",
+            "Great North Labs"
+          ]
+        },
+        {
+          "id": "flywheel-series-c-extension-2021",
+          "stage": "Series C extension",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-11-10",
+          "amount": 5500000,
+          "currency": "USD",
+          "source": "https://flywheel.io/news-events/flywheel-announces-final-series-c-investment/",
+          "note": "Final close increment derived $27.5M total minus $22M initial; Intuitive Ventures named, not proven sole source of increment.",
+          "participants": [
+            "Intuitive Ventures"
+          ]
+        },
+        {
+          "id": "flywheel-grant-gates-2022",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2022-06-15",
+          "amount": 4268611,
+          "currency": "USD",
+          "source": "https://www.gatesfoundation.org/about/committed-grants/2022/04/inv-042720",
+          "note": "Gates Foundation multi-year committed grant (57 months) for neuroimaging consortium data platform; database $829K tranche not added.",
+          "lead_investors": [
+            "Bill & Melinda Gates Foundation"
+          ]
+        },
+        {
+          "id": "flywheel-series-d-2023",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2023-06-27",
+          "amount": 54000000,
+          "currency": "USD",
+          "source": "https://flywheel.io/news-events/flywheel-series-d/",
+          "note": "Co-led Novalis LifeSciences and NVentures; more-to-come noted, no final-close total found.",
+          "lead_investors": [
+            "Novalis LifeSciences",
+            "NVentures"
+          ],
+          "participants": [
+            "Microsoft",
+            "Invenshure",
+            "8VC",
+            "Beringea",
+            "Hewlett Packard Enterprise",
+            "Intuitive Ventures",
+            "iSelect",
+            "Gundersen Health System"
+          ]
+        },
+        {
+          "id": "flywheel-equity-2026",
+          "stage": "Equity financing (series undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-01-08",
+          "amount": 27500000,
+          "currency": "USD",
+          "source": "https://flywheel.io/news-events/flywheel-reports-record-growth-2025/",
+          "note": "Raised Dec 2025, announced Jan 2026: $27.5M equity financing headline vs $25M oversubscribed led round in body, extra $2.5M unexplained; encoded once at $27.5M. Database Series E/PPP/accelerator entries excluded.",
+          "lead_investors": [
+            "Novalis LifeSciences",
+            "8VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2015 by Stanford's Dr Brian Wandell and Gunnar Schaefer with venture catalyst Invenshure, commercialising Stanford CNI work.",
+          "source": "https://www.invenshure.com/news-and-events/invenshure-announces-flywheel-acquires-radiologics-as-part-of-a-22m-series-c-financing",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "2025: 10 of top 20 global pharma and 10 of top 20 academic medical centres on platform; new business +43% YoY, committed revenue +40%.",
+          "source": "https://flywheel.io/news-events/flywheel-reports-record-growth-2025/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Folio (legal name Folio Services, Inc.) is a financial operations platform built for the hospitality industry, offering an all-in-one procure-to-pay suite for hotels and hotel management companies. Its products cover centralised purchasing (Folio Buy), AI-powered invoice processing (Folio Bills), supplier payments (Folio Pay), inventory management and corporate expense cards. Folio raised a $14 million Series A in July 2025 led by Thrive Capital and Construct Capital.",
@@ -105576,9 +106356,38 @@
       "hq_city": "Espoo",
       "hq_country": "Finland",
       "name": "Fondion",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://fondion.com"
+      "website": "https://fondion.com",
+      "funding_rounds": [
+        {
+          "id": "fondion-pre-seed",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.icebreaker.vc/portfolio",
+          "note": "Icebreaker portfolio lists Fondion pre-seed Finland, amount/date undisclosed. Later investors named by Deloitte 2026 (Virranniemi Invest, Veinvest) undated/unassigned, not encoded as rounds; planned 2023 raise close unverified.",
+          "participants": [
+            "Icebreaker VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2020 by Marko Valli and Jarmo Valli.",
+          "source": "https://www.talentbee.io/case-study/fondion-case-study-talent-acquisition-as-a-service-helps-fondion-to-reach-its-saas-growth-goals",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Paying customers before writing code; month-after-month sales records in 2023; Deloitte Technology Fast 50 Finland 2026, Kuopio office.",
+          "source": "https://www.talentbee.io/case-study/fondion-case-study-talent-acquisition-as-a-service-helps-fondion-to-reach-its-saas-growth-goals",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fonoa is an API-first global tax automation platform for internet and other digital businesses, founded by three former Uber employees. Its APIs help companies validate tax IDs, determine and calculate the VAT, GST and other indirect taxes applying to transactions, handle e-invoicing and report transactions to tax authorities across more than 100 countries. Fonoa raised a $60 million Series B in July 2022 led by Coatue, and a $110 million Series C in May 2026 led by Headline, alongside which it acquired PwC's Indirect Tax Edge platform.",
