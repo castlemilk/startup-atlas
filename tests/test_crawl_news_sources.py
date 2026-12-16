@@ -3723,6 +3723,36 @@ ADDED_NEWSROOMS = [
     {'id': 'first-aml-news',
      'name': 'First AML',
      'url': 'https://www.firstaml.com/resources/'},
+    # One-hundred-fifty-second #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # First Resonance's blog index
+    # (www.firstresonance.io/blog) is its dated
+    # first-party index, with 9 Nov and 9 Sep
+    # 2026 entries. Fitogether's resources
+    # index (www.fitogether.com/resources) is
+    # its dated first-party index, leading with
+    # 5 Aug 2026 and 27 Oct 2025 entries.
+    # Checked and not added: First Day
+    # Entertainment and Fitbit (no website in
+    # the research file), First Person Labs
+    # (blog on 2.computer, recorded website
+    # fpl.company), Firstbase (guide/SEO blog,
+    # latest Jan 2026), Fishtail (no first-party
+    # dated index found), Fitbod (blog index
+    # cards undated, training/nutrition
+    # magazine).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'first-resonance-news',
+     'name': 'First Resonance',
+     'url': 'https://www.firstresonance.io/blog'},
+    {'id': 'fitogether-news',
+     'name': 'Fitogether',
+     'url': 'https://www.fitogether.com/resources'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
