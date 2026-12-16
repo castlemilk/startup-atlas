@@ -101335,8 +101335,74 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fixed (parking ticket app)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "fixed-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-07-24",
+          "amount": 1200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/07/24/fixed-raises-1-2-million-for-a-mobile-app-that-fights-your-parking-tickets-for-you/",
+          "note": "Oversubscribed seed; database $120K YC accelerator entry excluded as likely inside this seed.",
+          "participants": [
+            "Y Combinator",
+            "Merus Capital",
+            "Scott Banister",
+            "John Cobbs",
+            "Mark Randolph",
+            "Matt Humphries",
+            "Eric Wu",
+            "David King"
+          ]
+        },
+        {
+          "id": "fixed-seed-extension-2015",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "announced_on": "2015-02-03",
+          "amount": 650000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/02/03/fixed-the-app-that-fights-parking-tickets-raises-650k-more-and-heads-to-oakland/",
+          "note": "Additional seed; $1.8M in article is cumulative to date, not round size. Shark Tank $700K Mark Cuban deal reportedly never closed, excluded.",
+          "participants": [
+            "Slow Ventures",
+            "Structure VC",
+            "Paul Buchheit",
+            "Nas"
+          ]
+        },
+        {
+          "id": "fixed-acquisition-2016",
+          "stage": "Acquisition (Lawgix)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2016-06-15",
+          "amount_text": "Undisclosed",
+          "source": "https://www.abajournal.com/topic/practice_technology/P1230",
+          "note": "Lawgix acquired Fixed's technology (not talent), terms undisclosed; report date used.",
+          "lead_investors": [
+            "Lawgix"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by David Hegarty (CEO) and DJ Burdick (CTO).",
+          "source": "https://gazettereview.com/fixed-update-company-shark-tank/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Feb 2015 processing ~700-800 tickets/week (~$4M annual parking fines) with 20-30% contest win rate and 25% success fee.",
+          "source": "https://techcrunch.com/2015/02/03/fixed-the-app-that-fights-parking-tickets-raises-650k-more-and-heads-to-oakland/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fizz is a private, anonymous social app for college students, organised into verified campus-only communities where students post questions, memes, polls and messages under student-led moderation. It launched at Stanford and expanded to hundreds of US campuses, raising a US$12 million Series A led by NEA with Lightspeed Venture Partners participating, followed by a US$25 million Series B co-led by NEA and Owl Ventures.",
@@ -101353,9 +101419,87 @@
       ],
       "hq_country": "United States",
       "name": "Fizz (college social app)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://fizzsocial.app/"
+      "website": "https://fizzsocial.app/",
+      "funding_rounds": [
+        {
+          "id": "fizz-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-10-04",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/10/04/fizz-app-college-stanford-social/",
+          "note": "Closed Jun 2022, announced Oct 2022. Rakesh Mathur's earlier ~$750K personal investment not recorded separately (ambiguous vs seed total, double-count risk); database $5.25M seed figure excluded.",
+          "lead_investors": [
+            "Rakesh Mathur"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Octane"
+          ]
+        },
+        {
+          "id": "fizz-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-11-23",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/11/23/fizz-college-social-app-series-a/",
+          "note": "Series A led by NEA.",
+          "lead_investors": [
+            "NEA"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Rocketship VC",
+            "Owl Ventures",
+            "Smash Ventures",
+            "New Horizon"
+          ]
+        },
+        {
+          "id": "fizz-series-b-2023",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-08-10",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/08/10/insiders-bet-more-on-fizz-a-social-network-that-has-now-bubbled-up-at-80-college-campuses/",
+          "note": "Co-led Owl Ventures (~$10M) and NEA (~$12-15M); $41.5M cited is cumulative, not round size.",
+          "lead_investors": [
+            "Owl Ventures",
+            "NEA"
+          ]
+        },
+        {
+          "id": "fizz-safe-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-07-01",
+          "amount_text": "Undisclosed",
+          "source": "https://careerofbusiness.com/fizz-built-a-social-media-app-for-college-students-now-it-wants-to-graduate/",
+          "note": "SAFE/strategic investment from unnamed celebrities, creators and tech executives; $200M is valuation cap, not amount raised (undisclosed). Business Insider reporting via republication."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Stanford dropouts Teddy Solomon and Ashton Cofer; launched at Stanford Aug 2021 as Buzz.",
+          "source": "https://techcrunch.com/2022/10/04/fizz-app-college-stanford-social/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Jul 2026 reported 800+ colleges onboarded, well north of a million US users, ~half of active users daily, advertising revenue begun.",
+          "source": "https://careerofbusiness.com/fizz-built-a-social-media-app-for-college-students-now-it-wants-to-graduate/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FL0 (pronounced 'flow') is an Australian backend and developer platform — described by backer Blackbird as 'Dev Acceleration as a Service' — that lets engineers build, deploy and scale backend code with low-code building blocks, hosted infrastructure and a marketplace of prebuilt integrations. It raised a seed round led by Blackbird Ventures in 2021 and has since pivoted its positioning to an AI revenue platform: its current site describes a signal-to-revenue AI growth team that identifies and engages high-intent buyers using real-time intent data.",
@@ -101373,9 +101517,42 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "name": "FL0",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.blackbird.vc/portfolio/fl0",
-      "website": "https://fl0.com/"
+      "website": "https://fl0.com/",
+      "funding_rounds": [
+        {
+          "id": "fl0-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$11.5 million (also reported as $5.1 million first close, unverified)",
+          "source": "https://www.blackbird.vc/blog/investment-notes-fl0",
+          "note": "Blackbird-led seed Jul 2021; bare $ for Australian company, amount_text. $11.5M figure from secondary summaries, a $5.1M first-close claim unverified; database conversions excluded. No later priced round found; Blackbird still lists stage Seed.",
+          "lead_investors": [
+            "Blackbird Ventures"
+          ],
+          "participants": [
+            "Skip Capital",
+            "Jelix Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Dale Brett and Rani Adam, previously together at Willow and Tapify (acquired).",
+          "source": "https://www.blackbird.vc/blog/investment-notes-fl0",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Originally low-code backend/Dev Acceleration platform; by 2026 pivoted to AI revenue-intelligence for B2B intent signals, no disclosed customers/revenue.",
+          "source": "https://www.fl0.com/blog/fl0-vs-clearbit-hubspot-breeze-intelligence-identity-resolution-platform-comparison-2026",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flagship, formerly known as Vitrine, is a creator-commerce platform that lets creators launch online boutiques featuring products from brand partners, and later pivoted to Radar, an AI tool helping brands find and vet creators. Index Ventures and Sequoia co-led its seed round. Flagship shut down its marketplace in July 2025, and Radar by Flagship was reportedly acquihired by Shopify in late 2025.",
@@ -101969,9 +102146,79 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Fleek (fashion marketplace)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://joinfleek.com"
+      "website": "https://joinfleek.com",
+      "funding_rounds": [
+        {
+          "id": "fleek-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-11-12",
+          "amount_text": "$5.6 million",
+          "source": "https://techcrunch.com/2024/11/12/fleek-a-marketplace-for-wholesale-second-hand-clothes-sews-up-20m/",
+          "note": "Seed closed earlier, announced with Series A Nov 2024; bare $ for London company, amount_text (BusinessCloud: GBP 4.7M). Database YC $125K entry excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "fleek-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-11-12",
+          "amount_text": "$14.8 million",
+          "source": "https://techcrunch.com/2024/11/12/fleek-a-marketplace-for-wholesale-second-hand-clothes-sews-up-20m/",
+          "note": "Bare $ for London company, amount_text (BusinessCloud: GBP 12.3M); $20.4M headline is seed + Series A combined.",
+          "lead_investors": [
+            "HV Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Y Combinator",
+            "Harley Finkelstein",
+            "Maria Raga",
+            "Sean Plaice"
+          ]
+        },
+        {
+          "id": "fleek-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-07-08",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://fashionunited.uk/news/business/fleek-secures-funding-to-drive-second-hand-fashion-supply-chain/2026070889065",
+          "note": "Explicit US$25M; $45M cited is cumulative total.",
+          "lead_investors": [
+            "Burda Principal Investments"
+          ],
+          "participants": [
+            "eBay",
+            "FJ Labs",
+            "H14",
+            "Andreessen Horowitz",
+            "HV Capital",
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in London in 2021 by Abhi Arora (CEO) and Sanket Agarwal (CTO).",
+          "source": "https://www.burdaprincipalinvestments.com/2026/07/13/bpi-invests-in-fleek/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Jul 2026, 2,000+ suppliers/graders connected with 50,000+ retailers/resellers across 100+ countries (Nov 2024: ~10,000 resellers, 70 countries).",
+          "source": "https://www.burdaprincipalinvestments.com/2026/07/13/bpi-invests-in-fleek/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fleet Space Technologies is an Australian space exploration company whose ExoSphere platform combines its own satellite network, wireless geophysical sensors, 3D multiphysics and AI to image mineral systems in real time and accelerate critical-mineral discovery for mining customers including Rio Tinto, Barrick Gold and Gold Fields. Founded in Adelaide in 2015 as a satellite-IoT connectivity company, it has since focused on end-to-end mineral exploration. Blackbird Ventures has backed it since 2017, and its December 2024 Series D round was led by Teachers' Venture Growth.",
@@ -102162,9 +102409,37 @@
       ],
       "hq_country": "France",
       "name": "Fleex",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.hexa.com/companies/fleex",
-      "website": "https://fleex.com"
+      "website": "https://fleex.com",
+      "funding_rounds": [
+        {
+          "id": "fleex-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-03-09",
+          "amount": 1700000,
+          "currency": "EUR",
+          "source": "https://techcrunch.com/2021/03/09/fleex-lets-you-allocate-a-monthly-budget-for-work-from-home-equipment/",
+          "note": "Explicit EUR 1.7M (also reported $2M); joined eFounders studio, investors not named in press. Database Seed-II/total/investor lists and unverified EUR 10M Series A aggregator claim excluded. Not the 2013 language-learning Fleex."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched with eFounders (now Hexa) studio after it partnered with two entrepreneurs in late 2020; founder names not disclosed in primary coverage found.",
+          "source": "https://media.hexa.com/p/be-opportunistic-",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At seed announcement early customers included Swile, Back Market and Shine, averaging EUR 55 per employee per month for home-office equipment.",
+          "source": "https://techcrunch.com/2021/03/09/fleex-lets-you-allocate-a-monthly-budget-for-work-from-home-equipment/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flexity is a South Korean cloud-based software company whose AI automated preliminary architectural design platform helps developers, architects, construction companies and asset managers analyse and visualise the development potential of real estate sites in South Korea. It automatically analyses a parcel's building regulations, topography, parking requirements and floor plans to generate and compare multiple development scenarios in 3D, with projected profitability and detailed feasibility reports, supporting early decision-making in architectural and real estate development projects.",
@@ -102380,9 +102655,55 @@
       "hq_city": "Santa Monica",
       "hq_country": "United States",
       "name": "FlickPlay",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://flickplay.co"
+      "website": "https://flickplay.co",
+      "funding_rounds": [
+        {
+          "id": "flickplay-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://digiday.com/media/pokemon-go-style-flickplay-is-here-to-bring-digital-collectibles-to-retailers/",
+          "note": "Reported Dec 2021; databases mislabel as Series A. Database $1.28M seed/total/accelerator rows excluded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Abstract VC"
+          ],
+          "participants": [
+            "The Sandbox"
+          ]
+        },
+        {
+          "id": "flickplay-strategic-2023",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-11-28",
+          "amount_text": "Undisclosed",
+          "source": "https://gamesbeat.com/bandai-namco-invests-in-more-u-s-game-startups/",
+          "note": "Bandai Namco Entertainment 021 Fund invested in seed round, amount undisclosed; database $5M framing conflates 2021 seed. Disney Accelerator 2022 selection not a round.",
+          "participants": [
+            "Bandai Namco Entertainment 021 Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2019 by Pierina Merino, founder/CEO.",
+          "source": "https://gamesbeat.com/bandai-namco-invests-in-more-u-s-game-startups/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "In 2022 users across three dozen US cities, 20 employees, more than 50 NFT collections on waitlist.",
+          "source": "https://blockworks.com/news/flickplay-pierina-merino-on-social-utility-in-a-web3-world",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FlightCar was a San Francisco peer-to-peer airport car-sharing company. Travellers leaving their cars at FlightCar stations near airports received free parking, a car wash and payment when their car was rented, while arriving travellers could rent those cars at below conventional airport rental rates. It launched its first service near San Francisco International Airport in February 2013, went through Y Combinator's Winter 2013 batch and expanded to as many as 17 airport locations. On 14 July 2016 FlightCar closed all twelve of its remaining stations and sold its technology platform to Mercedes-Benz Research & Development North America for undisclosed terms.",
@@ -102523,9 +102844,43 @@
       "hq_city": "Boulder",
       "hq_country": "United States",
       "name": "Flightfox",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://flightfox.com"
+      "website": "https://flightfox.com",
+      "funding_rounds": [
+        {
+          "id": "flightfox-angel-2012",
+          "stage": "Angel",
+          "stage_normalised": "Angel",
+          "announced_on": "2012-05-29",
+          "amount_text": "$800,000",
+          "source": "https://techcrunch.com/2012/05/29/crowdsourced-flight-finder-flightfox-grabs-800k-in-angel-funding-joins-ycs-latest-batch/",
+          "note": "Angel funding joining YC S12; bare $ for Australian-founded company, amount_text. No later press-verifiable round; database totals/$125K seed excluded.",
+          "participants": [
+            "Y Combinator",
+            "500 Startups",
+            "Kevin Laws",
+            "Matt Dickinson",
+            "Mick Liubinskas"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Lauren McLeod and Todd Sullivan, previously ran and sold Globetrooper; relocated Australia to San Francisco for YC.",
+          "source": "https://techcrunch.com/2012/05/29/crowdsourced-flight-finder-flightfox-grabs-800k-in-angel-funding-joins-ycs-latest-batch/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "YC lists Flightfox active (S2012, Boulder CO, 25 employees); founder-linked YC page claims revenue over $22M annually (conflicting $25M figure, founder-claimed).",
+          "source": "https://www.ycombinator.com/companies/humoniq",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flink was a Mexican consumer investment platform (legal entity Miflink S.A.P.I. de C.V.) that let Mexican retail investors buy fractional shares of US-listed companies and ETFs from as little as US$1 with no commissions, aiming to democratise access to capital markets in a country where very few people held brokerage accounts. It launched its app in 2018 with a wallet and Mastercard debit card, added brokerage in 2020, passed 1.6 million users, and raised a US$57 million Series B led by Lightspeed Venture Partners in August 2021. In May 2022 it agreed to buy the Mexican brokerage Vifaru Casa de Bolsa, and in November 2023 Webull acquired all of Flink's outstanding shares (including Vifaru) for undisclosed terms; the Flink brand was rebranded to Webull in Mexico in April 2025. It is the Mexican fintech Flink, not the German grocery-delivery company of the same name.",
@@ -102636,9 +102991,49 @@
       "hq_city": "Oakland",
       "hq_country": "United States",
       "name": "Flip (sneaker marketplace)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://justflip.com/"
+      "website": "https://justflip.com/",
+      "funding_rounds": [
+        {
+          "id": "flip-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.nylon.com/articles/nylon-guys-kemar-newell-september-2017",
+          "note": "YC W2015 plus unnamed Google director investment, amount undisclosed; got FLIP through beta to App Store by Mar 2016. Database pre-seed/Base Ventures splits excluded. Not the 2019 LA social-commerce Flip.",
+          "participants": [
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "flip-investment-2017",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.nylon.com/articles/nylon-guys-kemar-newell-september-2017",
+          "note": "Lightspeed investment after Planet of the Apps appearance, amount/stage undisclosed; database $300K/co-investor excluded.",
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 8 Feb 2014 by Kemar Newell, former Google/Apple engineer, founder/CEO.",
+          "source": "https://hypebeast.com/2016/5/kemar-newell-flip-ceo-interview",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Mar 2016 mobile-only iOS marketplace held upward of 15,000 sneakers, guaranteeing sale within 90 minutes.",
+          "source": "https://www.digitaltrends.com/phones/flip-sneaker-resale-marketplace/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flipboard is a news aggregator and social magazine company whose app and website curate articles, video, podcasts and social content from publishers and the open social web into personalised, magazine-style feeds organised by topic. It launched for the iPad in July 2010 as the first 'social magazine', was an early Index Ventures and Kleiner Perkins investment, and from December 2023 began federating with the open social web via ActivityPub. In December 2024 Flipboard itself launched Surf, a social browser and feed reader for the fediverse — Surf is Flipboard's own product, not an acquirer, and Flipboard remains an independent company.",
@@ -102870,8 +103265,132 @@
       "hq_city": "Boston",
       "hq_country": "United States",
       "name": "Flipside Crypto",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.coinbase.com/ventures/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.coinbase.com/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "flipside-crypto-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-03-28",
+          "amount": 3400000,
+          "currency": "USD",
+          "source": "https://www.prweb.com/releases/flipside_crypto_closes_3_4_million_in_venture_funding_from_true_ventures_the_chernin_group_and_resolute/prweb15365565.htm",
+          "note": "Seed venture funding led by True Ventures.",
+          "lead_investors": [
+            "True Ventures"
+          ],
+          "participants": [
+            "The Chernin Group",
+            "Resolute Ventures",
+            "Boston Seed Capital",
+            "Converge",
+            "Founder Collective"
+          ]
+        },
+        {
+          "id": "flipside-crypto-seed-extension-2018",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-11-29",
+          "amount_text": "~$1.1 million increment ($4.5 million raised to date)",
+          "source": "https://www.coindesk.com/markets/2018/11/29/coinbase-dcg-join-45-million-seed-round-for-crypto-evaluation-startup",
+          "note": "$4.5M headline is cumulative to date; increment ~$1.1M over March $3.4M recorded as amount_text.",
+          "lead_investors": [
+            "Coinbase Ventures",
+            "Digital Currency Group"
+          ],
+          "participants": [
+            "True Ventures",
+            "Castle Island Ventures",
+            "Boston Seed Capital",
+            "Jeff Parker"
+          ]
+        },
+        {
+          "id": "flipside-crypto-series-seed-prime-2019",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-09-24",
+          "amount": 7100000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/flipside-crypto-raises-7-1-million-in-venture-funding-led-by-galaxy-digital-ventures-300924054.html?tc=eml_cleartime",
+          "note": "Series Seed Prime; brought total to $11.6M.",
+          "lead_investors": [
+            "Galaxy Digital Ventures"
+          ],
+          "participants": [
+            "Collaborative Fund",
+            "CMT Digital",
+            "Avon Ventures",
+            "True Ventures",
+            "Founder Collective",
+            "Digital Currency Group",
+            "Castle Island Ventures",
+            "Boston Seed Capital"
+          ]
+        },
+        {
+          "id": "flipside-crypto-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-04-19",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2022-04-19-blockchain-analytics-company-flipside-crypto-raises-50-million-142018",
+          "note": "Series A at reported $350M valuation. Database 2025/2026 rounds and totals excluded.",
+          "lead_investors": [
+            "Republic Capital"
+          ],
+          "participants": [
+            "True Ventures",
+            "Galaxy Digital",
+            "Terra",
+            "Dapper Labs",
+            "M13",
+            "Blockchain Coinvestors",
+            "Collab+Currency",
+            "HashKey Capital",
+            "Avon Ventures",
+            "Lightshed Ventures",
+            "Resolute Ventures",
+            "Boston Seed Capital",
+            "Converge",
+            "Hutt Capital",
+            "Gaingels",
+            "Commerce Ventures",
+            "Quiet Capital",
+            "Tribe Capital"
+          ]
+        },
+        {
+          "id": "flipside-crypto-sale-2026",
+          "stage": "Acquisition (Deloitte)",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://cryptobriefing.com/deloitte-launches-edisyl-flipside-crypto-ai/",
+          "note": "Remaining AI business acquired by Deloitte (D71 Ventures), completed Jul 2026, relaunched as Edisyl, terms undisclosed; blockchain data business separately sold May 2026 (buyer naming conflict SonarX/Sonaverse in reports).",
+          "lead_investors": [
+            "Deloitte"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Boston in 2017 by Dave Balter (CEO), Jim Myers and Eric Stone.",
+          "source": "https://www.privateequityinternational.com/institution-profiles/digital-currency-group-related-news-page-3.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Series A 66 employees and 30,000 analyst bounties in Mar 2022; bounty program hit 150,000 submissions by Aug 2022.",
+          "source": "https://builtin.com/articles/flipside-crypto-raises-50m-hiring",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flixster was an American social movie website and app company, based in San Francisco, that let users discover movies, watch trailers, rate films and share ratings and reviews with friends. It acquired the review site Rotten Tomatoes in January 2010. Warner Bros. Home Entertainment Group acquired Flixster in May 2011, and in February 2016 Fandango acquired Flixster, including Rotten Tomatoes. The Flixster service was wound down in the US in February 2018 and internationally in October 2019.",
@@ -103346,8 +103865,39 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Floobits",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "floobits-accelerator-2013",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2013-07-30",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2013/07/30/floobits-debuts-remote-pair-programming-tool-where-you-can-collaborate-in-your-favorite-native-editor/",
+          "note": "YC S2013; at launch no outside funding beyond YC backing and YC VC funds, amount undisclosed. Database $150K/$120K figures conflict and excluded; no later verifiable round.",
+          "participants": [
+            "Y Combinator",
+            "YC VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded Feb 2013 by former Rackspace engineers Geoff Greer and Matt Kaniaris.",
+          "source": "https://techcrunch.com/2013/07/30/floobits-debuts-remote-pair-programming-tool-where-you-can-collaborate-in-your-favorite-native-editor/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "7,000 users at Demo Day 2013 averaging ~8 hours/day, handful of paying users; YC listings now show inactive, team of 2.",
+          "source": "https://www.ycombinator.com/companies/floobits",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FloQast is an American accounting software company whose cloud platform provides accounting workflow automation for corporate accounting and finance teams, covering financial close management, account reconciliations, compliance and, more recently, AI agents for accounting work. It was founded by former corporate accountants together with a software engineer, and Sapphire Ventures is an investor. This single record merges the two harvest leads floqast and floqast-new, which are the same company.",
@@ -103543,9 +104093,74 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "FLORA",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://flora.ai"
+      "website": "https://flora.ai",
+      "funding_rounds": [
+        {
+          "id": "flora-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://flora.ai/blog/flora-raises-6-5m-to-build-the-world-s-most-powerful-creative-tool",
+          "note": "Seed announced May 2025, led by Hanabi Capital.",
+          "lead_investors": [
+            "Hanabi Capital"
+          ],
+          "participants": [
+            "Menlo Ventures",
+            "Justin Kan",
+            "Gabe Whaley",
+            "Company Ventures",
+            "Alumni Ventures",
+            "a16z Games",
+            "Long Journey VC",
+            "Embedding VC"
+          ]
+        },
+        {
+          "id": "flora-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-01-27",
+          "amount": 42000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2026/01/27/node-based-design-tool-flora-raises-42m-from-redpoint-ventures/",
+          "note": "Series A; stated $52M total exceeds seed + Series A by $3.5M (prior capital undescribed, no round invented); database tranches excluded.",
+          "lead_investors": [
+            "Redpoint Ventures"
+          ],
+          "participants": [
+            "Guillermo Rauch",
+            "Justin Kan",
+            "Emery Wells",
+            "Hanabi Capital",
+            "Menlo Ventures",
+            "a16z Speedrun",
+            "Long Journey Ventures",
+            "Cyan Banister",
+            "Factorial Capital",
+            "Gabe Whaley"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2024 in Brooklyn by Weber Wong (founder/CEO, ex-Menlo Ventures) with Alex Li as co-founder.",
+          "source": "https://techcrunch.com/2026/01/27/node-based-design-tool-flora-raises-42m-from-redpoint-ventures/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched publicly Feb 2025, hundreds of thousands of signups within three months; by Jan 2026 used by designers at Alibaba, Brex, Pentagram and Lionsgate, 25 employees.",
+          "source": "https://www.upstartsmedia.com/p/flora-raises-6-million-ai-creatives",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flossy is an American dental-technology company. It was founded as a pay-as-you-go dental care platform that connected patients without dental insurance to dentists at discounted, transparent prices, and has since pivoted to an AI workforce platform for dental practices and dental service organisations, whose AI agents (including its Fiona agent) handle patient calls, scheduling, insurance verification and reactivation. Slow Ventures led its seed round.",
@@ -103563,9 +104178,71 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Flossy",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://slow.co/portfolio",
-      "website": "https://flossy.com"
+      "website": "https://flossy.com",
+      "funding_rounds": [
+        {
+          "id": "flossy-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "~$3 million",
+          "source": "https://founderpath.com/resources/miles-beckett-flossy-ai-receptionist-dental-pivot/watch",
+          "note": "Founder-recalled ~$3M seed closed as pandemic hit; approximate, amount_text. Database precise figure/lead excluded."
+        },
+        {
+          "id": "flossy-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-08-18",
+          "amount": 14700000,
+          "currency": "USD",
+          "source": "https://www.latechwatch.com/2022/08/flossy-affordable-dental-care-platform-miles-beckett/",
+          "note": "Series A bringing total venture funding to $17.8M.",
+          "lead_investors": [
+            "TTV Capital"
+          ],
+          "participants": [
+            "Slow Ventures",
+            "8VC",
+            "Clocktower Technology Ventures",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "flossy-strategic-2024",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-05-06",
+          "amount_text": "Undisclosed",
+          "source": "https://www.dentistrytoday.com/flossy-secures-major-investment-from-forecast-labs-to-expand-affordable-dental-care-reach/",
+          "note": "Strategic equity round led by Forecast Labs, amount undisclosed; database $3.5M size and later rounds/debt excluded. Founder says more raised post-pivot, unspecified.",
+          "lead_investors": [
+            "Forecast Labs"
+          ],
+          "participants": [
+            "TTV Capital",
+            "The Family Fund",
+            "B Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2020 by Miles Beckett (co-founder/CEO) and Steve Seigel.",
+          "source": "https://ideas.everywhere.vc/p/flossy-miles-beckett-founders-everywhere",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Pay-as-you-go dental plan in seven states by May 2024; pivoted to Fiona AI dental receptionist, founder-reported ~$3-4M ARR Apr 2026 growing 60-70% month over month.",
+          "source": "https://www.dentistrytoday.com/flossy-secures-major-investment-from-forecast-labs-to-expand-affordable-dental-care-reach/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flow is an American residential real estate company founded by Adam Neumann, the co-founder and former CEO of WeWork. It owns, operates and manages branded, community-focused apartment communities in US cities including Miami, Fort Lauderdale, Atlanta and Nashville, and in Riyadh, Saudi Arabia, layering hospitality, resident services and technology onto rental housing. Andreessen Horowitz invested $350 million in the company in August 2022, at the time its largest single check (that round size is a funding amount, not a valuation).",
