@@ -3591,6 +3591,31 @@ ADDED_NEWSROOMS = [
     {'id': 'federato-news',
      'name': 'Federato',
      'url': 'https://www.federato.ai/blog'},
+    # One-hundred-forty-seventh #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Feedzai's press-releases index
+    # (feedzai.com/press-releases/) is its
+    # dated first-party index, leading with
+    # 8 Oct and 24 Sep 2026 entries (its blog
+    # index cards are undated). Felt's blog
+    # index (felt.com/blog) is its dated
+    # first-party index, leading with 13 Oct
+    # 2026 entries. Checked and not added:
+    # FeedBurner and Fei Labs (no website in
+    # the research file), Feedplan, Feeld and
+    # Felk (no first-party dated index found).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'feedzai-news',
+     'name': 'Feedzai',
+     'url': 'https://www.feedzai.com/press-releases/'},
+    {'id': 'felt-news',
+     'name': 'Felt',
+     'url': 'https://felt.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
