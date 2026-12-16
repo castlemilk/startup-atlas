@@ -3554,6 +3554,43 @@ ADDED_NEWSROOMS = [
     {'id': 'fanatics-news',
      'name': 'Fanatics',
      'url': 'https://www.fanaticsinc.com/media-room'},
+    # One-hundred-forty-sixth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Farther's resources index
+    # (farther.com/resources) is its dated
+    # first-party index, leading with 11 and
+    # 9 Dec 2026 entries. Federato's blog
+    # index (federato.ai/blog) is its dated
+    # first-party index, leading with 23 and
+    # 19 Nov 2026 entries. Checked and not
+    # added: FanCraze (blog index cards dated
+    # month/day only, no year), Fanhouse,
+    # Farcaster, Fashionara and Fathom (AI
+    # meeting notetaker) (no website in the
+    # research file), Fantom Foundation (blog
+    # migrated to Sonic Labs, no longer in
+    # use), Faraday Loop and Faraway (no
+    # first-party dated index found),
+    # FarmRaise (blog index shows no dated
+    # entries in fetched text), Fashivly and
+    # Feathery (blog index cards undated),
+    # Fathom (medical coding) (insights index
+    # mixes third-party in-the-news coverage),
+    # Favorited (support centre only), Fearn
+    # (patent news about other companies, not
+    # issuer news). Candidates from these
+    # sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier
+    # tests.
+    {'id': 'farther-news',
+     'name': 'Farther',
+     'url': 'https://www.farther.com/resources'},
+    {'id': 'federato-news',
+     'name': 'Federato',
+     'url': 'https://www.federato.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
