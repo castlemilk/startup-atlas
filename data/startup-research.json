@@ -100187,8 +100187,84 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Flixster",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "flixster-series-a-2007",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2007-01-31",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2007/01/31/flixster-closes-very-competitive-financing-round/",
+          "note": "Reported as '$2 million or possibly less'; Series A label inferred from later Series B; cumulative venture $7M with Series B.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Angel investors"
+          ]
+        },
+        {
+          "id": "flixster-series-b-2008",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2008-04-01",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/02/08/flixster-gets-a-thumbs-up-from-investors-raises-12-5-million/",
+          "note": "Retrospectively described as $5M Series B in April 2008; month-only placeholder date; lead not verified in press (database lead excluded). The Feb 2010 $12.5M was stock issued for the Rotten Tomatoes acquisition, not new funding, and is not recorded.",
+          "participants": [
+            "Pinnacle Ventures",
+            "Lightspeed Venture Partners",
+            "Reid Hoffman"
+          ]
+        },
+        {
+          "id": "flixster-acquisition-warner-2011",
+          "stage": "Acquisition by Warner Bros. Home Entertainment Group",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2011-05-04",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2011/05/04/warner-bros-acquires-social-movie-site-flixster-and-rotten-tomatoes/",
+          "note": "Included Rotten Tomatoes; terms undisclosed (reported $60-90M discussion valuation not recorded as price).",
+          "lead_investors": [
+            "Warner Bros. Home Entertainment Group"
+          ]
+        },
+        {
+          "id": "flixster-acquisition-fandango-2016",
+          "stage": "Acquisition by Fandango",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2016-02-17",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2016/02/17/fandango-buys-flixster-rotten-tomatoes/",
+          "note": "Acquired with Rotten Tomatoes from Warner Bros. Entertainment, which took a minority stake in Fandango; Flixster Video excluded; terms undisclosed.",
+          "lead_investors": [
+            "Fandango"
+          ],
+          "participants": [
+            "Warner Bros. Entertainment"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Francisco in 2006 by Joe Greenstein and Saran Chari.",
+          "source": "https://allthingsd.com/20091214/exclusive-myspace-eyes-flixster-for-acquisition/index.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "More than 20 million monthly users by January 2010; combined Flixster/Rotten Tomatoes reach estimated at 30 million monthly visitors.",
+          "source": "https://editorial.rottentomatoes.com/article/rotten-tomatoes-is-joining-forces-with-flixster",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flock Safety (which now brands itself simply as Flock) is an American public-safety technology company that builds a connected platform of automated license-plate-recognition cameras, video cameras, audio detection and drone-as-first-responder systems, together with its FlockOS investigative software, used by law enforcement agencies, schools, businesses and neighbourhoods in thousands of US communities. Andreessen Horowitz is an investor, having led its 2021 Series D round.",
@@ -100383,9 +100459,93 @@
       "hq_city": "Denver",
       "hq_country": "United States",
       "name": "Flock Homes",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://flockhomes.com"
+      "website": "https://flockhomes.com",
+      "funding_rounds": [
+        {
+          "id": "flock-homes-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-03-01",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://www.awesomefintech.com/blog/oz0n0kyv2q/real-estate-startup-flock-homes-raised-series-a-round-of-26m/",
+          "note": "Co-led seed, March 2021; month-only placeholder date.",
+          "lead_investors": [
+            "Primary Venture Partners",
+            "Susa Ventures",
+            "BoxGroup"
+          ]
+        },
+        {
+          "id": "flock-homes-strategic-redwood-2021",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-10-06",
+          "amount_text": "Undisclosed",
+          "source": "https://www.sec.gov/Archives/edgar/data/930236/000110465921123663/tm2129325d2_ex99-1.htm",
+          "note": "Redwood Trust (via RWT Horizons) investment; size and whether part of a broader round undisclosed.",
+          "lead_investors": [
+            "Redwood Trust"
+          ]
+        },
+        {
+          "id": "flock-homes-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-24",
+          "amount": 26000000,
+          "currency": "USD",
+          "source": "https://coverager.com/flock-homes-raises-26-million/",
+          "note": "Cumulative reported equity $32.5M excluding the undisclosed Redwood investment if incremental.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "1Sharpe Ventures",
+            "Human Capital",
+            "Susa Ventures",
+            "Primary Venture Partners",
+            "BoxGroup"
+          ]
+        },
+        {
+          "id": "flock-homes-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-05-14",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2025051411/flock-raises-20-million-series-b-to-fuel-expansion-into-new-real-estate-asset-classes/",
+          "note": "Company-announced $20M (database figures ~$21.7M excluded).",
+          "lead_investors": [
+            "Renegade Partners"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Primary Venture Partners",
+            "Susa Ventures",
+            "1Sharpe Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Ari Rubin (CEO); went live in May 2021 with four Denver homes.",
+          "source": "https://www.awesomefintech.com/blog/oz0n0kyv2q/real-estate-startup-flock-homes-raised-series-a-round-of-26m/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By May 2025 managed more than 860 homes across 17 US states, nearly $200 million in real-estate value.",
+          "source": "https://www.vcaonline.com/news/2025051411/flock-raises-20-million-series-b-to-fuel-expansion-into-new-real-estate-asset-classes/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flockjay is an American sales-enablement software company whose AI-driven platform combines learning and content management with coaching for sales teams, helping reps ramp faster and share best practices. It began in 2019 as an online sales academy that trained people from non-traditional backgrounds for tech sales jobs through a 12-week programme, before pivoting in 2021 to a B2B SaaS platform for sales teams. Lightspeed led its 2019 seed round.",
@@ -100893,9 +101053,132 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Flurry",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.usv.com/companies/",
-      "website": "https://www.flurry.com"
+      "website": "https://www.flurry.com",
+      "funding_rounds": [
+        {
+          "id": "flurry-series-a-2007",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2007-03-01",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.mediapost.com/publications/article/120429/mobile-apps-provider-flurry-poised-for-growth.html",
+          "note": "First round per press; March 2007 date is database-derived, month-only placeholder; larger database Series A totals excluded.",
+          "participants": [
+            "Draper Fisher Jurvetson",
+            "Borealis Ventures"
+          ]
+        },
+        {
+          "id": "flurry-series-b-2010",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2010-01-12",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/flurry-raises-7-million-series-b-to-accelerate-mobile-analytics-firms-rapid-growth-81217327.html",
+          "note": "Announced shortly after merger with Pinch Media.",
+          "lead_investors": [
+            "InterWest Partners"
+          ],
+          "participants": [
+            "Draper Fisher Jurvetson",
+            "Union Square Ventures",
+            "First Round Capital",
+            "Draper Richards"
+          ]
+        },
+        {
+          "id": "flurry-series-c-2010",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2010-12-07",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.digitalcommerce360.com/2010/12/13/flurry-raises-15m-series-c-funding/",
+          "note": "Company announcement 7 Dec 2010.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "Draper Fisher Jurvetson",
+            "InterWest Partners",
+            "First Round Capital",
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "flurry-series-d-2012",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2012-11-02",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20121102/investors-plug-another-25-million-into-ipo-bound-flurry/?refzone=topics_entertainment",
+          "note": "Cumulative stated $51.6M; small gap vs summed rounded rounds reflects earlier issuances/rounding.",
+          "lead_investors": [
+            "Crosslink Capital"
+          ],
+          "participants": [
+            "Menlo Ventures",
+            "Draper Fisher Jurvetson",
+            "InterWest Partners",
+            "Union Square Ventures",
+            "First Round Capital",
+            "Draper Richards"
+          ]
+        },
+        {
+          "id": "flurry-venture-2013",
+          "stage": "Venture round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2013-12-06",
+          "amount": 12500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/12/06/flurry-funding/",
+          "note": "SEC filing, investors undisclosed; cumulative stated $62.5M; database Series E label not verified in press and not used."
+        },
+        {
+          "id": "flurry-debt-2014",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "announced_on": "2014-05-01",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.fastcompany.com/3033384/why-yahoo-acquired-flurry-in-plain-speak",
+          "note": "$10M debt reported shortly before Yahoo acquisition; May 2014 date database-derived, month-only placeholder; lender undisclosed."
+        },
+        {
+          "id": "flurry-acquisition-yahoo-2014",
+          "stage": "Acquisition by Yahoo",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2014-07-21",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2014/07/21/yahoo-is-buying-mobile-analytics-firm-flurry-for-north-of-200m/",
+          "note": "Terms undisclosed; reported ~$200-300M range not recorded as price.",
+          "lead_investors": [
+            "Yahoo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched in 2005 by Sean Byrnes, Dan Scholnick and Gabriel Vanrenen.",
+          "source": "https://en.wikipedia.org/wiki/Flurry_(company)",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "December 2013: 400,000 apps used its analytics, 125,000 developers, activity tracked from 1.2 billion smartphones and tablets.",
+          "source": "https://techcrunch.com/2013/12/06/flurry-funding/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flutter was a gesture-recognition startup whose software let users control media applications such as iTunes, Spotify, Netflix and YouTube with hand gestures detected through a standard webcam, without dedicated hardware. A Y Combinator Winter 2012 company, it raised a US$1.4 million seed round in June 2012 from Andreessen Horowitz, NEA and Spring Ventures. Google acquired Flutter in October 2013; the deal terms were not disclosed, though TechCrunch reported a price of around US$40 million.",
@@ -101092,9 +101375,151 @@
       "hq_city": "Bellevue",
       "hq_country": "United States",
       "name": "Flyhomes",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://flyhomes.com/"
+      "website": "https://flyhomes.com/",
+      "funding_rounds": [
+        {
+          "id": "flyhomes-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-10-05",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/flyhomes-raises-4mm-in-capital-including-2mm-series-a-venture-round-300531333.html",
+          "note": "$2M seed equity within combined $4M announcement; $2M debt recorded separately.",
+          "lead_investors": [
+            "Mark Vadon"
+          ],
+          "participants": [
+            "Pritzker Group Venture Capital",
+            "Al Goldstein"
+          ]
+        },
+        {
+          "id": "flyhomes-debt-2017",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "announced_on": "2017-10-05",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/flyhomes-raises-4mm-in-capital-including-2mm-series-a-venture-round-300531333.html",
+          "note": "Debt portion of combined $4M announcement; lender undisclosed."
+        },
+        {
+          "id": "flyhomes-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-05-31",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2018/flyhomes-lands-17m-purchase-homes-directly-buyers-battling-cash-offers-hot-housing-markets/",
+          "note": "Series A label from contemporary reporting/round sequence.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Shasta Ventures",
+            "Mark Vadon"
+          ]
+        },
+        {
+          "id": "flyhomes-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-08-15",
+          "amount": 21000000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2019/amid-field-giants-seattle-startup-flyhomes-raises-141m-debt-equity-disrupt-home-buying/",
+          "note": "Equity portion of combined $141M announcement; $120M debt separate; cumulative lifetime equity then $40M.",
+          "lead_investors": [
+            "Canvas Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "flyhomes-debt-2019",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "announced_on": "2019-08-15",
+          "amount": 120000000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2019/amid-field-giants-seattle-startup-flyhomes-raises-141m-debt-equity-disrupt-home-buying/",
+          "note": "Debt portion of combined $141M announcement; multiple lenders including Genesis Capital originating for Goldman Sachs Bank USA.",
+          "participants": [
+            "Genesis Capital",
+            "Goldman Sachs Bank USA"
+          ]
+        },
+        {
+          "id": "flyhomes-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-06-10",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/real-estate-property-tech/flyhomes-raises-150m-to-streamline-homebuying/",
+          "note": "Increment only.",
+          "lead_investors": [
+            "Norwest Venture Partners",
+            "Battery Ventures"
+          ],
+          "participants": [
+            "Fifth Wall",
+            "Camber Creek",
+            "Andreessen Horowitz",
+            "Canvas Ventures",
+            "Balyasny Asset Management",
+            "Spencer Rascoff"
+          ]
+        },
+        {
+          "id": "flyhomes-series-d-2025",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2025-07-30",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2025/flyhomes-raises-15m-as-seattle-startup-pivots-real-estate-business-to-buy-before-you-sell-model/",
+          "note": "Existing backers, no lead named; cumulative equity stated $208M. July 2025 consumer tech asset sale to The Real Brokerage is not a funding round.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Norwest Venture Partners",
+            "Canvas Ventures",
+            "Camber Creek",
+            "Al Goldstein",
+            "Mark Vadon"
+          ]
+        },
+        {
+          "id": "flyhomes-debt-warehouse-2025",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "announced_on": "2025-07-30",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2025/flyhomes-raises-15m-as-seattle-startup-pivots-real-estate-business-to-buy-before-you-sell-model/",
+          "note": "Secured warehouse lending facility capacity to support loan originations; not equity and may not be fully drawn."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Tushar Garg and Stephen Lane, who met in business school; launched 2016.",
+          "source": "https://news.crunchbase.com/real-estate-property-tech/flyhomes-raises-150m-to-streamline-homebuying/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "More than $7 billion in real-estate transactions facilitated by July 2025.",
+          "source": "https://www.geekwire.com/2025/flyhomes-raises-15m-as-seattle-startup-pivots-real-estate-business-to-buy-before-you-sell-model/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flyway Health runs autonomous AI agents across healthcare claims and other life-sciences data to answer commercial questions for pharmaceutical teams, surfacing signals such as shifting prescriber dynamics, gross-to-net drift and payer coverage changes. Its system encodes common data pitfalls so findings hold up under validation before delivery. The company says it supported four product launches in its first six months and has raised roughly $4M, backed by Pear VC.",
@@ -101206,8 +101631,109 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fond (formerly AnyPerk)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "fond-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-03-11",
+          "amount": 1400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/03/11/anyperk-raises-1-4m-from-digital-garage-and-others-to-help-startups-offer-perks-to-employees/",
+          "note": "As AnyPerk; counted within seed capital.",
+          "participants": [
+            "Digital Garage",
+            "Ben Lewis",
+            "Michael Liou",
+            "CyberAgent Ventures",
+            "Shogo Kawada"
+          ]
+        },
+        {
+          "id": "fond-seed-extension-2014",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-06-23",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/06/23/anyperk-seed-funding/",
+          "note": "Additional seed; total seed capital $4.5M; prior investors included Andreessen Horowitz, SV Angel, Y Combinator.",
+          "participants": [
+            "Vegas Tech Fund",
+            "Tien Tzuo",
+            "VaynerRSE",
+            "CyberAgent",
+            "Digital Garage"
+          ]
+        },
+        {
+          "id": "fond-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-02-02",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/02/02/anyperk-a-platform-for-delivering-perks-to-employees-raises-8-5m-in-series-a-funding/",
+          "note": "Cumulative over $13M.",
+          "lead_investors": [
+            "DCM Ventures"
+          ],
+          "participants": [
+            "Digital Garage"
+          ]
+        },
+        {
+          "id": "fond-series-a1-2016",
+          "stage": "Series A-1",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-09-28",
+          "amount": 11500000,
+          "currency": "USD",
+          "source": "https://www.socoit.com/post/497662/anyperk-closes-11-5-million-series-a-1-round-to-build-upon-employee-happiness.html/",
+          "note": "Closed 1 Jul 2016; total Series A $20M, cumulative $24.5M; databases mislabel as Series B.",
+          "participants": [
+            "DCM Ventures",
+            "Nissay Capital",
+            "CyberAgent",
+            "Itochu Technology Ventures",
+            "GMO Venture Partners"
+          ]
+        },
+        {
+          "id": "fond-acquisition-reward-gateway-2023",
+          "stage": "Acquisition by Reward Gateway",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2023-03-01",
+          "amount_text": "Undisclosed",
+          "source": "https://www.rewardgateway.com/press-releases/reward-gateway-acquires-fond",
+          "note": "Terms undisclosed.",
+          "lead_investors": [
+            "Reward Gateway"
+          ],
+          "participants": [
+            "Abry Partners",
+            "Castik Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Taro Fukuyama, Atsu Takahashi and Sunny Tsang; launched out of Y Combinator in 2012, rebranded AnyPerk to Fond in 2017.",
+          "source": "https://techcrunch.com/2013/03/11/anyperk-raises-1-4m-from-digital-garage-and-others-to-help-startups-offer-perks-to-employees/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Used by more than 1,000 US companies by September 2016; enterprise customers at acquisition included Salesforce and Weight Watchers.",
+          "source": "https://www.socoit.com/post/497662/anyperk-closes-11-5-million-series-a-1-round-to-build-upon-employee-happiness.html/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fondion (legal name Fondion Oy) is a Finnish software company offering a modern ERP / business-management system built specifically for the construction industry. The platform bases estimating and tender calculation on a company's own realised costs, and provides real-time, item-level cost tracking, automated cash-flow forecasting and financial-management integrations for contractors. It is backed by Icebreaker VC.",
@@ -101520,8 +102046,81 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Fordefi",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "fordefi-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-11-08",
+          "amount": 18000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/il/news-releases/fordefi-raises-18m-seed-round-to-launch-institutional-defi-wallet-and-security-platform-301671581.html",
+          "note": "Announced with public launch of institutional MPC wallet.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Electric Capital",
+            "Alameda Research",
+            "Jump Crypto",
+            "Castle Island Ventures",
+            "Pantera Capital",
+            "Illuminate Financial",
+            "PayPal Alumni Fund",
+            "Nima Capital",
+            "Digital Currency Group",
+            "DeFiance Capital",
+            "StarkWare"
+          ]
+        },
+        {
+          "id": "fordefi-seed-extension-2024",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-02-13",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://blog.fordefi.com/fordefi-secures-10m-and-launches-wallet-as-a-service-following-strong-institutional-growth-and-web3-adoption",
+          "note": "Seed extension increment; cumulative $28M.",
+          "lead_investors": [
+            "Electric Capital"
+          ],
+          "participants": [
+            "Paxos",
+            "Alchemy"
+          ]
+        },
+        {
+          "id": "fordefi-acquisition-paxos-2025",
+          "stage": "Acquisition by Paxos",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-11-25",
+          "amount_text": "Undisclosed (reported over $100 million)",
+          "source": "https://www.coindesk.com/business/2025/11/25/paxos-acquires-crypto-wallet-startup-fordefi-to-expand-custody-services",
+          "note": "Terms undisclosed; over $100M is press-reported, kept as amount_text; to continue operating independently initially.",
+          "lead_investors": [
+            "Paxos"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 by Josh Schwartz (CEO), Dima Kogan (CTO) and Michael Volfman (VP R&D).",
+          "source": "https://www.prnewswire.com/il/news-releases/fordefi-raises-18m-seed-round-to-launch-institutional-defi-wallet-and-security-platform-301671581.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over $3 billion in on-chain transaction volume secured by February 2024; nearly 300 institutional clients by the November 2025 Paxos acquisition.",
+          "source": "https://blog.fordefi.com/fordefi-secures-10m-and-launches-wallet-as-a-service-following-strong-institutional-growth-and-web3-adoption",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Foremark Legal is an AI-native, outcome-based consumer law firm built on an AI underwriting engine for consumer legal claims. Its AI screens a case in seconds — checking the facts, the law, deadlines and likely payouts — before cases are reviewed by its team and matched with an attorney; clients pay nothing upfront and the firm is paid only when the client wins. It focuses on personal injury, product liability and workplace cases, aiming to give Americans with valid claims access to representation they could not otherwise afford. The company raised a $6 million seed round in 2026, backed by Airtree.",
@@ -101559,9 +102158,71 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Forerunner",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.usv.com/portfolio/company/forerunner",
-      "website": "https://withforerunner.com"
+      "website": "https://withforerunner.com",
+      "funding_rounds": [
+        {
+          "id": "forerunner-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-01-01",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2021/09/08/forerunner-flood-management/",
+          "note": "Early seed round in 2019, amount/investors undisclosed in press; year-only placeholder date; aggregator $1.5M figure not verified in an opened SEC filing and excluded."
+        },
+        {
+          "id": "forerunner-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-02-05",
+          "amount": 12700000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2026020510/forerunner-secures-39-million-to-modernize-government-operations-and-build-the-system-of-record-for-the-built-environment/",
+          "note": "Previously unannounced Series A disclosed 5 Feb 2026; original close date not stated, disclosure date used.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Gutter Capital",
+            "Bright Ventures"
+          ]
+        },
+        {
+          "id": "forerunner-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-02-05",
+          "amount": 26300000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2026020510/forerunner-secures-39-million-to-modernize-government-operations-and-build-the-system-of-record-for-the-built-environment/",
+          "note": "Recently closed at announcement; Series A+B $39M presented as total funding (appears to exclude earlier seed).",
+          "lead_investors": [
+            "Wellington Management"
+          ],
+          "participants": [
+            "SE Ventures",
+            "Citi Impact Fund",
+            "Union Square Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in early 2019 by JT White (CEO) and Susanna Pho (COO), who had worked at the MIT Media Lab.",
+          "source": "https://techcrunch.com/2021/09/08/forerunner-flood-management/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "February 2026: more than 190 city, county and state agencies across 26 US states.",
+          "source": "https://www.vcaonline.com/news/2026020510/forerunner-secures-39-million-to-modernize-government-operations-and-build-the-system-of-record-for-the-built-environment/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Foresight Diagnostics is a precision genomics company developing ultra-sensitive liquid biopsy tests for detecting and measuring minimal residual disease (MRD) in cancer patients. Its PhasED-Seq (Phased Variant Enrichment & Detection Sequencing) technology, developed at and licensed from Stanford University, detects circulating tumour DNA at levels as low as one part per million, and its Foresight CLARITY platform is offered through the company's CLIA-certified laboratory. Foresight raised a $12.5 million Series A in 2021. In December 2025 Natera acquired Foresight in an all-stock transaction of $275 million upfront plus up to $175 million in milestone-based earnouts, and Foresight now operates as a wholly-owned subsidiary of Natera.",
@@ -101611,9 +102272,144 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Forethought",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.8vc.com/companies",
-      "website": "https://forethought.ai"
+      "website": "https://forethought.ai",
+      "funding_rounds": [
+        {
+          "id": "forethought-pre-seed-2018",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2018-09-05",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2018/09/05/forethought-looks-to-reshape-enterprise-search-with-ai/",
+          "note": "Closed by September 2018, amount undisclosed; database $1M seed claim excluded.",
+          "lead_investors": [
+            "K9 Ventures"
+          ],
+          "participants": [
+            "Village Global",
+            "Original Capital"
+          ]
+        },
+        {
+          "id": "forethought-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-12-04",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/12/04/forethought-snares-9m-series-a-in-wake-of-battlefield-win/",
+          "note": "After winning TechCrunch Disrupt Startup Battlefield.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ],
+          "participants": [
+            "K9 Ventures",
+            "Village Global",
+            "Mathilde Collin",
+            "Vlad Tenev",
+            "Alexa von Tobel"
+          ]
+        },
+        {
+          "id": "forethought-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-10-28",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/ai-for-the-enterprise-innovator-forethought-raises-17-million-series-b-featuring-tech--entertainment-a-listers-301161880.html",
+          "note": "Increment only.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ],
+          "participants": [
+            "Sound Ventures",
+            "Neo",
+            "Geodesic Capital",
+            "Operator Collective",
+            "Sean Combs",
+            "LL Cool J",
+            "Ryan Smith",
+            "K9 Ventures",
+            "Kelvin Beachum",
+            "Original Capital"
+          ]
+        },
+        {
+          "id": "forethought-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-12-15",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/12/15/forethought-nabs-65m-series-c-to-improve-customer-service-with-ai/",
+          "note": "Cumulative reported $92M (increments sum $91M plus undisclosed pre-seed).",
+          "lead_investors": [
+            "Steadfast Capital Ventures"
+          ],
+          "participants": [
+            "New Enterprise Associates",
+            "Sound Ventures",
+            "K9 Ventures",
+            "Gwyneth Paltrow",
+            "Baron Davis"
+          ]
+        },
+        {
+          "id": "forethought-series-d-2025",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2025-05-13",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250513210776/en/Forethought-Pioneers-First-Multi-Agent-Omnichannel-AI-for-Customer-Experience-Raises-Strategic-Round-to-Scale-Breakthrough-Innovation",
+          "note": "Strategic growth / Series D; cumulative stated $115M (company rounding).",
+          "lead_investors": [
+            "Blue Cloud Ventures"
+          ],
+          "participants": [
+            "May Habib",
+            "Scott Wu",
+            "Karan Goel",
+            "New Enterprise Associates",
+            "Industry Ventures",
+            "Neo",
+            "Village Global",
+            "Sound Ventures",
+            "Gwyneth Paltrow"
+          ]
+        },
+        {
+          "id": "forethought-acquisition-zendesk-2026",
+          "stage": "Acquisition by Zendesk",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-03-11",
+          "amount_text": "Undisclosed",
+          "source": "https://www.zendesk.com/newsroom/press-releases/zendesk-completes-acquisition-of-forethought/",
+          "note": "Definitive agreement 11 Mar 2026, completed 26 Mar 2026; terms undisclosed.",
+          "lead_investors": [
+            "Zendesk"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Deon Nicholas, Sami Ghoche and Colm Doyle.",
+          "source": "https://www.k9ventures.com/blog/2018/09/08/what-you-didnt-know-about-techcrunch-disrupt-winner-forethought-ai/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "ARR grew 5x and customers tripled in the year to December 2021; by May 2025 supported over one billion monthly customer interactions.",
+          "source": "https://techcrunch.com/2021/12/15/forethought-nabs-65m-series-c-to-improve-customer-service-with-ai/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Forma is a life benefits platform that enables companies to design and scale flexible, global benefits programs, offering customisable spending accounts (LSA, FSA, HSA and HRA), a Forma Store and card, plus claims administration and reporting. Founded in 2017 as Twic, the company rebranded to Forma in March 2022 alongside a $40 million Series B, bringing its total funding to over $57 million. Its customers include Twitch, Stripe, Zoom, Lululemon, Palo Alto Networks and Block.",
@@ -101631,9 +102427,84 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Forma (joinforma.com)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://designerfund.com/companies",
-      "website": "https://www.joinforma.com"
+      "website": "https://www.joinforma.com",
+      "funding_rounds": [
+        {
+          "id": "forma-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-01-01",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/corporate/forma-benefits-from-40-series-b/",
+          "note": "As Twic; year-only placeholder date; AngelPad accelerator amount undisclosed and excluded.",
+          "participants": [
+            "Stripe",
+            "Upside Partnership",
+            "Designer Fund"
+          ]
+        },
+        {
+          "id": "forma-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-01-01",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/corporate/forma-benefits-from-40-series-b/",
+          "note": "Late 2020, year-only placeholder date; press wording 'secured $15 million from Emergence Capital' without explicit 'led'.",
+          "lead_investors": [
+            "Emergence Capital"
+          ],
+          "participants": [
+            "Stripe",
+            "Upside Partnership",
+            "Designer Fund",
+            "AngelPad"
+          ]
+        },
+        {
+          "id": "forma-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-03-08",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.joinforma.com/resources/forma-raises-40-million-seriesb-transforming-employee-benefits",
+          "note": "Announced with Twic-to-Forma rebrand; named individuals were strategic angels; cumulative $57.5M disclosed.",
+          "lead_investors": [
+            "Ribbit Capital"
+          ],
+          "participants": [
+            "Emergence Capital",
+            "Stripe",
+            "Designer Fund",
+            "Upside Partnership",
+            "AngelPad",
+            "Tobias Lutke",
+            "Joe Gebbia",
+            "Jack Altman"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2017 by Jason Fan (CEO) and Max Hsieh (CTO), originally as Twic.",
+          "source": "https://www.joinforma.com/resources/twic-rebrands-forma-transforming-employee-benefits",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "March 2022: managed $500 million in annual benefits budgets for more than 125 companies, with 99% client retention.",
+          "source": "https://www.joinforma.com/resources/twic-rebrands-forma-transforming-employee-benefits",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Formal is a data-access security platform that makes it safe for companies to give AI agents and employees access to sensitive data and systems. Its protocol-aware reverse proxy sits in the customer's infrastructure in front of databases and APIs, enforcing least-privilege policies on each request, with data masking, filtering and consolidated audit logs. The company came out of stealth in November 2024 with a US$6.8 million seed round led by Thrive Capital, and in December 2026 raised a US$35 million Series A led by Andreessen Horowitz, with customers including Notion, Ramp and Gusto.",
@@ -101690,9 +102561,90 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Formation Bio",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://formation.bio/"
+      "website": "https://formation.bio/",
+      "funding_rounds": [
+        {
+          "id": "formation-bio-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-01-01",
+          "amount_text": "$80 million (press-reported; databases report $70 million)",
+          "source": "https://medcitynews.com/2020/12/invest-precision-medicine-pitch-perfect-winner-spotlight-trialspark/",
+          "note": "As TrialSpark; year-only placeholder date. Press reports $80M bringing total to $87M, which does not reconcile; databases report $70M (with seed/Series A summing to ~$87M), so amount kept as text. Seed/Series A amounts database-only and excluded; Sequoia led Series A per company Series C release.",
+          "lead_investors": [
+            "Thrive Capital"
+          ],
+          "participants": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "formation-bio-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-09-30",
+          "amount": 156000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/trialspark-raises-156mm-series-c-funding-led-by-sam-altman-and-lachy-groom-301388998.html",
+          "note": "Raised as TrialSpark.",
+          "lead_investors": [
+            "Sam Altman",
+            "Lachy Groom"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Thrive Capital",
+            "Casdin Capital",
+            "Dragoneer",
+            "Section 32",
+            "John Doerr",
+            "Spark Capital",
+            "Felicis Ventures",
+            "Sound Ventures",
+            "Arrowmark"
+          ]
+        },
+        {
+          "id": "formation-bio-series-d-2024",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2024-06-26",
+          "amount": 372000000,
+          "currency": "USD",
+          "source": "https://www.americanpharmaceuticalreview.com/1315-News/613785-Formation-Bio-Secures-372MM-Series-D-Funding-to-Expanding-AI-Drug-Development-Platform/",
+          "note": "Cumulative over $600M per TechCrunch/PitchBook. The Oct 2026 $600M Drug Development Accelerator Fund is LP fund capital, not company equity, and is not recorded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Sanofi",
+            "Sequoia Capital",
+            "Thrive Capital",
+            "Emerson Collective",
+            "Lachy Groom",
+            "SV Angel Growth",
+            "FPV Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in 2016 as TrialSpark by Benjamine Liu and Linhao Zhang.",
+          "source": "https://techcrunch.com/2024/06/26/formation-bio-raises-372m-to-boost-drug-development-with-ai/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "June 2024: three clinical-pipeline candidates (chronic hand eczema in Phase 3, sensory neuropathy, knee osteoarthritis).",
+          "source": "https://techcrunch.com/2024/06/26/formation-bio-raises-372m-to-boost-drug-development-with-ai/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Formative is a real-time instruction and assessment platform for K-12 teachers: teachers build lessons and assignments, see each student's responses live as they work, and use the data to adjust teaching and give faster feedback. It was founded in 2013 by Craig Jones and Kevin McFarland while they were graduate students at UCLA. In 2021 it raised a US$70 million minority growth investment led by Summit Partners, with existing investor Fika Ventures participating, and in June 2023 it was acquired by the instructional content platform Newsela.",
@@ -101727,9 +102679,46 @@
       "hq_city": "Grand Cayman",
       "hq_country": "Cayman Islands",
       "name": "Forta Network",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://forta.org"
+      "website": "https://forta.org",
+      "funding_rounds": [
+        {
+          "id": "forta-token-sale-2021",
+          "stage": "Token sale",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-09-30",
+          "amount": 23000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/09/30/forta-launches-with-23m-to-bring-better-security-to-smart-contracts/",
+          "note": "Sale of 92M FORT at $0.25 per Forta tokenomics docs, hence token sale not plain equity; earlier backer token allocations (151M FORT) have no dates/amounts and are not separate rounds; database Series A/secondary entries excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "True Ventures",
+            "Blockchain Capital",
+            "Placeholder"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded and incubated by OpenZeppelin, which spun it out and retained a stake; initial core contributors came from OpenZeppelin.",
+          "source": "https://docs.forta.network/en/latest/fort-token/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "End of 2021: 100+ developers, 800+ detection bots deployed (200 actively scanning), over $50 billion TVL monitored.",
+          "source": "https://forta.org/blog/web3-security-with-forta-2021-beyond",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Forte Global, which trades as Forte, operates an outcomes-based workforce-development platform built on the FORTE model — Financing Of Return To Employment — developed by its founder from his Oxford PhD research on education finance. Its suite combines ForteCompass software for managing retraining programmes, Forte360 programme management, and ForteFund, a financing model under which investors pay for vocational training and governments repay an agreed share of the additional tax revenue the training generates, so individuals train at no cost. The New York-based company has run programmes in markets including Australia, Colombia, Costa Rica and Puerto Rico, and closed a seed round backed by Blackbird, Regal, Reinventure and 5V Capital.",
@@ -101762,9 +102751,74 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Forte Labs, Inc.",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://forte.io"
+      "website": "https://forte.io",
+      "funding_rounds": [
+        {
+          "id": "forte-labs-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-20",
+          "amount": 185000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210520005295/en/",
+          "note": "At a $1 billion valuation.",
+          "lead_investors": [
+            "Griffin Gaming Partners"
+          ],
+          "participants": [
+            "Union Grove Venture Partners",
+            "Andreessen Horowitz",
+            "Battery Ventures",
+            "Canaan"
+          ]
+        },
+        {
+          "id": "forte-labs-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-11-12",
+          "amount": 725000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211112005457/en/Forte-Closes-Additional-725-Million-in-Funding-to-Extend-Its-Lead-in-Building-a-Compliant-Interoperable-Blockchain-Gaming-Platform",
+          "note": "Increment only; 2021 capital raise over $900M cumulative. The 2019 $100M Forte/Ripple Xpring fund was investment capital for game developers, not Forte equity, and is excluded.",
+          "lead_investors": [
+            "Sea Capital",
+            "Kora Management"
+          ],
+          "participants": [
+            "Animoca Brands",
+            "Big Bets",
+            "Overwolf",
+            "Playstudios",
+            "Warner Music Group",
+            "zVentures",
+            "Cosmos",
+            "Polygon Studios",
+            "Solana Ventures",
+            "Griffin Gaming Partners",
+            "Andreessen Horowitz",
+            "Tiger Global"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Started in 2019 by Kevin Chou and Josh Williams (co-founder and CEO at Series A).",
+          "source": "https://gamesbeat.com/forte-raises-185m-at-1b-valuation-for-blockchain-game-platform/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "November 2021: 40+ game-developer partners and 15M+ players across partner games, still invite-only/private testing.",
+          "source": "https://www.businesswire.com/news/home/20211112005457/en/Forte-Closes-Additional-725-Million-in-Funding-to-Extend-Its-Lead-in-Building-a-Compliant-Interoperable-Blockchain-Gaming-Platform",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fortify Education, Inc. (branded Fortify) is a student lending and payment platform for schools, offering funded loans and payment plans to students through a single application. Schools — from trade schools to university systems — can offer Fortify Loan, Fortify Pay payment plans and Fortify Capital, which converts an existing receivables portfolio into cash, while Fortify handles origination, servicing, portfolio management and compliance support. The company says its founders previously started and scaled two student lending companies, and that hundreds of schools use the platform.",
