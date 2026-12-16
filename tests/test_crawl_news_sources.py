@@ -3192,6 +3192,41 @@ ADDED_NEWSROOMS = [
      'url': 'https://news.ehealthinsurance.com/news-releases'},
     {'id': 'elastic-news', 'name': 'Elastic',
      'url': 'https://www.elastic.co/blog'},
+    # One-hundred-thirty-second #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Elementor's blog (elementor.com/blog) is
+    # its dated first-party index, leading with
+    # 9 Dec 2026 product posts ahead of 7 Dec
+    # and 6 Dec 2026 entries. ElevenLabs' blog
+    # (elevenlabs.io/blog) is its dated
+    # first-party index, with 15 Dec, 14 Dec
+    # and 11 Dec 2026 announcement posts among
+    # its latest entries. Checked and not
+    # added: ElasticBox and Elastifile (no
+    # website), Elba (no own-domain blog/news
+    # index; comparison SEO pages only),
+    # Electio (no website), ElectraLith
+    # (news-and-media index stale, latest
+    # Jan 2025), Electroflow (no blog/news
+    # index), Elegen (news index stale, latest
+    # 5 Dec 2025), DELV (formerly Element
+    # Finance) (no website), Elementary (no
+    # own-domain blog/news index), Elevaate
+    # (no website), Elementum (SEO guide and
+    # weekly enterprise-AI digest blog), Tilly
+    # Therapy (no own-domain blog/news index),
+    # Elevate Labs (no own-domain blog/news
+    # index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'elementor-news', 'name': 'Elementor',
+     'url': 'https://elementor.com/blog/'},
+    {'id': 'elevenlabs-news', 'name': 'ElevenLabs',
+     'url': 'https://elevenlabs.io/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
