@@ -97657,9 +97657,75 @@
       "hq_city": "Palo Alto",
       "hq_country": "United States",
       "name": "FidoCure",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://fidocure.com"
+      "website": "https://fidocure.com",
+      "funding_rounds": [
+        {
+          "id": "fidocure-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-01-23",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/01/23/dog-cancer-treatment-startup-raises-5-million-from-andreessen-horowitz-and-others/",
+          "note": "Seed for The One Health Company (FidoCure operator), a16z Bio fund leading.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Lerer Hippeau",
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "fidocure-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-10-30",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://todaysveterinarybusiness.com/fidocare-investors/",
+          "note": "Report date used; source states $10M and participants without stage label/leads — Series A label and Polaris/Borealis lead status per BioSpace market reporting. Later ~$24M cumulative claim and database Series B/total excluded.",
+          "lead_investors": [
+            "Polaris Partners",
+            "Borealis Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Lerer Hippeau",
+            "Y Combinator",
+            "Tau Ventures"
+          ]
+        },
+        {
+          "id": "fidocure-investment-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://globalbrains.com/en/posts/invested-in-onehealthcompany",
+          "note": "Global Brain (GB-VIII Growth Fund) investment, amount/stage undisclosed; 2022 per investor announcement context, database 'Series A extension' label/date excluded.",
+          "participants": [
+            "Global Brain Corporation"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Christina Lopes and Benjamin Lewis founded The One Health Company (FidoCure's operator) in 2016.",
+          "source": "https://sciencecenter.org/news/nextup-the-local-company-pioneering-personalized-medicine-for-dogs",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Oct 2020 FidoCure was available from more than 200 US veterinarians, with over 25% of practising US veterinary oncologists having adopted it.",
+          "source": "https://todaysveterinarybusiness.com/fidocare-investors/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fidu is an operating system for schools in Latin America, letting institutions digitally manage finances, administrative processes and school-wide communication with families. Its products include tuition payment and receivables tools and revenue financing for schools, and it has since presented its family-facing app under the Zulu name via Fidu Labs.",
@@ -97681,9 +97747,50 @@
       "hq_city": "Buenos Aires",
       "hq_country": "Argentina",
       "name": "Fidu",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://fidu.la/"
+      "website": "https://fidu.la/",
+      "funding_rounds": [
+        {
+          "id": "fidu-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-10-11",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/10/11/fidu-wants-to-be-a-full-stack-solution-for-latam-private-schools/",
+          "note": "Explicit USD5m and Lightspeed lead per GPCA/LAVCA industry summary; TechCrunch reports bare $5M. No later verifiable round; database accelerator/secondary entries excluded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "NFX",
+            "Imaginable Futures",
+            "Broom Ventures",
+            "Felipe Villamarin",
+            "Andres Bilbao",
+            "Matias Woloski",
+            "Roby Souviron",
+            "Fabian Gomez"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Nicolás Giménez (CEO), Caterina Carreño (COO) and Ariel Manduca (CTO).",
+          "source": "https://www.nfx.com/post/why-nfx-invested-in-fidu",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Oct 2022 seed announcement, platform active in more than 1,000 schools across 10 Latin American countries.",
+          "source": "https://www.nfx.com/post/why-nfx-invested-in-fidu",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fieldbook was a database creation platform that combined the familiarity of a spreadsheet with the structure of a database, letting users link sheets of data to create relational structures for tracking and organising information. The product was shut down in June 2018 and its team joined Flexport.",
@@ -97701,8 +97808,48 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "Fieldbook",
-      "reviewed_at": "2026-12-08",
-      "source": "https://pear.vc/companies/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://pear.vc/companies/",
+      "funding_rounds": [
+        {
+          "id": "fieldbook-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$500,000 raised to date (reported Sep 2014)",
+          "source": "https://strictlyvc.com/tag/fieldbook/",
+          "note": "Early 2014 small seed; $500,000 is cumulative 'raised to date' reported Sep 2014, not a priced round — amount_text. Founder confirms under $750k total by 2015 launch; database amounts excluded.",
+          "participants": [
+            "Pejman Mar Ventures",
+            "Naval Ravikant",
+            "Steven Sinofsky",
+            "Mitch Kapor"
+          ]
+        },
+        {
+          "id": "fieldbook-seed-2016",
+          "stage": "Seed (second, larger)",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://jasoncrawford.org/what-happened-at-fieldbook",
+          "note": "Early 2016 larger seed confirmed by founder; amount/investors never disclosed in press. Team later moved to Flexport, product shut down May 2018; database acquisition terms excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Jason Crawford, with Ben Bernard joining as co-founder and CTO soon after the Oct 2013 product concept.",
+          "source": "https://jasoncrawford.org/what-happened-at-fieldbook",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By early 2018 still under $60k ARR, prompting the May 2018 shutdown announcement and team's move to Flexport.",
+          "source": "https://jasoncrawford.org/what-happened-at-fieldbook",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fieldguide is an AI-native software platform for accounting, audit and advisory firms. It digitises the end-to-end engagement workflow on a single platform, using AI agents and automation to reduce manual work across audit and advisory engagements, and is used by top CPA firms.",
@@ -98002,9 +98149,39 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Fig.1 Beauty",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.8vc.com/companies",
-      "website": "https://fig-1.co"
+      "website": "https://fig-1.co",
+      "funding_rounds": [
+        {
+          "id": "fig1-beauty-funding-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-06-08",
+          "amount_text": "Undisclosed",
+          "source": "https://staging.glossy.co/beauty/fig-1-skin-care-launches-for-the-skinimalist-consumer/",
+          "note": "Pre-launch undisclosed financing used for clinical testing/formulation, 8VC among investors; no stage/lead sourced. Database seed/debt/Series A amounts and totals excluded; celebrity investors press-confirmed with no round attached, not encoded separately.",
+          "participants": [
+            "8VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by dermatologist Dr Courtney Rubin, LVMH alum Kelly McCarthy, VC Kimmy Scotti and skincare chemist Lizzy Trelstad (launch account; company About page names only Rubin and Scotti).",
+          "source": "https://staging.glossy.co/beauty/fig-1-skin-care-launches-for-the-skinimalist-consumer/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "One year after Jun 2021 launch, nearly 2x year-on-year sales growth versus launch month, expanding through Walmart.com and dermatology practices/medispas.",
+          "source": "https://beautymatter.com/articles/fig-1-building-a-value-based-skincare-brand-backed-by-science",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Figma is a collaborative, browser-based design platform that lets product teams design, prototype and hand off digital products together in real time. Adobe's proposed acquisition of Figma was mutually terminated in December 2023 after the companies concluded there was no clear path to EU and UK regulatory approval, and Figma instead listed on the New York Stock Exchange in July 2025.",
@@ -98298,9 +98475,40 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "Filiz",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.hexa.com/companies",
-      "website": "https://www.filiz.io/"
+      "website": "https://www.filiz.io/",
+      "funding_rounds": [
+        {
+          "id": "filiz-majority-2025",
+          "stage": "Growth (majority investment, Hexa Scale)",
+          "stage_normalised": "Growth",
+          "announced_on": "2025-11-12",
+          "amount": 6000000,
+          "currency": "EUR",
+          "source": "https://www.hexa.com/blog/news/hexa-scale-invests-eu6m-in-filiz-to-reinvent-higher-education-in-europe",
+          "note": "Hexa Scale majority investment, explicit EUR 6M; split between share purchase and growth capital undisclosed, not all primary. Previously bootstrapped with no external funding; not labelled Series A by Hexa.",
+          "lead_investors": [
+            "Hexa Scale"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 by Maxime Jacquet and Aurélia Jacquet (later Hexa material gives Aurélia Barault).",
+          "source": "https://www.hexa.com/blog/news/hexa-scale-invests-eu6m-in-filiz-to-reinvent-higher-education-in-europe",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Nov 2025 used by more than 500 campuses in France, reportedly tripling revenue year-on-year to EUR 2M ARR while bootstrapped and profitable.",
+          "source": "https://www.eu-startups.com/2025/11/frances-filiz-bas-e6-million-for-their-mission-to-modernise-europes-private-education-system/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Filmhub, Inc. is a global film and television distribution platform and marketplace that lets filmmakers, producers, distributors and sales agents place films and series with streaming services and other channels worldwide without giving up their rights and with no upfront fee, taking a revenue share instead. Founded in 2016 as a project by film composer Klaus Badelt (originally as Kinonation) and taken full-time with tech entrepreneur Alan d'Escragnolle, it announced a $6.8 million seed round led by Andreessen Horowitz (a16z) in January 2022.",
@@ -98390,8 +98598,57 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fin Analytics",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "fin-analytics-venture-2016",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2019/07/02/sam-lessin-and-andrew-kortina-on-their-voice-assistants-workplace-pivot/",
+          "note": "Closed 2016; labelled Series A in 2016 reporting, conflicting with company's 2021 Series A. $30.75M figure is PitchBook-sourced in TechCrunch — excluded as database-only, amount undisclosed here.",
+          "participants": [
+            "Kleiner Perkins",
+            "CRV",
+            "Accel"
+          ]
+        },
+        {
+          "id": "fin-analytics-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-09-09",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/fin-raises-20-million-series-a-led-by-coatue-and-names-former-twilio-executive-as-ceo-301371978.html",
+          "note": "Company-announced Series A; TechCrunch reported it was raised end of 2020 and announced Sep 2021. Same Fin Exploration Company as earlier assistant product.",
+          "lead_investors": [
+            "Coatue"
+          ],
+          "participants": [
+            "First Round Capital",
+            "Accel",
+            "Kleiner Perkins"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Fin founded by Andrew Kortina (Venmo co-founder) and Sam Lessin (ex-Facebook VP Product, Slow Ventures partner).",
+          "source": "https://www.prnewswire.com/news-releases/fin-raises-20-million-series-a-led-by-coatue-and-names-former-twilio-executive-as-ceo-301371978.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Sep 2021 Coinbase had deployed Fin broadly across its customer-experience workforce; customers reported 16% utilisation/engagement increase and 25% lower support-ticket handle time.",
+          "source": "https://www.prnewswire.com/news-releases/fin-raises-20-million-series-a-led-by-coatue-and-names-former-twilio-executive-as-ceo-301371978.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Finaloop is a real-time e-commerce accounting platform for direct-to-consumer, multichannel and wholesale brands. It combines automated bookkeeping and reconciliation software with accounting, tax and inventory-cost services, supplying brands with up-to-date financials and insights by integrating with platforms such as Shopify and Amazon. It was founded by Lioran (Lio) Pinchevski, a CPA and former PwC partner who had previously founded his own e-commerce brand, and it announced a $35 million Series A led by Lightspeed Venture Partners in June 2024, with offices in New York and Tel Aviv and headquarters in Brooklyn.",
@@ -98645,8 +98902,73 @@
       "hq_city": "Oulu",
       "hq_country": "Finland",
       "name": "Finnadvance",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.icebreaker.vc/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.icebreaker.vc/portfolio",
+      "funding_rounds": [
+        {
+          "id": "finnadvance-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-04-29",
+          "amount": 550000,
+          "currency": "EUR",
+          "source": "https://voimaventures.com/finnadvance-completes-550ke-seed-round/",
+          "note": "Explicit EUR 550k; Icebreaker VC was an earlier investor, not in this round (earlier amount/date undisclosed, not encoded).",
+          "lead_investors": [
+            "Voima Ventures"
+          ],
+          "participants": [
+            "Leena Niemistö",
+            "Sauli Törmälä"
+          ]
+        },
+        {
+          "id": "finnadvance-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-04-14",
+          "amount": 1200000,
+          "currency": "EUR",
+          "source": "https://arcticstartup.com/finnadvance-has-raised-e1-2m/",
+          "note": "Explicit EUR 1.2M; publication date used, round 'recently' raised. Database totals/dates excluded.",
+          "lead_investors": [
+            "Athensmed"
+          ],
+          "participants": [
+            "Takoa Invest",
+            "Voima Ventures",
+            "Icebreaker"
+          ]
+        },
+        {
+          "id": "finnadvance-eu-funding-2024",
+          "stage": "Grant (EU funding)",
+          "stage_normalised": "Grant",
+          "amount": 1600000,
+          "currency": "EUR",
+          "source": "https://healthincubatorhelsinki.com/startup-news/fepo-finnadvance-and-moncyte-health-secure-a-total-of-e3-6m-in-funding/",
+          "note": "EUR 1.6M EU funding for AKITA platform reported autumn 2024; programme/exact date not stated in source — public funding, not equity.",
+          "participants": [
+            "European Union"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Prateek Singh, founder-CEO, engineer and biochemist researcher.",
+          "source": "https://voimaventures.com/founders-spotlight-prateek-singh-ceo-founder-finnadvance/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Apr 2022 commercial activities in South Korea and Europe, expanding into the US, with numerous EU and national grants received.",
+          "source": "https://arcticstartup.com/finnadvance-has-raised-e1-2m/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Finschia was a public blockchain mainnet and crypto asset (originally LINK, later FNSA) developed from LINE's blockchain business and operated from March 2023 by the Abu Dhabi-based Finschia Foundation, an independent non-profit established by LINE Tech Plus. It provided a platform and developer tools for building Finschia-based Web3 services. In August 2024 Finschia merged with Klaytn to form the Kaia blockchain, its token and governance transitioned to Kaia, and the Finschia Foundation merged into the Kaia DLT Foundation.",
@@ -99297,8 +99619,57 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Fireglass",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "fireglass-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-01-26",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://newsroom.gendigital.com/Fireglass-Announces-20M-in-Series-A-Funding-to-Transform-Cybersecurity",
+          "note": "First funding round per CEO; release names five investors as leading — institutional leads vs angels per TechCrunch.",
+          "lead_investors": [
+            "Norwest Venture Partners",
+            "Lightspeed Venture Partners",
+            "Singtel Innov8"
+          ],
+          "participants": [
+            "Mickey Boodaei",
+            "Rakesh Loonkar"
+          ]
+        },
+        {
+          "id": "fireglass-acquisition-2017",
+          "stage": "Acquisition (Symantec)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2017-07-06",
+          "amount_text": "Reported $250 million (financial terms not disclosed)",
+          "source": "https://en.globes.co.il/en/article-symantec-buys-israeli-co-fireglass-for-250m-1001196036",
+          "note": "Symantec agreement announced 6 Jul 2017, financial terms officially undisclosed; $250M is Israeli media reporting — amount_text. SEC combined $345M for Fireglass+Skycure cannot be allocated.",
+          "lead_investors": [
+            "Symantec"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2014 by Guy Guzner (CEO, ex-Check Point) and Dan Amiga (CTO, ex-Schneider Electric).",
+          "source": "https://newsroom.gendigital.com/Fireglass-Announces-20M-in-Series-A-Funding-to-Transform-Cybersecurity",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "In 2016, first year out of stealth, signed more than two dozen customers including Fortune 500 financial-services and oil-and-gas companies, revenue up over 400% year-on-year.",
+          "source": "https://newsroom.gendigital.com/Fireglass-Isolation-Platform-Delivers-400-Percent-Revenue-Growth-in-2016",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fireworks AI is a generative AI inference platform that lets developers and enterprises run, fine-tune and scale open-source and custom AI models in production. It was founded by engineers from Meta's PyTorch team and Google, and provides model serving, training and customisation tools through a cloud API. Index Ventures co-led its Series D round in July 2026.",
@@ -99466,9 +99837,51 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "name": "Firmable",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.airtree.vc/companies",
-      "website": "https://firmable.com"
+      "website": "https://firmable.com",
+      "funding_rounds": [
+        {
+          "id": "firmable-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-10-30",
+          "amount_text": "$9m",
+          "source": "https://www.aap.com.au/aapreleases/cision20231029ae50960/",
+          "note": "Bare $ for Australian company — amount_text, currency not explicitly stated in announcement.",
+          "lead_investors": [
+            "AirTree"
+          ]
+        },
+        {
+          "id": "firmable-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-03-02",
+          "amount_text": "$14 million",
+          "source": "https://www.prnewswire.com/apac/news-releases/firmable-raises-14m-series-a-to-take-ai-native-sales-platform-global-302700465.html",
+          "note": "Bare $ for Australian company — amount_text; secondary USD/AUD conversions and database valuations excluded.",
+          "lead_investors": [
+            "Airtree"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Leigh Jasper, Paul Perrett and Karthik Venkatasubramanian, who previously worked together at Aconex.",
+          "source": "https://www.prnewswire.com/apac/news-releases/firmable-raises-14m-series-a-to-take-ai-native-sales-platform-global-302700465.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Mar 2026 more than 1,000 customers across Australia, New Zealand and eight Asia-Pacific markets.",
+          "source": "https://www.prnewswire.com/apac/news-releases/firmable-raises-14m-series-a-to-take-ai-native-sales-platform-global-302700465.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "First AML is an anti-money-laundering platform that streamlines customer due diligence, identity verification and AML compliance for financial service providers, law firms, real estate agents and accountants. Its Source platform automates customer onboarding and ongoing due diligence. Blackbird led its NZ$30 million Series B round in 2021, following a Series A led by Bedrock Capital in 2020.",
@@ -99825,9 +100238,46 @@
       ],
       "hq_country": "United States",
       "name": "Fishtail",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.rackhouse.vc/portfolio",
-      "website": "https://fishtail.ai/"
+      "website": "https://fishtail.ai/",
+      "funding_rounds": [
+        {
+          "id": "fishtail-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-04-06",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://aithority.com/technology/financial-services/fishtail-raises-4-5-million-seed-round-funding-for-data-driven-trade-finance-technology/",
+          "note": "Announcement report date used; database closing dates and database-only pre-seed/participants excluded. No later verifiable round found.",
+          "lead_investors": [
+            "Thursday Ventures"
+          ],
+          "participants": [
+            "Rackhouse Ventures",
+            "Amara Ventures",
+            "Jett McCandless",
+            "Jason Duboe"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Marc Held (CEO) and Min Tan per HackerNoon company listing.",
+          "source": "https://hackernoon.com/company/fishtail/about",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "LPX Partners states Fishtail has transacted roughly $100 million across US and Mexican trade (figure undated on that page).",
+          "source": "https://www.lpxpartners.com/compass/marc-held",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fitbit was an American consumer electronics and fitness company that made wireless activity trackers, smartwatches and related software for tracking steps, heart rate, sleep and other health metrics. It went public in an IPO in June 2015, and Google completed its acquisition of Fitbit in January 2021 for US$2.1 billion — a deal price, not a valuation — after which Fitbit was absorbed into Google's hardware division and the brand is now marketed as Google Fitbit.",
@@ -100817,9 +101267,53 @@
       "hq_city": "Helsinki",
       "hq_country": "Finland",
       "name": "Fixably",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://www.fixably.com/"
+      "website": "https://www.fixably.com/",
+      "funding_rounds": [
+        {
+          "id": "fixably-pre-seed-2020",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "$1.9 million, also rounded to $2 million in some reports",
+          "source": "https://www.fixably.com/blog/fixably-secures-10-million-launches-new-product-to-support-recommerce",
+          "note": "2020 first funding per company timeline, led by icebreaker.vc with government incubator funding; press also called it seed. Bare $ for Finnish company and $1.9M/$2M variance — amount_text.",
+          "lead_investors": [
+            "icebreaker.vc"
+          ]
+        },
+        {
+          "id": "fixably-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-06-07",
+          "amount_text": "$10 million",
+          "source": "https://tech.eu/2023/06/07/finlands-fixably-finds-10-million-launches-refurb-service/",
+          "note": "Second funding round secured during 2022-2023 totalling $10M per company; bare $ for Finnish company — amount_text. Database Series A labels/totals and possible tranche splits excluded.",
+          "participants": [
+            "468 Capital",
+            "Cusp Capital",
+            "Business Finland",
+            "icebreaker.vc"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Joel Mansnerus is founder and CEO (direct company sources; database co-founder names not encoded without stronger sourcing).",
+          "source": "https://www.fixably.com/blog/topp-solutions-chooses-fixably-to-power-operations-and-drive-growth",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "In Jun 2023 Fixably Repair network operated in more than 35 countries.",
+          "source": "https://www.fixably.com/blog/fixably-secures-10-million-launches-new-product-to-support-recommerce",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fixed was a mobile app that helped drivers contest parking and traffic tickets: users photographed a citation, the app checked for common errors and prepared a submission to the city, charging a share of the fine only if the ticket was dismissed. Backed by Slow Ventures, Y Combinator, Structure Capital and Merus Capital, it was blocked by several California cities in 2015 and its technology was acquired by the law firm Lawgix in June 2016 for undisclosed terms.",
@@ -100895,8 +101389,53 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Flagship (creator commerce)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.indexventures.com/companies/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.indexventures.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "flagship-seed-undisclosed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.adweek.com/commerce/flagship-will-shutter-its-marketplace-citing-creator-disinterest/",
+          "note": "Undisclosed seed reported Jul 2025; in Sequoia seed-stage Arc cohort announced 2022. Sequoia/Index known across seed+Series A, round allocation undisclosed — not encoded as leads. Database total excluded."
+        },
+        {
+          "id": "flagship-series-a-undisclosed",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "Undisclosed",
+          "source": "https://www.adweek.com/commerce/flagship-will-shutter-its-marketplace-citing-creator-disinterest/",
+          "note": "Undisclosed Series A by 2025; no verifiable amount/date/round-specific investors."
+        },
+        {
+          "id": "flagship-acquisition-2025",
+          "stage": "Acquisition (Shopify)",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://sequoiacap.com/article/vision-grit-growth-introducing-the-next-arc-founders",
+          "note": "Sequoia Arc page states Flagship was acquired by Shopify in 2025, terms undisclosed; marketplace shut in 2025.",
+          "lead_investors": [
+            "Shopify"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Formerly Vitrine, co-founded by Youssef Ahres, Juhana Kangaspunta and Khalil Hajji.",
+          "source": "https://sequoiacap.com/article/vision-grit-growth-introducing-the-next-arc-founders",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Before shutting its marketplace in 2025, more than 1,000 creators and 500 brands had used the platform over the preceding year.",
+          "source": "https://www.adweek.com/commerce/flagship-will-shutter-its-marketplace-citing-creator-disinterest/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FlashHoops is a Michigan-based education technology company whose mobile app and program blend high-energy basketball activities with standards-aligned math practice for students in grades 3–8. Used by schools and youth programs, it combines basketball drills and movement-based sessions with mental-math exercises, adaptive difficulty, real-time performance feedback and gamified participation to build math fluency and confidence while keeping students physically active. Andreessen Horowitz is an investor, via a 2023 accelerator/incubator round.",
