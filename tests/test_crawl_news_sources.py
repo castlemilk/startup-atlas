@@ -3669,6 +3669,32 @@ ADDED_NEWSROOMS = [
     {'id': 'finaloop-news',
      'name': 'Finaloop',
      'url': 'https://www.finaloop.com/blog'},
+    # One-hundred-fiftieth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Finix's resources index
+    # (finix.com/resources) is its dated
+    # first-party index, leading with 8 Dec
+    # 2026 entries. FIOR's resources index
+    # (fior.group/resources/) is its dated
+    # first-party index, leading with 8 Dec
+    # and 27 Nov 2026 entries. Checked and not
+    # added: Finnadvance, Finschia and Firebase
+    # (no website in the research file),
+    # FinVolution Group (press releases via
+    # PR Newswire; no first-party dated index
+    # found on its recorded IR domain).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'finix-news',
+     'name': 'Finix',
+     'url': 'https://finix.com/resources'},
+    {'id': 'fior-news',
+     'name': 'FIOR',
+     'url': 'https://fior.group/resources/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
