@@ -3532,6 +3532,28 @@ ADDED_NEWSROOMS = [
     {'id': 'falconx-news',
      'name': 'FalconX',
      'url': 'https://www.falconx.io/newsroom'},
+    # One-hundred-forty-fifth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Falkin's blog index (falkin.com/blog)
+    # is its dated first-party index, leading
+    # with 5 Oct 2026 entries. Fanatics'
+    # media room (fanaticsinc.com/media-room)
+    # is its dated first-party index, leading
+    # with 2 and 1 Dec 2026 entries. Checked
+    # and not added: Fan Controlled Football
+    # (no website in the research file).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'falkin-news',
+     'name': 'Falkin',
+     'url': 'https://falkin.com/blog'},
+    {'id': 'fanatics-news',
+     'name': 'Fanatics',
+     'url': 'https://www.fanaticsinc.com/media-room'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
