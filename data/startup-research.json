@@ -96514,8 +96514,93 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Fetcher",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "fetcher-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-03-21",
+          "amount": 5400000,
+          "currency": "USD",
+          "source": "https://recruitingheadlines.com/outbound-recruiting-platform-fetcher-raises-5-4-million/",
+          "note": "Oversubscribed seed raised late 2018, announced Mar 2019; database seed tranches excluded (cumulative after Series A leaves no room).",
+          "lead_investors": [
+            "Accomplice",
+            "Slow Ventures"
+          ],
+          "participants": [
+            "Picus Capital",
+            "Revel Partners",
+            "Paul English",
+            "Amol Sarva",
+            "James Joaquin"
+          ]
+        },
+        {
+          "id": "fetcher-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-19",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/03/19/fetcher-series-a/",
+          "note": "Increment only; cumulative $12M after round not encoded.",
+          "lead_investors": [
+            "G20 Ventures"
+          ],
+          "participants": [
+            "KFund",
+            "Slow Ventures",
+            "Accomplice"
+          ]
+        },
+        {
+          "id": "fetcher-series-b-2022",
+          "stage": "Series B (equity component)",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-05-19",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/19/fetcher-raises-27m-to-automate-aspects-of-job-candidate-sourcing/",
+          "note": "$27M Series B headline = $20M equity + $7M debt; cumulative $40M not encoded.",
+          "lead_investors": [
+            "Tola Capital"
+          ],
+          "participants": [
+            "G20 Ventures",
+            "KFund",
+            "Accomplice"
+          ]
+        },
+        {
+          "id": "fetcher-series-b-debt-2022",
+          "stage": "Debt (debt component of 2022 round)",
+          "stage_normalised": "Debt",
+          "announced_on": "2022-05-19",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/19/fetcher-raises-27m-to-automate-aspects-of-job-candidate-sourcing/",
+          "note": "Debt component of $27M Series B headline, split explicit in TechCrunch; company PR did not split."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-launched 2014 by Andres Blank, Chris Calmeyn, Javier Castiarena and Santi Aimetta as networking app Caliber, later Scout, then Fetcher.",
+          "source": "https://techcrunch.com/2022/05/19/fetcher-raises-27m-to-automate-aspects-of-job-candidate-sourcing/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "350+ customers at May 2022 Series B, growing 10% month-over-month with ARR tripled in prior 12 months; Juicebox agreed to acquire its IP/assets Oct 2026 as it wound down, terms undisclosed.",
+          "source": "https://techcrunch.com/2022/05/19/fetcher-raises-27m-to-automate-aspects-of-job-candidate-sourcing/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fi, legally Barking Labs Corp., is a smart dog technology company whose GPS and LTE-M enabled smart collar lets owners track their dog's location, set safe-zone alerts and monitor activity, sleep and health behaviour. Launched as the first LTE-M dog collar in 2019, its current range includes the Fi Series 3 Plus collar and the Fi Mini tracker, sold with a subscription for cellular tracking and health insights. Lerer Hippeau was a seed investor, and RRE Ventures and Longview Asset Management led later rounds.",
@@ -96995,8 +97080,59 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fig",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "fig-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-08-25",
+          "amount": 2200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/08/25/fig-raises-2-2m-to-supercharge-the-terminal/",
+          "note": "Only announced priced round; YC cheque and database rows excluded. Not the Portland games-crowdfunding Fig.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Y Combinator",
+            "SV Angel",
+            "Scott Belsky",
+            "Will Gaybrick",
+            "Olivier Pomel",
+            "Jason Warner",
+            "Adam Gross",
+            "Calvin French-Owen",
+            "Kevin Hartz"
+          ]
+        },
+        {
+          "id": "fig-acquisition-2023",
+          "stage": "Acquisition (Amazon/AWS)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2023-08-28",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2023/08/29/amazon-fig-command-line-terminal-generative-ai/",
+          "note": "Amazon acquired Fig's technology, team joined AWS; terms undisclosed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2020 by Brendan Falk (CEO) and Matt Schrage; Y Combinator S20.",
+          "source": "https://techcrunch.com/2021/08/25/fig-raises-2-2m-to-supercharge-the-terminal/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Tens of thousands on waitlist in private beta Aug 2021; hundreds of thousands of users claimed by Aug 2023 AWS acquisition.",
+          "source": "https://www.pymnts.com/amazon-acquisitions/2023/amazon-acquires-fig-to-deliver-tools-and-services-for-developers/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fig.1 Beauty is a skincare brand offering clinically backed, refillable skincare products including retinol treatments, serums, moisturizers and cleansers, with a stated mission to demystify and democratize skincare and make skin health achievable for everyone. It launched direct-to-consumer in 2021 and is an 8VC portfolio company, where co-founder Kimmy Scotti is a founding partner.",
@@ -97189,9 +97325,113 @@
       "hq_city": "Toronto",
       "hq_country": "Canada",
       "name": "Figure 1",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.usv.com/companies/",
-      "website": "https://www.figure1.com"
+      "website": "https://www.figure1.com",
+      "funding_rounds": [
+        {
+          "id": "figure-1-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-12-10",
+          "amount_text": "$2 million",
+          "source": "https://www.mobihealthnews.com/news/doctor-photo-sharing-app-figure-1-raises-2m",
+          "note": "Bare $ for Toronto company, later described ~US$1.6M implying CAD — amount_text.",
+          "lead_investors": [
+            "Version One Ventures",
+            "Rho Canada Ventures"
+          ],
+          "participants": [
+            "Investment Accelerator Fund",
+            "Ryerson Futures",
+            "Zen Chu",
+            "Daniel Debow"
+          ]
+        },
+        {
+          "id": "figure-1-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-08-06",
+          "amount_text": "$4 million",
+          "source": "https://www.mobihealthnews.com/news/figure-1-gets-4m-physician-image-sharing-app",
+          "note": "Bare $ not explicitly USD — amount_text; cumulative $6M after round not encoded.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Rho Canada Ventures",
+            "Version One Ventures",
+            "Jevon MacDonald"
+          ]
+        },
+        {
+          "id": "figure-1-series-a-extension-2015",
+          "stage": "Series A extension",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-10-14",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.privateequityinternational.com/toronto-based-figure-1-expands-series-a-round/",
+          "note": "Explicit additional US$5M increment; Series A total US$9M not encoded as a round.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Version One Ventures",
+            "Rho Canada Ventures",
+            "Allen & Company",
+            "Graph Ventures"
+          ]
+        },
+        {
+          "id": "figure-1-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-06-13",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.zonestartups.com/2017/06/15/rfi-alumni-figure-1-raises-10mm-in-series-b-funding-round/",
+          "note": "Explicit $10MM USD; Canadian-press bare $13M is same round (presumed CAD), not a second round.",
+          "lead_investors": [
+            "Kensington Capital Partners"
+          ],
+          "participants": [
+            "Samsung NEXT Ventures",
+            "John Hancock/Manulife",
+            "Hedgewood",
+            "WTI",
+            "Union Square Ventures",
+            "Rho Canada Ventures",
+            "Version One Ventures"
+          ]
+        },
+        {
+          "id": "figure-1-acquisition-2024",
+          "stage": "Acquisition (Physician's Weekly)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-02-22",
+          "amount_text": "Undisclosed",
+          "source": "https://www.formedics.com/news/physicians-weekly-acquires-figure-1-to-enhance-digital-tools-for-healthcare-professionals",
+          "note": "Acquired by Physician's Weekly; terms undisclosed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2012 in Toronto by Dr Joshua Landy, Richard Penner and Gregory Levey; incubated at Toronto Metropolitan University's DMZ.",
+          "source": "https://www.torontomu.ca/the-creative-school/news-events/news/2024/03/professional-communication-professor-s-healthcare-network-platfo/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Millions of users across 190 countries and 100,000+ documented cases by 2022.",
+          "source": "https://www.torontomu.ca/the-creative-school/news-events/news/2024/03/professional-communication-professor-s-healthcare-network-platfo/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Filiz is a French vertical SaaS platform for private higher-education institutions and apprenticeship training centres (CFAs). Founded in 2021, it helps more than 500 campuses automate financial, administrative and academic operations, including apprenticeship and internship contract management, e-signature and CERFA forms, invoicing to OPCO funding bodies and related school operations. Hexa, through its Hexa Scale programme, invested €6 million in the company in November 2025 to support European expansion.",
@@ -97229,9 +97469,61 @@
       "hq_city": "Santa Monica",
       "hq_country": "United States",
       "name": "Filmhub",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://filmhub.com"
+      "website": "https://filmhub.com",
+      "funding_rounds": [
+        {
+          "id": "filmhub-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-01-19",
+          "amount": 6800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/01/19/filmhub-backed-by-6-8m-from-a16z-and-others-helps-filmmakers-get-their-work-streamed/",
+          "note": "First capital raise despite operating since 2016; database pre-seed excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "8VC",
+            "FundersClub",
+            "Eleven Prime",
+            "Tara Viswanathan",
+            "Nick Greenfield",
+            "David Fraga",
+            "Jerrod Engelberg"
+          ]
+        },
+        {
+          "id": "filmhub-growth-2025",
+          "stage": "Growth financing (stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2025-06-05",
+          "amount_text": "Undisclosed",
+          "source": "https://www.nextequity.com/news.html",
+          "note": "NextEquity-led growth financing, amount undisclosed in primary announcement; database $6.98M Series A figure excluded.",
+          "lead_investors": [
+            "NextEquity Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Started 2016 by film composer Klaus Badelt; Alan d'Escragnolle (ex-Square/Mint/Google) teamed up full-time in 2020; both presented as co-founders.",
+          "source": "https://techcrunch.com/2022/01/19/filmhub-backed-by-6-8m-from-a16z-and-others-helps-filmmakers-get-their-work-streamed/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Distributing 10,000 titles across 100+ streaming channels at Jan 2022, revenue up 3x year-over-year.",
+          "source": "https://techcrunch.com/2022/01/19/filmhub-backed-by-6-8m-from-a16z-and-others-helps-filmmakers-get-their-work-streamed/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fin Analytics is the workplace-analytics business that grew out of Fin, a company incorporated as Fin Exploration Company and founded in San Francisco in 2015 by Sam Lessin and Andrew Kortina. Fin began as a human-assisted virtual assistant, then pivoted to Fin Analytics, a measurement platform that used data from operations work to help companies improve and coach high-performance operations teams, and later to a work-insights platform (dropping 'Analytics' from the name) that captures employee workflow data across applications and turns it into productivity insights. Slow Ventures lists the company in its portfolio as 'Fin Analytics', and Lessin is a Slow Ventures founding partner and a co-founder of Fin Analytics.",
@@ -97263,9 +97555,57 @@
       "hq_city": "Brooklyn",
       "hq_country": "United States",
       "name": "Finaloop",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.finaloop.com"
+      "website": "https://www.finaloop.com",
+      "funding_rounds": [
+        {
+          "id": "finaloop-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$15.2 million",
+          "source": "https://pulse2.com/finaloop-lioran-pinchevski-profile/",
+          "note": "CEO disclosed retrospectively Jul 2023 it closed end of 2021; cumulative $17M not encoded, implied prior capital not separately announced. Bare $ — amount_text.",
+          "participants": [
+            "Accel",
+            "Aleph"
+          ]
+        },
+        {
+          "id": "finaloop-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-06-17",
+          "amount_text": "$35 million",
+          "source": "https://www.prnewswire.com/news-releases/finaloop-secures-35-million-in-series-a-investment-led-by-lightspeed-venture-partners-302174472.html",
+          "note": "Increment only; cumulative $55M not encoded, gap vs increments is undisclosed prior capital. Bare $ — amount_text.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Vesey Ventures",
+            "Commerce Ventures",
+            "Accel",
+            "Aleph"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founders listed by Accel: Eliran Azulai, Lioran Pinchevski (CEO), Omri Haim and Yaron Revah.",
+          "source": "https://www.accel.com/companies/finaloop",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Jun 2024 Series A: customer base grew 400% in prior 12 months, thousands of brands, $13B+ GMV managed; launched 2020, New York and Tel Aviv offices.",
+          "source": "https://www.prnewswire.com/news-releases/finaloop-secures-35-million-in-series-a-investment-led-by-lightspeed-venture-partners-302174472.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Finix is a full-stack payments infrastructure platform that lets software companies, marketplaces and other businesses own, manage and monetise their payments experience, acting as a payment facilitator with developer-friendly APIs, merchant onboarding, compliance and reporting tools, without building an in-house payments system. Founded in San Francisco in 2015 by Richie Serna and Sean Donovan, it is backed by investors including Acrew Capital and Lightspeed Venture Partners, which co-led its Series C. SPARE lead for batch 91.",
@@ -98301,9 +98641,86 @@
       "hq_city": "Auckland",
       "hq_country": "New Zealand",
       "name": "First AML",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.blackbird.vc/portfolio/first-aml",
-      "website": "https://www.firstaml.com"
+      "website": "https://www.firstaml.com",
+      "funding_rounds": [
+        {
+          "id": "first-aml-pre-seed-2019",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.firstaml.com/uk/resources/what-a-year-2019-has-been/",
+          "note": "Company-confirmed first pre-seed led by Flux Fund, amount/date undisclosed; database $200K figures excluded.",
+          "lead_investors": [
+            "Flux Fund"
+          ]
+        },
+        {
+          "id": "first-aml-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$2.5m",
+          "source": "https://www.firstaml.com/uk/resources/what-a-year-2019-has-been/",
+          "note": "Bare $ for NZ company — amount_text; date unresolved (Sep 2019 company blog vs Oct in later release), no day encoded.",
+          "lead_investors": [
+            "Chris Heaslip",
+            "Eliot Crowther"
+          ]
+        },
+        {
+          "id": "first-aml-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-09-16",
+          "amount": 8000000,
+          "currency": "NZD",
+          "source": "https://www.lawfuel.com/anti-money-laundering-startup-first-aml-raises-8-million/",
+          "note": "NZ$8M encoded once; US$5.4M/AU$7.3M presentations are conversions of same round.",
+          "lead_investors": [
+            "Bedrock Capital"
+          ],
+          "participants": [
+            "Chris Heaslip",
+            "Icehouse Ventures"
+          ]
+        },
+        {
+          "id": "first-aml-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-11-01",
+          "amount": 30000000,
+          "currency": "NZD",
+          "source": "https://www.businesswire.com/news/home/20211101005460/en/First-AML-Raises-%2421-Million-in-Series-B-Funding-to-Replace-Businesses-Due-Diligence-Stack",
+          "note": "NZ$30M encoded once; US$21M/A$28.7M are conversions. Cumulative ~US$30.1M not encoded.",
+          "lead_investors": [
+            "Blackbird Ventures",
+            "Headline"
+          ],
+          "participants": [
+            "Bedrock Capital",
+            "Icehouse Ventures",
+            "Eliot Crowther"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2017 by Milan Cooper (co-founder/CEO), Bion Behdin and Chris Caigou, then corporate bankers.",
+          "source": "https://www.businesswire.com/news/home/20211101005460/en/First-AML-Raises-%2421-Million-in-Series-B-Funding-to-Replace-Businesses-Due-Diligence-Stack",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "1,500+ customers, 13M verified entities, 300+ registries/data sources in 185+ countries; offices in NZ, Australia and UK (company-reported).",
+          "source": "https://www.firstaml.com/au/lp/aml-kyc-software-solution/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "First Day Entertainment is a video game studio developing AI-powered games, including single-player titles such as a poker-based deckbuilding roguelike and an RPG with AI companions. It participated in Residency 002 of a16z's SPEEDRUN accelerator programme. PitchBook records a seed round in May 2024 with Andreessen Horowitz among its investors.",
@@ -98473,9 +98890,76 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Firstbase",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.firstbase.io/"
+      "website": "https://www.firstbase.io/",
+      "funding_rounds": [
+        {
+          "id": "firstbase-seed-2021-03",
+          "stage": "Seed (YC Winter 2021 and angels)",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-03-22",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20210322005102/en/Y-Combinator-Backed-Firstbase.io-Is-Helping-Entrepreneurs-in-160-Countries-Start-Companies-in-the-US",
+          "note": "firstbase.io (not Firstbase.com equipment company); amount undisclosed, database YC/Earnest figures excluded.",
+          "lead_investors": [
+            "Earnest Capital"
+          ],
+          "participants": [
+            "Y Combinator",
+            "Adam Wiggins",
+            "Danny Olinsky",
+            "Luke Kanies",
+            "Ben Bryant"
+          ]
+        },
+        {
+          "id": "firstbase-seed-2021-07",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-07-22",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://www.firstbase.io/blog/announcing-our-3m-seed-round",
+          "note": "Company-announced $3M seed increment, no lead disclosed; database later rounds excluded.",
+          "participants": [
+            "Taavet Hinrikus",
+            "Henry Ward",
+            "Sten Tamkivi",
+            "Y Combinator",
+            "Uncommon Capital",
+            "Carta Ventures",
+            "Graphene Ventures",
+            "Amino Capital",
+            "Oyster Ventures"
+          ]
+        },
+        {
+          "id": "firstbase-acquisition-2025",
+          "stage": "Acquisition (Harbor Compliance)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-12-10",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/harbor-compliance-acquires-firstbase-expanding-support-for-entrepreneurs-and-growing-businesses-302638032.html",
+          "note": "Harbor Compliance acquired Firstbase.io; terms undisclosed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Mark Milastsivy (founder/CEO); no co-founder verified from primary/press sources.",
+          "source": "https://www.businesswire.com/news/home/20210322005102/en/Y-Combinator-Backed-Firstbase.io-Is-Helping-Entrepreneurs-in-160-Countries-Start-Companies-in-the-US",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "30,000+ incorporations from nearly 200 countries at Dec 2025 acquisition announcement.",
+          "source": "https://www.prnewswire.com/news-releases/harbor-compliance-acquires-firstbase-expanding-support-for-entrepreneurs-and-growing-businesses-302638032.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fishtail is a trade-finance platform that lets freight forwarders and small and medium-sized businesses finance purchase orders and invoices at any stage of a shipment, using data-driven underwriting to assess shipment risk. It raised a US$4.5 million seed round in December 2021 led by Thursday Ventures, with participation from Rackhouse Ventures and Amara Ventures.",
@@ -98901,9 +99385,93 @@
       "hq_city": "Milwaukee",
       "hq_country": "United States",
       "name": "Fiveable",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.usv.com/companies/",
-      "website": "https://fiveable.me"
+      "website": "https://fiveable.me",
+      "funding_rounds": [
+        {
+          "id": "fiveable-seed-2020-01",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-01-07",
+          "amount": 615000,
+          "currency": "USD",
+          "source": "https://www.edsurge.com/news/2020-01-07-fiveable-raises-615k-seed-round-to-expand-livestream-tutoring-platform",
+          "note": "Seed led by Cream City Ventures.",
+          "lead_investors": [
+            "Cream City Ventures"
+          ]
+        },
+        {
+          "id": "fiveable-seed-2020-10",
+          "stage": "Seed (additional seed round)",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-10-14",
+          "amount": 2300000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20201014005303/en/Fiveable-Secures-2.3-Million-to-Build-Online-Social-Learning-Community-to-Address-Socialization-Motivation-Challenges-for-Students",
+          "note": "Increment only; cumulative $3.5M not encoded (implies unitemised earlier capital).",
+          "lead_investors": [
+            "BBG Ventures"
+          ],
+          "participants": [
+            "Metrodora Ventures",
+            "Deborah Quazzo",
+            "Spero Ventures",
+            "Matchstick Ventures",
+            "Cream City Venture Capital",
+            "27V",
+            "Golden Angel Investors",
+            "SoGal"
+          ]
+        },
+        {
+          "id": "fiveable-seed-2021-04",
+          "stage": "Seed extension (additional seed investment, undisclosed)",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-04-21",
+          "amount_text": "Undisclosed",
+          "source": "https://biztimes.com/fiveable-receives-funding-from-tennis-superstar-serena-williams/?amp=1",
+          "note": "Undisclosed increment; cumulative ~$4.2M not encoded and increment not derived.",
+          "participants": [
+            "Serena Ventures",
+            "Swell Partners"
+          ]
+        },
+        {
+          "id": "fiveable-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-09-28",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/fiveable-closes-10-million-series-a-funding-led-by-union-square-ventures-to-fuel-student-led-social-learning-301386108.html",
+          "note": "Increment only; cumulative $14.2M not encoded.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Owl Ventures",
+            "Progression Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded 2018 by Amanda DoAmaral (co-founder/CEO, former educator) and Tan Ho (co-founder/Chief Experience Officer).",
+          "source": "https://www.prnewswire.com/news-releases/fiveable-closes-10-million-series-a-funding-led-by-union-square-ventures-to-fuel-student-led-social-learning-301386108.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Sep 2021 Series A: 7M+ high school students supported since 2018 across 38 AP subjects, user base grew 4x in 2021.",
+          "source": "https://www.prnewswire.com/news-releases/fiveable-closes-10-million-series-a-funding-led-by-union-square-ventures-to-fuel-student-led-social-learning-301386108.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fivecast is an Australian open-source intelligence (OSINT) software company that helps national security, law enforcement, defence, border security and corporate customers collect and analyse large volumes of online data to uncover threats and actionable insights. Its AI-powered products include the ONYX investigations platform, MATRIX automated vetting and LUNEX threat-network datasets. Fivecast was spun out of the Data to Decisions Cooperative Research Centre in 2017 and in 2023 closed a Series A of almost US$20 million (A$30 million).",
@@ -98929,9 +99497,71 @@
       "hq_city": "Adelaide",
       "hq_country": "Australia",
       "name": "Fivecast",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.mseq.vc/portfolio/fivecast",
-      "website": "https://www.fivecast.com"
+      "website": "https://www.fivecast.com",
+      "funding_rounds": [
+        {
+          "id": "fivecast-grant-2018",
+          "stage": "Grant (Accelerating Commercialisation)",
+          "stage_normalised": "Grant",
+          "announced_on": "2018-10-11",
+          "amount_text": "$433,214",
+          "source": "https://www.defenceconnect.com.au/joint-capabilities/2994-funding-boost-for-south-australian-ai-business",
+          "note": "Matched commercialisation grant, not equity; bare $ amount_text.",
+          "participants": [
+            "Australian Government Accelerating Commercialisation program"
+          ]
+        },
+        {
+          "id": "fivecast-early-2019",
+          "stage": "Growth (early-stage VC round, stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2019-07-03",
+          "amount_text": "$4 million",
+          "source": "https://anthillonline.com/this-ai-powered-national-security-startup-has-secured-4-million-in-funding-for-global-expansion/",
+          "note": "Contemporary press did not label stage; bare $ amount_text.",
+          "lead_investors": [
+            "Main Sequence Ventures"
+          ],
+          "participants": [
+            "South Australian Venture Capital Fund"
+          ]
+        },
+        {
+          "id": "fivecast-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-04-11",
+          "amount": 30000000,
+          "currency": "AUD",
+          "source": "https://www.prnewswire.com/news-releases/fivecast-completes-us-20m-au30m-series-a-raise-with-new-us-and-existing-australian-vc-investors-301793523.html",
+          "note": "AU$30M (almost US$20M) encoded once in AUD; AU$34M cumulative not encoded.",
+          "lead_investors": [
+            "Ten Eleven Ventures"
+          ],
+          "participants": [
+            "Main Sequence",
+            "South Australian Venture Capital Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2017 by Dr Brenton Cooper (CEO), Duane Rivett, David Blockow and Ross Buglak.",
+          "source": "https://www.1011vc.com/portfolio/fivecast",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "100+ employees globally across four offices at Apr 2023 Series A, expanding in Australia/US/UK.",
+          "source": "https://www.prnewswire.com/news-releases/fivecast-completes-us-20m-au30m-series-a-raise-with-new-us-and-existing-australian-vc-investors-301793523.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fiverr is an online marketplace that connects businesses and buyers with freelancers offering digital services such as graphic design, copywriting, voice-over and music and film editing, presented in a catalogue-style, service-as-a-product format. It originally offered services at a flat five-dollar price, from which it takes its name. Fiverr listed on the New York Stock Exchange in 2019 under the ticker symbol FVRR.",
@@ -99093,8 +99723,108 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fivestars",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "fivestars-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-08-02",
+          "amount": 13900000,
+          "currency": "USD",
+          "source": "https://allthingsd.com/20120802/exclusive-fivestars-picks-up-14-million-to-challenge-the-loyalty-punch-card/",
+          "note": "Increment; $16M raised to date cumulative not encoded; seed database figures excluded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "DCM"
+          ]
+        },
+        {
+          "id": "fivestars-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-09-25",
+          "amount": 26000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/09/25/helping-local-businesses-get-the-five-star-review-fivestars-raises-26-million/",
+          "note": "Increment; ~$42.7M cumulative not encoded.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "DCM",
+            "Rogers Communications"
+          ]
+        },
+        {
+          "id": "fivestars-series-c-2016",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-01-22",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/fivestars/venture-capital-funding/xhdskvmmqg",
+          "note": "Increment; conflicting cumulative claims ($105M vs $92M) not encoded.",
+          "lead_investors": [
+            "HarbourVest Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Menlo Ventures",
+            "DCM Ventures"
+          ]
+        },
+        {
+          "id": "fivestars-series-d-2020",
+          "stage": "Series D (equity and debt financing)",
+          "stage_normalised": "Series D",
+          "announced_on": "2020-10-15",
+          "amount": 52500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/10/15/fivestars-series-d/",
+          "note": "Combined equity+debt, split undisclosed — not split; closed pre-COVID, announced Oct 2020; $145.5M cumulative not encoded.",
+          "lead_investors": [
+            "Salt Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "DCM Ventures",
+            "Menlo Ventures",
+            "HarbourVest Partners"
+          ]
+        },
+        {
+          "id": "fivestars-acquisition-2021",
+          "stage": "Acquisition (SumUp)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-10-14",
+          "amount": 317000000,
+          "currency": "USD",
+          "source": "https://ffnews.com/news/sumup-acquires-fivestars-for-317-million",
+          "note": "SumUp acquired Fivestars for $317M cash+stock.",
+          "lead_investors": [
+            "SumUp"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2010 by Victor Ho and Matt Doka, previously McKinsey loyalty-programme advisers.",
+          "source": "https://allthingsd.com/20120802/exclusive-fivestars-picks-up-14-million-to-challenge-the-loyalty-punch-card/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At SumUp acquisition: 70M+ consumer members, 12,000 small businesses, $3B+ sales and 100M transactions per year.",
+          "source": "https://ffnews.com/news/sumup-acquires-fivestars-for-317-million",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fivetran is an automated data integration platform that copies data from SaaS applications, databases and other sources into cloud warehouses and lakes for analytics and AI use. In October 2025 it announced an all-stock merger with dbt Labs, which completed on 1 June 2026, with the combined company initially operating as Fivetran + dbt Labs under Fivetran co-founder George Fraser as CEO.",
@@ -100285,8 +101015,109 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "FlightCar",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "flightcar-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 590000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/04/15/flightcar-5-5m-funding/",
+          "note": "Seed before launch, reported Apr 2013; database $570K/date excluded.",
+          "participants": [
+            "Y Combinator",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "flightcar-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-04-15",
+          "amount": 5500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/04/15/flightcar-5-5m-funding/",
+          "note": "TechCrunch labels Series A; 2014 round also labelled Series A by company — both preserved as reported.",
+          "participants": [
+            "General Catalyst",
+            "SoftBank Capital",
+            "Brian Chesky",
+            "Seacrest Global Group",
+            "Alexis Ohanian",
+            "Garry Tan",
+            "Harj Taggar",
+            "Emmett Shear",
+            "Erik Blachford",
+            "First Round Capital",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "flightcar-series-a-2014",
+          "stage": "Series A (new money, as labelled by company)",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-09-10",
+          "amount": 13500000,
+          "currency": "USD",
+          "source": "https://www.prweb.com/releases/flightcar_raises_20m_in_total_funding_to_focus_on_expansion/prweb12156123.htm",
+          "note": "$13.5M new money increment; $20M to date cumulative not encoded.",
+          "lead_investors": [
+            "GGV Capital"
+          ],
+          "participants": [
+            "General Catalyst",
+            "SoftBank Capital",
+            "First Round Capital",
+            "Comcast Ventures",
+            "Eduardo Saverin"
+          ]
+        },
+        {
+          "id": "flightcar-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-10-08",
+          "amount": 20700000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/10/08/employees-deplane-from-flightcar-as-it-undergoes-major-restructuring/",
+          "note": "Quietly raised Sep 2015, reported Oct 2015; ~$40M cumulative not encoded.",
+          "participants": [
+            "Priceline Group",
+            "Tencent Holdings",
+            "GGV Capital",
+            "General Catalyst",
+            "SoftBank Capital",
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "flightcar-acquisition-2016",
+          "stage": "Acquisition (technology platform sale to Mercedes-Benz)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2016-07-14",
+          "amount_text": "Undisclosed",
+          "source": "https://globalventuring.com/blog/2016/07/18/flightcar-makes-crash-landing-at-mercedes-benz/",
+          "note": "Closed remaining airport stations Jul 2016 and sold technology platform to Mercedes-Benz Research and Development North America; terms undisclosed, not a priced whole-company acquisition."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founding team Rujul Zaparde, Kevin Petrovic and Shri Ganeshram.",
+          "source": "https://techcrunch.com/2013/04/15/flightcar-5-5m-funding/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "17 locations and ~150 staff at 2015 peak; shut down Jul 2016 with technology sold to Mercedes-Benz.",
+          "source": "https://www.digitaltrends.com/cars/flightcar-closed-mercedes-bought-tech/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flightfox is a B2B travel management platform that combines booking technology with a global network of human travel experts to plan, book, monitor and manage complex group travel. It specialises in educational and study-abroad programmes, humanitarian organisations, corporate groups and unaccompanied-minor travel. It began in 2012 as a crowdsourced consumer flight-search service in which expert travellers competed to find the best fares, graduated from Y Combinator's Summer 2012 batch, and later pivoted to B2B group travel management.",
@@ -100324,8 +101155,86 @@
       "hq_city": "Mexico City",
       "hq_country": "Mexico",
       "name": "Flink (Mexican fintech)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "flink-mx-investment-2019",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-12-09",
+          "amount_text": "Undisclosed",
+          "source": "https://www.contxto.com/es/fondeo/latinia-hace-inversion-no-revelada-neobanco-flink/",
+          "note": "Mexican Flink (Miflink), not German grocery Flink. Latinia undisclosed investment reported Dec 2019; database $1M seed excluded (programme-funding conflation).",
+          "participants": [
+            "Latinia"
+          ]
+        },
+        {
+          "id": "flink-mx-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-02-04",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/02/04/accel-backs-mexican-startup-flinks-effort-to-bring-investing-to-latin-america/",
+          "note": "Explicit US$12M per LAVCA.",
+          "lead_investors": [
+            "Accel"
+          ],
+          "participants": [
+            "ALLVP",
+            "Clocktower",
+            "Kevin Efrusy",
+            "Oskar Hjertonsson",
+            "Raptor Financial Group"
+          ]
+        },
+        {
+          "id": "flink-mx-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-08-25",
+          "amount": 57000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/08/25/mexican-neobroker-flink-raises-57m-from-lightspeed-the-chainsmokers-to-boost-financial-inclusion-in-latam/",
+          "note": "Explicit USD57M per LAVCA; nearly $70M cumulative not encoded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Accel",
+            "ALLVP",
+            "Clocktower",
+            "Mantis Venture Capital"
+          ]
+        },
+        {
+          "id": "flink-mx-acquisition-2023",
+          "stage": "Acquisition (Webull)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2023-11-28",
+          "amount_text": "Undisclosed",
+          "source": "https://contxto.com/en/mexico/webull-acquires-flink-to-enter-the-mexican-investment-market/",
+          "note": "Webull acquired all shares of Miflink S.A.P.I. de C.V.; terms undisclosed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Named co-founders Sergio Jimenez Amozurrutia and Rick Rafael Bueno; founded 2017, app launched 2018 (founder list may be incomplete).",
+          "source": "https://latamlist.com/flink-raises-12m-series-a-led-by-accel/amp/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "1.6M users at Aug 2021 Series B, described as Mexico's largest retail brokerage; acquired by Webull Nov 2023.",
+          "source": "https://techcrunch.com/2021/08/25/mexican-neobroker-flink-raises-57m-from-lightspeed-the-chainsmokers-to-boost-financial-inclusion-in-latam/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flip (legal entity PILF, Inc., doing business as FLIP) is a community-driven marketplace for hard-to-find, rare and limited-edition sneakers, billed as 'everyone's sneaker connect'. Its mobile app runs short, time-limited auctions (around 90 minutes) from curated sellers, with the FLIP team reviewing seller-submitted photos before items are approved for sale. It went through Y Combinator and received an investment from Lightspeed Venture Partners in 2017 after its founder appeared on the Apple Music show Planet of the Apps. It is the sneaker marketplace Flip, not the social-commerce company of the same name.",
