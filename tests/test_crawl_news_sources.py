@@ -3423,6 +3423,37 @@ ADDED_NEWSROOMS = [
      'url': 'https://evervault.com/blog'},
     {'id': 'exa-news', 'name': 'Exa',
      'url': 'https://exa.ai/blog'},
+    # One-hundred-forty-first #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Expel's blog index (expel.com/blog/)
+    # is its dated first-party index, leading
+    # with 15 and 9 Dec 2026 entries.
+    # ezCater's news index
+    # (ezcater.com/company/news) is its
+    # dated first-party index, leading with
+    # 8 Dec and 12 Nov 2026 press releases.
+    # Checked and not added: Exabeam (blog
+    # index undated), ExactTarget, Expert360,
+    # Extensity, Extra, Extraordinary Money
+    # (no website), Excellent (posts stale
+    # since 2023), Exergenics (no index),
+    # Exowatt (news page thin), Expedock
+    # (blog latest Jun 2026), Experiment
+    # (press stale since 2014), explaino
+    # (no own-domain index), Exponent Energy
+    # (blog latest Apr 2026), Exposure (user
+    # stories, no company index), Eyecandy
+    # Robotics, Eyecue Insights (no index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'expel-news', 'name': 'Expel',
+     'url': 'https://expel.com/blog/'},
+    {'id': 'ezcater-news', 'name': 'ezCater',
+     'url': 'https://www.ezcater.com/company/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
