@@ -93755,9 +93755,95 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "name": "Fable Food",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.blackbird.vc/portfolio/fable",
-      "website": "https://fablefood.co"
+      "website": "https://fablefood.co",
+      "funding_rounds": [
+        {
+          "id": "fable-food-grant-2019",
+          "stage": "Grant (Mars Seeds of Change accelerator)",
+          "stage_normalised": "Grant",
+          "amount_text": "Up to A$40,000",
+          "source": "https://insidefmcg.com.au/2019/08/14/edible-insects-to-fermented-foods-mars-backs-six-innovative-start-ups/",
+          "note": "Each of six cohort startups received up to A$40,000; exact disbursement to Fable not separately confirmed, database date excluded.",
+          "participants": [
+            "Mars Food Australia",
+            "Food Innovation Australia Limited"
+          ]
+        },
+        {
+          "id": "fable-food-pre-seed-2019",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "$1.5 million",
+          "source": "https://www.founders.unsw.edu.au/news/could-chicken-free-chicken-and-no-beef-beef-play-part-building-more-sustainable-future",
+          "note": "Initial capital raise late 2019; bare $ for Australian company — amount_text; database exact date excluded.",
+          "participants": [
+            "Blackbird Ventures",
+            "Grok Ventures"
+          ]
+        },
+        {
+          "id": "fable-food-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-08-11",
+          "amount": 6500000,
+          "currency": "AUD",
+          "source": "https://techcrunch.com/2021/08/11/mushroom-based-meat-alternative-startup-fable-food-raises-6-5m-aud-will-launch-in-the-u-s/",
+          "note": "Explicit A$6.5M (approx US$4.8M at announcement) encoded once in AUD.",
+          "lead_investors": [
+            "Blackbird Ventures"
+          ],
+          "participants": [
+            "AgFunder",
+            "Aera VC",
+            "Better Bite Ventures",
+            "Ban Choon Marketing",
+            "Warren Hogarth"
+          ]
+        },
+        {
+          "id": "fable-food-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-02-08",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/02/08/fable-foods-series-a/",
+          "note": "Explicit US$8.5M, closed Nov 2022 per CEO; about $14.5M cumulative total not encoded (mixed currencies).",
+          "lead_investors": [
+            "K3 Ventures"
+          ],
+          "participants": [
+            "Greg Creed",
+            "Peter Singer",
+            "Frantz Braha",
+            "Adrien Desbaillets",
+            "Blackbird Ventures",
+            "AgFunder",
+            "Aera VC",
+            "Osher Günsberg",
+            "Audrey Griffen"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2019 by Michael Fox (ex-Shoes of Prey, CEO), Jim Fuller (chef/chemical engineer/mycologist) and Chris McLoghlin (organic mushroom farmer).",
+          "source": "https://techcrunch.com/2021/08/11/mushroom-based-meat-alternative-startup-fable-food-raises-6-5m-aud-will-launch-in-the-u-s/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "In 600+ Woolworths stores within six months of Dec 2019 launch; by Mar 2023 revenue had roughly doubled each year with 17 full-time staff, near P&L breakeven.",
+          "source": "https://agfundernews.com/fable-food-ceo-talks-alt-meat-mushrooms-and-fundraising",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fabrion is an AI-native platform — described by the company as an AI operating system for industrial manufacturers — that accelerates technology adoption across complex, multi-tier industrial value chains. Built through 8VC's Build program, the platform unifies fragmented pre-production, production and post-production data into real-time insights and actions, using knowledge graphs and agentic systems with deterministic, auditable execution for mission-critical workflows. Fabrion raised a $10.5 million seed round from 8VC in September 2025.",
@@ -93979,9 +94065,115 @@
         }
       ],
       "name": "Facet (financial planning)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://slow.co/portfolio",
-      "website": "https://facet.com"
+      "website": "https://facet.com",
+      "funding_rounds": [
+        {
+          "id": "facet-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "~$4 million (inferred)",
+          "source": "https://venturebeat.com/entrepreneur/facet-wealth-raises-33-million-for-personal-finance-platform",
+          "note": "Inferred only: $37M raised to date reported immediately after $33M Series A, seed investors named but no source states a $4M round or date — amount_text.",
+          "participants": [
+            "Slow Ventures",
+            "Zeitgeist",
+            "Upshift",
+            "Accelerator Ventures"
+          ]
+        },
+        {
+          "id": "facet-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-09-10",
+          "amount": 33000000,
+          "currency": "USD",
+          "source": "https://technical.ly/2018/09/10/baltimore-based-personal-finance-startup-facet-wealth-raises-33m/",
+          "note": "Increment only; $37M cumulative after round not encoded.",
+          "lead_investors": [
+            "Warburg Pincus"
+          ],
+          "participants": [
+            "Slow Ventures"
+          ]
+        },
+        {
+          "id": "facet-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-09-29",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://technical.ly/2020/09/29/facet-wealth-raises-25-million-series-b-launches-financial-planning-product-for-employers/",
+          "note": "Increment only; press date used over database 22 Sep variant.",
+          "lead_investors": [
+            "Warburg Pincus"
+          ]
+        },
+        {
+          "id": "facet-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-01-19",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220119005416/en/Facet-Wealth-Secures-%24100-Million-in-Series-C-Round",
+          "note": "Increment only; ~$165M cumulative claim not encoded.",
+          "lead_investors": [
+            "Durable Capital Partners"
+          ],
+          "participants": [
+            "Warburg Pincus",
+            "TeleSoft Partners",
+            "Green Cow Venture Capital"
+          ]
+        },
+        {
+          "id": "facet-debt-2024",
+          "stage": "Debt (loan component of 2024 additional financing)",
+          "stage_normalised": "Debt",
+          "announced_on": "2024-10-08",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://citywire.com/ria/news/facet-raises-35m-in-mezzanine-deal-led-by-multiplier-capital/a2451630",
+          "note": "$35M additional financing = $25M Multiplier Capital loan + $10M equity, split explicit; company did not label it Series D.",
+          "lead_investors": [
+            "Multiplier Capital"
+          ]
+        },
+        {
+          "id": "facet-equity-2024",
+          "stage": "Growth (equity component of 2024 additional financing)",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-10-08",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20241008234172/en/5724582/Facet-Secures-35-Million-in-Additional-Funding-to-Broaden-Access-to-High-Quality-Financial-Advice",
+          "note": "Equity component of $35M additional financing; ~$210M cumulative claim not encoded, database tranche splits excluded.",
+          "participants": [
+            "Warburg Pincus",
+            "Audacious Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded 2016 by Anders Jones (CEO), Patrick McKenna and Brent Weiss; rebranded Facet Wealth to Facet in early 2023.",
+          "source": "https://www.businesswire.com/news/home/20220816005831/en/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "More than 10,000 clients at Jan 2022 Series C; about 14,500 clients and nearly $3.5bn AUM by Oct 2024.",
+          "source": "https://citywire.com/ria/news/facet-raises-35m-in-mezzanine-deal-led-by-multiplier-capital/a2451630",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Facet Amtech is a University of Newcastle spin-out developing a single-step process to produce ammonia directly from air and water using a proprietary multifunctional, oxygen-tolerant catalyst, eliminating the dedicated hydrogen production and air separation steps of conventional Haber-Bosch plants. The Newcastle, Australia company has built the world's first air-feeding ammonia reactor and is scaling toward a 1 kg-per-day pilot plant in early 2027, with a licensing and catalyst-supply model aimed at fertiliser, shipping-fuel and energy markets. It is backed by Main Sequence and Uniseed.",
@@ -95019,9 +95211,69 @@
       "hq_city": "Mumbai",
       "hq_country": "India",
       "name": "FanCraze",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.fancraze.com"
+      "website": "https://www.fancraze.com",
+      "funding_rounds": [
+        {
+          "id": "fancraze-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-11-03",
+          "amount_text": "$17.4 million",
+          "source": "https://daplab.webflow.io/newsroom/faze-technologies-announces-17-4m-in-seed-funding-and-seals-a-partnership-deal-with-the-international-cricket-council-to-bring-nfts-to-the-flow-blockchain",
+          "note": "Announced as Faze Technologies; bare $ for Indian company — amount_text.",
+          "lead_investors": [
+            "Tiger Global"
+          ],
+          "participants": [
+            "Coatue",
+            "Sequoia Capital India",
+            "Dapper Labs",
+            "Samsung Next",
+            "Courtside Ventures",
+            "Bow Capital"
+          ]
+        },
+        {
+          "id": "fancraze-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-25",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.techinasia.com/cr7-bats-indiannft-startups-fancraze-100m",
+          "note": "Explicit US$100M; announcement coverage says Insight led, earlier Bloomberg report said B Capital and Insight co-led. Cumulative $117.4M not encoded; database 2023 round excluded.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "B Capital",
+            "Mirae Financial",
+            "Tiger Global",
+            "Coatue Management",
+            "Sequoia Capital India",
+            "Courtside Ventures",
+            "Cristiano Ronaldo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 by Anshum Bhambri (CEO) and Sundar Raman (ex-IPL COO); some directories also name Kushagra Kohli as co-founder.",
+          "source": "https://www.techinasia.com/cr7-bats-indiannft-startups-fancraze-100m",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Marketplace live early Feb 2022 and had already recorded millions of dollars in revenue in beta (company statement); partners included ICC and Cricket West Indies.",
+          "source": "https://www.techinasia.com/cr7-bats-indiannft-startups-fancraze-100m",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fanhouse was a creator subscription and fan-funding platform that let content creators earn from paid subscriptions, tips and private content, positioning itself as a brand-safe alternative to OnlyFans with a 90% creator payout rate. It launched in November 2020, raised a $20 million Series A led by Andreessen Horowitz in 2022, and was acquired by rival creator platform Passes in July 2023, after which the standalone service shut down on 21 August 2023.",
@@ -95047,8 +95299,61 @@
       "hq_city": "Walnut",
       "hq_country": "United States",
       "name": "Fanhouse",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "fanhouse-pre-seed-2021",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 1300000,
+          "currency": "USD",
+          "source": "https://www.fastcompany.com/90864003/how-this-patreon-and-onlyfans-rival-is-trying-to-live-up-to-its-creator-first-ethos",
+          "note": "May 2021, exact day database-only; also called seed in databases. Lead attribution per Business Insider reporting.",
+          "lead_investors": [
+            "Chapter One",
+            "MANTIS Venture Capital"
+          ]
+        },
+        {
+          "id": "fanhouse-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-05-11",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/11/fanhouse-creator-monetization-rosie-nguyen/",
+          "note": "Increment only; database totals ($34.3M/$50-100M) with no press-reported extra round excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "fanhouse-acquisition-2023",
+          "stage": "Acquisition (Passes)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2023-07-13",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2023/07/14/passes-acquired-fanhouse-but-some-creators-are-apprehensive/",
+          "note": "Passes acquired Fanhouse, terms undisclosed; creators offered migration. Acquirer's own seed is not Fanhouse funding."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founding trio Rosie Nguyen (CMO), Khoi Le (CEO) and Amy Shen (CTO, ex-Robinhood/Google); some reports also name Jerry Meng as co-founder.",
+          "source": "https://techcrunch.com/2022/05/11/fanhouse-creator-monetization-rosie-nguyen/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Approaching $10M cumulative creator payouts by May 2022 and more than $13M paid to creators by Mar 2023, on a 10% platform take.",
+          "source": "https://www.fastcompany.com/90864003/how-this-patreon-and-onlyfans-rival-is-trying-to-live-up-to-its-creator-first-ethos",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fantom Foundation Ltd is the legal entity behind the Fantom Opera blockchain, an EVM-compatible Layer-1 smart contract platform using the Lachesis aBFT consensus protocol, and issuer of the FTM token through its 2018 token sale. The foundation raised a $10 million strategic round led by Hashed in May 2024 to build the successor Sonic chain, and the organisation subsequently rebranded as Sonic Labs, which launched Sonic in December 2024 with a 1:1 FTM-to-S token migration.",
@@ -95373,9 +95678,57 @@
       ],
       "hq_country": "United States",
       "name": "FarmRaise",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://pear.vc/companies/",
-      "website": "https://farmraise.com"
+      "website": "https://farmraise.com",
+      "funding_rounds": [
+        {
+          "id": "farmraise-venture-2020",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "$2.2 million",
+          "source": "https://tomkat.stanford.edu/news/investing-farmers",
+          "note": "Stanford TomKat Center states $2.2M venture capital secured in 2020, no investors/date; most databases omit it, so flagged as amount_text rather than merged into seed."
+        },
+        {
+          "id": "farmraise-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-01-21",
+          "amount": 7200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/01/21/farmraise-aims-to-become-a-financial-services-giant-starting-with-farm-grants/",
+          "note": "Announcement date used; databases date close to Dec 2021 and a Form D summary claims $7.6M sold — not encoded as an extra round.",
+          "lead_investors": [
+            "Susa Ventures"
+          ],
+          "participants": [
+            "Cendana Capital",
+            "University of Chicago",
+            "Ulu Ventures",
+            "Pear VC",
+            "Better Tomorrow Ventures",
+            "Incite Ventures",
+            "Financial Ventures Studio"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Jayce Hafner (CEO), Sami Tellatin (COO) and Albert Abedi (head of product); Hafner and Tellatin were Stanford MBA classmates.",
+          "source": "https://tomkat.stanford.edu/news/investing-farmers",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Nearly 10,000 farms on the platform by Jan 2022 with Cargill and Corteva partnerships; later nearly 800 paying customers and 10,000+ free account holders.",
+          "source": "https://techcrunch.com/2022/01/21/farmraise-aims-to-become-a-financial-services-giant-starting-with-farm-grants/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Farther (Farther Finance) is a technology-first wealth management firm and registered investment adviser that pairs human financial advisors with a proprietary platform covering financial planning, investing, tax and estate work. Lightspeed led its Series B and describes it as a full-stack wealth management platform for advisors to manage and grow their client base. It is distinct from other companies using the Farther name; this record binds only the Lightspeed-backed wealth platform.",
@@ -95753,9 +96106,71 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Feathery",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://feathery.io"
+      "website": "https://feathery.io",
+      "funding_rounds": [
+        {
+          "id": "feathery-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://www.wealthmanagement.com/artificial-intelligence/feathery-raises-30m-for-ai-wealth-management-tools",
+          "note": "$4.5M seed in 2021; co-lead status per later coverage, other backers' entry round not primary-verified.",
+          "lead_investors": [
+            "Index Ventures",
+            "Bain Capital Ventures"
+          ]
+        },
+        {
+          "id": "feathery-venture-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-10-14",
+          "amount_text": "Undisclosed",
+          "source": "https://www.feathery.io/blog/feathery-secures-investment-from-erie-strategic-ventures-to-accelerate-ai-powered-data-intake",
+          "note": "Company calls it a venture round, amount undisclosed; databases mislabel it seed.",
+          "participants": [
+            "Erie Strategic Ventures"
+          ]
+        },
+        {
+          "id": "feathery-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-07-14",
+          "amount_text": "Undisclosed",
+          "source": "https://portageinvest.com/news/feathery-raises-30m-to-scale-the-ai-operating-decisioning-system-for-financial-services",
+          "note": "$30M is total funding to date including this Series A, not the round size; increment undisclosed and not derived. Database $30M round/$120M valuation excluded.",
+          "lead_investors": [
+            "Portage Ventures"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Allstate Strategic Ventures",
+            "Clocktower Ventures",
+            "Erie Strategic Ventures",
+            "Bain Capital Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 by Peter Dun (CEO, ex-Robinhood onboarding/growth) and Zack Khan (ex-Hightouch); launched publicly in 2022.",
+          "source": "https://www.feathery.io/blog/feathery-secures-investment-from-erie-strategic-ventures-to-accelerate-ai-powered-data-intake",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Jul 2026 served more than 300 insurance and wealth-management firms, processing tens of millions of monthly submissions.",
+          "source": "https://portageinvest.com/news/feathery-raises-30m-to-scale-the-ai-operating-decisioning-system-for-financial-services",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Federato is an AI-native underwriting platform (RiskOps) for property and casualty and specialty insurance carriers and managing general agents. It delivers real-time portfolio insights across underwriting decisions to help insurers triage, price and bind risks aligned with portfolio strategy. Pear VC backed the company through PearX S20 after its founders won the 2020 Pear Competition at Stanford GSB.",
@@ -95902,8 +96317,80 @@
       "hq_city": "Chicago",
       "hq_country": "United States",
       "name": "FeedBurner",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.usv.com/companies/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.usv.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "feedburner-series-a-2004",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2007/05/23/100-million-payday-for-feedburner-this-deal-is-confirmed/",
+          "note": "Portage funded the $1M Series A in 2004; database exact date excluded.",
+          "participants": [
+            "Portage Venture Partners"
+          ]
+        },
+        {
+          "id": "feedburner-series-b-2005",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2005-04-03",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.burningdoor.com/feedburner/archives/001136.html",
+          "note": "Company-announced second round; later $9M Series B reporting conflates this with USV's later investment — not encoded.",
+          "lead_investors": [
+            "Mobius Venture Capital"
+          ],
+          "participants": [
+            "Sutter Hill Ventures",
+            "Portage Venture Partners",
+            "Draper Fisher Jurvetson"
+          ]
+        },
+        {
+          "id": "feedburner-investment-2006",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2006-02-06",
+          "amount_text": "Undisclosed",
+          "source": "https://www.usv.com/writing/feedburner",
+          "note": "USV investment, amount undisclosed; $10M over 2.5 rounds at acquisition implies roughly $2M beyond first two rounds, arithmetic only — not encoded.",
+          "participants": [
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "feedburner-acquisition-2007",
+          "stage": "Acquisition (Google)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2007-06-01",
+          "amount_text": "Around $100 million (reported; officially undisclosed)",
+          "source": "https://techcrunch.com/2007/06/01/google-announces-feedburner-look-for-adsense-integration/",
+          "note": "Google acquisition announced 1 Jun 2007, price officially undisclosed; reported around $100M.",
+          "lead_investors": [
+            "Google"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2004 by Dick Costolo, Eric Lunt, Steve Olechowski and Matt Shobe, formerly consultants together at Andersen Consulting.",
+          "source": "https://en.wikipedia.org/wiki/FeedBurner",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over 40,000 active feeds by Apr 2005; 431,171 publishers by the Jun 2007 Google acquisition.",
+          "source": "https://searchengineland.com/google-confirms-acquisition-of-feedburner-11368",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Feedplan is a restaurant meal plan and subscription app that lets customers purchase, manage and redeem prepaid meal plans for takeout or dine-in at local restaurants, offering savings on multiple meals. It gives restaurants an alternative revenue stream without high service fees. The company is based in Denver, Colorado, and is listed on a16z's investment list via the a16z Talent x Opportunity Initiative.",
@@ -96139,8 +96626,53 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fei Labs",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.coinbase.com/ventures/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.coinbase.com/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "fei-labs-venture-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-03-08",
+          "amount": 19000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2021/03/08/coinbase-naval-framework-ventures-back-19m-raise-for-a-capital-efficient-stablecoin",
+          "note": "Venture raise with no stage label or lead named in announcement; later investor-list additions unverified for this round.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Framework Ventures",
+            "Coinbase Ventures",
+            "Naval Ravikant",
+            "ParaFi Capital",
+            "Variant Fund"
+          ]
+        },
+        {
+          "id": "fei-labs-token-sale-2021",
+          "stage": "Token sale (FEI Genesis launch)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-04-03",
+          "amount_text": "639,000 ETH (nearly $1.3 billion at conclusion)",
+          "source": "https://decrypt.co/63924/investment-round-fei-labs-raise-almost-1-3-billion",
+          "note": "Genesis minting concluded 3 Apr 2021: 639,000 ETH of protocol-controlled value collateralising FEI, not equity funding to Fei Labs — not added to equity raised."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Fei Protocol founded under Fei Labs by Joey Santoro (CEO), Brianna Montgomery and Sebastian Delgado; launched Mar/Apr 2021.",
+          "source": "https://www.gate.com/learn/articles/what-are-tribe-and-fei-all-you-need-to-know-about-tribe/4901",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Merged with Rari Capital under Tribe DAO in Dec 2021 (token merger, not a priced acquisition); after the Apr 2022 Rari exploit, Fei Labs proposed winding Tribe DAO down in Aug 2022 with FEI redeemable 1:1 for DAI.",
+          "source": "https://www.bankless.com/the-biggest-shutdown",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Félix Pago (operated by Felix Technologies Inc.) is a cross-border fintech that lets Latino immigrants in the United States send remittances to Latin America entirely through WhatsApp, with no separate app download, delivering funds to bank accounts, mobile wallets or cash pickup points. It has since expanded from remittances toward a broader AI-powered financial platform for Latino customers, settling parts of its cross-border operations over stablecoin rails. Newtopia's portfolio page lists the company under the bare name \"Felix\"; the distinguishing name Félix Pago is used here.",
@@ -96618,9 +97150,77 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Fi",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lererhippeau.com/portfolio",
-      "website": "https://tryfi.com"
+      "website": "https://tryfi.com",
+      "funding_rounds": [
+        {
+          "id": "fi-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$3 million (derived)",
+          "source": "https://www.businesswire.com/news/home/20210225005161/en/",
+          "note": "Lerer Hippeau led the 2017 seed; amount derived ($7M Series A brought total to $10M) — amount_text, database dates/amounts excluded.",
+          "lead_investors": [
+            "Lerer Hippeau"
+          ],
+          "participants": [
+            "Freestyle VC"
+          ]
+        },
+        {
+          "id": "fi-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/fi/venture-capital-funding/wsssgjcfwf",
+          "note": "Increment only; $10M cumulative after round not encoded.",
+          "lead_investors": [
+            "RRE Ventures"
+          ],
+          "participants": [
+            "Lerer Hippeau",
+            "Freestyle VC"
+          ]
+        },
+        {
+          "id": "fi-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-02-25",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210225005161/en/",
+          "note": "Increment only; $40M cumulative after round not encoded. Database Series B1 label/date excluded.",
+          "lead_investors": [
+            "Longview Asset Management"
+          ],
+          "participants": [
+            "Advance Venture Partners",
+            "Gokul Rajaram",
+            "RRE Ventures",
+            "Lerer Hippeau",
+            "Freestyle VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2017 by Jonathan Bensamoun (ex-Square) and Loren Kirkby (ex-Dropcam/Google Nest); legal entity Barking Labs Corp.",
+          "source": "https://www.businesswire.com/news/home/20210225005161/en/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Approaching $100M ARR with a little under 1 million users and no capital raised for about five years (founder-quoted, unaudited).",
+          "source": "https://pitchbook.com/news/articles/pet-collars-fi-refuse-vc-funding",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fiddler AI, legally Fiddler Labs, is an enterprise AI observability and model performance management platform that helps data science, MLOps and business teams monitor, explain, analyse and improve machine learning models and AI agents in production. It provides model monitoring, explainability, drift and bias detection, analytics and governance and guardrails tooling intended to build trustworthy, responsible AI. It is backed by Insight Partners, Lightspeed Venture Partners and Lux Capital. In November 2026 CrowdStrike signed a definitive agreement to acquire Fiddler AI, with closing expected in CrowdStrike's fourth quarter of fiscal 2027.",
@@ -97061,8 +97661,67 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "FiftyThree",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "fiftythree-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-06-18",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/06/18/fiftythree-a16z/",
+          "note": "Increment only; database seed $750K excluded (no verifiable press amount).",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Highline Ventures",
+            "Thrive Capital",
+            "SV Angel",
+            "Jack Dorsey"
+          ]
+        },
+        {
+          "id": "fiftythree-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-03-17",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/03/17/fiftythree-30m-think-kit/",
+          "note": "Increment only; more than $45M raised cumulative at acquisition not encoded, database total/date variants excluded.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ]
+        },
+        {
+          "id": "fiftythree-acquisition-2018",
+          "stage": "Acquisition (assets/IP to WeTransfer)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-08-21",
+          "amount_text": "Undisclosed",
+          "source": "https://www.geekwire.com/2018/file-sharing-service-wetransfer-acquires-fiftythree-maker-paper-paste-creative-apps/",
+          "note": "WeTransfer acquired Paper and Paste apps, employees, patents and trademarks — not the company itself; terms undisclosed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2011 by Georg Petschnigg, Jon Harris, Julian Walker and Andrew S. Allen; several were Microsoft Courier veterans.",
+          "source": "https://www.geekwire.com/2013/microsoft-courier-vets-awardwinning-ipad-app-paper-scored-15m-andreessen-horowitz/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Paper had 13M+ downloads by Mar 2015 and 25M downloads by Aug 2018 acquisition; Paste used by 100,000+ creative teams.",
+          "source": "https://www.geekwire.com/2018/file-sharing-service-wetransfer-acquires-fiftythree-maker-paper-paste-creative-apps/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fig was a developer-tools company that added IDE-style autocomplete, visual apps and keyboard shortcuts to existing command-line terminals, aiming to make the terminal more accessible to beginners and more productive for advanced engineers. A Y Combinator Summer 2020 company, it was acquired by Amazon Web Services in August 2023, its team joined AWS, and the standalone Fig product was sunset on 1 September 2024.",
@@ -101419,9 +102078,48 @@
       "hq_city": "Sherman Oaks",
       "hq_country": "United States",
       "name": "Flipcash",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.usv.com/portfolio/company/flipcash",
-      "website": "https://flipcash.xyz"
+      "website": "https://flipcash.xyz",
+      "funding_rounds": [
+        {
+          "id": "flipcash-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-02-06",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://solanafloor.com/news/code-raises-6-5-million-to-revolutionize-microtransactions-for-digital-creators",
+          "note": "Announced under prior name Code; explicit US$6.5M in reporting, rounded $7M snapshot excluded. No later Flipcash-branded round verified.",
+          "lead_investors": [
+            "M13",
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Balaji Srinivasan",
+            "Roham Gharegozlou",
+            "Anatoly Yakovenko",
+            "Raj Gokal",
+            "Mert Mumtaz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founder/CEO Ted Livingston previously founded Kik and kept the same core team of nine together for a decade across multiple companies.",
+          "source": "https://www.m13.co/article/investment-announcement-code-micropayments-blockchain",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Flipcash launched 10 Jun 2025 as a Solana/USDC self-custodial digital-cash app, succeeding Code.",
+          "source": "https://solanacompass.com/learn/Lightspeed/what-is-flipcash-ted-livingston",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flipside Crypto was a Boston blockchain data and analytics company that provided curated, SQL-queryable on-chain data across dozens of blockchains, free analytics tools and dashboards, analyst bounty programmes, and its FCAS (Fundamental Crypto Asset Score) rating of cryptoasset health, distributed via partners such as CoinMarketCap and Messari. It raised a US$50 million Series A led by Republic Capital in April 2022, with Coinbase Ventures and Digital Currency Group among its earlier investors. In 2026 the company was split and sold: its blockchain data business went to SonarX in May 2026, and its AI business was bought by Deloitte (completed July 2026, announced November 2026) and relaunched as Edisyl; no acquisition prices were disclosed.",
@@ -101833,9 +102531,75 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Flockjay",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://flockjay.com"
+      "website": "https://flockjay.com",
+      "funding_rounds": [
+        {
+          "id": "flockjay-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-10-01",
+          "amount": 2980000,
+          "currency": "USD",
+          "source": "https://www.fastcompany.com/90410678/fockjay-serena-williams-backed-tech-academy-raises-3m",
+          "note": "$2.98M exact figure used over rounded $3M; YC W19 participation press-verified but database $150K amounts excluded.",
+          "participants": [
+            "Serena Ventures",
+            "Will Smith",
+            "John Thompson",
+            "Liat Bycel",
+            "Paul Buchheit",
+            "Tom Willerer",
+            "Lightspeed Venture Partners",
+            "Coatue",
+            "Y Combinator",
+            "F7",
+            "SV Angel",
+            "Index Ventures"
+          ]
+        },
+        {
+          "id": "flockjay-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-01-14",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.finsmes.com/2021/01/flockjay-raises-11m-in-series-a-financing.html",
+          "note": "Increment only; about $14.1M cumulative not encoded. Lead encoded as e.ventures as reported at announcement (databases normalise to Headline).",
+          "lead_investors": [
+            "e.ventures"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Salesforce Ventures",
+            "Impact America Fund",
+            "Cleo Capital",
+            "Gabrielle Union",
+            "Coatue",
+            "Serena Ventures",
+            "Will Smith",
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Shaan Hathiramani; Y Combinator winter 2019 batch, initially a 12-week online sales-training programme financed by 10% of alumni first-year salary.",
+          "source": "https://www.fastcompany.com/90410678/fockjay-serena-williams-backed-tech-academy-raises-3m",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "100 programme completions by Oct 2019 and hundreds of graduates by Jan 2021, over 40% without a college degree; pivoted in 2022 to Flockjay Elevate B2B sales-enablement SaaS.",
+          "source": "https://techcrunch.com/2022/04/21/flockjay-elevate-sales-tool/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Floobits was an American developer-tools company, a Y Combinator Summer 2013 company, whose service let software developers pair-program and collaborate on code in real time inside their own native text editors (including Sublime Text, Emacs and Vim) via plug-ins, rather than requiring a web-based editor. It was founded by two former Rackspace engineers.",
