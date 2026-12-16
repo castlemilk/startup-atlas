@@ -3039,6 +3039,28 @@ ADDED_NEWSROOMS = [
      'url': 'https://duo.com/blog'},
     {'id': 'duolingo-news', 'name': 'Duolingo',
      'url': 'https://blog.duolingo.com/hub/announcements/'},
+    # One-hundred-twenty-sixth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Duvo AI's blog (duvo.ai/blog) is its
+    # dated first-party index, leading with
+    # 10 Dec 2026 and 9 Dec 2026 entries ahead
+    # of Nov and Oct 2026 company posts
+    # (Morrisons partnership, $32M Series A).
+    # Dwolla's company-news index
+    # (dwolla.com/updates/tag/company-news)
+    # is its first-party index, leading with
+    # Q3 2026 and Q1 & Q2 2026 release notes
+    # ahead of the NMI acquisition entry.
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'duvo-ai-news', 'name': 'Duvo AI',
+     'url': 'https://www.duvo.ai/blog'},
+    {'id': 'dwolla-news', 'name': 'Dwolla',
+     'url': 'https://www.dwolla.com/updates/tag/company-news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
