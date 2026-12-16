@@ -3378,6 +3378,182 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.ethon.com/company-news'},
     {'id': 'euler-finance-news', 'name': 'Euler Finance',
      'url': 'https://euler.finance/blog'},
+    # One-hundred-thirty-ninth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Everlab's blog index
+    # (everlab.com.au/blog) is its dated
+    # first-party index, leading with 9 Dec
+    # and 20 Nov 2026 entries. Everlaw's
+    # blog index (everlaw.com/blog) is its
+    # dated first-party index, leading with
+    # 15 Dec and 5 Nov 2026 entries. Checked
+    # and not added: Evatto/Eventus/Everlane
+    # (no /blog index, 404), Eve (/blog
+    # redirects to a report page), EvenUp
+    # and Evernote (undated blog indexes).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'everlab-news', 'name': 'Everlab',
+     'url': 'https://www.everlab.com.au/blog'},
+    {'id': 'everlaw-news', 'name': 'Everlaw',
+     'url': 'https://www.everlaw.com/blog'},
+    # One-hundred-fortieth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Evervault's blog index
+    # (evervault.com/blog) is its dated
+    # first-party index, leading with 3 Dec
+    # and 30 Nov 2026 entries. Exa's blog
+    # index (exa.ai/blog) is its dated
+    # first-party index, leading with Dec
+    # and Nov 2026 entries. Checked and not
+    # added: Everyrealm (journal stale since
+    # Aug 2023), Evokoa (no own-domain index;
+    # blog on polygres.com). Candidates from
+    # these sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier
+    # tests.
+    {'id': 'evervault-news', 'name': 'Evervault',
+     'url': 'https://evervault.com/blog'},
+    {'id': 'exa-news', 'name': 'Exa',
+     'url': 'https://exa.ai/blog'},
+    # One-hundred-forty-first #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Expel's blog index (expel.com/blog/)
+    # is its dated first-party index, leading
+    # with 15 and 9 Dec 2026 entries.
+    # ezCater's news index
+    # (ezcater.com/company/news) is its
+    # dated first-party index, leading with
+    # 8 Dec and 12 Nov 2026 press releases.
+    # Checked and not added: Exabeam (blog
+    # index undated), ExactTarget, Expert360,
+    # Extensity, Extra, Extraordinary Money
+    # (no website), Excellent (posts stale
+    # since 2023), Exergenics (no index),
+    # Exowatt (news page thin), Expedock
+    # (blog latest Jun 2026), Experiment
+    # (press stale since 2014), explaino
+    # (no own-domain index), Exponent Energy
+    # (blog latest Apr 2026), Exposure (user
+    # stories, no company index), Eyecandy
+    # Robotics, Eyecue Insights (no index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'expel-news', 'name': 'Expel',
+     'url': 'https://expel.com/blog/'},
+    {'id': 'ezcater-news', 'name': 'ezCater',
+     'url': 'https://www.ezcater.com/company/news'},
+    # One-hundred-forty-second #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Facet's press index (facet.com/press)
+    # is its dated first-party index, leading
+    # with 20 and 18 Nov 2026 entries.
+    # Factor's insights index
+    # (usefactor.com/insights) is its dated
+    # first-party index, leading with 9 and
+    # 7 Oct 2026 entries. Checked and not
+    # added: Ezra AI Labs, Fab.com, Facefeed,
+    # FaceU (no website), Ezra Climate (blog
+    # on ezra.fi, not its research website
+    # domain), Fable Food (insights latest
+    # Jun 2026), Fabrion, Facet Amtech (no
+    # index), Facere AI (single homepage
+    # announcement, no dated index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'facet-news',
+     'name': 'Facet (financial planning)',
+     'url': 'https://facet.com/press'},
+    {'id': 'factor-news',
+     'name': 'Factor (energy pricing)',
+     'url': 'https://www.usefactor.com/insights'},
+    # One-hundred-forty-third #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Factor House's blog index
+    # (factorhouse.io/blog/) is its dated
+    # first-party index, leading with 2 Dec
+    # and 23 Nov 2026 entries. Fair Supply's
+    # resources index (fairsupply.com/resources)
+    # is its dated first-party index, leading
+    # with 11 Dec and 3 Sep 2026 entries.
+    # Checked and not added: Factory
+    # Intelligence (no own-domain blog/news
+    # index found), FairClaims (ceased
+    # operations 27 Feb 2026, no dated index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'factor-house-news',
+     'name': 'Factor House',
+     'url': 'https://www.factorhouse.io/blog/'},
+    {'id': 'fair-supply-news',
+     'name': 'Fair Supply',
+     'url': 'https://www.fairsupply.com/resources'},
+    # One-hundred-forty-fourth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Faire's newsroom index (faire.com/news)
+    # is its dated first-party index, leading
+    # with 4 Dec and 20 Nov 2026 entries.
+    # FalconX's newsroom index
+    # (falconx.io/newsroom) is its dated
+    # first-party index, leading with 19 Aug
+    # and 15 Jul 2026 entries. Checked and
+    # not added: Fairground (blog index
+    # exists but empty, "coming soon", no
+    # dated entries), fal (blog.fal.ai index
+    # cards undated). Candidates from these
+    # sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier
+    # tests.
+    {'id': 'faire-news',
+     'name': 'Faire',
+     'url': 'https://www.faire.com/news'},
+    {'id': 'falconx-news',
+     'name': 'FalconX',
+     'url': 'https://www.falconx.io/newsroom'},
+    # One-hundred-forty-fifth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Falkin's blog index (falkin.com/blog)
+    # is its dated first-party index, leading
+    # with 5 Oct 2026 entries. Fanatics'
+    # media room (fanaticsinc.com/media-room)
+    # is its dated first-party index, leading
+    # with 2 and 1 Dec 2026 entries. Checked
+    # and not added: Fan Controlled Football
+    # (no website in the research file).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'falkin-news',
+     'name': 'Falkin',
+     'url': 'https://falkin.com/blog'},
+    {'id': 'fanatics-news',
+     'name': 'Fanatics',
+     'url': 'https://www.fanaticsinc.com/media-room'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
