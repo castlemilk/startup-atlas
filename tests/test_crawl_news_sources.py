@@ -3163,6 +3163,35 @@ ADDED_NEWSROOMS = [
     {'id': 'efficient-computer-news',
      'name': 'Efficient Computer',
      'url': 'https://www.efficient.computer/newsroom'},
+    # One-hundred-thirty-first #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # eHealth's press-releases index
+    # (news.ehealthinsurance.com/news-releases)
+    # is its dated first-party index, leading
+    # with 9 Dec 2026 ahead of 19 Nov and
+    # 4 Nov 2026 entries. Elastic's blog
+    # (elastic.co/blog) is its dated
+    # first-party index, with 15 Dec, 10 Dec
+    # and 30 Nov 2026 posts among its latest
+    # entries. Checked and not added: Eigen
+    # Technologies (no website), EigenLayer
+    # (blog rehomed off its recorded domain;
+    # blog.eigencloud.xyz redirects to
+    # eigenlabs.org/blog), Eightfold AI
+    # (undated blog index), Eisen (undated
+    # guide blog), Eka Robotics (single
+    # undated blog post, no index), El Dorado
+    # (undated guide blog).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'ehealth-news', 'name': 'eHealth',
+     'url': 'https://news.ehealthinsurance.com/news-releases'},
+    {'id': 'elastic-news', 'name': 'Elastic',
+     'url': 'https://www.elastic.co/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
