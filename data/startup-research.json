@@ -84132,8 +84132,85 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Earn.com",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "earn-com-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/markets/2018-12-19-coinbase-to-relaunch-earn-com-as-coinbase-earn-the-latest-iteration-of-a-product-with-many-former-identities-5301",
+          "note": "$5m revealed via Nov 2013 regulatory filing (55 investors per Form D; Jun 2013 also cited for receipt); no single lead named.",
+          "participants": [
+            "Marc Andreessen",
+            "Ben Horowitz",
+            "Naval Ravikant",
+            "Peter Thiel",
+            "Winklevoss Capital"
+          ]
+        },
+        {
+          "id": "earn-com-series-b-2013",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 59000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/markets/2018-12-19-coinbase-to-relaunch-earn-com-as-coinbase-earn-the-latest-iteration-of-a-product-with-many-former-identities-5301",
+          "note": "Retrospective split $5m+$59m+$52m=$116m matching Mar 2015 cumulative announcement; another retrospective ~$65m Series B incl. ~$30m venture debt conflicts — $59m encoded once, $65m not also encoded. Exact close month unconfirmed.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "earn-com-series-c-2015",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount": 52000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/markets/2018-12-19-coinbase-to-relaunch-earn-com-as-coinbase-earn-the-latest-iteration-of-a-product-with-many-former-identities-5301",
+          "note": "$52m increment; $116m announced 10 Mar 2015 was cumulative across rounds, not this round.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "RRE Ventures"
+          ],
+          "participants": [
+            "Qualcomm Ventures",
+            "Yuan Capital",
+            "Khosla Ventures",
+            "Data Collective"
+          ]
+        },
+        {
+          "id": "earn-com-coinbase-acquisition-2018",
+          "stage": "Acquisition (Coinbase)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-04-16",
+          "amount_text": "Undisclosed (reported >$100 million to >$120 million)",
+          "source": "https://techcrunch.com/2018/04/16/coinbase-buys-earn-com-and-makes-ceo-balaji-srinivasan-its-first-cto/",
+          "note": "Terms officially undisclosed (cash/stock/crypto); reported slightly more than $100m to more than $120m — conflict, no numeric amount. Srinivasan became Coinbase's first CTO.",
+          "participants": [
+            "Coinbase"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Balaji Srinivasan, Lily Liu, Daniel Firu, Matt Pauker, Nigel Drego, Veerbhan Kheterpal; founded May 2013 as 21e6 (21 Inc./21.co), rebranded Earn.com Oct 2017, initially ASIC bitcoin-mining chips/data centres.",
+          "source": "https://www.theblock.co/news/markets/2018-12-19-coinbase-to-relaunch-earn-com-as-coinbase-earn-the-latest-iteration-of-a-product-with-many-former-identities-5301",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Reported $3.8m revenue 2013, est. $41m 2014 from mining; pivoted via 21 Bitcoin Computer to paid email/tasks, claiming hundreds of thousands of users and eight-figure annualised run-rate at acquisition.",
+          "source": "https://www.theblock.co/news/markets/2018-12-19-coinbase-to-relaunch-earn-com-as-coinbase-earn-the-latest-iteration-of-a-product-with-many-former-identities-5301",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "EarnBetter is a free AI-powered job search platform founded by former Credit Karma executives. Its AI job search assistant rewrites and reformats resumes, drafts tailored cover letters, and scans millions of listings to give job seekers personalised matches. It was acquired by EarnIn, and its job-search technology now also powers the Earn Better jobs platform inside the EarnIn app.",
@@ -84167,9 +84244,106 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Earnest",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.earnest.com"
+      "website": "https://www.earnest.com",
+      "funding_rounds": [
+        {
+          "id": "earnest-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-05-22",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://startupbeat.com/earnest-launches-15m-id3806/12547/",
+          "note": "First outside round/seed $15m, no lead named.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Atlas Venture",
+            "Collaborative Fund",
+            "First Round Capital",
+            "Maveron"
+          ]
+        },
+        {
+          "id": "earnest-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-01-27",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/01/27/new-loan-refinancing-tool-and-17m-round-shows-the-importance-of-earnest/",
+          "note": "Announced $17m led by Maveron; Nov 2015 retrospectives call Series A $19.8m (possible extension) — announced increment only, $2.8m gap not encoded without primary source.",
+          "lead_investors": [
+            "Maveron"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Atlas Venture",
+            "Collaborative Fund",
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "earnest-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-11-17",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://ftpartners.com/transactions/earnest",
+          "note": "$75m equity led by Battery Ventures; $275m headline = $75m equity + $200m debt, not equity.",
+          "lead_investors": [
+            "Battery Ventures"
+          ],
+          "participants": [
+            "Adams Street Partners",
+            "Maveron"
+          ]
+        },
+        {
+          "id": "earnest-warehouse-debt-2015",
+          "stage": "Debt (warehouse lending capital)",
+          "stage_normalised": "Debt",
+          "announced_on": "2015-11-17",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://ftpartners.com/transactions/earnest",
+          "note": "$200m institutional lending/warehouse capital syndicate led by New York Life to fund loans, not equity.",
+          "lead_investors": [
+            "New York Life"
+          ]
+        },
+        {
+          "id": "earnest-navient-acquisition-2017",
+          "stage": "Acquisition (Navient)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2017-10-04",
+          "amount": 155000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1593538/000165495417009122/navienttoacquireearnestpr.pdf",
+          "note": "Definitive agreement 4 Oct 2017, $155m cash, closing expected Q4 2017 (databases 3 Nov 2017); kept as distinct brand. Database-only Mar 2017 $20m Series C excluded; database totals conflating warehouse debt excluded.",
+          "participants": [
+            "Navient"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded 2013 by Louis Beryl (former a16z partner) and Ben Hutchinson, San Francisco; personal/merit loans 2014, student-loan refinancing Jan 2015.",
+          "source": "https://techcrunch.com/2015/01/27/new-loan-refinancing-tool-and-17m-round-shows-the-importance-of-earnest/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Nov 2015: lending $2-5m/day, average loan ~$70,000, headcount 30 to 160 in a year; ~$2bn refinanced since 2015 by 2017 sale.",
+          "source": "https://techcrunch.com/2015/11/17/lending-company-earnest-raises-275-million-as-fintech-remains-in-the-spotlight/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "EarnIn (formerly Activehours) is an earnings management and earned wage access company that lets workers access pay they have already earned before payday, without mandatory fees, interest or credit checks. It has expanded into early paycheck deposit, balance alerts, credit monitoring, savings features and a jobs platform. a16z participated in its 2017 and 2018 fundraising rounds.",
@@ -84471,8 +84645,141 @@
       ],
       "hq_city": "San Francisco",
       "hq_country": "United States",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "eaze-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-11-05",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://mjbizdaily.com/news/marijuana-delivery-company-lands-1-5m-in-venture-capital/30334/",
+          "note": "$1.5m from ~40 angel/institutional investors (one secondary source $1.1m).",
+          "participants": [
+            "ArcView Group",
+            "Fresh VC",
+            "DCM Ventures"
+          ]
+        },
+        {
+          "id": "eaze-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-04-14",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/04/13/eaze-10m/",
+          "note": "$10m increment led by DCM (some summaries $11m incl. seed).",
+          "lead_investors": [
+            "DCM Ventures"
+          ],
+          "participants": [
+            "Fresh VC",
+            "500 Startups",
+            "Casa Verde Capital"
+          ]
+        },
+        {
+          "id": "eaze-series-b-2016",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://www.eaze.com/press/eaze-becomes-the-most-funded-marijuana-technology-company-with-dollar25m-total-funding",
+          "note": "Initial $13m Series B led by Fresh VC; cumulative then >$25m not encoded.",
+          "lead_investors": [
+            "Fresh VC"
+          ],
+          "participants": [
+            "DCM Ventures",
+            "Tusk Ventures",
+            "Winklevoss Capital",
+            "Rose Capital"
+          ]
+        },
+        {
+          "id": "eaze-series-b-extension-2017",
+          "stage": "Series B extension",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-09-14",
+          "amount": 27000000,
+          "currency": "USD",
+          "source": "https://www.eaze.com/press/eaze-continues-advancing-cannabis-industry-additional-27m-raised",
+          "note": "Additional $27m Series B increment, cumulative $52m; databases' '$40m Series B' sums 13+27, not a separate round.",
+          "lead_investors": [
+            "Bailey Capital"
+          ],
+          "participants": [
+            "DCM Ventures",
+            "Kaya Ventures",
+            "FJ Labs"
+          ]
+        },
+        {
+          "id": "eaze-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/05/11/startups-weekly-venture-capitalists-are-crazy-for-cannabis/",
+          "note": "Press-verified $65m closed Dec 2018, lead undisclosed; database $84m Series C / Oct 2019 event likely extension, $19m difference database-only excluded."
+        },
+        {
+          "id": "eaze-bridge-2020",
+          "stage": "Bridge",
+          "stage_normalised": "Bridge",
+          "announced_on": "2020-02-25",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20200225005373/en/CORRECTING-and-REPLACING-Eaze-Announces-%2435-Million-Investment-to-Launch-Vertical-Operations-and-Increase-Cannabis-Access-for-600000-Customers",
+          "note": "$15m bridge announced with Series D tranche as $35m package; bridge reportedly closed weeks earlier. Labelled bridge, not Series D.",
+          "lead_investors": [
+            "Rose Capital",
+            "DCM Ventures"
+          ]
+        },
+        {
+          "id": "eaze-series-d-2020",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2020-02-25",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20200225005373/en/CORRECTING-and-REPLACING-Eaze-Announces-%2435-Million-Investment-to-Launch-Vertical-Operations-and-Increase-Cannabis-Access-for-600000-Customers",
+          "note": "Initial $20m tranche, ability to raise $20m more; TechCrunch Aug 2021 said Series D closed at $90m Aug 2020 — implied later increment has no primary breakdown, not encoded, $90m not added on top. $75m Series E never press-confirmed closed, excluded.",
+          "lead_investors": [
+            "FoundersJT LLC"
+          ]
+        },
+        {
+          "id": "eaze-inc-series-b-2024",
+          "stage": "Series B (successor entity Eaze Inc.)",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-11-12",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eaze-inc-secures-10-million-in-series-b-funding-to-relaunch-multi-state-cannabis-operations-302302145.html",
+          "note": "Identity discontinuity: new entity Eaze Inc. acquired select assets of Eaze Technologies Inc. after lender foreclosure/auction and raised own $10m Series B to reopen 70 Eaze/Green Dragon locations; not continuation of original cap table, asset price undisclosed, investors unnamed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Keith McCarty (fourth employee at Yammer), launched Jul 2014 San Francisco as on-demand medical-marijuana delivery.",
+          "source": "https://www.vcnewsdaily.com/access/getarticle.php?aid=sppfgqqkqr",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Feb 2020: 600,000+ registered customers, 5 million legal deliveries; 2024 successor claimed >$1bn completed deliveries over original company's 10 years.",
+          "source": "https://www.eaze.com/press/eaze-announces-35-million-investment-to-launch-vertical-operations",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "name": "eBest",
@@ -84833,9 +85140,108 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Eden Workplace",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://slow.co/portfolio",
-      "website": "https://www.edenworkplace.com"
+      "website": "https://www.edenworkplace.com",
+      "funding_rounds": [
+        {
+          "id": "eden-workplace-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2015-09-29",
+          "amount": 3300000,
+          "currency": "USD",
+          "source": "https://www.businesspress24.com/pressrelease1388739/eden-launches-edenbusiness-the-first-on-demand-it-support-and-office-maintenance-service-for-fast-growing-businesses.html",
+          "note": "$3.3m full seed (first $1.3m tranche Jul 2015 not encoded separately); YC $120k database-only, excluded.",
+          "participants": [
+            "Canvas Venture Fund",
+            "SV Angel",
+            "Redpoint Ventures",
+            "Bessemer Venture Partners",
+            "Index Ventures",
+            "Comcast Ventures",
+            "Paul Buchheit"
+          ]
+        },
+        {
+          "id": "eden-workplace-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-09-27",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/09/27/eden-raises-10-million-series-a-to-build-out-its-office-management-marketplace/",
+          "note": "$10m led by Spectrum 28 (S28 Capital).",
+          "lead_investors": [
+            "S28 Capital"
+          ],
+          "participants": [
+            "Fifth Wall Ventures",
+            "Bessemer Venture Partners",
+            "Y Combinator Continuity Fund",
+            "Canvas Ventures",
+            "Comcast Ventures",
+            "Eniac Ventures"
+          ]
+        },
+        {
+          "id": "eden-workplace-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-11-19",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/11/19/eden-office-management-platform-raises-25-million-series-b/",
+          "note": "$25m led by Reshape; cumulative then just over $40m not encoded.",
+          "lead_investors": [
+            "Reshape"
+          ],
+          "participants": [
+            "Fifth Wall Ventures",
+            "Mitsui Fudosan",
+            "RXR Realty",
+            "Thor Equities",
+            "Bessemer Venture Partners",
+            "Alate Partners",
+            "Quiet Capital",
+            "S28 Capital",
+            "Canvas Ventures",
+            "Comcast Ventures"
+          ]
+        },
+        {
+          "id": "eden-workplace-strategic-2020",
+          "stage": "Growth (strategic round, JLL-led)",
+          "stage_normalised": "Growth",
+          "announced_on": "2020-03-03",
+          "amount": 29000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/03/03/confirmed-managed-by-q-sells-to-rival-eden-for-just-11-of-what-wework-paid-for-it-last-year/",
+          "note": "$29m unnamed strategic round led by JLL Technologies — not labelled Series C; funded Managed by Q acquisition from WeWork (reported $25m, Eden said undisclosed). Cumulative $69m per Eden vs $67.3m encoded sum, gap flagged. Database-only 2022 acquisition excluded.",
+          "lead_investors": [
+            "JLL Technologies"
+          ],
+          "participants": [
+            "Y Combinator Continuity Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2015 by Joe Du Bey, Kyle Wilkinson, Guy Morita, Susie Sun (YC S15); later press names Du Bey/Wilkinson founding pair, Du Bey CEO. Originally on-demand tech support, renamed Eden Workplace Jan 2021.",
+          "source": "https://www.ycombinator.com/blog/eden-yc-s15-launches-to-offer-on-demand-electronics-repair-and-installation",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Nov 2019: 2,000th service provider, $50m+ platform transaction volume, 25 US metros; SaaS revenue grew >11x in 2021 after rebrand.",
+          "source": "https://www.prnewswire.com/news-releases/eden-workplace-reports-breakout-year-in-2021-primed-for-continued-hypergrowth-in-2022-as-hybrid-work-surges-in-popularity-301455074.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Eden Brew is an Australian precision-fermentation company that produces animal-free dairy proteins, using engineered yeast to make casein micelles that mimic the nutrition-delivery structure of cow's milk. Created as a CSIRO spin-out with Norco and Main Sequence, it has since pivoted toward B2B functional-nutrition ingredients for supplements and food fortification.",
@@ -110624,8 +111030,52 @@
     {
       "description": "Freatic is a decentralised information markets protocol that uses blockchain cryptography and game theory to accelerate the flow of real-world information, connecting people who hold untapped information with those who can act on it. Its earlier experiments included The Alpha Factory on Polygon and Capture The Alpha on Arbitrum. In September 2023 it raised a US$3.6 million seed round led by a16z crypto, with participation from Anagram, Archetype, Not3Lau Capital, Robot Ventures and Arweave.",
       "name": "Freatic",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "freatic-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-09-20",
+          "amount": 3600000,
+          "currency": "USD",
+          "source": "https://unchainedcrypto.com/a16z-leads-3-6m-fundraise-for-crypto-firm-freatic/",
+          "note": "US$3.6m seed led by a16z crypto (Unchained reports amount/lead/participants; The Block-derived reporting labels it seed). Tekedia version naming Placeholder/Electric Capital/Balaji/Naval and a CEO 'Chen' conflicts and is excluded.",
+          "lead_investors": [
+            "a16z crypto"
+          ],
+          "participants": [
+            "Anagram",
+            "Archetype",
+            "Not3Lau Capital",
+            "Robot Ventures",
+            "Arweave",
+            "Forward Research",
+            "Stefano Bernardi",
+            "Meltem Demirors",
+            "Stephane Gosselin",
+            "Jutta Steiner",
+            "MacLane Wilkison"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Team behind HotNewCrypto, which covered under-the-radar crypto projects; no named founders disclosed in seed announcement.",
+          "source": "https://unchainedcrypto.com/a16z-leads-3-6m-fundraise-for-crypto-firm-freatic/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At seed: Alpha Factory on Polygon for curating crypto insights and Capture the Alpha on Arbitrum for competitive on-chain reputation.",
+          "source": "https://unchainedcrypto.com/a16z-leads-3-6m-fundraise-for-crypto-firm-freatic/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FREE NOW (now styled Freenow) is a European multi-mobility and ride-hailing platform headquartered in Hamburg, with taxi booking at its core alongside e-scooter, e-bike and car-sharing options. It began in 2009 as mytaxi, described as the world's first taxi app connecting passengers directly with taxi drivers, and rebranded to FREE NOW in 2019 as part of the BMW and Daimler mobility joint venture. Lyft completed its acquisition of FREENOW from BMW Group and Mercedes-Benz Mobility in July 2025 for approximately €175 million in cash, and the service continues to operate under its own brand.",
@@ -110806,9 +111256,38 @@
         }
       ],
       "name": "Freeflow (freeflow.ai)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://pear.vc/companies/",
-      "website": "https://freeflow.ai"
+      "website": "https://freeflow.ai",
+      "funding_rounds": [
+        {
+          "id": "freeflow-pear-vc-undisclosed",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://pear.vc/companies/",
+          "note": "Pear VC portfolio verifies backing/identity only; no stage/date/amount/lead in primary/press sources. Kolkata FreeFlow Ventures, Discord job-board and speech-to-document Freeflows are different companies; database terms not imported.",
+          "participants": [
+            "Pear VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jason Christiansen and David Stasie, after building Young Alfred (home insurance, acquired by Credible Insurance); database-named additional founders unconfirmed in primary/press sources.",
+          "source": "https://magazine.hmc.edu/spring-summer-2026/mudd-alumni-build-whats-next/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AI agents for P&C carriers starting with claims auditing, expanding to submission intake/premium audits; Pear job board carried Founding Product Manager role.",
+          "source": "https://jobs.ashbyhq.com/pear-vc/efe71c95-f3c5-4e49-a565-9eeaa0c8a613",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Freely Payments (listed by Fika as Freely) is a US fintech building closed-loop payment processing and receivables management for the food and beverage industry. Its platform lets foodservice distributors and vendors accept credit card payments from restaurant customers without paying processing costs, alongside automated receivables and working-capital tools. It distributes through foodservice cooperatives and was named an approved UniPro Foodservice supplier.",
@@ -110821,9 +111300,51 @@
       ],
       "hq_country": "United States",
       "name": "Freely Payments",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://freelypayments.com"
+      "website": "https://freelypayments.com",
+      "funding_rounds": [
+        {
+          "id": "freely-payments-catalyst-grant-2024",
+          "stage": "Grant (Arlington Innovation Fund Catalyst)",
+          "stage_normalised": "Grant",
+          "announced_on": "2024-01-21",
+          "amount": 50000,
+          "currency": "USD",
+          "source": "https://www.arlingtonva.us/files/sharedassets/public/v/1/departments/documents/cmo/grants/2024.01.19_aif_catalyst_grant_performance_agreement_freely_payments_llc.docx_1.pdf",
+          "note": "$50,000 grant to Freely Payments LLC signed 21 Jan 2024; $225,000 announcement figure was five-company cohort total, not Freely's amount.",
+          "participants": [
+            "Arlington County"
+          ]
+        },
+        {
+          "id": "freely-payments-fika-undisclosed",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.fika.vc/portfolio",
+          "note": "Fika portfolio verifies investment only, no stage/date/amount. PitchBook $4.6M seed Jul 2025 with Range/SpringTime database-only, excluded. Mastercard Start Path selection is not a funding round (investment not guaranteed).",
+          "participants": [
+            "Fika Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ahmed Nawash, founder/CEO (Mastercard Start Path); aggregator-named co-founder/COO unverified.",
+          "source": "https://www.mastercard.com/us/en/innovation/partner-with-us/start-path/small-business.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Oct 2025 UniPro Foodservice approved Freely as supplier for network covering 450+ members, 900+ locations, distributors serving 800,000+ customers (company figures).",
+          "source": "https://freelypayments.com/blog/freely-payments-joins-unipro-foodservice",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Freenome is a biotechnology company developing blood-based tests for the early detection of cancer using a multiomics platform that combines molecular biology, computational biology and machine learning. Its screening work began with colorectal cancer, analysing signals in a routine blood draw to detect cancer at earlier, more treatable stages. The company raised a $5.55 million seed round led by Andreessen Horowitz and later large rounds including a $254 million round led by Roche.",
@@ -111693,8 +112214,52 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "FreshCut",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.hashed.com/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.hashed.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "freshcut-funding-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-05-18",
+          "amount_text": "Undisclosed",
+          "source": "https://www.theblock.co/news/web3/2022-05-18-freshcut-a-short-form-video-platform-for-gamers-raises-15-million-147472",
+          "note": "May 2022 raise led by Galaxy Interactive, Animoca Brands, Republic Crypto; amount undisclosed here because company wording says FreshCut and ecosystem partners collectively raised $15m, so $15m is not a verified single-round increment. Later cumulative totals $11.6m (GamesBeat, seed+Series A) / $11.8m (TubeFilter) conflict and are not rounds. Database-only 2021 backing excluded.",
+          "lead_investors": [
+            "Galaxy Interactive",
+            "Animoca Brands",
+            "Republic Crypto"
+          ],
+          "participants": [
+            "Hashed",
+            "SkyVision Capital",
+            "Tamarack Global",
+            "C2X",
+            "Polygon",
+            "Kevin Lin",
+            "CH Kim",
+            "Trevor McFedries",
+            "Andre Iguodala",
+            "JJ Redick"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "James Kuk, Ernie Le and Ben Stueck, former Twitch leaders; Kuk was Twitch global head of business development/strategic partnerships.",
+          "source": "https://www.theblock.co/news/web3/2022-05-18-freshcut-a-short-form-video-platform-for-gamers-raises-15-million-147472",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Aug 2023: 2 million visitors in five months, 910,000 MAU end-Q2, 130,000 creators, $1m+ invested in creators via Community Fund (company-reported).",
+          "source": "https://gamesbeat.com/freshcuts-short-form-gaming-videos-hit-2m-visitors-in-5-months/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FreshMenu, operated by Foodvista India Private Limited, is a Bengaluru cloud-kitchen and food-delivery brand offering chef-prepared meals with a daily-changing menu through its own app and website and third-party delivery platforms. It expanded from Bengaluru to cities including Mumbai and Delhi NCR. Lightspeed led its $5 million Series A in 2014 and participated in later rounds. FreshMenu suspended operations nationwide in April 2026 amid a cash crunch; Dil Foods then entered a brand licensing and operator agreement to restart select FreshMenu kitchens under the FreshMenu brand, with acquisition talks reported as ongoing rather than completed, and the FreshMenu website is again serving a live menu.",
@@ -111873,8 +112438,62 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "frnt",
-      "reviewed_at": "2026-12-08",
-      "source": "https://haatch.com/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://haatch.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "frnt-antler-residency-2024",
+          "stage": "Accelerator (Antler residency)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2024-04-16",
+          "amount_text": "Undisclosed",
+          "source": "https://techfundingnews.com/antler-announces-1m-investment-in-nine-new-start-ups-from-their-residency-programme/",
+          "note": "Antler announced £1m+ across nine startups incl. frnt; aggregate is not frnt's cheque, amount undisclosed.",
+          "lead_investors": [
+            "Antler"
+          ]
+        },
+        {
+          "id": "frnt-techstars-torino-2025",
+          "stage": "Accelerator (Techstars Transformative World Torino 2025)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2025-02-24",
+          "amount_text": "Undisclosed",
+          "source": "https://www.techstars.com/newsroom/welcoming-the-2025-class-of-the-techstars-transformative-world-torino",
+          "note": "Techstars 2025 Torino class; no frnt-specific amount disclosed, standard terms not inferred. Haatch verified backer but no distinct round date/stage/amount, not encoded separately.",
+          "lead_investors": [
+            "Techstars"
+          ]
+        },
+        {
+          "id": "frnt-unsociable-acquisition-2026",
+          "stage": "Acquisition (Unsociable)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-12-16",
+          "amount_text": "Undisclosed",
+          "source": "https://www.techstars.com/blog/startup-spotlight/frnt-is-joining-unsociable-how-an-early-customer-became-the-acquirer",
+          "note": "Undisclosed acquisition of frnt's live-shopping analytics software by early customer Unsociable, announced 16 Dec 2026; whole-company vs software scope unclear in sources, terms undisclosed.",
+          "participants": [
+            "Unsociable"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founders Boran Cakir (CEO) and Anatoliy Gatt, London; originally AI retail-ops tools, pivoted during Techstars Torino 2025 to live-shopping analytics. Not frntlne/FRNT Financial/4FRNT.",
+          "source": "https://businesscloud.co.uk/news/unsociable-snaps-up-live-shopping-analytics-software-from-frnt/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Live-shopping product launched May 2025; analysed 250,000+ streams incl. L'Oréal, Unilever, Pandora, Crocs, Vans.",
+          "source": "https://www.techstars.com/blog/startup-spotlight/frnt-is-joining-unsociable-how-an-early-customer-became-the-acquirer",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Front is a customer service and customer operations platform built around a shared inbox, letting support, sales and operations teams collaborate on customer conversations across email, chat, SMS and other channels in a single workspace, with AI agents that help resolve requests. It was created inside the eFounders studio (now Hexa) in Paris, came through Y Combinator's Summer 2014 batch, and is headquartered in San Francisco; its legal name is Frontapp, Inc.",
@@ -112230,9 +112849,41 @@
       "hq_city": "Manchester",
       "hq_country": "United Kingdom",
       "name": "Fruga",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://haatch.com/portfolio",
-      "website": "https://fruga.co.uk"
+      "website": "https://fruga.co.uk",
+      "funding_rounds": [
+        {
+          "id": "fruga-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-10-15",
+          "amount": 1000000,
+          "currency": "GBP",
+          "source": "https://www.pxnventures.co.uk/manchester-insurtech-scaleup-fruga-raises-1m-from-npif-ii/",
+          "note": "£1m first institutional round after bootstrapping, co-led NPIF II-PXN Equity Finance and Haatch per company/press (PXN announcement verifies amount/investors, split undisclosed); some secondary coverage calls it growth.",
+          "lead_investors": [
+            "NPIF II – PXN Equity Finance",
+            "Haatch"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ross McCarthy, founder/CEO, Manchester; 'Asaf' referenced by investors, surname/co-founder status unverified.",
+          "source": "https://www.pxnventures.co.uk/manchester-insurtech-scaleup-fruga-raises-1m-from-npif-ii/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Money Expert already using Fruga at raise; pipeline of household insurers/MGAs; credits reportedly often produce renewal discounts exceeding £150.",
+          "source": "https://www.pxnventures.co.uk/manchester-insurtech-scaleup-fruga-raises-1m-from-npif-ii/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fudo is an Argentina-based web-based restaurant operating system and point-of-sale platform for restaurants, bars, cafes and other food businesses across Latin America, centralising orders, table and kitchen management, stock, cash and sales reporting, plus online ordering and delivery tools, in a single hub.",
@@ -112939,8 +113590,36 @@
       "hq_city": "Boulder",
       "hq_country": "United States",
       "name": "Fundboard",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "fundboard-debt-2020",
+          "stage": "Debt financing (Form D)",
+          "stage_normalised": "Debt",
+          "announced_on": "2020-04-09",
+          "amount": 1015000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1810230/0001810230-20-000002.txt",
+          "note": "SEC Form D/A: $1,015,000 offered and sold to six unnamed investors, first sale 9 Apr 2020, securities debt + option (convertible-style, instrument unnamed). Not labelled seed/equity. Matchstick Ventures participation database/testimonial only, not encoded. Not Kepple's FUNDBOARD (Japan)."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Bryan Birsic CEO/founder and Joshua Jeffryes CPO in 2020 SEC filing; Fundboard Co, Delaware 2020, Boulder, Colorado.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1810230/0001810230-20-000002.txt",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Matchstick Ventures testimonial: Birsic calls Fundboard his fourth VC-backed startup; no reliable user/customer/revenue metric found.",
+          "source": "https://www.matchstick.vc/about",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FundersClub is an online venture capital firm and platform, described as the world's first online VC firm, that lets accredited investors invest in vetted early-stage startups through single-company and multi-company venture funds. It provides online subscription, portfolio tracking and founder support tools, and operates the FCVC venture funds.",
@@ -113247,9 +113926,40 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "FURI Sport",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://furisport.com"
+      "website": "https://furisport.com",
+      "funding_rounds": [
+        {
+          "id": "furi-sport-a16z-txo-2023",
+          "stage": "Accelerator (a16z Talent x Opportunity Spring 2023)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2023-02-09",
+          "amount": 175000,
+          "currency": "USD",
+          "source": "https://a16z.com/welcoming-the-talent-x-opportunity-spring-23-cohort/",
+          "note": "a16z cohort announcement verifies participation; $175,000 is standard TxO investment via Tides Foundation donor-advised fund per TechCrunch, not FURI-specific disclosure. PitchBook Jan 2024 accelerator/Informa event database-only, excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz Talent x Opportunity"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Erick Mathelier (former Division I tennis player) and Michelle Spiro (retail/fashion executive), both NYC natives; launched 2018 per press (databases say founded 2016).",
+          "source": "https://a16z.com/welcoming-the-talent-x-opportunity-spring-23-cohort/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Partnered USTA Mid-Atlantic Girls Rule the Court; manufactures racquets, sells bags/strings/grips/apparel.",
+          "source": "https://www.usta.com/en/home/stay-current/midatlantic/usta-mid-atlantic-partners-with-furi-sport.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FurtherAI builds an AI workspace for the insurance industry, for carriers, MGAs, brokers and reinsurers. Its AI agents and assistants automate insurance workflows such as submission intake and processing, underwriting audits, policy comparison and checking, claims handling and renewal processing. It raised a $5 million seed round led by Nexus Venture Partners in April 2025 and a $25 million Series A led by Andreessen Horowitz in October 2025.",
