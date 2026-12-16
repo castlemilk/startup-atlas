@@ -3401,6 +3401,28 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.everlab.com.au/blog'},
     {'id': 'everlaw-news', 'name': 'Everlaw',
      'url': 'https://www.everlaw.com/blog'},
+    # One-hundred-fortieth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Evervault's blog index
+    # (evervault.com/blog) is its dated
+    # first-party index, leading with 3 Dec
+    # and 30 Nov 2026 entries. Exa's blog
+    # index (exa.ai/blog) is its dated
+    # first-party index, leading with Dec
+    # and Nov 2026 entries. Checked and not
+    # added: Everyrealm (journal stale since
+    # Aug 2023), Evokoa (no own-domain index;
+    # blog on polygres.com). Candidates from
+    # these sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier
+    # tests.
+    {'id': 'evervault-news', 'name': 'Evervault',
+     'url': 'https://evervault.com/blog'},
+    {'id': 'exa-news', 'name': 'Exa',
+     'url': 'https://exa.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
