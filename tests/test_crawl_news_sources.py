@@ -3616,6 +3616,31 @@ ADDED_NEWSROOMS = [
     {'id': 'felt-news',
      'name': 'Felt',
      'url': 'https://felt.com/blog'},
+    # One-hundred-forty-eighth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Fenris Creations' news index
+    # (fenris.com/news) is its dated
+    # first-party index, leading with 12 and
+    # 10 Nov 2026 entries. Fiddler AI's blog
+    # index (fiddler.ai/blog) is its dated
+    # first-party index, leading with 18 and
+    # 16 Nov 2026 entries. Checked and not
+    # added: Ferry Health, Fetch (pet
+    # insurance) and Fi (no first-party dated
+    # index found), Fetcher (no website in
+    # the research file). Candidates from
+    # these sources stay review-only and
+    # unattributed until article evidence
+    # matches, per the existing frontier
+    # tests.
+    {'id': 'fenris-creations-news',
+     'name': 'Fenris Creations',
+     'url': 'https://fenris.com/news'},
+    {'id': 'fiddler-ai-news',
+     'name': 'Fiddler AI',
+     'url': 'https://www.fiddler.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
