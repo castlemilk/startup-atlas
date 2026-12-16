@@ -3454,6 +3454,34 @@ ADDED_NEWSROOMS = [
      'url': 'https://expel.com/blog/'},
     {'id': 'ezcater-news', 'name': 'ezCater',
      'url': 'https://www.ezcater.com/company/news'},
+    # One-hundred-forty-second #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Facet's press index (facet.com/press)
+    # is its dated first-party index, leading
+    # with 20 and 18 Nov 2026 entries.
+    # Factor's insights index
+    # (usefactor.com/insights) is its dated
+    # first-party index, leading with 9 and
+    # 7 Oct 2026 entries. Checked and not
+    # added: Ezra AI Labs, Fab.com, Facefeed,
+    # FaceU (no website), Ezra Climate (blog
+    # on ezra.fi, not its research website
+    # domain), Fable Food (insights latest
+    # Jun 2026), Fabrion, Facet Amtech (no
+    # index), Facere AI (single homepage
+    # announcement, no dated index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'facet-news',
+     'name': 'Facet (financial planning)',
+     'url': 'https://facet.com/press'},
+    {'id': 'factor-news',
+     'name': 'Factor (energy pricing)',
+     'url': 'https://www.usefactor.com/insights'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
