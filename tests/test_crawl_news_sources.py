@@ -3695,6 +3695,34 @@ ADDED_NEWSROOMS = [
     {'id': 'fior-news',
      'name': 'FIOR',
      'url': 'https://fior.group/resources/'},
+    # One-hundred-fifty-first #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Fireworks AI's blog index
+    # (fireworks.ai/blog) is its dated
+    # first-party index, leading with 15 and
+    # 14 Dec 2026 entries. First AML's
+    # resources index
+    # (www.firstaml.com/resources/) is its
+    # dated first-party index, leading with
+    # 15 and 11 Dec 2026 entries. Checked and
+    # not added: Firebolt, Firefly Health and
+    # Fireglass (no website in the research
+    # file), Fireblocks (blog index cards
+    # undated), Firmable (news index on
+    # firmable.ai, recorded website
+    # firmable.com).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'fireworks-ai-news',
+     'name': 'Fireworks AI',
+     'url': 'https://fireworks.ai/blog'},
+    {'id': 'first-aml-news',
+     'name': 'First AML',
+     'url': 'https://www.firstaml.com/resources/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
