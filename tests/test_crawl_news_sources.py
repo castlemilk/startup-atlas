@@ -3641,6 +3641,34 @@ ADDED_NEWSROOMS = [
     {'id': 'fiddler-ai-news',
      'name': 'Fiddler AI',
      'url': 'https://www.fiddler.ai/blog'},
+    # One-hundred-forty-ninth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Figma's blog index
+    # (figma.com/blog/everything/) is its dated
+    # first-party index, leading with 9 and
+    # 1 Dec 2026 entries. Finaloop's blog
+    # index (finaloop.com/blog) is its dated
+    # first-party index, leading with 29 Nov
+    # 2026 entries. Checked and not added:
+    # FidoCure and Filmhub (blog index cards
+    # undated), Fidu, Fig.1 Beauty, Figure 1
+    # and Filiz (no first-party dated index
+    # found), Fieldbook, FiftyThree and Fig
+    # (no website in the research file),
+    # Fieldguide (blog on fieldguide.com,
+    # recorded website fieldguide.io).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'figma-news',
+     'name': 'Figma',
+     'url': 'https://www.figma.com/blog/everything/'},
+    {'id': 'finaloop-news',
+     'name': 'Finaloop',
+     'url': 'https://www.finaloop.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
