@@ -3227,6 +3227,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://elementor.com/blog/'},
     {'id': 'elevenlabs-news', 'name': 'ElevenLabs',
      'url': 'https://elevenlabs.io/blog'},
+    # One-hundred-thirty-third #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # EliseAI's blog (eliseai.com/blog) is its
+    # dated first-party index, leading with
+    # 2 Dec 2026 company posts ahead of
+    # 12 Oct and 9 Oct 2026 entries. Emburse's
+    # blog (emburse.com/blog) is its dated
+    # first-party index, with 10 Dec, 23 Nov
+    # and 17 Nov 2026 posts among its latest
+    # entries. Checked and not added: Elevio
+    # (blog stale, latest Jun 2022), Eligible
+    # (blog fetch blocked, unverifiable),
+    # Elio Labs, Elroy Air and Elwood
+    # Technologies (no /blog index), Elyos
+    # (undated thin blog index), Embark
+    # Veterinary (blog stale, latest
+    # Feb 2025).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'eliseai-news', 'name': 'EliseAI',
+     'url': 'https://www.eliseai.com/blog'},
+    {'id': 'emburse-news', 'name': 'Emburse',
+     'url': 'https://www.emburse.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
