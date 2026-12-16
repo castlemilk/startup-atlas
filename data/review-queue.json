@@ -1753,6 +1753,35 @@
       }
     },
     {
+      "id": "fact:cyera:series-d:300000000",
+      "kind": "fact",
+      "subject": "startup:cyera",
+      "subject_key": "cyera:series-d:300000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.cyera.com/newsroom/press-releases",
+        "https://www.cyera.com/press-releases/data-security-leader-cyera-secures-300-million-in-series-d-funding-reaching-a-3-billion-valuation"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:08Z",
+      "run": "68",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Rejected duplicate: opened Cyera release ($300M Series D, $3B valuation, published 2024-11-20); corpus on main f176042f already records cyera-2024-series-d $300M USD 2024-11-20 from same source. Draft lacks date.",
+      "evidence_fingerprint": "4ca292bbef5218689484021ecaa57682c7de134053c129965bf9bb614bed0451",
+      "draft_round": {
+        "startup": "Cyera",
+        "amount": 300000000,
+        "currency": "USD",
+        "stage": "Series D",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.cyera.com/press-releases/data-security-leader-cyera-secures-300-million-in-series-d-funding-reaching-a-3-billion-valuation",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)"
+      }
+    },
+    {
       "id": "fact:cyera:value:announced-valuation:300000000:undated",
       "kind": "fact",
       "subject": "startup:cyera",
@@ -1891,6 +1920,42 @@
         "date": null,
         "date_basis": null,
         "source_url": "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox",
+        "lead_investor": "Partners Group",
+        "lead_investors": [
+          "Partners Group",
+          "KKR"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:darwinbox:unknown:140000000",
+      "kind": "fact",
+      "subject": "startup:darwinbox",
+      "subject_key": "darwinbox:unknown:140000000",
+      "candidates": [],
+      "evidence": [
+        "https://newsroom.darwinbox.com/press-release",
+        "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-16T21:24:09Z",
+      "run": "68",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Rejected duplicate: opened Darwinbox newsroom release ($140M co-led Partners Group/KKR); corpus on main f176042f already records darwinbox-2025-strategic-investment $140M as stated, currency unverified. Draft also lacks date/stage/currency.",
+      "evidence_fingerprint": "3c77482393d96a47590ff5d9e2e535536090828ef3848f9951a3eea5dad456fe",
+      "draft_round": {
+        "startup": "Darwinbox",
+        "amount": 140000000,
+        "currency": null,
+        "stage": null,
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox",
+        "currency_basis": "bare $ ambiguous: India HQ context does not resolve it",
         "lead_investor": "Partners Group",
         "lead_investors": [
           "Partners Group",
@@ -2228,6 +2293,307 @@
         "source_url": "https://www.dropzone.ai/newsroom/dropzone-ai-closes-2025-with-11x-arr-growth-fortune-cyber-60-recognition-and-37m-series-b",
         "lead_investor": "Theory Ventures",
         "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:duna:series-a:30000000",
+      "kind": "fact",
+      "subject": "startup:duna",
+      "subject_key": "duna:series-a:30000000",
+      "candidates": [],
+      "evidence": [
+        "https://duna.com/news",
+        "https://duna.com/news/duna-raises-30-million-series-a"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:11Z",
+      "run": "68",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Rejected duplicate: opened Duna news (EUR30M CapitalG-led Series A, 5 Feb 2026); corpus on main f176042f already records duna-series-a-2026 EUR30M 2026-02-05 led by CapitalG.",
+      "evidence_fingerprint": "ef22fc064a405d74762369b888babda8481fef0a533a9b6cceb7e4483f5a9e0d",
+      "draft_round": {
+        "startup": "Duna",
+        "amount": 30000000,
+        "currency": "EUR",
+        "stage": "Series A",
+        "date": "2026-02-05",
+        "date_basis": "article-dateline",
+        "source_url": "https://duna.com/news/duna-raises-30-million-series-a",
+        "lead_investor": "CapitalG",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:elevenlabs:series-d:500000000",
+      "kind": "fact",
+      "subject": "startup:elevenlabs",
+      "subject_key": "elevenlabs:series-d:500000000",
+      "candidates": [],
+      "evidence": [
+        "https://elevenlabs.io/blog",
+        "https://elevenlabs.io/blog/series-d"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:11Z",
+      "run": "68",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "020f141ffb22d0be0370cf6adaea09058432afa0873a217437fac3a26aea1bb2",
+      "draft_round": {
+        "startup": "ElevenLabs",
+        "amount": 500000000,
+        "currency": null,
+        "stage": "Series D",
+        "date": "2026-02-04",
+        "date_basis": "article-dateline",
+        "source_url": "https://elevenlabs.io/blog/series-d",
+        "currency_basis": "bare $ ambiguous: United Kingdom HQ context does not resolve it",
+        "lead_investor": "Sequoia Capital",
+        "lead_investors": [
+          "Sequoia Capital",
+          "a16z",
+          "ICONIQ"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:elevenlabs:value:announced-valuation:11000000000:2026-02",
+      "kind": "fact",
+      "subject": "startup:elevenlabs",
+      "subject_key": "elevenlabs:value:announced-valuation:11000000000:2026-02",
+      "candidates": [],
+      "evidence": [
+        "https://elevenlabs.io/blog",
+        "https://elevenlabs.io/blog/series-d"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-16T21:24:13Z",
+      "run": "68",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "020f141ffb22d0be0370cf6adaea09058432afa0873a217437fac3a26aea1bb2",
+      "draft_value": {
+        "startup": "ElevenLabs",
+        "amount": 11000000000,
+        "currency": null,
+        "date": "2026-02-04",
+        "date_basis": "article-dateline",
+        "event": "announced_valuation",
+        "stage": "Series D",
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://elevenlabs.io/blog/series-d",
+        "currency_basis": "bare $ ambiguous: United Kingdom HQ context does not resolve it"
+      }
+    },
+    {
+      "id": "fact:endra:seed:20000000",
+      "kind": "fact",
+      "subject": "startup:endra",
+      "subject_key": "endra:seed:20000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.endra.ai/news",
+        "https://www.endra.ai/news/20m-seed"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:12Z",
+      "run": "68",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "d9969a656a88b955a8f8ca48eba2111a861e1abc67fb4bcd98f9cbce2a72e949",
+      "draft_round": {
+        "startup": "Endra",
+        "amount": 20000000,
+        "currency": null,
+        "stage": "Seed",
+        "date": "2025-12-17",
+        "date_basis": "article-dateline",
+        "source_url": "https://www.endra.ai/news/20m-seed",
+        "currency_basis": "bare $ ambiguous: Sweden HQ context does not resolve it",
+        "lead_investor": "Notion Capital",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:endra:series-a:50000000",
+      "kind": "fact",
+      "subject": "startup:endra",
+      "subject_key": "endra:series-a:50000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.endra.ai/news",
+        "https://www.endra.ai/news/50M-series-a-a16z"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:11Z",
+      "run": "68",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9d3d775df25af37c8a419c50d92084cc427bac3cea43091e0def4f9b3bcf30c4",
+      "draft_round": {
+        "startup": "Endra",
+        "amount": 50000000,
+        "currency": null,
+        "stage": "Series A",
+        "date": "2026-06-02",
+        "date_basis": "article-dateline",
+        "source_url": "https://www.endra.ai/news/50M-series-a-a16z",
+        "currency_basis": "bare $ ambiguous: Sweden HQ context does not resolve it",
+        "lead_investor": "Andreessen Horowitz",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:exa:series-c:250000000",
+      "kind": "fact",
+      "subject": "startup:exa",
+      "subject_key": "exa:series-c:250000000",
+      "candidates": [],
+      "evidence": [
+        "https://exa.ai/blog",
+        "https://exa.ai/blog/announcing-series-c"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:12Z",
+      "run": "68",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Rejected duplicate: opened Exa Series C post ($250M at $2.2B led by a16z); corpus on main f176042f already records exa-2026-series-c $250M USD from same source.",
+      "evidence_fingerprint": "e550d29a6295713f8ef75fd022a4241ad369a9807fb634c71006de26e690fe2d",
+      "draft_round": {
+        "startup": "Exa",
+        "amount": 250000000,
+        "currency": "USD",
+        "stage": "Series C",
+        "date": "2026-05-20",
+        "date_basis": "article-publication",
+        "source_url": "https://exa.ai/blog/announcing-series-c",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
+        "lead_investor": "a16z",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:exa:series-d:500000000",
+      "kind": "fact",
+      "subject": "startup:exa",
+      "subject_key": "exa:series-d:500000000",
+      "candidates": [],
+      "evidence": [
+        "https://exa.ai/blog",
+        "https://exa.ai/blog/announcing-series-d"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:12Z",
+      "run": "68",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Rejected duplicate: opened Exa Series D post ($500M at $7B led by Menlo Ventures); corpus on main f176042f already records exa-2026-series-d $500M USD 2026-12-09.",
+      "evidence_fingerprint": "d3982e091f18387e75fa58887f29fd47f3d91d36b2bbec785eebf6703e673f65",
+      "draft_round": {
+        "startup": "Exa",
+        "amount": 500000000,
+        "currency": "USD",
+        "stage": "Series D",
+        "date": "2026-12-09",
+        "date_basis": "article-publication",
+        "source_url": "https://exa.ai/blog/announcing-series-d",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
+        "lead_investor": "Menlo Ventures",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:fair-supply:series-a:6300000",
+      "kind": "fact",
+      "subject": "startup:fair-supply",
+      "subject_key": "fair-supply:series-a:6300000",
+      "candidates": [],
+      "evidence": [
+        "https://www.fairsupply.com/articles/breaking-6-3m-series-a-round-led-by-airtree-alongside-tidal-minderoo-foundation-qic",
+        "https://www.fairsupply.com/resources"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:13Z",
+      "run": "68",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Rejected duplicate: opened Fair Supply article ($6.3m Series A led by AirTree, 15 Dec 2022, bare $); corpus on main f176042f already records fair-supply-series-a-2022 as amount_text $6.3m. Draft wrongly assumes AUD.",
+      "evidence_fingerprint": "a171514ca2b9375d06a39c6db40222165df3e49f5af0c4a301248e60c4ace32f",
+      "draft_round": {
+        "startup": "Fair Supply",
+        "amount": 6300000,
+        "currency": "AUD",
+        "stage": "Series A",
+        "date": "2022-12-15",
+        "date_basis": "article-dateline",
+        "source_url": "https://www.fairsupply.com/articles/breaking-6-3m-series-a-round-led-by-airtree-alongside-tidal-minderoo-foundation-qic",
+        "currency_basis": "bare $ read as AUD from Australia HQ context (assumed)",
+        "lead_investor": "Airtree",
+        "participants": [
+          "Minderoo Foundation",
+          "QIC"
+        ],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:federato:series-d:100000000",
+      "kind": "fact",
+      "subject": "startup:federato",
+      "subject_key": "federato:series-d:100000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
+        "https://www.federato.ai/blog"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-16T21:24:13Z",
+      "run": "68",
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Rejected duplicate: opened Federato Series D article ($100M led by Goldman Sachs Alternatives); corpus on main f176042f already records federato-series-d-2025 $100M USD 2025-11-18. Draft date 2026-05-11 is page publication, not round date.",
+      "evidence_fingerprint": "23a6e338f800ac7afd677356b0edf4997fa61fc07d45d87e49615b01649fe53d",
+      "draft_round": {
+        "startup": "Federato",
+        "amount": 100000000,
+        "currency": "USD",
+        "stage": "Series D",
+        "date": "2026-05-11",
+        "date_basis": "article-publication",
+        "source_url": "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
+        "lead_investor": null,
+        "participants": [
+          "Emergence Capital",
+          "Caffeinated Capital",
+          "StepStone Group",
+          "Pear VC"
+        ],
         "investors_source": "crawl-extracted (unverified)"
       }
     },
@@ -136715,10 +137081,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-singapore-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: TechDirectory lists MyrLabs, A*STAR spin-off (hardware/sensors/algorithms); own site myrmidonlaboratories.com live as Myrmidon Laboratories (LinkedIn /company/myrlabs, A*STAR lineage, Singapore robotics/sensing); absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "cec83327d3f1ca3e056a8e1e031efd28f29d39d9f2260c4fda3ed69588239749",
       "mentions": {
         "partners": [],
@@ -136759,10 +137125,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-australia-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: Failory NSW list names Mys Tyler (mys-tyler.com, founded 2020, A$2.5M pre-seed); own site live as Mys Tyler body-relevant fashion app, Mys Tyler Tech Pty Ltd NSW; absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "abc0a267ece1b6082fa2f2ad9ec2d3b96b14de24dc95076196e4c6825d7279f1",
       "mentions": {
         "partners": [],
@@ -136929,10 +137295,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-united-kingdom-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: Y Combinator page names Mytos, robotic human cell manufacturing; mytos.bio live as Mytos automated cell-therapy/tissue manufacturing; absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "f39f76aa4d931462c9c3b4a39e78bddc295f333dec6ef8c47a310fb369feb448",
       "mentions": {
         "partners": [],
@@ -136951,10 +137317,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-france-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: Salesdorado French Tech 120 list names MyUnisoft; myu.fr live as MyUnisoft accounting/management software for experts-comptables and TPE/PME; absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "4d8e4560b887c9873adec32e9eca6f1d1104e8f42742f5cda49b8a22d7706007",
       "mentions": {
         "partners": [],
@@ -136973,10 +137339,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-singapore-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: GrowthList Singapore names MYX (myx.finance, fintech/blockchain, Feb 2026 venture); myx.finance live as MYX permissionless perpetuals platform; absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "c5506e31344c2c9672d8e1e7ebc2df5801f50a0586dcbec383e25f5d1e8fd6f9",
       "mentions": {
         "partners": [],
@@ -136995,10 +137361,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-singapore-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: GrowthList Singapore names N&E Innovations (vi-kang.com, biotech/manufacturing, Series A); vi-kang.com live as N&E Innovations, ViKang antimicrobial agents; absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "c5506e31344c2c9672d8e1e7ebc2df5801f50a0586dcbec383e25f5d1e8fd6f9",
       "mentions": {
         "partners": [],
@@ -137017,10 +137383,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: Valar portfolio names N26 linking n26.com/en-eu (mobile bank, founded 2013, ECB licence); n26.com live as N26 Bank SE mobile banking; absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "b3d2a8b94e83ccaea99863e6bc2b6748d986e7997541f44ef4d78b402e71e9a6",
       "mentions": {
         "partners": [
@@ -137041,10 +137407,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-france-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-16T21:45:43Z",
+      "decision_note": "Approved: Salesdorado French Tech 120 list names Naboo; naboo.app live as Naboo corporate event organisation platform (SAS Naboo Group, Paris); absent from startup-research.json on main f176042f.",
       "evidence_fingerprint": "4d8e4560b887c9873adec32e9eca6f1d1104e8f42742f5cda49b8a22d7706007",
       "mentions": {
         "partners": [],
@@ -222651,372 +223017,6 @@
           "Lightspeed"
         ],
         "website": null
-      }
-    },
-    {
-      "id": "fact:cyera:series-d:300000000",
-      "kind": "fact",
-      "subject": "startup:cyera",
-      "subject_key": "cyera:series-d:300000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.cyera.com/newsroom/press-releases",
-        "https://www.cyera.com/press-releases/data-security-leader-cyera-secures-300-million-in-series-d-funding-reaching-a-3-billion-valuation"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:08Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "4ca292bbef5218689484021ecaa57682c7de134053c129965bf9bb614bed0451",
-      "draft_round": {
-        "startup": "Cyera",
-        "amount": 300000000.0,
-        "currency": "USD",
-        "stage": "Series D",
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.cyera.com/press-releases/data-security-leader-cyera-secures-300-million-in-series-d-funding-reaching-a-3-billion-valuation",
-        "currency_basis": "bare $ read as USD from United States HQ context (assumed)"
-      }
-    },
-    {
-      "id": "fact:darwinbox:unknown:140000000",
-      "kind": "fact",
-      "subject": "startup:darwinbox",
-      "subject_key": "darwinbox:unknown:140000000",
-      "candidates": [],
-      "evidence": [
-        "https://newsroom.darwinbox.com/press-release",
-        "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-16T21:24:09Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "3c77482393d96a47590ff5d9e2e535536090828ef3848f9951a3eea5dad456fe",
-      "draft_round": {
-        "startup": "Darwinbox",
-        "amount": 140000000.0,
-        "currency": null,
-        "stage": null,
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://newsroom.darwinbox.com/press-release/partners-group-and-kkr-invest-140-million-in-darwinbox",
-        "currency_basis": "bare $ ambiguous: India HQ context does not resolve it",
-        "lead_investor": "Partners Group",
-        "lead_investors": [
-          "Partners Group",
-          "KKR"
-        ],
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:duna:series-a:30000000",
-      "kind": "fact",
-      "subject": "startup:duna",
-      "subject_key": "duna:series-a:30000000",
-      "candidates": [],
-      "evidence": [
-        "https://duna.com/news",
-        "https://duna.com/news/duna-raises-30-million-series-a"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:11Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "ef22fc064a405d74762369b888babda8481fef0a533a9b6cceb7e4483f5a9e0d",
-      "draft_round": {
-        "startup": "Duna",
-        "amount": 30000000.0,
-        "currency": "EUR",
-        "stage": "Series A",
-        "date": "2026-02-05",
-        "date_basis": "article-dateline",
-        "source_url": "https://duna.com/news/duna-raises-30-million-series-a",
-        "lead_investor": "CapitalG",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:elevenlabs:series-d:500000000",
-      "kind": "fact",
-      "subject": "startup:elevenlabs",
-      "subject_key": "elevenlabs:series-d:500000000",
-      "candidates": [],
-      "evidence": [
-        "https://elevenlabs.io/blog",
-        "https://elevenlabs.io/blog/series-d"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:11Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "020f141ffb22d0be0370cf6adaea09058432afa0873a217437fac3a26aea1bb2",
-      "draft_round": {
-        "startup": "ElevenLabs",
-        "amount": 500000000.0,
-        "currency": null,
-        "stage": "Series D",
-        "date": "2026-02-04",
-        "date_basis": "article-dateline",
-        "source_url": "https://elevenlabs.io/blog/series-d",
-        "currency_basis": "bare $ ambiguous: United Kingdom HQ context does not resolve it",
-        "lead_investor": "Sequoia Capital",
-        "lead_investors": [
-          "Sequoia Capital",
-          "a16z",
-          "ICONIQ"
-        ],
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:elevenlabs:value:announced-valuation:11000000000:2026-02",
-      "kind": "fact",
-      "subject": "startup:elevenlabs",
-      "subject_key": "elevenlabs:value:announced-valuation:11000000000:2026-02",
-      "candidates": [],
-      "evidence": [
-        "https://elevenlabs.io/blog",
-        "https://elevenlabs.io/blog/series-d"
-      ],
-      "confidence": 0.5,
-      "created_at": "2026-12-16T21:24:13Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "020f141ffb22d0be0370cf6adaea09058432afa0873a217437fac3a26aea1bb2",
-      "draft_value": {
-        "startup": "ElevenLabs",
-        "amount": 11000000000.0,
-        "currency": null,
-        "date": "2026-02-04",
-        "date_basis": "article-dateline",
-        "event": "announced_valuation",
-        "stage": "Series D",
-        "exchange": null,
-        "ticker": null,
-        "approximate": false,
-        "source_url": "https://elevenlabs.io/blog/series-d",
-        "currency_basis": "bare $ ambiguous: United Kingdom HQ context does not resolve it"
-      }
-    },
-    {
-      "id": "fact:endra:seed:20000000",
-      "kind": "fact",
-      "subject": "startup:endra",
-      "subject_key": "endra:seed:20000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.endra.ai/news",
-        "https://www.endra.ai/news/20m-seed"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:12Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "d9969a656a88b955a8f8ca48eba2111a861e1abc67fb4bcd98f9cbce2a72e949",
-      "draft_round": {
-        "startup": "Endra",
-        "amount": 20000000.0,
-        "currency": null,
-        "stage": "Seed",
-        "date": "2025-12-17",
-        "date_basis": "article-dateline",
-        "source_url": "https://www.endra.ai/news/20m-seed",
-        "currency_basis": "bare $ ambiguous: Sweden HQ context does not resolve it",
-        "lead_investor": "Notion Capital",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:endra:series-a:50000000",
-      "kind": "fact",
-      "subject": "startup:endra",
-      "subject_key": "endra:series-a:50000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.endra.ai/news",
-        "https://www.endra.ai/news/50M-series-a-a16z"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:11Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "9d3d775df25af37c8a419c50d92084cc427bac3cea43091e0def4f9b3bcf30c4",
-      "draft_round": {
-        "startup": "Endra",
-        "amount": 50000000.0,
-        "currency": null,
-        "stage": "Series A",
-        "date": "2026-06-02",
-        "date_basis": "article-dateline",
-        "source_url": "https://www.endra.ai/news/50M-series-a-a16z",
-        "currency_basis": "bare $ ambiguous: Sweden HQ context does not resolve it",
-        "lead_investor": "Andreessen Horowitz",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:exa:series-c:250000000",
-      "kind": "fact",
-      "subject": "startup:exa",
-      "subject_key": "exa:series-c:250000000",
-      "candidates": [],
-      "evidence": [
-        "https://exa.ai/blog",
-        "https://exa.ai/blog/announcing-series-c"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:12Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "e550d29a6295713f8ef75fd022a4241ad369a9807fb634c71006de26e690fe2d",
-      "draft_round": {
-        "startup": "Exa",
-        "amount": 250000000.0,
-        "currency": "USD",
-        "stage": "Series C",
-        "date": "2026-05-20",
-        "date_basis": "article-publication",
-        "source_url": "https://exa.ai/blog/announcing-series-c",
-        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
-        "lead_investor": "a16z",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:exa:series-d:500000000",
-      "kind": "fact",
-      "subject": "startup:exa",
-      "subject_key": "exa:series-d:500000000",
-      "candidates": [],
-      "evidence": [
-        "https://exa.ai/blog",
-        "https://exa.ai/blog/announcing-series-d"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:12Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "d3982e091f18387e75fa58887f29fd47f3d91d36b2bbec785eebf6703e673f65",
-      "draft_round": {
-        "startup": "Exa",
-        "amount": 500000000.0,
-        "currency": "USD",
-        "stage": "Series D",
-        "date": "2026-12-09",
-        "date_basis": "article-publication",
-        "source_url": "https://exa.ai/blog/announcing-series-d",
-        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
-        "lead_investor": "Menlo Ventures",
-        "participants": [],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:fair-supply:series-a:6300000",
-      "kind": "fact",
-      "subject": "startup:fair-supply",
-      "subject_key": "fair-supply:series-a:6300000",
-      "candidates": [],
-      "evidence": [
-        "https://www.fairsupply.com/articles/breaking-6-3m-series-a-round-led-by-airtree-alongside-tidal-minderoo-foundation-qic",
-        "https://www.fairsupply.com/resources"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:13Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "a171514ca2b9375d06a39c6db40222165df3e49f5af0c4a301248e60c4ace32f",
-      "draft_round": {
-        "startup": "Fair Supply",
-        "amount": 6300000.0,
-        "currency": "AUD",
-        "stage": "Series A",
-        "date": "2022-12-15",
-        "date_basis": "article-dateline",
-        "source_url": "https://www.fairsupply.com/articles/breaking-6-3m-series-a-round-led-by-airtree-alongside-tidal-minderoo-foundation-qic",
-        "currency_basis": "bare $ read as AUD from Australia HQ context (assumed)",
-        "lead_investor": "Airtree",
-        "participants": [
-          "Minderoo Foundation",
-          "QIC"
-        ],
-        "investors_source": "crawl-extracted (unverified)"
-      }
-    },
-    {
-      "id": "fact:federato:series-d:100000000",
-      "kind": "fact",
-      "subject": "startup:federato",
-      "subject_key": "federato:series-d:100000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
-        "https://www.federato.ai/blog"
-      ],
-      "confidence": 0.55,
-      "created_at": "2026-12-16T21:24:13Z",
-      "run": "68",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "23a6e338f800ac7afd677356b0edf4997fa61fc07d45d87e49615b01649fe53d",
-      "draft_round": {
-        "startup": "Federato",
-        "amount": 100000000.0,
-        "currency": "USD",
-        "stage": "Series D",
-        "date": "2026-05-11",
-        "date_basis": "article-publication",
-        "source_url": "https://www.federato.ai/articles/goldman-sachs-100m-series-d",
-        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
-        "lead_investor": null,
-        "participants": [
-          "Emergence Capital",
-          "Caffeinated Capital",
-          "StepStone Group",
-          "Pear VC"
-        ],
-        "investors_source": "crawl-extracted (unverified)"
       }
     }
   ]
