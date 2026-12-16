@@ -61816,9 +61816,50 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fluid (formerly Clusy Inc.)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://f.inc/portfolio",
-      "website": "https://fluid.sh/"
+      "website": "https://fluid.sh/",
+      "funding_rounds": [
+        {
+          "id": "fluid-clusy-founders-inc-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.julin.org/research/",
+          "note": "Founder Ju Lin: Founders, Inc. invested in Fluid in July 2026; stage/amount undisclosed, standard terms not imputed. Database-only Sep 2026 seed date/$500K total excluded.",
+          "participants": [
+            "Founders, Inc."
+          ]
+        },
+        {
+          "id": "fluid-clusy-ycombinator-w27",
+          "stage": "Accelerator (Y Combinator W27)",
+          "stage_normalised": "Accelerator",
+          "amount": 500000,
+          "currency": "USD",
+          "source": "https://www.julin.org/research/",
+          "note": "YC W27 status verified on founder page; $500,000 is YC's stated standard deal ($125k post-money SAFE for 7% + $375k uncapped MFN SAFE), not a company-announced size. Reported turned-down $2m offer is not a closed round.",
+          "lead_investors": [
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Francisco by Ju Lin, Eldar Hasanov and Fouzil Ali; rebranded from Clusy Inc. to Fluid 5 Dec 2026.",
+          "source": "https://www.clusy.io/blog/clusy-is-now-fluid",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched standalone 30 Oct 2026: durable execution for Python workloads across clouds and CPU/GPU, recovering from interruption/hardware change without restarting; live-migration research at ACM Middleware 2026.",
+          "source": "https://www.clusy.io/blog/clusy-is-now-fluid",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Clutch builds omnichannel digital loan origination and deposit account-opening software exclusively for credit unions. Its platform unifies lending, deposits, cross-sell and fraud/identity verification so credit unions can offer modern digital banking experiences. More than 200 credit unions, including six of the ten largest in the United States, use its platform.",
@@ -94656,9 +94697,57 @@
       "hq_city": "Wellington",
       "hq_country": "New Zealand",
       "name": "Factor (energy pricing)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.blackbird.vc/portfolio/factor",
-      "website": "https://www.usefactor.com"
+      "website": "https://www.usefactor.com",
+      "funding_rounds": [
+        {
+          "id": "factor-pre-seed-2025",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 3220000,
+          "currency": "NZD",
+          "source": "https://itbrief.co.nz/story/gentrack-buys-factor-in-nz-24m-energy-software-deal",
+          "note": "Oversubscribed NZ$3.22m pre-seed equity round in 2025, led by Icehouse Ventures (its portfolio page says $3.2m pre-seed 2025); exact announcement date not in primary/press sources. Database-only seed date/investors (Blackbird, Black Nova, Flying Fox, Func) excluded.",
+          "lead_investors": [
+            "Icehouse Ventures"
+          ],
+          "participants": [
+            "Motion Capital",
+            "K1W1",
+            "Angel HQ"
+          ]
+        },
+        {
+          "id": "factor-acquisition-gentrack-2026",
+          "stage": "Acquisition (Gentrack)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-05-17",
+          "amount": 24000000,
+          "currency": "NZD",
+          "source": "https://beta.nzx.com/announcements/472765",
+          "note": "Gentrack acquired Factor (Prospero Energy) for NZ$24m enterprise value plus earn-out up to NZ$10m contingent on ARR ~NZ$17m within three years; signed/completed 15 May 2026, NZX announcement 17 May. NZ$34m+ figures are EV plus maximum earn-out, not paid consideration; database USD 34.9m excluded.",
+          "participants": [
+            "Gentrack Group Limited"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Jessica Venning-Bryan and Simon Pohlen, previously with Flick Electric and Flux Federation.",
+          "source": "https://www.icehouseventures.co.nz/companies/factor",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched June 2025; within its first year customers onboarded in two international markets, operating across three (Australia and UK named by Gentrack), with AWS and Salesforce partnerships.",
+          "source": "https://www.usefactor.com/company",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Factor House is a Melbourne enterprise software company building operational tooling for real-time data streaming. Its products are Kpow for Apache Kafka and Flex for Apache Flink, which give engineering teams visibility, control and governance over Kafka clusters and Flink jobs, plus the unified Factor Platform combining both. The company was bootstrapped for its first five years before closing a seed round led by Blackbird Ventures in February 2025.",
@@ -94729,9 +94818,38 @@
       "hq_city": "Lafayette",
       "hq_country": "United States",
       "name": "Factory Intelligence",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://f.inc/portfolio",
-      "website": "https://factoryintelligence.com"
+      "website": "https://factoryintelligence.com",
+      "funding_rounds": [
+        {
+          "id": "factory-intelligence-backing-undisclosed",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://factoryintelligence.com",
+          "note": "Company site says backed by Founders, Inc. and operator angels; Founders, Inc. portfolio lists it. Amount/date/instrument/cohort undisclosed — standard programme terms not imputed. Database-only Sep 2026 date excluded; not Factory the AI coding company.",
+          "participants": [
+            "Founders, Inc."
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founder/CEO Arjun Subramaniam (toured 70+ factories deploying robots); co-founder Mike Strope spent 15 years in packaging, incl. president of a global packaging-machinery manufacturer.",
+          "source": "https://www.optim.vc/useful-now-the-case-for-application-specific-robots-arjun-subramaniam-factory-intelligence/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "First cell working in first customer Huston Electric's Lafayette, Indiana prefab shop since Sep 2026; building Factory Echo in Lafayette for outlets, coiled wire and junction boxes for data centres, opening planned end Q1 2027.",
+          "source": "https://factoryintelligence.com",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Factual was a Los Angeles location-data company that built a neutral platform for points-of-interest data, audience segments and campaign measurement, helping brands, developers, publishers and advertisers build personalised, location-aware mobile experiences. Originally known as Structured Commons, it raised about US$104 million from investors including Andreessen Horowitz, Index Ventures and Upfront Ventures. In April 2020 Factual merged with Foursquare in an all-stock deal, and the combined company continued under the Foursquare name.",
@@ -99918,8 +100036,31 @@
       "hq_city": "Abu Dhabi",
       "hq_country": "United Arab Emirates",
       "name": "Finschia",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.hashed.com/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.hashed.com/portfolio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Successor to LINE Blockchain; Abu Dhabi-based Finschia Foundation established by LINE Tech Plus in March 2023 to operate the Finschia mainnet and LINK, later renamed FNSA.",
+          "source": "https://www.linecorp.com/en/pr/news/global/2023/123",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Klaytn-Finschia merger approved Feb 2024 (95% Finschia support; tokens later merged into Kaia, no priced acquisition); combined network expected ~420 DApp services and 45+ governance members.",
+          "source": "https://blog.kaia.io/klaytn-and-finschia-merge-proposal-passes-creating-asias-largest-blockchain-ecosystem/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No verifiable funding round for Finschia itself; LINE launched LINK in 2018 without an ICO. Adjacent USD 140m Dec 2023 round was raised by LINE NEXT (Crescendo-led) to build on Finschia, not by Finschia Foundation, so not encoded as its round.",
+          "source": "https://www.linecorp.com/en/pr/news/global/2023/136/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FinVolution Group is a Chinese fintech platform, listed on the New York Stock Exchange under the ticker FINV, that connects young-generation borrowers with financial institutions across China and overseas markets. Founded in Shanghai in 2007 as PPDAI, a pioneer peer-to-peer lending platform, it renamed to FinVolution Group in November 2019 as it transitioned from a P2P model to a loan-facilitation model, applying credit risk assessment, fraud detection, big data and artificial intelligence. It listed on the NYSE in November 2017 under its former ticker PPDF.",
@@ -100961,8 +101102,38 @@
       "founded_year": 2023,
       "hq_country": "United States",
       "name": "First Day Entertainment",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "first-day-entertainment-a16z-speedrun-002",
+          "stage": "Accelerator (a16z Speedrun Residency 002)",
+          "stage_normalised": "Accelerator",
+          "amount": 500000,
+          "currency": "USD",
+          "source": "https://speedrun.a16z.com/companies/first-day-entertainment",
+          "note": "a16z page verifies Residency 002 (Jan-Mar 2024); $500,000 is Speedrun 2024's stated standard investment per startup, not a company-specific announcement. Later up-to-$1m terms not retroapplied. Database-only seed/secondary/investors excluded.",
+          "lead_investors": [
+            "a16z Speedrun"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Mike Mei (decades of game development) and Stephen Gou (founding engineer at Cohere, AAA game experience).",
+          "source": "https://speedrun.a16z.com/companies/first-day-entertainment",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Poker deckbuilding roguelike Heroes of Magic & Cards launched 19 March 2026.",
+          "source": "https://unity.com/blog/games-made-with-unity-march-2026-releases",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "First Person Labs is an applied AI research lab, organised as a public benefit corporation, building Second, a portable, user-owned personal AI model. Second runs on the user's device by default, continuously builds an inspectable model of the user's goals, priorities, preferences and intent from their computer activity, and serves that context to the AI agents the user chooses via APIs and MCP. The company emerged from stealth in November 2026 with a $10 million seed round led by Andreessen Horowitz.",
@@ -105993,9 +106164,41 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Flowstate (Joana Technologies)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://haatch.com/portfolio",
-      "website": "https://www.flowstate.inc"
+      "website": "https://www.flowstate.inc",
+      "funding_rounds": [
+        {
+          "id": "flowstate-pre-seed-2025",
+          "stage": "Pre-seed (SEIS)",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://haatch.com/portfolio",
+          "note": "Haatch portfolio: invested 2025, pre-seed SEIS, amount undisclosed. Company careers page says backed by a16z Scout Fund, Ventures Together, Haatch and Openseed — same-closing co-investment unconfirmed, listed as participants. Database-only Feb 2025 date excluded; not the SF AI-video Flowstate.",
+          "participants": [
+            "Haatch",
+            "a16z Scout Fund",
+            "Ventures Together",
+            "Openseed"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Oliver Beach, co-founder/CEO (Emeritus, WeWork, Flatiron School, Jolt); Will Hackett, co-founder/CTO (built products at Linktree and Blinq). UK company Joana Technologies, founded 2024.",
+          "source": "https://www.flowstate.inc/en-gb/about/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Live with major enterprise customers with significant pipeline demand; founding team in central London, opening a New York office.",
+          "source": "https://www.flowstate.inc/en-gb/careers/founding-gtm-new-york/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FlowX.AI is a multi-agent AI platform for modernising mission-critical applications in regulated industries, initially large banks and financial services organisations and later also insurance and logistics. It wraps and orchestrates legacy systems so enterprises can build modern digital products on top of them without replacing core technology. The company raised a $35 million Series A in May 2023 led by Dawn Capital, with PortfoLion, SeedBlink and Day One Capital participating.",
@@ -107425,9 +107628,32 @@
       "hq_city": "Córdoba",
       "hq_country": "Argentina",
       "name": "For Me Tips",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://newtopia.vc/portfolio/",
-      "website": "https://formetips.com"
+      "website": "https://formetips.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Created by Consuelo Chasseing (CEO) and Denise Henry Maffei (Argentina) and Romina Mahboub (San Francisco); Contxto says created 2019, database profiles say founded 2018.",
+          "source": "https://www.contxto.com/en/startups/how-beauty-startups-are-breaking-through-in-latam/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "First beauty-care social commerce in Latin America per company; Argentina, Mexico, Colombia and Peru, 500,000+ members and brand clients incl. L'Oreal Paris, Maybelline, Vichy, Nivea (2022); Walmart Mexico alliance and live shopping.",
+          "source": "https://www.contxto.com/en/startups/how-beauty-startups-are-breaking-through-in-latam/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No funding round with amount/date/lead verifiable in primary/press sources; only database/aggregator listings associate For_Me with Newtopia VC at seed stage with no amount, so no round encoded.",
+          "source": "https://www.descubre.vc/en/newtopia",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Forage (founded in Sydney as InsideSherpa and renamed Forage in 2020) operates a virtual work-experience platform on which employers such as Goldman Sachs, BCG, JPMorgan and Accenture publish free, self-paced job simulations for students and early-career candidates, flipping the recruitment model from 'hire then train' to 'train then hire'. Blackbird led its US$25 million Series B in 2021. Education firm EAB acquired Forage in April 2024 for undisclosed terms, placing it in its Seramount talent division.",
@@ -107670,9 +107896,40 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Foremark Legal",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.airtree.vc/companies",
-      "website": "https://foremarklegal.com"
+      "website": "https://foremarklegal.com",
+      "funding_rounds": [
+        {
+          "id": "foremark-legal-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-08-18",
+          "amount_text": "$6 million",
+          "source": "https://careers.foremarklegal.com/jobs/690881-chief-of-staff",
+          "note": "Company: raised $6 million seed from leading investors; Airtree portfolio confirms partnering at seed 2026, press reports Airtree and 186 Ventures led. Bare-$ with Australian lead kept as amount_text. Earlier first/second cheques may be aggregated in the $6m — encoded once, not split.",
+          "lead_investors": [
+            "Airtree",
+            "186 Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Chia Jeng Yang, Viren Shetty (CEO) and Thomas Smoker — repeat consumer founder, ML PhD, and Cambridge Law/Harvard MBA operator.",
+          "source": "https://careers.foremarklegal.com/jobs/690881-chief-of-staff",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Starting with personal injury, grew to mid-seven figures revenue in four months (company claim); AI legal underwriting engine automates acquisition, underwriting and litigation on contingency.",
+          "source": "https://careers.foremarklegal.com/jobs/690881-chief-of-staff",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Forerunner is an AI-powered geospatial platform that helps local governments modernise operations and strengthen community resilience to flooding and other climate risks. It began with floodplain management — helping cities comply with the US federal flood insurance program — and has expanded into stormwater management, code enforcement, permitting and grant management on a single platform. The company has raised $39 million in total funding, including a $26.3 million Series B led by Wellington Management and a Series A led by Union Square Ventures.",
@@ -108434,9 +108691,38 @@
       "description": "Formidable is an AI inbound sales agent for B2B websites, listed by Icebreaker as an idea-stage Estonian company. It turns a static contact or sales form into a tailored, AI-enabled agentic conversation, enriching inbound leads, uncovering pain points, budget and timelines, and booking meetings directly with the right sales representative. The product is accessed via MCP with no new user interface to learn, and it charges per qualification event — a meeting booked or a lead disqualified.",
       "hq_country": "Estonia",
       "name": "Formidable (formidable.work)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://formidable.work"
+      "website": "https://formidable.work",
+      "funding_rounds": [
+        {
+          "id": "formidable-icebreaker-idea-stage",
+          "stage": "Pre-seed (idea-stage, Icebreaker)",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.icebreaker.vc/portfolio",
+          "note": "Icebreaker portfolio lists Formidable as idea-stage Estonia AI company it backed; amount/date undisclosed. Icebreaker's standard ticket range is fund marketing, not imputed as round size.",
+          "participants": [
+            "Icebreaker.vc"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Manu Raivio started building what became Formidable; operated by Verbose OU, incorporated in Estonia (Tallinn), formerly formidable.work, now goformidable.com.",
+          "source": "https://goformidable.com/privacy-policy",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AI inbound sales agent for B2B websites priced EUR 4.99 per qualification event, no subscription; company says it analysed 11,257 B2B contact forms for its 2026 State of the B2B Contact Form research.",
+          "source": "https://goformidable.com/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Forta Network is a decentralised runtime security and monitoring network for blockchain activity, originally developed and incubated inside OpenZeppelin and spun out as an independent project. A decentralised community of detection-bot developers and node operators monitors transactions in real time and emits alerts on security, financial, operational and governance risks across Web3 systems. Governance was endowed in 2022 to the independent, non-profit Forta Foundation. Forta announced a $23 million funding round led by Andreessen Horowitz in September 2021, with Coinbase Ventures, True Ventures and Blockchain Capital among the participants.",
@@ -108619,9 +108905,32 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Fortify Education",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://fortifyedu.com"
+      "website": "https://fortifyedu.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founders (unnamed on site) previously started and scaled two student lending companies; Fortify Education, Inc., Austin, TX.",
+          "source": "https://www.fortifyedu.com/faqs",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "250+ schools, hundreds from trade schools to university systems, nationwide US; National Trade Institute since Sep 2024 enrolled 194 self-pay students (50 cash-up-front contracts, 144 held).",
+          "source": "https://fortifyedu.com/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No primary/press-verifiable funding round found; only database-only early-stage entry (Jan 2025, amount undisclosed, five named investors) and a Hustle Fund partner podcast mention with no round details — both excluded from rounds.",
+          "source": "https://joinuncovered.com/s/podcasthaley-bryant-hustle-fund",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Forty Seven, Inc. was a clinical-stage immuno-oncology company spun out of Stanford University, developing therapies targeting cancer immune-evasion pathways, in particular the CD47 'don't eat me' signal. Its lead candidate was magrolimab (Hu5F9-G4), an antibody in clinical studies for myelodysplastic syndrome, acute myeloid leukaemia and other cancers, based on technology licensed from Stanford. Gilead Sciences acquired Forty Seven in April 2020 in a cash transaction of approximately $4.9 billion (a deal price, not a valuation), and the company ceased to operate independently.",
@@ -108763,9 +109072,103 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Forus (formerly Tandem)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://pear.vc/companies/forus/",
-      "website": "https://forus.com"
+      "website": "https://forus.com",
+      "funding_rounds": [
+        {
+          "id": "forus-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://www.columbiaintech.com/content/sahir-jaggi?ref=runtimewire",
+          "note": "Founder: $7.5m seed led by Thrive early 2023, unannounced at the time; Bain Capital Ventures investor since seed per Business Wire. Forbes rounded to $7m; founder figure used.",
+          "lead_investors": [
+            "Thrive Capital"
+          ],
+          "participants": [
+            "Bain Capital Ventures"
+          ]
+        },
+        {
+          "id": "forus-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.columbiaintech.com/content/sahir-jaggi?ref=runtimewire",
+          "note": "Founder: $30m Series A led by General Catalyst in 2024, Thrive put in more, BCV in all rounds; previously unannounced. Database-only A-1 split/date/extra investors excluded.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Thrive Capital",
+            "Bain Capital Ventures"
+          ]
+        },
+        {
+          "id": "forus-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-05-12",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260512458472/en/Forus-Raises-%24160M-to-Build-the-Foundation-for-Modern-Medicine",
+          "note": "Announced 12 May 2026 with Tandem-to-Forus rename; founder says $125m raised in this round (closed late 2025), lead not confirmed in primary sources. Headline $160m is cumulative total (7.5+30+125), NOT this round; tracker $122.5-123m figures noted, founder figure used.",
+          "participants": [
+            "Thrive Capital",
+            "General Catalyst",
+            "Accel",
+            "Bain Capital Ventures",
+            "Redpoint",
+            "BoxGroup",
+            "Pear VC"
+          ]
+        },
+        {
+          "id": "forus-series-c-2026",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-09-08",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260908463918/en/Forus-Raises-%24150M-at-a-%243B-Valuation-as-Its-AI-Network-Becomes-How-Medicine-Reaches-Patients",
+          "note": "$150m Series C at $3B valuation led by Bain Capital Ventures, every existing institutional investor reinvesting; total funding then more than $300m cumulative, not a round.",
+          "lead_investors": [
+            "Bain Capital Ventures"
+          ],
+          "participants": [
+            "Thrive Capital",
+            "General Catalyst",
+            "Accel",
+            "Redpoint",
+            "BoxGroup",
+            "Pear VC",
+            "Avra",
+            "Human Capital",
+            "Neo",
+            "Vast Ventures",
+            "SV Angel"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sahir Jaggi, founder/CEO; founded as Tandem in 2023 after 5-6 years at Oscar Health (Director of Product Strategy); Forbes 30 Under 30 Healthcare 2025.",
+          "source": "https://www.businesswire.com/news/home/20260512458472/en/Forus-Raises-%24160M-to-Build-the-Foundation-for-Modern-Medicine",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Providers across all 50 US states, patients in 85% of US residential ZIP codes (Sep 2026), millions of patients/year, 9 of top 15 global biopharma; free to doctors/patients, revenue via biopharma partnerships.",
+          "source": "https://www.businesswire.com/news/home/20260908463918/en/Forus-Raises-%24150M-at-a-%243B-Valuation-as-Its-AI-Network-Becomes-How-Medicine-Reaches-Patients",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "ForUsAll is a technology-enabled 401(k) platform and advisor for startups and small and mid-sized businesses, automating plan setup, payroll integration, administration and compliance. Its virtual advisor DAVE explains the 401(k) in plain English to employees, and in partnership with Coinbase it introduced a crypto investment window allowing participants to allocate part of their retirement balance to cryptocurrencies. The company was founded by a team that had previously helped build Financial Engines, and it raised a $21 million round led by Ribbit Capital in 2018 after reaching $500 million in retirement assets under management.",
@@ -110296,8 +110699,41 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Francium",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.coinbase.com/ventures/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.coinbase.com/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "francium-solana-hackathon-grant-2021",
+          "stage": "Grant (hackathon prizes)",
+          "stage_normalised": "Grant",
+          "announced_on": "2021-06-23",
+          "amount": 28000,
+          "currency": "USD",
+          "source": "https://solana.com/news/announcing-winners-of-the-solana-season-hackathon",
+          "note": "$25k East Asia regional prize (#2, DoraHacks-supported) + $3k Kin Prize in Solana Season Hackathon, prizes paid in USDC-SPL. Secondary Solana+Serum grant claim unquantified, not separately encoded; no verifiable VC/token-sale round.",
+          "participants": [
+            "Solana Foundation",
+            "Kin",
+            "DoraHacks"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Leveraged yield aggregator / DeFi strategy platform on Solana (leveraged and hedged yield farming, strategy automation); mainnet launch reported July 2021 by secondary sources.",
+          "source": "https://solana.com/news/announcing-winners-of-the-solana-season-hackathon",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Protocol winding down announced 25 Sep 2025: liquidation service terminating, leveraged positions force-closed by 30 Nov 2025, front-end open for withdrawals at least to end H1 2026, citing reduced demand and V2 AMM liquidity contraction.",
+          "source": "https://francium-defi.medium.com/francium-protocol-winding-down-02dbac9be70c",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Frank was a college financial planning platform that helped students and their families complete the FAFSA federal student aid application and navigate paying for college. JPMorgan Chase acquired Frank in September 2021 for $175 million (a deal price, not a valuation) and shut down the Frank website in January 2023 after alleging its user numbers had been misrepresented. Founder Charlie Javice was convicted in March 2025 of fraud charges arising from the acquisition.",
