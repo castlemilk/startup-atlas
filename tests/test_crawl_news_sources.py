@@ -3304,6 +3304,30 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.endra.ai/news'},
     {'id': 'engflow-news', 'name': 'EngFlow',
      'url': 'https://blog.engflow.com/'},
+    # One-hundred-thirty-sixth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Enrich's blog (joinenrich.com/blog) is
+    # its dated first-party index, leading
+    # with 20 Nov and 10 Nov 2026 entries.
+    # Epirus's newsroom
+    # (epirusinc.com/newsroom) is its dated
+    # first-party press-release index,
+    # leading with 15 Dec and 9 Dec 2026
+    # releases. Checked and not added:
+    # Enhance Labs (no own-domain blog/news
+    # index found), Enlaza Therapeutics
+    # (press releases listed on homepage
+    # only, latest Sep 2025).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'enrich-news', 'name': 'Enrich',
+     'url': 'https://www.joinenrich.com/blog'},
+    {'id': 'epirus-news', 'name': 'Epirus',
+     'url': 'https://www.epirusinc.com/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
