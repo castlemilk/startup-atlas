@@ -86904,9 +86904,109 @@
       "hq_city": "Pasadena",
       "hq_country": "United States",
       "name": "Elementary",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://elementaryml.com"
+      "website": "https://elementaryml.com",
+      "funding_rounds": [
+        {
+          "id": "elementary-pre-seed-2017",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 1200000,
+          "currency": "USD",
+          "source": "https://www.therobotreport.com/robotics-investments-recap-december/",
+          "note": "$1.2m pre-seed Oct 2017, investors not named in press; no exact day sourced."
+        },
+        {
+          "id": "elementary-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-12-19",
+          "amount": 3600000,
+          "currency": "USD",
+          "source": "https://pressroom.toyota.com/toyota-ai-ventures-invests-in-elementary-robotics-as-part-of-first-call-for-innovation/",
+          "note": "$3.6m seed co-led by Fika Ventures and Fathom Capital; one investor account dates the seed Sep 2018 (likely close vs Dec announcement).",
+          "lead_investors": [
+            "Fika Ventures",
+            "Fathom Capital"
+          ],
+          "participants": [
+            "Toyota AI Ventures",
+            "Ubiquity Ventures",
+            "Riot.vc",
+            "Osage University Partners",
+            "Stage Venture Partners"
+          ]
+        },
+        {
+          "id": "elementary-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-06-30",
+          "amount": 12700000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/elementary-robotics-closes-series-a-funding-round-to-transform-manufacturing-with-intelligent-automation-301085820.html",
+          "note": "$12.7m Series A led by Threshold Ventures, announced Jun 2020 (press reports it closed end of 2019); cumulative $17.5m at announcement not a round.",
+          "lead_investors": [
+            "Threshold Ventures"
+          ],
+          "participants": [
+            "Fika Ventures",
+            "Fathom Capital",
+            "Ubiquity Ventures",
+            "Toyota AI Ventures"
+          ]
+        },
+        {
+          "id": "elementary-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-12-16",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/elementary-raises-30m-series-b-led-by-tiger-global-for-its-ai-vision-platform-for-manufacturing-301446614.html",
+          "note": "$30m Series B led by Tiger Global; cumulative $47.5m not a round.",
+          "lead_investors": [
+            "Tiger Global"
+          ],
+          "participants": [
+            "Threshold Ventures",
+            "Fika Ventures",
+            "Fathom Capital",
+            "Riot VC",
+            "Toyota Ventures"
+          ]
+        },
+        {
+          "id": "elementary-rockwell-strategic-2024",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-05-08",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/elementary-secures-strategic-investment-from-rockwell-automation-to-drive-adoption-of-ai-machine-vision-for-manufacturing-302139010.html",
+          "note": "Rockwell Automation strategic investment, amount undisclosed in primary/press (database figures excluded); existing investor Toyota Ventures played a key role, lead not stated.",
+          "participants": [
+            "Rockwell Automation",
+            "Toyota Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Arye Barnehama (CEO, ex-Melon/DAQRI), incubated at Bill Gross's Idealab; primary releases name Barnehama alone as founder.",
+          "source": "https://www.ubiquity.vc/blog/backed-by-13-million-of-fresh-capital",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over 250 million inspections performed by Dec 2021; launched VisionLink Feb 2025, with an International Paper deployment eliminating over 375,000 manual classifications a year.",
+          "source": "https://aithority.com/machine-learning/elementary-launches-vision-link-adding-ai-capabilities-to-existing-industrial-vision-systems/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Dagster Labs (formerly Elementl) is the company behind Dagster, an open-source data orchestration platform, and Dagster+, its commercial cloud product, which let data teams build, run and observe complex data pipelines with data assets as first-class objects. Index Ventures led its $14 million Series A in November 2021, with Slow Ventures also participating. Elementl renamed itself Dagster Labs in August 2023, and in July 2026 Prefect announced it was acquiring Dagster Labs, with Dagster continuing under its own brand.",
@@ -87499,9 +87599,58 @@
       ],
       "hq_country": "United States",
       "name": "Eligible",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://eligible.com"
+      "website": "https://eligible.com",
+      "funding_rounds": [
+        {
+          "id": "eligible-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1600000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/y-combinator-tips-eligible-Katelyn-Gleason",
+          "note": "$1.6m seed raised after Y Combinator S12 per founder account (no single announce date); $500k seed-to-date in Dec 2012 and a reported $2.3m SEC filing in 2015 are overlapping sub-events of this seed, not separate increments. YC terms not sourced, not inferred.",
+          "participants": [
+            "Y Combinator",
+            "Start Fund",
+            "SV Angel",
+            "Esther Dyson",
+            "Anvil Capital",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "eligible-funding-2017",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/03/25/eligible-founder-katelyn-gleasons-plan-to-upend-the-billion-dollar-medical-billing-industry/",
+          "note": "$25m raised after reaching profitability, reported Feb-Mar 2017, exact close undisclosed and no source labels it Series A; founder calls it additional to the $1.6m seed while press also describes $25m as raised so far — encoded once as reported, cumulative conflict noted. No lead named.",
+          "participants": [
+            "Naval Ravikant",
+            "Steve Huffman",
+            "Drew Houston"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Katelyn Gleason (CEO) and Patrice Krakow; Y Combinator Summer 2012.",
+          "source": "https://techcrunch.com/2012/12/22/yc-grad-esther-dyson-backed-eligible-wants-to-be-the-stripe-for-healthcare-transactions/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "About 14 million transactions a month in Mar 2017 and previously profitable; platform attained HITRUST r2 and NIST CSF v1.1 certifications in Jul 2026, valid through May 2028.",
+          "source": "https://www.prnewswire.com/news-releases/eligibles-platform-services-attain-hitrust-r2-and-nist-cybersecurity-framework-v1-1-certifications-302819624.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Elio Labs, which brands itself as Elio, builds AI-native optical sensing: its reconfigurable sensors use dynamic optical layers so an AI system can decide in real time what information to capture, rather than working from a fixed image captured for human eyes. Founded in 2022 by former Meta AR/VR sensing engineers, it targets applications including biological sensing and microscopy, semiconductor inspection, robotics and defence, and raised a $21 million Series A in July 2026.",
@@ -87759,9 +87908,39 @@
       "description": "Elo is an advertising network for AI chat applications, backed by Pear VC and Audacious Ventures. It shows a single relevant, labelled ad after an AI model's answer when it fits the conversation, letting consumer AI app publishers monetise through an SDK for web, iOS and Android while advertisers pay per click and publishers control which ads can appear through category, brand and user-segment guardrails.",
       "founders": [],
       "name": "Elo",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://pear.vc/companies/",
-      "website": "https://elo.ad"
+      "website": "https://elo.ad",
+      "funding_rounds": [
+        {
+          "id": "elo-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://elo.ad/about",
+          "note": "Seed backed by Pear VC and Audacious Ventures per company site and Pear GP portfolio page; amount and date undisclosed in primary/press, database amounts excluded, lead not stated.",
+          "participants": [
+            "Pear VC",
+            "Audacious Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Sahil Manocha, a published researcher and ex-Google low-latency data infrastructure engineer who previously ran a startup serving consumer chatbot companies.",
+          "source": "https://www.paraform.com/company/elo",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adserver for AI chat applications (native in-thread ads via a ~12-line SDK for web, iOS and Android, pay-per-click); a May 2026 Pear VC job post says the publisher network reached 'XXM users' in 45 days (figure redacted in source).",
+          "source": "https://elo.ad/about",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Elodie Games was a Venice, California game studio founded by former Riot Games and BioWare developers to build endlessly playable, cross-platform PvE co-op games. Its title Seekers of Skyveil, a MOBA-style fantasy extraction game, launched in Steam Early Access in March 2025; the game did not reach a sustainable player base and the studio closed on 31 March 2025.",
@@ -87779,8 +87958,57 @@
       "hq_city": "Venice",
       "hq_country": "United States",
       "name": "Elodie Games",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "elodie-games-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/elodie-games-launch",
+          "note": "$5m seed announced early Feb 2020 from Andreessen Horowitz and 1Up Ventures, lead not specified in press.",
+          "participants": [
+            "Andreessen Horowitz",
+            "1Up Ventures"
+          ]
+        },
+        {
+          "id": "elodie-games-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-09-16",
+          "amount": 32500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/09/16/elodie-games-obtains-32-5m-round-to-make-social-co-op-gaming-better/",
+          "note": "$32.5m Series A co-led by Galaxy Interactive and Andreessen Horowitz; cumulative $37.5m not a round. A secondary aggregator's ~$4.04m 2023-24 Form D claim has no primary filing or press source and is excluded.",
+          "lead_investors": [
+            "Galaxy Interactive",
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Brian Cho",
+            "Chris Ovitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2019 in Venice, California by Christina Norman (ex-BioWare Mass Effect, Riot design director) and David Banks (ex-Riot VP production).",
+          "source": "https://a16z.com/announcement/investing-in-elodie/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Seekers of Skyveil launched in Steam Early Access Mar 2025; the game and studio shut down 31 Mar 2025 after failing to reach a sustainable player base.",
+          "source": "https://steamcommunity.com/games/2402420/announcements/detail/497190789924782261",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Elph was a San Francisco startup building digital payments infrastructure on blockchain technology, including a Plasma-based sidechain intended to help Ethereum decentralised-app developers scale transactions. A Y Combinator Winter 2019 company backed by Coinbase Ventures and The House Fund, it was acquired by Brex in March 2019 and its five-person founding team joined Brex.",
@@ -87955,8 +88183,31 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Elsewhere",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Paul Sawaya (CEO), previously co-founder/CTO of Human Interest.",
+          "source": "https://www.skale.space/blog/elsewhere-to-integrate-skale-into-their-metaverse-platform",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Operating by Nov 2022 as a 2D metaverse/community platform (elsewhere.zone); later described as a San Francisco studio building a multiplayer roguelike using generative AI.",
+          "source": "https://www.skale.space/blog/elsewhere-to-integrate-skale-into-their-metaverse-platform",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "Backed by Andreessen Horowitz (a16z Games SPEEDRUN first cohort per secondary listings; a Feb 2025 meetup billed Sawaya under 'A16Z Funded Founders'); no primary/press source states a round amount, date or cheque size — the $500k Speedrun figure in press is for the 2024 class and is not encoded. Database-only early-stage rows excluded.",
+          "source": "https://gamesbeat.com/a16z-games-commits-75m-to-speedrun-game-startup-accelerator/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Elto was a curated marketplace that connected non-technical small business owners with vetted developers and marketers for fixed-price, fixed-scope website work, initially small tweaks to Shopify and WordPress sites starting at $25 per tweak. Originally launched as Tweaky in Melbourne, Australia, it later operated from San Francisco and served some 30,000 small business customers. Elto was acquired by GoDaddy in April 2015 and became the basis of the GoDaddy Pro Marketplace.",
@@ -88280,9 +88531,74 @@
       ],
       "hq_country": "Brazil",
       "name": "EmCasa",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://pear.vc/companies/",
-      "website": "https://emcasa.com"
+      "website": "https://emcasa.com",
+      "funding_rounds": [
+        {
+          "id": "emcasa-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://creci-sc.gov.br/p/noticias/site-de-imoveis-que-aposta-em-corretores-com-salario-fixo-recebe-r-110-milhoes/1622/",
+          "note": "US$1m seed reported retrospectively Jul 2021, investors not stated in source; no primary announcement or exact date found."
+        },
+        {
+          "id": "emcasa-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://creci-sc.gov.br/p/noticias/site-de-imoveis-que-aposta-em-corretores-com-salario-fixo-recebe-r-110-milhoes/1622/",
+          "note": "US$10m Series A in total, completed by the Sep 2020 R$20m tranche — that tranche is a component of the Series A, not an additional round (seed + A + B reconciles to the reported US$32m cumulative).",
+          "participants": [
+            "Monashees",
+            "Caravela Capital",
+            "Pear Ventures",
+            "Next Billion Ventures",
+            "Mercado Libre Fund",
+            "MAYA Capital",
+            "Canary"
+          ]
+        },
+        {
+          "id": "emcasa-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-07-21",
+          "amount": 110000000,
+          "currency": "BRL",
+          "source": "https://creci-sc.gov.br/p/noticias/site-de-imoveis-que-aposta-em-corretores-com-salario-fixo-recebe-r-110-milhoes/1622/",
+          "note": "R$110m Series B (English press reports US$21m, LAVCA ~US$22m — BRL primary encoded, conversions not); cumulative US$32m not a round, no lead named. Database-only 2022/2026 rows excluded.",
+          "participants": [
+            "Globo Ventures",
+            "Igah Ventures",
+            "Flybridge",
+            "MAYA Capital",
+            "Monashees",
+            "Next Billion Ventures",
+            "ONEVC",
+            "Pear Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2018 by Gabriel Laet, Gustavo Vaz and Lucas Cardozo.",
+          "source": "https://creci-sc.gov.br/p/noticias/site-de-imoveis-que-aposta-em-corretores-com-salario-fixo-recebe-r-110-milhoes/1622/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "R$350m of transactions in 2020 (+125% on 2019), about R$700m annualised and 200 employees at Jul 2021; expanded to 11 new cities beyond Rio and São Paulo in Nov 2021.",
+          "source": "https://www.bloomberglinea.com/2021/11/23/brazilian-proptech-emcasa-expands-to-11-new-cities/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Empathy is a technology platform that helps people plan for and navigate loss, combining purpose-built AI with a human care team to support bereavement, estate settlement, probate, caregiving, leave and legacy planning. It is distributed mainly through life insurers and employers, and expanded into estate planning with its LifeVault product. Empathy raised a $47 million Series B led by Index Ventures in March 2024 and a $72 million Series C in May 2025, bringing total capital raised to $162 million.",
@@ -88764,9 +89080,68 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Endaoment",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://endaoment.org"
+      "website": "https://endaoment.org",
+      "funding_rounds": [
+        {
+          "id": "endaoment-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-06-02",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://blog.endaoment.org/blog/path-community-powered-institutions",
+          "note": "$2.5m seed combining charitable donations to Endaoment.Org (501c3, over $650k) and equity capital to Endaoment.Tech ($1.85m led by Framework Ventures) — not pure equity.",
+          "lead_investors": [
+            "Framework Ventures"
+          ],
+          "participants": [
+            "Distributed Global",
+            "Station 13",
+            "DeFi Alliance",
+            "Chapter One"
+          ]
+        },
+        {
+          "id": "endaoment-capital-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-06-16",
+          "amount": 6670000,
+          "currency": "USD",
+          "source": "https://blog.endaoment.org/blog/announcing-endaoments-6-67m-capital",
+          "note": "$6.67m capital fundraise combining donations to the nonprofit and investment capital to Endaoment.Tech, led by Shine Capital; platform donation throughput ($50m lifetime by Nov 2022) is traction, not capital raised.",
+          "lead_investors": [
+            "Shine Capital"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Circle Ventures",
+            "Higher Ground Labs",
+            "Framework Ventures",
+            "Quiet Capital",
+            "Hypersphere",
+            "Tim Ferriss"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Robbie Heeger (President & CEO) with Zach Bronstein as COO; Endaoment.Org is an on-chain 501(c)(3) public charity and Endaoment.Tech builds the protocol.",
+          "source": "https://blog.endaoment.org/blog/announcing-endaoments-6-67m-capital",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched Oct 2020; surpassed $50m lifetime donations by 29 Nov 2022 with $29.5m distributed to over 400 nonprofits.",
+          "source": "https://blog.endaoment.org/blog/endaoment-celebrates-50-million-donations",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Endeca was an enterprise software company whose information-access platform pioneered Guided Navigation — faceted search, navigation and analytics over structured and unstructured data — and became a standard for e-commerce site search and merchandising. Backed by investors including Bessemer, Venrock and Sapphire Ventures, it powered discovery for many large retailers and enterprises. Oracle announced its acquisition of Endeca on 18 October 2011 for $1.075 billion (a deal price, not a valuation), and the transaction closed in December 2011.",
@@ -89521,8 +89896,31 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Ense",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2016 in New York by Iqram Magdon-Ismail, co-founder of Venmo, as a social voice platform for short audio clips.",
+          "source": "https://rabacap.com/meet-the-raba-team/iqram-magdon-ismail",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Operating by 2017 with Nathaniel Teichman as COO; Ense technology was reused to build the Stance app (25,000 users by Jul 2017, a Stance figure not Ense). No verifiable Ense user or revenue figure found.",
+          "source": "https://business.columbia.edu/insights/chazen-global-insights/take-stance",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "Seed investors Lerer Hippeau and Slow Ventures appear only in databases with amount undisclosed; no primary or press announcement found, so no round amount or date is encoded.",
+          "source": "https://www.crunchbase.com/organization/ense/news_and_analysis",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "enSilo was an advanced endpoint security company whose platform provided automated, real-time detection, protection and response for endpoints and edge data. It raised $57 million in outside funding and was a Fortinet Security Fabric-ready partner. Fortinet completed its acquisition of enSilo in October 2019, integrating enSilo's endpoint detection and response technology into the Fortinet Security Fabric; the deal terms were not disclosed.",
@@ -89742,9 +90140,61 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "name": "EntryLevel",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.blackbird.vc/portfolio/entrylevel",
-      "website": "https://entrylevel.net"
+      "website": "https://entrylevel.net",
+      "funding_rounds": [
+        {
+          "id": "entrylevel-pre-seed-2020",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.blackbird.vc/portfolio/entrylevel",
+          "note": "Blackbird Ventures pre-seed Nov 2020 confirmed by investor; amount undisclosed in primary/press (a secondary $350,000 figure and database $350K/$7.3m seed rows are excluded).",
+          "participants": [
+            "Blackbird Ventures"
+          ]
+        },
+        {
+          "id": "entrylevel-funding-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://cutthrough.com/insights/ctv-aug-21",
+          "note": "Funding reported Aug 2021 with Blackbird listed, amount and stage undisclosed; press synthesis of a planned $2m seed raise is a target, not a closed amount, and is not encoded.",
+          "participants": [
+            "Blackbird Ventures"
+          ]
+        },
+        {
+          "id": "entrylevel-hex-acquisition-2025",
+          "stage": "Acquisition (HEX)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-01-24",
+          "amount_text": "Undisclosed",
+          "source": "https://www.entrylevel.net/post/entrylevel-x-hex-merger",
+          "note": "Acquired by / merged into education company HEX, terms undisclosed.",
+          "participants": [
+            "HEX"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2020 in Sydney by Ajay Prakash (CEO), with no co-founder at pre-seed per Blackbird.",
+          "source": "https://www.blackbird.vc/portfolio/entrylevel",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Over 235,000 signups and over 30,000 programme completions by the Jan 2025 HEX announcement.",
+          "source": "https://www.entrylevel.net/post/entrylevel-x-hex-merger",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Envoy is a workplace platform that began as an iPad-based visitor sign-in system for office lobbies and expanded into visitor management, desk and room booking, deliveries and workplace analytics. Founded in San Francisco by Larry Gadea, it raised a $15 million Series A led by Andreessen Horowitz in 2015 and a $111 million Series C led by Brookfield Growth in January 2022, a round the company announced valued it at $1.4 billion.",
@@ -89882,9 +90332,135 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Eon (cloud backup)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.eon.io"
+      "website": "https://www.eon.io",
+      "funding_rounds": [
+        {
+          "id": "eon-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-10-01",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eon-launches-out-of-stealth-with-127-million-to-reinvent-cloud-infrastructure-backup-302263798.html",
+          "note": "$20m seed led by Sequoia Capital, disclosed at stealth exit Oct 2024 (close date undisclosed).",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Vine Ventures",
+            "Meron Capital",
+            "Eight Roads"
+          ]
+        },
+        {
+          "id": "eon-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-10-01",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eon-launches-out-of-stealth-with-127-million-to-reinvent-cloud-infrastructure-backup-302263798.html",
+          "note": "$30m Series A led by Lightspeed Venture Partners, disclosed at stealth exit Oct 2024.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Sheva"
+          ]
+        },
+        {
+          "id": "eon-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-10-01",
+          "amount": 77000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eon-launches-out-of-stealth-with-127-million-to-reinvent-cloud-infrastructure-backup-302263798.html",
+          "note": "$77m Series B led by Greenoaks; seed + A + B cumulative $127m at stealth launch not a round.",
+          "lead_investors": [
+            "Greenoaks"
+          ],
+          "participants": [
+            "Quiet Ventures"
+          ]
+        },
+        {
+          "id": "eon-series-c-2024",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2024-11-26",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eons-valuation-reaches-1-4-billion-in-under-a-year-becoming-the-fastest-growing-company-in-cloud-infrastructure-302316568.html",
+          "note": "$70m Series C led by BOND at a $1.4bn valuation; stated cumulative $200m is rounded (increments sum $197m).",
+          "lead_investors": [
+            "BOND"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Greenoaks",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "eon-series-d-2025",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2025-12-02",
+          "amount": 300000000,
+          "currency": "USD",
+          "source": "https://www.eon.io/news-and-events/series-d-funding",
+          "note": "$300m Series D led by Elad Gil at a $4bn valuation; stated cumulative $500m is rounded (increments sum $497m).",
+          "lead_investors": [
+            "Elad Gil"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Lightspeed Venture Partners",
+            "Greenoaks",
+            "BOND",
+            "Georgian"
+          ]
+        },
+        {
+          "id": "eon-series-e-2026",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2026-12-01",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+          "note": "$250m round led by Georgian at a $7bn valuation (Georgian calls it Series E; Eon's post does not name the letter); cumulative about $750m rounded, increments sum $747m.",
+          "lead_investors": [
+            "Georgian"
+          ],
+          "participants": [
+            "Swish Ventures",
+            "Sequoia Capital",
+            "Lightspeed Venture Partners",
+            "Greenoaks",
+            "Elad Gil"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded Jan 2024 by Ofir Ehrlich (CEO), Gonen Stein and Ron Kimchi, the CloudEndure team Amazon acquired in 2019.",
+          "source": "https://www.prnewswire.com/news-releases/eon-launches-out-of-stealth-with-127-million-to-reinvent-cloud-infrastructure-backup-302263798.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Dec 2026: ARR up over 10x year on year (absolute undisclosed), over 100 enterprise customers, and over 500 organisations using Eon Era within about 60 days of its Oct 2026 launch.",
+          "source": "https://georgian.io/posts/why-georgian-invested-in-eon-again",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Endeavor Optical Networks (EON) is building a space-based laser communications network to move data between continents and data centres as an alternative to subsea fibre-optic cables, using a planned constellation of roughly 20 satellites with high-throughput optical links and a demonstration satellite targeted for launch around the end of 2027. It emerged from stealth in August 2026 with $10.75 million in seed funding co-led by General Catalyst and Andreessen Horowitz.",
@@ -89970,9 +90546,55 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Ephemeral Tattoo",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://slow.co/portfolio",
-      "website": "https://ephemeral.tattoo"
+      "website": "https://ephemeral.tattoo",
+      "funding_rounds": [
+        {
+          "id": "ephemeral-funding-2017",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-12-01",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://alleywatch.com/2017/12/alleywatch-nyc-startup-daily-funding-report-12117/",
+          "note": "$3.5m early funding reported Dec 2017 citing a recent SEC filing, investors undisclosed and stage not named in press; the company was a Winter 2017 Techstars NYC graduate, not stated as an investor in this round."
+        },
+        {
+          "id": "ephemeral-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.alleywatch.com/2021/07/ephemeral-tattoo-non-permanent-temporary-tattoo-dissolving-ink-jeff-liu/",
+          "note": "$20m Series A led by Anthos Capital, Jul 2021; stated cumulative $26.8m not a round — it implies $6.8m pre-Series A of which only $3.5m is verified, remainder undisclosed. Slow Ventures lists Ephemeral as a portfolio company with no round or amount, not assigned here.",
+          "lead_investors": [
+            "Anthos Capital"
+          ],
+          "participants": [
+            "Primary Venture Partners",
+            "Canaan Partners",
+            "Techstars Ventures",
+            "Gaingels"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "NYU launch team (2014): Jason Candreva, Brennal Pierre, Vandan Shah, Anthony Lam and Seung Shin, plus NYU Stern student Joshua Sakhai.",
+          "source": "https://engineering.nyu.edu/news/tattoo-year-startup-inks-20-million-funding-round",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "First Brooklyn studio Mar 2021 with a 7-8 month waitlist by Jul 2021; closed all US studios Sep 2023 after over 20,000 tattoos, continuing via ink licensing and sale to partner artists.",
+          "source": "https://www.highsnobiety.com/p/ephemeral-tattoo-closing/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Epic Games is an American video game developer and publisher behind Fortnite and the Unreal Engine, the widely licensed real-time 3D creation platform, as well as the Epic Games Store. It was founded by Tim Sweeney in 1991 as Potomac Computer Systems and took its current name in 1999 when it moved to Cary, North Carolina. Lightspeed Venture Partners was among the firms that invested in Epic's $1.25 billion October 2018 round and participated again in its August 2020 raise.",
@@ -90797,9 +91419,100 @@
         }
       ],
       "name": "Espresso Systems",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.espressosys.com"
+      "website": "https://www.espressosys.com",
+      "funding_rounds": [
+        {
+          "id": "espresso-systems-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/03/07/stanford-crypto-researchers-building-espresso-privacy-scalability-blockchain/",
+          "note": "$2m seed raised Nov 2020 led by Polychain Capital, disclosed Mar 2022; press does not unambiguously assign every named investor solely to the seed.",
+          "lead_investors": [
+            "Polychain Capital"
+          ],
+          "participants": [
+            "Alameda Research",
+            "Coinbase Ventures",
+            "Gemini Frontier Fund",
+            "Paxos",
+            "Terraform Labs",
+            "Balaji Srinivasan",
+            "Meltem Demirors"
+          ]
+        },
+        {
+          "id": "espresso-systems-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-07",
+          "amount": 29900000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/03/07/stanford-crypto-researchers-building-espresso-privacy-scalability-blockchain/",
+          "note": "$29.9m Series A co-led by Greylock Partners and Electric Capital (Greylock rounds to $30m; a $32m figure in company PR is rounded cumulative seed + A, not the round).",
+          "lead_investors": [
+            "Greylock Partners",
+            "Electric Capital"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Blockchain Capital",
+            "Slow Ventures"
+          ]
+        },
+        {
+          "id": "espresso-systems-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-03-21",
+          "amount": 28000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/tech/2024/03/21/espresso-systems-raises-28m-in-series-b-led-by-a16z-crypto",
+          "note": "$28m Series B led by a16z crypto (equity with token warrant), closed Feb 2024; cumulative equity $59.9m, press rounds to over $60m.",
+          "lead_investors": [
+            "a16z crypto"
+          ],
+          "participants": [
+            "Polygon",
+            "Taiko",
+            "o1Labs",
+            "StarkWare",
+            "Offchain Labs"
+          ]
+        },
+        {
+          "id": "espresso-systems-token-sale-2025",
+          "stage": "Token sale (initial community offering)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2025-07-22",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://paragraph.com/@espressofndn/join-us-in-building-the-base-layer-for-tomorrow-s-internet",
+          "note": "$4m of $ESP tokens sold in an initial community offering via Kaito Capital Launchpad; issuer is the Espresso Foundation/Network, not company equity.",
+          "participants": [
+            "Kaito Capital Launchpad"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Ben Fisch (CEO), Charles Lu (COO), Benedikt Bünz (chief scientist) and Jill Gunter (chief strategy officer); Fisch, Lu and Bünz from Stanford applied cryptography.",
+          "source": "https://techcrunch.com/2022/03/07/stanford-crypto-researchers-building-espresso-privacy-scalability-blockchain/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Dec 2026 Celo, ApeChain, Gate and the Litecoin Foundation had chosen Espresso for finality/sequencing, with a post-quantum consensus mainnet planned for Q1 2027.",
+          "source": "https://medium.com/@espressosys/post-quantum-post-ai-espresso-arrives-in-q1-2027-3984d42e6fb7",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Estimote is a location-technology company that builds Bluetooth Low Energy beacons, Ultra-Wideband anchors, tags and sensors, together with its SpaceTimeOS software platform, to give physical spaces indoor positioning, proximity awareness and asset-tracking capabilities. Founded in Kraków, Poland, it was an early pioneer of Apple's iBeacon standard and a Y Combinator graduate. It raised a $3.1 million seed round in December 2013 and a Series A led by Javelin Venture Partners in January 2016.",
