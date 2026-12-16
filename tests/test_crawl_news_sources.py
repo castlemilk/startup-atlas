@@ -3138,6 +3138,31 @@ ADDED_NEWSROOMS = [
     {'id': 'editas-medicine-news',
      'name': 'Editas Medicine',
      'url': 'https://www.editasmedicine.com/newsroom/'},
+    # One-hundred-thirtieth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Edra's news index (edra.ai/news) is its
+    # dated first-party announcements index,
+    # leading with 16 Nov 2026 ahead of
+    # 18 Mar 2026. Efficient Computer's
+    # newsroom (efficient.computer/newsroom)
+    # is its dated first-party index, leading
+    # with 8 Dec 2026 ahead of 2 Nov and
+    # 29 Sep 2026 entries. Checked and not
+    # added: Edrolo (no company news index;
+    # undated blog posts only), eesel AI
+    # (comparison-guide blog), Effectiv
+    # (no website).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'edra-news', 'name': 'Edra',
+     'url': 'https://www.edra.ai/news'},
+    {'id': 'efficient-computer-news',
+     'name': 'Efficient Computer',
+     'url': 'https://www.efficient.computer/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
