@@ -3083,6 +3083,36 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.dynotx.com/news'},
     {'id': 'e-pal-news', 'name': 'E-Pal',
      'url': 'https://blog.epal.gg/'},
+    # One-hundred-twenty-eighth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Earendil's posts index
+    # (earendil.com/posts/) is its dated
+    # first-party index, leading with a
+    # 10 Dec 2026 entry ahead of 16 Oct and
+    # 9 Oct 2026 entries. Echodyne's newsroom
+    # (echodyne.com/newsroom) is its dated
+    # first-party press-release index, leading
+    # with 15 Dec 2026 ahead of 10 Nov and
+    # 5 Nov 2026 releases. Checked and not
+    # added: Earli (undated third-party
+    # clippings), Earlybird/Earlywork/
+    # EarnBetter/Easel AI/eBrands (no company
+    # news index), Earn.com/Eaze (no website),
+    # Earnest/EasyPost (undated listing),
+    # EarnIn (dormant third-party coverage),
+    # Earth AI/Earthflow AI (third-party only),
+    # Easol (undated editorial magazine),
+    # Easy Expense/eBest (shopping-guide blog).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'earendil-news', 'name': 'Earendil',
+     'url': 'https://earendil.com/posts/'},
+    {'id': 'echodyne-news', 'name': 'Echodyne',
+     'url': 'https://www.echodyne.com/newsroom'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
