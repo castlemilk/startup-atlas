@@ -94955,9 +94955,107 @@
         }
       ],
       "name": "Fantom Foundation",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://fantom.foundation"
+      "website": "https://fantom.foundation",
+      "funding_rounds": [
+        {
+          "id": "fantom-token-sale-2018",
+          "stage": "Token sale (seed + private + public ICO aggregate)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2018-06-27",
+          "amount": 39800000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2018/06/29/fantom-scares-up-40m/",
+          "note": "US$39.8M aggregate across seed/private/public sales (~40% of 3.175B FTM supply); database splits uncorroborated and inconsistent — one aggregate row.",
+          "participants": [
+            "Bibox",
+            "HyperChain Capital",
+            "Signum Capital",
+            "8Decimal",
+            "Arrington XRP Capital",
+            "Link VC",
+            "Nirvana Capital",
+            "JRR Crypto",
+            "Block VC"
+          ]
+        },
+        {
+          "id": "fantom-alameda-2021",
+          "stage": "Token sale (strategic FTM purchase, Alameda Research)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-02-24",
+          "amount_text": "$35 million",
+          "source": "https://blog.fantom.foundation/alameda-research-invests-35m-into-fantom-foundation/",
+          "note": "Foundation sold 81.5M FTM for ~$34.95M per later treasury history — genuine primary increment; bare $ amount_text.",
+          "lead_investors": [
+            "Alameda Research"
+          ]
+        },
+        {
+          "id": "fantom-blocktower-2021",
+          "stage": "Token sale (strategic FTM purchase, BlockTower Capital)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-03-02",
+          "amount_text": "$5 million primary sale ($20 million stake headline)",
+          "source": "https://blog.fantom.foundation/blocktower-capital-acquires-20m-stake-into-the-fantom-ecosystem/",
+          "note": "$20M stake headline, but treasury history records Foundation sale of 10,384,165 FTM for $5M — primary proceeds encoded, balance presumed market purchases.",
+          "lead_investors": [
+            "BlockTower Capital"
+          ]
+        },
+        {
+          "id": "fantom-hyperchain-2021",
+          "stage": "Token sale (strategic FTM purchase, HyperChain Capital)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-04-27",
+          "amount_text": "$15 million (primary portion unverified)",
+          "source": "https://blog.fantom.foundation/hyperchain-announces-15m-investment-into-fantom/",
+          "note": "Additional $15M stake via FTM purchase; primary portion unverified in treasury history. HyperChain's 2018 $2.5M is part of 2018 aggregate — not double-counted.",
+          "lead_investors": [
+            "HyperChain Capital"
+          ]
+        },
+        {
+          "id": "fantom-strategic-2024",
+          "stage": "Growth (strategic funding round)",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-05-23",
+          "amount_text": "$10 million",
+          "source": "https://blog.fantom.foundation/sonic-and-beyond-a-new-era-of-blockchain-innovation/",
+          "note": "Announced with Sonic rebrand; secondary reports adding SoftBank not in Foundation announcement — excluded. Bare $ amount_text.",
+          "lead_investors": [
+            "Hashed"
+          ],
+          "participants": [
+            "UOB Ventures",
+            "Signum Capital",
+            "Aave Foundation",
+            "Stani Kulechov",
+            "Robert Leshner",
+            "Michael Egorov",
+            "Fernando Martinelli",
+            "Tarun Chitra",
+            "Sam Kazemian"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2018 by Dr Ahn Byung-Ik (founder of SikSin), who stepped down in 2019; Michael Kong became CEO.",
+          "source": "https://www.bitstamp.net/learn/cryptocurrency-guide/what-is-fantom-ftm/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Fantom Opera mainnet (EVM-compatible, Lachesis aBFT consensus) launched 27 Dec 2019; later rebranded toward Sonic with 1:1 FTM-to-S migration.",
+          "source": "https://forklog.com/en/what-is-fantom-ftm/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Faraday Loop builds physics foundation models and AI agents for physical engineering, focused on chip, package and board design. Its learned electromagnetic/physics model is trained on generated physics data so design-space exploration and verification can be run as a search, with only the strongest candidates passed to a conventional solver. The company is backed by Founders, Inc. and is part of NVIDIA Inception.",
@@ -96247,9 +96345,53 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "name": "Fetch (pet insurance)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.airtree.vc/companies",
-      "website": "https://fetchpet.com.au"
+      "website": "https://fetchpet.com.au",
+      "funding_rounds": [
+        {
+          "id": "fetch-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-09-01",
+          "amount_text": "$3.2 million (AUD as reported)",
+          "source": "https://www.overnightsuccess.vc/p/23rd-september-2023",
+          "note": "Australian Fetch Pet Health (not US Fetch Rewards or US Fetch Pet Insurance). Bare $ in Australian press, AUD inferred — amount_text; month-only date. Airtree recap rounds to $3m.",
+          "lead_investors": [
+            "AirTree Ventures"
+          ]
+        },
+        {
+          "id": "fetch-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-08-25",
+          "amount_text": "Undisclosed",
+          "source": "https://www.insurancenews.com.au/insurtech/fetch-brings-in-funds-looks-to-expand-team",
+          "note": "Amount and valuation undisclosed; Lightspeed new backer (lead not stated), Airtree and William Easton existing backers participated.",
+          "participants": [
+            "Lightspeed Venture Partners",
+            "AirTree Ventures",
+            "William Easton"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched 2023 in Sydney by former IAG executives Phil Wilson-Brown (CEO), George Lewis (Head of Product) and Foo (Shen) Xin (CTO).",
+          "source": "https://cloud.google.com/customers/fetch",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Tripled pets insured in year to Aug 2025; 40+ staff across Australia and UK; own AFSL 540762, underwritten by Pacific International Insurance.",
+          "source": "https://www.insurancenews.com.au/insurtech/fetch-brings-in-funds-looks-to-expand-team",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fetcher is an AI-powered talent sourcing and recruiting automation platform, originally known as Scout, that automates finding candidates and sending initial outreach for recruiting teams. It combines AI search with human review to deliver candidate profiles matched to a role, with a focus on diversifying the candidate pool. Slow Ventures and Accomplice backed its early rounds, and G20 Ventures led its Series A. In October 2026 Juicebox agreed to acquire Fetcher's assets and Fetcher retired its platform.",
@@ -97244,9 +97386,127 @@
       "hq_city": "Shanghai",
       "hq_country": "China",
       "name": "FinVolution Group",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://ir.finvgroup.com"
+      "website": "https://ir.finvgroup.com",
+      "funding_rounds": [
+        {
+          "id": "finvolution-angel-2011",
+          "stage": "Angel",
+          "stage_normalised": "Angel",
+          "amount_text": "Undisclosed",
+          "source": "https://ir.finvgroup.com/Corporate-Profile-History",
+          "note": "2011 angel round, amount undisclosed (year only, no date encoded); Wei Luo identified as angel-stage backer in later reporting.",
+          "participants": [
+            "Wei Luo"
+          ]
+        },
+        {
+          "id": "finvolution-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-09-13",
+          "amount": 4600000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1691445/000095012317002892/filename2.htm",
+          "note": "SEC F-1 consideration US$1.60/share x 2.85M shares ~US$4.6M; trade-press $25M headline excluded (AVCJ itself said less than $25M).",
+          "lead_investors": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "finvolution-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-02-13",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/0001691445/000119312517333752/d285990df1a.htm",
+          "note": "SEC consideration sum US$15.0M (Lightspeed $8.5M, Sequoia $4.3M, Joy Bright $2.2M); $50M local-media headline excluded.",
+          "lead_investors": [
+            "Lightspeed China Partners"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Noah Private Wealth Management"
+          ]
+        },
+        {
+          "id": "finvolution-series-c-2015",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2015-02-09",
+          "amount": 46700000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/0001691445/000119312517333752/d285990df1a.htm",
+          "note": "SEC consideration sum US$46.7M; company 'close to US$100M' claim excluded. Co-lead naming varies (Legend/SIG vs VMS Legend/Susquehanna).",
+          "lead_investors": [
+            "Legend Capital",
+            "SIG Asia"
+          ],
+          "participants": [
+            "VMS Legend Investment Fund",
+            "Sequoia Capital",
+            "Lightspeed China Partners"
+          ]
+        },
+        {
+          "id": "finvolution-ipo-2017",
+          "stage": "IPO (NYSE, as PPDF)",
+          "stage_normalised": "IPO",
+          "announced_on": "2017-11-10",
+          "amount": 221000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2017/11/14/ppdai-fails-to-pop-in-221m-ipo/",
+          "note": "17M ADSs at US$13.00, all primary, US$221M gross before discounts/fees, priced below $16-19 range; 2.55M ADS overallotment was secondary.",
+          "lead_investors": [
+            "Credit Suisse",
+            "Citigroup"
+          ],
+          "participants": [
+            "Keefe, Bruyette & Woods"
+          ]
+        },
+        {
+          "id": "finvolution-placement-2017",
+          "stage": "Growth (concurrent private placement with IPO)",
+          "stage_normalised": "Growth",
+          "announced_on": "2017-11-14",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://stockhouse.com/news/press-releases/2017/12/13/ppdai-group-inc-reports-third-quarter-2017-unaudited-financial-results",
+          "note": "19,230,769 Class A shares at IPO-equivalent price to Sun Hung Kai subsidiary; IPO+placement US$271M gross primary in total.",
+          "lead_investors": [
+            "Sun Hung Kai & Co."
+          ]
+        },
+        {
+          "id": "finvolution-convertible-2025",
+          "stage": "Debt (convertible senior notes)",
+          "stage_normalised": "Debt",
+          "announced_on": "2025-06-24",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1691445/000164117225016352/ex99-1.htm",
+          "note": "US$150M principal (US$130M + full US$20M option), 2.50% due 2030 — debt not equity; ~US$60.7M funded concurrent ADS repurchase."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded June 2007 in Shanghai by Jun Zhang, Tiezheng Li, Honghui Hu and Shaofeng Gu as PPDAI, China's first online consumer-finance/P2P marketplace; renamed FinVolution Nov 2019.",
+          "source": "https://ir.finvgroup.com/Corporate-Profile-History",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "239.6 million cumulative registered users across China and international markets as of 31 Dec 2025.",
+          "source": "https://www.prnewswire.com/news-releases/finvolution-group-files-2025-annual-report-on-form-20-f-302757915.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FIOR (FIOR Group Limited) is a British AI security company that provides authentication, identity and enforcement infrastructure for AI agents and other digital assets. Its patent-pending, quantum-safe authentication protocol and AI Gateway autonomously issue each agent a unique identity passport, determine what the agent is permitted to do, enforce policy before execution and revoke agents that breach policy, including in offline and disconnected environments. Haatch describes it as authentication for the intelligent age, resistant to AI-enabled credential attacks.",
@@ -100947,9 +101207,73 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Flowcarbon",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.flowcarbon.com"
+      "website": "https://www.flowcarbon.com",
+      "funding_rounds": [
+        {
+          "id": "flowcarbon-venture-2022",
+          "stage": "Growth (venture round, stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-05-24",
+          "amount": 32000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220524005537/en/Flowcarbon-Raises-70M-to-Tokenize-Carbon-Credits-and-Build-an-On-chain-Market-With-a16z-crypto-as-Lead-Investor",
+          "note": "Equity/VC component of combined $70M headline ($32M equity + $38M token sale); database Series A label not in announcement.",
+          "lead_investors": [
+            "a16z crypto"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Samsung Next",
+            "Invesco Private Capital",
+            "166 2nd",
+            "RSE Ventures",
+            "Allegory Labs"
+          ]
+        },
+        {
+          "id": "flowcarbon-token-sale-2022",
+          "stage": "Token sale (Goddess Nature Token private sale)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2022-05-24",
+          "amount": 38000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/24/flowcarbon-wework-adam-neumann-blockchain-crypto-carbon-credit-startup-raises-funding-from-a16z/",
+          "note": "Token component of $70M headline; GNT ultimately did not launch and refunds were offered to token buyers by Sep 2024, so not retained permanent capital.",
+          "participants": [
+            "Fifth Wall",
+            "Box Group",
+            "Celo Foundation"
+          ]
+        },
+        {
+          "id": "flowcarbon-form-d-2022",
+          "stage": "Growth (SEC Form D equity sale, business-combination flag)",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-12-23",
+          "amount": 1573001,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1933470/0001933470-23-000001.txt",
+          "note": "Form D filed 3 Jan 2023: $1,573,001 sold to 2 undisclosed investors, first sale 23 Dec 2022, flagged business-combination transaction; no round label."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Dana Gibber (CEO), Caroline Klatt (COO), Rebekah Neumann, Adam Neumann and Ilan Stern.",
+          "source": "https://www.businesswire.com/news/home/20220524005537/en/Flowcarbon-Raises-70M-to-Tokenize-Carbon-Credits-and-Build-an-On-chain-Market-With-a16z-crypto-as-Lead-Investor",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "35 employees across New York, Montana and Berlin at May 2022 announcement; by Sep 2024 refunding GNT holders after token failed to launch.",
+          "source": "https://www.coindesk.com/business/2024/09/12/weworks-neumanns-climate-firm-refunds-crypto-token-holders-after-failed-launch-forbes/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fluid is a decentralised finance (DeFi) protocol built by the team behind Instadapp, the DeFi middleware platform founded in 2018 that aggregated multiple DeFi protocols under one interface (the description Coinbase Ventures uses for its portfolio entry 'Fluid'). Coinbase Ventures backed the team's 2019 seed round. The protocol, launched in 2023 and made the company's main brand in December 2024 when Instadapp and its INST token were renamed Fluid (FLUID), is a unified liquidity layer combining lending, borrowing vaults and a decentralised exchange over shared liquidity.",
@@ -101219,9 +101543,77 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Flux (PCB design)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.8vc.com/companies",
-      "website": "https://www.flux.ai/"
+      "website": "https://www.flux.ai/",
+      "funding_rounds": [
+        {
+          "id": "flux-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-10-13",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/10/13/browser-based-hardware-design-tool-flux-raises-12m/",
+          "note": "Seed separate from later $37M Series A+B disclosure.",
+          "lead_investors": [
+            "Outsiders Fund"
+          ],
+          "participants": [
+            "Bain Capital Ventures",
+            "8VC",
+            "Liquid 2 Ventures"
+          ]
+        },
+        {
+          "id": "flux-series-a-2026",
+          "stage": "Series A (previously unannounced, disclosed Feb 2026)",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-02-27",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2026022702/flux-the-ai-hardware-engineer-announces-37m-in-new-investment/",
+          "note": "Closed in August (year unstated in release, reported Aug 2025), disclosed 27 Feb 2026; part of $37M headline with Series B.",
+          "lead_investors": [
+            "Outsiders Fund",
+            "Bain Capital Ventures"
+          ]
+        },
+        {
+          "id": "flux-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-02-27",
+          "amount": 27000000,
+          "currency": "USD",
+          "source": "https://www.flux.ai/p/blog/we-raised-37m-to-take-the-hard-out-of-hardware",
+          "note": "$37M headline is Series A+B, not Series B alone or all-time total; verifiable increments total $49M incl. seed.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "Bain Capital Ventures",
+            "Liquid 2 Ventures",
+            "Outsiders Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Matthias Wagner (CEO), Christian Blank and Lance Cassidy.",
+          "source": "https://www.tmcnet.com/usubmit/2021/10/13/9468975.htm",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Feb 2026, 1,099,361 builders had used Flux to create 6,425,482 projects (company-reported).",
+          "source": "https://www.flux.ai/p/blog/we-raised-37m-to-take-the-hard-out-of-hardware",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fly.io is a public cloud platform that runs developers' applications in lightweight Firecracker microVMs on its own hardware in regions around the world, so full-stack apps and databases run close to end users. Developers deploy existing Docker images or Dockerfiles, and the platform handles global routing and scaling. A Y Combinator Winter 2020 company, Fly.io raised a US$25 million Series B led by Andreessen Horowitz and Intel Capital in 2022 and a US$70 million Series C led by EQT Ventures in 2023.",
@@ -101572,9 +101964,45 @@
       "hq_city": "Durham",
       "hq_country": "United States",
       "name": "Folio (folio.co)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://designerfund.com/companies",
-      "website": "https://folio.co"
+      "website": "https://folio.co",
+      "funding_rounds": [
+        {
+          "id": "folio-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-07-17",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250717100483/en/Folio-Raises-$14M-Series-A-to-Transform-Financial-Operations-at-Hotels",
+          "note": "Only round with verifiable announced amount; Designer Fund lists an earlier pre-seed (amount/date undisclosed) and PhocusWire cites $20M publicly announced — implied ~$6M gap not encoded without a primary announcement.",
+          "lead_investors": [
+            "Thrive Capital",
+            "Construct Capital"
+          ],
+          "participants": [
+            "Redseed VC",
+            "SciFi VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Kate Adamson (CEO) and Al Hertz (head of design), both previously at Plaid.",
+          "source": "https://www.constructcap.com/articles/folio-modernizing-hospitality-procurement",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "A year after HITEC 2024 debut, powered purchasing across hundreds of hotels, on track for nearly $500M annual purchasing volume; late 2026 on track for 1,000+ hotels and $1.5B volume.",
+          "source": "https://www.phocuswire.com/interviews/startups/hot-25-travel-startups-2027-folio",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Folks Finance is a non-custodial decentralised finance protocol for lending and borrowing digital assets, built and operated originally on the Algorand blockchain and since expanded to cross-chain lending. Users can deposit assets to earn yield, use deposits as collateral for loans, and take part in Algorand governance and liquid staking. The protocol was developed out of the Milan software house Blockchain Italia and closed a $3 million seed round in January 2022 led by Borderless Capital, with Coinbase Ventures among the participants.",
@@ -101588,9 +102016,69 @@
       "hq_city": "Milan",
       "hq_country": "Italy",
       "name": "Folks Finance",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://folks.finance"
+      "website": "https://folks.finance",
+      "funding_rounds": [
+        {
+          "id": "folks-finance-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-01-20",
+          "amount_text": "$3 million",
+          "source": "https://www.prnewswire.com/news-releases/leading-capital-markets-protocol-folks-finance-closes-3-million-seed-funding-round-301464568.html",
+          "note": "Bare $ for Milan-origin protocol, currency not explicitly USD — amount_text.",
+          "lead_investors": [
+            "Borderless Capital"
+          ],
+          "participants": [
+            "Jump Crypto",
+            "ParaFi Capital",
+            "Coinbase Ventures",
+            "OKX Blockdream Ventures",
+            "Genesis Capital",
+            "Algorand Foundation",
+            "Youbi Capital",
+            "Meld Ventures",
+            "Eterna Capital"
+          ]
+        },
+        {
+          "id": "folks-finance-series-a-2024",
+          "stage": "Series A (strategic round)",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-11-14",
+          "amount_text": "$3.2 million",
+          "source": "https://folksfinance.medium.com/folks-finance-has-closed-a-3-2-81e10e8c2761",
+          "note": "First $2M raised Feb 2024, remaining $1.2M later in 2024 — one increment; cumulative $6.2M incl. seed, $75M valuation stated. Bare $ — amount_text. Nov 2025 FOLKS token launch had no announced sale amount.",
+          "lead_investors": [
+            "Borderless Capital"
+          ],
+          "participants": [
+            "Algorand Ventures",
+            "Mapleblock Capital",
+            "SOVO Ventures",
+            "BlackDragon",
+            "Selini Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Benedetto Biondi (CEO); protocol resulted from research and engineering by Blockchain Italia.",
+          "source": "https://www.prnewswire.com/news-releases/leading-capital-markets-protocol-folks-finance-closes-3-million-seed-funding-round-301464568.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Nov 2024: 15,000+ monthly active wallets, largest DeFi app on Algorand, $220M ATH TVL; by Nov 2025 token launch claimed $400M+ ATH TVL and 200,000+ users across eight chains.",
+          "source": "https://folksfinance.medium.com/folks-token-launches-on-november-6th-2025-39cd015bcf86",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fomo (operated by FOMO Labs Inc.) is a social-first, non-custodial crypto trading app for mobile and web that lets users trade assets across multiple blockchains without managing bridges or gas fees. Positions and trades on the app are public, so users can follow other traders, attach theses to their transactions and compete on leaderboards. The app launched in May 2025, raised a $17 million Series A led by Benchmark in November 2025, and closed a $75 million Series B in June 2026 led by Index Ventures, with Union Square Ventures and Benchmark participating.",
@@ -101611,9 +102099,88 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Fomo (fomo.family)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.usv.com/portfolio/company/fomo",
-      "website": "https://fomo.family"
+      "website": "https://fomo.family",
+      "funding_rounds": [
+        {
+          "id": "fomo-pre-seed-2025",
+          "stage": "Pre-Seed (angel round)",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-02-28",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://fomo.family/blog/news/fundraising-announcement",
+          "note": "140+ angels; company post dated 28 Feb 2025 (some secondary sites say 18 Feb).",
+          "participants": [
+            "Raj Gokal",
+            "Balaji Srinivasan",
+            "Bryan Pellegrino",
+            "Lucas Bruder",
+            "Marc Boiron",
+            "Evgeny Gaevoy",
+            "Henri Stern"
+          ]
+        },
+        {
+          "id": "fomo-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-11-06",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://fomo.family/blog/news/series-a",
+          "note": "Brought total funding to $19M incl. pre-seed — increment only. No traditional seed round.",
+          "lead_investors": [
+            "Benchmark"
+          ],
+          "participants": [
+            "Archetype",
+            "Coinbase Ventures",
+            "Ivan Soto-Wright",
+            "Jacob Horne",
+            "Luca Netz",
+            "Harry Stebbings"
+          ]
+        },
+        {
+          "id": "fomo-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-06-22",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2026/06/22/3315279/0/en/fomo-raises-75-million-series-b-led-by-index-ventures-to-scale-global-consumer-trading-app.html",
+          "note": "Disclosed total ~$94M after round; press-reported $550M valuation not in company announcement. Form D interim figures not added on top.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "Benchmark",
+            "Mark Pincus",
+            "Kevin Hartz",
+            "Julia Hartz",
+            "Humam Sakhnini"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2025 by Paul Erlanger, Se Yong Park and Prashan Dharmasena, formerly of dYdX.",
+          "source": "https://www.indexventures.com/perspectives/on-chain-trading-goes-mainstream-fomos-75-million-series-b/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Jun 2026 Series B: 625,000+ users and $4B+ trading volume in first year (company-reported).",
+          "source": "https://fomo.family/blog/news/fomo-series-b",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fond (legal name Fond Technologies, Inc.) was an employee rewards, recognition and perks platform that let employers run social recognition, service awards, performance analytics and corporate-discount programmes to improve engagement and retention. It launched in 2012 as AnyPerk out of Y Combinator's Winter 2012 batch and rebranded to Fond in 2017. Reward Gateway acquired Fond in 2023, and the product now sits within Reward Gateway's employee engagement suite.",
@@ -102684,9 +103251,46 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Formation (formation.dev)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://formation.dev/"
+      "website": "https://formation.dev/",
+      "funding_rounds": [
+        {
+          "id": "formation-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-04-08",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/04/08/software-engineer-training-platform-formation-raises-4m-in-round-led-by-andreessen-horowitz/",
+          "note": "Only verifiable announced round; later claims of ~$8.5-9M total and extra investor names in job posts have no dated announcement — gap excluded. Predecessor Buildschool was founder-funded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Designer Fund",
+            "Combine",
+            "Lachy Groom",
+            "Slow Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Sophie Novati (CEO, ex-Facebook/Nextdoor staff engineer) and Michael Novati.",
+          "source": "https://formation.dev/about",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Fellows placed at Meta, Google and Airbnb, with $89k+ average compensation increase per fellow placed in 2025 (company-reported).",
+          "source": "https://formation.dev/about",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Formation Bio is an AI-native pharmaceutical company that acquires or in-licenses clinical-stage drug candidates from pharmaceutical companies, biotechs and academic institutions and develops them itself using its proprietary technology and AI platform. It was founded in 2016 as TrialSpark, which first built clinical-trial software and infrastructure, and rebranded to Formation Bio in December 2023 as it shifted to owning and advancing its own drug portfolio. In June 2024 it raised a US$372 million Series D round led by Andreessen Horowitz with participation from Sanofi.",
@@ -102928,9 +103532,38 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Forte Global",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.blackbird.vc/portfolio/forte",
-      "website": "https://forteglobal.com"
+      "website": "https://forteglobal.com",
+      "funding_rounds": [
+        {
+          "id": "forte-global-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.blackbird.vc/blog/investment-notes-forte",
+          "note": "Blackbird confirms participation in seed round into Forte Global (Nat Ware's workforce platform) with no amount, date or lead disclosed; database dates/amounts and other named investors excluded. Not Forte the blockchain-gaming platform ($185M/$725M rounds are a different company).",
+          "participants": [
+            "Blackbird"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Dr Nat Ware, who developed the FORTE (Financing Of Return To Employment) model during his Oxford PhD; previously founded 180 Degrees Consulting.",
+          "source": "https://www.blackbird.vc/blog/investment-notes-forte",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Programs launched in Australia, Colombia, Costa Rica and Puerto Rico; 700 students received free training/support in 2023.",
+          "source": "https://www.ubs.com/global/en/sustainability-impact/social-impact-and-philanthropy/globalvisionaries/gv/2024/unlocking-human-potential.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Forte Labs, Inc. (branded Forte) builds blockchain infrastructure for game developers and other Web3 projects, providing an end-to-end platform for compliant on-chain economies, including token and NFT functionality, wallets, payment rails and its open-source Rules Engine for enforcing rules on minting, transfers, sanctions screening and other on-chain activity. The company raised a $185 million Series A led by Griffin Gaming Partners in 2021 and a $725 million Series B later that year. It later acquired Sealance for zero-knowledge identity and compliance technology in February 2025 and, with its subsidiary LemmaX, partnered with Sequence in July 2025 to integrate FortePay into Sequence's platform.",
@@ -103454,9 +104087,84 @@
       ],
       "hq_country": "United States",
       "name": "Found (weight care)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.ivp.com/portfolio",
-      "website": "https://joinfound.com"
+      "website": "https://joinfound.com",
+      "funding_rounds": [
+        {
+          "id": "found-weight-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-09-30",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/podcast/weight-health-startup-found-comes-out-of-stealth-with-32m-in-funding-former-bumble-exec-as-new-ceo/",
+          "note": "Raised over prior ~year, announced 30 Sep 2021 with Series A as $32M cumulative headline — increments only.",
+          "lead_investors": [
+            "Atomic"
+          ],
+          "participants": [
+            "Define Ventures"
+          ]
+        },
+        {
+          "id": "found-weight-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-09-30",
+          "amount": 24000000,
+          "currency": "USD",
+          "source": "https://www.atomic.vc/blog-posts/an-exciting-new-chapter-at-found",
+          "note": "Raised earlier in 2021, announced 30 Sep 2021; $32M headline is seed+Series A.",
+          "lead_investors": [
+            "GV",
+            "Atomic"
+          ],
+          "participants": [
+            "Define Ventures"
+          ]
+        },
+        {
+          "id": "found-weight-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-12-16",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/podcast/weight-care-management-startup-found-lands-100m-at-a-600m-valuation/",
+          "note": "$132M raised since inception at $600M valuation. Aggregator $50M Series C entries belong to a different Found — excluded.",
+          "lead_investors": [
+            "WestCap"
+          ],
+          "participants": [
+            "IVP",
+            "The Chernin Group",
+            "G9 Ventures",
+            "Able Partners",
+            "GV",
+            "Define Ventures",
+            "Atomic",
+            "Fidji Simo",
+            "Julia Cheek"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Incubated at Atomic in spring 2020; co-founded by Jack Abraham, Emily Yudofsky and Swathy Prithivi; Sarah Jones Simmer (ex-Bumble COO) became CEO Sep 2021.",
+          "source": "https://techcrunch.com/podcast/weight-health-startup-found-comes-out-of-stealth-with-32m-in-funding-former-bumble-exec-as-new-ceo/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "320K+ members served (company-reported).",
+          "source": "https://joinfound.com/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Foundation, built by Foundation Labs, Inc., was a curated Ethereum NFT marketplace where invited creators could mint digital art and collectors could buy it through reserve-price live auctions; launched in February 2021, it became a defining venue of the early NFT era and processed more than $230 million in primary sales. After a contracted sale of the platform to a third party collapsed, Foundation announced it would not resume operations and the marketplace remains offline indefinitely, with its IPFS gateway maintained through April 2027.",
@@ -104095,9 +104803,77 @@
       ],
       "hq_country": "India",
       "name": "Foxy (foxy.in)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://foxy.in/"
+      "website": "https://foxy.in/",
+      "funding_rounds": [
+        {
+          "id": "foxy-seed-2019",
+          "stage": "Seed (Series A CCPS)",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-03-13",
+          "amount": 401400000,
+          "currency": "INR",
+          "source": "https://entrackr.com/2019/03/ekanek-fund-sequoia-matrix-lightspeed/",
+          "note": "Rs 40.14 crore committed per RoC filings (Lightspeed/Sequoia Rs 14.53 cr each, Matrix Rs 9.68 cr); $10M headline included a planned $4.3M tranche never confirmed — not encoded.",
+          "lead_investors": [
+            "Lightspeed India Partners",
+            "Sequoia Capital India"
+          ],
+          "participants": [
+            "Matrix Partners India",
+            "ED Innovation Labs",
+            "Rajan Anandan"
+          ]
+        },
+        {
+          "id": "foxy-series-a1-2020",
+          "stage": "Series A extension (Series A1)",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-09-14",
+          "amount": 400000000,
+          "currency": "INR",
+          "source": "https://inc42.com/buzz/ecommerce-startup-ekanek-networks-raises-5-4-mn-in-funding-led-by-alpha-wave-incubation/",
+          "note": "Rs 40 crore ($5.4M; TechCircle $5.5M FX rounding, same round).",
+          "lead_investors": [
+            "Alpha Wave Incubation"
+          ],
+          "participants": [
+            "Matrix Partners India",
+            "Sequoia Capital India",
+            "Lightspeed India Partners"
+          ]
+        },
+        {
+          "id": "foxy-growth-2024",
+          "stage": "Growth (preference-share issue, stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-05-23",
+          "amount": 216000000,
+          "currency": "INR",
+          "source": "https://entrackr.com/2024/05/exclusive-lightspeed-backs-ekaneks-foxy-almost-after-four-years/?p=190064",
+          "note": "Rs 21.6 crore via 31,638 preference shares per RoC filing, reported as ongoing; expected further $10M from existing backers never confirmed — excluded.",
+          "lead_investors": [
+            "Lightspeed India Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2018 by Kartik Sheth (CEO), Chandranshu Sinha (CTO), Sachin Singhal and Nikhil Gilani (founder lists vary by source).",
+          "source": "https://alumni.iitd.ac.in/news/56",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "120+ brands and 6,000+ influencers at Sep 2020; FY2023 revenue from operations Rs 36 crore (3.8x growth) with Rs 28 crore losses.",
+          "source": "https://entrackr.com/2024/05/exclusive-lightspeed-backs-ekaneks-foxy-almost-after-four-years/?p=190064",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fractal Software is a New York-based venture studio that partners with entrepreneurs and investors to launch vertical SaaS companies for overlooked industries, providing initial capital, company-building support and shared infrastructure. Its portfolio companies have collectively raised over $650 million in support, according to the company.",
