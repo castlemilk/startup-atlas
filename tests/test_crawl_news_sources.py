@@ -3378,6 +3378,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.ethon.com/company-news'},
     {'id': 'euler-finance-news', 'name': 'Euler Finance',
      'url': 'https://euler.finance/blog'},
+    # One-hundred-thirty-ninth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Everlab's blog index
+    # (everlab.com.au/blog) is its dated
+    # first-party index, leading with 9 Dec
+    # and 20 Nov 2026 entries. Everlaw's
+    # blog index (everlaw.com/blog) is its
+    # dated first-party index, leading with
+    # 15 Dec and 5 Nov 2026 entries. Checked
+    # and not added: Evatto/Eventus/Everlane
+    # (no /blog index, 404), Eve (/blog
+    # redirects to a report page), EvenUp
+    # and Evernote (undated blog indexes).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'everlab-news', 'name': 'Everlab',
+     'url': 'https://www.everlab.com.au/blog'},
+    {'id': 'everlaw-news', 'name': 'Everlaw',
+     'url': 'https://www.everlaw.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
