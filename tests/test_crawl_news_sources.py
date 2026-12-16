@@ -3753,6 +3753,31 @@ ADDED_NEWSROOMS = [
     {'id': 'fitogether-news',
      'name': 'Fitogether',
      'url': 'https://www.fitogether.com/resources'},
+    # One-hundred-fifty-third #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Fiveable's What's New index
+    # (fiveable.me/whats-new) is its dated
+    # first-party index, leading with 14 and
+    # 7 Dec 2026 entries. Fivecast's blog index
+    # (www.fivecast.com/blog/) is its dated
+    # first-party index, leading with 16 Dec
+    # and 31 Oct 2026 entries. Checked and not
+    # added: Five9 (deferred; its newsroom
+    # mixes third-party coverage and was not
+    # verified as a clean dated first-party
+    # index in this pass).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'fiveable-news',
+     'name': 'Fiveable',
+     'url': 'https://fiveable.me/whats-new'},
+    {'id': 'fivecast-news',
+     'name': 'Fivecast',
+     'url': 'https://www.fivecast.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
