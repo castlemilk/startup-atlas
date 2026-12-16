@@ -3281,6 +3281,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://enclave.ai/blog'},
     {'id': 'endor-labs-news', 'name': 'Endor Labs',
      'url': 'https://www.endorlabs.com/blog'},
+    # One-hundred-thirty-fifth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Endra's news page (endra.ai/news, titled
+    # "News | Endra AI") is its dated
+    # first-party index of 7 articles, leading
+    # with 24 Nov, 15 Sep and 15 Sep 2026
+    # entries. EngFlow's blog
+    # (blog.engflow.com) is its first-party
+    # index, leading with Dec 2026 BazelCon
+    # and meetup posts (latest image dated
+    # 2026-12-15). Checked and not added:
+    # EnergyBank (no own-domain blog/news
+    # index found).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'endra-news', 'name': 'Endra',
+     'url': 'https://www.endra.ai/news'},
+    {'id': 'engflow-news', 'name': 'EngFlow',
+     'url': 'https://blog.engflow.com/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
