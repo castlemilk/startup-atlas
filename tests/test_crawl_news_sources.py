@@ -3778,6 +3778,35 @@ ADDED_NEWSROOMS = [
     {'id': 'fivecast-news',
      'name': 'Fivecast',
      'url': 'https://www.fivecast.com/blog/'},
+    # One-hundred-fifty-fourth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Flashbots' Writings index
+    # (writings.flashbots.net) is its dated
+    # first-party index, leading with 9 Aug
+    # and 12 Apr 2026 entries. flatfair's
+    # blog index (blog.flatfair.co.uk) is its
+    # dated first-party index, leading with
+    # 11 and 5 Nov 2026 entries. Checked and
+    # not added: Fiverr (blog index stale and
+    # undated), Fivestars/Fixed/Flagship (no
+    # website), Fivetran (blog index cards
+    # undated), Fixably (blog stale), Fizz
+    # (blog on fizz.social, recorded website
+    # fizzsocial.app), FL0 (SEO/comparison
+    # journal, latest Apr 2026), FlashHoops
+    # (no first-party dated index found).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'flashbots-news',
+     'name': 'Flashbots',
+     'url': 'https://writings.flashbots.net/'},
+    {'id': 'flatfair-news',
+     'name': 'flatfair',
+     'url': 'https://blog.flatfair.co.uk/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
