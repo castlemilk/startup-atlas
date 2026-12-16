@@ -104207,9 +104207,32 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Fractal Software",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.8vc.com/companies",
-      "website": "https://www.fractalsoftware.com/"
+      "website": "https://www.fractalsoftware.com/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Nate Baker (also co-founder of Qualia) and Mike (Michael) Furlong; New York venture studio launching vertical SaaS companies.",
+          "source": "https://insights.euclid.vc/p/verticals-14-why-tam-is-the-wrong",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Company says over $650M has been raised in support of its portfolio companies (not a Fractal equity round); Jan 2026 Euclid profile says it has helped start approximately 150 vertical SaaS companies.",
+          "source": "https://www.fractalsoftware.com/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "no-verifiable-rounds",
+          "label": "No verifiable rounds",
+          "value": "No dated primary/reputable announcement of an equity round for Fractal Software itself was found; reported $300M fund and $650M portfolio support are fund/portfolio capital, and the $360M TPG investment is Fractal Analytics, a different company.",
+          "source": "https://www.fractalsoftware.com/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fractal was launched in December 2021 as a marketplace for gaming NFTs on Solana, letting players buy in-game assets directly from game companies or peer-to-peer. It raised a $35 million seed round in April 2022 led by Paradigm and Multicoin Capital, with Andreessen Horowitz among the participants. In 2024 the company renamed itself Stash and pivoted to direct-to-consumer web shops and payments for game developers.",
@@ -104319,17 +104342,130 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Fragment (fragment.ai)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.8vc.com/companies",
-      "website": "https://fragment.ai"
+      "website": "https://fragment.ai",
+      "funding_rounds": [
+        {
+          "id": "fragment-series-a-2026",
+          "stage": "Series A (including prior seed; total to date)",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-10-28",
+          "amount": 56000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2026/10/28/3390260/0/en/fragment-launches-with-56-million-to-automate-the-work-enterprise-software-leaves-behind.html",
+          "note": "$56M is total funding to date: Series A led by 8VC plus earlier seed co-led by General Catalyst and A*; split and seed date undisclosed, so recorded once as cumulative total, not Series A increment alone. Law-firm release calling it a $56M Series A conflicts with company wording. Not fragment.dev ledger company.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "General Catalyst",
+            "A*",
+            "Roelof Botha",
+            "Nikesh Arora",
+            "Jeff Wilke",
+            "Eric Wu",
+            "Dennis Cinelli"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Pranav Mulgund (CEO, previously product at Mindy and Zoom) and Naveen Kashyap (CTO, leads AI-agent architecture and Autonomous Context Engine).",
+          "source": "https://fragment.ai/news",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At 28 Oct 2026 launch, its procurement-exception platform was already being put to work at Graybar and CNX.",
+          "source": "https://www.globenewswire.com/news-release/2026/10/28/3390260/0/en/fragment-launches-with-56-million-to-automate-the-work-enterprise-software-leaves-behind.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fragmetric is a native liquid restaking protocol on Solana that aims to improve the economic potential and security of the Solana ecosystem. It lets users restake Solana liquid staking tokens across multiple protocols, using Solana token extensions to distribute Node Consensus Network (NCN) rewards. Fragmetric raised a $7 million seed round co-led by Finality Capital Partners and Hashed in February 2025, followed by a $5 million strategic round.",
       "founded_year": 2024,
       "name": "Fragmetric",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://fragmetric.xyz"
+      "website": "https://fragmetric.xyz",
+      "funding_rounds": [
+        {
+          "id": "fragmetric-angel-2024",
+          "stage": "Angel (builder round)",
+          "stage_normalised": "Angel",
+          "announced_on": "2024-11-01",
+          "amount_text": "Undisclosed",
+          "source": "https://www.chaincatcher.com/en/article/2151252",
+          "note": "Undisclosed builder/angel round reported week of 4-10 Nov 2024; month-only placeholder date. Not counted in later $12M seed+strategic total.",
+          "participants": [
+            "Anatoly Yakovenko",
+            "Lily Liu",
+            "Lucas Bruder",
+            "Tristan Yver",
+            "Yoann Turpin"
+          ]
+        },
+        {
+          "id": "fragmetric-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-02-07",
+          "amount_text": "$7 million",
+          "source": "https://www.coinlive.com/en/news-flash/736471",
+          "note": "Seed announced via official post; bare $ with HQ jurisdiction inconsistently reported, so amount_text not assumed USD. Unnamed Solana/restaking angels also participated.",
+          "lead_investors": [
+            "Finality Capital Partners",
+            "Hashed"
+          ],
+          "participants": [
+            "Hypersphere",
+            "Presto Labs",
+            "Bitscale Capital",
+            "Halo Capital",
+            "Flowdesk"
+          ]
+        },
+        {
+          "id": "fragmetric-strategic-2025",
+          "stage": "Growth (strategic round)",
+          "stage_normalised": "Growth",
+          "announced_on": "2025-03-24",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://coingape.com/block-of-fame/pulse/solanas-restaking-protocol-fragmetric-secures-12m-funding-to-drive-decentralization-and-growth/",
+          "note": "Strategic increment; $12M headlines are cumulative seed+strategic. Odaily explicitly reports US$5 million.",
+          "lead_investors": [
+            "RockawayX"
+          ],
+          "participants": [
+            "Robot Ventures",
+            "Amber Group",
+            "Hypersphere",
+            "BitGo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Sang (Sang Kim, COO) with Zac (SolZac, CEO).",
+          "source": "https://www.quicknode.com/blog/feature-fridays-fragmetric",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Mar 2025 fragSOL supply had more than doubled since launch and over 43,000 unique deposit addresses held assets such as fragSOL and fragJTO.",
+          "source": "https://coingape.com/block-of-fame/pulse/solanas-restaking-protocol-fragmetric-secures-12m-funding-to-drive-decentralization-and-growth/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Frame Security is an AI-driven human security platform that helps organizations defend against AI-powered, human-centric security threats such as social engineering, phishing and deepfake attacks. Its platform continuously analyses how an organization operates and generates personalised simulations and training tailored to what each employee is most likely to face. The company emerged from stealth in May 2026 with $50 million in funding led by Index Ventures, Team8 and Picture Capital.",
@@ -104347,9 +104483,47 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Frame Security",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://framesecurity.com"
+      "website": "https://framesecurity.com",
+      "funding_rounds": [
+        {
+          "id": "frame-security-venture-2026",
+          "stage": "Growth (venture round, stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2026-05-11",
+          "amount_text": "$50 million",
+          "source": "https://framesecurity.com/articles/frame-security-launches-with-50m-to-build-the-future-of-human-security",
+          "note": "Single $50M launch financing; primary sources do not split seed/Series A (database labels conflict) and print bare $ for New York/Tel Aviv company, so amount_text. Participant lists merged from company and press-release accounts.",
+          "lead_investors": [
+            "Index Ventures",
+            "Team8",
+            "Picture Capital"
+          ],
+          "participants": [
+            "Assaf Rappaport",
+            "Elad Gil",
+            "Cerca Partners",
+            "Tesonet"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Tal Shlomo (early Wiz employee) and Sharon Shmueli (previously CTO at Team8's venture platform), both Unit 8200 alumni.",
+          "source": "https://www.financialcontent.com/article/accwirecq-2026-5-11-frame-security-launches-with-50m-to-build-the-future-of-human-security",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At May 2026 public launch, already safeguarding hundreds of thousands of people across organisations from startups to Fortune 500 companies.",
+          "source": "https://framesecurity.com/articles/frame-security-launches-with-50m-to-build-the-future-of-human-security",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Framer is an AI website platform that lets users design, publish and grow professional websites on a single visual canvas, with built-in hosting, CMS, analytics and SEO tools. The company began as a prototyping tool and pivoted to a website builder with the launch of Framer Sites in May 2022. In August 2025 Framer announced $100 million in Series D funding at a reported $2 billion valuation, led by Meritech and Atomico.",
@@ -105193,9 +105367,67 @@
       "hq_city": "Kirkland",
       "hq_country": "United States",
       "name": "Freespira",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.freespira.com"
+      "website": "https://www.freespira.com",
+      "funding_rounds": [
+        {
+          "id": "freespira-tranche-2016",
+          "stage": "Growth (second tranche, stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2016-03-14",
+          "amount": 1970000,
+          "currency": "USD",
+          "source": "https://www.mobihealthnews.com/news/palo-alto-health-sciences-raises-19m-fda-cleared-sensor-tablet-based-system-panic-disorder",
+          "note": "Second tranche of a $5M round as Palo Alto Health Sciences; $7.5M raised to date after tranche — increment only, $5M total not also recorded.",
+          "lead_investors": [
+            "Aphelion Capital"
+          ]
+        },
+        {
+          "id": "freespira-financing-2020",
+          "stage": "Growth (financing, stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2020-12-08",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://freespira.com/press-release/freespira-finalizes-10-million-financing-to-support-commercialization-of-digital-therapeutic-for-treatment-of-panic-disorder-and-ptsd/",
+          "note": "Largest financing to date at announcement; rename from Palo Alto Health Sciences to Freespira in same release. Database Series D label excluded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Aphelion Capital",
+            "Medvest Capital",
+            "Russell Siegelman"
+          ]
+        },
+        {
+          "id": "freespira-form-d-2024",
+          "stage": "Growth (SEC Form D equity offering)",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-04-01",
+          "amount_text": "$22,578,792 sold (SEC Form D)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1588054/0001588054-24-000003.txt",
+          "note": "Form D filed 15 Apr 2024: $22,578,792 sold of $22,578,792 offering to 14 investors, first sale 1 Apr 2024. STAT Jun 2024 reported 'recently raised $10M' / $60M to date — may be tranche/new-money portion; not added on top. Database Series E label excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Beth Siegelman in 2014 as Palo Alto Health Sciences after participating in a Stanford study of physiological causes of panic disorder and carbon dioxide's role.",
+          "source": "https://www.geekwire.com/2020/freespira-raises-10m-tech-platform-aims-ease-panic-attacks-ptsd/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "In Jun 2024 hoped to enrol 2,500 people that year, twice prior year's sales, with five payers signed up.",
+          "source": "https://www.statnews.com/2024/06/18/freespira-digital-therapeutic-panic-ptsd/?utm_campaign=twitter_organic&utm_source=twitter&utm_medium=social",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FreeWill is a public benefit corporation offering free online estate-planning tools that help people make wills and other estate documents and leave charitable gifts. It also provides planned and major giving tools for nonprofit fundraising teams, funded by subscriptions sold to nonprofits. In March 2022 it raised a $30 million Series B led by Bain Capital Double Impact, following a Series A in which Pear participated.",
@@ -105703,9 +105935,114 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "FreshMenu",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://freshmenu.com"
+      "website": "https://freshmenu.com",
+      "funding_rounds": [
+        {
+          "id": "freshmenu-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-02-01",
+          "amount_text": "US $5 million (reported)",
+          "source": "https://yourstory.com/2018/10/rashmi-daga-good-supply-good-food-good-delivery",
+          "note": "Early 2015 Series A; month-only placeholder, exact day unverified. Some secondary reports print US$5M, others bare $ — amount_text. Duplicate database rows treated as one round.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "freshmenu-series-b-2016",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-01-29",
+          "amount": 1100000000,
+          "currency": "INR",
+          "source": "https://www.techcircle.in/2016/01/29/freshmenu-secures-17m-in-series-b-funding-led-by-zodius/",
+          "note": "INR 1.1 billion (Rs 110 crore, reported ~$17M; some sources $16.5M) — INR recorded.",
+          "lead_investors": [
+            "Zodius Technology Fund"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "freshmenu-series-b1-2019",
+          "stage": "Series B extension (Series B1 bridge)",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-01-22",
+          "amount": 210000000,
+          "currency": "INR",
+          "source": "https://www.techcircle.in/2019/01/22/exclusive-lightspeed-leads-fresh-funding-round-in-freshmenu",
+          "note": "Rs 21 crore ($2.94M reported) fresh funding from existing investors; Lightspeed's ~Rs 11.7 crore portion is not a separate round.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Zodius Technology Fund",
+            "GrowthStory"
+          ]
+        },
+        {
+          "id": "freshmenu-bridge-2019",
+          "stage": "Bridge",
+          "stage_normalised": "Bridge",
+          "announced_on": "2019-08-26",
+          "amount_text": "$494,575 (currency as printed)",
+          "source": "https://www.techcircle.in/2019/08/26/exclusive-cloud-kitchen-platform-freshmenu-raises-close-to-500k-in-fresh-funding",
+          "note": "Bridge via Vistra ITCL as trustee of Zodius Technology Fund; bare $ for India-HQ company, currency ambiguous — amount_text.",
+          "participants": [
+            "Zodius Technology Fund"
+          ]
+        },
+        {
+          "id": "freshmenu-inside-2020",
+          "stage": "Series B extension (inside round)",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-05-13",
+          "amount": 30000000,
+          "currency": "INR",
+          "source": "https://www.techcircle.in/2020/05/13/exclusive-freshmenu-scores-an-inside-round-from-lightspeed-others/",
+          "note": "Rs 3 crore inside round (Lightspeed ~Rs 2.5 crore; Krishnan and Anumolu Rs 25 lakh each), Series B1 preference shares.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Ganesh Krishnan",
+            "Srinivas Anumolu"
+          ]
+        },
+        {
+          "id": "freshmenu-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-04-25",
+          "amount": 500000000,
+          "currency": "INR",
+          "source": "https://entrackr.com/2022/04/exclusive-freshmenu-scores-new-round-with-a-steep-haircut-in-valuation/",
+          "note": "Rs 50 crore Series C allotment per RoC filings (Florintree 26.683% post-allotment); database $18.88M claim excluded as conflicting.",
+          "lead_investors": [
+            "Florintree Advisors"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2014 by Rashmi Daga, IIM Ahmedabad alumna previously with Ola and Bluestone; operated by Foodvista India.",
+          "source": "https://www.techcircle.in/2016/01/29/freshmenu-secures-17m-in-series-b-funding-led-by-zodius/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Aug 2017 serving about 12,000 orders a day.",
+          "source": "https://yourstory.com/2017/08/freshmenu-behind-the-scenes-foodtech-startup",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Friends With Benefits (FWB) is a token-gated social decentralised autonomous organisation, widely described as an early social DAO, bringing together artists, technologists and builders around internet culture. Membership combined a community-reviewed application with holding the $FWB token, giving access to online community, events and an annual festival. In 2021 it raised $10 million in a round led by Andreessen Horowitz.",
@@ -105717,9 +106054,45 @@
         }
       ],
       "name": "Friends With Benefits",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://fwb.help"
+      "website": "https://fwb.help",
+      "funding_rounds": [
+        {
+          "id": "fwb-token-sale-2021",
+          "stage": "Token sale (DAO treasury)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-09-01",
+          "amount_text": "$10 million (DAO treasury token sale)",
+          "source": "https://paragraph.com/@0x3d9109ed8650c329b7d50f1c9f8899ce99fe6a02/fundraising-in-a-community-first-world",
+          "note": "Investors purchased $FWB tokens from DAO treasury under token purchase agreements, Sep 2021 (month-only placeholder; a16z reportedly $5M of total). Participant named Spark Ventures in FWB announcement, Spark Capital in NY Magazine. Earlier reported $700k token investment and Scene Infrastructure $3M seed (spin-out) excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Pace Capital",
+            "Kindred Ventures",
+            "Spark Ventures",
+            "Li Jin"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Trevor McFedries founded FWB in early Sep 2020 as a token-gated community experiment.",
+          "source": "https://wiki.fwb.help/Community-Highlights",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Grew to about 6,000 active members with a waitlist, per Sequoia Capital profile of McFedries.",
+          "source": "https://sequoiacap.com/article/trevor-mcfedries-spotlight",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "frnt is a retail-tech analytics platform that turns shoppable social video into a measurable channel for brands and agencies. It analyses video, audio, audience engagement and sales from live shopping sessions, including TikTok Shop Live, to show what drives performance and conversions. Haatch lists frnt as a pre-seed SEIS portfolio company founded in 2023 and invested in in 2026.",
@@ -105907,9 +106280,46 @@
       "hq_city": "Denver",
       "hq_country": "United States",
       "name": "Frontera Health",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://fronterahealth.com"
+      "website": "https://fronterahealth.com",
+      "funding_rounds": [
+        {
+          "id": "frontera-health-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-02-18",
+          "amount": 32000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250218656544/en/",
+          "note": "Seed announced at launch. Database-only valuation, extra investors and $10M Form D aggregator figure excluded (may be filing tranche of seed).",
+          "lead_investors": [
+            "Lux Capital",
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Bison Ventures",
+            "Menlo Ventures",
+            "Inspired Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Amol Deshpande (CEO) and Jeff Flores; services arm launched in New Mexico in 2023.",
+          "source": "https://markets.financialcontent.com/chroniclejournal/article/bizwire-2025-9-11-frontera-expands-autism-services-in-new-mexico-with-new-fronteracare-for-underserved-communities",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Diagnosis Builder claimed to halve diagnostic-report time; Assessment Builder enables BCBA assessment reports in 2-3 hours; FronteraCare expanding across New Mexico communities by Sep 2025.",
+          "source": "https://www.businesswire.com/news/home/20250218656544/en/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Frubana was a Latin American B2B marketplace that connected farmers and producers directly with restaurants, small retailers and neighbourhood stores, supplying fresh produce, groceries and other restaurant inputs through an app-based ordering and distribution platform; founded in Colombia, it expanded to Mexico and Brazil, exited Colombia and Mexico in February 2024 to focus on Brazil, and ceased operations after its last delivery in Brazil on 30 July 2025.",
@@ -106062,9 +106472,47 @@
       "hq_city": "Buenos Aires",
       "hq_country": "Argentina",
       "name": "Fudo",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://fu.do"
+      "website": "https://fu.do",
+      "funding_rounds": [
+        {
+          "id": "fudo-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-08-19",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/08/19/andreessen-atlantico-maya-capital-fudos-seed-restaurant-tech/",
+          "note": "First institutional round after bootstrapping/angels (amounts undisclosed). TechCrunch bare $; Contxto explicitly US$7.5M. Database-only 2024 Series A amounts excluded; Fudo Security (Poland) is a different company.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Atlantico",
+            "MAYA Capital"
+          ],
+          "participants": [
+            "Collaborative Fund",
+            "Goodwater",
+            "Latitud"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Originated in 2014 by Juan Manuel Cuello (co-founder/CTO); Justo Ferraro, formerly Mercado Pago Point LatAm leader, later joined as CEO/partner.",
+          "source": "https://techcrunch.com/2022/08/19/andreessen-atlantico-maya-capital-fudos-seed-restaurant-tech/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At seed: 10,000 restaurants, 70+ employees across Argentina, Chile, Mexico, Colombia and Brazil; app listing now claims 30,000+ LatAm food-service businesses.",
+          "source": "https://play.google.com/store/apps/details?id=do.fu.app&hl=en_ZA",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fullcast is an AI-native revenue operations and go-to-market platform that helps revenue teams plan and execute their sales motion, unifying territory and quota planning, capacity planning, lead routing, forecasting and revenue intelligence, sales performance and commission management in a single plan-to-pay system.",
@@ -106081,9 +106529,95 @@
       "hq_city": "Salt Lake City",
       "hq_country": "United States",
       "name": "Fullcast",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://fullcast.com"
+      "website": "https://fullcast.com",
+      "funding_rounds": [
+        {
+          "id": "fullcast-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-06-13",
+          "amount": 2750000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2018/fullcast-io/",
+          "note": "Original Fullcast entity round led by seed-stage Cowboy Ventures; earlier $800k convertible note single-source undated, excluded (likely explains later $7.5M cumulative).",
+          "lead_investors": [
+            "Cowboy Ventures"
+          ],
+          "participants": [
+            "Harrison Metal",
+            "Fika Ventures"
+          ]
+        },
+        {
+          "id": "fullcast-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-10-04",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/fullcast-raises-4m-in-series-a-funding-to-accelerate-its-growth-as-the-1539415",
+          "note": "Series A increment; brought cumulative total to $7.5M.",
+          "lead_investors": [
+            "Companyon Ventures"
+          ],
+          "participants": [
+            "Epic Ventures",
+            "WestWave Capital",
+            "CreativeCo Capital"
+          ]
+        },
+        {
+          "id": "fullcast-seed-2024",
+          "stage": "Seed (acquisition financing, new entity)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-01-10",
+          "amount": 34000000,
+          "currency": "USD",
+          "source": "https://www.fullcast.ai/content/fullcast-announces-new-leadership-and-34-million-in-capital-to-redefine-revops-beginning-with-territory-management/",
+          "note": "Incoming Westwood team acquired original Fullcast and completed $34M seed including $4M Silicon Valley Bank debt (not a separate debt round) and $8M from incoming co-founders.",
+          "lead_investors": [
+            "Epic Ventures"
+          ],
+          "participants": [
+            "Companyon Ventures",
+            "Firsthand Alliance",
+            "True Blue Partners",
+            "Sepio Capital",
+            "Silicon Valley Bank"
+          ]
+        },
+        {
+          "id": "fullcast-growth-2026",
+          "stage": "Growth (stage undisclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2026-12-15",
+          "amount": 34000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/fullcast-raises-34m-to-accelerate-ai-native-revenue-platform-strategy-and-strategic-acquisitions-302968423.html",
+          "note": "New $34M increment distinct from Jan 2024 $34M (identical amount, not cumulative restatement); EPIC led per co-founder Amy Cook same day, other participants unnamed.",
+          "lead_investors": [
+            "EPIC Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched Nov 2015 by Dharmesh Singh and Bala Balabaskaran (ex-Microsoft/Salesforce); Jan 2024 Ryan Westwood became CEO with Isaac Westwood, Amy Cook and Lance Evanson as incoming co-founders, Singh/Balabaskaran remaining CCO/CTO.",
+          "source": "https://www.geekwire.com/2018/fullcast-io/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Jan 2024 ~$6.5M revenue and ~80 brand customers including Iterable and Collibra; Dec 2026 release claims triple-digit annual growth.",
+          "source": "https://techcrunch.com/2024/01/17/revops-platform-fullcast-raises-34m-to-set-the-stage-for-growth/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "FullContact is a privacy-safe identity resolution company that links fragmented identifiers — emails, phone numbers, device and mobile advertising IDs — into unified, enriched customer records for businesses, developers and brands. Its platform identifies anonymous website visitors, resolves identities across systems into a portable profile and appends hundreds of personal and professional attributes for marketing, sales and customer-experience use. FullContact went through Techstars Boulder in 2011, and in Q4 2024 Ziff Davis acquired the company, which continues to operate under its own brand.",
@@ -106279,9 +106813,59 @@
       "hq_city": "Copenhagen",
       "hq_country": "Denmark",
       "name": "Fullview",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://fullview.io"
+      "website": "https://fullview.io",
+      "funding_rounds": [
+        {
+          "id": "fullview-pre-seed-2021",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2021-11-17",
+          "amount": 1580000,
+          "currency": "EUR",
+          "source": "https://www.eu-startups.com/2021/11/danish-fullview-raises-e1-58-million-to-redesign-customer-support-for-saas-companies/",
+          "note": "EUR 1.58M; Tech.eu same-day $1.8M is same round in USD terms, not a second round. Angel founders from Pleo/Dixa/Unity/Pitch/Juni unnamed.",
+          "lead_investors": [
+            "Cherry Ventures"
+          ],
+          "participants": [
+            "Seedcamp"
+          ]
+        },
+        {
+          "id": "fullview-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-05-11",
+          "amount_text": "$7.5 million",
+          "source": "https://tech.eu/2022/05/11/making-customer-support-experience-more-seamless-fullview-picks-up-75-million",
+          "note": "Bare $ for Danish-HQ company, no source states US$ — amount_text. Later called largest seed round in Danish history.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Cherry Ventures",
+            "Seedcamp"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Copenhagen-based, founded 2021 by Daniel Bakh (CEO) and Dorin Tarau (CPO).",
+          "source": "https://seedcamp.com/views/fullview-doubles-down-on-redesigning-customer-support-with-7-5-million-seed-round/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At May 2022 seed, developing product with 100+ customer-support leaders from companies including Personio, GitHub and Brella; 16 FTE across Copenhagen and Cluj by end-2022.",
+          "source": "https://seedcamp.com/views/fullview-doubles-down-on-redesigning-customer-support-with-7-5-million-seed-round/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Function Health (often styled simply Function) is a membership-based preventive health platform that gives consumers access to more than 160 lab tests a year — blood and urine testing fulfilled mainly through Quest Diagnostics — together with clinician-reviewed results, personalised action plans and optional advanced imaging such as full-body MRI and CT scans. It describes itself as a technology company rather than a laboratory or medical provider, publicly launched in 2023, and raised a $53 million Series A led by Andreessen Horowitz in 2024 and a $298 million Series B led by Redpoint Ventures in November 2025.",
@@ -106672,9 +107256,40 @@
       "hq_city": "Leeds",
       "hq_country": "United Kingdom",
       "name": "Fundin",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://haatch.com/portfolio",
-      "website": "https://fundin.ai"
+      "website": "https://fundin.ai",
+      "funding_rounds": [
+        {
+          "id": "fundin-pre-seed-2025",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-06-23",
+          "amount": 330000,
+          "currency": "GBP",
+          "source": "https://pressreleases.responsesource.com/news/106504/grant-platform-fundin-relaunches-with-bold-new-brand-and-free/",
+          "note": "Announcement date; release says round 'has secured' so close may be earlier in 2025. Haatch portfolio corroborates 2025 pre-seed SEIS investment.",
+          "lead_investors": [
+            "Haatch"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Tom Leeming (founder/CEO); Leeds-headquartered, scaled from one person to six-strong team by Jun 2025.",
+          "source": "https://pressreleases.responsesource.com/news/106504/grant-platform-fundin-relaunches-with-bold-new-brand-and-free/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Company site claims 10,000+ organisations use Fundin and £5.4m won for non-profits through the platform (company-reported, undated).",
+          "source": "https://fundin.ai/managed",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Funding Circle is a British financial technology company providing loans and other finance to small and medium-sized enterprises. Founded in 2010 as a peer-to-peer lending platform, it transitioned fully to institutional lending in 2022, is listed on the London Stock Exchange as a FTSE 250 constituent, and sold its US business to iBusiness Funding in 2024.",
