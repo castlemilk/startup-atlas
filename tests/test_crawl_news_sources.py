@@ -3328,6 +3328,29 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.joinenrich.com/blog'},
     {'id': 'epirus-news', 'name': 'Epirus',
      'url': 'https://www.epirusinc.com/newsroom'},
+    # One-hundred-thirty-seventh #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # ePropulsion's All News index
+    # (fr.epropulsion.com/news-media/all-news)
+    # is its dated first-party press-release
+    # and blog index, leading with 30 Nov
+    # and 17 Nov 2026 entries. EQL's news
+    # index (eql.com/news) is its dated
+    # first-party index, leading with 9 Oct
+    # and 8 Oct 2026 entries. Checked and
+    # not added: Equals (blog now on
+    # equalsmoney.com, not the recorded
+    # equals.com website).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'epropulsion-news', 'name': 'ePropulsion',
+     'url': 'https://fr.epropulsion.com/news-media/all-news'},
+    {'id': 'eql-news', 'name': 'EQL',
+     'url': 'https://www.eql.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
