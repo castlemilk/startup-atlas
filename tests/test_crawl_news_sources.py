@@ -3351,6 +3351,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://fr.epropulsion.com/news-media/all-news'},
     {'id': 'eql-news', 'name': 'EQL',
      'url': 'https://www.eql.com/news'},
+    # One-hundred-thirty-eighth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # EthonAI's company news index
+    # (ethon.com/company-news) is its dated
+    # first-party index, leading with 15 Oct
+    # and 25 Aug 2026 entries. Euler Finance's
+    # blog index (euler.finance/blog) is its
+    # dated first-party index, leading with
+    # 24 Nov and 11 Jun 2026 entries. Checked
+    # and not added: Era/Erebor Bank/Espresso
+    # Systems (no own-domain dated index
+    # found), Erasca (/news/ 404), Estimote/
+    # Etherscan (no blog index found), Ethic
+    # (press stale 2022), Etleap (undated
+    # blog index), Ethos Technologies (press
+    # stale 2022), Eucalyptus (blog stale
+    # 2024).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'ethonai-news', 'name': 'EthonAI',
+     'url': 'https://www.ethon.com/company-news'},
+    {'id': 'euler-finance-news', 'name': 'Euler Finance',
+     'url': 'https://euler.finance/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
