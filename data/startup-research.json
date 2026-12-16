@@ -94409,8 +94409,31 @@
         }
       ],
       "name": "Facefeed",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Created by Ben Cera (previously Now and Context) as a product of NYC visual-messaging startup Context Labs, founded 2013.",
+          "source": "https://www.fastcompany.com/3026837/worlds-meanest-app-facefeed-ranks-you-based-on-how-many-strangers-like-your-selfie",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched for iOS 24 Feb 2014 showing only a stranger's selfie; by Apr 2015 it had failed to attract enough users, growth plummeting with 7 months' runway, and the team pivoted to Quickie.",
+          "source": "https://techcrunch.com/2015/04/17/with-quickie-make-a-quick-5-second-video-call-with-your-friends/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No verifiable round found in primary/press sources; company page says Context Labs was funded by Thrive, Betaworks, SV Angel and others, stage/date/amount undisclosed. Database-only $950K seed excluded; Slow Ventures source uncorroborated.",
+          "source": "https://www.linkedin.com/company/facefeed",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Facet, legally Facet Wealth, Inc., is an SEC-registered investment adviser providing subscription-based, flat-fee financial planning and investment management to mass-affluent US households, pairing each member with a dedicated CFP-professional-led planning team across retirement, tax, investing, insurance, estate and life-event planning instead of charging a percentage of assets under management. Founded in Baltimore in 2016 as Facet Wealth, the company rebranded to Facet in February 2023 and is backed by Warburg Pincus, Durable Capital Partners and seed investor Slow Ventures. This single record covers both the `facet` and `facet-wealth` Slow leads, which bind to the same company.",
@@ -95188,9 +95211,32 @@
       ],
       "hq_country": "United States",
       "name": "Fairground",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://fairground.run"
+      "website": "https://fairground.run",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded 2022 as Orbital (Carver Technologies) by Riley Soward (ex-Nuro PM, ex-Dorm Room Fund) and Ani Kunaparaju, co-CEOs; rebranded Fairground 27 Oct 2026. Some job posts say founded 2021.",
+          "source": "https://www.fairground.run/team/riley-soward/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "125+ database customers before Direct launch; company claims Direct customers generally see 50-100 meetings booked in their first 30 days.",
+          "source": "https://fairground.run/changelog/introducing-fairground/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No announced round verifiable in primary/press sources; job postings state $4.5M cumulative funding from Silicon Valley investors and company site lists Fika Ventures, Uncork Capital, ValueStream Ventures, Liquid 2 Ventures and South Park Commons as backers. Database-only $4.4M seed (Aug 2024) excluded, investor lists conflict.",
+          "source": "https://builtin.com/job/gtm-engineer/9625207",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "fal is a generative media inference platform that gives developers serverless API access to more than 1,000 image, video, audio and 3D models — including Black Forest Labs' Flux and Google's Veo — running on its own GPU infrastructure optimised for media workloads. Founded in San Francisco as Features and Labels, a data-infrastructure tool, the company pivoted in 2023 to focus entirely on generative-media model hosting and counts Adobe, Canva, Perplexity and Shopify among its customers. Its backers include a16z, Notable Capital, Salesforce Ventures and Unusual Ventures.",
@@ -96159,9 +96205,40 @@
         }
       ],
       "name": "Faraday Loop",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://f.inc/portfolio",
-      "website": "https://faradayloop.com"
+      "website": "https://faradayloop.com",
+      "funding_rounds": [
+        {
+          "id": "faraday-loop-accelerator-2026",
+          "stage": "Accelerator (Founders, Inc. Blueprint II)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2026-09-01",
+          "amount": 150000,
+          "currency": "USD",
+          "source": "https://www.eomag.io/article/founders-inc-blueprint-ii",
+          "note": "$150K paid up front before Sep 2026 program start, reported 8 Dec 2026; raising a further $1.5M as of Dec 2026 is not a closed round. Database Early Stage VC entry likely same money, not double-counted.",
+          "lead_investors": [
+            "Founders, Inc."
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Anurag Mundhada in San Francisco; physics foundation models for electromagnetic/chip, package and board design.",
+          "source": "https://f.inc/portfolio/ion",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Claims model answers ~10,000x faster than standard solvers, milliseconds per candidate vs minutes-hours per solve; built an API for AI agents during Blueprint, design partners open, NVIDIA Inception member.",
+          "source": "https://www.faradayloop.com/technology",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Faraway is a blockchain game developer, publisher and platform company. It builds infrastructure that lets game studios integrate open, player-driven economies — including embedded wallets, smart-contract tooling and marketplaces — without managing blockchain complexity themselves. Its first title, Mini Royale: Nations, was a browser-based multiplayer shooter described as the first live multiplayer game on Solana.",
@@ -97251,9 +97328,40 @@
       "hq_city": "Denver",
       "hq_country": "United States",
       "name": "Feedplan",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://feedplan.com"
+      "website": "https://feedplan.com",
+      "funding_rounds": [
+        {
+          "id": "feedplan-accelerator-2024",
+          "stage": "Accelerator (a16z Talent x Opportunity Fall 2024)",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2024-07-18",
+          "amount": 175000,
+          "currency": "USD",
+          "source": "https://a16z.com/meet-the-talent-x-opportunity-fall-2024-cohort/",
+          "note": "Cohort announced 18 Jul 2024; $175,000 is a16z's stated standard investment per team for Spring 2024 and subsequent TxO cohorts, not company-specifically announced. TxO is a donor-advised fund, not conventional VC. Database-only $10M total excluded.",
+          "lead_investors": [
+            "a16z Talent x Opportunity Initiative"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Win Feigle in Denver; idea started Sep 2021 after several years in pharma and two prior startups.",
+          "source": "https://a16z.com/meet-the-talent-x-opportunity-fall-2024-cohort/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Waitlist over 1,000 in May 2023 with goal of 100 restaurant locations; live on App Store/Google Play onboarding Boston and Denver restaurants by Sep 2023. Site later redirected to founder LinkedIn, no primary shutdown source found.",
+          "source": "https://www.klimsonls.com/post/feedplan-win-feigle-feature-24-together-talks",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Feedzai is a financial crime and fraud prevention company that builds AI and machine-learning software to detect fraudulent payments, money laundering and other financial crime in real time for banks, payment processors and merchants. It was founded in Coimbra, Portugal, growing out of the Carnegie Mellon Portugal programme, and Sapphire Ventures led its early US expansion round. Its US headquarters is in San Mateo, California, while its headquarters remains in Coimbra.",
@@ -99971,9 +100079,38 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "FIOR",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://haatch.com/portfolio",
-      "website": "https://fior.group"
+      "website": "https://fior.group",
+      "funding_rounds": [
+        {
+          "id": "fior-pre-seed-2025",
+          "stage": "Pre-seed (SEIS)",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://haatch.com/portfolio",
+          "note": "Haatch portfolio: founded 2025, invested 2025, pre-seed SEIS, amount undisclosed, no co-investors named. Typical cheque size not inferred.",
+          "participants": [
+            "Haatch"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founder, Chairman and CEO David Williams previously founded and led Avanti and Arqit and originated the Seraphim Space Venture Fund; CTO James Patrick was Oracle's Chief Field Architect for Defence and National Security.",
+          "source": "https://fior.group/about/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "FIOR AI Gateway is NCSC CRTF Cyber Resilience Assessed; FIOR Interop released open-source (Apache 2.0) at Black Hat Europe 8 Dec 2026.",
+          "source": "https://www.einpresswire.com/article-print/961231322/fior-launches-open-source-interoperability-platform-to-advance-the-ai-identity-and-security-market",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Firebase was a San Francisco backend-as-a-service company that gave mobile and web developers a real-time database and tools to build, deploy and grow apps, evolving from the founders' earlier chat startup Envolve. It launched publicly in April 2012 and grew to a widely used app development platform. Google acquired Firebase in October 2014 for undisclosed terms, and Firebase became Google's app development platform.",
@@ -100843,9 +100980,49 @@
       "hq_city": "Palo Alto",
       "hq_country": "United States",
       "name": "First Person Labs",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://fpl.company/"
+      "website": "https://fpl.company/",
+      "funding_rounds": [
+        {
+          "id": "first-person-labs-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-11-17",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.linkedin.com/posts/ameliakuang_so-happy-to-finally-share-what-weve-been-activity-7528524235221336064-Zhfp",
+          "note": "Founder launch announcement 17 Nov 2026; a16z post confirms backing/founders but omits amount/participants. Database-only $60M valuation excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Mozilla Ventures",
+            "Jeff Dean",
+            "Ram Shriram",
+            "Jeetu Patel",
+            "Percy Liang",
+            "J. Alex Halderman",
+            "Sanmi Koyejo"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founders Ken Liu (Stanford/Google DeepMind AI and data-privacy research) and Erik Chi (Michigan network security and censorship resistance); together built the Open Anonymity Project. Organised as a public benefit corporation, Palo Alto.",
+          "source": "https://www.linkedin.com/posts/a16z_were-thrilled-to-invest-in-first-person-activity-7528527223817916417-znE7",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Second, its portable user-owned personal AI model, launched in early access on Mac 17 Nov 2026, serving chosen agents via APIs/context packs.",
+          "source": "https://www.linkedin.com/posts/ameliakuang_so-happy-to-finally-share-what-weve-been-activity-7528524235221336064-Zhfp",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "First Resonance builds ION, a factory operating system / manufacturing execution system for innovative hardware manufacturers, covering production planning, work instructions, traceability, quality and compliance. The company was founded by former SpaceX engineers and raised a US$14 million Series A led by Craft Ventures in 2021, with Fika Ventures among its earlier investors.",
@@ -103064,9 +103241,60 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "flavrs",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://flavrs.com"
+      "website": "https://flavrs.com",
+      "funding_rounds": [
+        {
+          "id": "flavrs-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-09-13",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://dubaitechnews.com/a16z-backs-the-launch-of-shoppable-video-app-flavrs-with-7-million-seed-funding/",
+          "note": "Forbes 13 Sep 2022 report (mirror; founder confirmed $7M seed led by a16z). No verifiable post-seed equity round; $7M database total is this seed only.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Wellington Access Ventures",
+            "Cercano Management",
+            "Progression Fund",
+            "firstminute Capital",
+            "Eric Ripert",
+            "Tom Colicchio"
+          ]
+        },
+        {
+          "id": "flavrs-acquisition-cookunity-2025",
+          "stage": "Acquisition (CookUnity)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-12-18",
+          "amount_text": "Undisclosed",
+          "source": "https://www.cookunity.com/blog/cookunity-acquires-flavrs-video-first-food-ordering",
+          "note": "Acquired by CookUnity, amount undisclosed; company blog 18 Dec 2025 vs Business Wire 22 Dec 2025. CookUnity's own General Catalyst funding in same release is not flavrs funding.",
+          "participants": [
+            "CookUnity"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by YouTube's former head of growth Alejandro Oropeza and Google engineer Francois Chu; People's Top Food App 2023 and Fast Company Most Innovative 2024.",
+          "source": "https://www.cookunity.com/blog/cookunity-acquires-flavrs-video-first-food-ordering",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Creator portfolio increased tenfold in H2 2023 since Sep 2022 launch, aided by Flavrs Creator Equity Fund; added AI recommendations and takeout Nov 2023.",
+          "source": "https://www.fastcompany.com/91037346/flavrs-most-innovative-companies-2024?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flax Health is an AI workflow-automation platform purpose-built for skilled nursing and post-acute care facilities. Its modules automate admissions and referral screening, insurance eligibility verification, MDS intake and form completion, care planning and claims support, applying clinical data extraction and large language models to reduce administrative burden and improve reimbursement. It raised a pre-seed round in September 2025 co-led by Pear VC and Sorenson Capital.",
@@ -103084,9 +103312,50 @@
       "hq_city": "Salt Lake City",
       "hq_country": "United States",
       "name": "Flax Health",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://pear.vc/companies/",
-      "website": "https://www.flax.ai"
+      "website": "https://www.flax.ai",
+      "funding_rounds": [
+        {
+          "id": "flax-health-pre-seed-2025",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-09-04",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250904722794/en/Flax-Health-Raises-%243.5M-Pre-Seed-to-Bring-AI-Powered-Automation-to-Tackle-Administrative-Burden-in-Skilled-Nursing-Facilities",
+          "note": "Co-led by Sorenson Capital and Pear VC with unnamed healthcare executives and skilled-nursing operators.",
+          "lead_investors": [
+            "Sorenson Capital",
+            "Pear VC"
+          ]
+        },
+        {
+          "id": "flax-health-form-d-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount": 7894996,
+          "currency": "USD",
+          "source": "https://vcbeast.com/deals/flax-technologies-form-d-2026-10-29",
+          "note": "Unannounced SEC Form D (first sale 29 Oct 2026, filed 6 Nov 2026): $7,894,996 sold of $12,595,000 offering from 13 unnamed investors; offering size is not amount raised. Database Seed/Series A stage labels and $11.4M cumulative excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Trent Hazy (Stanford GSB, CEO) and David Kartchner (Georgia Tech PhD in AI for healthcare), both repeat entrepreneurs.",
+          "source": "https://www.businesswire.com/news/home/20250904722794/en/Flax-Health-Raises-%243.5M-Pre-Seed-to-Bring-AI-Powered-Automation-to-Tackle-Administrative-Burden-in-Skilled-Nursing-Facilities",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At pre-seed, admissions/referral product in use at facilities in multiple states; customers saved nearly 50 hours/month and made referral decisions 40% faster (company figures).",
+          "source": "https://www.businesswire.com/news/home/20250904722794/en/Flax-Health-Raises-%243.5M-Pre-Seed-to-Bring-AI-Powered-Automation-to-Tackle-Administrative-Burden-in-Skilled-Nursing-Facilities",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Fleek is a London-based B2B marketplace for wholesale secondhand and vintage clothing, connecting over 2,000 wholesale suppliers — largely sorting and grading operations in South Asia and the Middle East — with tens of thousands of resellers and vintage retailers worldwide, with buyer protection and global logistics built in. Founded in November 2021 and a Y Combinator W22 company, it is backed by HV Capital, Andreessen Horowitz and Burda Principal Investments, and has expanded into AI-based grading and sorting tools for the secondhand supply chain. It is unrelated to the Web3 hosting company of the same name.",
@@ -103405,9 +103674,52 @@
       "hq_city": "Seoul",
       "hq_country": "South Korea",
       "name": "Flexity",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://flexity.app"
+      "website": "https://flexity.app",
+      "funding_rounds": [
+        {
+          "id": "flexity-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.venturesquare.net/en/1019664",
+          "note": "Press profile Dec 2025 says funding started with BonAngels seed; date/amount undisclosed. Database-only $4M total and Aug 2021 seed date excluded.",
+          "participants": [
+            "BonAngels Venture Partners"
+          ]
+        },
+        {
+          "id": "flexity-series-a-bridge-2022",
+          "stage": "Series A bridge",
+          "stage_normalised": "Series A",
+          "amount_text": "Undisclosed",
+          "source": "https://flexity.oopy.io/aboutus",
+          "note": "Company: 2022 Series A bridge; press calls it Series A with Hashed, Lotte Ventures, Strong Ventures participating and KT Estate as strategic investor (timing unpinned) — likely same round, encoded once. Cumulative KRW 5.5bn total by Dec 2025 is not a round.",
+          "participants": [
+            "Hashed",
+            "Lotte Ventures",
+            "Strong Ventures",
+            "KT Estate"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Operated by EDIT Collective, Seoul; CEO Jeon Ju-hyung (architect, Edinburgh/UCL Bartlett) and co-founder Bong-cheol Kim (engineer).",
+          "source": "https://www.venturesquare.net/en/1019664",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched 2021; 16,000+ users, tens of thousands of preliminary architectural designs generated; customers incl. KT Estate, Koramco, IGIS and Shinyoung Group.",
+          "source": "https://flexity.oopy.io/aboutus",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flexport is an American technology-driven freight forwarding and supply chain management company headquartered in San Francisco. As a licensed freight forwarder and customs broker, it moves customers' cargo by ocean, air, rail and road and provides order management, delivery, trade financing, insurance and e-commerce fulfilment, all managed through its software platform, which connects supply-chain data to give shippers visibility and control over their freight. It went through Y Combinator's Winter 2014 batch, acquired Shopify's logistics business in 2023 and bought the technology assets of the shuttered trucking platform Convoy later that year.",
@@ -105371,9 +105683,32 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Flow.bio",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.ewor.com/our-startups",
-      "website": "https://flow.bio"
+      "website": "https://flow.bio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Built by Goodwright Ltd, run by co-founders Dr Sam Ireland and Dr Alex Harston, who started the company during their PhDs.",
+          "source": "https://docs.flow.bio/docs/about-flow/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Designed with Francis Crick Institute, Okinawa Institute of Science and Technology, UCL and King's College London groups; Goodwright hosts/serves hundreds of terabytes for UK research centres.",
+          "source": "https://goodwright.com/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No verifiable funding round found in primary/press sources; EWOR fellowship mention in Atlas description has no source tying Flow.bio/Goodwright to an acceptance or amount, and generic fellowship terms are not encoded as a round.",
+          "source": "https://www.flow.bio/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flowcarbon is an American climate-finance company. It was founded to build market infrastructure for the voluntary carbon market by tokenising carbon credits on-chain (its Goddess Nature Token, backed one-to-one by certified credits); after that token launch was abandoned and buyers refunded, it pivoted to carbon project finance, private credit, project development and transferable renewable-energy tax credit solutions. In May 2022 it announced $70 million of combined venture funding and token-sale proceeds led by a16z crypto (a funding amount, not a valuation).",
@@ -105489,9 +105824,64 @@
         }
       ],
       "name": "Fluid (Instadapp)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://fluid.io"
+      "website": "https://fluid.io",
+      "funding_rounds": [
+        {
+          "id": "fluid-instadapp-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-10-01",
+          "amount_text": "$2.4 million",
+          "source": "https://www.coindesk.com/markets/2019/10/01/instadapp-defi-site-raises-24-million-from-prominent-crypto-investors",
+          "note": "Bare-$ $2.4m in press for India-based company kept as amount_text, not numericised.",
+          "lead_investors": [
+            "Pantera Capital"
+          ],
+          "participants": [
+            "Naval Ravikant",
+            "Balaji Srinivasan",
+            "Coinbase Ventures",
+            "IDEO CoLab",
+            "Robot Ventures",
+            "Loi Luu"
+          ]
+        },
+        {
+          "id": "fluid-instadapp-token-sale-2021",
+          "stage": "Token sale (strategic round)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-06-14",
+          "amount_text": "$10 million",
+          "source": "https://inc42.com/buzz/coinbase-backed-instadapp-raises-10-mn-funding-to-tap-rising-defi-wave/",
+          "note": "Press calls it strategic/token round (investors received INST governance tokens); databases label Series A. Bare-$ kept as amount_text; $12.4m cumulative total is not a round. Database-only later rounds excluded.",
+          "lead_investors": [
+            "Standard Crypto"
+          ],
+          "participants": [
+            "Andre Cronje",
+            "DeFi Alliance",
+            "LongHash Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Instadapp founded 2018 by Sowmay Jain and Samyak Jain; INST token renamed FLUID Dec 2024.",
+          "source": "https://inc42.com/buzz/coinbase-backed-instadapp-raises-10-mn-funding-to-tap-rising-defi-wave/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "DeFi Pulse ranked Instadapp 7th-largest DeFi entity with $4.5bn locked Jun 2021; Fluid later powers Jupiter Lend on Solana, ~$821m TVL late Nov 2026 per DefiLlama.",
+          "source": "https://www.coindaro.com/projects/fluid-instadapp-lending-dex-protocol/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flowhaven is a cloud-based licensing relationship management platform, built on Salesforce, for brands, licensors, licensees and licensing agencies. It centralises licensing agreements, product approvals, royalty management and analytics, replacing spreadsheet- and email-based workflows. The company closed a $16 million Series A in January 2021 led by Sapphire Sport, with Global Founders Capital and Icebreaker.vc participating, bringing total funding at the time to $21.5 million.",
@@ -106297,9 +106687,40 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Flyway Health",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://pear.vc/companies/",
-      "website": "https://flywayhealth.com"
+      "website": "https://flywayhealth.com",
+      "funding_rounds": [
+        {
+          "id": "flyway-health-early-stage",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.flywayhealth.com/",
+          "note": "Company site lists Greg Field, Pear VC and Vicus Ventures as backers; stage/date/amount undisclosed. Database-only $3M seed / $4M claims conflict and are excluded.",
+          "participants": [
+            "Greg Field",
+            "Pear VC",
+            "Vicus Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founder and CEO Andre Biehl; co-founder/CTO Taylan Aydin per aggregator listing (weaker source, Atlas previously listed Biehl only).",
+          "source": "https://fliarbi.com/companies/best-healthtech-companies-in-princeton/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Company site carries testimonials from Top 10 Pharma brand/insights leaders and advisors formerly at Novartis, Pfizer and Johnson & Johnson; Pear VC portfolio corroborates backing.",
+          "source": "https://pear.vc/companies/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Flywheel operates a cloud-based research data management platform for medical imaging and related biomedical data, used by pharmaceutical companies, academic medical centres and medical device makers. The platform ingests, curates and organises imaging data to common standards, automates processing and machine-learning pipelines, and supports secure collaboration and regulatory compliance. It originated in technology developed at Stanford University's Center for Cognitive and Neurobiological Imaging and is operated by Flywheel Exchange, LLC.",
