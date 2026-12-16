@@ -3482,6 +3482,31 @@ ADDED_NEWSROOMS = [
     {'id': 'factor-news',
      'name': 'Factor (energy pricing)',
      'url': 'https://www.usefactor.com/insights'},
+    # One-hundred-forty-third #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Factor House's blog index
+    # (factorhouse.io/blog/) is its dated
+    # first-party index, leading with 2 Dec
+    # and 23 Nov 2026 entries. Fair Supply's
+    # resources index (fairsupply.com/resources)
+    # is its dated first-party index, leading
+    # with 11 Dec and 3 Sep 2026 entries.
+    # Checked and not added: Factory
+    # Intelligence (no own-domain blog/news
+    # index found), FairClaims (ceased
+    # operations 27 Feb 2026, no dated index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'factor-house-news',
+     'name': 'Factor House',
+     'url': 'https://www.factorhouse.io/blog/'},
+    {'id': 'fair-supply-news',
+     'name': 'Fair Supply',
+     'url': 'https://www.fairsupply.com/resources'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
