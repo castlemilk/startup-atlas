@@ -91042,9 +91042,64 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Estimote",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://estimote.com"
+      "website": "https://estimote.com",
+      "funding_rounds": [
+        {
+          "id": "estimote-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-12-10",
+          "amount": 3100000,
+          "currency": "USD",
+          "source": "https://www.ycombinator.com/blog/ibeacon-pioneer-estimote-yc-s13-raises-3-dollars-dot-1m-from-innovation-endeavors-betaworks-bessemer",
+          "note": "$3.1M seed announced 10 Dec 2013; Y Combinator S13 backing preceded it (amount not stated in source, not encoded).",
+          "participants": [
+            "Innovation Endeavors",
+            "Betaworks",
+            "Bessemer Venture Partners",
+            "Birchmere Ventures",
+            "Valiant Capital Partners"
+          ]
+        },
+        {
+          "id": "estimote-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-01-15",
+          "amount": 10700000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/01/15/beacon-technology-company-estimote-raises-10-7-million-series-a/",
+          "note": "$10.7M Series A closed Jan 2016; database claims of $13.3M Series A / $16.4M total excluded as they conflict with contemporaneous press. Existing seed investors also participated (unnamed).",
+          "lead_investors": [
+            "Javelin Venture Partners"
+          ],
+          "participants": [
+            "Homebrew",
+            "Box Group",
+            "Digital Garage",
+            "Commerce Ventures",
+            "Josh McFarland"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Krakow, Poland in 2012 by Jakub Krzych and Łukasz Kostka; Steve Cheney was later described as co-founder in 2016 coverage.",
+          "source": "https://techcrunch.com/2013/07/16/estimote-creator-talks-about-building-an-os-for-the-physical-world/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Jan 2016 its indoor-location technology served 65% of the Fortune 100 and over 50,000 smaller developer customers, with 'many millions' in annual revenue and return-customer revenue up an average 40% quarter-on-quarter over 8 quarters to Q4 2015.",
+          "source": "https://techcrunch.com/2016/01/15/beacon-technology-company-estimote-raises-10-7-million-series-a/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Eternal was an NFT marketplace built on the Flow blockchain that let fans collect and trade 'moments' — video clips from Twitch streamers and gaming history — with creators receiving proceeds and royalties from sales. It was built by Los Angeles startup Zelos Gaming, a Y Combinator Winter 2020 company, and in September 2021 raised $4.5 million from backers including NFX, Mark Cuban, Coinbase Ventures, Gary Vaynerchuk, Dapper Labs and Arrington Capital. In October 2022 Eternal announced it would cease operations, citing strategic errors and adverse conditions in the NFT and gaming markets.",
@@ -91061,8 +91116,44 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Eternal (NFT marketplace)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.coinbase.com/ventures/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://www.coinbase.com/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "eternal-funding-round-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-09-28",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/09/28/mark-cuban-and-coinbase-back-eternal-an-nft-marketplace-for-trading-twitch-streamer-clips/",
+          "note": "$4.5M 'latest funding round' reported 28 Sep 2021 for Zelos Gaming's Eternal NFT marketplace on Dapper Labs' Flow; no stage or lead named. Prior Y Combinator backing amount undisclosed, not encoded. Not Eternal Ltd (Zomato/Blinkit parent).",
+          "participants": [
+            "NFX",
+            "Mark Cuban",
+            "Coinbase Ventures",
+            "Gary Vaynerchuk",
+            "Dapper Labs",
+            "Arrington Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Built by Zelos Gaming, co-founded by Jeffrey Tong (CEO) and Derek Chiang; Y Combinator Winter 2020 batch, Los Angeles, and YC now lists the company as acquired (acquirer/date/terms undisclosed).",
+          "source": "https://techcrunch.com/2021/09/28/mark-cuban-and-coinbase-back-eternal-an-nft-marketplace-for-trading-twitch-streamer-clips/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Marketplace for serialized Twitch streamer clips on Flow had done about $300,000 in transactions in summer 2021 (Cryptoslam via TechCrunch), focused on streamers in the top 0.05% of Twitch.",
+          "source": "https://techcrunch.com/2021/09/28/mark-cuban-and-coinbase-back-eternal-an-nft-marketplace-for-trading-twitch-streamer-clips/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Ethena is a synthetic dollar protocol built on Ethereum whose token, USDe, maintains a dollar peg through delta-neutral hedging — holding crypto collateral such as staked ether and bitcoin while shorting equivalent perpetual futures — rather than through fiat bank reserves; staking USDe yields sUSDe, a rewards-bearing 'Internet Bond' asset. Ethena Labs was founded in 2023 by Guy Young, a former Cerberus Capital investor, and raised a Dragonfly-led seed round in July 2023 followed by a $14 million seed extension in February 2024, in which Hashed participated, that the company said valued it at $300 million. USDe publicly launched in February 2024 and grew into one of the largest dollar tokens in crypto.",
@@ -91353,9 +91444,79 @@
       "hq_city": "Zurich",
       "hq_country": "Switzerland",
       "name": "EthonAI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.ethon.com"
+      "website": "https://www.ethon.com",
+      "funding_rounds": [
+        {
+          "id": "ethonai-pre-seed-2022",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2022-02-07",
+          "amount": 1200000,
+          "currency": "CHF",
+          "source": "https://www.startupticker.ch/en/news/chf-1-2-million-to-bring-ai-powered-quality-management-to-manufacturing",
+          "note": "CHF 1.2M pre-seed reported 7 Feb 2022; ETH Pioneer Fellowship grant preceded it (amount undisclosed, not encoded). Business angels also participated (unnamed).",
+          "lead_investors": [
+            "Wingman Ventures"
+          ],
+          "participants": [
+            "Acequia Capital"
+          ]
+        },
+        {
+          "id": "ethonai-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-02-14",
+          "amount": 6270000,
+          "currency": "CHF",
+          "source": "https://mtec.ethz.ch/news/dmtec-news/2023/02/ethonai.html",
+          "note": "CHF 6.27M seed reported 14 Feb 2023 by ETH Zurich; press also reported the same round as USD 6.8M — CHF figure encoded, USD is a conversion, not an increment.",
+          "lead_investors": [
+            "Earlybird Venture Capital",
+            "La Famiglia"
+          ],
+          "participants": [
+            "Wingman Ventures",
+            "Acequia Capital"
+          ]
+        },
+        {
+          "id": "ethonai-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-05-30",
+          "amount": 15000000,
+          "currency": "CHF",
+          "source": "https://www.ethon.com/articles/ethonai-closes-chf-15m-series-a-financing-round",
+          "note": "CHF 15M Series A announced 30 May 2024; Index Ventures/TechCrunch reported the same round as $16.5M — CHF figure encoded. Database claims of ~$17M excluded.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Earlybird",
+            "Founderful"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "ETH Zurich spin-off founded in 2021 by ETH PhD graduates Julian Senoner and Bernhard Kratzwald together with ETH Professor Torbjørn Netland.",
+          "source": "https://www.startupticker.ch/en/news/chf-1-2-million-to-bring-ai-powered-quality-management-to-manufacturing",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By the Feb 2023 seed it had over 20 staff and customers Siemens, Roche and Lindt & Sprüngli; by May 2024 Siemens (customer since foundation) was rolling its Manufacturing Analytics System out to further factories in Europe and the US.",
+          "source": "https://www.indexventures.com/perspectives/ethonai-series-a/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Ethos Technologies is a life insurance technology company whose online platform lets consumers apply for and buy life insurance in about ten minutes, using predictive analytics to underwrite most applicants without a medical exam, and also serves agents and carriers. Founded in San Francisco in 2016 by Peter Colis and Lingke Wang, it raised a $35 million Series B led by Accel in 2018, a $60 million Series C led by GV in 2019 and a $100 million investment from SoftBank in 2021. Ethos completed an initial public offering in January 2026, its shares priced at $19 and beginning to trade on the Nasdaq under the ticker LIFE, raising approximately $200 million.",
@@ -91759,9 +91920,47 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Euclid Power",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://designerfund.com/companies",
-      "website": "https://www.euclidpower.com"
+      "website": "https://www.euclidpower.com",
+      "funding_rounds": [
+        {
+          "id": "euclid-power-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-09-04",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250904996617/en/Euclid-raises-%2420M-Series-A-led-by-Venrock-to-accelerate-renewable-energy-projects-with-its-AI-driven-platform-and-services",
+          "note": "$20M Series A announced 4 Sep 2025 (some databases date it 5 Sep UTC). Existing investors participated, implying prior round(s); database-only Aug 2022 seed (Spero Ventures, undisclosed) excluded for lack of a primary/press source, so prior amount is not encoded.",
+          "lead_investors": [
+            "Venrock"
+          ],
+          "participants": [
+            "HSBC Asset Management",
+            "Spero Ventures",
+            "Toba Capital",
+            "Designer Fund",
+            "Commonweal Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2021 by Jacob Sandry (CEO), Ryan Guay and Brian DeMaio, energy-industry insiders formerly deploying renewables investments together.",
+          "source": "https://www.businesswire.com/news/home/20250904996617/en/Euclid-raises-%2420M-Series-A-led-by-Venrock-to-accelerate-renewable-energy-projects-with-its-AI-driven-platform-and-services",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Sep 2025 embedded in more than 1,000 US solar and storage projects, with over 12 GW onboarded and over $10B in renewable investments supported; clients include UBS, Catalyze and Apollo Global Management.",
+          "source": "https://www.businesswire.com/news/home/20250904996617/en/Euclid-raises-%2420M-Series-A-led-by-Venrock-to-accelerate-renewable-energy-projects-with-its-AI-driven-platform-and-services",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Euler Finance is a non-custodial DeFi lending protocol on Ethereum, built by London-based Euler Labs, that lets users lend and borrow a wide range of crypto assets through permissionless, risk-tiered markets; its second version is built on the modular Euler Vault Kit and the Ethereum Vault Connector. It raised an $800,000 seed round in 2020 led by Lemniscap, an $8 million Series A led by Paradigm in 2021, and a $32 million round in June 2022 led by Haun Ventures with Coinbase Ventures among the participants. In March 2023 the protocol was exploited for about $197 million, all recoverable funds were returned by the attacker within weeks, and the rebuilt Euler v2 launched in September 2024.",
@@ -91783,9 +91982,90 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Euler Finance",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.euler.finance"
+      "website": "https://www.euler.finance",
+      "funding_rounds": [
+        {
+          "id": "euler-finance-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-12-01",
+          "amount_text": "$800,000 (currency as reported)",
+          "source": "https://fintech.global/2021/08/31/paradigm-leads-8m-series-a-into-defi-lending-company-euler/",
+          "note": "Seed closed December 2020 (month only; announced date is first of month) for 10% of equity as reported; London-based Euler Labs, so bare $ kept as amount_text.",
+          "lead_investors": [
+            "Lemniscap"
+          ]
+        },
+        {
+          "id": "euler-finance-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-08-25",
+          "amount_text": "$8m (currency as reported)",
+          "source": "https://www.businesswire.com/news/home/20210825005642/en/DeFi-Lending-Protocol-Euler-Closes-8M-Series-A-Round-Led-By-Paradigm",
+          "note": "Company announcement from London; bare $ kept as amount_text for non-US company.",
+          "lead_investors": [
+            "Paradigm"
+          ],
+          "participants": [
+            "Lemniscap",
+            "Anthony Sassano",
+            "Ryan Sean Adams",
+            "Kain Warwick",
+            "Hasu"
+          ]
+        },
+        {
+          "id": "euler-finance-funding-round-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-06-07",
+          "amount_text": "$32m (currency as reported)",
+          "source": "https://www.coindesk.com/business/2022/06/07/katie-hauns-new-fund-leads-32m-round-in-lending-protocol-euler",
+          "note": "DAO treasury diversification round; press called it a funding round to diversify Euler DAO treasury, not Series B; database Series B/token-sale labels not adopted. Cumulative disclosed seed+A+this round = $40.8m as reported; bare $ kept as amount_text.",
+          "lead_investors": [
+            "Haun Ventures"
+          ],
+          "participants": [
+            "Variant",
+            "FTX Ventures",
+            "Coinbase Ventures",
+            "Jump Crypto",
+            "Jane Street",
+            "Uniswap Labs Ventures"
+          ]
+        },
+        {
+          "id": "euler-finance-strategic-2025",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-04-01",
+          "amount_text": "Undisclosed",
+          "source": "https://www.wintermute.com/insights/news/announcements/why-wintermute-ventures-invested-in-euler",
+          "note": "Undisclosed amount; announced April 2025 (month only; announced date is first of month).",
+          "lead_investors": [
+            "Wintermute Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founders Michael Bentley, Jack Prior and Doug Hoyte met at an Encode Club hackathon in summer 2020; Euler was incubated by Encode Club and announced its Series A from London in August 2021.",
+          "source": "https://www.businesswire.com/news/home/20210825005642/en/DeFi-Lending-Protocol-Euler-Closes-8M-Series-A-Round-Led-By-Paradigm",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Euler V2 launched September 2024 after a rebuild; Euler says deposits grew to over $4 billion within a year of V2 launch.",
+          "source": "https://www.euler.finance/blog/euler-q1-2026",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Evariant was a healthcare consumer and physician engagement company whose SaaS platform combined healthcare CRM, marketing automation, data integration and analytics to help hospitals and health systems acquire and retain patients, grow service lines and improve network utilisation. Founded in Connecticut in 2008, it raised a $42.3 million Series C in 2015 led by Goldman Sachs with Lightspeed Venture Partners among the participants. Healthgrades acquired Evariant in January 2020 on undisclosed terms, with Evariant shareholders retaining a minority stake in the combined company.",
@@ -91803,8 +92083,123 @@
       "hq_city": "Farmington",
       "hq_country": "United States",
       "name": "Evariant",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "evariant-series-a-2011",
+          "stage": "Series A (first institutional round)",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-11-21",
+          "amount": 5300000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/evariant-receives-first-round-of-funding-134238783.html",
+          "note": "Company release called it first institutional funding of $5.3-million USD; later press calls it Series A.",
+          "lead_investors": [
+            "Health Enterprise Partners"
+          ]
+        },
+        {
+          "id": "evariant-secondary-2012",
+          "stage": "Secondary (founder stock redemption)",
+          "stage_normalised": "Secondary",
+          "announced_on": "2012-05-18",
+          "amount": 2638161,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1535895/0001535895-12-000001.txt",
+          "note": "Form D: proceeds used to redeem common stock held by founders Moschella and Grant; first sale 2012-05-18, not new operating capital."
+        },
+        {
+          "id": "evariant-debt-2014",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "announced_on": "2014-02-24",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1535895/0001535895-14-000001.txt",
+          "note": "Form D debt offering: $1.5m sold of $2m offering, first sale 2014-02-24; later filings show promissory notes converted into Series B/C, so do not double-count converted portions as new cash."
+        },
+        {
+          "id": "evariant-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-05-01",
+          "amount": 18300000,
+          "currency": "USD",
+          "source": "https://strictlyvc.com/2014/05/07/strictlyvc-may-5-2014/",
+          "note": "May 2014 (month only; announced date is first of month). Form D shows $16,512,184 cash offering plus $1,783,575 converted promissory notes, totalling about $18.3m.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Dignity Health",
+            "Salesforce",
+            "Health Enterprise Partners"
+          ]
+        },
+        {
+          "id": "evariant-series-c-2015",
+          "stage": "Series C (initial close)",
+          "stage_normalised": "Series C",
+          "announced_on": "2015-12-02",
+          "amount": 42300000,
+          "currency": "USD",
+          "source": "https://medcitynews.com/2015/12/health-it-evariant/",
+          "note": "Initial close; press said round brought total venture capital to about $70m at announcement.",
+          "lead_investors": [
+            "Goldman Sachs"
+          ],
+          "participants": [
+            "Health Enterprise Partners",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "evariant-series-c-extension-2017",
+          "stage": "Series C extension (additional closes to filing total)",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-03-27",
+          "amount": 21231310,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1535895/0001535895-17-000002.txt",
+          "note": "Increment only: Form D/A filed 2017-03-27 shows $63,531,310 total amount sold for the Series C offering (first sale 2015-11-09), i.e. $21,231,310 above the $42.3m initial close; filing clarifies $54,696,146.70 new cash and $8,835,164.01 converted promissory notes across the whole offering. May 2016 undisclosed McKesson/Salesforce addition is folded into this increment, not double-counted.",
+          "participants": [
+            "McKesson Ventures",
+            "Salesforce Ventures",
+            "Goldman Sachs",
+            "Health Enterprise Partners",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "evariant-acquisition-2020",
+          "stage": "Acquisition (Healthgrades)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2020-01-07",
+          "amount_text": "Undisclosed",
+          "source": "https://www.healthgrades.com/about/press-room/healthgrades-acquires-evariant",
+          "note": "Terms not disclosed; Evariant shareholders retained a minority stake in the combined company. Database totals around $89.8m-$98.8m excluded as database-only.",
+          "lead_investors": [
+            "Healthgrades"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded October 2008; led by co-founders Bill Moschella, CEO, and Rob Grant, EVP, at its 2011 first institutional round.",
+          "source": "https://www.prnewswire.com/news-releases/evariant-receives-first-round-of-funding-134238783.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By May 2016 Evariant said clients included six of the top ten US health systems and more than 600 hospitals.",
+          "source": "https://vcnewsdaily.com/evariant/venture-capital-funding/blmbzsrcsl",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Eve is an AI platform for plaintiff law firms that automates casework across the life of a case — intake, medical chronologies, demand letters, complaints, discovery and trial preparation — now positioned as EveOS, an AI operating system for plaintiff firms. The company (legally Butler Labs, Inc.) emerged from stealth in October 2023 with a $14 million seed round led by Lightspeed Venture Partners and Menlo Ventures, raised a $47 million Series A led by Andreessen Horowitz in January 2025, and closed a $103 million Series B led by Spark Capital in September 2025 that the company announced valued it above $1 billion, taking total funding to about $164 million.",
@@ -91826,9 +92221,76 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Eve",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.eve.legal"
+      "website": "https://www.eve.legal",
+      "funding_rounds": [
+        {
+          "id": "eve-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-10-25",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eve-unveils-industry-first-personalized-ai-assistant-to-transform-the-law-profession-301967218.html?tc=eml_cleartimey",
+          "note": "Eve (eve.legal, plaintiff-law AI; not Eve.com cosmetics) emerged from stealth with this seed.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Menlo Ventures"
+          ]
+        },
+        {
+          "id": "eve-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-01-16",
+          "amount": 47000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eve-secures-47-million-to-fuel-era-of-ai-native-law-firms-302353165.html",
+          "note": "Company release; cumulative disclosed funding after this round was $61m including seed.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Menlo Ventures"
+          ]
+        },
+        {
+          "id": "eve-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-09-30",
+          "amount": 103000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/eve-raises-103-million-at-1-billion-valuation-to-help-plaintiff-firms-deliver-justice-through-ai-transformation-302570807.html",
+          "note": "At over $1 billion valuation; cumulative disclosed seed+A+B = $164m.",
+          "lead_investors": [
+            "Spark Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Lightspeed Venture Partners",
+            "Menlo Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jay Madheswaran is founder and CEO (previously Lightspeed Venture Partners, Facebook and Rubrik), Matt Noe is co-founder and CPO, and David Zeng is co-founder and chief architect/head of engineering.",
+          "source": "https://www.eve.legal/company",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Series B in September 2025 Eve said it served over 450 plaintiff law firms, having added over 350 firms in the eight months since Series A.",
+          "source": "https://www.prnewswire.com/news-releases/eve-raises-103-million-at-1-billion-valuation-to-help-plaintiff-firms-deliver-justice-through-ai-transformation-302570807.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Eve.com was an online retailer of prestige cosmetics and beauty products, widely described as the first major online cosmetics retailer, which convinced brands that had refused web distribution to sell online and paired its storefront with editorial content. Founded in San Francisco in 1998, it raised about $26 million in venture capital over three rounds, with Lightspeed Venture Partners among its backers, and reached about $10 million in first-year sales. The founders sold the company to Idealab in 2000 for a reported $110 million; Idealab shut Eve.com down in October 2000 during the dot-com collapse, and the brand and customer list were subsequently sold to Sephora.",
@@ -91846,8 +92308,87 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Eve.com",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "eve-com-seed-1998",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 200000,
+          "currency": "USD",
+          "source": "https://www.internetnews.com/it-management/eve-com-looking-out-for-serpents-in-the-online-beauty-market/",
+          "note": "Initial seed financing from Idealab; exact date not reported (company founded November 1998), so no announced date. Historical prestige-cosmetics retailer, not eve.legal.",
+          "lead_investors": [
+            "Idealab"
+          ]
+        },
+        {
+          "id": "eve-com-series-c-1999",
+          "stage": "Series C (first close, third round)",
+          "stage_normalised": "Series C",
+          "announced_on": "1999-08-01",
+          "amount": 17500000,
+          "currency": "USD",
+          "source": "https://www.internetnews.com/it-management/eve-com-looking-out-for-serpents-in-the-online-beauty-market/",
+          "note": "Reported August 1999 as closed earlier that month (month only; announced date is first of month; another trade report said July). Prior Series A/B amounts were not separately verifiable in primary/press sources and seed plus Series C closes sum to the reported $28.7m total, so no A/B amounts invented.",
+          "lead_investors": [
+            "Weiss, Peck & Greer"
+          ],
+          "participants": [
+            "Charter Venture Capital",
+            "Menlo Ventures",
+            "Idealab"
+          ]
+        },
+        {
+          "id": "eve-com-series-c-second-close-1999",
+          "stage": "Series C (second close)",
+          "stage_normalised": "Series C",
+          "announced_on": "1999-10-13",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.internetnews.com/it-management/new-d-c-incubator-born-onvia-eve-imandi-get-major-cash/",
+          "note": "Additional $11m investment from Crosslink Capital in second close of Series C, bringing reported total financing to $28.7m.",
+          "lead_investors": [
+            "Crosslink Capital"
+          ],
+          "participants": [
+            "Idealab",
+            "Menlo Ventures",
+            "Charter Venture Capital",
+            "Weiss, Peck & Greer"
+          ]
+        },
+        {
+          "id": "eve-com-acquisition-2000",
+          "stage": "Acquisition (Idealab controlling interest)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2000-04-20",
+          "amount_text": "Undisclosed",
+          "source": "https://www.internetnews.com/it-management/idealab-hatchling-comes-home-to-roost/",
+          "note": "Idealab raised its minority stake to a controlling interest in April 2000, terms n/a in contemporaneous press; database/secondary $110m sale price excluded for lack of primary/contemporaneous press terms.",
+          "lead_investors": [
+            "Idealab"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded November 1998 by Varsha Rao and Mariam Naficy; by August 1999 they had signed exclusive web deals with more than 60 prestige cosmetics manufacturers.",
+          "source": "https://www.internetnews.com/it-management/eve-com-looking-out-for-serpents-in-the-online-beauty-market/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched June 1999; in October 2000 it shut down and planned to lay off most of its 164 employees, saying it had delivered orders profitably for five consecutive months but lacked capital to reach sufficient operating scale.",
+          "source": "https://www.computerworld.com/article/1352023/more-online-retailers-face-the-music.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Even was a financial-health platform for hourly workers that smoothed variable pay into a steady, predictable income, combining earned wage access (later branded Instapay) with budgeting and savings tools, sold to employers as a subscription benefit. It partnered with Walmart in 2017 to offer the service to the retailer's U.S. associates and raised about $52 million in total, including a $40 million Series B led by Khosla Ventures in 2018, with Slow Ventures and Valar Ventures among its backers. In January 2022 Hazel, Walmart's fintech venture with Ribbit Capital, agreed to acquire Even and ONE Finance; the combined business took the ONE name (now OnePay), and the standalone Even brand was subsequently retired.",
@@ -91873,8 +92414,140 @@
       "hq_city": "Oakland",
       "hq_country": "United States",
       "name": "Even (earned wage access)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "even-earned-wage-access-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2015-01-05",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/01/05/keith-rabois-leads-1-5-million-round-for-even-an-interest-free-mobile-alternative-to-payday-loans/",
+          "note": "Seed led by Keith Rabois of Khosla Ventures. Later Global Venturing reporting put total 2015 seed funding at $3m including Qualcomm Ventures, implying a further tranche not separately verified in primary/press sources; only the announced $1.5m is encoded.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Homebrew",
+            "Kevin Systrom",
+            "Mike Krieger",
+            "Michelle Wilson",
+            "David Tisch",
+            "Adam Rothenberg",
+            "Sam Lessin",
+            "Slow Ventures",
+            "Red Swan",
+            "Andrew Fine",
+            "Zach Brock",
+            "Joe Ziemer",
+            "Andrew Kortina"
+          ]
+        },
+        {
+          "id": "even-earned-wage-access-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-04-14",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2016/04/14/qualcomm-likes-the-odds-for-even-investment/",
+          "note": "Series A reported by Fortune via Global Venturing.",
+          "lead_investors": [
+            "Valar Ventures"
+          ],
+          "participants": [
+            "Qualcomm Ventures",
+            "Camp One Ventures",
+            "Homebrew",
+            "Allen & Company",
+            "BoxGroup",
+            "Keith Rabois",
+            "David Tisch",
+            "Henry Kravis",
+            "Bob Jain"
+          ]
+        },
+        {
+          "id": "even-earned-wage-access-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-07-19",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/07/19/even-raises-40m-to-transform-the-working-class-to-the-savings-class/",
+          "note": "Cumulative raised reported as $50.5m after this round, consistent with $1.5m seed + $9m Series A + $40m Series B and conflicting with later $3m-seed/$52m-total reports.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Valar Ventures",
+            "Allen & Company",
+            "Harrison Metal",
+            "SV Angel",
+            "Silicon Valley Bank",
+            "Bull City Venture Partners"
+          ]
+        },
+        {
+          "id": "even-earned-wage-access-funding-round-2019",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-01-10",
+          "amount_text": "Undisclosed",
+          "source": "https://siliconangle.com/2019/01/10/box-ceo-aaron-levie-invests-financial-wellness-startup-even/",
+          "note": "Undisclosed-size funding round in which Box CEO Aaron Levie joined as an investor; amount not revealed.",
+          "participants": [
+            "Aaron Levie"
+          ]
+        },
+        {
+          "id": "even-earned-wage-access-strategic-2020",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-06-18",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/backing-the-american-workforce-paypal-valar-ventures-founders-fund-and-more-invest-in-even-301079446.html",
+          "note": "Strategic investment round; amount undisclosed in the company announcement.",
+          "participants": [
+            "PayPal Ventures",
+            "Valar Ventures",
+            "Founders Fund",
+            "Marc Benioff"
+          ]
+        },
+        {
+          "id": "even-earned-wage-access-acquisition-2022",
+          "stage": "Acquisition (Hazel)",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2022-01-26",
+          "amount_text": "Undisclosed",
+          "source": "https://corporate.walmart.com/content/corporate/en_us//news/2022/01/26/hazel-announces-definitive-merger-agreements-with-even-and-one-to-build-a-business-that-empowers-consumers-to-improve-their-financial-lives.html",
+          "note": "Hazel, the Walmart/Ribbit Capital fintech venture, agreed to acquire Even and ONE; combined business to operate as ONE, expected to close H1 2022. Financial terms undisclosed; the $250m-plus cited was combined-company balance-sheet cash, not the Even purchase price.",
+          "participants": [
+            "Hazel",
+            "Walmart",
+            "Ribbit Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founding team reported in January 2015 comprised Jon Schlossberg (previously Bonobos), Ryan Gomba (previously Instagram), Cem Kent (previously Taykey) and Quinten Farmer (previously The Open Loans Project); Schlossberg was co-founder/CEO.",
+          "source": "https://techcrunch.com/2015/01/05/keith-rabois-leads-1-5-million-round-for-even-an-interest-free-mobile-alternative-to-payday-loans/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By June 2020 Even had more than 500,000 monthly active users, over 50% using the app daily; it was offered free to more than 1.5 million Walmart associates and was Walmart's third most-used benefit behind healthcare and 401(k), with users saving over $10m in aggregate since the 2019 savings feature launch.",
+          "source": "https://www.prnewswire.com/news-releases/backing-the-american-workforce-paypal-valar-ventures-founders-fund-and-more-invest-in-even-301079446.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Eventbrite is a global self-service event management and ticketing platform that lets organizers create event pages, sell tickets and registrations and manage attendance, while consumers discover events through its marketplace. Founded in San Francisco in 2006, the company went public on the New York Stock Exchange in September 2018 under the ticker EB, having been backed early on by investors including SV Angel. In December 2025 Eventbrite agreed to be taken private by Bending Spoons in an all-cash transaction valued at approximately $500 million; the deal closed in March 2026 and Eventbrite was delisted.",
@@ -92080,9 +92753,76 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Eventus",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.eventus.com"
+      "website": "https://www.eventus.com",
+      "funding_rounds": [
+        {
+          "id": "eventus-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-02-19",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://www.eventus.com/cat-press-and-news/series-a-funding-round/",
+          "note": "Growth-capital Series A. Company later reported $48.5m raised to date after the Series B, implying about $8m raised before this Series A in rounds not separately announced in primary sources; those earlier amounts are not encoded.",
+          "lead_investors": [
+            "Jump Capital",
+            "LiveOak Venture Partners"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Chimera Securities"
+          ]
+        },
+        {
+          "id": "eventus-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-09-08",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.eventus.com/cat-press-and-news/eventus-closes-on-30-million-series-b-funding-round/",
+          "note": "Cumulative raised reported as $48.5m including the $10.5m Series A.",
+          "lead_investors": [
+            "Centana Growth Partners"
+          ],
+          "participants": [
+            "DRW VC",
+            "CMT Digital",
+            "Jump Capital",
+            "LiveOak Venture Partners"
+          ]
+        },
+        {
+          "id": "eventus-majority-investment-2026",
+          "stage": "Growth (majority investment, Terminus Capital Partners)",
+          "stage_normalised": "Growth",
+          "announced_on": "2026-02-26",
+          "amount_text": "Undisclosed",
+          "source": "https://www.eventus.com/cat-press-and-news/terminus-capital-partners-makes-majority-investment-in-eventus-fueling-firms-continued-global-growth-as-leading-trade-surveillance-market-risk-solutions-provider/",
+          "note": "Terminus Capital Partners made a majority investment; terms undisclosed. Brand, leadership and staff to remain.",
+          "lead_investors": [
+            "Terminus Capital Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Travis Schwab founded Eventus Systems in 2014 while CEO/chief compliance officer of RGM Securities; some databases list 2015 as the founding year. Schwab remained CEO through the 2026 Terminus majority investment.",
+          "source": "https://fintech.global/2021/12/08/why-eventus-systems-is-a-trade-surveillance-pioneer/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By September 2021 Eventus had nearly quadrupled staff since its February 2020 Series A, described itself as the leading trade-surveillance solution for major digital-asset exchanges, and had earned 15 global awards/honours since late 2018 for its Validus platform; by February 2026 it reported nearly 50 awards over seven years.",
+          "source": "https://www.eventus.com/cat-press-and-news/eventus-closes-on-30-million-series-b-funding-round/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "EvenUp is a legal AI platform for personal injury law firms, automating work from intake and treatment tracking through demand drafting, medical chronologies and case analytics as its Claims Intelligence Platform. Founded in San Francisco in 2019, it raised a $50.5 million Series B led by Bessemer Venture Partners in June 2023 and a Series C led by Lightspeed Venture Partners later that year, followed by a $135 million Series D led by Bain Capital Ventures in October 2024. In October 2025 it raised a $150 million Series E led by Bessemer Venture Partners at a valuation above $2 billion, taking total funding to about $385 million.",
@@ -92244,9 +92984,47 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Ever.green",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://designerfund.com/companies",
-      "website": "https://ever.green"
+      "website": "https://ever.green",
+      "funding_rounds": [
+        {
+          "id": "ever-green-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-03-27",
+          "amount": 6100000,
+          "currency": "USD",
+          "source": "https://ever.green/insight/evergreen-seed-funding",
+          "note": "Seed round for Evergreen Renewables Inc. (Ever.green), a Pioneer Square Labs spinout. Database claims of $5.7m (Dealroom/FundedIQ) conflict with the company's announced $6.1m and are excluded.",
+          "lead_investors": [
+            "Designer Fund",
+            "PSL Ventures"
+          ],
+          "participants": [
+            "Baker Tilly",
+            "Fin Capital",
+            "City Light Capital",
+            "Climate Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Seattle in 2021 by Cris Eugster (CEO, formerly COO of CPS Energy) and Michael Leggett (CPO, formerly CPO of Nori and design/product lead at Facebook and Google), as a spinout of Pioneer Square Labs.",
+          "source": "https://ever.green/insight/evergreen-seed-funding",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "In April 2026 Ever.green announced completion of Baron Solar, a 5 MW project in Anson County, North Carolina, after eight Microsoft suppliers signed long-term High-Impact REC contracts through its marketplace to help the project reach financial close.",
+          "source": "https://ever.green/insight/microsoft-suppliers-new-solar-rural-north-carolina",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Everesteer is a London-based, agent-native prediction tournament platform on which quantitative researchers and AI agents train models on obfuscated financial datasets to forecast market returns. It runs a daily tournament in which participants build a model, submit forecasts and are scored on realised market outcomes, and top-performing models go on to drive a real hedge fund. Everesteer was founded by the team behind EverestQuant, a London multi-strategy quantitative hedge fund, and also runs hackathon events in cities including London, Budapest, New York and San Francisco.",
@@ -92259,9 +93037,32 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Everesteer",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://btv.vc/partnerships",
-      "website": "https://everesteer.ai"
+      "website": "https://everesteer.ai",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founder is Marton Peter Price, also founder of EverestQuant; Everesteer was founded by the EverestQuant team, a London-based multi-strategy quant hedge fund with circa $130m AUM, operating across a London HQ and Budapest quant research office.",
+          "source": "https://www.tech-week.com/calendar/sf/events/everesteer-x-ramp-hedge-fund-hackathon-b704e408-bd89-4732-93cb-6f62e2429c4e?src=mcp",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By 5 December 2026 its hedge-fund hackathon series had produced 11,065 models and 33,401 validation runs from 550+ participants across 9 hackathons in Budapest, London, New York, San Francisco and Nottingham.",
+          "source": "https://www.linkedin.com/posts/everesteer_friday-in-nottingham-took-our-hedge-fund-activity-7535058424846282752-2puR",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No verifiable round encoded: PitchBook lists one completed early-stage VC deal with Better Tomorrow Ventures and Day One Capital as minority investors but gives no date or amount, and no primary (company/investor) or reputable-press announcement of a round was found.",
+          "source": "https://pitchbook.com/profiles/company/1615639-24",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Everlab is an Australian preventive-health company building a platform that combines diagnostics, clinician-led care, specialist access, prescriptions, wearable data and AI-powered insights into a single longitudinal health record. Founded in Melbourne, it has completed more than 40,000 consultations for over 20,000 patients and also runs preventive-health programmes for corporate clients. Everlab raised an oversubscribed AU$65 million Series A in June 2026 led by Airtree Ventures, following a US$15 million seed round led by Left Lane Capital.",
