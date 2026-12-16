@@ -3254,6 +3254,33 @@ ADDED_NEWSROOMS = [
      'url': 'https://www.eliseai.com/blog'},
     {'id': 'emburse-news', 'name': 'Emburse',
      'url': 'https://www.emburse.com/blog'},
+    # One-hundred-thirty-fourth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Enclave's blog (enclave.ai/blog) is its
+    # dated first-party index, leading with
+    # 9 Dec, 8 Dec and 6 Dec 2026 company and
+    # news posts. Endor Labs' blog
+    # (endorlabs.com/blog) is its dated
+    # first-party index, leading with 9 Nov,
+    # 6 Nov and 5 Nov 2026 entries. Checked
+    # and not added: EmCasa (blog index empty,
+    # no entries), Empathy (undated blog
+    # index), Employment Hero (undated HR
+    # guide blog), Enable (undated resources
+    # hub), Enam Inc (no blog index),
+    # Endaoment (no blog index; /blog serves
+    # the app shell), Endowus (no /blog index,
+    # 404).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'enclave-news', 'name': 'Enclave',
+     'url': 'https://enclave.ai/blog'},
+    {'id': 'endor-labs-news', 'name': 'Endor Labs',
+     'url': 'https://www.endorlabs.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
