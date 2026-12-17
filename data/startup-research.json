@@ -26264,9 +26264,87 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "A-Alpha Bio",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://www.aalphabio.com"
+      "website": "https://www.aalphabio.com",
+      "funding_rounds": [
+        {
+          "id": "a-alpha-bio-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2800000,
+          "currency": "USD",
+          "source": "https://www.vcbeathealth.com/article/46844",
+          "note": "$2.8m seed led by OS Fund, with AME Cloud Ventures, Boom Capital, Madrona Venture Group, Sahsen Ventures and the Washington Research Foundation participating, to develop the AlphaSeq platform; reported Sep 2019, with coverage differing on the exact day, so no announced date is encoded.",
+          "lead_investors": [
+            "OS Fund"
+          ],
+          "participants": [
+            "AME Cloud Ventures",
+            "Boom Capital",
+            "Madrona Venture Group",
+            "Sahsen Ventures",
+            "Washington Research Foundation"
+          ]
+        },
+        {
+          "id": "a-alpha-bio-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-09-08",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prweb.com/releases/a-alpha-bio-secures-20m-series-a-financing-to-accelerate-drug-discovery-by-measuring-protein-protein-interactions-at-scale-823597773.html",
+          "note": "$20m Series A led by Madrona Venture Group with Perceptive Advisors' Perceptive Xontogeny Venture Fund (PXV Fund) and Lux Capital participating, to build a production laboratory and the largest database of protein-interaction measurements.",
+          "lead_investors": [
+            "Madrona Venture Group"
+          ],
+          "participants": [
+            "Perceptive Xontogeny Venture Fund",
+            "Lux Capital"
+          ]
+        },
+        {
+          "id": "a-alpha-bio-series-a2-2023",
+          "stage": "Series A2",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-07-25",
+          "amount": 22400000,
+          "currency": "USD",
+          "source": "https://www.aalphabio.com/static/c21c120bc2350d246bb86ec61d3f1833/TRreprint07-25-23-1.pdf",
+          "note": "$22.4m Series A2 (a Series A extension) led by existing investor Perceptive Xontogeny Ventures, joined by Madrona Venture Group and other existing investors, with Breakout Ventures as a new investor; the company said total funding reached $51m including non-dilutive support.",
+          "lead_investors": [
+            "Perceptive Xontogeny Ventures"
+          ],
+          "participants": [
+            "Madrona Venture Group",
+            "Breakout Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Seattle in 2017 and spun out of the University of Washington's Institute for Protein Design and Center for Synthetic Biology; co-founded by UW Bioengineering alumni David Younger (CEO) and Randolph Lopez.",
+          "source": "https://bioe.uw.edu/a-alpha-bio-wins-620k-nsf-grant-builds-on-2-8-million-in-seed-funding/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AlphaSeq uses genetically engineered yeast cells to measure millions of protein-protein interactions at once for pharmaceutical partners, with the AlphaBind machine-learning platform predicting interactions to support drug discovery.",
+          "source": "https://www.prweb.com/releases/a-alpha-bio-secures-20m-series-a-financing-to-accelerate-drug-discovery-by-measuring-protein-protein-interactions-at-scale-823597773.html",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Grew from 13 employees at its 2021 Series A to 45 by the July 2023 Series A2, which took total funding to $51m including grants from the Gates Foundation, NSF and the US Department of Defense.",
+          "source": "https://www.geekwire.com/2023/a-alpha-bio-raises-22-4m-for-protein-discovery-platform-amid-surge-in-biological-data-demand/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Social and midcore game studio behind Lucky Train, Lucky Space and Solstice Arena; acquired by Zynga in September 2012.",
@@ -26284,8 +26362,57 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "A Bit Lucky",
-      "reviewed_at": "2026-12-05",
-      "source": "https://lererhippeau.com/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://lererhippeau.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "a-bit-lucky-nexon-2011",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://gamesbeat.com/chasing-more-engaged-users-zynga-acquires-mid-core-social-game-startup-a-bit-lucky/",
+          "note": "$5m raised from Asian online gaming firm Nexon in March 2011; GamesBeat states no stage label, so none is encoded. An earlier $2.6m angel raise is mentioned in the same coverage without a separate verifiable round announcement, so it is noted here rather than encoded separately.",
+          "participants": [
+            "Nexon"
+          ]
+        },
+        {
+          "id": "a-bit-lucky-acquisition-zynga-2012",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2012-09-17",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2012/09/17/zynga-acquisition-a-bit-lucky/",
+          "note": "Acquired by Zynga on 17 Sep 2012 for undisclosed terms; all 20-plus employees joined Zynga San Francisco to continue developing Solstice Arena. A Bloomberg report of a $20-25m price was not confirmed by either company and is not encoded as an amount.",
+          "participants": [
+            "Zynga"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Mateo, California in 2009 by Frederic Descamps and Jordan Maynard, who met at Trion Worlds and assembled a team of about 20 game and internet veterans.",
+          "source": "https://startupintros.com/orgs/a-bit-lucky",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Built high-quality multiplayer social games for Facebook, notably Lucky Train and Lucky Space, then shut those titles down to focus on Solstice Arena, a Unity-based real-time multiplayer game for PC, tablets and phones.",
+          "source": "https://www.gamedeveloper.com/business/zynga-acquires-a-bit-lucky-to-tap-into-mid-core-social-games",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Lucky Train was one of the highest-rated games on Facebook and reached more than 1.5 million users; backers included Nexon, Accel Partners' seed fund, Blumberg Capital, SV Angel, Founder Collective and Felicis Ventures before the Zynga acquisition.",
+          "source": "https://blumbergcapital.com/portfolio-companies/a-bit-lucky/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Early-stage venture capital firm (A.Capital Ventures) investing in consumer, enterprise and crypto companies at seed and Series A.",
@@ -26299,9 +26426,32 @@
       "hq_city": "Menlo Park",
       "hq_country": "United States",
       "name": "A.Capital",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://acapital.com"
+      "website": "https://acapital.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2014 by Ronny Conway, a former early Andreessen Horowitz partner who led its seed and early-stage investing; General Partners include Ramu Arunachalam and Kartik Talwar (crypto). No company funding round is encoded: A.Capital is a venture firm, and its fund closes are capital it manages, not rounds raised by an operating company.",
+          "source": "https://fundraisingfox.com/investors/a-capital-ventures",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Early-stage venture capital firm in Menlo Park / San Francisco investing at pre-seed to Series A in AI-first and crypto-first companies across consumer, enterprise and crypto, without imposing traditional ownership thresholds or board seats.",
+          "source": "https://akta.pro/company-profiles/0002uba/a-capital-ventures",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Closed its fifth fund, the AI-focused Fund V, at $180 million in November 2025; its portfolio spans more than 110 companies across consumer, crypto and enterprise.",
+          "source": "https://akta.pro/company-profiles/0002uba/a-capital-ventures",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Deep-technology company building the RNA control layer for biology, programming cells to grow stable, functional microvasculature to overcome a primary bottleneck in regenerative medicine; selected for STATION F's Future 40 in 2025.",
@@ -26315,9 +26465,32 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "A51",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://stationf.co/news/future40-2025",
-      "website": "https://a51tx.com"
+      "website": "https://a51tx.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Paris company founded in 2025 through Entrepreneurs First; co-founders are Marina Katava (CEO) and Viktor Zahoransky (CTO), incubated at PC'UP (ESPCI Paris-PSL). France Biotech lists pre-seed financing from Entrepreneurs First with no amount stated, and no verifiable priced round was found, so no round is encoded and EF's standard terms are not imputed.",
+          "source": "https://biobase.whitefordresearch.com/companies/a51",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Building programmable RNA logic as a control layer for biology: programming cells to grow stable, functional microvasculature, framed as a primary bottleneck in regenerative medicine. No named therapeutic candidate or clinical programme has been publicly detailed.",
+          "source": "https://biobase.whitefordresearch.com/companies/a51",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Joined the PC'UP deep-tech incubator and moved into space at the Institut Pierre-Gilles de Gennes in Paris; presented as an active, early platform company with no disclosed customers, pricing or commercialisation arrangements.",
+          "source": "https://biobase.whitefordresearch.com/companies/a51",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Designs and mass-manufactures small sodium-cooled nuclear reactors in a factory, grouped into 50 MWe Aalo Pod power plants purpose-built to power AI data centres.",
@@ -26335,9 +26508,95 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Aalo Atomics",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://vcinfo.io/investors/denver-ventures",
-      "website": "https://aalo.com"
+      "website": "https://aalo.com",
+      "funding_rounds": [
+        {
+          "id": "aalo-atomics-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 6260000,
+          "currency": "USD",
+          "source": "https://sacra.com/c/aalo-atomics/",
+          "note": "$6.26m seed led by Fifty Years (50Y) in 2023, the company's first round; Aalo's own Series A announcement confirms the $6.26m seed figure. Coverage differs on an exact April day, so no announced date is encoded.",
+          "lead_investors": [
+            "Fifty Years"
+          ]
+        },
+        {
+          "id": "aalo-atomics-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-08-14",
+          "amount": 27000000,
+          "currency": "USD",
+          "source": "https://www.earth.vc/post/earth-vc-backs-aalo-atomics",
+          "note": "$27m Series A led by Fifty Years (50Y) and Valor Equity Partners, with Harpoon Ventures, Alumni Ventures and Preston Werner among participants; announced 14 Aug 2024 after closing the previous month, following completion of the Aalo-1 conceptual design.",
+          "lead_investors": [
+            "Fifty Years",
+            "Valor Equity Partners"
+          ],
+          "participants": [
+            "Harpoon Ventures",
+            "Alumni Ventures",
+            "Preston Werner",
+            "Earth Venture Capital"
+          ]
+        },
+        {
+          "id": "aalo-atomics-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-08-19",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.aalo.com/post/aalo-closes-100m-series-b",
+          "note": "$100m Series B led by Valor Equity Partners to build the first Aalo-X nuclear plant, taking total funding to more than $136m.",
+          "lead_investors": [
+            "Valor Equity Partners"
+          ],
+          "participants": [
+            "Fine Structure Ventures",
+            "Hitachi Ventures",
+            "NRG Energy",
+            "Vamos Ventures",
+            "Tishman Speyer",
+            "Kindred Ventures",
+            "50Y",
+            "Harpoon Ventures",
+            "Crescent Enterprises",
+            "Crosscut",
+            "Alumni Ventures",
+            "MCJ",
+            "Gaingels",
+            "Nucleation Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Austin, Texas in late 2022 by Matt Loszak (CEO); Yasir Arafat, who led the MARVEL microreactor programme at Idaho National Laboratory, joined as CTO in October 2023.",
+          "source": "https://www.teardown.ai/companies/aalo-atomics",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Designs fully modular, factory-built sodium-cooled reactors grouped into the Aalo Pod, a 50 MWe extra-modular reactor (XMR) power plant purpose-built to power AI data centres behind the meter.",
+          "source": "https://www.businesswire.com/news/home/20250820559252/en/Aalo-Atomics-Secures-%24100-Million-in-Series-B-Funding-to-Build-Modular-Nuclear-Plants-Purpose-Built-for-Powering-AI-Data-Centers",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Completed its first full-scale non-nuclear prototype in 2025 and planned to grow from about 60 to more than 120 employees after the Series B, targeting construction of the Aalo-X reactor at Idaho National Laboratory with zero-power criticality in summer 2026.",
+          "source": "https://www.businesswire.com/news/home/20250820559252/en/Aalo-Atomics-Secures-%24100-Million-in-Series-B-Funding-to-Build-Modular-Nuclear-Plants-Purpose-Built-for-Powering-AI-Data-Centers",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Digital health and fitness platform offering audio and video-guided workouts led by certified trainers through a subscription app. Aaptiv's assets were acquired by PEAR Health Labs in 2023, and the service continues under PEAR.",
@@ -26355,14 +26614,58 @@
           "value": "Aaptiv launched in 2015 as Skyfit; on 3 November 2016 the company announced a company-wide rebrand from Skyfit to Aaptiv.",
           "source": "https://s3.amazonaws.com/aaptiv-assets/assets/documents/SKYFIT%20ANNOUNCES%20COMPANY-WIDE%20REBRAND%20TO%20%E2%80%9CAAPTIV%E2%80%9D.pdf",
           "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched in New York in 2016 (originally as Skyfit) by founder and CEO Ethan Agarwal.",
+          "source": "https://archive.citybuzz.co/article/486628/aaptiv-closes-series-c-with-52m-raised-to-date",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Premium digital health and wellness content: audio-guided fitness classes led by certified trainers, streamed on demand and paired with music, later extended with video workouts through its subscription app.",
+          "source": "https://www.alleywatch.com/2018/06/this-nyc-startup-just-raised-22m-to-fix-the-most-common-mistake-you-make-while-working-out/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By its June 2018 Series C it reported nearly 200,000 paying members, more than 14 million class streams and over 100 employees, with members taking about 30,000 classes a day.",
+          "source": "https://archive.citybuzz.co/article/486628/aaptiv-closes-series-c-with-52m-raised-to-date",
+          "reviewed_at": "2026-12-17"
         }
       ],
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Aaptiv",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://pear.vc/companies/",
-      "website": "https://aaptiv.com"
+      "website": "https://aaptiv.com",
+      "funding_rounds": [
+        {
+          "id": "aaptiv-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-06-20",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/business/aaptiv-raises-22m-to-bring-flexibility-to-exercise/",
+          "note": "$22m Series C led by Millennium Technology Value Partners, with Insight Venture Partners, 14W, the Amazon Alexa Fund, Disney, Warner Music Group and NWS Holdings participating, taking total funding to over $52m; the company also joined the Disney Accelerator. One line in the Crunchbase News piece mislabels the round Series D; AlleyWatch and the company's release confirm Series C.",
+          "lead_investors": [
+            "Millennium Technology Value Partners"
+          ],
+          "participants": [
+            "Insight Venture Partners",
+            "14W",
+            "Amazon Alexa Fund",
+            "Disney",
+            "Warner Music Group",
+            "NWS Holdings"
+          ]
+        }
+      ]
     },
     {
       "description": "Berlin health-tech company whose AI telephone assistant automated appointment scheduling and patient communication for medical practices. Aaron.ai was acquired by Doctolib in May 2024, and its product continues as Doctolib's phone assistant.",
@@ -26384,8 +26687,60 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "Aaron.ai",
-      "reviewed_at": "2026-12-05",
-      "source": "https://www.ibbventures.de/en/portfolio/aaron-ai"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.ibbventures.de/en/portfolio/aaron-ai",
+      "funding_rounds": [
+        {
+          "id": "aaron-ai-funding-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-05-19",
+          "amount": 3500000,
+          "currency": "EUR",
+          "source": "https://techfundingnews.com/german-startup-aaron-ai-raises-e3-5m-for-its-ai-digital-medical-practice-assistant/",
+          "note": "EUR3.5m funding led by BonVenture, IBB Ventures and Futury Capital in May 2022. Press coverage states no stage label (a database profile labels it a seed round), so no stage is encoded.",
+          "lead_investors": [
+            "BonVenture",
+            "IBB Ventures",
+            "Futury Capital"
+          ]
+        },
+        {
+          "id": "aaron-ai-acquisition-doctolib-2024",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-05-22",
+          "amount_text": "Undisclosed",
+          "source": "https://tech.eu/tag/doctolib",
+          "note": "Acquired by French healthtech company Doctolib, announced 22 May 2024, as Doctolib's first acquisition in Germany; price undisclosed. Aaron's AI telephone assistant was folded into Doctolib's practice-software offering.",
+          "participants": [
+            "Doctolib"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Berlin in 2015 by Richard von Schaewen, Iwan Lappo Danilewski and Tobias Wagenfuehrer.",
+          "source": "https://www.fyb.de/en/author/tanderer/page/24/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI-based telephone assistant for medical practices: it answers patient calls, captures appointment requests and other concerns in structured form and relieves practice teams of routine phone work.",
+          "source": "https://techfundingnews.com/german-startup-aaron-ai-raises-e3-5m-for-its-ai-digital-medical-practice-assistant/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Described at its acquisition as the leading provider of AI-based telephone assistance for medical practices in Germany, with reporting putting its user base at more than 3,500 healthcare providers; about half of German medical appointments were still booked by phone.",
+          "source": "https://www.gappsy.com/tools/aaron/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Synthetic biology company spun out of Harvard's Wyss Institute that engineers mammalian cell lines for biomanufacturing. Its VectorSelect platform optimises AAV and lentiviral vector production for cell and gene therapies.",
@@ -26655,9 +27010,53 @@
       "hq_city": "Oxford",
       "hq_country": "United Kingdom",
       "name": "A&B Smart Materials",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.joinef.com",
-      "website": "https://absmartmaterials.com"
+      "website": "https://absmartmaterials.com",
+      "funding_rounds": [
+        {
+          "id": "ab-smart-materials-pre-seed-2025",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-12-17",
+          "amount": 1500000,
+          "currency": "GBP",
+          "source": "https://tbat.co.uk/ab-smart-materials-closes-1-5m-pre-seed-round-for-biodegradable-materials/",
+          "note": "Heavily oversubscribed GBP1.5m (about $2m / EUR1.7m) pre-seed closed in Dec 2025, with principal investors existing backer Sake Bosch and new strategic investors Caesar and Living Hope VC, plus Archipelago Ventures, Triple Impact Ventures, Cranfield University Seed Fund, Oxford Seed Fund and Cambridge Capital Group / Oxford Innovation Finance angels. No single lead was stated, so all are recorded as participants.",
+          "participants": [
+            "Sake Bosch",
+            "Caesar",
+            "Living Hope VC",
+            "Archipelago Ventures",
+            "Triple Impact Ventures",
+            "Cranfield University Seed Fund",
+            "Oxford Seed Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded at Entrepreneurs First in London by Amaury van Trappen (CEO; Cambridge MPhil Management) and Dr Benjamin White (CTO; Oxford PhD in nanotechnology and smart materials); based at the University of Oxford's Begbroke Science Park.",
+          "source": "https://www.jbs.cam.ac.uk/2026/an-entrepreneurial-journey-to-ecological-hygiene-products",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Develops bio-based, fully biodegradable superabsorbent polymers (SAPs) from renewable feedstocks to replace fossil-derived SAPs in nappies, sanitary products and agricultural water-retention materials.",
+          "source": "https://www.hec.edu/en/dare/innovation-entrepreneurship/ab-smart-materials-replacing-microplastic-biodegradable-alternatives",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Seven full-time staff; won the TBAT Innovation Challenge 2025, received a GBP91,250 equity-free Henry Royce Institute grant in 2025, and was selected for Creative Destruction Lab (HEC Paris), EarthScale and Chemstars accelerators.",
+          "source": "https://www.jbs.cam.ac.uk/2026/an-entrepreneurial-journey-to-ecological-hygiene-products",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Consumer brands platform that creates and scales celebrity-backed brands for underrepresented communities, launching Proudly (baby care with Gabrielle Union and Dwyane Wade), Kinlò (suncare with Naomi Osaka) and Loved01 (skincare with John Legend).",
@@ -26675,9 +27074,69 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "A-Frame Brands",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.forerunnerventures.com/explore",
-      "website": "https://aframebrands.com"
+      "website": "https://aframebrands.com",
+      "funding_rounds": [
+        {
+          "id": "a-frame-brands-funding-2020",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-11-17",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://founderverse.weglobalstudios.com/news/23746",
+          "note": "$2m raised in a round led by Initialized Capital, with serial entrepreneur Moise Emquies joining, as reported by TechCrunch on 17 Nov 2020; no stage label was stated. Actor Hill Harper joined as co-founder and chief strategy officer alongside the round.",
+          "lead_investors": [
+            "Initialized Capital"
+          ],
+          "participants": [
+            "Moise Emquies"
+          ]
+        },
+        {
+          "id": "a-frame-brands-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-03-10",
+          "amount": 11200000,
+          "currency": "USD",
+          "source": "https://www.businessoffashion.com/articles/beauty/a-frame-the-celebrity-brand-building-platform-raises-112-million/",
+          "note": "$11.2m seed led by Forerunner Ventures and Initialized Capital, with Manzanita Capital, Moise Emquies, Columbia Care and the Fisher family participating. Business of Fashion puts the 2020 initial round at $2.5m, differing from the $2m reported at the time, so the contemporaneous $2m figure is kept for that round.",
+          "lead_investors": [
+            "Forerunner Ventures",
+            "Initialized Capital"
+          ],
+          "participants": [
+            "Manzanita Capital",
+            "Moise Emquies",
+            "Columbia Care"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Los Angeles in 2019 by entrepreneur Ari Bloom and actor Hill Harper, who joined as co-founder and chief strategy officer.",
+          "source": "https://startupintros.com/orgs/a-frame-brands",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Brand incubator building talent-led personal care and beauty brands for underserved communities, including Proudly (baby care, Gabrielle Union and Dwyane Wade), Kinlo (suncare, Naomi Osaka) and Loved01 (John Legend).",
+          "source": "https://www.businessoffashion.com/articles/beauty/a-frame-the-celebrity-brand-building-platform-raises-112-million/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Its brands reached more than 10,000 retail stores; in 2026 coverage the company was shifting its focus from celebrity-led brands toward private-label development for retailers such as Walmart, Target and CVS.",
+          "source": "https://www.beautyindependent.com/a-frame-brands-turns-celebrity-brand-building-machine-private-label/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Applied AI company that assembles expert product and engineering talent to build AI products for consumer brands and CPG companies. A.Team began as a invite-only network for forming software teams and pivoted to applied AI delivery.",
@@ -26695,9 +27154,66 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "A.Team",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.boxgroup.com/portfolio",
-      "website": "https://a.team"
+      "website": "https://a.team",
+      "funding_rounds": [
+        {
+          "id": "a-team-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/17/a-team-emerges-from-stealth-with-a-gig-marketplace-for-product-specialists/",
+          "note": "Previously undisclosed $5m seed led by NFX, joined by BoxGroup, Village Global and firstminute capital, revealed when the company emerged from stealth in May 2022; no separate announcement date for the seed itself was given, so no announced date is encoded.",
+          "lead_investors": [
+            "NFX"
+          ],
+          "participants": [
+            "BoxGroup",
+            "Village Global",
+            "firstminute capital"
+          ]
+        },
+        {
+          "id": "a-team-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-05-17",
+          "amount": 55000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/17/a-team-emerges-from-stealth-with-a-gig-marketplace-for-product-specialists/",
+          "note": "$55m Series A co-led by Tiger Global Management, Insight Partners and Spruce Capital Partners (Spruce House), announced as the company emerged from stealth on 17 May 2022, taking total funding to $60m.",
+          "lead_investors": [
+            "Tiger Global Management",
+            "Insight Partners",
+            "Spruce Capital Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in early 2020 by Raphael Ouzan and Kobi Matsri, building a members-only network of senior product and engineering talent.",
+          "source": "https://techcrunch.com/2022/05/17/a-team-emerges-from-stealth-with-a-gig-marketplace-for-product-specialists/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Assembles vetted engineers, product managers, designers and data scientists into cloud-based teams matched to companies with product missions, using its TeamGraph matching approach; it has since pivoted toward applied AI product building for consumer and CPG brands.",
+          "source": "https://www.insightpartners.com/ideas/a-team-comes-out-of-stealth-with-60m-in-funding-to-rethink-techs-talent-crisis-with-elite-cloud-based-teams-backed-by-a-list-investors/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Emerged from stealth in May 2022 with $60m raised in total and backing from future-of-work figures including Adam Grant and Dan Ariely and cultural investors including Jay-Z's Roc Nation.",
+          "source": "https://www.a.team/insights/why-we-raised-60m-to-create-the-builder-economy",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Web3 company building onchain AI clones ('onchain minds') that give crypto communities persistent AI agents modelled on projects and creators, operating across the Base ecosystem.",
@@ -26711,9 +27227,32 @@
           "source": "https://www.a0x.co/corporate"
         }
       ],
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://a0x.co"
+      "website": "https://a0x.co",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2024 by onchain engineer Daniel Beltran to build AI agents at the intersection of AI and blockchain on Base. No verifiable priced funding round was found: database entries for an undisclosed Coinbase Ventures investment give no amount, stage or date and are not encoded as a round.",
+          "source": "https://iq.wiki/revision/e916361f-3d90-48cb-80c3-681ab4b17485",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "No-code platform for creating onchain AI agents ('Onchain Minds') that learn from a person's documents, posts and other content and operate across Base, Farcaster, X, XMTP and Telegram; agents can be tokenised and deployed without code.",
+          "source": "https://satohub.ai/resources/a0x",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Its first agent, jessexbt (an AI clone of Base creator Jesse Pollak), was built in the inaugural Base Batch accelerator, where A0X took a shared second place in Base Batch 001 and a $40,000 grant in July 2025; jessexbt launched on the Base App and Telegram in November 2025.",
+          "source": "https://iq.wiki/revision/e916361f-3d90-48cb-80c3-681ab4b17485",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Company founded as a synthetic-biology food traceability business using engineered microbial tracers, now operating as an agricultural insurance managing general agent (MGA) offering bio-backed cover to farms and food producers.",
@@ -26731,9 +27270,51 @@
       "hq_city": "Brooklyn",
       "hq_country": "United States",
       "name": "Aanika",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.draper.vc/portfolio",
-      "website": "https://aanikabio.com"
+      "website": "https://aanikabio.com",
+      "funding_rounds": [
+        {
+          "id": "aanika-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-11-30",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211130006072/en/Biotech-Start-Up-Aanika-Biosciences-Lands-Initial-12M-Funding-for-Cutting-Edge-Food-Tracing-Technology",
+          "note": "Initial closing of a $12m Series A led by Jon Cholak of Adit Ventures, with existing investors Draper Associates and SOSV participating, to scale its food-tracing platform and expand its Brooklyn facility to about 30,000 square feet.",
+          "lead_investors": [
+            "Adit Ventures"
+          ],
+          "participants": [
+            "Draper Associates",
+            "SOSV"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in Brooklyn in 2018 by Vishaal Bhuyan (CEO; a former credit-default-swaps and insurance-linked derivatives trader) and Dr Ellen Jorgensen (Chief Science Officer, molecular biologist).",
+          "source": "https://www.synbiobeta.com/read/aanika-to-enter-bio-backed-insurance-agreement-with-satur-farms",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Engineered microbial BioTags applied to food and crops give DNA-level traceability through supply chains; the tags are bundled with parametric food-recall and contamination insurance and agricultural risk products as a managing general agent.",
+          "source": "https://www.synbiobeta.com/read/aanika-to-enter-bio-backed-insurance-agreement-with-satur-farms",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Operates as a Lloyd's Coverholder and launched its Total Protection Network in Q2 2025, reporting it was on track to exceed $50 million in risk exposure and nearly $20 million raised in venture financing to date.",
+          "source": "https://www.einpresswire.com/article_print/803443951/aanika-s-science-led-insurance-model-launches-with-50m-in-q2-risk-transfer-reshaping-agricultural-risk",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decentralised finance lending protocol that lets users lend and borrow crypto assets through pooled liquidity markets governed by the AAVE token. Aave began as ETHLend, a peer-to-peer lending marketplace, before rebranding in 2020.",
