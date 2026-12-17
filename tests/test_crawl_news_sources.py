@@ -4011,6 +4011,30 @@ ADDED_NEWSROOMS = [
     {'id': 'framer-news',
      'name': 'Framer',
      'url': 'https://www.framer.com/updates'},
+    # Slice 163 (#82): FrankieOne's blog
+    # (frankieone.com/frankieone-blog) is
+    # its dated first-party index, leading
+    # with 15 Dec and 27 Nov 2026 entries.
+    # Freespira's press page
+    # (freespira.com/press/) is its dated
+    # first-party index, leading with
+    # 10 Feb and 04 Dec entries.
+    # Checked and not added: Francium/
+    # Frank/Freatic (no website), FREE NOW
+    # (press index undated in text),
+    # Freeflow/Freely Payments/Freenome
+    # (no dated first-party index
+    # verified).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'frankieone-news',
+     'name': 'FrankieOne',
+     'url': 'https://frankieone.com/frankieone-blog'},
+    {'id': 'freespira-news',
+     'name': 'Freespira',
+     'url': 'https://freespira.com/press/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
