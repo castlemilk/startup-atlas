@@ -67,6 +67,7 @@ EOF
     note "pre-commit: catalogue / graph integrity (staged data change)"
     run node --test tests/catalogue.test.js tests/graph-data.test.js tests/company-finance-coverage.test.js
     run python3 -m unittest discover -s tests -p 'test_graph.py'
+    run python3 -m unittest discover -s tests -p 'test_stage_normalisation.py'
   fi
   if any_staged '^(data/review-queue\.json|data/review-gating\.json|scripts/review_gating\.py|scripts/build-review-queue\.py)$'; then
     note "pre-commit: review queue / gating consistency"
@@ -163,6 +164,7 @@ check_range() {
     # Run the same identity/provenance checks as Pages PR validation.
     run python3 -m unittest discover -s tests -p 'test_entity_resolution.py'
     run python3 -m unittest discover -s tests -p 'test_graph.py'
+    run python3 -m unittest discover -s tests -p 'test_stage_normalisation.py'
     run_parquet_tests
     run python3 -m unittest tests.test_live_index.ReviewedValuationInputTests
     if echo "$paths" | grep -Eq '^(scripts/(atlas_gcp|build_live_index)|tests/test_(atlas_gcp|live_index))\.py$'; then
