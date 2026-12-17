@@ -4184,6 +4184,26 @@ ADDED_NEWSROOMS = [
     {'id': 'garner-health-news',
      'name': 'Garner Health',
      'url': 'https://garnerhealth.com/blog'},
+    # Slice 170 (#82): Gate Bioscience's
+    # news page (gatebio.com/news) is its
+    # dated first-party press-release
+    # index, leading with 5 Oct 2026 and
+    # 13 Nov 2025 entries. Gather Town's
+    # blog (gather.town/blog) is its dated
+    # first-party index, leading with
+    # 9 Dec and 3 Dec 2026 entries.
+    # Checked and not added this slice:
+    # Garrison (no website on record).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'gate-bioscience-news',
+     'name': 'Gate Bioscience',
+     'url': 'https://www.gatebio.com/news'},
+    {'id': 'gather-town-news',
+     'name': 'Gather Town',
+     'url': 'https://www.gather.town/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
