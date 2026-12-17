@@ -4204,6 +4204,28 @@ ADDED_NEWSROOMS = [
     {'id': 'gather-town-news',
      'name': 'Gather Town',
      'url': 'https://www.gather.town/blog'},
+    # Slice 171 (#82): GatherHQ's blog
+    # (gatherhq.com/blog) is its dated
+    # first-party index, leading with
+    # 16 Dec and 14 Dec 2026 entries.
+    # Gaya's blog (blog.gaya.ai/blog/) is
+    # its dated first-party index, leading
+    # with 24 Sep and 13 Apr 2026 entries.
+    # Checked and not added this slice:
+    # Gatsby Labs (no dated blog index
+    # found), Gatsby, Inc. (no website),
+    # Gauntlet (no dated first-party index
+    # verified on gauntlet.xyz).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'gatherhq-news',
+     'name': 'GatherHQ',
+     'url': 'https://www.gatherhq.com/blog'},
+    {'id': 'gaya-news',
+     'name': 'Gaya',
+     'url': 'https://blog.gaya.ai/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
