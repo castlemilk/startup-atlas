@@ -75764,9 +75764,49 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Dealops",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://pear.vc/companies/",
-      "website": "https://dealops.com/"
+      "website": "https://dealops.com/",
+      "funding_rounds": [
+        {
+          "id": "dealops-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-08-12",
+          "amount": 5200000,
+          "currency": "USD",
+          "source": "https://pear.vc/announcing-pears-investment-in-dealops-the-gtm-finance-platform-reimagining-deal-execution/",
+          "note": "$5.2m seed led by Pear VC; $7m announced figure is combined seed + pre-seed (pre-seed amount/date undisclosed, not inferred by subtraction). Database separate Dec 2023 seed / $7m single-seed claims excluded.",
+          "lead_investors": [
+            "Pear VC"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Depth VC",
+            "Elsa Ventures",
+            "Weekend Fund",
+            "Flex Capital",
+            "Allison Pickens",
+            "20Sales"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Spyri Karasavva (CEO), previously led core Finance and GTM initiatives at Stripe and Stytch.",
+          "source": "https://pear.vc/announcing-pears-investment-in-dealops-the-gtm-finance-platform-reimagining-deal-execution/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Aug 2025: $1bn+ revenue processed through its pricing/quoting platform; customers include Plaid and Airwallex; 10x faster quoting and 30% average contract-size lift reported.",
+          "source": "https://pear.vc/announcing-pears-investment-in-dealops-the-gtm-finance-platform-reimagining-deal-execution/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dealpath is a cloud-based deal management and real estate investment management platform for institutional real estate firms. It centralises deal sourcing, pipeline management, underwriting, diligence, closing and portfolio reporting, with data, workflow automation and analytics intended to replace spreadsheet- and email-based processes. The company says its platform is used by hundreds of institutional managers and operates from dual headquarters in San Francisco and New York City.",
@@ -75874,9 +75914,48 @@
         }
       ],
       "name": "DeBank",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://debank.com"
+      "website": "https://debank.com",
+      "funding_rounds": [
+        {
+          "id": "debank-equity-2021",
+          "stage": "Equity financing (series undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-12-28",
+          "amount_text": "$25 million",
+          "source": "https://www.theblock.co/news/deals/2021-12-28-defi-wallet-debank-raises-25-million-in-equity-funding-round-128665",
+          "note": "$25m equity round led by Sequoia China at a $200m valuation (valuation is not funding); press does not label it Series A. Two earlier undisclosed rounds noted, not encoded. Bare-$ for China/Singapore-based company kept as amount_text; database $11m Jan 2024 Qiming round, duplicate Oct 2021 $25m and $50m total excluded.",
+          "lead_investors": [
+            "Sequoia China"
+          ],
+          "participants": [
+            "Dragonfly Capital",
+            "Hash Global",
+            "Youbi Capital",
+            "Coinbase Ventures",
+            "Crypto.com Capital",
+            "Circle",
+            "Ledger"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2018; by Dec 2021 supported nearly 800 DeFi protocols across 15+ blockchains.",
+          "source": "https://www.theblock.co/news/deals/2021-12-28-defi-wallet-debank-raises-25-million-in-equity-funding-round-128665",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Aug 2023: announced DeBank Chain, an Ethereum layer-2 on Optimism's OP Stack, testnet first with mainnet planned 2024.",
+          "source": "https://decrypt.co/152202/ethereum-defi-dashboard-debank-launches-layer-2-on-optimisms-op-stack",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decagon, legally Decagon AI, Inc., develops conversational AI agents for enterprise customer service. Its agents handle customer support interactions across chat, email, voice and SMS, answering questions from a company's knowledge base and taking actions in connected systems such as processing refunds or postponing shipments. The company emerged from stealth in June 2024 with seed funding led by a16z and a Series A led by Accel.",
@@ -76072,9 +76151,49 @@
         }
       ],
       "name": "Decentraland",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://decentraland.org"
+      "website": "https://decentraland.org",
+      "funding_rounds": [
+        {
+          "id": "decentraland-token-sale-2017",
+          "stage": "Token sale",
+          "stage_normalised": "Token sale",
+          "announced_on": "2017-08-20",
+          "amount_text": "86,260 ETH (about $25.5 million)",
+          "source": "https://siliconangle.com/2017/08/20/blockchain-powered-vr-startup-decentraland-raises-25-5m-initial-coin-offering/",
+          "note": "MANA ICO Aug 2017: 86,260 ETH (about $25.5m then; Animoca later rounded to US$26m) — token sale, not equity; oversubscribed, ~2,000 applicants obtained MANA. Database $25m Series B (Oct 2018), $50k accelerator and 2021 later-stage entries excluded."
+        },
+        {
+          "id": "decentraland-strategic-animoca-2018",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-10-03",
+          "amount": 500000,
+          "currency": "USD",
+          "source": "https://decentraland.org/blog/announcements/animoca-brands-partner-with-decentraland",
+          "note": "Animoca Brands mutual swap: US$0.5m of Animoca shares for an equivalent amount of MANA plus co-development of two games — strategic swap, not a cash equity round.",
+          "participants": [
+            "Animoca Brands"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Created by Argentine developers Ariel Meilich and Esteban Ordano, development dating to 2015.",
+          "source": "https://en.wikipedia.org/wiki/Decentraland",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Virtual world opened to the public 20 Feb 2020; governance transferred to a DAO with the nonprofit Decentraland Foundation overseeing the platform.",
+          "source": "https://decrypt.co/20141/why-decentraland-is-more-than-just-minecraft-with-crypto?amp=1",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decibel Therapeutics was a clinical-stage biotechnology company that built a drug discovery and development platform to protect, repair and restore hearing, including gene therapy programs for congenital, monogenic forms of hearing loss. It was launched in Boston in 2015 by Third Rock Ventures with SR One. Regeneron Pharmaceuticals completed its acquisition of Decibel on 25 September 2023, after which Decibel's shares ceased trading on Nasdaq and its programs were integrated into Regeneron.",
@@ -76100,8 +76219,136 @@
       "hq_city": "Boston",
       "hq_country": "United States",
       "name": "Decibel Therapeutics",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "decibel-therapeutics-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-10-15",
+          "amount": 52000000,
+          "currency": "USD",
+          "source": "https://www.fiercebiotech.com/biotech/third-rock-ventures-launches-decibel-therapeutics-52-million-series-a-financing-to-discover",
+          "note": "$52m launch Series A led by Third Rock Ventures with SR One (GSK corporate VC).",
+          "lead_investors": [
+            "Third Rock Ventures"
+          ],
+          "participants": [
+            "SR One"
+          ]
+        },
+        {
+          "id": "decibel-therapeutics-strategic-gv-2017",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-07-06",
+          "amount_text": "Undisclosed",
+          "source": "https://www.biospace.com/google-invests-undisclosed-sum-into-boston-s-decibel-and-its-hearing-loss-r-and-d-program",
+          "note": "GV equity investment plus big-data/analytics collaboration, amount undisclosed; database Series B $25m label for this date excluded.",
+          "participants": [
+            "GV"
+          ]
+        },
+        {
+          "id": "decibel-therapeutics-strategic-regeneron-2017",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-11-29",
+          "amount_text": "Undisclosed",
+          "source": "https://hearingreview.com/hearing-loss/tinnitus/regeneron-decibel-therapeutics-announce-strategic-collaboration",
+          "note": "Regeneron strategic equity investment plus R&D funding and royalties; amount undisclosed in the announcement ($25m appears only in secondary reporting).",
+          "participants": [
+            "Regeneron Pharmaceuticals"
+          ]
+        },
+        {
+          "id": "decibel-therapeutics-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-06-19",
+          "amount": 55000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/decibel-therapeutics-closes-55-million-series-c-financing",
+          "note": "$55m Series C, no lead named; existing Third Rock, GV, SR One, Regeneron plus new Foresite, Bessemer, Schroder Adveq, S-Cubed, Longevity.",
+          "participants": [
+            "Third Rock Ventures",
+            "GV",
+            "SR One",
+            "Regeneron Pharmaceuticals",
+            "Foresite Capital",
+            "Bessemer Venture Partners",
+            "Schroder Adveq",
+            "S-Cubed Capital",
+            "Longevity"
+          ]
+        },
+        {
+          "id": "decibel-therapeutics-series-d-2020",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2020-11-09",
+          "amount": 82200000,
+          "currency": "USD",
+          "source": "https://www.fiercebiotech.com/biotech/decibel-scores-82m-to-push-hearing-loss-gene-therapy-into-clinic",
+          "note": "$82.2m oversubscribed Series D led by OrbiMed; Feb 2021 second tranche ($27.4m net) is part of this round, not separate.",
+          "lead_investors": [
+            "OrbiMed"
+          ],
+          "participants": [
+            "BlackRock Health Sciences",
+            "Casdin Capital",
+            "Janus Henderson",
+            "Samsara BioCapital",
+            "Surveyor Capital",
+            "Foresite Capital",
+            "GV",
+            "S-Cubed Capital",
+            "Sobrato Capital",
+            "SR One",
+            "Third Rock Ventures"
+          ]
+        },
+        {
+          "id": "decibel-therapeutics-ipo-2021",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2021-02-11",
+          "amount": 127100000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2021/03/29/2201080/0/en/decibel-therapeutics-reports-fourth-quarter-and-full-year-2020-financial-results-and-corporate-update.html",
+          "note": "Nasdaq IPO (DBTX) Feb 2021: 7,062,000 shares at $18.00 ($127.1m gross at pricing); ~$124.8m net proceeds including over-allotment — figures not summed."
+        },
+        {
+          "id": "decibel-therapeutics-acquisition-regeneron-2023",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2023-08-09",
+          "amount": 109000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1656536/000119312523206819/d515299dex992.htm",
+          "note": "Regeneron acquired Decibel for ~$109m cash at closing ($4.00/share) plus CVRs up to ~$104m more; closed Sep 2023. Database $139m acquisition figure excluded.",
+          "participants": [
+            "Regeneron Pharmaceuticals"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched 2015 by Third Rock Ventures with scientific founders incl. Charles Liberman, Gabriel Corfas, Ulrich Muller and Albert Edge; Laurence Reid became CEO Jan 2020 succeeding Steven Holtzman.",
+          "source": "https://www.fiercebiotech.com/venture-capital/hearing-call-of-a-new-quest-third-rock-answers-52m-biotech-startup",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Lead candidate DB-OTO (AAV gene therapy for otoferlin-related congenital deafness, with Regeneron) was in Phase 1/2 CHORD trial at acquisition; DB-020 was Phase 1b.",
+          "source": "https://www.fiercebiotech.com/biotech/regeneron-adds-decibel-gene-therapy-playlist-turning-volume-long-running-hearing-loss",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decide, which operated as Decide.com, was an online shopping research service that used machine learning and price-history data to predict whether prices on consumer electronics, appliances and other products were likely to rise or fall, advising shoppers whether to buy or wait. The Seattle company launched publicly in June 2011 after a stealth period. eBay acquired Decide in September 2013, and Decide's website and mobile apps ceased operating on 30 September 2013 as the team joined eBay.",
@@ -76131,8 +76378,83 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Decide (shopping research service)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.madrona.com/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.madrona.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "decide-series-a-2010",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/04/19/consumer-electronics-shopping-service-decide-raises-6-million-pre-launch/",
+          "note": "$2.5m Series A summer 2010 (month precision only); investors not named contemporaneously (Madrona initial investment 2010, unconfirmed for this round)."
+        },
+        {
+          "id": "decide-series-b-2011",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2011-04-19",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/decide-raises-6-million-series-b-and-gains-support-from-ecommerce-visionaries-120205689.html",
+          "note": "$6m Series B led by Maveron; $8.5m cumulative after B is not a round.",
+          "lead_investors": [
+            "Maveron"
+          ],
+          "participants": [
+            "Madrona Venture Group",
+            "Ram Shriram",
+            "Erik Blachford",
+            "Rich Barton"
+          ]
+        },
+        {
+          "id": "decide-series-c-2013",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2013-03-22",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/03/22/decide-com-raises-8m-series-c-for-its-price-predictions-engine-will-expand-to-more-categories-improve-data-mining-mobile-apps/",
+          "note": "$8m Series C led by Vulcan Capital; cumulative reported $16.5-17m is not a round.",
+          "lead_investors": [
+            "Vulcan Capital"
+          ],
+          "participants": [
+            "Maveron",
+            "Madrona Venture Group"
+          ]
+        },
+        {
+          "id": "decide-acquisition-ebay-2013",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2013-09-06",
+          "amount_text": "Undisclosed",
+          "source": "https://allthingsd.com/20130906/ebay-acquires-price-research-site-decide-com/?mod=fb",
+          "note": "eBay acquired Decide, terms undisclosed (below SEC disclosure threshold); Decide.com shut down 30 Sep 2013, ~26 staff joined eBay Seattle.",
+          "participants": [
+            "eBay"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founders Brian Ma, Ian Ma, Han Hsu, Ken Hsu and Oren Etzioni (Farecast/MetaCrawler); CEO Mike Fridgen.",
+          "source": "https://www.madrona.com/companies/consumer-marketplace/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched Jun 2011 after ~2 years in stealth; Mar 2013 claimed 80% price-prediction accuracy and $200m in uncovered consumer savings.",
+          "source": "https://vcnewsdaily.com/decide.com/venture-capital-funding/mdgzkyptlm",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decima2 is an AI marketing company for small and medium-sized businesses, trading publicly as Decima. It uses causal AI modelling to measure which paid marketing activity actually drives sales and return on investment, and is building an agentic AI strategist to run performance marketing across channels such as Google and Meta ads. Haatch invested in 2025, and in December 2025 Decima2 raised £480,000 in pre-seed funding and grant support including investment from Haatch.",
@@ -76149,9 +76471,51 @@
       ],
       "hq_country": "United Kingdom",
       "name": "Decima2",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://haatch.com/portfolio",
-      "website": "https://decima.co.uk/"
+      "website": "https://decima.co.uk/",
+      "funding_rounds": [
+        {
+          "id": "decima2-pre-seed-2025",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2026-02-05",
+          "amount": 335000,
+          "currency": "GBP",
+          "source": "https://www.soapbox.vc/feed/decima2-480k-pre-seed",
+          "note": "GBP 335k equity pre-seed completed Dec 2025, announced 5 Feb 2026, from Haatch and Nicolas Dessaigne (YC partner personally — Y Combinator the firm not encoded); GBP 480k headline also includes grant support and GBP 20k is unexplained in sources. Database $650k conversions excluded.",
+          "participants": [
+            "Haatch",
+            "Nicolas Dessaigne"
+          ]
+        },
+        {
+          "id": "decima2-grant-2025",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2026-02-05",
+          "amount": 125000,
+          "currency": "GBP",
+          "source": "https://www.soapbox.vc/feed/decima2-480k-pre-seed",
+          "note": "GBP 125k equity-free grant support alongside the pre-seed; provider not named. Women TechEU standard EUR 75k grant not company-specifically verified and not encoded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2023 in Oxford by Dr Torty Sivill (AI PhD, Alan Turing Institute) and Alexis Monks (Oxford MBA).",
+          "source": "https://uk.linkedin.com/company/thisisdecima/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Causal-AI platform optimising Google Ads/landing pages for SMEs; company claims 40%+ CAC reductions and 14%+ growth uplifts; Tech Nation Emerging Star 2025.",
+          "source": "https://decima.co.uk/decima-named-tech-nation-emerging-star-2025/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decisionly is an AI-powered dispute and chargeback automation platform for card issuers, automating the dispute lifecycle from intake and investigation to resolution while handling regulatory requirements, card network rules and program configuration. It was founded by members of the team behind Chargehound, the merchant dispute automation company acquired by PayPal in 2021. Fika Ventures announced its investment in December 2025, alongside Vesey Ventures and Dash Fund.",
@@ -76164,9 +76528,39 @@
       ],
       "hq_country": "United States",
       "name": "Decisionly",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://decisionly.com/"
+      "website": "https://decisionly.com/",
+      "funding_rounds": [
+        {
+          "id": "decisionly-early-backing",
+          "stage": "Early investment",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.finopotamus.com/post/episode-six-and-decisionly-partner-to-bring-purpose-built-card-infrastructure-and-ai-powered-dispute",
+          "note": "Backed by Fika Ventures, Vesey Ventures and strategic angels from Stripe, Plaid and Brex — amount, date and stage undisclosed in primary/press sources. Database early-stage/seed entries with conflicting dates excluded.",
+          "participants": [
+            "Fika Ventures",
+            "Vesey Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded and led by CEO Pallavi Kuppa-Apte; founding team previously built Chargehound (YC W14, acquired by PayPal 2021), which processed $1bn+ in merchant disputes.",
+          "source": "https://www.finopotamus.com/post/episode-six-and-decisionly-partner-to-bring-purpose-built-card-infrastructure-and-ai-powered-dispute",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AI platform automates the full issuer dispute lifecycle, claiming 95%+ automation from day one and 80%+ manual-work reduction; partnered with Episode Six Jul 2026.",
+          "source": "https://www.finopotamus.com/post/episode-six-and-decisionly-partner-to-bring-purpose-built-card-infrastructure-and-ai-powered-dispute",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Deck builds infrastructure for user-permissioned data access across websites that do not offer APIs. Its browser-based agents sign in with a user's credentials, navigate portals and extract data, returning it in structured form for uses such as utility data access, accounting, KYC and reporting. The company initially focused on utility providers and has expanded to other industries whose data is trapped in online accounts.",
@@ -76188,9 +76582,63 @@
       "hq_city": "Montreal",
       "hq_country": "Canada",
       "name": "Deck",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://btv.vc/partnerships",
-      "website": "https://www.deck.co"
+      "website": "https://www.deck.co",
+      "funding_rounds": [
+        {
+          "id": "deck-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-10-15",
+          "amount": 6200000,
+          "currency": "CAD",
+          "source": "https://www.osler.com/en/about-us/representative-work/deck-software/",
+          "note": "CAD 6.2m all-equity seed co-led by Golden Ventures and Better Tomorrow Ventures (BetaKit states CAD explicitly; bare-$ in counsel/investor sources).",
+          "lead_investors": [
+            "Golden Ventures",
+            "Better Tomorrow Ventures"
+          ],
+          "participants": [
+            "Luge Capital"
+          ]
+        },
+        {
+          "id": "deck-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-04-16",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/04/16/deck-raises-12m-to-plaid-ify-any-website-using-ai/",
+          "note": "US$12m Series A led by Infinity Ventures (TechTO states US$ explicitly); US$16.5m cumulative then is not a round. Later $25-26m raised claims imply an undisclosed round, not encoded; database PitchBook figures excluded.",
+          "lead_investors": [
+            "Infinity Ventures"
+          ],
+          "participants": [
+            "Intact Ventures",
+            "Better Tomorrow Ventures",
+            "Golden Ventures",
+            "Luge Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded Jun 2024 in Montreal by Yves-Gabriel Leboeuf (CEO), Frederick Lavoie (President) and Bruno Lambert (CTO); Leboeuf/Lavoie previously founded Flinks, acquired by National Bank of Canada 2021 for ~US$140m.",
+          "source": "https://techcrunch.com/2025/04/16/deck-raises-12m-to-plaid-ify-any-website-using-ai/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Apr 2025: connected to 100,000+ utility providers in 40+ countries, customers incl. EnergyCAP, Quadient, Greenly; 30 employees.",
+          "source": "https://techcrunch.com/2025/04/16/deck-raises-12m-to-plaid-ify-any-website-using-ai/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decodable is a fully managed, serverless real-time data platform built on Apache Flink and Debezium. It provides data ingestion, integration, change data capture, ETL/ELT, reverse ETL and stream processing, allowing developers and data engineers to build streaming pipelines using SQL, Java or Python without operating the underlying infrastructure. Redis announced in September 2025 that it intended to acquire Decodable and integrate its capabilities into Redis Data Integration and Redis Cloud.",
@@ -76202,9 +76650,70 @@
       ],
       "hq_country": "United States",
       "name": "Decodable",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.rackhouse.vc/portfolio",
-      "website": "https://www.decodable.co"
+      "website": "https://www.decodable.co",
+      "funding_rounds": [
+        {
+          "id": "decodable-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5500000,
+          "currency": "USD",
+          "source": "https://www.decodable.co/blog/decodable-closes-20m-round",
+          "note": "$5.5m seed led by Bain Capital Ventures, disclosed retrospectively Feb 2022; database seed dates conflict and are excluded.",
+          "lead_investors": [
+            "Bain Capital Ventures"
+          ]
+        },
+        {
+          "id": "decodable-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-02-22",
+          "amount_text": "More than $20 million",
+          "source": "https://www.decodable.co/blog/decodable-closes-20m-round",
+          "note": "More than $20m Series A co-led by Venrock and Bain Capital Ventures; $25.5m total funding then is cumulative, not a round. Database valuation/acquisition figures excluded.",
+          "lead_investors": [
+            "Venrock",
+            "Bain Capital Ventures"
+          ],
+          "participants": [
+            "DJ Patil",
+            "Olivier Pomel",
+            "Spencer Kimball",
+            "Jason Forget"
+          ]
+        },
+        {
+          "id": "decodable-acquisition-redis-2025",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-09-04",
+          "amount_text": "Undisclosed",
+          "source": "https://www.globenewswire.com/news-release/2025/09/04/3144606/0/en/Redis-to-Acquire-Real-Time-Data-Platform-Decodable-Expands-Redis-for-AI-to-Deliver-Context-and-Memory-for-AI-Agents-and-Agentic-Systems.html",
+          "note": "Redis announced acquisition of Decodable; terms undisclosed.",
+          "participants": [
+            "Redis"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded and led by Eric Sammer, formerly VP and Distinguished Engineer at Splunk (via Rocana acquisition, which he co-founded as CTO), early Cloudera employee.",
+          "source": "https://www.decodable.co/blog/decodable-closes-20m-round",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Fully managed serverless real-time data platform on Apache Flink and Debezium, to be folded into Redis' real-time/AI context offering post-acquisition.",
+          "source": "https://growthpoint.com/transactions/redis-to-acquire-decodable/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Deel is a global human resources and payroll platform that helps companies hire, pay and manage employees and contractors in other countries without establishing local entities. It acts as an employer of record and provides contractor management, payroll, immigration, benefits and compliance services, handling local employment-law requirements on a customer's behalf. The company operates remotely with a globally distributed workforce.",
@@ -76619,9 +77128,60 @@
       "hq_city": "Copenhagen",
       "hq_country": "Denmark",
       "name": "deepdots",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://deepdots.com"
+      "website": "https://deepdots.com",
+      "funding_rounds": [
+        {
+          "id": "deepdots-pre-seed-2023",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2023-12-19",
+          "amount": 1200000,
+          "currency": "EUR",
+          "source": "https://www.eu-startups.com/2023/12/danish-ai-startup-magic-feedback-raises-e1-2-million-to-democratize-access-to-user-feedback/",
+          "note": "EUR 1.2m pre-seed led by Maki VC (as Magic Feedback).",
+          "lead_investors": [
+            "Maki VC"
+          ],
+          "participants": [
+            "Geeta Schmidt"
+          ]
+        },
+        {
+          "id": "deepdots-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-06-02",
+          "amount": 5500000,
+          "currency": "EUR",
+          "source": "https://deepdots.com/magic-feedback-becomes-deepdots-and-raises-e5-5m-in-seed-funding-with-dawn-capital/",
+          "note": "EUR 5.5m seed led by Dawn Capital, announced with rebrand from Magic Feedback to deepdots; EUR 6.7m total is cumulative, not a round. Database USD conversions excluded.",
+          "lead_investors": [
+            "Dawn Capital"
+          ],
+          "participants": [
+            "Maki VC",
+            "Geeta Schmidt"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2023 in Copenhagen by former Google employees Nima Vali Rajabi (CEO) and Francisco Arias (CTO).",
+          "source": "https://www.eu-startups.com/2023/12/danish-ai-startup-magic-feedback-raises-e1-2-million-to-democratize-access-to-user-feedback/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Jun 2025: customers incl. Matas, NREP, Culligan, Danske Spil; surveys reaching 4m+ people annually in Denmark alone; second office planned in Barcelona.",
+          "source": "https://deepdots.com/magic-feedback-becomes-deepdots-and-raises-e5-5m-in-seed-funding-with-dawn-capital/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "DeepFlow is a London-based company building a human-AI orchestration layer that synchronises tasks, teams, models and agents, aimed at helping companies redesign how work happens and scale with AI. Its own site now presents it as an AI-transformation and system-design studio with a proprietary orchestration platform, and its research team has published work on orchestrating human-AI teams and multi-agent workflow management. The company was incorporated in London on 10 March 2023 as AI8 Ltd and renamed DeepFlow Ltd in November 2026, and is operating, backed by EWOR among others.",
@@ -76639,9 +77199,49 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "DeepFlow (human-AI orchestration)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.ewor.com/our-startups",
-      "website": "https://deepflow.com"
+      "website": "https://deepflow.com",
+      "funding_rounds": [
+        {
+          "id": "deepflow-early-pitchdrive",
+          "stage": "Early investment",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.pitchdrive.com/stories/software-is-not-dead-it-just-started-working",
+          "note": "Pitchdrive invested in London-based DeepFlow — amount, date and stage undisclosed. Database PitchBook seed/angel amounts and totals excluded; a Dealert 'acquisition' headline mislabels this investment.",
+          "participants": [
+            "Pitchdrive"
+          ]
+        },
+        {
+          "id": "deepflow-ewor-accelerator",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://www.ewor.com/startups/deepflow",
+          "note": "EWOR Fellows' startup (accelerator association); amount/date undisclosed. Not the Chinese observability company DeepFlow.",
+          "participants": [
+            "EWOR"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jonathan Gilmore (co-founder/CEO) and Dr Alastair Moore (co-founder/CSO); Moore co-founded Satalia AI, sold to WPP for $100m (company claim).",
+          "source": "https://deepflow.com/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Human-agentic orchestration platform synchronising employees and AI agents; powers Courtsdesk, whose UK court-reporting archive was raised in Parliament 10 Feb 2026.",
+          "source": "https://www.pitchdrive.com/stories/software-is-not-dead-it-just-started-working",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Deepgram is a voice-AI company that builds proprietary deep-learning models for speech and sells them through developer APIs, including speech-to-text (the Nova model family), text-to-speech (Aura), audio intelligence and a Voice Agent API for real-time conversational agents. It was founded by University of Michigan physicists, went through Y Combinator, and serves enterprise customers in areas such as contact centres, healthcare and financial services. Madrona led a $47 million extension of its Series B in November 2022, and the company remains operating and headquartered in San Francisco.",
@@ -80054,9 +80654,39 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Decentralised Gaming Ventures",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://decentralised.gg"
+      "website": "https://decentralised.gg",
+      "funding_rounds": [
+        {
+          "id": "decentralised-gaming-ventures-investment-2023",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-06-15",
+          "amount_text": "Seven-figure investment",
+          "source": "https://aap.com.au/aapreleases/cision20230614ae28776/",
+          "note": "Seven-figure investment led by Hashed (exact amount/currency/stage undisclosed) to acquire independent game studios and support developers. Database no-funding claims contradict the company announcement and are excluded.",
+          "lead_investors": [
+            "Hashed"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Established in Singapore in 2021; Samson Oh is founder and CEO.",
+          "source": "https://aap.com.au/aapreleases/cision20230614ae28776/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Jun 2023: Singapore studio had hosted 32 emerging game developers across eight teams and supported 15 game launches in the preceding 12 months.",
+          "source": "https://aap.com.au/aapreleases/cision20230614ae28776/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dharma (Dharma Labs) was a San Francisco decentralised-finance company that built a protocol for tokenised debt agreements and later a smart-wallet app that let US users buy crypto and access DeFi directly from a bank account. OpenSea acquired Dharma Labs in January 2022 for undisclosed terms, and the Dharma wallet app was sunset in February 2022 as its co-founders joined OpenSea.",
