@@ -3911,6 +3911,28 @@ ADDED_NEWSROOMS = [
     {'id': 'flowhaven-news',
      'name': 'Flowhaven',
      'url': 'https://flowhaven.com/resources/'},
+    # Slice 159 (#82): Fluency's blog
+    # (usefluency.com/blog) is its dated
+    # first-party index, leading with 2 and
+    # 1 Dec 2026 entries. Flux (PCB
+    # design)'s company-news index
+    # (flux.ai/p/company-news) is its dated
+    # first-party index, leading with 14
+    # and 11 Dec 2026 entries. Checked and
+    # not added: Flurry (blog index
+    # undated and stale); Flowstate and
+    # Fluid are not tracked startups in
+    # data/startup-research.json.
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'fluency-news',
+     'name': 'Fluency',
+     'url': 'https://usefluency.com/blog'},
+    {'id': 'flux-news',
+     'name': 'Flux (PCB design)',
+     'url': 'https://www.flux.ai/p/company-news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
