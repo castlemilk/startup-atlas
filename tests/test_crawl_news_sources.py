@@ -3961,6 +3961,33 @@ ADDED_NEWSROOMS = [
     {'id': 'formal-news',
      'name': 'Formal',
      'url': 'https://www.formal.ai/blog/'},
+    # Slice 161 (#82): Formation Bio's
+    # pressroom (formation.bio/blog/
+    # category/pressroom) is its dated
+    # first-party index, leading with
+    # 28 Oct and 22 Jul 2026 entries.
+    # Fourthwall's blog (fourthwall.com/
+    # blog) is its dated first-party
+    # index, leading with 16 and 15 Dec
+    # 2026 entries. Checked and not
+    # added: Formation (blog index cards
+    # undated), Formative/Forty Seven
+    # (no website), Formidable/Forta
+    # Network/Forte Global/Forte Labs/
+    # Fortify Education/Found/Foundry
+    # Lab/Foursquare (no dated
+    # first-party index found),
+    # Foundation (platform offline).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'formation-bio-news',
+     'name': 'Formation Bio',
+     'url': 'https://www.formation.bio/blog/category/pressroom'},
+    {'id': 'fourthwall-news',
+     'name': 'Fourthwall',
+     'url': 'https://fourthwall.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
