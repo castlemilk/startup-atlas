@@ -53225,6 +53225,4869 @@
       "superseded_by": null,
       "supersedes": null,
       "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:06:35Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:36:35Z",
+      "mode": "partners",
+      "outcome": {
+        "candidates_discovered": 1627,
+        "coverage_reference": "research/crawl/latest-partners.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (latest-partners.json); see the crawl artifact for the full snapshot.",
+        "sources": [
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "GitHub for Startups partner directory",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "AWS Activate featured providers",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "LaunchVic AI and deeptech pre-accelerators",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Henson investor network announcement",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Innovation Bay Australian venture capital firms",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Tenity investor network announcement",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Arvo Venture Capital investor network announcement",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Maxis investor network announcement",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "LEAP Investment investor network announcement",
+            "status": "ok"
+          }
+        ],
+        "sources_attempted": 9,
+        "sources_failed": 2,
+        "sources_succeeded": 7
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-partners-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/partner-sources.json",
+        "seed_sha256": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "source_ids": [
+          "github-for-startups-partners",
+          "aws-activate-featured",
+          "launchvic-ai-preaccelerators",
+          "henson-microsoft-network",
+          "innovation-bay-australia-vc",
+          "tenity-microsoft-network",
+          "arvo-microsoft-network",
+          "maxis-microsoft-network",
+          "leap-microsoft-network"
+        ]
+      },
+      "snapshot_sha256": "fa2fc041152b7e411cf4a2e89e512ea96ba7b8cd86613983c8c1b9ecd566ff52",
+      "source_revisions": {
+        "arvo-microsoft-network": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "aws-activate-featured": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "github-for-startups-partners": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "henson-microsoft-network": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "innovation-bay-australia-vc": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "launchvic-ai-preaccelerators": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "leap-microsoft-network": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "maxis-microsoft-network": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d",
+        "tenity-microsoft-network": "8be84c871a76863ec21ff160f13c40f343352bf92ebc99e80c7941328236082d"
+      },
+      "started_at": "2026-12-17T21:06:35Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:07:10Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:37:10Z",
+      "mode": "programs",
+      "outcome": {
+        "candidates_discovered": 139,
+        "coverage_reference": "research/crawl/latest-programs.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (latest-programs.json); see the crawl artifact for the full snapshot.",
+        "sources": [
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Google for Startups programme directory",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Google for Startups Asia Pacific accelerators",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Innovation Victoria accelerator programmes",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Innovation Victoria pre-accelerator programmes",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Australian grants and programmes finder",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Startup SG programmes",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Startup India government schemes",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "UK innovation funding finder",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Canada NRC IRAP support",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Pathways to Funding",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Innovative Solutions Canada AI governance challenge",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Female Founders Co-Investment Fund QLD",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Ignite Program NT",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Ignite Program Guidelines (18 June 2026)",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Carbon Innovation Grants Program — Round 3",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Carbon Innovation Grants Program Round 3 documents (updated 4 November 2026)",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Startmate programmes and offerings",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "NSW Government grants and funding finder",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Seed-Start Grant Program SA",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Accelerating Trade Grant Program TAS",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Energy Innovation Fund ACT",
+            "status": "ok"
+          }
+        ],
+        "sources_attempted": 21,
+        "sources_failed": 5,
+        "sources_succeeded": 16
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-programs-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/program-sources.json",
+        "seed_sha256": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "source_ids": [
+          "google-directory",
+          "google-apac",
+          "victoria-accelerators",
+          "victoria-pre-accelerators",
+          "au-grants",
+          "singapore-sg",
+          "india-schemes",
+          "uk-innovate",
+          "canada-irap",
+          "uk-pathways-funding",
+          "canada-isc-ai-governance",
+          "qld-female-founders",
+          "ignite-nt",
+          "ignite-nt-guidelines",
+          "wa-carbon-innovation-grants-r3",
+          "wa-carbon-innovation-grants-r3-documents",
+          "startmate-offerings",
+          "nsw-grants-finder",
+          "sa-seed-start",
+          "tas-accelerating-trade",
+          "act-energy-innovation-fund"
+        ]
+      },
+      "snapshot_sha256": "9868c6ea2cf5965f69de01ef412c449dfd6c9e849d8ddfc8159362b994d5529a",
+      "source_revisions": {
+        "act-energy-innovation-fund": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "au-grants": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "canada-irap": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "canada-isc-ai-governance": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "google-apac": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "google-directory": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "ignite-nt": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "ignite-nt-guidelines": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "india-schemes": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "nsw-grants-finder": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "qld-female-founders": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "sa-seed-start": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "singapore-sg": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "startmate-offerings": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "tas-accelerating-trade": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "uk-innovate": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "uk-pathways-funding": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "victoria-accelerators": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "victoria-pre-accelerators": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "wa-carbon-innovation-grants-r3": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb",
+        "wa-carbon-innovation-grants-r3-documents": "4505cacb1faea0081780748fc2d3595680d2fee32e836782d6a0b4b9c28baacb"
+      },
+      "started_at": "2026-12-17T21:07:10Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:17:01Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:47:01Z",
+      "mode": "news",
+      "outcome": {
+        "candidates_discovered": 269,
+        "coverage_reference": "research/crawl/latest-news.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (latest-news.json); see the crawl artifact for the full snapshot.",
+        "sources": [
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Canva",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Airwallex",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Bugcrowd",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Culture Amp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Q-CTRL",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Emesent",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "FloodMapp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "PsiQuantum",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cauldron",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Advanced Navigation",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Diraq",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Arkeus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Arlula",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "AgriDigital",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "August Robotics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Baraja",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "SunDrive",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "ULUU",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Skykraft",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Andromeda Robotics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Endua",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "MGA Thermal",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "AdvanCell",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "ENA Respiratory",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Tiliter",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "JigSpace",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Amber Electric",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cortical Labs",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CoinJar",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Lorikeet",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Go1",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Terria",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Stripe",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Revolut",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Attio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Partly",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Wayve",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Abridge",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Aidoc",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cloudflare",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Akeneo",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "AMBOSS",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Affinity",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Wise",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Synthesia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "UiPath",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 2,
+            "source": "Coinbase",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Ambience Healthcare",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Loam Bio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Billogram",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cardless",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Baseten",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Bitrise",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Carta",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Agicap",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Alloy",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Anytype",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "CAIS",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Archistar",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Atticus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Avarni",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Strongroom AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cyble",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Darwinium",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Azura Ophthalmics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Procore",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Accelo",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cactos",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Alta",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CounterCurrent",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Puralink",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "CatalYm",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Currus Biologics",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "ai-coustics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "OriginsNext",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Eyes of AI",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Chronicle",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "CarbonChain",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Adora",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Blink",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Aravax",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Akridata",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Authsignal",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "atopile",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "AstronauTx",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Breaker",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Consensus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Axelia Oncology",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Byron",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "T:0",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Kimia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "15Five",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "6sense",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Aiven",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Alchemy",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Anduril Industries",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Addepar",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Ably",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Alation",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Arctic Wolf",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Amperity",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Andela",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Boom Supersonic",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Boku",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Babbel",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "BetterUp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "BlaBlaCar",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Blockdaemon",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Startup Daily",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "SmartCompany",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "InnovationAus",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Overnight Success",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Cerebras Systems",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cato Networks",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cedar",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "CircleCI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "ClassPass",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Clearco",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "ClickHouse",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "ClickUp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Climate X",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CloudBees",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CloudTrucks",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cloudera",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Clove",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Clover Health",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Clutch",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Coactive AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Code Climate",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Codecademy",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "CodeRabbit",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "CodeSignal",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Cohere",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Cohesity",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "CoinDCX",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Coinflow",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "CoinSwitch",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Collective Health",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Collectly",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Collibra",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Comanche Biopharma",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "comma.ai",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Common Fabric",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Commonwealth",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Compass Reg",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "ComplyAdvantage",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Complyance",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Conduit",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "ConfigHub",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Confluent",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Consensys",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Constantinople",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Constructor",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Contentful",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Continua",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Contraline",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Convex",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Coplay",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Cortea",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Cotool",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Counsel Health",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Courier",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Covalent",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Covalent Networks",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cover Genius",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Covera Health",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cowboy Space Corporation",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Crash Override",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CREATE Medicines",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Creatio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Crediflow AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Credit Benchmark",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Credit Karma",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cresta",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cribl",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Criteo",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cross River Bank",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Crossmint",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Crusoe Energy",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CUR8",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Custodia Bank",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CX2",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "CYGNVS",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cyera",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cymbal",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cyngn",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cypress",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cytely",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Daffy",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Dagger",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Dagster Labs",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Daily",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Damora Therapeutics",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Dandelion Energy",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Darwinbox",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "DataHub (Acryl Data)",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Databricks",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Dataiku",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "DataRobot",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "dbt Labs",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Dealpath",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Decagon",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Decentraland",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Deck",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Deepcell",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "DeepL",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Deepnote",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "deepset",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Defense Unicorns",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Defined Networking",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Definitive",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Degreed",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Deliveroo",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Delve Bio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Demand-Genius",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Dentio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Depict",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Deputy",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "DerivaDEX",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Descope",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Descript",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "DevZero",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Dexterity",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "DFNS",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Dialogue",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Digital Diagnostics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "DigitalOcean",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Digits",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Disco (commerce media network)",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Discord",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Distance Technologies",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "District",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Distyl AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Docker, Inc.",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "DoorDash",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Doppel",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "DOSS",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Dotfile",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Doubleword",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Dovetail",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "DraftWise",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Drata",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Dren Bio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Dropzone AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "DualEntry",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Duffel",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Duna",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Dune Analytics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Duo Security",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Duolingo",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Duvo AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Dwolla",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Dyno Therapeutics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "E-Pal",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Earendil",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Echodyne",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Eco",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Editas Medicine",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Edra",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Efficient Computer",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "eHealth",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Elastic",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Elementor",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "ElevenLabs",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "EliseAI",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Emburse",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Enclave",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Endor Labs",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Endra",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "EngFlow",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Enrich",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Epirus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "ePropulsion",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "EQL",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "EthonAI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Euler Finance",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Everlab",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Everlaw",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Evervault",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Exa",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Expel",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "ezCater",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Facet (financial planning)",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Factor (energy pricing)",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Factor House",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Fair Supply",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Faire",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "FalconX",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Falkin",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 1,
+            "source": "Fanatics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Farther",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Federato",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Feedzai",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Felt",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Fenris Creations",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Fiddler AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Figma",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Finaloop",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Finix",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "FIOR",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Fireworks AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "First AML",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "First Resonance",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Fitogether",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Fiveable",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Fivecast",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Flashbots",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "flatfair",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Flatiron Health",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Flatpay",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Fleet Space Technologies",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Flexport",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Flipboard",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Flock Safety",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "FlowX.AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Flowhaven",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Fluency",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Flux (PCB design)",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Fonoa",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Formal",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Formation Bio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Fourthwall",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Fragment (fragment.ai)",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Framer",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "FrankieOne",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Freespira",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "FreeWill",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "FullContact",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Fullview",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Fundin",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Funding Circle",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "FurtherAI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "GAIB",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Gainsight",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Galileo Health",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Gallatin AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Gamebeast",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Garner Health",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Gate Bioscience",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Gather Town",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "GatherHQ",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Gaya",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Geckoboard",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Gelato",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "General Compute Inc",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "General Translation",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Generalist AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Genesis Global",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Genesis Molecular AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Genie AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Gifted",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Gimlet Labs",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "GitButler",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "GitGuardian",
+            "status": "ok"
+          }
+        ],
+        "sources_attempted": 354,
+        "sources_failed": 38,
+        "sources_succeeded": 316
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-news-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/startup-news-sources.json",
+        "seed_sha256": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "source_ids": [
+          "canva-news",
+          "airwallex-news",
+          "bugcrowd-news",
+          "culture-amp-news",
+          "q-ctrl-news",
+          "emesent-news",
+          "floodmapp-news",
+          "psiquantum-news",
+          "cauldron-news",
+          "advanced-navigation-news",
+          "diraq-news",
+          "arkeus-news",
+          "arlula-news",
+          "agridigital-news",
+          "august-robotics-news",
+          "baraja-news",
+          "sundrive-news",
+          "uluu-news",
+          "skykraft-news",
+          "andromeda-robotics-news",
+          "endua-news",
+          "mga-thermal-news",
+          "advancell-news",
+          "ena-respiratory-news",
+          "tiliter-news",
+          "jigspace-news",
+          "amber-electric-news",
+          "cortical-labs-news",
+          "coinjar-news",
+          "lorikeet-news",
+          "go1-news",
+          "terria-news",
+          "stripe-news",
+          "revolut-news",
+          "attio-news",
+          "partly-news",
+          "wayve-news",
+          "abridge-news",
+          "aidoc-news",
+          "cloudflare-news",
+          "akeneo-news",
+          "amboss-news",
+          "affinity-news",
+          "wise-news",
+          "synthesia-news",
+          "uipath-news",
+          "coinbase-news",
+          "ambience-healthcare-news",
+          "loam-bio-news",
+          "billogram-news",
+          "cardless-news",
+          "baseten-news",
+          "bitrise-news",
+          "carta-news",
+          "agicap-news",
+          "alloy-news",
+          "anytype-news",
+          "cais-news",
+          "archistar-news",
+          "atticus-news",
+          "avarni-news",
+          "strongroom-ai-news",
+          "cyble-news",
+          "darwinium-news",
+          "azura-ophthalmics-news",
+          "procore-news",
+          "accelo-news",
+          "cactos-news",
+          "alta-news",
+          "countercurrent-news",
+          "puralink-news",
+          "catalym-news",
+          "currus-biologics-news",
+          "ai-coustics-news",
+          "originsnext-news",
+          "eyes-of-ai-news",
+          "chronicle-news",
+          "carbonchain-news",
+          "adora-news",
+          "blink-news",
+          "aravax-news",
+          "akridata-news",
+          "authsignal-news",
+          "atopile-news",
+          "astronautx-news",
+          "breaker-news",
+          "consensus-news",
+          "axelia-oncology-news",
+          "byron-news",
+          "t0-news",
+          "kimia-news",
+          "15five-news",
+          "6sense-news",
+          "aiven-news",
+          "alchemy-news",
+          "anduril-news",
+          "addepar-news",
+          "ably-news",
+          "alation-news",
+          "arctic-wolf-news",
+          "amperity-news",
+          "andela-news",
+          "boom-supersonic-news",
+          "boku-news",
+          "babbel-news",
+          "betterup-news",
+          "blablacar-news",
+          "blockdaemon-news",
+          "startup-daily-funding",
+          "smartcompany-startupsmart",
+          "innovationaus-news",
+          "overnight-success-capital-raise",
+          "cerebras-news",
+          "cato-networks-news",
+          "cedar-news",
+          "circleci-news",
+          "classpass-news",
+          "clearco-news",
+          "clickhouse-news",
+          "clickup-news",
+          "climate-x-news",
+          "cloudbees-news",
+          "cloudtrucks-news",
+          "cloudera-news",
+          "clove-news",
+          "clover-health-news",
+          "clutch-news",
+          "coactive-ai-news",
+          "code-climate-news",
+          "codecademy-news",
+          "coderabbit-news",
+          "codesignal-news",
+          "cohere-news",
+          "cohesity-news",
+          "coindcx-news",
+          "coinflow-news",
+          "coinswitch-news",
+          "collective-health-news",
+          "collectly-news",
+          "collibra-news",
+          "comanche-biopharma-news",
+          "comma-ai-news",
+          "common-fabric-news",
+          "commonwealth-news",
+          "compass-reg-news",
+          "complyadvantage-news",
+          "complyance-news",
+          "conduit-news",
+          "confighub-news",
+          "confluent-news",
+          "consensys-news",
+          "constantinople-news",
+          "constructor-news",
+          "contentful-news",
+          "continua-news",
+          "contraline-news",
+          "convex-news",
+          "coplay-news",
+          "cortea-news",
+          "cotool-news",
+          "counsel-health-news",
+          "courier-news",
+          "covalent-news",
+          "covalent-networks-news",
+          "cover-genius-news",
+          "covera-health-news",
+          "cowboy-space-corporation-news",
+          "crash-override-news",
+          "create-medicines-news",
+          "creatio-news",
+          "crediflow-ai-news",
+          "credit-benchmark-news",
+          "credit-karma-news",
+          "cresta-news",
+          "cribl-news",
+          "criteo-news",
+          "cross-river-bank-news",
+          "crossmint-news",
+          "crusoe-energy-news",
+          "cur8-news",
+          "custodia-bank-news",
+          "cx2-news",
+          "cygnvs-news",
+          "cyera-news",
+          "cymbal-news",
+          "cyngn-news",
+          "cypress-news",
+          "cytely-news",
+          "daffy-news",
+          "dagger-news",
+          "dagster-labs-news",
+          "daily-news",
+          "damora-therapeutics-news",
+          "dandelion-energy-news",
+          "darwinbox-news",
+          "datahub-news",
+          "databricks-news",
+          "dataiku-news",
+          "datarobot-news",
+          "dbt-labs-news",
+          "dealpath-news",
+          "decagon-news",
+          "decentraland-news",
+          "deck-news",
+          "deepcell-news",
+          "deepl-news",
+          "deepnote-news",
+          "deepset-news",
+          "defense-unicorns-news",
+          "defined-networking-news",
+          "definitive-news",
+          "degreed-news",
+          "deliveroo-news",
+          "delve-bio-news",
+          "demand-genius-news",
+          "dentio-news",
+          "depict-news",
+          "deputy-news",
+          "derivadex-news",
+          "descope-news",
+          "descript-news",
+          "devzero-news",
+          "dexterity-news",
+          "dfns-news",
+          "dialogue-news",
+          "digital-diagnostics-news",
+          "digitalocean-news",
+          "digits-news",
+          "disco-news",
+          "discord-news",
+          "distance-technologies-news",
+          "district-news",
+          "distyl-ai-news",
+          "docker-news",
+          "doordash-news",
+          "doppel-news",
+          "doss-news",
+          "dotfile-news",
+          "doubleword-news",
+          "dovetail-news",
+          "draftwise-news",
+          "drata-news",
+          "dren-bio-news",
+          "dropzone-ai-news",
+          "dualentry-news",
+          "duffel-news",
+          "duna-news",
+          "dune-analytics-news",
+          "duo-security-news",
+          "duolingo-news",
+          "duvo-ai-news",
+          "dwolla-news",
+          "dyno-therapeutics-news",
+          "e-pal-news",
+          "earendil-news",
+          "echodyne-news",
+          "eco-news",
+          "editas-medicine-news",
+          "edra-news",
+          "efficient-computer-news",
+          "ehealth-news",
+          "elastic-news",
+          "elementor-news",
+          "elevenlabs-news",
+          "eliseai-news",
+          "emburse-news",
+          "enclave-news",
+          "endor-labs-news",
+          "endra-news",
+          "engflow-news",
+          "enrich-news",
+          "epirus-news",
+          "epropulsion-news",
+          "eql-news",
+          "ethonai-news",
+          "euler-finance-news",
+          "everlab-news",
+          "everlaw-news",
+          "evervault-news",
+          "exa-news",
+          "expel-news",
+          "ezcater-news",
+          "facet-news",
+          "factor-news",
+          "factor-house-news",
+          "fair-supply-news",
+          "faire-news",
+          "falconx-news",
+          "falkin-news",
+          "fanatics-news",
+          "farther-news",
+          "federato-news",
+          "feedzai-news",
+          "felt-news",
+          "fenris-creations-news",
+          "fiddler-ai-news",
+          "figma-news",
+          "finaloop-news",
+          "finix-news",
+          "fior-news",
+          "fireworks-ai-news",
+          "first-aml-news",
+          "first-resonance-news",
+          "fitogether-news",
+          "fiveable-news",
+          "fivecast-news",
+          "flashbots-news",
+          "flatfair-news",
+          "flatiron-health-news",
+          "flatpay-news",
+          "fleet-space-technologies-news",
+          "flexport-news",
+          "flipboard-news",
+          "flock-safety-news",
+          "flowx-ai-news",
+          "flowhaven-news",
+          "fluency-news",
+          "flux-news",
+          "fonoa-news",
+          "formal-news",
+          "formation-bio-news",
+          "fourthwall-news",
+          "fragment-news",
+          "framer-news",
+          "frankieone-news",
+          "freespira-news",
+          "freewill-news",
+          "fullcontact-news",
+          "fullview-news",
+          "fundin-news",
+          "funding-circle-news",
+          "furtherai-news",
+          "gaib-news",
+          "gainsight-news",
+          "galileo-health-news",
+          "gallatin-ai-news",
+          "gamebeast-news",
+          "garner-health-news",
+          "gate-bioscience-news",
+          "gather-town-news",
+          "gatherhq-news",
+          "gaya-news",
+          "geckoboard-news",
+          "gelato-news",
+          "general-compute-news",
+          "general-translation-news",
+          "generalist-ai-news",
+          "genesis-global-news",
+          "genesis-molecular-ai-news",
+          "genie-ai-news",
+          "gifted-news",
+          "gimlet-labs-news",
+          "gitbutler-news",
+          "gitguardian-news"
+        ]
+      },
+      "snapshot_sha256": "3cb2c1a980dacea9b6c404654405fa7621389b5177123c550fa6d4de13308dcf",
+      "source_revisions": {
+        "15five-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "6sense-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "ably-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "abridge-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "accelo-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "addepar-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "adora-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "advanced-navigation-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "advancell-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "affinity-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "agicap-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "agridigital-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "ai-coustics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "aidoc-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "airwallex-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "aiven-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "akeneo-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "akridata-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "alation-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "alchemy-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "alloy-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "alta-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "amber-electric-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "ambience-healthcare-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "amboss-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "amperity-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "andela-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "andromeda-robotics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "anduril-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "anytype-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "aravax-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "archistar-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "arctic-wolf-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "arkeus-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "arlula-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "astronautx-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "atopile-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "atticus-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "attio-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "august-robotics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "authsignal-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "avarni-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "axelia-oncology-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "azura-ophthalmics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "babbel-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "baraja-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "baseten-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "betterup-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "billogram-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "bitrise-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "blablacar-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "blink-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "blockdaemon-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "boku-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "boom-supersonic-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "breaker-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "bugcrowd-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "byron-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cactos-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cais-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "canva-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "carbonchain-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cardless-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "carta-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "catalym-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cato-networks-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cauldron-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cedar-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cerebras-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "chronicle-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "circleci-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "classpass-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "clearco-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "clickhouse-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "clickup-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "climate-x-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cloudbees-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cloudera-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cloudflare-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cloudtrucks-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "clove-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "clover-health-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "clutch-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coactive-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "code-climate-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "codecademy-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coderabbit-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "codesignal-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cohere-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cohesity-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coinbase-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coindcx-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coinflow-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coinjar-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coinswitch-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "collective-health-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "collectly-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "collibra-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "comanche-biopharma-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "comma-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "common-fabric-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "commonwealth-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "compass-reg-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "complyadvantage-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "complyance-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "conduit-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "confighub-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "confluent-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "consensus-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "consensys-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "constantinople-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "constructor-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "contentful-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "continua-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "contraline-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "convex-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "coplay-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cortea-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cortical-labs-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cotool-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "counsel-health-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "countercurrent-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "courier-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "covalent-networks-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "covalent-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cover-genius-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "covera-health-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cowboy-space-corporation-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "crash-override-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "create-medicines-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "creatio-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "crediflow-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "credit-benchmark-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "credit-karma-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cresta-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cribl-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "criteo-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cross-river-bank-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "crossmint-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "crusoe-energy-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "culture-amp-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cur8-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "currus-biologics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "custodia-bank-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cx2-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cyble-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cyera-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cygnvs-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cymbal-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cyngn-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cypress-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "cytely-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "daffy-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dagger-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dagster-labs-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "daily-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "damora-therapeutics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dandelion-energy-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "darwinbox-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "darwinium-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "databricks-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "datahub-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dataiku-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "datarobot-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dbt-labs-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dealpath-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "decagon-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "decentraland-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "deck-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "deepcell-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "deepl-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "deepnote-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "deepset-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "defense-unicorns-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "defined-networking-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "definitive-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "degreed-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "deliveroo-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "delve-bio-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "demand-genius-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dentio-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "depict-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "deputy-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "derivadex-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "descope-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "descript-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "devzero-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dexterity-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dfns-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dialogue-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "digital-diagnostics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "digitalocean-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "digits-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "diraq-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "disco-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "discord-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "distance-technologies-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "district-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "distyl-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "docker-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "doordash-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "doppel-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "doss-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dotfile-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "doubleword-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dovetail-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "draftwise-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "drata-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dren-bio-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dropzone-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dualentry-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "duffel-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "duna-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dune-analytics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "duo-security-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "duolingo-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "duvo-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dwolla-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "dyno-therapeutics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "e-pal-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "earendil-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "echodyne-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "eco-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "editas-medicine-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "edra-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "efficient-computer-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "ehealth-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "elastic-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "elementor-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "elevenlabs-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "eliseai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "emburse-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "emesent-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "ena-respiratory-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "enclave-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "endor-labs-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "endra-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "endua-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "engflow-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "enrich-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "epirus-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "epropulsion-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "eql-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "ethonai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "euler-finance-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "everlab-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "everlaw-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "evervault-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "exa-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "expel-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "eyes-of-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "ezcater-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "facet-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "factor-house-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "factor-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fair-supply-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "faire-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "falconx-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "falkin-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fanatics-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "farther-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "federato-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "feedzai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "felt-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fenris-creations-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fiddler-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "figma-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "finaloop-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "finix-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fior-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fireworks-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "first-aml-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "first-resonance-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fitogether-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fiveable-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fivecast-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flashbots-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flatfair-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flatiron-health-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flatpay-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fleet-space-technologies-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flexport-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flipboard-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flock-safety-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "floodmapp-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flowhaven-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flowx-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fluency-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "flux-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fonoa-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "formal-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "formation-bio-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fourthwall-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fragment-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "framer-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "frankieone-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "freespira-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "freewill-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fullcontact-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fullview-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "fundin-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "funding-circle-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "furtherai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gaib-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gainsight-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "galileo-health-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gallatin-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gamebeast-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "garner-health-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gate-bioscience-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gather-town-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gatherhq-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gaya-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "geckoboard-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gelato-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "general-compute-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "general-translation-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "generalist-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "genesis-global-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "genesis-molecular-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "genie-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gifted-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gimlet-labs-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gitbutler-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "gitguardian-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "go1-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "innovationaus-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "jigspace-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "kimia-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "loam-bio-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "lorikeet-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "mga-thermal-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "originsnext-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "overnight-success-capital-raise": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "partly-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "procore-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "psiquantum-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "puralink-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "q-ctrl-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "revolut-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "skykraft-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "smartcompany-startupsmart": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "startup-daily-funding": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "stripe-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "strongroom-ai-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "sundrive-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "synthesia-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "t0-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "terria-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "tiliter-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "uipath-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "uluu-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "wayve-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41",
+        "wise-news": "a19632d77656c8d8eed10c598da4c02afaadd36140e9637debf2db6f5eb69f41"
+      },
+      "started_at": "2026-12-17T21:17:01Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:18:25Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:48:25Z",
+      "mode": "logos",
+      "outcome": {
+        "candidates_discovered": 360,
+        "coverage_reference": "research/crawl/latest-logos.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (latest-logos.json); see the crawl artifact for the full snapshot.",
+        "sources": [
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Blackbird Ventures",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Entrepreneur First",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Station F",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Airtree",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Square Peg",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Side Stage Ventures",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Startmate",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Seedcamp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Partech",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Antler",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "USV",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Madrona",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Kaszek",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CRV",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Pear",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Wing VC",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Uncork",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Boson Ventures",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Jumpstart Studio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "MedTech Actuator",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "RMIT DiscoveryHUB",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Main Sequence",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Rampersand",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Investible",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Artesian",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Brandon Capital",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CoLabs Australia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Cicada Innovations",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "HEX",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Thrive Capital",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Boab AI",
+            "status": "ok"
+          }
+        ],
+        "sources_attempted": 31,
+        "sources_failed": 0,
+        "sources_succeeded": 31
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-logos-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/partner-logo-seeds.csv",
+        "seed_sha256": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "source_ids": [
+          "partner:Q123757058",
+          "partner:Q21592473",
+          "partner:Q32979361",
+          "partner:url-bdf6632389c6e018",
+          "partner:url-8e7db6e290603f06",
+          "partner:url-e7104c89ac8bef15",
+          "partner:url-43940cb70a73d567",
+          "partner:url-4a105d1eefc93455",
+          "partner:url-73b5ba797b009deb",
+          "partner:url-2c7b4e15be765b29",
+          "partner:url-9b39a9c97704e3a6",
+          "partner:url-ca69ce7f1f1dcd50",
+          "partner:url-0eda93b57a62401a",
+          "partner:url-4140a014b06a42d9",
+          "partner:url-b0860bd219c5b30c",
+          "partner:url-21c63ebf3b8fe56e",
+          "partner:url-e169fe158d436836",
+          "partner:url-75bc2540f94a369a",
+          "partner:url-38246c761b72fc62",
+          "partner:url-d9687b4a1da0f053",
+          "partner:url-bfcc38710ba0f2bd",
+          "partner:url-fe9fc7d932d40e5d",
+          "partner:url-243b73fb9994eee8",
+          "partner:url-6a955a1d78f57e6e",
+          "partner:url-de4718059aaa7138",
+          "partner:url-86a3370e78d9dc99",
+          "partner:url-637ee0058272f8b4",
+          "partner:url-7fe44db300b85fc6",
+          "partner:url-4b86d36fe4b92afc",
+          "partner:url-5741f782a9a46e48",
+          "partner:url-685ac4de7e4ba919"
+        ]
+      },
+      "snapshot_sha256": "4bae27305fae0b1df4e87c75ea1d2a26af2aea48c639308f62d209171f558e00",
+      "source_revisions": {
+        "partner:Q123757058": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:Q21592473": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:Q32979361": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-0eda93b57a62401a": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-21c63ebf3b8fe56e": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-243b73fb9994eee8": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-2c7b4e15be765b29": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-38246c761b72fc62": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-4140a014b06a42d9": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-43940cb70a73d567": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-4a105d1eefc93455": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-4b86d36fe4b92afc": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-5741f782a9a46e48": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-637ee0058272f8b4": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-685ac4de7e4ba919": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-6a955a1d78f57e6e": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-73b5ba797b009deb": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-75bc2540f94a369a": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-7fe44db300b85fc6": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-86a3370e78d9dc99": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-8e7db6e290603f06": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-9b39a9c97704e3a6": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-b0860bd219c5b30c": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-bdf6632389c6e018": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-bfcc38710ba0f2bd": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-ca69ce7f1f1dcd50": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-d9687b4a1da0f053": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-de4718059aaa7138": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-e169fe158d436836": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-e7104c89ac8bef15": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "partner:url-fe9fc7d932d40e5d": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457"
+      },
+      "started_at": "2026-12-17T21:18:25Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:19:34Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:49:34Z",
+      "mode": "profiles",
+      "outcome": {
+        "candidates_discovered": 2541,
+        "coverage_reference": "research/crawl/latest-profiles.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (latest-profiles.json); see the crawl artifact for the full snapshot.",
+        "sources": [
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Entrepreneur First",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Airtree",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Square Peg",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Side Stage Ventures",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Startmate",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Seedcamp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Partech",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 1,
+            "source": "Antler",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "USV",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Madrona",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Pear",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Wing VC",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Boson Ventures",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 1,
+            "source": "HEX",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Jumpstart Studio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Main Sequence",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Investible",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Artesian",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Brandon Capital",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Blackbird Ventures",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Cicada Innovations",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "MedTech Actuator",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "RMIT DiscoveryHUB",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Thrive Capital",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Boab AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Station F",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "CRV",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 2,
+            "source": "Uncork",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Kaszek",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "CoLabs Australia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Rampersand",
+            "status": "ok"
+          }
+        ],
+        "sources_attempted": 31,
+        "sources_failed": 0,
+        "sources_succeeded": 31
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-profiles-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/partner-logo-seeds.csv",
+        "seed_sha256": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "source_ids": [
+          "Entrepreneur First",
+          "Airtree",
+          "Square Peg",
+          "Side Stage Ventures",
+          "Startmate",
+          "Seedcamp",
+          "Partech",
+          "Antler",
+          "USV",
+          "Madrona",
+          "Pear",
+          "Wing VC",
+          "Boson Ventures",
+          "HEX",
+          "Jumpstart Studio",
+          "Main Sequence",
+          "Investible",
+          "Artesian",
+          "Brandon Capital",
+          "Blackbird Ventures",
+          "Cicada Innovations",
+          "MedTech Actuator",
+          "RMIT DiscoveryHUB",
+          "Thrive Capital",
+          "Boab AI",
+          "Station F",
+          "CRV",
+          "Uncork",
+          "Kaszek",
+          "CoLabs Australia",
+          "Rampersand"
+        ]
+      },
+      "snapshot_sha256": "f7a68fb135f401db2596669f0b20d7efcaab095f2911db29b9fd3222948a8917",
+      "source_revisions": {
+        "Airtree": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Antler": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Artesian": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Blackbird Ventures": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Boab AI": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Boson Ventures": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Brandon Capital": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "CRV": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Cicada Innovations": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "CoLabs Australia": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Entrepreneur First": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "HEX": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Investible": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Jumpstart Studio": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Kaszek": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Madrona": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Main Sequence": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "MedTech Actuator": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Partech": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Pear": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "RMIT DiscoveryHUB": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Rampersand": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Seedcamp": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Side Stage Ventures": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Square Peg": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Startmate": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Station F": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Thrive Capital": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "USV": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Uncork": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Wing VC": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457"
+      },
+      "started_at": "2026-12-17T21:19:34Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:21:16Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:51:16Z",
+      "mode": "company-profiles",
+      "outcome": {
+        "candidates_discovered": 1257,
+        "coverage_reference": "research/crawl/latest-company-profiles.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (latest-company-profiles.json); see the crawl artifact for the full snapshot.",
+        "sources": [
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "PsiQuantum",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Advanced Navigation",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Airwallex",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Amber Electric",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Alloovium",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Andromeda Robotics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Arkeus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Ascenda",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Brainwaves",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Bugcrowd",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Canva",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cauldron",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "CheckGen",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Common Fabric",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "CrossCourtAI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Culture Amp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cuttable",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Deeligence",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Diraq",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "ENA Respiratory",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Emesent",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Eucalyptus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "FloodMapp",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Fluency",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Fusion Books",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Go1",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Goterra",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Guin",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "JigSpace",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Loam Bio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Lockii",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Neuralindex",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Puralink",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Q-CTRL",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Revolut",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Skykraft",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Strongroom AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Superstat",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Synthesia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "T:0",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Draper",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Tendor",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Thermal Dawn",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "ULUU",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "UiPath",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Vixia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Wayve",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Evatto",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Wise",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Zabidou",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "cascayd",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "OriginsNext",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Gheorg",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "RossOps",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Facere AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Eyes of AI",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Co Connect App",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Totex Energy",
+            "status": "failed"
+          }
+        ],
+        "sources_attempted": 58,
+        "sources_failed": 10,
+        "sources_succeeded": 48
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-company-profiles-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/company-profile-seeds.csv",
+        "seed_sha256": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "source_ids": [
+          "PsiQuantum",
+          "Advanced Navigation",
+          "Airwallex",
+          "Amber Electric",
+          "Alloovium",
+          "Andromeda Robotics",
+          "Arkeus",
+          "Ascenda",
+          "Brainwaves",
+          "Bugcrowd",
+          "Canva",
+          "Cauldron",
+          "CheckGen",
+          "Common Fabric",
+          "CrossCourtAI",
+          "Culture Amp",
+          "Cuttable",
+          "Deeligence",
+          "Diraq",
+          "ENA Respiratory",
+          "Emesent",
+          "Eucalyptus",
+          "FloodMapp",
+          "Fluency",
+          "Fusion Books",
+          "Go1",
+          "Goterra",
+          "Guin",
+          "JigSpace",
+          "Loam Bio",
+          "Lockii",
+          "Neuralindex",
+          "Puralink",
+          "Q-CTRL",
+          "Revolut",
+          "Skykraft",
+          "Strongroom AI",
+          "Superstat",
+          "Synthesia",
+          "T:0",
+          "Draper",
+          "Tendor",
+          "Thermal Dawn",
+          "ULUU",
+          "UiPath",
+          "Vixia",
+          "Wayve",
+          "Evatto",
+          "Wise",
+          "Zabidou",
+          "cascayd",
+          "OriginsNext",
+          "Gheorg",
+          "RossOps",
+          "Facere AI",
+          "Eyes of AI",
+          "Co Connect App",
+          "Totex Energy"
+        ]
+      },
+      "snapshot_sha256": "8786f4e4a919558f9331a50841a7dfb4dc1d8d25fedc2a7829ef03966ccd8037",
+      "source_revisions": {
+        "Advanced Navigation": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Airwallex": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Alloovium": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Amber Electric": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Andromeda Robotics": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Arkeus": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Ascenda": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Brainwaves": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Bugcrowd": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Canva": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Cauldron": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "CheckGen": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Co Connect App": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Common Fabric": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "CrossCourtAI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Culture Amp": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Cuttable": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Deeligence": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Diraq": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Draper": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "ENA Respiratory": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Emesent": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Eucalyptus": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Evatto": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Eyes of AI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Facere AI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "FloodMapp": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Fluency": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Fusion Books": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Gheorg": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Go1": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Goterra": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Guin": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "JigSpace": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Loam Bio": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Lockii": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Neuralindex": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "OriginsNext": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "PsiQuantum": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Puralink": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Q-CTRL": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Revolut": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "RossOps": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Skykraft": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Strongroom AI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Superstat": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Synthesia": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "T:0": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Tendor": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Thermal Dawn": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Totex Energy": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "ULUU": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "UiPath": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Vixia": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Wayve": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Wise": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Zabidou": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "cascayd": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22"
+      },
+      "started_at": "2026-12-17T21:21:16Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:21:16Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:51:16Z",
+      "mode": "portraits",
+      "outcome": {
+        "candidates_discovered": 280,
+        "coverage_reference": "research/crawl/latest-portraits.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (latest-portraits.json); see the crawl artifact for the full snapshot.",
+        "sources": [
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "PsiQuantum",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Advanced Navigation",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Airwallex",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Amber Electric",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Alloovium",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Andromeda Robotics",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Arkeus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Ascenda",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Brainwaves",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Bugcrowd",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Canva",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cauldron",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "CheckGen",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Common Fabric",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "CrossCourtAI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Culture Amp",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Cuttable",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Deeligence",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Diraq",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "ENA Respiratory",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Emesent",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Eucalyptus",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "FloodMapp",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Fluency",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Fusion Books",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Go1",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Goterra",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Guin",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "JigSpace",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Loam Bio",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Lockii",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Neuralindex",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Puralink",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Q-CTRL",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Revolut",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Skykraft",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Strongroom AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Superstat",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Synthesia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "T:0",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Draper",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Tendor",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Thermal Dawn",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "ULUU",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "UiPath",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Vixia",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Wayve",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Evatto",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Wise",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Zabidou",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "cascayd",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "OriginsNext",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 3,
+            "pages_ok": 3,
+            "source": "Gheorg",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "RossOps",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 1,
+            "source": "Facere AI",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Eyes of AI",
+            "status": "failed"
+          },
+          {
+            "pages_attempted": 2,
+            "pages_ok": 2,
+            "source": "Co Connect App",
+            "status": "ok"
+          },
+          {
+            "pages_attempted": 1,
+            "pages_ok": 0,
+            "source": "Totex Energy",
+            "status": "failed"
+          }
+        ],
+        "sources_attempted": 58,
+        "sources_failed": 10,
+        "sources_succeeded": 48
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-portraits-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/company-profile-seeds.csv",
+        "seed_sha256": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "source_ids": [
+          "PsiQuantum",
+          "Advanced Navigation",
+          "Airwallex",
+          "Amber Electric",
+          "Alloovium",
+          "Andromeda Robotics",
+          "Arkeus",
+          "Ascenda",
+          "Brainwaves",
+          "Bugcrowd",
+          "Canva",
+          "Cauldron",
+          "CheckGen",
+          "Common Fabric",
+          "CrossCourtAI",
+          "Culture Amp",
+          "Cuttable",
+          "Deeligence",
+          "Diraq",
+          "ENA Respiratory",
+          "Emesent",
+          "Eucalyptus",
+          "FloodMapp",
+          "Fluency",
+          "Fusion Books",
+          "Go1",
+          "Goterra",
+          "Guin",
+          "JigSpace",
+          "Loam Bio",
+          "Lockii",
+          "Neuralindex",
+          "Puralink",
+          "Q-CTRL",
+          "Revolut",
+          "Skykraft",
+          "Strongroom AI",
+          "Superstat",
+          "Synthesia",
+          "T:0",
+          "Draper",
+          "Tendor",
+          "Thermal Dawn",
+          "ULUU",
+          "UiPath",
+          "Vixia",
+          "Wayve",
+          "Evatto",
+          "Wise",
+          "Zabidou",
+          "cascayd",
+          "OriginsNext",
+          "Gheorg",
+          "RossOps",
+          "Facere AI",
+          "Eyes of AI",
+          "Co Connect App",
+          "Totex Energy"
+        ]
+      },
+      "snapshot_sha256": "cafe09a80e0648aec27aac434260e9f5e249052d39959c9d18c4d09b7971e464",
+      "source_revisions": {
+        "Advanced Navigation": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Airwallex": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Alloovium": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Amber Electric": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Andromeda Robotics": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Arkeus": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Ascenda": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Brainwaves": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Bugcrowd": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Canva": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Cauldron": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "CheckGen": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Co Connect App": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Common Fabric": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "CrossCourtAI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Culture Amp": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Cuttable": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Deeligence": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Diraq": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Draper": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "ENA Respiratory": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Emesent": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Eucalyptus": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Evatto": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Eyes of AI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Facere AI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "FloodMapp": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Fluency": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Fusion Books": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Gheorg": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Go1": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Goterra": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Guin": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "JigSpace": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Loam Bio": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Lockii": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Neuralindex": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "OriginsNext": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "PsiQuantum": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Puralink": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Q-CTRL": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Revolut": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "RossOps": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Skykraft": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Strongroom AI": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Superstat": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Synthesia": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "T:0": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Tendor": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Thermal Dawn": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Totex Energy": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "ULUU": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "UiPath": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Vixia": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Wayve": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Wise": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "Zabidou": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22",
+        "cascayd": "68247cbeba4fd9b589fb3e0fb756970b410835f97345f7cb48bc1194980c4b22"
+      },
+      "started_at": "2026-12-17T21:21:16Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
+    },
+    {
+      "args": {},
+      "artifact_url": null,
+      "catalogue_revision": "5c4a42c5a5f4fabebae6f588427bccf85c9102a5",
+      "claimed_at": "2026-12-17T21:22:50Z",
+      "claimed_by": "github-actions",
+      "finished_at": "2026-12-17T21:22:50Z",
+      "lease_expires_at": "2026-12-17T21:52:50Z",
+      "mode": "partner-candidates",
+      "outcome": {
+        "candidates_discovered": 20,
+        "coverage_reference": "research/crawl/partner-update-candidates.json",
+        "notes": "Recorded by scripts/record_crawl_runs.py from the partner-research workflow snapshot (partner-update-candidates.json); see the crawl artifact for the full snapshot.",
+        "sources": [],
+        "sources_attempted": 32,
+        "sources_failed": 0,
+        "sources_succeeded": 32
+      },
+      "published_pr": null,
+      "review_status": "unreviewed",
+      "run_id": "crawl-20261217-partner-candidates-69",
+      "run_url": "https://github.com/castlemilk/startup-atlas/actions/runs/50157527770",
+      "scope": {
+        "seed_file": "data/partner-logo-seeds.csv",
+        "seed_sha256": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "source_ids": [
+          "Blackbird Ventures",
+          "Entrepreneur First",
+          "Station F",
+          "Airtree",
+          "Square Peg",
+          "Side Stage Ventures",
+          "Startmate",
+          "Seedcamp",
+          "Partech",
+          "Antler",
+          "USV",
+          "Madrona",
+          "Kaszek",
+          "CRV",
+          "Pear",
+          "Wing VC",
+          "Uncork",
+          "Thrive Capital",
+          "Boab AI",
+          "Boson Ventures",
+          "Cicada Innovations",
+          "CoLabs Australia",
+          "HEX",
+          "Illume Ventures",
+          "Jumpstart Studio",
+          "MedTech Actuator",
+          "RMIT DiscoveryHUB",
+          "Main Sequence",
+          "Rampersand",
+          "Investible",
+          "Artesian",
+          "Brandon Capital"
+        ]
+      },
+      "snapshot_sha256": "eb2328b4c708eead929747a6fb940fc8b8c414b920b6b1514e14992dee4e5f8f",
+      "source_revisions": {
+        "Airtree": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Antler": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Artesian": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Blackbird Ventures": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Boab AI": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Boson Ventures": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Brandon Capital": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "CRV": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Cicada Innovations": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "CoLabs Australia": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Entrepreneur First": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "HEX": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Illume Ventures": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Investible": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Jumpstart Studio": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Kaszek": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Madrona": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Main Sequence": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "MedTech Actuator": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Partech": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Pear": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "RMIT DiscoveryHUB": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Rampersand": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Seedcamp": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Side Stage Ventures": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Square Peg": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Startmate": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Station F": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Thrive Capital": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "USV": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Uncork": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457",
+        "Wing VC": "2f1a93118c7885bc42c4d9837060437bd27be83974b9af1c86ea66ae03264457"
+      },
+      "started_at": "2026-12-17T21:22:50Z",
+      "status": "completed",
+      "superseded_by": null,
+      "supersedes": null,
+      "version": 1
     }
   ],
   "version": 1

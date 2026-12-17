@@ -223040,6 +223040,292 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:first-resonance:series-a:14000000",
+      "kind": "fact",
+      "subject": "startup:first-resonance",
+      "subject_key": "first-resonance:series-a:14000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.firstresonance.io/blog",
+        "https://www.firstresonance.io/blog/14m-series-a"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-17T21:22:46Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "491e0dab522bb3f8ad43496fe1e5b9069f5ccb14e40eac3db3f77d96da28d737",
+      "draft_round": {
+        "startup": "First Resonance",
+        "amount": 14000000.0,
+        "currency": "USD",
+        "stage": "Series A",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.firstresonance.io/blog/14m-series-a",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
+        "lead_investor": "Craft Ventures",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:fleet-space-technologies:series-b:26400000",
+      "kind": "fact",
+      "subject": "startup:fleet-space-technologies",
+      "subject_key": "fleet-space-technologies:series-b:26400000",
+      "candidates": [],
+      "evidence": [
+        "https://www.fleetspace.com/newsroom",
+        "https://www.fleetspace.com/newsroom/fleet-space-technologies-secures-26-4-m-usd-in-series-b-funding"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-17T21:22:46Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "b5d481de614507f894e1c0710223823b315b924306725f0017c7a507476a57bb",
+      "draft_round": {
+        "startup": "Fleet Space Technologies",
+        "amount": 26400000.0,
+        "currency": "AUD",
+        "stage": "Series B",
+        "date": "2021-11-17",
+        "date_basis": "article-dateline",
+        "source_url": "https://www.fleetspace.com/newsroom/fleet-space-technologies-secures-26-4-m-usd-in-series-b-funding",
+        "currency_basis": "bare $ read as AUD from Australia HQ context (assumed)"
+      }
+    },
+    {
+      "id": "fact:fleet-space-technologies:series-d:150000000",
+      "kind": "fact",
+      "subject": "startup:fleet-space-technologies",
+      "subject_key": "fleet-space-technologies:series-d:150000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.fleetspace.com/newsroom",
+        "https://www.fleetspace.com/newsroom/fleet-space-closes-a-150m-series-d-with-a-800m-valuation"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-17T21:22:46Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9c59a98fe5a7b8fc73ac5b3959f57979fbd9697d92c54e65f158786f5602c7a7",
+      "draft_round": {
+        "startup": "Fleet Space Technologies",
+        "amount": 150000000.0,
+        "currency": "AUD",
+        "stage": "Series D",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.fleetspace.com/newsroom/fleet-space-closes-a-150m-series-d-with-a-800m-valuation",
+        "lead_investor": "Arm",
+        "lead_investors": [
+          "Arm",
+          "Ontario Teachers’ Pension Plan"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:fleet-space-technologies:value:announced-valuation:800000000:undated",
+      "kind": "fact",
+      "subject": "startup:fleet-space-technologies",
+      "subject_key": "fleet-space-technologies:value:announced-valuation:800000000:undated",
+      "candidates": [],
+      "evidence": [
+        "https://www.fleetspace.com/newsroom",
+        "https://www.fleetspace.com/newsroom/fleet-space-closes-a-150m-series-d-with-a-800m-valuation"
+      ],
+      "confidence": 0.5,
+      "created_at": "2026-12-17T21:22:48Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "9c59a98fe5a7b8fc73ac5b3959f57979fbd9697d92c54e65f158786f5602c7a7",
+      "draft_value": {
+        "startup": "Fleet Space Technologies",
+        "amount": 800000000.0,
+        "currency": "AUD",
+        "date": null,
+        "date_basis": null,
+        "event": "announced_valuation",
+        "stage": "Series D",
+        "exchange": null,
+        "ticker": null,
+        "approximate": false,
+        "source_url": "https://www.fleetspace.com/newsroom/fleet-space-closes-a-150m-series-d-with-a-800m-valuation"
+      }
+    },
+    {
+      "id": "fact:fluency:pre-seed:1500000",
+      "kind": "fact",
+      "subject": "startup:fluency",
+      "subject_key": "fluency:pre-seed:1500000",
+      "candidates": [],
+      "evidence": [
+        "https://usefluency.com/blog",
+        "https://usefluency.com/blog/fluency-raises-1-5m-to-transform-enterprise-operations"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-17T21:22:47Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "bb170cb3129076c7544ee65bcc9bdf710731d3fa081291f69762eac3fd73f7e3",
+      "draft_round": {
+        "startup": "Fluency",
+        "amount": 1500000.0,
+        "currency": "USD",
+        "stage": "Pre-Seed",
+        "date": "2025-04-29",
+        "date_basis": "article-dateline",
+        "source_url": "https://usefluency.com/blog/fluency-raises-1-5m-to-transform-enterprise-operations",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)"
+      }
+    },
+    {
+      "id": "fact:fluency:seed:6000000",
+      "kind": "fact",
+      "subject": "startup:fluency",
+      "subject_key": "fluency:seed:6000000",
+      "candidates": [],
+      "evidence": [
+        "https://usefluency.com/blog",
+        "https://usefluency.com/blog/fluency-raises-6m-seed-accel"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-17T21:22:47Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "ab203fc503b4765e5f10d1d4934f1690e724e962e2fd9db239efc7ad70c7d593",
+      "draft_round": {
+        "startup": "Fluency",
+        "amount": 6000000.0,
+        "currency": "USD",
+        "stage": "Seed",
+        "date": "2026-02-09",
+        "date_basis": "article-publication",
+        "source_url": "https://usefluency.com/blog/fluency-raises-6m-seed-accel",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
+        "lead_investor": "Accel",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:furtherai:series-a:25000000",
+      "kind": "fact",
+      "subject": "startup:furtherai",
+      "subject_key": "furtherai:series-a:25000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.furtherai.com/blog",
+        "https://www.furtherai.com/blog/furtherai-announces-25m-series-a-from-andreessen-horowitz-to-transform-insurance-workflows-with-ai-automating-busywork"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-17T21:22:47Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "4e394f134822bc2057623950982316b2f817f26b80d9178c479909a3286d5f09",
+      "draft_round": {
+        "startup": "FurtherAI",
+        "amount": 25000000.0,
+        "currency": "USD",
+        "stage": "Series A",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.furtherai.com/blog/furtherai-announces-25m-series-a-from-andreessen-horowitz-to-transform-insurance-workflows-with-ai-automating-busywork",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
+        "lead_investor": "a16z",
+        "lead_investors": [
+          "a16z",
+          "Andreessen Horowitz"
+        ],
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
+      "id": "fact:gamebeast:unknown:3700000",
+      "kind": "fact",
+      "subject": "startup:gamebeast",
+      "subject_key": "gamebeast:unknown:3700000",
+      "candidates": [],
+      "evidence": [
+        "https://gamebeast.gg/news",
+        "https://gamebeast.gg/news/gamebeat-funding"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-17T21:22:48Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "c1213ca12f92bf1d7f2f0a2ece613884f565c1321ad78ff3de07eaf4c69e61af",
+      "draft_round": {
+        "startup": "Gamebeast",
+        "amount": 3700000.0,
+        "currency": "USD",
+        "stage": null,
+        "date": "2025-06-03",
+        "date_basis": "article-dateline",
+        "source_url": "https://gamebeast.gg/news/gamebeat-funding",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)"
+      }
+    },
+    {
+      "id": "fact:gate-bioscience:series-b:65000000",
+      "kind": "fact",
+      "subject": "startup:gate-bioscience",
+      "subject_key": "gate-bioscience:series-b:65000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.gatebio.com/gate-bioscience-announces-65-million-oversubscribed-series-b-financing-to-advance-oral-molecular-gate-medicines-into-the-clinic",
+        "https://www.gatebio.com/news"
+      ],
+      "confidence": 0.55,
+      "created_at": "2026-12-17T21:22:48Z",
+      "run": "69",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "803d642260b6792e6d363616434bedbd0416a57a1d5b6aca5d15bdf367fa6366",
+      "draft_round": {
+        "startup": "Gate Bioscience",
+        "amount": 65000000.0,
+        "currency": "USD",
+        "stage": "Series B",
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.gatebio.com/gate-bioscience-announces-65-million-oversubscribed-series-b-financing-to-advance-oral-molecular-gate-medicines-into-the-clinic",
+        "currency_basis": "bare $ read as USD from United States HQ context (assumed)",
+        "lead_investor": "Forbion",
+        "participants": [],
+        "investors_source": "crawl-extracted (unverified)"
+      }
     }
   ]
 }
