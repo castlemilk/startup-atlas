@@ -3831,6 +3831,32 @@ ADDED_NEWSROOMS = [
     {'id': 'flatpay-news',
      'name': 'Flatpay',
      'url': 'https://www.flatpay.com/press-media'},
+    # One-hundred-fifty-sixth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Fleet Space Technologies' newsroom
+    # (fleetspace.com/newsroom) is its dated
+    # first-party index, leading with 30 and
+    # 13 Nov 2026 entries. Flexport's blog
+    # (flexport.com/blog/) is its dated
+    # first-party index, leading with 15 and
+    # 14 Dec 2026 articles. Checked and not
+    # added: flavrs (no blog index, acquired
+    # by CookUnity), Flax Health (blog posts
+    # undated), Fleek (blog index undated),
+    # Fleex and Flexity (no own-domain dated
+    # index found).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'fleet-space-technologies-news',
+     'name': 'Fleet Space Technologies',
+     'url': 'https://www.fleetspace.com/newsroom'},
+    {'id': 'flexport-news',
+     'name': 'Flexport',
+     'url': 'https://www.flexport.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
