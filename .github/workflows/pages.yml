@@ -105,6 +105,7 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_accelerator_deals.py'
           python3 -m unittest discover -s tests -p 'test_convert_cohort_rounds.py'
           python3 -m unittest discover -s tests -p 'test_graph.py'
+          python3 -m unittest discover -s tests -p 'test_stage_normalisation.py'
           python3 -m unittest discover -s tests -p 'test_query_parquet.py'
           python3 -m unittest tests.test_live_index.ReviewedValuationInputTests
       - name: Check atomic live-index pointer publication
