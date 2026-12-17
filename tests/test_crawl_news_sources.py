@@ -4106,6 +4106,35 @@ ADDED_NEWSROOMS = [
     {'id': 'furtherai-news',
      'name': 'FurtherAI',
      'url': 'https://www.furtherai.com/blog'},
+    # Slice 167 (#82): GAIB's news index
+    # (blog.gaib.ai/tag/news/) is its
+    # first-party index, leading with
+    # dated articles published 26 Oct and
+    # 27 Jul 2026. Gainsight's blog
+    # (gainsight.com/blog/) is its dated
+    # first-party index, leading with
+    # 15 Dec and 8 Dec 2026 entries.
+    # Checked and not added: Fusion Books
+    # (site now serves Canva), Future
+    # Primitive/Future Nostalgia Studios/
+    # Fyto/Felix Pago (no dated
+    # first-party index verified), Gabber
+    # (blog index cards undated),
+    # Fusion-io/Future Kitchen/
+    # Futurestream.tv/Futureverse/g8keep/
+    # Gainspeed/Galileo Technology/
+    # Gallant/Garrison/Gatsby, Inc.
+    # (no website).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'gaib-news',
+     'name': 'GAIB',
+     'url': 'https://blog.gaib.ai/tag/news/'},
+    {'id': 'gainsight-news',
+     'name': 'Gainsight',
+     'url': 'https://www.gainsight.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
