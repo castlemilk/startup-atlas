@@ -4226,6 +4226,30 @@ ADDED_NEWSROOMS = [
     {'id': 'gaya-news',
      'name': 'Gaya',
      'url': 'https://blog.gaya.ai/blog/'},
+    # Slice 172 (#82): Geckoboard's blog
+    # (geckoboard.com/blog/) is its dated
+    # first-party index, leading with
+    # 15 Dec and 8 Dec 2026 entries
+    # (verified live in browser).
+    # Gelato's GelatoConnect blog
+    # (gelato.com/connect/blog) is its
+    # dated first-party index, leading
+    # with 20 Nov and 27 Oct 2026 entries.
+    # Checked and not added this slice:
+    # GC Therapeutics (no dedicated news
+    # index; homepage section mixes
+    # third-party coverage), Gel
+    # (shutting down, team joining Vercel).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'geckoboard-news',
+     'name': 'Geckoboard',
+     'url': 'https://www.geckoboard.com/blog/'},
+    {'id': 'gelato-news',
+     'name': 'Gelato',
+     'url': 'https://www.gelato.com/connect/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
