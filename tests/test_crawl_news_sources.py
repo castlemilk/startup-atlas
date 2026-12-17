@@ -3857,6 +3857,33 @@ ADDED_NEWSROOMS = [
     {'id': 'flexport-news',
      'name': 'Flexport',
      'url': 'https://www.flexport.com/blog/'},
+    # One-hundred-fifty-seventh #82 expansion,
+    # verified live on 2026-12-17 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Flipboard's Inside Flipboard index
+    # (about.flipboard.com/blog/inside-flipboard)
+    # is its dated first-party index, leading
+    # with 24 Nov and 27 Oct 2026 entries.
+    # Flock Safety's blog
+    # (flocksafety.com/blog) is its dated
+    # first-party index, leading with 16 and
+    # 11 Dec 2026 articles. Checked and not
+    # added: FlickPlay and Flipcash (no
+    # own-domain dated index found), Flightfox
+    # (blog stale since Feb 2024), Flip (no
+    # blog index), Flock Homes (insights posts
+    # dated only in metadata, no dated index).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'flipboard-news',
+     'name': 'Flipboard',
+     'url': 'https://about.flipboard.com/blog/inside-flipboard'},
+    {'id': 'flock-safety-news',
+     'name': 'Flock Safety',
+     'url': 'https://www.flocksafety.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
