@@ -55,6 +55,16 @@ Checks, in one stdlib-only run:
                 is descriptive only. A crawl writes a separate artifact,
                 and a successful no-op rebuild preserves entry timestamps,
                 so rebuild/publish freshness requires separate evidence.
+  h. latency  — F2/F3 (KPI scoreboard): F2 is the automated
+                publish-to-index latency, latest.json generated_at minus
+                the committer date of its source_revision (the publish +
+                indexer chain every push, crawl landings included, goes
+                through), target <20 min; F3 is the automated loop
+                wall-clock, latest crawl dispatch-to-finish plus that F2
+                latency, target <30 min. Both were carried as structural
+                reds for weeks without a fresh measurement; this check
+                measures them every run. API/parse failures degrade to
+                WARN unverified, never a false RED.
   g. coverage — catalogue entity completeness (#537), using the
                 eligible-population denominators defined by the
                 collection-coverage contract
@@ -114,6 +124,8 @@ INDEX_RED_AGE_H = 72
 STALE_WARN_DAYS = 5
 STALE_RED_DAYS = 7
 QUEUE_PENDING_WARN = 150
+F2_TARGET_MIN = 20
+F3_TARGET_MIN = 30
 # Coverage floors (#537): a scope's verification_ratio below its floor is
 # RED; below full coverage (1.0) it is WARN. Floors sit below the
 # 25 Nov 2026 baselines noted in the module docstring, except
@@ -219,6 +231,82 @@ def check_crawl(fetch, report):
     else:
         report.add(RED, 'crawl',
                    f'latest run conclusion={conclusion} ({when}) {run.get("html_url", "")}')
+    return run
+
+
+def check_latency(fetch, report, crawl_run, latest, now):
+    """F2/F3 measured latency; see module docstring (h)."""
+    revision = (latest or {}).get('source_revision')
+    generated = (latest or {}).get('generated_at')
+    if not revision or not generated:
+        report.add(WARN, 'latency-f2',
+                   'latest.json carries no source_revision/generated_at; '
+                   'F2 unverified')
+        return
+    url = f'https://api.github.com/repos/{REPO}/commits/{revision}'
+    try:
+        status, body = fetch(url)
+    except FetchError as exc:
+        report.add(WARN, 'latency-f2',
+                   f'could not query GitHub API ({exc}); F2 unverified')
+        return
+    if status != 200:
+        report.add(WARN, 'latency-f2',
+                   f'GitHub API returned HTTP {status}; F2 unverified')
+        return
+    try:
+        committed = _parse_ts(
+            json.loads(body)['commit']['committer']['date'])
+        f2_min = (_parse_ts(generated) - committed).total_seconds() / 60
+    except (ValueError, KeyError, TypeError) as exc:
+        report.add(WARN, 'latency-f2',
+                   f'commit/index timestamps unreadable ({exc}); '
+                   'F2 unverified')
+        return
+    # generated_at is the content version time; the pointer's
+    # source_revision is refreshed in place by no-op publishes, so a
+    # negative value means the pointer already tracks a newer push
+    # than the last content change — the chain is keeping up.
+    if f2_min < 0:
+        # The pointer tracking this revision only bounds the chain
+        # latency by the revision's age; score it only when that bound
+        # is itself inside target, else say unverified rather than
+        # claiming a latency the pointer cannot prove.
+        bound_min = (now - committed).total_seconds() / 60
+        if bound_min < F2_TARGET_MIN:
+            report.add(OK, 'latency-f2',
+                       f'index pointer already tracks {revision[:8]} '
+                       f'committed {bound_min:.1f} min ago (content '
+                       f'version {generated}); push-to-index '
+                       f'<{bound_min:.1f} min, target <{F2_TARGET_MIN} min')
+            f2_min = bound_min
+        else:
+            report.add(WARN, 'latency-f2',
+                       f'index pointer tracks {revision[:8]} but content '
+                       f'version {generated} predates it; push-to-index '
+                       'latency not observable from the pointer, '
+                       'F2 unverified this run')
+            return
+    else:
+        report.add(OK if f2_min < F2_TARGET_MIN else RED, 'latency-f2',
+                   f'push-to-index {f2_min:.1f} min '
+                   f'({revision[:8]} committed '
+                   f'{committed.isoformat()}, index {generated}); '
+                   f'target <{F2_TARGET_MIN} min')
+    try:
+        crawl_min = (_parse_ts(crawl_run['updated_at'])
+                     - _parse_ts(crawl_run['created_at'])
+                     ).total_seconds() / 60
+    except (ValueError, KeyError, TypeError):
+        report.add(WARN, 'latency-f3',
+                   'latest crawl run carries no created_at/updated_at; '
+                   'F3 unverified')
+        return
+    f3_min = crawl_min + f2_min
+    report.add(OK if f3_min < F3_TARGET_MIN else RED, 'latency-f3',
+               f'automated loop {f3_min:.1f} min (crawl dispatch-to-finish '
+               f'{crawl_min:.1f} min + push-to-index {f2_min:.1f} min); '
+               f'target <{F3_TARGET_MIN} min')
 
 
 def check_crawl_progress(fetch, report, now):
@@ -650,9 +738,10 @@ def run_checks(fetch=http_fetch, now=None, data_dir=None, git_date=_git_date,
     now = now or datetime.now(timezone.utc)
     data_dir = Path(data_dir) if data_dir else ROOT / 'data'
     report = Report()
-    check_crawl(fetch, report)
+    crawl_run = check_crawl(fetch, report)
     check_crawl_progress(fetch, report, now)
     latest, manifest = check_index(fetch, report, now)
+    check_latency(fetch, report, crawl_run, latest, now)
     check_corpus_lag(report, manifest, data_dir)
     check_console(fetch, report, latest, manifest, web_dir=web_dir)
     check_checked_dates(report, data_dir, now.date(), git_date)
