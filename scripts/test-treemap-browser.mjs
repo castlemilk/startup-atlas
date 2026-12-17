@@ -383,6 +383,8 @@ try {
   assert.equal(await evaluate("document.querySelector('#treemap-filter-fields').hidden&&document.querySelector('#treemap-filter-toggle').getAttribute('aria-expanded')==='false'"),true,'The default board starts with collapsed filters');
   assert.equal(await evaluate("document.querySelectorAll('#treemap-workspace img[src^=https]').length"),0,'Cards must use only bundled images');
   const reviewedFundingMarks = new Map([
+    ['startup:airwallex','./assets/logos/airwallex.png'],
+    ['startup:canva','./assets/logos/canva.png'],
     ['startup:synthesia','./assets/logos/synthesia.svg'],
     ['startup:culture-amp','./assets/logos/culture-amp.svg'],
     ['startup:quantum-brilliance','./assets/logos/quantum-brilliance.svg'],
@@ -477,6 +479,17 @@ try {
   assert.equal(await evaluate("document.querySelectorAll('#treemap-cards .treemap-card-value').length"),0,
     'Count cards must not show plotted currency amounts; company descriptions may mention money');
   assert.equal(await evaluate("document.querySelectorAll('#treemap-cards .treemap-card-rank').length"),0);
+  for (const [id,file] of [['startup:airwallex','airwallex.png'],['startup:canva','canva.png']]) {
+    const selector=JSON.stringify(markSelector(id));
+    await until(()=>evaluate(`(()=>{
+      const img=document.querySelector(${selector});
+      return img?.getAttribute('src')===${JSON.stringify('./assets/logos/'+file)}&&img.naturalWidth>0&&!img.hidden;
+    })()`),`Reviewed company mark did not load for ${id}`);
+  }
+  for (const id of ['startup:amber-electric','startup:facere-ai']) {
+    assert.equal(await evaluate(`Boolean(document.querySelector('#treemap-cards [data-company="${id}"]')) && document.querySelector(${JSON.stringify(markSelector(id))})===null`),true,
+      `Profile-only mark must not be extended to Cards: ${id}`);
+  }
   await evaluate("globalThis.cardLogoUnderTest=document.querySelector('#treemap-cards img[src*=revolut]')");
   await until(()=>evaluate("cardLogoUnderTest?.naturalWidth>0&&!cardLogoUnderTest.hidden&&cardLogoUnderTest.getBoundingClientRect().height>=100"),'Cards must display available bundled logos at card scale');
   assert.equal(await evaluate("cardLogoUnderTest.getAttribute('src')"),'./assets/logos/revolut.svg');

@@ -52,6 +52,10 @@ const safeImage = entity => safeImageUrl(logoFor(entity.name)) ||
   (state.presentation !== 'cards' && sourceUrl(entity.logo_source) ? safeImageUrl(entity.logo) : '') || '';
 // Cards can use these already published marks while the graph still cites the reviewed asset and issuer.
 const reviewedCardMarks = new Map([
+  // These two approvals cover attributed identification across Atlas. Do not
+  // extend profile-only receipts to Cards or accept arbitrary graph image URLs.
+  ['startup:airwallex', {file:'airwallex.png', source:'https://www.airwallex.com/'}],
+  ['startup:canva', {file:'canva.png', source:'https://www.canva.com/'}],
   ['startup:synthesia', {file:'synthesia.svg', source:'https://www.synthesia.io/'}],
   ['startup:culture-amp', {file:'culture-amp.svg', source:'https://www.cultureamp.com/company/media-kit'}],
   ['startup:quantum-brilliance', {file:'quantum-brilliance.svg', source:'https://quantumbrilliance.com/'}],
