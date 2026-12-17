@@ -4271,6 +4271,28 @@ ADDED_NEWSROOMS = [
     {'id': 'general-translation-news',
      'name': 'General Translation',
      'url': 'https://generaltranslation.com/en-US/blog'},
+    # Slice 174 (#82): Generalist AI's blog
+    # (generalistai.com/blog) is its dated
+    # first-party index, leading with
+    # 8 Dec and 19 Aug 2026 entries
+    # (verified live). Genesis Global's
+    # newsroom (genesis.global/about/newsroom/)
+    # is its dated first-party index, leading
+    # with 14 Oct and 12 Jun 2026 entries.
+    # Checked and not added this slice:
+    # Genesis AI (blog/news indexes are
+    # JS-rendered with no verifiable dates
+    # in fetched text).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'generalist-ai-news',
+     'name': 'Generalist AI',
+     'url': 'https://generalistai.com/blog'},
+    {'id': 'genesis-global-news',
+     'name': 'Genesis Global',
+     'url': 'https://genesis.global/about/newsroom/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
