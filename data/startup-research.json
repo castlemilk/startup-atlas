@@ -83621,9 +83621,74 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Digits",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://digits.com"
+      "website": "https://digits.com",
+      "funding_rounds": [
+        {
+          "id": "digits-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-11-06",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/11/06/stealth-fintech-startup-digits-raises-10-5-million-series-a-from-benchmark-and-others/",
+          "note": "$10.5m Series A led by Benchmark out of stealth, 72 angels participating; already processing $1.5bn+ in transactions. Digit (savings app) and Digit Insurance rounds are name collisions, excluded.",
+          "lead_investors": [
+            "Benchmark"
+          ]
+        },
+        {
+          "id": "digits-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-04-23",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/04/23/digits-launches-a-free-expense-monitoring-dashboard-for-small-businesses-closes-on-22m-series-b/",
+          "note": "$22m Series B led by GV with Benchmark participating, announced with public launch of Digits for Expenses; $8bn in transactions processing.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Benchmark"
+          ]
+        },
+        {
+          "id": "digits-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-03-24",
+          "amount": 65000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/03/24/digits-books-65m-on-a-565m-valuation-to-bring-a-more-dynamic-automated-approach-to-legacy-accounting-tools/",
+          "note": "$65m Series C led by SoftBank Vision Fund 2 at $565m valuation; cumulative $97.5m raised is a total, not a round. No later priced round verified.",
+          "lead_investors": [
+            "SoftBank Vision Fund 2"
+          ],
+          "participants": [
+            "20VC Growth",
+            "GV",
+            "Benchmark"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Wayne Chang and Jeff Seibert, co-founders of Crashlytics (sold to Twitter for >$100m, later to Google), who returned with much of that team.",
+          "source": "https://techcrunch.com/2019/11/06/stealth-fintech-startup-digits-raises-10-5-million-series-a-from-benchmark-and-others/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Mar 2025: Autonomous General Ledger trained on $875bn+ in transactions, auto-booking >93% of inbound transactions after a year testing with hundreds of businesses (company-reported).",
+          "source": "https://digits.com/blog/agl-announcement/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dimensional (DimensionalOS) builds DimOS, an open-source, agent-native operating system for general robotics that lets developers build physical applications in Python — with navigation, perception, spatial memory and agentic control — across humanoids, quadrupeds, drones and manipulators, without requiring ROS. The company also offers hosted teleoperation and data-management tools, and its software is in pre-release beta. It is an active, private company, listed by Union Square Ventures as a 2026 seed investment, and in 2026 it was reported hiring people in San Francisco to walk robot dogs through city streets to collect navigation training data.",
@@ -83636,9 +83701,32 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "DimensionalOS",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.usv.com/portfolio/company/dimensionalos",
-      "website": "https://dimensional.org"
+      "website": "https://dimensional.org",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Stash Pomichter, founder/CEO in San Francisco; team of roboticists/engineers from MIT, CMU, Apple, Amazon Robotics and DJI. No verifiable funding round in primary/press sources — PitchBook early-stage VC entry (Mar 2025, undisclosed) and a job-listing '$30m raised' claim are database/aggregator-only and not encoded; DIMOS memecoin is not company financing.",
+          "source": "https://tau-home.com/en/post/dimensional-residency-no-equity-robotics-accelerator/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Reported Nov 2026: integrations with ~90% of humanoids/quadrupeds, 10,000+ developers, ~40 staff across San Francisco and Shenzhen.",
+          "source": "https://www.youtube.com/watch?v=A3s-f6YeC2g",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "DimOS, open-source (Apache-2.0) agentive operating system/runtime/SDK for generalist robots (humanoids, quadrupeds, drones, manipulators), Python-native, no ROS required.",
+          "source": "https://github.com/dimensionalOS/dimos",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "DIMO, built by Digital Infrastructure Inc., is an open, decentralised vehicle-data network that gives developers a single permissioned API to real-time telemetry, vehicle identity and owner-consent data across more than 50 connected-vehicle brands, while drivers keep control of their data and can earn DIMO token rewards. Its protocol and core tooling are open source, and its products power rentals, fleet tools, insurance products, EV charging apps and AI applications. The company is active and private, and in 2026 it was named a MotorTrend Group Software-Defined Vehicle Award finalist.",
@@ -83743,9 +83831,56 @@
       "hq_city": "Brooklyn",
       "hq_country": "United States",
       "name": "Diode (Diode Computers)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.diode.computer"
+      "website": "https://www.diode.computer",
+      "funding_rounds": [
+        {
+          "id": "diode-computers-yc-s2024",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://365daily.net/diode-computers-is-designing-circuit-boards-with-ai-it-just-raised-11-4-million-led-by-andreessen-horowitz/",
+          "note": "Y Combinator Summer 2024 cohort; no company-specific amount reported in press, standard YC terms not imputed. Database splits ($500k YC pre-seed, $125k seed, Apr 2025 seed/Series B, $14.5m Series A) conflict and are excluded.",
+          "participants": [
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "diode-computers-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-07-23",
+          "amount": 11400000,
+          "currency": "USD",
+          "source": "https://blog.diode.computer/series-a-announcement",
+          "note": "$11.4m Series A led by Andreessen Horowitz; total funding then just over $14m is cumulative, prior amount not split into rounds in press (not back-solved). Diode Collab (diode.io) is a separate company.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Caffeinated Capital",
+            "BoxGroup",
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Davide Asnaghi (CEO; ex-Apple, Butterfly Network, Chromatic) and Lenny Khazan (CTO; met Asnaghi at Butterfly Network), YC S24.",
+          "source": "https://365daily.net/diode-computers-is-designing-circuit-boards-with-ai-it-just-raised-11-4-million-led-by-andreessen-horowitz/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Series A (Jul 2025): 100+ unique board designs shipped in prior year; customers incl. Physical Intelligence, Saronic and Fortune 100/Tier-1 teams, revision counts cut from five to one.",
+          "source": "https://blog.diode.computer/series-a-announcement",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Disco (commerce media network), formerly Co-op Commerce, operates a commerce media network that connects advertisers with shoppers at purchase moments, using AI-driven, personalised offers across checkout, post-purchase and other transaction touchpoints so independent brands can acquire customers without relying on large ad platforms. This is the US company Ground Up lists at Series A stage, and it is distinct from Disco.xyz, the web3 identity company (see evidence notes). The company is active and private, and in 2026 it reported 137% year-over-year gross revenue growth in April and launched a pre-purchase checkout format.",
@@ -83759,9 +83894,75 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Disco (commerce media network)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.groundup.vc/portfolio",
-      "website": "https://disconetwork.com"
+      "website": "https://disconetwork.com",
+      "funding_rounds": [
+        {
+          "id": "disco-pre-seed-2020",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 1600000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/06/29/co-op-raises-5-8m-round-to-help-online-merchants-land-customers-for-less/",
+          "note": "$1.6m pre-seed Jul 2020 (as Co-op Commerce), investors unnamed in press; ~20 brands onboarded. Database $1.45m variant excluded."
+        },
+        {
+          "id": "disco-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-06-29",
+          "amount": 5800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/06/29/co-op-raises-5-8m-round-to-help-online-merchants-land-customers-for-less/",
+          "note": "$5.8m seed led by Sugar Capital with Bessemer and Shopify; 500 brands in network.",
+          "lead_investors": [
+            "Sugar Capital"
+          ],
+          "participants": [
+            "Bessemer Venture Partners",
+            "Shopify"
+          ]
+        },
+        {
+          "id": "disco-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-04",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/disco-raises-20m-series-a-led-by-felicis-ventures-to-unify-the-next-generation-of-online-merchants-301495495.html",
+          "note": "$20m Series A led by Felicis Ventures, announced with Co-op Commerce rebrand to Disco; '$26m raised to date' is cumulative (pre-seed may be double-counted/rounded in company totals). 2016 Stephens Group entry is a different Disco, excluded.",
+          "lead_investors": [
+            "Felicis Ventures"
+          ],
+          "participants": [
+            "Shopify",
+            "Sugar Capital",
+            "Bessemer Venture Partners",
+            "Indicator Ventures",
+            "RiverPark Ventures",
+            "Vibe Capital",
+            "Not Boring Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Conner Sherline, founder/CEO; previously senior roles at Facebook/Instagram (5+ years) and Affirm.",
+          "source": "https://aithority.com/technology/sales-and-customer-support/disco-raises-20-million-series-a-led-by-felicis-ventures-to-unify-the-next-generation-of-online-merchants/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Company-reported May 2026: gross revenue +137% YoY in Apr 2026, 105m+ DiscoFeed loads, 160m+ permissioned shopper profiles, 1,800+ network partners, 1,000+ premium DTC brands.",
+          "source": "https://www.globenewswire.com/news-release/2026/05/14/3294993/0/en/Disco-Reports-137-YoY-Revenue-Growth-Fueled-by-New-Enterprise-Demand-and-Product-Expansion.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Discord Inc. operates Discord, a voice, video and text communication platform organised around community servers, which launched publicly in May 2015 out of Jason Citron's game studio Hammer & Chisel and has grown to more than 200 million monthly active users. Co-founder Jason Citron stepped down as CEO in April 2025, remaining on the board as an advisor, with Humam Sakhnini becoming CEO. Bloomberg and Reuters reported in January 2026 that Discord had confidentially filed for a US IPO, but as of late 2026 there was no public S-1, ticker or listing date and the company remained privately held.",
@@ -83987,9 +84188,67 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Dishpatch",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://dishpatch.co.uk"
+      "website": "https://dishpatch.co.uk",
+      "funding_rounds": [
+        {
+          "id": "dishpatch-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-06-13",
+          "amount": 10000000,
+          "currency": "GBP",
+          "source": "https://siliconcanals.com/dishpatch-raises-11-6m/",
+          "note": "GBP 10m seed co-led by Andreessen Horowitz and LocalGlobe; former Farfetch COO Andrew Robb joined board. Database totals (CB Insights $14.2m, Dealroom range) excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "LocalGlobe"
+          ],
+          "participants": [
+            "Stride",
+            "Entree Capital",
+            "Entrepreneur First"
+          ]
+        },
+        {
+          "id": "dishpatch-crowdcube-2023",
+          "stage": "Equity crowdfunding",
+          "stage_normalised": "Crowdfunding",
+          "announced_on": "2023-10-13",
+          "amount_text": "£1,209,967 raised in wider round at Crowdcube pitch launch; final total unverified",
+          "source": "https://www.crowdcube.com/companies/dishpatch/pitches/b9DM0Z?country=US",
+          "note": "Crowdcube round Oct-Nov 2023 part of a wider round in which GBP 1,209,967 had been raised at pitch launch (pre-money GBP 15,223,140); final closed total not cleanly verifiable (company post claimed GBP 1.4m target smashed, aggregator GBP 1,576,346 unverified) — wider-round figure kept as amount_text, not a final total."
+        },
+        {
+          "id": "dishpatch-acquisition-waitrose-2024",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-06-07",
+          "amount_text": "Undisclosed",
+          "source": "https://www.thegrocer.co.uk/news/waitrose-acquires-meal-kit-delivery-player-dishpatch/692174.article",
+          "note": "Acquired by Waitrose & Partners for an undisclosed sum; founder/CEO Peter Butler remained CEO.",
+          "participants": [
+            "Waitrose & Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2020 by Peter Butler (restaurant operations) and James Terry (digital entrepreneur).",
+          "source": "https://siliconcanals.com/dishpatch-raises-11-6m/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Oct 2023: >230,000 meals sold since 2020, >80,000 customers (>75% outside London), GBP 3.8m revenue in 12 months to Aug 2023.",
+          "source": "https://www.crowdcube.com/companies/dishpatch/pitches/b9DM0Z?country=US",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dispatch (robotics) — the autonomous delivery-robot company, not the Bloomington last-mile delivery platform Dispatch (dispatchit.com) or the Miami wealth-technology company of the same name. It built Carry, an electric semi-autonomous sidewalk robot that could carry up to 100 pounds, and raised a $2 million seed round led by Andreessen Horowitz in 2016. Amazon quietly acquired Dispatch in 2017 and absorbed its team and intellectual property, which contributed to Amazon's Scout delivery robot; Dispatch no longer operates independently.",
@@ -84010,8 +84269,53 @@
       ],
       "hq_country": "United States",
       "name": "Dispatch (robotics)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "dispatch-robotics-seed-2016",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2016-04-06",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/04/06/self-driving-delivery-vehicle-startup-dispatch-raises-2-million-seed-round-led-by-andreessen-horowitz/",
+          "note": "$2m seed led by Andreessen Horowitz with Precursor Ventures participating; pilots at Menlo College and CSU Monterey Bay. HAX accelerator participation carries no reported company amount. Dispatch wealthtech and Dispatch Network (Pune) rounds are collisions, excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Precursor Ventures"
+          ]
+        },
+        {
+          "id": "dispatch-robotics-acquisition-amazon-2017",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2019/02/07/meet-the-tiny-startup-that-helped-build-amazons-scout-robot/",
+          "note": "Acquired by Amazon in 2017 (confirmed retrospectively Feb 2019; sole patent transferred to Amazon Technologies 22 Nov 2017), terms undisclosed; team/IP built Amazon Scout. Database Jan 2017 date and $2.02m total excluded.",
+          "participants": [
+            "Amazon"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Stav Braun (computer vision), Uriah Baalke (Willow Garage alumnus) and Sonia Jin (MIT computer scientist); incorporated spring 2015 in Marina, California, then South San Francisco.",
+          "source": "https://techcrunch.com/2019/02/07/meet-the-tiny-startup-that-helped-build-amazons-scout-robot/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "'Carry' robot: 4 compartments, 100 lb capacity, sidewalk/bike-path delivery; campus pilots delivering mail/packages to students by Apr 2016.",
+          "source": "https://techcrunch.com/2016/04/06/self-driving-delivery-vehicle-startup-dispatch-raises-2-million-seed-round-led-by-andreessen-horowitz/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Helsinki company developing glasses-free mixed reality that turns transparent surfaces such as car windshields and cockpit canopies into 3D head-up displays using a computer-generated light field, aimed at the automotive, aerospace and defence markets. It emerged from stealth in June 2024 and closed a €10 million seed round led by GV — GV's first investment in Finland — in September 2024. The company remains independent and operating.",
@@ -84036,9 +84340,73 @@
       "hq_city": "Helsinki",
       "hq_country": "Finland",
       "name": "Distance Technologies",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://distance.tech"
+      "website": "https://distance.tech",
+      "funding_rounds": [
+        {
+          "id": "distance-technologies-pre-seed-2024",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-06-13",
+          "amount_text": "$2.7 million",
+          "source": "https://mailchi.mp/horizonpr/news-glasses-free-mixed-reality-for-automotive-and-aerospaice",
+          "note": "$2.7m oversubscribed pre-seed led by FOV Ventures and Maki.vc, emerging from stealth; bare-$ for Finnish HQ kept as amount_text. Business Finland participation nature (grant vs equity) unspecified in release.",
+          "lead_investors": [
+            "FOV Ventures",
+            "Maki.vc"
+          ],
+          "participants": [
+            "Business Finland",
+            "Foobar.vc"
+          ]
+        },
+        {
+          "id": "distance-technologies-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-09-24",
+          "amount": 10000000,
+          "currency": "EUR",
+          "source": "https://distance.tech/news/distance-technologies-closes-oversubscribed-eur10m-seed-round-led-by-gv-google-ventures",
+          "note": "EUR 10m oversubscribed seed led by GV (Google Ventures), described as GV's first investment in Finland; press $11m figures are conversions of this round. Database totals ($13.7-13.9m) excluded.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "FOV Ventures",
+            "Maki.vc"
+          ]
+        },
+        {
+          "id": "distance-technologies-forvia-hella-2026",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-09-09",
+          "amount_text": "Undisclosed",
+          "source": "https://distance.tech/news/forvia-hella-invests-in-distance-technologies-and-enters-strategic-development-partnership-to-accelerate-industry-leading-mirrorless-3d-ar-hud-development",
+          "note": "FORVIA HELLA strategic investment via HELLA Ventures alongside mirrorless 3D AR HUD development partnership, amount undisclosed; aggregator $11m venture-round claim misattributes the 2024 seed and is excluded.",
+          "participants": [
+            "HELLA Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Started by Varjo co-founders; CEO/co-founder Urho Konttori (Varjo co-founder).",
+          "source": "https://mailchi.mp/horizonpr/news-glasses-free-mixed-reality-for-automotive-and-aerospaice",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At seed (Sep 2024) demonstrator under evaluation by several leading automotive OEMs, defence/aviation exploring adoption; by 2026 partnerships incl. FORVIA HELLA, Supacat, Patria eALLIANCE and Kia.",
+          "source": "https://distance.tech/news/distance-technologies-closes-oversubscribed-eur10m-seed-round-led-by-gv-google-ventures",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Seattle continuous-delivery and deployment-automation company whose platform helped software engineers deploy code to cloud, virtual-machine and container environments including Kubernetes. It raised a $2.8 million round led by Andreessen Horowitz in 2015. Puppet acquired Distelli in September 2017 for undisclosed terms and absorbed the company and its products; Distelli no longer operates independently.",
@@ -84052,8 +84420,51 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Distelli",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "distelli-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-01-20",
+          "amount": 2800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/01/20/distelli-snags-2-8m-to-build-deployment-as-a-service/",
+          "note": "$2.8m Series A led by Andreessen Horowitz (first funding, bootstrapped to that point, closed autumn 2014); PitchBook angel entry duplicates this round. 'Nearly $3m since founding' is cumulative rounding.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "distelli-acquisition-puppet-2017",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2017-09-20",
+          "amount_text": "Undisclosed",
+          "source": "https://www.geekwire.com/2017/puppet-acquires-distelli-bolster-cloud-computing-automation-platform/",
+          "note": "Acquired by Puppet, terms undisclosed; products/employees moved into Puppet's Seattle office, later rebranded Puppet Pipelines.",
+          "participants": [
+            "Puppet"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rahul Singh, CEO/founder; nine years at Amazon Web Services, fourth engineer hired there.",
+          "source": "https://techcrunch.com/2015/01/20/distelli-snags-2-8m-to-build-deployment-as-a-service/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "15 paying customers and 6 employees at Jan 2015 announcement; by Sep 2017 customers incl. DocuSign, Usermind and Juniper Networks.",
+          "source": "https://techcrunch.com/2015/01/20/distelli-snags-2-8m-to-build-deployment-as-a-service/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Distributional built an enterprise platform for AI testing and evaluation (its DBNL product), aimed at making AI systems safe, secure and reliable by testing distributions of model and agent behaviour rather than single outputs. It raised US$30 million in total, including an US$11 million seed led by Andreessen Horowitz and a US$19 million Series A led by Two Sigma Ventures. In July 2026 the company made a hard pivot to Talaria Scientific — the same Delaware corporation with the same investors, now building a multi-agent harness for computational science — and the Distributional product was sunset.",
@@ -84066,9 +84477,67 @@
       ],
       "hq_country": "United States",
       "name": "Distributional",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://distributional.com"
+      "website": "https://distributional.com",
+      "funding_rounds": [
+        {
+          "id": "distributional-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-12-14",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://distributional.com/blog/we-raised-11m-for-better-ai-testing",
+          "note": "$11m seed led by Andreessen Horowitz to build enterprise AI testing/evaluation platform.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Operator Stack",
+            "Point72 Ventures",
+            "SV Angel",
+            "Two Sigma",
+            "Willowtree Investments"
+          ]
+        },
+        {
+          "id": "distributional-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-10-08",
+          "amount": 19000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/10/08/distributional-raises-19m-to-automate-ai-model-and-app-testing/",
+          "note": "$19m Series A led by Two Sigma Ventures alongside enterprise platform debut; $30m total raised is cumulative, not a round.",
+          "lead_investors": [
+            "Two Sigma Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Operator Collective",
+            "Oregon Venture Fund",
+            "Essence VC",
+            "Alumni Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded Sep 2023 by CEO Scott Clark (SigOpt co-founder, acquired by Intel 2020; Intel GM of AI software) with an 11-person founding team from Bloomberg, Google, Intel, Meta, SigOpt, Slack, Stripe, Uber and Yelp.",
+          "source": "https://distributional.com/blog/we-raised-11m-for-better-ai-testing",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Served Fortune 500 enterprises with DBNL AI-testing platform before hard pivot to Talaria Scientific in Jul 2026 (same corporation/investors, product sunset).",
+          "source": "https://distributional.com/about",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "District is an AI-powered commerce platform that lets creators, brands and communities build and grow online businesses — including stores, multi-seller marketplaces, live-selling and auction experiences and paid communities — without technical skills. It was built by former Snap product and technology leads, operated in private beta onboarding more than 1,000 businesses, and launched in general availability in May 2026 alongside a US$14.7 million seed round led by Andreessen Horowitz and Kindred Ventures. The company remains private and operating. This District (district.net) is distinct from other companies of the same name, including the Indian District dining/entertainment business.",
@@ -84089,9 +84558,46 @@
       ],
       "hq_country": "United States",
       "name": "District",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://district.net/"
+      "website": "https://district.net/",
+      "funding_rounds": [
+        {
+          "id": "district-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-05-06",
+          "amount": 14700000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260506903958/en/District-Raises-%2414.7M-in-Seed-Funding-to-Unlock-the-Next-Generation-of-Online-Commerce",
+          "note": "$14.7m seed co-led by Andreessen Horowitz and Kindred Ventures, announced with general-availability launch after ~3 years building quietly; also total raised to date. Indian District (Eternal/Zomato), Australian District furniture and district0x are collisions, excluded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Kindred Ventures"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "SV Angel",
+            "20VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Eddie Koai (CEO), Patrick Mandia and Khoi Tran, former Snap product/tech leads.",
+          "source": "https://www.businesswire.com/news/home/20260506903958/en/District-Raises-%2414.7M-in-Seed-Funding-to-Unlock-the-Next-Generation-of-Online-Commerce",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "May 2026: >1,000 businesses onboarded pre-GA; customer NikNax generated >$5m in 2025 with >5,000 sellers, Stacked Golf $150,000/week with >1,000 active sellers.",
+          "source": "https://www.businesswire.com/news/home/20260506903958/en/District-Raises-%2414.7M-in-Seed-Funding-to-Unlock-the-Next-Generation-of-Online-Commerce",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Diverge Health is a value-based care company that partners with primary care practices and health plans to serve underserved Medicaid and Medicare patients, embedding community health teams, clinical solutions and data alongside practices so they can succeed in value-based contracts. Founded in 2022 (formerly Project Cardinal) and backed by GV and Triple Aim Partners, it acquired the intellectual property of City Health Works in 2023 and raised a US$52 million round led by GV in October 2024. The company remains operating and in October 2026 announced a merger with Medical Home Network (MHN), with the combined organisation entering 2027 supporting nearly 500,000 members across nine states.",
@@ -84125,9 +84631,71 @@
       "hq_city": "Nashville",
       "hq_country": "United States",
       "name": "District Cover",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://districtcover.com"
+      "website": "https://districtcover.com",
+      "funding_rounds": [
+        {
+          "id": "district-cover-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-07-23",
+          "amount_text": "over $7 million",
+          "source": "https://coverager.com/district-cover-raises-7-million/",
+          "note": "Over $7m seed led by Mosaic General Partnership, announced with 'District Covered' commercial package policy issued by Vantage Risk; amount is 'over $7m', kept as amount_text (cumulative $13.35m by Nov 2025 implies ~$7.35m).",
+          "lead_investors": [
+            "Mosaic General Partnership"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Amwins Ventures",
+            "Anthemis",
+            "Foxe Capital",
+            "Greenlight Re",
+            "Impact America Fund",
+            "Liquid2 Ventures",
+            "Maschmeyer Group Ventures",
+            "Vantage Risk"
+          ]
+        },
+        {
+          "id": "district-cover-round-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-11-12",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://thefnn.com/p/exclusive-district-cover-raises-6m-to-help-urban-businesses-access-insurance",
+          "note": "$6m round led by IA Capital, stage not named in press (database Series A label not adopted); founder-reported post-money valuation $26m vs $14.25m in Jul 2024, database valuations conflict and are excluded. $13.35m total is cumulative.",
+          "lead_investors": [
+            "IA Capital"
+          ],
+          "participants": [
+            "Mosaic",
+            "Impact America Fund",
+            "Andreessen Horowitz",
+            "Amwins",
+            "Liquid2",
+            "Vantage Risk"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Patrick Girouard, founder/CEO (founded 2022); formerly Attune Insurance and eight years at MMC, previously scaled an SME MGA to $200m+ premium run rate.",
+          "source": "https://www.districtcover.com/about",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Nov 2025: >10,000 insurance applications received, expected gross ARR ~$5m for 2025, 20 employees, targeting profitability by 2027.",
+          "source": "https://thefnn.com/p/exclusive-district-cover-raises-6m-to-help-urban-businesses-access-insurance",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Distyl AI is an enterprise AI deployment company that partners with Fortune 500 and other large companies to design, build and run production AI systems, pairing forward-deployed engineers and researchers with its Distillery platform. It was founded by former Palantir staff and remains private and operating. It raised a US$7 million seed in 2023 and a US$20 million Series A in 2024, followed by a US$175 million Series B in September 2025 co-led by Lightspeed Venture Partners and Khosla Ventures, for just over US$200 million raised in total (round sizes only; no valuation is recorded here).",
@@ -84145,9 +84713,84 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Distyl AI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://distyl.ai"
+      "website": "https://distyl.ai",
+      "funding_rounds": [
+        {
+          "id": "distyl-ai-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-04-13",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/ai/distyl-ai-raises-7m-partners-with-openai-to-expand-enterprise-ai-offerings",
+          "note": "$7m seed co-led by Coatue and Dell Technologies Capital, announced with OpenAI Services Alliance (OpenAI a partner, not stated investor).",
+          "lead_investors": [
+            "Coatue",
+            "Dell Technologies Capital"
+          ],
+          "participants": [
+            "Nat Friedman",
+            "Brad Gerstner",
+            "Jim Cash"
+          ]
+        },
+        {
+          "id": "distyl-ai-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-11-19",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/distyl-secures-20m-from-lightspeed-and-khosla-ventures-to-deliver-biggest-most-impactful-enterprise-ai-outcomes-302309718.html",
+          "note": "$20m Series A led by Lightspeed Venture Partners to meet Fortune 100 demand.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Khosla Ventures",
+            "Coatue",
+            "Dell Technologies Capital",
+            "Nat Friedman"
+          ]
+        },
+        {
+          "id": "distyl-ai-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-09-23",
+          "amount": 175000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/distyl-ai-raises-175-million-at-1-8-billion-valuation-to-help-global-enterprises-become-ai-native-302564270.html?ref=thestack.technology",
+          "note": "$175m Series B at $1.8bn valuation co-led by Khosla Ventures and Lightspeed (press staging; company PR lists participants without naming leads); ~$202m total is cumulative. ZoomInfo $222m double-counts Series A, excluded.",
+          "lead_investors": [
+            "Khosla Ventures",
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Coatue",
+            "Dell Technologies Capital",
+            "DST Global"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Arjun Prakash and Derek Ho, Palantir veterans; founded 2022, headquartered San Francisco.",
+          "source": "https://venturebeat.com/ai/distyl-ai-raises-7m-partners-with-openai-to-expand-enterprise-ai-offerings",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Sep 2025: company reported 100% production record, >120 million end users reached; revenue grew 5x in 2024, on track for 8x in 2025.",
+          "source": "https://www.prnewswire.com/news-releases/distyl-ai-raises-175-million-at-1-8-billion-valuation-to-help-global-enterprises-become-ai-native-302564270.html?ref=thestack.technology",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Divibank is a São Paulo-based fintech that began as a revenue-based financing platform giving Latin American e-commerce and SaaS businesses non-dilutive capital for marketing campaigns, supplier payments and inventory, repaid as a share of future revenue. In 2024–2025 it pivoted toward payment orchestration, launching Divibank Pay, which routes card, PIX and boleto transactions across multiple processors to raise approval rates and lower costs, and it raised an additional $8.2 million in April 2025 to grow that product. The company remains operating.",
