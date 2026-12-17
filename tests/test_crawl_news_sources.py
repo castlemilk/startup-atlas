@@ -4160,6 +4160,30 @@ ADDED_NEWSROOMS = [
     {'id': 'gallatin-ai-news',
      'name': 'Gallatin AI',
      'url': 'https://www.gallatin.ai/news'},
+    # Slice 169 (#82): Gamebeast's news
+    # room (gamebeast.gg/news) is its
+    # dated first-party index, leading
+    # with 3 Jun 2025 and 13 Feb 2025
+    # entries. Garner Health's blog
+    # (garnerhealth.com/blog) is its
+    # dated first-party index, leading
+    # with 3 Dec and 13 Nov 2026 entries.
+    # Checked and not added: Galxyz,
+    # Gama Space and GamerXSociety (no
+    # dated first-party index verified),
+    # Gamma (changelog fetched undated),
+    # Gardens Interactive (blog index
+    # fetched undated).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'gamebeast-news',
+     'name': 'Gamebeast',
+     'url': 'https://gamebeast.gg/news'},
+    {'id': 'garner-health-news',
+     'name': 'Garner Health',
+     'url': 'https://garnerhealth.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
