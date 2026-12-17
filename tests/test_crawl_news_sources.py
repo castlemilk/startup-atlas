@@ -4135,6 +4135,31 @@ ADDED_NEWSROOMS = [
     {'id': 'gainsight-news',
      'name': 'Gainsight',
      'url': 'https://www.gainsight.com/blog/'},
+    # Slice 168 (#82): Galileo Health's
+    # blog (galileo.io/resources/blog) is
+    # its dated first-party index, leading
+    # with 28 Oct and 27 Oct 2026 entries.
+    # Gallatin AI's newsroom
+    # (gallatin.ai/news) is its dated
+    # first-party index, leading with
+    # 16 Dec and 22 Oct 2026 entries.
+    # Checked and not added: Galadyne
+    # (Substack only, no dated first-party
+    # index on galadyne.io), Galileo
+    # Technology/Gallant (no website),
+    # Galvant (no dated first-party index
+    # verified), Galxe (winding down,
+    # site read-only from 15 Dec 2026).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'galileo-health-news',
+     'name': 'Galileo Health',
+     'url': 'https://galileo.io/resources/blog'},
+    {'id': 'gallatin-ai-news',
+     'name': 'Gallatin AI',
+     'url': 'https://www.gallatin.ai/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
