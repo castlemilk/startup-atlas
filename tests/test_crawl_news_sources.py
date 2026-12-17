@@ -3988,6 +3988,29 @@ ADDED_NEWSROOMS = [
     {'id': 'fourthwall-news',
      'name': 'Fourthwall',
      'url': 'https://fourthwall.com/blog'},
+    # Slice 162 (#82): Fragment's blog
+    # (fragment.ai/blog) is its dated
+    # first-party index, leading with
+    # 18 Nov and 30 Jun 2026 entries.
+    # Framer's Updates page
+    # (framer.com/updates) is its dated
+    # first-party index, leading with
+    # 14 and 8 Dec 2026 entries.
+    # Checked and not added: Foxy
+    # (homepage fetch failed), Fractal
+    # (no website), Fractal Software/
+    # Fragmetric/Frame Security (no
+    # dated first-party index verified).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'fragment-news',
+     'name': 'Fragment (fragment.ai)',
+     'url': 'https://fragment.ai/blog'},
+    {'id': 'framer-news',
+     'name': 'Framer',
+     'url': 'https://www.framer.com/updates'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
