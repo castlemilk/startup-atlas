@@ -298,6 +298,19 @@ STAGE_LESS_SPELLINGS = {
     'Strategic equity instrument / convertible note (Roche)',
     'Unknown',
     'Strategic investment (Tata Motors)',
+    # D-range C10 slices landed 17 Dec 2026 (Diem, Digg, Diverge
+    # Health, Divibank, Divide, Do): every round's own note records
+    # that no priced stage was stated — a founding-member commitment
+    # (explicitly not a venture round), an inside round, undisclosed
+    # backing, an additional round whose database Series A label was
+    # not adopted, a QPrize convertible note (like 'Convertible
+    # note' above), and incubation with no accelerator terms imputed.
+    'Founding-member commitment',
+    'Inside venture round',
+    'Undisclosed backing',
+    'Additional funding round (stage undisclosed)',
+    'Convertible note (QPrize)',
+    'Incubation / undisclosed backing',
 }
 
 

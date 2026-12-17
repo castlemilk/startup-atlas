@@ -36,6 +36,7 @@ RULES = {
              'tests/test_graph.py', 'tests/catalogue.test.js', 'tests/graph-data.test.js',
              'tests/test_entity_resolution.py', 'tests/test_accelerator_deals.py',
              'tests/test_convert_cohort_rounds.py',
+             'tests/test_stage_normalisation.py',
              'tests/test_build_loom_atlas.py',
              'tests/test_query_parquet.py', 'tests/test_atlas_corpus.py',
              'tests/test_live_index.py', 'tests/test_atlas_gcp.py'),
