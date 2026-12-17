@@ -71725,9 +71725,51 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "D2G Oncology",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://d2g-oncology.com/"
+      "website": "https://d2g-oncology.com/",
+      "funding_rounds": [
+        {
+          "id": "d2g-oncology-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.lsvp.com/team/jonathan-macquitty.md",
+          "note": "2018 seed backed by Lightspeed Venture Partners; amount undisclosed. Database $8.75m total / Seed II / New Leaf claims excluded.",
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "d2g-oncology-nih-sbir-2020",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2020-09-08",
+          "amount": 865070,
+          "currency": "USD",
+          "source": "https://sbir.org/awards/hhs-1R44CA250672-01-1",
+          "note": "NIH/NCI SBIR Direct Phase II (1R44CA250672-01), Sep 2020-Aug 2022; $865,070 is the FY2021 tranche only, not the total award.",
+          "participants": [
+            "National Cancer Institute"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Monte M. Winslow, Dmitri A. Petrov and Ian P. Winters; Jonathan MacQuitty was initial CEO.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10515140/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Preclinical platform quantifying genotype-specific drug responses across millions of individual tumours; partnered with Kirilys Therapeutics in Mar 2022 on CDK7 inhibitor KRLS-017.",
+          "source": "https://bebeez.it/en/private-capital-in-north-america/catalys-pacific-launches-kirilys-therapeutics-as-a-multi-asset-precision-oncology-company/?utm_source=rss&utm_medium=rss&utm_campaign=catalys-pacific-launches-kirilys-therapeutics-as-a-multi-asset-precision-oncology-company",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "D2iQ was an enterprise Kubernetes and cloud-native software company founded in 2013 as Mesosphere, creator of the DC/OS platform built on Apache Mesos; it rebranded to D2iQ in 2019 and later sold the D2iQ Kubernetes Platform (DKP). The company ceased operations in December 2023 and sold its DKP platform and related assets to Nutanix in an asset sale completed in January 2024; the technology continues as the Nutanix Kubernetes Platform (NKP).",
@@ -99040,8 +99082,74 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Evolv (talent intelligence)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.lsvp.com/companies/evolv.md"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.lsvp.com/companies/evolv.md",
+      "funding_rounds": [
+        {
+          "id": "evolv-series-c-2011",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2011-04-26",
+          "amount": 15750000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/04/26/evolv-raises-15-million-for-talent-matching-and-intelligence-software/",
+          "note": "$15.75m Series C led by GGV Capital; cumulative $27.5m reported. Database-only Series A/B amounts excluded. Not Evolv Technology.",
+          "lead_investors": [
+            "GGV Capital"
+          ],
+          "participants": [
+            "Khosla Ventures",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "evolv-series-d-2013",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2013-03-12",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/03/12/talent-matching-and-intelligence-software-company-evolv-raises-15m-from-vantagepoint-khosla-and-others/",
+          "note": "$15m Series D led by VantagePoint; reported $44m cumulative does not exactly reconcile and is not a round.",
+          "lead_investors": [
+            "VantagePoint Capital Partners"
+          ],
+          "participants": [
+            "GGV Capital",
+            "Lightspeed Venture Partners",
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "evolv-cornerstone-acquisition-2014",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2014-10-07",
+          "amount": 42500000,
+          "currency": "USD",
+          "source": "https://www.cornerstoneondemand.com/company/news-room/press-releases/cornerstone-ondemand-signs-definitive-agreement-acquire-evolv/",
+          "note": "Cornerstone OnDemand agreed to acquire Evolv for ~$42.5m cash plus assumed debt up to $2m and RSUs; completed 3 Nov 2014.",
+          "participants": [
+            "Cornerstone OnDemand"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Francisco in 2007; Max Simkoff was CEO at acquisition.",
+          "source": "https://www.cornerstoneondemand.com/company/news-room/press-releases/cornerstone-ondemand-signs-definitive-agreement-acquire-evolv/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Reported 500% year-over-year revenue growth in 2011 and doubled its team that year.",
+          "source": "https://www.pymnts.com/news/2012/evolv-grows-revenue-500-doubles-team-in-2011-20120209005504/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Ex-Human Inc. builds a platform for emotionally intelligent AI companions and digital humans, offering conversational AI characters with text, voice, image and video through its consumer app Botify AI and a B2B AI Companions API used by dating, gaming and entertainment companies. The company was founded in 2021 by Artem Rodichev, previously Head of AI at Replika, and took part in the first cohort of a16z speedrun. In spring 2023 it closed a $2.5M seed round with participation from Andreessen Horowitz, Soma Capital, TRAC and FinSight Ventures.",
@@ -99053,9 +99161,39 @@
         }
       ],
       "name": "Ex-Human",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://exh.ai"
+      "website": "https://exh.ai",
+      "funding_rounds": [
+        {
+          "id": "ex-human-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://raem.kz/en/artem-rodichev-ex-human-founder/",
+          "note": "$2.5m seed closed spring 2023, reported via Forbes Kazakhstan summary (original not retrieved; weaker source). a16z Speedrun backing confirmed separately with no amount and may overlap; conflicting database seed claims excluded.",
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Artem Rodichev, previously head of AI at Replika.",
+          "source": "https://blocktelegraph.io/building-empathetic-ai-artem-rodichev-on-founding-ex-human/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Founder-reported: Botify AI users created 5m+ characters, 1m monthly active users and ~60 paying B2B customers.",
+          "source": "https://blocktelegraph.io/building-empathetic-ai-artem-rodichev-on-founding-ex-human/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Exa is a search engine and API built for AI applications and agents rather than human readers, offering search, contents and research/agent APIs over its own web index. It was founded in 2021 as Metaphor (Metaphor Systems) and rebranded to Exa in January 2024. Lightspeed led its Series A and Andreessen Horowitz led its $250 million Series C in May 2026, with customers including Cursor, Cognition and HubSpot.",
@@ -99460,9 +99598,50 @@
         }
       ],
       "name": "Excellent",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.blackbird.vc/portfolio/excellent",
-      "website": "https://excellent.io"
+      "website": "https://excellent.io",
+      "funding_rounds": [
+        {
+          "id": "excellent-pre-seed-2022",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2022-09-07",
+          "amount": 2000000,
+          "currency": "NZD",
+          "source": "https://nzbusiness.co.nz/money/growth/employee-experience-platform-raises-2m",
+          "note": "NZ$2m pre-seed led by Blackbird (explicit NZD in Idealog/Dynamic Business). Database USD conversion excluded; no later round verified.",
+          "lead_investors": [
+            "Blackbird"
+          ],
+          "participants": [
+            "Icehouse Ventures",
+            "K1W1",
+            "Brooke Roberts",
+            "Leighton Roberts",
+            "Justine Smyth",
+            "Mahesh Muralidhar",
+            "Mike Carden",
+            "Adam Clark"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in New Zealand by Samantha Gadd and Jenny Busing.",
+          "source": "https://www.blackbird.vc/portfolio/excellent",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Oct 2022 working with large NZ organisations including NZTE and Sharesies.",
+          "source": "https://idealog.co.nz/work-life/2022/10/meet-the-people-behind-the-employee-experience-movement",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "name": "Exowatt",
@@ -99991,9 +100170,32 @@
       "hq_city": "Munich",
       "hq_country": "Germany",
       "name": "explaino",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.ewor.com/our-startups",
-      "website": "https://www.explaino.ai/"
+      "website": "https://www.explaino.ai/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Florian Scherl, building with four technical founding engineers (EWOR fellow/company pages).",
+          "source": "https://www.ewor.com/startups/explaino",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Named German-speaking clients include Adelholzener, Sparkassenverband Bayern, AOK Baden-Württemberg, Schneider Electric and Coop.",
+          "source": "https://www.xplr-media.com/en/xplr-magazine/a-new-approach-to-knowledge-transfer-explaino-turns-documents-into-ai-powered-videos/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No verifiable funding round in reputable primary/press sources; EWOR generic fellowship terms and database accelerator entries are not asserted as a round.",
+          "source": "https://www.ewor.com/startups/explaino",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Exponent Energy is a Bengaluru-based energy technology company building a full-stack rapid-charging ecosystem for commercial electric vehicles. Its proprietary stack — the e^pack battery pack, e^pump charging station and e^plug connector — enables a 0–100% charge in about 15 minutes with a 3,000-cycle life warranty using regular lithium-ion cells. The company partners with vehicle OEMs and operates a charging network for fleet and logistics users. Lightspeed led its US$13 million Series A in August 2022, and Eight Roads led its Series B in December 2023.",
@@ -100125,9 +100327,32 @@
       "hq_city": "Atlanta",
       "hq_country": "United States",
       "name": "Exposure",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://slow.co/portfolio/",
-      "website": "https://exposure.co"
+      "website": "https://exposure.co",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2013 by Luke Beard, first built with Kyle Bragger at Elepath; Derek Powazek joined as Head of Product/CEO at spin-out in 2014.",
+          "source": "https://kaptur.co/10-questions-to-a-ceo-exposure/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Jan 2016 reported 80,000+ members, 2.1m+ photos and 50,000+ published stories.",
+          "source": "https://culturalvistas.org/impact-learning/news-stories/alumni-spotlight-how-a-j-1-internship-inspired-a-new-business",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "funding",
+          "label": "Funding",
+          "value": "No verifiable round in reputable primary/press sources; database accounts conflict on rounds, timing and investors and are excluded. Not Exposure Labs or Exposure Software.",
+          "source": "https://exposure.co",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Extensity was an Emeryville, California enterprise software company whose Employee Relationship Management suite automated employee-based financial processes, including business travel and expense reporting, billable and payroll time capture and procurement. The company was publicly traded on Nasdaq and was acquired by Geac Computer Corporation in a deal valued at $46.2 million, announced in 2002 and completed in 2003. The Extensity name was later reused in 2006 for a Geac-derived financial performance management company, which Infor acquired in 2006 — the exit Lightspeed records for this portfolio entry.",
@@ -100140,8 +100365,133 @@
       "hq_city": "Emeryville",
       "hq_country": "United States",
       "name": "Extensity",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.lsvp.com/companies/extensity.md"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.lsvp.com/companies/extensity.md",
+      "funding_rounds": [
+        {
+          "id": "extensity-series-a-1995",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 988000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "note": "Series A preferred Dec 1995: 2,000,000 shares at $0.50 ($1m gross; $988k carrying amount in SEC prospectus).",
+          "participants": [
+            "Hummer Winblad Venture Partners"
+          ]
+        },
+        {
+          "id": "extensity-series-b-1997",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 5933000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "note": "Series B preferred Sep 1997: 3,750,000 shares at $1.59 (carrying amount shown).",
+          "participants": [
+            "Hummer Winblad Venture Partners",
+            "Weiss, Peck & Greer",
+            "Kleiner Perkins Caufield & Byers"
+          ]
+        },
+        {
+          "id": "extensity-series-c-1997",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount": 1872000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "note": "Warrants sold Sep 1997 for 937,500 shares at $2.00, converted to Series C at the Series D closing Jun 1998 (carrying amount shown).",
+          "participants": [
+            "Hummer Winblad Venture Partners",
+            "Weiss, Peck & Greer",
+            "Kleiner Perkins Caufield & Byers"
+          ]
+        },
+        {
+          "id": "extensity-series-d-1998",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "amount": 12105000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "note": "Series D preferred Jun 1998: 3,674,229 shares at $3.30 (carrying amount shown).",
+          "participants": [
+            "Hummer Winblad Venture Partners",
+            "Weiss, Peck & Greer",
+            "Kleiner Perkins Caufield & Byers",
+            "Lehman Brothers Venture Capital"
+          ]
+        },
+        {
+          "id": "extensity-series-e-1999",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "amount": 22379000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "note": "Series E preferred Jul 1999: 3,732,820 shares at $6.00 (carrying amount shown).",
+          "participants": [
+            "Berkeley International Capital",
+            "Hummer Winblad Venture Partners",
+            "Weiss, Peck & Greer",
+            "Kleiner Perkins Caufield & Byers",
+            "Lehman Brothers Venture Capital"
+          ]
+        },
+        {
+          "id": "extensity-series-f-1999",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "1999-12-16",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "note": "Series F preferred 16 Dec 1999: 500,000 shares at $9.00, $4.5m gross from a single unnamed investor with a commercial relationship."
+        },
+        {
+          "id": "extensity-ipo-2000",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "amount": 80000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "note": "Nasdaq IPO (EXTN) Jan 2000: 4,000,000 shares at $20, $80m gross ($74.4m after underwriting discounts).",
+          "participants": [
+            "Deutsche Banc Alex. Brown",
+            "Bear, Stearns & Co.",
+            "Chase H&Q"
+          ]
+        },
+        {
+          "id": "extensity-geac-acquisition-2002",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "amount": 47000000,
+          "currency": "USD",
+          "source": "https://www.destinationcrm.com/Articles/CRM-News/CRM-Featured-Articles/Geac-to-Acquire-Extensity-45214.aspx",
+          "note": "Geac agreed Aug 2002 to acquire Extensity for ~$47m; ~170 employees. Not the later Golden Gate Extensity or Extensis.",
+          "participants": [
+            "Geac"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Established by Sharam Sasson, co-founder of Scopus Technology; founder, president/CEO and later chairman.",
+          "source": "https://www.businesstravelnews.com/More-News/New-Player-Speaks-To-T-E-Automation-in-Java",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "First commercial application licensed Mar 1998; by 31 Dec 1999 licensed to 70 customers, fully implemented for 30.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1096473/000089161800000286/0000891618-00-000286.txt",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Extra, legally The Aligned Company, is a US consumer fintech offering a debit card connected to a separate line of credit called Spend Power, which lets members build credit history without a traditional credit card and without a credit check or interest. Purchases are spotted from Spend Power, repaid automatically from the member's linked bank account, and reported monthly to Equifax and Experian as creditworthy payments; the product is sold on a subscription basis and also offers rewards points. PitchBook records Extra as acquired/merged, with a merger/acquisition deal of $24.4 million completed on 9 February 2024 involving Orchard as acquirer.",
@@ -100224,8 +100574,42 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "name": "Extraordinary Money",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.airtree.vc/companies/extraordinary-money"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.airtree.vc/companies/extraordinary-money",
+      "funding_rounds": [
+        {
+          "id": "extraordinary-money-pre-seed-2026",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2026-05-14",
+          "amount_text": "$4 million",
+          "source": "https://www.fintechaustralia.org.au/community-news/former-up-bank-team-raises-4-million-for-ai-finance-startup",
+          "note": "$4m pre-seed co-led by Airtree and Triple Bubble; bare-$ for a Melbourne company kept as amount_text (secondary recap says A$4m).",
+          "lead_investors": [
+            "Airtree Ventures",
+            "Triple Bubble"
+          ],
+          "participants": [
+            "Arconic Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by former Up Bank chief product officer Anson Parker and payments executive Sam Mendelsohn.",
+          "source": "https://www.fintechaustralia.org.au/community-news/former-up-bank-team-raises-4-million-for-ai-finance-startup",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Pre-launch at announcement; planned Australian launch within 12 months, applying for AFSL and Australian Credit Licence.",
+          "source": "https://www.fintechaustralia.org.au/community-news/former-up-bank-team-raises-4-million-for-ai-finance-startup",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Eyecandy Robotics is a robotics and AI entertainment company bringing animated characters to life as physical, interactive robot characters. Its team combines robotics, AI, animation and character design to create lifelike personalities that people can pick up, talk to and play with, aimed at consumers, toy buyers and creators rather than utility automation. The company is backed by Founders, Inc. and was selected for Lightspeed India's Ascends deeptech platform.",
@@ -100245,9 +100629,50 @@
         }
       ],
       "name": "Eyecandy Robotics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://f.inc/portfolio",
-      "website": "https://eyecandyrobotics.com/"
+      "website": "https://eyecandyrobotics.com/",
+      "funding_rounds": [
+        {
+          "id": "eyecandy-robotics-founders-inc",
+          "stage": "Investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://f.inc/founders",
+          "note": "Founders, Inc. portfolio backing; amount and date undisclosed. Database round date excluded.",
+          "participants": [
+            "Founders, Inc."
+          ]
+        },
+        {
+          "id": "eyecandy-robotics-lightspeed-ascends-2026",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2026-02-10",
+          "amount_text": "Programme range $200k-$3 million per team (company amount undisclosed)",
+          "source": "https://yourstory.com/2026/02/lightspeed-selects-4-deeptech-startups-for-its-india-ascends-2026-cohort",
+          "note": "Lightspeed India Ascends 2026 cohort; programme equity range $200k-$3m per team is not Eyecandy's specific amount. Cumulative ~$500k claim in social reporting is not a round.",
+          "participants": [
+            "Lightspeed India"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Bengaluru by Alqama Shaikh, Raghuvamsi Velagala and Mankaran Singh, all under 25 at Ascends selection.",
+          "source": "https://yourstory.com/2026/02/lightspeed-selects-4-deeptech-startups-for-its-india-ascends-2026-cohort",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Building physical AI characters; flagship Piko palm-sized tabletop robot targeted for 2027 at ~$200, plus larger theme-park robots.",
+          "source": "https://eyecandyrobotics.com/about/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Eyecue Insights is an AI-powered content and consumer insights company in the business intelligence sector. Its platform uses proprietary multimodal AI (EYECUE Brain) to analyse brands' content, competitors, audiences and culture in real time, turning social and media data into market analysis, performance tracking and content strategy for brand teams. Its clients include beauty and consumer brands such as Estée Lauder, L'Oréal and Kiehl's.",
@@ -100261,9 +100686,39 @@
       "hq_city": "Montevideo",
       "hq_country": "Uruguay",
       "name": "Eyecue Insights",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://newtopia.vc/portfolio/",
-      "website": "https://www.eyecueinsights.com/"
+      "website": "https://www.eyecueinsights.com/",
+      "funding_rounds": [
+        {
+          "id": "eyecue-insights-pre-seed-2022",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 870000,
+          "currency": "USD",
+          "source": "https://diegonoriega.co/portfolio-y-newtopia-vc-updates-de-octubre-2022/",
+          "note": "USD 870,000 pre-seed reported Oct 2022 by Newtopia VC; a sought bridge to $1m was not reported closed. Conflicting database totals excluded.",
+          "participants": [
+            "Newtopia VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Uruguay in 2019 by Carolina Bañales, who previously sold a virtual-makeover startup in 2018.",
+          "source": "https://latamlist.com/startups-co-founded-by-latin-american-women/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AI visual platform for social images/video; customers reported include Chanel, Estée Lauder Companies, Wella, L'Oréal and Kiehl's.",
+          "source": "https://www.eyecueinsights.com/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Eyeview was a video marketing technology company and a pioneer of outcome-based video marketing. Its proprietary VideoIQ technology used brand, product and consumer data to create and deliver personalised one-to-one video ads across television, desktop, mobile and Facebook, aimed at driving measurable offline sales for clients including P&G, Walgreens, Honda and Priceline. Eyeview ceased commercial operations in December 2019 after failing to secure further financing; in January 2020 Aki Technologies acquired its VideoIQ personalisation software assets.",
@@ -100613,9 +101068,47 @@
         }
       ],
       "name": "Ezra Climate",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://designerfund.com/companies",
-      "website": "https://www.ezraclimate.com"
+      "website": "https://www.ezraclimate.com",
+      "funding_rounds": [
+        {
+          "id": "ezra-climate-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-03-12",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/ezra-raises-8-million-seed-round-to-build-institutional-grade-ai-inf-1140864",
+          "note": "$8m+ seed led by Congruent Ventures, announced Mar 2026; a May 2025 Form D ($7,569,998 sold of $8,817,383 offering) appears to be an earlier closing of the same seed and is not added. Not Ezra AI Labs or Ezra health.",
+          "lead_investors": [
+            "Congruent Ventures"
+          ],
+          "participants": [
+            "Planeteer",
+            "Wireframe",
+            "KDX",
+            "Stepchange",
+            "Leap Forward"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Dan Rosen (CEO) and Dori Rutkevitz (COO), veterans of Mosaic.",
+          "source": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/ezra-raises-8-million-seed-round-to-build-institutional-grade-ai-inf-1140864",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At seed, firms managing $6bn+ AUM had used the system in development across renewables, infrastructure, fintech and real estate.",
+          "source": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/ezra-raises-8-million-seed-round-to-build-institutional-grade-ai-inf-1140864",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Ezra AI Labs is a voice AI interviewing platform for recruiting teams. Its AI conducts structured, on-demand phone screening interviews with job candidates using questions and a scoring rubric defined in advance by the recruiter and hiring team, then delivers transcripts, explainable scores and ranked evaluations into the customer's applicant tracking system, with integrations including Greenhouse and Ashby. The company came through Andreessen Horowitz's Speedrun accelerator and was acquired by Greenhouse in May 2026, with the Ezra product continuing as Greenhouse's Voice AI offering and as a standalone product for employers on other ATS platforms.",
@@ -100627,8 +101120,44 @@
         }
       ],
       "name": "Ezra AI Labs",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "ezra-ai-labs-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-03-18",
+          "amount": 3200000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2026/03/18/3258429/0/en/Ezra-Raises-3-2M-Seed-Round-to-Rebuild-Hiring-Around-Voice-Conversations.html",
+          "note": "$3.2m seed co-led by Penny Jar Capital and LMNT Ventures. A Form D reporting $4,618,495 sold may be a broader offering and is not added. Greenhouse agreed to acquire Ezra in May 2026, terms undisclosed.",
+          "lead_investors": [
+            "Penny Jar Capital",
+            "LMNT Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Telegraph Hill Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2024 by Ophir Samson, second-time exited AI-voice founder with a PhD in applied mathematics, previously at Uber and Aurora.",
+          "source": "https://www.globenewswire.com/news-release/2026/03/18/3258429/0/en/Ezra-Raises-3-2M-Seed-Round-to-Rebuild-Hiring-Around-Voice-Conversations.html",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Zapier pilot: ~250 Ezra interviews, review-to-screen time cut from 8 to 2.75 days, screening 5x more candidates per role.",
+          "source": "https://zapier.com/blog/ai-recruiter-insights/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Fab.com was a design-focused e-commerce company that sold curated home goods, furniture, jewellery and everyday design products through daily flash sales. It began in 2010 as Fabulis, a social networking site, and pivoted to design e-commerce in June 2011, growing to more than ten million members and raising over $330 million from investors including Andreessen Horowitz. After severe losses and layoffs, the company was sold to manufacturing company PCH International in March 2015.",
