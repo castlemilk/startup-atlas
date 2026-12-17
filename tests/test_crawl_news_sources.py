@@ -4062,6 +4062,30 @@ ADDED_NEWSROOMS = [
     {'id': 'fullcontact-news',
      'name': 'FullContact',
      'url': 'https://www.fullcontact.com/blog/'},
+    # Slice 165 (#82): Fullview's blog
+    # (fullview.io/blog) is its dated
+    # first-party index, leading with
+    # 12 Sep 2026 and 28 Jan 2026 entries.
+    # Fundin's blog (blog.fundin.ai) is its
+    # dated first-party index, leading with
+    # 10 Dec and 27 Nov 2026 entries.
+    # Checked and not added: Function
+    # Health (PRNewswire only), Function
+    # Oncology/Fundboard (no website),
+    # Fundamental Research Labs (dated
+    # index on fundamentalresearch.ai,
+    # not its Atlas website domain),
+    # FundersClub (blog undated/stale).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'fullview-news',
+     'name': 'Fullview',
+     'url': 'https://www.fullview.io/blog'},
+    {'id': 'fundin-news',
+     'name': 'Fundin',
+     'url': 'https://blog.fundin.ai/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
