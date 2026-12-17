@@ -4293,6 +4293,28 @@ ADDED_NEWSROOMS = [
     {'id': 'genesis-global-news',
      'name': 'Genesis Global',
      'url': 'https://genesis.global/about/newsroom/'},
+    # Slice 175 (#82): Genesis Molecular AI's
+    # news index (www.genesis.ml/news) is its
+    # dated first-party index, leading with
+    # 2 Dec and 20 Nov 2026 entries
+    # (verified live). Genie AI's blog
+    # (www.genieai.co/blog) is its dated
+    # first-party index, leading with
+    # 7 Dec and 29 Nov 2026 entries.
+    # Checked and not added this slice:
+    # Genie and Genie Mobility (no website
+    # on record), Geniebook (blog index
+    # undated in fetched text).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'genesis-molecular-ai-news',
+     'name': 'Genesis Molecular AI',
+     'url': 'https://www.genesis.ml/news'},
+    {'id': 'genie-ai-news',
+     'name': 'Genie AI',
+     'url': 'https://www.genieai.co/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
