@@ -3884,6 +3884,33 @@ ADDED_NEWSROOMS = [
     {'id': 'flock-safety-news',
      'name': 'Flock Safety',
      'url': 'https://www.flocksafety.com/blog'},
+    # Slice 158 (#82): FlowX.AI's blog
+    # (flowx.ai/blog) is its dated
+    # first-party index, leading with 10 and
+    # 7 Dec 2026 entries. Flowhaven's
+    # resources index (flowhaven.com/
+    # resources/) is its dated first-party
+    # index, with blog entries dated
+    # 19 Nov and 22 Oct 2026. Checked and
+    # not added: Flockjay and FloodMapp
+    # (blog index cards undated), Floobits
+    # (no website), Flossy (no first-party
+    # dated index), Flow (no own-domain
+    # dated index), Flow Specialty (blog
+    # stale, latest Nov 2025), Flow.bio
+    # (no blog index), FlowGo (blog latest
+    # Aug 2026), Flowcarbon (news index
+    # mixes third-party coverage).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'flowx-ai-news',
+     'name': 'FlowX.AI',
+     'url': 'https://www.flowx.ai/blog'},
+    {'id': 'flowhaven-news',
+     'name': 'Flowhaven',
+     'url': 'https://flowhaven.com/resources/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
