@@ -3933,6 +3933,34 @@ ADDED_NEWSROOMS = [
     {'id': 'flux-news',
      'name': 'Flux (PCB design)',
      'url': 'https://www.flux.ai/p/company-news'},
+    # Slice 160 (#82): Fonoa's blog
+    # (fonoa.com/resources/blog) is its
+    # dated first-party index, leading
+    # with 16 and 8 Dec 2026 entries.
+    # Formal's blog (formal.ai/blog/) is
+    # its dated first-party index, with
+    # 27 and 9 Nov 2026 entries. Checked
+    # and not added: Fly.io (blog index
+    # undated; changelog is not a news
+    # index), Flyhomes/Flyway Health/
+    # Forage/Forethought (no dated
+    # first-party index found), Flywheel
+    # (news index stale, latest May
+    # 2026), Folio/Forma (index cards
+    # undated), Folks Finance (Medium
+    # only); Flybits and Flybuys are not
+    # tracked startups in
+    # data/startup-research.json.
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'fonoa-news',
+     'name': 'Fonoa',
+     'url': 'https://www.fonoa.com/resources/blog'},
+    {'id': 'formal-news',
+     'name': 'Formal',
+     'url': 'https://www.formal.ai/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
