@@ -81206,9 +81206,39 @@
         }
       ],
       "name": "Destruction Labz",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.destructionlabz.com"
+      "website": "https://www.destructionlabz.com",
+      "funding_rounds": [
+        {
+          "id": "destruction-labz-a16z-txo-2025",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "announced_on": "2025-03-04",
+          "amount_text": "Undisclosed",
+          "source": "https://a16z.com/introducing-the-talent-x-opportunity-spring-2025-cohort/",
+          "note": "a16z Talent x Opportunity Spring 2025 cohort; company-specific amount undisclosed, reported standard TxO US$175k programme terms not imputed. No other verifiable priced round found; PitchBook accelerator entry is database-only.",
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Twin brothers Taylor Morgan and Tyler Morgan, engineers previously at companies including Epic Games and AutoZone.",
+          "source": "https://a16z.com/introducing-the-talent-x-opportunity-spring-2025-cohort/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched Alley Katz in 2023, an NFT project onboarding users to Web3 through gaming and streetwear; building One Shot, a digital arcade for competition and stat tracking.",
+          "source": "https://a16z.com/introducing-the-talent-x-opportunity-spring-2025-cohort/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Deteqt is a University of Sydney Nano Institute spin-out developing chip-scale quantum magnetometers using patented diamond-on-silicon technology, integrating nitrogen-vacancy diamond sensors with standard CMOS semiconductor chips. Its sensors target GPS-denied navigation, critical mineral detection and portable medical imaging. The company is backed by Main Sequence and ATP Fund.",
@@ -81226,9 +81256,72 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "name": "Deteqt",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.mseq.vc/portfolio",
-      "website": "https://deteqt.tech"
+      "website": "https://deteqt.tech",
+      "funding_rounds": [
+        {
+          "id": "deteqt-pre-seed-2025",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-03-25",
+          "amount_text": "$750,000",
+          "source": "https://thequantuminsider.com/2025/03/25/quantum-startup-secures-venture-capital-backing-for-diamond-on-silicon-sensing-tech/",
+          "note": "$750,000 pre-seed for the University of Sydney Nano Institute spin-out; bare-$ for Australian HQ kept as amount_text, no lead named. Separate $3m Australian Defence contract (late 2024) is customer funding, not encoded as a round.",
+          "participants": [
+            "Main Sequence Ventures",
+            "ATP Fund"
+          ]
+        },
+        {
+          "id": "deteqt-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-04-14",
+          "amount": 5000000,
+          "currency": "AUD",
+          "source": "https://www.quantum-australia.com/news/deteqt-closes-5m-aud-seed-round-to-advance-chip-scale-magnetic-field-intelligence",
+          "note": "AUD 5m seed led by Main Sequence to advance field-ready product, scale diamond-chip manufacturing and grow team; lead application GPS-denied navigation for defence platforms.",
+          "lead_investors": [
+            "Main Sequence"
+          ],
+          "participants": [
+            "ATP Fund",
+            "BOKA Capital",
+            "Beaten Zone Venture Partners",
+            "Uniseed",
+            "University of Sydney"
+          ]
+        },
+        {
+          "id": "deteqt-nsw-grant-2026",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2026-11-17",
+          "amount_text": "$1.75 million",
+          "source": "https://www.linkedin.com/posts/deteqt_175m-from-the-nsw-emerging-technology-commercialisation-activity-7528229570248986624-C16G",
+          "note": "$1.75M NSW Emerging Technology Commercialisation Fund grant (Office of the NSW Chief Scientist & Engineer), not equity; bare-$ kept as amount_text.",
+          "participants": [
+            "Office of the NSW Chief Scientist & Engineer"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Adjunct Professor Jim Rabeau (CEO) and Professor Omid Kavehei, from University of Sydney Nano Institute/Faculty of Engineering.",
+          "source": "https://thequantuminsider.com/2025/03/25/quantum-startup-secures-venture-capital-backing-for-diamond-on-silicon-sensing-tech/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Nov 2026: team of 12, successful sensor flight tests, partners across navigation, autonomy, mineral exploration and medical imaging, preparing manufacturing at scale.",
+          "source": "https://www.linkedin.com/posts/jamesrabeau_yesterday-deteqt-was-awarded-175m-from-activity-7528269428514349056-ofXP",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Determined AI built an open-source deep-learning training platform that helps machine-learning engineers train AI models faster and at scale, handling distributed training, hyperparameter tuning and experiment tracking. Hewlett Packard Enterprise acquired Determined AI in June 2021 and combined its platform with HPE's AI and high-performance computing offerings, later building the HPE Machine Learning Development Environment on it.",
@@ -81358,9 +81451,57 @@
       "hq_city": "Palo Alto",
       "hq_country": "United States",
       "name": "DevAI",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://pear.vc/companies/",
-      "website": "https://dev-ai.com"
+      "website": "https://dev-ai.com",
+      "funding_rounds": [
+        {
+          "id": "devai-pre-seed-2025",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://dev-ai.com/Announcement",
+          "note": "$1m pre-seed investment from Pear VC, disclosed retrospectively 6 Feb 2025; exact close date not disclosed.",
+          "lead_investors": [
+            "Pear VC"
+          ]
+        },
+        {
+          "id": "devai-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-02-06",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://dev-ai.com/Announcement",
+          "note": "$6m oversubscribed seed led by Emergence Capital; cumulative disclosed pre-seed+seed $7m is a total, not a separate round.",
+          "lead_investors": [
+            "Emergence Capital"
+          ],
+          "participants": [
+            "Pear VC",
+            "Base10",
+            "Benchstrength"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Susie Wee, co-founder/CEO (founded Cisco DevNet), and Edwin Zhang, co-founder; worked together over 10 years at Cisco/Google.",
+          "source": "https://www.vcaonline.com/news/2025020604/devai-secures-6m-to-empower-enterprise-it-with-network-ai-agents/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At seed announcement had customer-discovery and design partnerships with industry-leading enterprises for its Network Intelligence Engine / Network AI agents.",
+          "source": "https://www.vcaonline.com/news/2025020604/devai-secures-6m-to-empower-enterprise-it-with-network-ai-agents/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Devoted Health is an all-in-one healthcare company that offers Medicare Advantage health plans for older Americans and delivers care through Devoted Medical, its virtual and in-home medical group, alongside local provider networks. Its model combines insurance, clinical care, member Guides and proprietary technology to coordinate care for Medicare beneficiaries. The company is headquartered in Waltham, Massachusetts and remains privately held and operating.",
@@ -81601,9 +81742,62 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "DevZero",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://devzero.io"
+      "website": "https://devzero.io",
+      "funding_rounds": [
+        {
+          "id": "devzero-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-01-24",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/01/24/devzero-speeds-up-developer-tasks-by-moving-developer-environment-to-cloud/",
+          "note": "$5m seed led by Foundation Capital (fall 2021, disclosed Jan 2023; Foundation's own post says $5.1m — variance flagged, not double-counted). Database conflicting figures excluded.",
+          "lead_investors": [
+            "Foundation Capital"
+          ],
+          "participants": [
+            "Fika Ventures",
+            "Madrona Venture Group"
+          ]
+        },
+        {
+          "id": "devzero-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-01-24",
+          "amount": 21000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/01/24/devzero-speeds-up-developer-tasks-by-moving-developer-environment-to-cloud/",
+          "note": "$21m Series A led by Anthos Capital, announced with Developer Environment Platform GA; headline $26m is seed+Series A combined, not a single round.",
+          "lead_investors": [
+            "Anthos Capital"
+          ],
+          "participants": [
+            "Foundation Capital",
+            "Fika Ventures",
+            "Madrona Venture Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Debo Ray (Debosmit Ray) and Rob Fletcher, who worked on Uber infrastructure/security before starting DevZero.",
+          "source": "https://investor.wedbush.com/wedbush/article/newsdirect-2023-1-24-devzero-raises-26m-launches-platform-enabling-developers-to-code-in-the-cloud",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Jun 2026 launched autonomous Kubernetes optimisation platform claiming 30-60% compute-bill reduction, customers including DataBahn, Dentira, Starburst, OpenObserve and Outerbounds.",
+          "source": "https://www.globenewswire.com/news-release/2026/06/09/3308941/0/en/DevZero-Launches-Autonomous-Infrastructure-Optimization-Platform-That-Rightsizes-Workloads-in-Real-Time-Without-Restarts.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dexterity builds full-stack Physical AI robotic systems for logistics, warehousing and supply-chain operations, performing tasks such as truck loading and unloading, palletizing, depalletizing, parcel singulation and order picking. Its systems, including the dual-armed Mech robot and the Foresight world model, are deployed by large logistics enterprises. The company is headquartered in Redwood City, California and remains private and operating.",
@@ -82100,8 +82294,68 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Dharma",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.coinbase.com/ventures/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.coinbase.com/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "dharma-yc-s2017-accelerator",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://www.ycombinator.com/companies/dharma-labs",
+          "note": "Y Combinator Summer 2017 batch; standard terms not imputed.",
+          "participants": [
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "dharma-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-02-05",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/markets/2019-02-05-dharma-raises-7-million-to-decentralize-a-fast-growing-corner-of-the-crypto-market-10300",
+          "note": "$7m Series A led by Green Visor Capital to build Lever peer-to-peer crypto lending. Database-only extra rounds/totals (Axios ~$15m vs Crunchbase $7.1m cumulative) excluded.",
+          "lead_investors": [
+            "Green Visor Capital"
+          ],
+          "participants": [
+            "Polychain Capital",
+            "Passport Capital",
+            "Y Combinator",
+            "Coinbase Ventures"
+          ]
+        },
+        {
+          "id": "dharma-acquisition-opensea-2022",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2022-01-18",
+          "amount_text": "Undisclosed",
+          "source": "https://opensea.io/blog/articles/opensea-acquires-dharma-labs-welcomes-new-cto",
+          "note": "Acquired by OpenSea, terms undisclosed; reported $110-130m range unconfirmed by OpenSea and not encoded.",
+          "participants": [
+            "OpenSea"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nadav Hollander co-founder/CEO and Brendan Forster co-founder/COO; after OpenSea acquisition Hollander became OpenSea CTO, Forster head of strategy.",
+          "source": "https://blockworks.com/news/opensea-acquires-crypto-lending-platform-dharma-labs",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "After 8 Apr 2019 lending launch, facilitated >$6.4m in crypto loans in first three weeks with roughly 650 borrowers/lenders.",
+          "source": "https://www.coindesk.com/markets/2019/04/26/defi-upstart-dharma-brokers-64-million-in-crypto-loans-in-first-3-weeks",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dia&Co is a New York retail service dedicated to plus-size women's fashion, offering personal styling, curated apparel from hundreds of brands and its own collections, and a community platform for size-inclusive fashion. Founded in 2015, it was acquired by FullBeauty Brands in April 2024 and continues to trade as a distinct brand and storefront under its new owner.",
@@ -82119,9 +82373,88 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Dia&Co",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.usv.com/companies/",
-      "website": "https://www.dia.com"
+      "website": "https://www.dia.com",
+      "funding_rounds": [
+        {
+          "id": "dia-co-pre-seed-convertible",
+          "stage": "Convertible debt",
+          "stage_normalised": "Debt",
+          "amount_text": "under $1 million",
+          "source": "https://sites.nd.edu/entrepreneurlaw/2017/03/page/8/",
+          "note": "Under $1m convertible debt from friends, family and colleagues before Sep 2016 (CNBC reporting); upper bound only, kept as amount_text."
+        },
+        {
+          "id": "dia-co-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 18000000,
+          "currency": "USD",
+          "source": "https://sites.nd.edu/entrepreneurlaw/2017/03/page/8/",
+          "note": "Reported $18m Series A led by Sequoia Capital, Sep 2016 (CNBC via Notre Dame); some secondary lists say $20m — conflict flagged. $25m then reported is cumulative, not the round.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "dia-co-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-11-15",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/11/15/diaco-gets-another-70m-from-sequoia-usv/",
+          "note": "Previously unannounced $30m Series B led by Sequoia Capital, disclosed 15 Nov 2018; exact close date not verified.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "dia-co-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-11-15",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/11/15/diaco-gets-another-70m-from-sequoia-usv/",
+          "note": "$40m Series C led by Union Square Ventures with Sequoia participating; cumulative $95m / 4m users then reported is a total. Later database totals/extensions excluded.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "dia-co-acquisition-fullbeauty-2024",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-04-03",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20240403656628/en/FullBeauty-Brands-Acquires-Leading-Online-Marketplace-for-Inclusive-Fashion-Dia-Co.",
+          "note": "Acquired by FullBeauty Brands, terms undisclosed; Lydia Gilbert to oversee Dia styling business.",
+          "participants": [
+            "FullBeauty Brands"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nadia Boujarwah and Lydia Gilbert started Dia&Co in 2015 after meeting at Harvard Business School.",
+          "source": "https://techcrunch.com/2018/11/15/diaco-gets-another-70m-from-sequoia-usv/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Nov 2018 reported 4 million users on its direct-to-consumer styling marketplace.",
+          "source": "https://techcrunch.com/2018/11/15/diaco-gets-another-70m-from-sequoia-usv/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dialog is a Paris AI startup built with startup studio Hexa, first launched as a wallet-based customer-engagement platform for web3 applications. It has since pivoted to an AI brand agent for e-commerce: an agent trained on a retailer's catalogue and brand data that advises shoppers on the brand's own site and can converse with other AI agents. In November 2025 it raised a €3.7 million seed round led by Galion.exe, with Hexa among its backers.",
@@ -82139,9 +82472,44 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "Dialog",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.hexa.com/companies",
-      "website": "https://askdialog.com"
+      "website": "https://askdialog.com",
+      "funding_rounds": [
+        {
+          "id": "dialog-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-11-14",
+          "amount": 3700000,
+          "currency": "EUR",
+          "source": "https://www.eu-startups.com/2025/11/with-300k-add-to-cart-events-paris-based-dialog-secures-e3-7-million-round-to-scale-its-ai-shopping-agent/",
+          "note": "EUR 3.7m seed led by Galion.exe; startup studio Hexa backed Dialog earlier (amount undisclosed, standard studio terms not imputed, Hexa not listed as seed participant). USD database conversions excluded.",
+          "lead_investors": [
+            "Galion.exe"
+          ],
+          "participants": [
+            "Kima Ventures",
+            "Weaving Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2022 by Antoine Grimal and Louis Pinsard, built with startup studio Hexa.",
+          "source": "https://www.eu-startups.com/2025/11/with-300k-add-to-cart-events-paris-based-dialog-secures-e3-7-million-round-to-scale-its-ai-shopping-agent/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At seed announcement: >300 e-commerce brands, >1,000,000 conversations powered, >300,000 add-to-cart events triggered.",
+          "source": "https://www.eu-startups.com/2025/11/with-300k-add-to-cart-events-paris-based-dialog-secures-e3-7-million-round-to-scale-its-ai-shopping-agent/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dialogue is an Israeli e-commerce personalisation and conversion-rate-optimisation platform that uses AI to tailor online shopping experiences, including personalised product recommendations, smart content, segmentation and A/B testing, in a no-code product used by brands such as L'Occitane, Sabon and Kiko Milano. Its live site presents it as a personalisation and CRO platform for online stores. It is not the Canadian virtual-healthcare company of the same name.",
@@ -82154,9 +82522,32 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Dialogue",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.groundup.vc/portfolio",
-      "website": "https://nowdialogue.com"
+      "website": "https://nowdialogue.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Omri Katz is Dialogue's founder and CEO. No verifiable funding round found in primary/press sources — database figures conflict (PitchBook ~$1.7m total, LinkedIn/Crunchbase $4m Series A May 2023, Startup Nation Central $1.1m/3 rounds) and are not encoded.",
+          "source": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/um-digital-digital-selects-dialogue-to-improve-ecommerce-conversi-621360",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Dec 2020: worked with dozens of brands including L'Occitane, Sabon, Kiko-Milano, Gade, Nununu, WallaShops Group and A.L.M group.",
+          "source": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/um-digital-digital-selects-dialogue-to-improve-ecommerce-conversi-621360",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Company L'Occitane case study claims +35% average order value and ~6% of site sales directly through Dialogue assets (company-reported, not audited).",
+          "source": "https://nowdialogue.com/case-study-loccitane.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dialpad is a San Ramon AI-powered cloud communications company providing unified calling, messaging and meetings, an AI contact-centre platform and sales tools, with real-time transcription, conversation intelligence and AI agents built in. Founded in 2011 (originally as Firespotter Labs / Switch Communications, renamed Dialpad in 2016), it remains a private, independent company. In November 2026 it agreed to combine with the Canadian AI customer-service company Ada in an all-share deal, with Dialpad co-founder Craig Walker leading the combined company.",
@@ -82371,9 +82762,63 @@
         }
       ],
       "name": "Diem",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.diem.com/en-us/"
+      "website": "https://www.diem.com/en-us/",
+      "funding_rounds": [
+        {
+          "id": "diem-founding-member-commitment-2019",
+          "stage": "Founding-member commitment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-06-18",
+          "amount_text": "minimum $10 million per founding member",
+          "source": "https://www.fastcompany.com/90365295/facebooks-cryptocurrency-effort-is-about-far-more-than-facebook",
+          "note": "Libra/Diem Association founding members each to contribute minimum $10m (100-member/$1bn pool was a target, not verified cash raised; several members incl. PayPal/Visa/Mastercard/Stripe withdrew in 2019). Not a venture round; 28x$10m not imputed. Database early-stage VC entry excluded.",
+          "participants": [
+            "Facebook",
+            "Visa",
+            "Mastercard",
+            "PayPal",
+            "Stripe",
+            "Uber",
+            "Lyft",
+            "Spotify",
+            "Coinbase",
+            "Andreessen Horowitz",
+            "Ribbit Capital",
+            "Thrive Capital",
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "diem-asset-acquisition-silvergate-2022",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2022-01-31",
+          "amount_text": "$182 million aggregate consideration",
+          "source": "https://www.businesswire.com/news/home/20220131005723/en/",
+          "note": "Silvergate acquired Diem Group IP/technology assets for $182m aggregate consideration ($50m cash + 1,221,217 Class A shares at 31 Jan 2022 close) and Diem wound down; earlier ~$200m press figure superseded.",
+          "participants": [
+            "Silvergate Capital Corporation"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David Marcus led Facebook's Libra effort; Libra Association headquartered in Geneva, Facebook holding one vote like other founding members.",
+          "source": "https://www.fastcompany.com/90365295/facebooks-cryptocurrency-effort-is-about-far-more-than-facebook",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Coin never launched publicly; after regulatory pushback narrowed to USD stablecoin with Silvergate as intended issuer (May 2021), then assets sold to Silvergate Jan 2022.",
+          "source": "https://www.bankingdive.com/news/diem-to-end-crypto-project-sell-its-assets-to-silvergate-bank-for-182m/617839/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": ":Different (trading as Different) is an Australian property-management company that combined an app for owners and tenants with a team of property partners, offering full-service management for a flat monthly fee. Backed by AirTree and later CBA's x15ventures, it expanded across Sydney, Melbourne, Brisbane and the Gold Coast. In June 2023 the company entered voluntary administration, with KPMG appointed to assess the business and sell its assets and intellectual property; its website still presents the property-management service as of this review.",
@@ -82407,9 +82852,131 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Digg",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.trueventures.com/portfolio",
-      "website": "https://digg.com/"
+      "website": "https://digg.com/",
+      "funding_rounds": [
+        {
+          "id": "digg-series-a-2005",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 2800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2006/12/28/no-acquisition-for-digg-raise-series-b-round-instead/",
+          "note": "$2.8m Series A, Oct 2005, from Greylock Partners, Omidyar Network, Marc Andreessen and angels; no lead stated.",
+          "participants": [
+            "Greylock Partners",
+            "Omidyar Network",
+            "Marc Andreessen"
+          ]
+        },
+        {
+          "id": "digg-series-b-2006",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2006-12-28",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2006/12/28/no-acquisition-for-digg-raise-series-b-round-instead/",
+          "note": "$8.5m Series B from previous investors Greylock and Omidyar; cumulative then just over $10m is a total.",
+          "participants": [
+            "Greylock Partners",
+            "Omidyar Network"
+          ]
+        },
+        {
+          "id": "digg-series-c-2008",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2008-09-24",
+          "amount": 28700000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2008/09/24/spurned-by-google-digg-taps-vcs-for-29-million-c-round/",
+          "note": "$28.7m Series C led by Highland Capital Partners; cumulative $40m then reported is a total.",
+          "lead_investors": [
+            "Highland Capital Partners"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "Omidyar Network",
+            "SVB Capital"
+          ]
+        },
+        {
+          "id": "digg-inside-round-2011",
+          "stage": "Inside venture round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-07-12",
+          "amount_text": "single-digit millions, probably around $5 million",
+          "source": "https://techcrunch.com/2011/07/12/digg-raises-an-inside-venture-round/",
+          "note": "Inside round from existing investors, exact amount undisclosed (CEO confirmed financing; ~$5m was TechCrunch sourcing estimate, not encoded as precise)."
+        },
+        {
+          "id": "digg-asset-sale-betaworks-2012",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "amount_text": "$500,000 for brand/website/technology to Betaworks",
+          "source": "https://techcrunch.com/2016/09/13/digg-raises-series-c-led-by-usa-today-owner-gannett-to-boost-its-aggregation-chops/",
+          "note": "Break-up sale Jul 2012: brand/website/technology to Betaworks for $500,000; separately 15 staff to Washington Post (reported $12m) and patents to LinkedIn (~$4m). Original investors exited in cap-table reset.",
+          "participants": [
+            "Betaworks"
+          ]
+        },
+        {
+          "id": "digg-series-a-betaworks-era-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-11-13",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/11/13/digg-raises-4m-series-a-from-betaworks-backer-digital-garage/",
+          "note": "$4m second (Betaworks-era) Series A from DG Incubation/Digital Garage as Digg spun out of Betaworks; Gary Liu became CEO.",
+          "lead_investors": [
+            "DG Incubation"
+          ]
+        },
+        {
+          "id": "digg-series-c-betaworks-era-2016",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-09-13",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2016/09/13/digg-raises-series-c-led-by-usa-today-owner-gannett-to-boost-its-aggregation-chops/",
+          "note": "Betaworks-era Series C led by Gannett, amount undisclosed ('single-digit millions'); intervening undisclosed rounds/database Series B excluded. 40m monthly uniques then claimed.",
+          "lead_investors": [
+            "Gannett"
+          ]
+        },
+        {
+          "id": "digg-buyback-2025",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-03-05",
+          "amount_text": "Undisclosed",
+          "source": "https://techxplore.com/news/2025-03-digg-relaunch-focus-humanity.pdf",
+          "note": "Kevin Rose and Alexis Ohanian bought Digg back for 2025 relaunch, amount undisclosed (later reporting: leveraged buyout with True Ventures, Seven Seven Six, S32); no verifiable round amount, database buyout fields excluded.",
+          "participants": [
+            "Kevin Rose",
+            "Alexis Ohanian"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched 2004 by Kevin Rose, Owen Byrne, Ron Gorodetzky and Jay Adelson.",
+          "source": "https://www.kevinrose.com/about/timeline/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At peak reached over 38 million monthly users (Rose timeline).",
+          "source": "https://www.kevinrose.com/about/timeline/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Digit (legal name Hello Digit, Inc.) was a neobanking platform whose app analysed members' income and spending and automatically moved small amounts into savings, later adding investing and banking tools. Oportun completed its acquisition of Digit on 22 December 2021 for approximately $211.1 million in cash and stock, and Digit initially continued as a business unit led by its founder. Oportun retired the Digit brand in 2023, ended Digit's checking, investing and retirement products, and folded the automated-savings feature into its own app as Set & Save, so Digit no longer exists as a standalone product.",
@@ -82626,9 +83193,32 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Digital Metal, Inc.",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://f.inc/portfolio",
-      "website": "https://www.digitalmetal.io"
+      "website": "https://www.digitalmetal.io",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Connor James Kapoor founder, founded 2025, 1-10 employees; LinkedIn lists San Francisco HQ while founder posts describe a new Austin, TX foundry. No verifiable funding round in press — PitchBook early-stage $2.5m (Jan 2026) is database-only and excluded; Founders Inc portfolio listing states no terms. Not Swedish Digital Metal AB (Markforged acquisition not attributable).",
+          "source": "https://www.linkedin.com/company/digital-metal-inc",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Upload a STEP file for instant quote; investment-cast parts shipped starting at 72 hours.",
+          "source": "https://www.linkedin.com/company/digital-metal-inc",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Instant quotes with DFM feedback; A356 aluminium and 316L stainless investment casting, prototype-to-production, minimum one part.",
+          "source": "https://www.digitalmetal.io/resources/faq",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Digital Surgery was a London-based pioneer in surgical artificial intelligence, data and analytics, and digital education and training, best known for its Touch Surgery surgical simulation platform. Medtronic acquired Digital Surgery in February 2020 for undisclosed terms and folded it into its Surgical Robotics business, where its technology continues as part of Medtronic's Touch Surgery ecosystem. The company remained headquartered in London at acquisition, with its two surgeon co-founders staying in leadership.",
@@ -82646,8 +83236,86 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Digital Surgery",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.8vc.com/companies"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.8vc.com/companies",
+      "funding_rounds": [
+        {
+          "id": "digital-surgery-blueprint-health-2013",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount_text": "$20,000 in funding for 6 percent equity",
+          "source": "https://www.mobihealthnews.com/news/blueprint-health-reveals-11-startups-its-third-class",
+          "note": "Blueprint Health Winter 2013 class (as TouchSurgery): $20,000 for 6% equity, explicit programme terms in press; bare-$ for UK HQ kept as amount_text.",
+          "participants": [
+            "Blueprint Health"
+          ]
+        },
+        {
+          "id": "digital-surgery-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$1.5 million",
+          "source": "https://www.executive-magazine.com/business/entrepreneur-week-touch-surgery",
+          "note": "$1.5m 2013 seed (Balderton calls its May 2013 entry Series A — one early round, conflicting labels, not double-counted); bare-$ kept as amount_text. Database $2.31m seed split excluded.",
+          "participants": [
+            "Chicago Capital Partners",
+            "Ballpark Ventures",
+            "Balderton Capital"
+          ]
+        },
+        {
+          "id": "digital-surgery-venture-2017",
+          "stage": "Venture round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-11-15",
+          "amount": 15000000,
+          "currency": "GBP",
+          "source": "https://www.halldale.com/safety-critical-industries/13525-touch-surgery-raises-20-million-for-augmented-reality-surgical-headsets",
+          "note": "GBP 15m (reported over $20m) from 8VC with Balderton participating; stage letter not named in press (database B/C labels conflict). Later $19.5m restatement is same round. Cumulative >$10m by Nov 2016 is a total.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "Balderton Capital"
+          ]
+        },
+        {
+          "id": "digital-surgery-debt-2019",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "amount_text": "$70 million (£54 million)",
+          "source": "https://www.halldale.com/safety-critical-industries/16988-touch-surgery-secures-70m-funding-for-vr-doctor-training",
+          "note": "$70m (£54m) debt financing secured Oct 2019, lender undisclosed — debt, not equity; cumulative >$90m incl. debt is a total, database totals excluded."
+        },
+        {
+          "id": "digital-surgery-acquisition-medtronic-2020",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2020-02-13",
+          "amount_text": "Undisclosed",
+          "source": "https://news.medtronic.com/2020-02-13-Medtronic-to-Advance-Solutions-and-Capabilities-in-Surgical-Data-and-Analytics-with-Acquisition-of-Digital-Surgery",
+          "note": "Acquired by Medtronic, terms undisclosed in primary release; reported >$300m/$350m prices unverified and excluded. Remained headquartered in London.",
+          "participants": [
+            "Medtronic"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2013 by former surgeons Jean Nehme and Andre Chow (Advait Gandhe and Sanjay Purkayastha also in early team).",
+          "source": "https://businesscloud.co.uk/news/no-1-ranked-touch-surgery-is-a-cut-above-the-rest/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Nov 2016 Touch Surgery had >1.5 million users and >75 surgical procedures; by Jan 2017 >200 surgical training programmes.",
+          "source": "https://techcrunch.com/2016/11/17/touch-surgery-and-johnson-squared/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "DigitalOcean is a public cloud infrastructure company (NYSE: DOCN) providing simple, predictable cloud computing — virtual servers (Droplets), managed databases, storage and app hosting — aimed at developers, startups and small and medium-sized businesses. Founded in New York City, it completed its initial public offering in March 2021 and its principal executive offices are now in Broomfield, Colorado. The company remains listed and operating.",
