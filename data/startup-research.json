@@ -87243,8 +87243,42 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Edgar",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "edgar-speedrun-accelerator-2025",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://speedrun.a16z.com/companies?cohort=SR004",
+          "note": "a16z speedrun Residency 004 cohort (Jan-Mar 2025); Edgar-specific amount undisclosed — the reported $750k SR004 programme offer is a standard terms figure, not a confirmed Edgar round amount. Company self-description names Courtside Ventures, CEAS, Powerhouse, Velo Partners and Karlani Fund as backers. Not Laura Roeder's Edgar scheduling app.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Courtside Ventures",
+            "CEAS",
+            "Powerhouse",
+            "Velo Partners",
+            "Karlani Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founder names not publicly identified in primary/press sources; the company (Edgar Thomson Gameworks, Inc.) describes itself as a team of veteran real-money-gaming and free-to-play operators, so no roster is asserted.",
+          "source": "https://www.linkedin.com/company/edgar-thomson",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "BettySweeps sweepstakes casino launched Jan 2025 with 300+ slots; permanent discontinuation announced effective 23 Jan 2026 after an Aug 2025 Arizona cease-and-desist.",
+          "source": "https://sweepskings.com/news/bettysweeps-shut-down-january/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Gel (formerly EdgeDB) is an open-source graph-relational database built on top of PostgreSQL, offering a type-safe query language (EdgeQL), built-in schema migrations, auth and AI features. EdgeDB was renamed Gel in February 2025; in December 2025 Gel Data's team joined Vercel, while the Gel open-source project and its site continue under the Gel brand.",
@@ -87342,8 +87376,51 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "EdgeSpring",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "edgespring-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-05-16",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/edgespring/venture-capital-funding/wllspjydxv",
+          "note": "$9m Series A; $11m in headlines is cumulative total financing including this round, not the round size. Implied prior financing has no explicit press round source and database seed figures are excluded.",
+          "participants": [
+            "Kleiner Perkins Caufield & Byers",
+            "Lightspeed Ventures"
+          ]
+        },
+        {
+          "id": "edgespring-salesforce-acquisition-2013",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://biztechmagazine.com/article/2013/06/salesforce-adds-valuable-analytics-and-automation-assets-its-crm-stable",
+          "note": "Acquired by Salesforce in Jun 2013 for an undisclosed sum per contemporaneous press; database $79.6m-$134m figures excluded.",
+          "participants": [
+            "Salesforce"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2010 in San Mateo; Vijay Chakravarthy (founder/CEO, former Salesforce executive) is confirmed in press, with Ryan Lange named as co-founder in profile sources.",
+          "source": "https://vcnewsdaily.com/edgespring/venture-capital-funding/wllspjydxv",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At May 2013 general-availability launch named customers included AppSense, Demandbase, DocuSign, EllieMae, Equinix, Intacct, Lithium, Neustar, Pandora and Xactly; absorbed into Salesforce after acquisition.",
+          "source": "https://vcnewsdaily.com/edgespring/venture-capital-funding/wllspjydxv",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Editas Medicine is a clinical-stage biotechnology company developing genomic medicines using CRISPR/Cas9 and CRISPR/Cas12a gene-editing systems. It aims to discover, develop, manufacture and commercialise transformative, durable precision genomic medicines for serious diseases. The company is publicly traded on Nasdaq under the ticker EDIT.",
@@ -87659,9 +87736,69 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Edra",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.8vc.com/companies",
-      "website": "https://edra.ai"
+      "website": "https://edra.ai",
+      "funding_rounds": [
+        {
+          "id": "edra-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://8vc.com/companies/edra",
+          "note": "Seed before Mar 2026; amount disputed in secondary reporting (~$6m vs database $6.5m), so undisclosed. 8VC named as seed investor; lead not cleanly confirmed. Not the Italian healthcare Edra.",
+          "participants": [
+            "8VC"
+          ]
+        },
+        {
+          "id": "edra-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-03-18",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2026/03/18/two-palantir-veterans-just-came-out-of-stealth-with-30-million-and-a-sequoia-stamp-of-approval/",
+          "note": "$30m Series A led by Sequoia on stealth exit; lifetime-total claims in later coverage do not reconcile with seed + extension and are not asserted.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "8VC",
+            "A*",
+            "HubSpot Ventures"
+          ]
+        },
+        {
+          "id": "edra-series-a-extension-2026",
+          "stage": "Series A extension",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-11-16",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.finsmes.com/2026/11/edra-receives-investment-from-eqt-ventures.html",
+          "note": "$10m Series A extension from EQT Ventures, a customer-turned-investor (EQT Group piloted Edra on its internal IT service desk before investing) — strategic extension, not a new series.",
+          "lead_investors": [
+            "EQT Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2024 by Eugen Alpeza (CEO) and Yannis Karamanlakis (CTO), former Palantir forward-deployed AI engineering leaders.",
+          "source": "https://techcrunch.com/2026/03/18/two-palantir-veterans-just-came-out-of-stealth-with-30-million-and-a-sequoia-stamp-of-approval/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At Mar 2026 stealth exit customers already included HubSpot, ASOS and Cushman & Wakefield, centred on IT service management and customer support.",
+          "source": "https://techcrunch.com/2026/03/18/two-palantir-veterans-just-came-out-of-stealth-with-30-million-and-a-sequoia-stamp-of-approval/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Edrolo is an Australian education technology and publishing company providing curriculum-aligned digital content, video lessons, practice questions and printed textbooks for secondary schools. Its platform gives teachers, school leaders and students actionable analytics on learning progress. It is used by more than 1,000 Australian secondary schools.",
@@ -87830,8 +87967,70 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Effectiv",
-      "reviewed_at": "2026-12-08",
-      "source": "https://btv.vc/partnerships"
+      "reviewed_at": "2026-12-16",
+      "source": "https://btv.vc/partnerships",
+      "funding_rounds": [
+        {
+          "id": "effectiv-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.nasdaq.com/press-release/fintech-effectiv-raises-$4m-from-accel-for-fraud-and-risk-management-platform-2022-03",
+          "note": "$4m seed led by Accel per contemporaneous release; Jul 2023 coverage restates the prior raise as $4.5m pre-seed — the $4m contemporaneous figure is encoded and the restatement is not double-counted.",
+          "lead_investors": [
+            "Accel"
+          ],
+          "participants": [
+            "REV"
+          ]
+        },
+        {
+          "id": "effectiv-seed-additional-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-07-26",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://siliconangle.com/2023/07/26/real-time-fraud-risk-management-platform-startup-effectiv-raises-4-5m/",
+          "note": "Additional $4.5m seed led by Better Tomorrow Ventures; cumulative total then more than $9m is not the round amount.",
+          "lead_investors": [
+            "Better Tomorrow Ventures"
+          ],
+          "participants": [
+            "Accel"
+          ]
+        },
+        {
+          "id": "effectiv-socure-acquisition-2024",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-10-24",
+          "amount": 136000000,
+          "currency": "USD",
+          "source": "https://www.socure.com/resources/news-and-press/socure-to-acquire-effectiv-for-136m",
+          "note": "Socure agreed to acquire Effectiv for $136m, announced 24 Oct 2024 with close expected Nov 2024.",
+          "participants": [
+            "Socure"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded early 2021 by Ravi Sandepudi (CEO), Ritesh Arora (President), Jonathan Doering and Anupam Tarsauliya; early team at Simility (acquired by PayPal in 2018).",
+          "source": "https://www.socure.com/resources/news-and-press/socure-to-acquire-effectiv-for-136m",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "First customer Jun 2021 and over $1bn loan volume processed by Mar 2022; by 2024 over $41bn in automated risk/fraud decisions processed since inception (company claims).",
+          "source": "https://www.nasdaq.com/press-release/fintech-effectiv-raises-$4m-from-accel-for-fraud-and-risk-management-platform-2022-03",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Efficient Computer is a Carnegie Mellon University spin-out building general-purpose processors on its spatial-dataflow 'Fabric' architecture, which it says delivers up to 100x greater energy efficiency than conventional low-power processors. Its Electron E1 processor and effcc compiler target embedded and edge AI applications including sensors, wearables, robotics, space and defence systems.",
@@ -88418,9 +88617,58 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Eisen",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.witheisen.com/"
+      "website": "https://www.witheisen.com/",
+      "funding_rounds": [
+        {
+          "id": "eisen-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://www.witheisen.com/post/funding-announcement-may-2026",
+          "note": "Previously unannounced $8.5m seed led by Index Ventures, disclosed 19 May 2026 alongside the Series A; actual seed date undisclosed.",
+          "lead_investors": [
+            "Index Ventures"
+          ]
+        },
+        {
+          "id": "eisen-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-05-19",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.witheisen.com/post/funding-announcement-may-2026",
+          "note": "$10m Series A led by MissionOG; $18.5m is the cumulative seed + Series A total, not a round.",
+          "lead_investors": [
+            "MissionOG"
+          ],
+          "participants": [
+            "Cowboy Ventures",
+            "First Round Capital",
+            "Homebrew",
+            "Restive Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Allen Osgood (previously ran payments/custody at Coinbase) and Stephanie Mertz (senior engineer at Two Sigma).",
+          "source": "https://www.globenewswire.com/news-release/2022/10/20/2538428/0/en/Financial-Venture-Studio-Renamed-Restive-Ventures-Announces-Fall-VI-Cohort-2022.html",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "In 2025 prevented more than 31% of at-risk assets from entering state custody; by May 2026 monitored nearly $16bn across tens of millions of accounts at nearly 50 companies including Adyen, Binance.US, BitGo, OKX and PeoplesBank.",
+          "source": "https://www.witheisen.com/post/funding-announcement-may-2026",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Eka Robotics is a physical-AI company building a Vision-Force-Action (VFA) model that combines visual perception with force feedback so robots can perform dexterous manipulation tasks. Its robots use a proprietary force-sensitive gripper and reinforcement learning trained in simulation, and the company announced a $150 million Series A co-led by Andreessen Horowitz (a16z) and F-Prime in October 2026.",
@@ -88437,9 +88685,61 @@
       "hq_city": "Cambridge",
       "hq_country": "United States",
       "name": "Eka Robotics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://ekarobotics.com"
+      "website": "https://ekarobotics.com",
+      "funding_rounds": [
+        {
+          "id": "eka-robotics-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/",
+          "note": "Seed in May 2025 co-led by Obvious Ventures and E14 Fund; amount undisclosed — database $11m figure and $161m cumulative total excluded.",
+          "lead_investors": [
+            "Obvious Ventures",
+            "E14 Fund"
+          ]
+        },
+        {
+          "id": "eka-robotics-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-10-20",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+          "note": "$150m Series A co-led by a16z and F-Prime with unnamed Fortune 500 strategics participating; reported $1.45bn post-money valuation is press-reported, not in the company announcement.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "F-Prime"
+          ],
+          "participants": [
+            "Obvious Ventures",
+            "E14 Fund",
+            "MFV Partners",
+            "Bison Ventures",
+            "Glasswing Ventures",
+            "Samsung Next"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Pulkit Agrawal (MIT professor leading the Improbable AI Lab) and Tuomas Haarnoja (formerly Google DeepMind).",
+          "source": "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Unnamed industrial pilots under way for pick-and-place and wire-handling; company claims 1,500 operations/hour on varied objects outside its training distribution versus roughly 600/hour human baseline (company-reported).",
+          "source": "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "El Dorado is a Latin American stablecoin-powered payments SuperApp whose core product is a peer-to-peer marketplace for buying and selling stablecoins such as USDT using dozens of local payment methods. It also offers digital dollar accounts and cross-border payment services across countries including Argentina, Brazil, Colombia, Panama, Peru and Venezuela, and Coinbase Ventures participated in its 2024 seed round and its 2026 Series A.",
@@ -88903,8 +89203,37 @@
       "hq_city": "Houston",
       "hq_country": "United States",
       "name": "Electio",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-16",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "electio-general-catalyst-investment",
+          "stage": "Investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.inc.com/sam-blum/mysterious-66-billion-wyoming-data-center-project-appears-backed-by-general-catalyst-powered-by-ex-palantir-energy-startup-aethel-energy/91420857",
+          "note": "Investment of unknown size from General Catalyst reported Oct 2026; stage, amount, date and lead status undisclosed. Database round entries/investor lists excluded. Aethel Energy and ETC DC OpCo are distinct related entities; the proposed $66bn Lost Cabin project is not Electio's.",
+          "participants": [
+            "General Catalyst"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "John DiFulvio is identified as an Electio co-founder (Palantir 2018-2023); other co-founders not verified in primary/press sources, so no fuller roster is asserted.",
+          "source": "https://www.inc.com/sam-blum/mysterious-66-billion-wyoming-data-center-project-appears-backed-by-general-catalyst-powered-by-ex-palantir-energy-startup-aethel-energy/91420857",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Houston energy-optimisation platform operationally intertwined with General Catalyst-backed Aethel Energy (shared personnel/address reporting); no customer, revenue or deployment metric found in primary/press sources.",
+          "source": "https://www.wyomingnews.com/news/local_news/lost-cabin-data-center-part-of-66-billion-plan/article_23f0d24e-f398-44c7-8c8e-ff668f387183.html",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "ElectraLith is an Australian deep-technology company, spun out of Monash University, developing DLE-R electro-membrane technology to extract lithium from brines and other sources and refine it directly into battery-grade lithium hydroxide in a single step, without water or chemicals. Main Sequence led its A$27.5 million Series A round, which also included Rio Tinto, Chevron Technology Ventures and In-Q-Tel.",
@@ -89045,9 +89374,62 @@
       "hq_city": "San Bruno",
       "hq_country": "United States",
       "name": "Electroflow",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.usv.com/portfolio",
-      "website": "https://www.eflowtech.com"
+      "website": "https://www.eflowtech.com",
+      "funding_rounds": [
+        {
+          "id": "electroflow-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 2800000,
+          "currency": "USD",
+          "source": "https://venturecapital.cmail19.com/t/d-e-suyfo-l-t/",
+          "note": "$2.8m pre-seed led by Fifty Years, reported Sep 2024. Not the Israeli ElectroFlow (electroflow.ai).",
+          "lead_investors": [
+            "Fifty Years"
+          ],
+          "participants": [
+            "Harpoon Ventures",
+            "Breakthrough Energy Fellows",
+            "Leonardo Banchik"
+          ]
+        },
+        {
+          "id": "electroflow-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-10-01",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/10/01/electroflow-promises-to-make-lfp-material-for-40-less-than-chinese-producers/",
+          "note": "$10m seed co-led by Union Square Ventures and Voyager Ventures; database ~$12.8m totals and the in-progress $25m Series A target (seeking, not closed) excluded.",
+          "lead_investors": [
+            "Union Square Ventures",
+            "Voyager Ventures"
+          ],
+          "participants": [
+            "Fifty Years",
+            "Harpoon Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Eric McShane (CEO) and Evan Gardner (CTO), who met as Stanford postdoctoral researchers working on batteries/battery materials.",
+          "source": "https://techcrunch.com/2025/10/01/electroflow-promises-to-make-lfp-material-for-40-less-than-chinese-producers/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Demonstrated its electrochemical lithium-extraction process on California geothermal brine by Oct 2025 and was operating a Utah demonstration plant by 2026; cost figures are company targets, not verified production economics.",
+          "source": "https://techcrunch.com/2025/10/01/electroflow-promises-to-make-lfp-material-for-40-less-than-chinese-producers/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Elegen is a biotechnology company that produces synthetic DNA using a proprietary cell-free, microfluidics-based manufacturing technology (its ENFINIA DNA platform), making longer, higher-accuracy DNA faster than conventional cell-based cloning. Its DNA is used in applications including mRNA vaccines, cell and gene therapies and CRISPR gene editing, and Andreessen Horowitz (a16z Bio + Health) is an existing investor that participated in its $35 million Series B in May 2024.",
@@ -89354,8 +89736,62 @@
       "hq_city": "Stamford",
       "hq_country": "United Kingdom",
       "name": "Elevaate",
-      "reviewed_at": "2026-12-08",
-      "source": "https://haatch.com/portfolio"
+      "reviewed_at": "2026-12-16",
+      "source": "https://haatch.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "elevaate-early-investment-2014",
+          "stage": "Early investment",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://8438dd4dc704c0c19c6ac8492c7b35be.s3.eu-west-2.amazonaws.com/public/608cba872d7e4e152e4a2d2b3981157f71200662.pdf",
+          "note": "Haatch Angel SEIS investment in May 2014, amount undisclosed (database $50k excluded); Haatch later reported a 276x return.",
+          "participants": [
+            "Haatch Angel"
+          ]
+        },
+        {
+          "id": "elevaate-funding-2015",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2015-08-06",
+          "amount_text": "$1.2m",
+          "source": "https://www.notioncapital.com/resources/elevaate-agrees-new-funding-deal-with-notion-capital",
+          "note": "Further funding round with Notion Capital; bare-$ $1.2m with currency not stated for a UK company, kept as amount_text. Stage not named in the announcement.",
+          "participants": [
+            "Notion Capital"
+          ]
+        },
+        {
+          "id": "elevaate-quotient-acquisition-2018",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-10-30",
+          "amount": 13300000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1115128/000111512821000019/R13.htm",
+          "note": "Acquired by Quotient Technology on 26 Oct 2018 for $13.3m preliminary consideration ($7.2m cash plus contingent consideration valued at $6.1m, up to $18.5m); database $25.7m maximum-consideration figure is not the purchase price.",
+          "participants": [
+            "Quotient Technology"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founder Scott Weavers-Wright (previously associated with Kiddicare); Simon Harrow was CEO at the 2015 Notion announcement but is not clearly established as co-founder in press.",
+          "source": "https://businesscloud.co.uk/news/silicon-valley-unicorn-acquires-uk-ecommerce-start-up/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched Apr 2015; more than 10 million products served and ~30% week-on-week growth by Aug 2015; by acquisition brands/customers named included Morrisons, Office Depot, Kellogg's, Mars, PepsiCo and Kimberly-Clark.",
+          "source": "https://www.notioncapital.com/resources/elevaate-agrees-new-funding-deal-with-notion-capital",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Elementor is an Israeli software company behind the Elementor WordPress website builder, a drag-and-drop page builder offered in free and Pro versions that lets web creators design responsive WordPress sites without writing code. First released in 2016, it became the most popular WordPress plugin, with over 10 million active installations worldwide. Lightspeed Venture Partners led its first round of institutional funding, $15 million in 2020.",
@@ -89613,9 +90049,92 @@
       ],
       "hq_country": "United States",
       "name": "Elevate Labs",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://designerfund.com/companies",
-      "website": "https://www.elevateapp.com"
+      "website": "https://www.elevateapp.com",
+      "funding_rounds": [
+        {
+          "id": "elevate-labs-early-funding-2011",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2011-03-09",
+          "amount": 1200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/03/09/mindsnacks-raises-1-2-million-for-mobile-educational-games/",
+          "note": "$1.2m early funding as MindSnacks; press did not label the stage (database seed label not asserted). Not Elevate Security.",
+          "participants": [
+            "Felicis Ventures",
+            "500 Startups",
+            "Mitch Kapor",
+            "Geoff Ralston",
+            "Collaborative Fund",
+            "ENIAC Ventures",
+            "DreamIt Ventures"
+          ]
+        },
+        {
+          "id": "elevate-labs-bridge-2012",
+          "stage": "Bridge",
+          "stage_normalised": "Bridge",
+          "amount": 800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/08/02/mindsnacks-series-a/",
+          "note": "$800k bridge from previous investors between Mar 2011 and Aug 2012; exact date and participants undisclosed."
+        },
+        {
+          "id": "elevate-labs-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-08-02",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/08/02/mindsnacks-series-a/",
+          "note": "$6.5m Series A from Sequoia Capital as MindSnacks; $8.5m cumulative total at the time is not the round amount.",
+          "participants": [
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "elevate-labs-bridge-2015",
+          "stage": "Bridge",
+          "stage_normalised": "Bridge",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2019/09/04/elevate-labs-launches-balance/",
+          "note": "2015 bridge disclosed retrospectively by the founder in 2019; amount and participants undisclosed and not inferred from cumulative totals."
+        },
+        {
+          "id": "elevate-labs-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-09-04",
+          "amount": 7100000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/09/04/elevate-labs-launches-balance/",
+          "note": "$7.1m Series B led by Keesing Media Group; $17.1m cumulative total reported at the time is not the round amount.",
+          "lead_investors": [
+            "Keesing Media Group"
+          ],
+          "participants": [
+            "Oakhouse Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded as MindSnacks in 2010 by Jesse Pickard, Jeff Evans, Andy Mroczkowski and Karl Stenerud; rebranded as The Mind Company in Oct 2025.",
+          "source": "https://techcrunch.com/2012/08/02/mindsnacks-series-a/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Elevate brain-training app downloaded 25 million times by Sep 2019 and won Apple's App of the Year award in 2014; later 80 million downloads figure is portfolio-wide, not Elevate alone.",
+          "source": "https://techcrunch.com/2019/09/04/elevate-labs-launches-balance/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "ElevenLabs is a voice AI company that develops natural-sounding speech synthesis software using deep learning, including text-to-speech, voice cloning, AI dubbing, speech-to-text and a conversational AI platform for voice agents. It was founded in London by two Polish entrepreneurs and publicly launched its beta platform in January 2023.",
@@ -89801,9 +90320,74 @@
         }
       ],
       "name": "Elevify",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://newtopia.vc/portfolio/",
-      "website": "https://www.apoia.com.br"
+      "website": "https://www.apoia.com.br",
+      "funding_rounds": [
+        {
+          "id": "elevify-pre-seed-2023",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 790000,
+          "currency": "USD",
+          "source": "https://www.latamrepublic.com/elevify-raises-us-1-35-million-seed-round-to-expand-its-global-edtech-platform/",
+          "note": "US$790k pre-seed led by Big Bets in Oct 2023 (explicit US$ in press). Formerly Apoia; not APOIA.se crowdfunding.",
+          "lead_investors": [
+            "Big Bets"
+          ]
+        },
+        {
+          "id": "elevify-seed-extension-2025",
+          "stage": "Seed extension",
+          "stage_normalised": "Seed",
+          "amount": 740000,
+          "currency": "USD",
+          "source": "https://www.latamrepublic.com/elevify-raises-us-1-35-million-seed-round-to-expand-its-global-edtech-platform/",
+          "note": "US$740k extension led by Big Bets in Mar 2025, described as an extension rather than a named series.",
+          "lead_investors": [
+            "Big Bets"
+          ],
+          "participants": [
+            "Vivo Ventures"
+          ]
+        },
+        {
+          "id": "elevify-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-05-08",
+          "amount": 1350000,
+          "currency": "USD",
+          "source": "https://www.latamrepublic.com/elevify-raises-us-1-35-million-seed-round-to-expand-its-global-edtech-platform/",
+          "note": "US$1.35m seed led by Newtopia; ~US$2.9m cumulative raised since launch is not the round amount, and the SuperCharger Ventures programme range is not Elevify's amount.",
+          "lead_investors": [
+            "Newtopia"
+          ],
+          "participants": [
+            "GP Investimentos",
+            "Lotux.VC",
+            "Malta Enterprise",
+            "Vivo Ventures",
+            "Big Bets"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Rangel Barbosa (CEO, previously founded Mira Educação and Ampli) and Cesar Silva.",
+          "source": "https://www.latamrepublic.com/elevify-raises-us-1-35-million-seed-round-to-expand-its-global-edtech-platform/",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Reported 220,000 new students per month and US$120,000 monthly revenue with breakeven in Mar 2026; launched internationally in Jan 2026 across 140 countries and 40 languages (company-reported via press).",
+          "source": "https://www.latamrepublic.com/elevify-raises-us-1-35-million-seed-round-to-expand-its-global-edtech-platform/",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Elevio is a customer education and knowledge platform that delivers contextual help inside websites and apps, combining a knowledge base, support tools, live chat and status updates so users can self-resolve issues and support loads fall. Founded in Melbourne in 2015, it was acquired by Danish customer service platform Dixa in February 2021 and continues to operate under the Elevio brand.",
@@ -89821,9 +90405,51 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "name": "Elevio",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-16",
       "source": "https://www.blackbird.vc/portfolio",
-      "website": "https://elev.io"
+      "website": "https://elev.io",
+      "funding_rounds": [
+        {
+          "id": "elevio-seed-2016",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.airtree.vc/companies/elevio",
+          "note": "Seed in 2016 backed by Airtree Ventures and Blackbird Ventures; amount undisclosed — database accelerator/seed amounts and cumulative figures excluded. Not the US medtech Elevio.",
+          "participants": [
+            "Airtree Ventures",
+            "Blackbird Ventures"
+          ]
+        },
+        {
+          "id": "elevio-dixa-acquisition-2021",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-02-17",
+          "amount_text": "Circa US$15m",
+          "source": "https://techcrunch.com/2021/02/17/dixa-acquires-elevio/",
+          "note": "Acquired by Dixa for circa US$15m in cash and shares per press — approximate acquisition value, not a funding round.",
+          "participants": [
+            "Dixa"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Melbourne in 2015 by Chris Duell and Matt Trimarchi.",
+          "source": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/dixa-acquires-elevio-an-australian-saas-company-focused-on-helping-brands-improve-the-quality-of-customer-support-630253",
+          "reviewed_at": "2026-12-16"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "More than 500 global customers at acquisition, with teams in Melbourne, London and Toronto; named customers included AccuWeather, TripAdvisor, Atlassian and eBay.",
+          "source": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/dixa-acquires-elevio-an-australian-saas-company-focused-on-helping-brands-improve-the-quality-of-customer-support-630253",
+          "reviewed_at": "2026-12-16"
+        }
+      ]
     },
     {
       "description": "Eligible is a healthcare technology company whose REST APIs translate HIPAA insurance transactions — eligibility checks, claims, claim status and remittance — into JSON for healthcare providers, payers and software developers. Founded in Mountain View in 2011 and a Y Combinator Summer 2012 company, it remains in operation, serving eligibility and billing workflows for a large network of providers.",
