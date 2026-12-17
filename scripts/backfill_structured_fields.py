@@ -72,7 +72,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HQ_KEYS = ('headquarters', 'business-base', 'co-headquarters', 'sydney-headquarters')
 
 CONTROLLED_STAGES = (
-    'Pre-Seed', 'Seed', 'Pre-Series A', 'Series A', 'Series B', 'Series C',
+    'Pre-Seed', 'Seed', 'Pre-Series A', 'Series A', 'Pre-Series B', 'Series B', 'Series C',
     'Series D', 'Series E', 'Series F', 'Series G', 'Series H', 'Bridge',
     'Grant', 'Debt', 'Crowdfunding', 'IPO', 'Acquisition', 'Accelerator',
     'Growth', 'Secondary', 'SAFE', 'Spin-out', 'Angel', 'Public offering',
@@ -220,6 +220,9 @@ _STAGE_EXACT = {
     'early seed backing (round stage undisclosed)': 'Unknown',
     'angel': 'Angel', 'angel round': 'Angel',
     'pre-series a': 'Pre-Series A', 'pre series a': 'Pre-Series A',
+    # 180 Seguros' issuer-announced Sep 2025 pre-Series B (C10 slice BY).
+    'pre-series b': 'Pre-Series B', 'pre series b': 'Pre-Series B',
+    'pre-series b extension': 'Pre-Series B',
     'accelerator': 'Accelerator', 'accelerator round': 'Accelerator',
     'growth': 'Growth', 'growth round': 'Growth',
     'growth financing': 'Growth', 'strategic growth': 'Growth',
