@@ -26,6 +26,21 @@ The hosted and stdio servers share one codebase and one tool list
 names (`atlas_propose_startup_edit`, `atlas_get_connection`, …) — see
 [backend/hosted/README.md](../backend/hosted/README.md).
 
+## DeepHost TypeScript preview (not live)
+
+The table above describes deployed integrations. The TypeScript Fetch preview
+in [PR #802](https://github.com/castlemilk/startup-atlas/pull/802) is a
+separate candidate, not a new URL for the production connector. It supports
+four read-only tools, an exact pre-registered client, Google sign-in with
+S256 PKCE, and a 15-minute preview token. Unlike the current Node service, it
+does not accept Google tokens at `/mcp`, register clients dynamically, issue
+refresh tokens, or serve admin or write operations. Do not point the working
+connector at it.
+
+See the [DeepHost preview auth runbook](../backend/deephost-parity/README.md#operator-auth-smoke-and-release-acceptance)
+for staging, the required Google callback and storage configuration, and the
+checks that separate triggering sign-in from completing OAuth.
+
 ## The hosted server at a glance
 
 - **MCP endpoint:** `https://gamma-systems-pty-ltd-startup-atlas-mcp.apps.deephost.benebsworth.com/mcp`
