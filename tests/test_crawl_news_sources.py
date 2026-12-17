@@ -4250,6 +4250,27 @@ ADDED_NEWSROOMS = [
     {'id': 'gelato-news',
      'name': 'Gelato',
      'url': 'https://www.gelato.com/connect/blog'},
+    # Slice 173 (#82): General Compute's blog
+    # (generalcompute.com/blog) is its dated
+    # first-party index, leading with
+    # 27 Oct and 20 Oct 2026 entries
+    # (verified live). General Translation's
+    # blog (generaltranslation.com/en-US/blog)
+    # is its dated first-party index, leading
+    # with 2 Dec and 23 Nov 2026 entries.
+    # Checked and not added this slice:
+    # Gem (blog index carries no dates),
+    # Gem Security (no website on record).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'general-compute-news',
+     'name': 'General Compute Inc',
+     'url': 'https://www.generalcompute.com/blog'},
+    {'id': 'general-translation-news',
+     'name': 'General Translation',
+     'url': 'https://generaltranslation.com/en-US/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
