@@ -4346,6 +4346,30 @@ ADDED_NEWSROOMS = [
     {'id': 'gimlet-labs-news',
      'name': 'Gimlet Labs',
      'url': 'https://gimletlabs.ai/blog'},
+    # Slice 177 (#82): GitButler's blog
+    # (blog.gitbutler.com) is its dated
+    # first-party index, leading with
+    # 28 Oct and 1 Oct 2026 entries.
+    # GitGuardian's blog
+    # (blog.gitguardian.com) is its dated
+    # first-party index, leading with
+    # 16 Dec and 15 Dec 2026 entries.
+    # Checked and not added this slice:
+    # Giphy (no dated first-party index
+    # found; /blog and /press resolve to
+    # GIF explore pages) and Girlboss
+    # (blog index undated in fetched
+    # text).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'gitbutler-news',
+     'name': 'GitButler',
+     'url': 'https://blog.gitbutler.com/'},
+    {'id': 'gitguardian-news',
+     'name': 'GitGuardian',
+     'url': 'https://blog.gitguardian.com/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
