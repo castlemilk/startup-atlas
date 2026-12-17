@@ -4086,6 +4086,26 @@ ADDED_NEWSROOMS = [
     {'id': 'fundin-news',
      'name': 'Fundin',
      'url': 'https://blog.fundin.ai/'},
+    # Slice 166 (#82): Funding Circle's
+    # UK news index
+    # (fundingcircle.com/uk/resources/news/)
+    # is its dated first-party index,
+    # leading with 3 Dec and 2 Dec 2026
+    # entries. FurtherAI's blog
+    # (furtherai.com/blog) is its
+    # first-party index, with dated
+    # articles including the 2 Dec 2026
+    # Policy Servicing launch.
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'funding-circle-news',
+     'name': 'Funding Circle',
+     'url': 'https://www.fundingcircle.com/uk/resources/news/'},
+    {'id': 'furtherai-news',
+     'name': 'FurtherAI',
+     'url': 'https://www.furtherai.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
