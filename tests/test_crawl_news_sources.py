@@ -4035,6 +4035,33 @@ ADDED_NEWSROOMS = [
     {'id': 'freespira-news',
      'name': 'Freespira',
      'url': 'https://freespira.com/press/'},
+    # Slice 164 (#82): FreeWill's product
+    # updates index
+    # (lp.freewill.com/product-updates) is
+    # its dated first-party index, leading
+    # with 10 Nov and 28 Oct 2026 entries.
+    # FullContact's blog
+    # (fullcontact.com/blog/) is its dated
+    # first-party index, leading with
+    # 10 Dec and 1 Dec 2026 entries.
+    # Checked and not added: Freight Tiger
+    # (blog stale Aug 2022), FreightWaves
+    # (trade press, third-party coverage),
+    # FreshCut/frnt/Frubana (no website),
+    # FreshMenu/Front/Frontera Health/
+    # Friends With Benefits/Fudo/Fullcast
+    # (no dated first-party index
+    # verified).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'freewill-news',
+     'name': 'FreeWill',
+     'url': 'https://lp.freewill.com/product-updates'},
+    {'id': 'fullcontact-news',
+     'name': 'FullContact',
+     'url': 'https://www.fullcontact.com/blog/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
