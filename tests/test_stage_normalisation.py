@@ -326,6 +326,8 @@ class NormaliserSpellingTests(unittest.TestCase):
     def test_source_stated_stages_normalise_to_themselves(self):
         self.assertEqual(backfill.normalise_stage('Accelerator'), 'Accelerator')
         self.assertEqual(backfill.normalise_stage('Pre-Series A'), 'Pre-Series A')
+        self.assertEqual(backfill.normalise_stage('Pre-Series B'), 'Pre-Series B')
+        self.assertEqual(backfill.normalise_stage('Pre-Series B extension'), 'Pre-Series B')
         self.assertEqual(
             backfill.normalise_stage('Strategic growth financing'), 'Growth')
         self.assertEqual(backfill.normalise_stage('Secondary'), 'Secondary')
