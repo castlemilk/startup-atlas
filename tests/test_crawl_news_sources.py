@@ -3807,6 +3807,30 @@ ADDED_NEWSROOMS = [
     {'id': 'flatfair-news',
      'name': 'flatfair',
      'url': 'https://blog.flatfair.co.uk/'},
+    # One-hundred-fifty-fifth #82 expansion,
+    # verified live on 2026-12-16 (UTC) on the
+    # companies' own domains (matching
+    # data/startup-research.json websites):
+    # Flatiron Health's press-release index
+    # (resources.flatiron.com/press) is its
+    # dated first-party index, leading with
+    # December and November 2026 entries.
+    # Flatpay's Press & Media newsroom
+    # (flatpay.com/press-media) is its dated
+    # first-party index, leading with 1 Sep
+    # and 25 Jun 2026 press releases. Checked
+    # and not added: Flatfile (renamed
+    # Obvious, blog stale).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'flatiron-health-news',
+     'name': 'Flatiron Health',
+     'url': 'https://resources.flatiron.com/press'},
+    {'id': 'flatpay-news',
+     'name': 'Flatpay',
+     'url': 'https://www.flatpay.com/press-media'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
