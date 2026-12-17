@@ -28781,8 +28781,54 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Able Lending",
-      "reviewed_at": "2026-12-05",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "able-lending-equity-2016",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://www.builtinaustin.com/articles/able-100m-lending-small-businesses",
+          "note": "$6m equity financing round closed in July 2016 to build out Able's platform and operations, reported by Built In Austin alongside the September 2016 debt announcement; the report gives no stage label or investor names, so none is encoded."
+        },
+        {
+          "id": "able-lending-debt-2016",
+          "stage": "Debt financing",
+          "stage_normalised": "Debt",
+          "announced_on": "2016-09-27",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.builtinaustin.com/articles/able-100m-lending-small-businesses",
+          "note": "$100m debt financing from Community Investment Management announced 27 Sep 2016, to be pumped into small-business loans across the United States; this is lending capital for onward loans, not equity, and is encoded as debt.",
+          "participants": [
+            "Community Investment Management"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in Austin in 2014 by Will Davis (CEO) and Evan Baehr, Harvard graduates who previously founded Outbox, the mail-scanning startup, before pivoting to collaborative small-business lending. No other priced equity round is encoded beyond the two 2016 financings: database totals (about $12.5m of venture capital across three rounds) could not be reconciled to primary announcements for individual rounds.",
+          "source": "https://us2.campaign-archive.com/?u=db9445295faf284e450fdd256&id=d86f346fdd&e=185616b0a9",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Online collaborative lender for small businesses: borrowers recruit friends, family and customers ('Backers') to fund the first portion of a loan, which lets Able lend more at lower rates than conventional online lenders, with term loans for businesses operating at least a year.",
+          "source": "https://www.builtinaustin.com/articles/able-100m-lending-small-businesses",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Able launched locally in Austin with a year-long beta pilot of $3m, had about $30m in loans across 150 deals by 2016 with zero defaults since inception, and used the $100m debt facility to expand into 44 states and support up to 500 small businesses.",
+          "source": "https://www.builtinaustin.com/articles/able-100m-lending-small-businesses",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Swedish mental-health AI company, founded as WordDiagnostics at Lund University, whose language-analysis technology assesses depression, anxiety and stress from patients' own words to support clinicians' diagnosis and treatment follow-up. The company wound down and its domain lapsed in 2025.",
@@ -28804,8 +28850,31 @@
       "hq_city": "Malmö",
       "hq_country": "Sweden",
       "name": "Ablemind",
-      "reviewed_at": "2026-12-05",
-      "source": "https://icebreaker.vc/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://icebreaker.vc/portfolio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Sweden as WordDiagnostics at Lund University by the team behind the semantic mental-health measures research of Sverker Sikstrom, Oscar Kjell and Katarina Kjell (Lundgren). No priced equity round is encoded: the only funding traces are database listings (PitchBook/CB Insights) with conflicting, mostly amount-less seed and grant entries and no primary announcement, amount or investor statement that could be verified.",
+          "source": "https://www.psy.lu.se/sites/psy.lu.se/files/ss_diagnosing_mental_health_with_words_analysed_with_artificial_intelligence.pdf",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Clinical decision-support software for psychiatric assessment: patients describe their mental state in open-ended words, and AI-based semantic analysis of those responses generates structured clinical insights to support standardised diagnosis and treatment follow-up for conditions such as depression, anxiety and stress.",
+          "source": "https://www.cbinsights.com/company/ablemind",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "The underlying method was published in Psychological Methods (Kjell et al. 2018), won the Lund University Innovations prize 2018 and Venture Cup Startup of the Year in Stockholm 2018, was supported by grants from the Kamprad Foundation and Vinnova, and was being validated in a psychiatric clinic in Malmo.",
+          "source": "https://www.psy.lu.se/sites/psy.lu.se/files/ss_diagnosing_mental_health_with_words_analysed_with_artificial_intelligence.pdf",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Music technology company behind Ableton Live, the digital audio workstation used for music production and live performance worldwide, alongside the Push instrument and Note app.",
@@ -28823,9 +28892,32 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "Ableton",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.ibbventures.de/en/portfolio",
-      "website": "https://www.ableton.com"
+      "website": "https://www.ableton.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Berlin in 1999 by Gerhard Behles and Bernd Roggendorf, with Robert Henke, Behles's partner in the electronic duo Monolake, as co-creator of Ableton Live. No funding round is encoded: Behles has stated publicly 'We don't have any investments in our company' and Ableton has repeatedly turned down investor and acquisition approaches, remaining independent and self-owned.",
+          "source": "https://musictech.com/features/interviews/ableton-ceo-gerhard-behles-interview/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Maker of Ableton Live, the digital audio workstation for music production and live performance, plus the Push and Move hardware instruments and Max for Live; Live grew out of software Behles and Henke wrote for their own Monolake performances.",
+          "source": "https://musictech.com/features/interviews/ableton-ceo-gerhard-behles-interview/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Live is now about 25 years old and ubiquitous in electronic and pop production; in July 2020 Behles turned down a proposed investment from a group including Diplo, Scooter Braun and Thrive Capital's Joshua Kushner, and the company continues to reject Wall Street and private-equity interest in favour of stewardship ownership.",
+          "source": "https://musictech.com/features/interviews/ableton-ceo-gerhard-behles-interview/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Realtime experience platform providing APIs and a globally distributed network for chat, live collaboration, data synchronisation and event-driven applications, used by companies including HubSpot, Bloomberg and Hopin.",
@@ -28843,9 +28935,70 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Ably",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://dawncapital.com/companies",
-      "website": "https://ably.com"
+      "website": "https://ably.com",
+      "funding_rounds": [
+        {
+          "id": "ably-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-04-06",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://ably.com/blog/series-a",
+          "note": "$7m Series A round led by MMC Ventures, announced 6 Apr 2020, with seed backer Forward Partners co-investing; MMC invested in part from its Greater London Fund.",
+          "lead_investors": [
+            "MMC Ventures"
+          ],
+          "participants": [
+            "Forward Partners"
+          ]
+        },
+        {
+          "id": "ably-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-06-30",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://ably.com/blog/ably-announces-70-million-series-b-funding-from-insight-partners-and-dawn-capital",
+          "note": "$70m Series B round co-led by Insight Partners and Dawn Capital, announced 30 Jun 2021, with existing investors Triple Point, Digital Horizon, Forward Partners and MMC Ventures participating, taking total raised to about $77m, a cumulative figure noted here rather than encoded as a round. An earlier seed round (about $1m from Forward Partners) is recorded only in secondary listings, so no seed round is encoded.",
+          "lead_investors": [
+            "Insight Partners",
+            "Dawn Capital"
+          ],
+          "participants": [
+            "Triple Point",
+            "Digital Horizon",
+            "Forward Partners",
+            "MMC Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in London by software engineers Matthew O'Riordan (CEO) and Dr Paddy Byers; the company was founded in 2013 and launched its realtime platform in 2016.",
+          "source": "https://businesscloud.co.uk/news/data-platform-ably-raises-7m-to-expand-operations/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Realtime experience platform: pub/sub messaging APIs and a globally distributed network for chat, live collaboration, data synchronisation, broadcast and live updates, designed to deliver realtime features at scale with strong reliability and data integrity guarantees.",
+          "source": "https://ably.com/blog/ably-announces-70-million-series-b-funding-from-insight-partners-and-dawn-capital",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By its April 2020 Series A Ably had delivered 1.5 trillion messages and reached 50 million devices a month, growing 150% in the prior year, with customers including HubSpot and Tennis Australia; by the 2021 Series B it powered synchronised experiences for up to a billion devices a month.",
+          "source": "https://mmc.vc/mmc-leads-7m-series-a-for-data-streaming-platform-ably/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Personal homepage service that lets individuals create a single profile page linking their identities, content and contact points across the web. about.me was acquired by AOL in 2010, spun back out in 2013, and now also offers an AI twin of the profile owner.",
@@ -28867,9 +29020,84 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "about.me",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://about.me"
+      "website": "https://about.me",
+      "funding_rounds": [
+        {
+          "id": "aboutme-seed-2010",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 425000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/12/20/aol-acquires-personal-profile-startup-about-me/",
+          "note": "$425,000 seed funding raised before about.me's December 2010 public launch, from investors including AOL Ventures and True Ventures, reported by TechCrunch at AOL's acquisition of the company days after launch; the acquisition price itself was undisclosed and is not encoded as a round.",
+          "participants": [
+            "AOL Ventures",
+            "True Ventures"
+          ]
+        },
+        {
+          "id": "aboutme-spinout-2013",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2013-02-05",
+          "amount": 5700000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/02/05/tony-conrads-about-me-spins-back-out-from-aol-after-raising-5-7m-capital-led-by-true-ventures/",
+          "note": "$5.7m raised to spin about.me back out of AOL into an independent company, announced 5 Feb 2013, led by True Ventures with SoftTech VC, Google Ventures, CrunchFund and others participating; AOL retained a minority stake. The release gives no stage label, so none is encoded.",
+          "lead_investors": [
+            "True Ventures"
+          ],
+          "participants": [
+            "SoftTech VC",
+            "Google Ventures",
+            "CrunchFund"
+          ]
+        },
+        {
+          "id": "aboutme-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-06-10",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/06/10/about-me-raises-11m-to-rival-facebook-for-simple-online-identity/",
+          "note": "$11m Series B round led by Foundry Group, announced 10 Jun 2014, with True Ventures, SoftTech VC, CrunchFund and Bullpen Capital participating, taking total raised to just over $17m, a cumulative figure noted here rather than encoded as a round.",
+          "lead_investors": [
+            "Foundry Group"
+          ],
+          "participants": [
+            "True Ventures",
+            "SoftTech VC",
+            "CrunchFund",
+            "Bullpen Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in October 2009 by Tony Conrad, Ryan Freitas and Tim Young; Conrad had previously sold his company Sphere to AOL, which acquired about.me in December 2010, and Conrad and Freitas bought majority control back from AOL in February 2013.",
+          "source": "https://techcrunch.com/2010/12/20/aol-acquires-personal-profile-startup-about-me/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Personal homepage service: a single profile page linking a person's online identities, content and contact details across social networks and external sites, later adding premium features and the WeFollow directory it acquired.",
+          "source": "https://techcrunch.com/2014/06/10/about-me-raises-11m-to-rival-facebook-for-simple-online-identity/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "about.me signed up 400,000 people during its short beta from September 2010 before its public launch, was acquired by AOL days after launch, and after its 2013 spin-out raised further rounds totalling just over $17m by June 2014; Broadly acquired the service in February 2019.",
+          "source": "https://techcrunch.com/2010/12/20/aol-acquires-personal-profile-startup-about-me/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Crypto wealth management platform offering trading, borrowing and yield products for digital assets.",
@@ -28883,9 +29111,92 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Abra",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://lererhippeau.com/portfolio",
-      "website": "https://www.abra.com"
+      "website": "https://www.abra.com",
+      "funding_rounds": [
+        {
+          "id": "abra-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://MarketsWiki.com/wiki/Abra",
+          "note": "$12m Series A funding secured in September 2015 from investors including Arbor Ventures, RRE Ventures and First Round Capital.",
+          "participants": [
+            "Arbor Ventures",
+            "RRE Ventures",
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "abra-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://MarketsWiki.com/wiki/Abra",
+          "note": "$16m Series B round closed in October 2017, taking total funding to about $40m at the time on some accounts ($30m on others, so no cumulative figure is encoded); investors included Foxconn Technology Group (via HCM), Silver8 Capital, IGNIA, Arbor Ventures, American Express Ventures, Jungle Ventures, Lerer Hippeau and RRE Ventures.",
+          "participants": [
+            "Foxconn Technology Group",
+            "Silver8 Capital",
+            "IGNIA",
+            "Arbor Ventures",
+            "American Express Ventures",
+            "Jungle Ventures",
+            "Lerer Hippeau",
+            "RRE Ventures"
+          ]
+        },
+        {
+          "id": "abra-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-09-15",
+          "amount": 55000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210915005109/en/Abra-Announces-%2455-Million-in-Series-C-Funding",
+          "note": "$55m Series C round led by IGNIA and Blockchain Capital, announced 15 Sep 2021, with new investors Kingsway Capital, Tiga Investments and the Stellar Development Foundation and existing investors Lerer Hippeau, Amex Ventures, Arbor Ventures, RRE Ventures, CMT Digital and Kenetic participating, taking total funding to over $85m, a cumulative figure noted here rather than encoded as a round. Stellar's separate $5m investment of May 2020 is not encoded as a separate round.",
+          "lead_investors": [
+            "IGNIA",
+            "Blockchain Capital"
+          ],
+          "participants": [
+            "Kingsway Capital",
+            "Tiga Investments",
+            "Stellar Development Foundation",
+            "Lerer Hippeau",
+            "Amex Ventures",
+            "Arbor Ventures",
+            "RRE Ventures",
+            "CMT Digital",
+            "Kenetic"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2014 by Bill Barhydt, a former Netscape director, Goldman Sachs analyst and NASA research engineer credited with the first TED Talk on bitcoin.",
+          "source": "https://MarketsWiki.com/wiki/Abra",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Crypto wealth-management platform for individuals, high-net-worth clients and institutions, offering trading, borrowing against crypto collateral and yield products across digital assets, launched originally as a bitcoin remittances app in 2014.",
+          "source": "https://www.businesswire.com/news/home/20210915005109/en/Abra-Announces-%2455-Million-in-Series-C-Funding",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By September 2021 Abra claimed a global customer base of about 1 million users, had launched its lending and borrowing service in March 2021, and had raised over $85m in total funding since inception.",
+          "source": "https://www.coindesk.com/business/2021/09/15/crypto-app-abra-raises-55m-to-develop-high-net-worth-institutional-offerings",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Design collaboration and version-control platform for product design teams; its core business was acquired by Adobe.",
@@ -28903,8 +29214,68 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Abstract",
-      "reviewed_at": "2026-12-05",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "abstract-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-05-24",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/abstract-raises-16m-to-continue-building-the-first-system-of-record-for-modern-design-teams-300654012.html",
+          "note": "$16m Series B round led by Scale Venture Partners, announced 24 May 2018, with existing investors Amplify Partners and Cowboy Ventures participating; the company had previously closed a $2.25m seed round led by Cowboy Ventures, recorded only in secondary coverage, so no seed round is encoded.",
+          "lead_investors": [
+            "Scale Venture Partners"
+          ],
+          "participants": [
+            "Amplify Partners",
+            "Cowboy Ventures"
+          ]
+        },
+        {
+          "id": "abstract-series-c-2019",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2019-03-20",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.finsmes.com/2019/03/abstract-raises-30m-in-series-c-funding.html",
+          "note": "$30m Series C round led by Lightspeed Venture Partners, announced 20 Mar 2019, with existing investors Scale Venture Partners, Amplify Partners and Cowboy Ventures participating, taking total funding to $54.2m, a cumulative figure noted here rather than encoded as a round.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Scale Venture Partners",
+            "Amplify Partners",
+            "Cowboy Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched out of a design-focused incubator in 2015 by Josh Brewer, Kevin Smith and Frank Chimero; Brewer, a designer, served as CEO and Smith, an engineer who had led design teams, as co-founder.",
+          "source": "https://news.crunchbase.com/startups/abstract-raises-14-million-to-bring-workflows-to-designers/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Design workflow system providing true version control for design files: one place for design teams to version, manage, document and collaborate on design files (initially Sketch files), acting as a system of record for modern design teams.",
+          "source": "https://www.prnewswire.com/news-releases/abstract-raises-16m-to-continue-building-the-first-system-of-record-for-modern-design-teams-300654012.html",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By March 2019 more than 5,000 design teams had adopted Abstract since its July 2017 launch, including teams at Shopify, Cisco, Intuit, Spotify, Salesforce, Zappos, Instacart and OpenTable; Adobe acquired Abstract's core business in 2022.",
+          "source": "https://www.finsmes.com/2019/03/abstract-raises-30m-in-series-c-funding.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "AI platform that summarises patient records and clinical documents for healthcare providers.",
@@ -28918,9 +29289,47 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Abstractive Health",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://pear.vc/companies/",
-      "website": "https://abstractivehealth.com"
+      "website": "https://abstractivehealth.com",
+      "funding_rounds": [
+        {
+          "id": "abstractive-health-nsf-sbir-phase2-2025",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2025-07-01",
+          "amount": 1250000,
+          "currency": "USD",
+          "source": "https://www.sbir.gov/awards/214983",
+          "note": "$1.25m NSF SBIR Phase II award (award 2451412) to Abstractive Health, Inc., starting 1 Jul 2025 and running to 30 Jun 2027, to automate a narrative patient summary of the medical chart for outpatient physicians using natural language processing. This is a non-dilutive grant, not an equity round. Earlier reported pre-seed figures (about $1.8m before 2024 and a $1.4m October 2024 round) come from a single investor annual-report summary with conflicting secondary figures, so no equity round is encoded.",
+          "participants": [
+            "National Science Foundation"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded out of Cornell Tech in New York by Vince Hartman (co-founder and CEO), Ritika Poddar (co-founder and CTO) and Giordana Pulpo (co-founder and head of design), who met through Cornell Tech's health-tech and connective-media programmes.",
+          "source": "https://fundraisingfox.com/companies/abstractive-health",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Patient-intelligence platform that retrieves a patient's longitudinal medical record from health information exchanges and generates AI summaries for clinicians before a visit, with chart question-answering and sentence-level provenance linking summary statements back to source notes, integrated with the EHR.",
+          "source": "https://www.sbir.gov/awards/214983",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Abstractive's summarisation approach was evaluated in a study with Weill Cornell Medicine published in JAMA Network Open, it received the NSF SBIR Phase II award in 2025 following a Phase I award, and it finished in the top three of the U.S. Department of Veterans Affairs AI Tech Sprint Challenge.",
+          "source": "https://biobase.whitefordresearch.com/companies/abstractive-health",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Esports and gaming community platform for student gamers in Southeast Asia.",
@@ -28942,9 +29351,56 @@
       "hq_city": "Iloilo City",
       "hq_country": "Philippines",
       "name": "AcadArena",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://www.acadarena.com"
+      "website": "https://www.acadarena.com",
+      "funding_rounds": [
+        {
+          "id": "acadarena-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-12-13",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://technode.global/2021/12/14/philippine-gaming-firm-acadarena-raises-3-5m-seed-round-from-1kx-hashed-and-others/",
+          "note": "$3.5m seed round led by token fund 1KX and Korean blockchain VC Hashed, announced 13-14 Dec 2021, with over 50 investors participating including Twitch co-founder Kevin Lin, Kabam co-founder Holly Liu, Rotten Tomatoes co-founder Patrick Lee, Crunchyroll co-founder Kun Gao, Sky Mavis co-founder Jeffrey Zirlin and Animoca Brands co-founder Yat Siu.",
+          "lead_investors": [
+            "1KX",
+            "Hashed"
+          ],
+          "participants": [
+            "Kevin Lin",
+            "Holly Liu",
+            "Patrick Lee",
+            "Kun Gao",
+            "Jeffrey Zirlin",
+            "Yat Siu"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in the Philippines in February 2019 by Ariane Lim, Kevin Hoang and Justin Banusing, starting as a community project that became Southeast Asia's first campus esports scholarship programme of its kind.",
+          "source": "https://technode.global/2021/12/14/philippine-gaming-firm-acadarena-raises-3-5m-seed-round-from-1kx-hashed-and-others/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Campus gaming platform that builds student gaming and esports communities, runs collegiate tournaments and provides scholarships through gaming; it is the official Philippine collegiate licensee for Riot Games titles and a premier partner for campus gaming.",
+          "source": "https://technode.global/2021/12/14/philippine-gaming-firm-acadarena-raises-3-5m-seed-round-from-1kx-hashed-and-others/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By December 2021 AcadArena had a presence in over 500 colleges in the Philippines encompassing about 150,000 students, had helped establish gaming clubs at schools including Ateneo, UP Diliman, UST and La Salle, and its seed was described as one of the largest in Philippine gaming history.",
+          "source": "https://technode.global/2021/12/14/philippine-gaming-firm-acadarena-raises-3-5m-seed-round-from-1kx-hashed-and-others/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Decentralised finance hub and parachain on Polkadot providing a stablecoin and liquid staking services.",
@@ -28972,9 +29428,72 @@
         }
       ],
       "name": "Acala",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://acala.network"
+      "website": "https://acala.network",
+      "funding_rounds": [
+        {
+          "id": "acala-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-03-27",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://www.chaincatcher.com/en/article/2069032",
+          "note": "$1.5m seed round on 27 Mar 2020 led by Polychain Capital, with HashKey and KR1 participating, per Acala's official disclosure summarised by ChainCatcher; database listings put the seed at $1.35-1.4m, so the issuer-disclosed $1.5m figure is encoded and the discrepancy is noted here.",
+          "lead_investors": [
+            "Polychain Capital"
+          ],
+          "participants": [
+            "HashKey",
+            "KR1"
+          ]
+        },
+        {
+          "id": "acala-series-a-saft-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-08-27",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/defi/2020-08-28-polkadot-based-defi-project-acala-raises-7-million-saft-76313",
+          "note": "$7m Series A raised through a simple agreement for future tokens (SAFT) sale, announced 27-28 Aug 2020, led by Pantera Capital with Digital Currency Group, 1confirmation, Arrington XRP Capital, Polychain Capital, Altonomy and CMS Holdings participating. This was a token sale (SAFT), not a conventional priced equity round, and is labelled as such here. The later $61m Build Acala crowdloan (September 2021) was a Polkadot parachain crowdloan, not a funding round, and is not encoded.",
+          "lead_investors": [
+            "Pantera Capital"
+          ],
+          "participants": [
+            "Digital Currency Group",
+            "1confirmation",
+            "Arrington XRP Capital",
+            "Polychain Capital",
+            "Altonomy",
+            "CMS Holdings"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2019 by the Acala Foundation, a collaboration between two Polkadot ecosystem teams, Laminar and Polkawallet, after receiving a Web3 Foundation development grant.",
+          "source": "https://www.gate.com/learn/articles/what-is-acala-network-all-you-need-to-know-about-aca/5130",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Decentralised finance hub for Polkadot: a multi-collateralised stablecoin (aUSD) backed by cross-chain assets, a trustless liquid-staking derivative and a decentralised exchange, built as a Substrate parachain with Ethereum compatibility.",
+          "source": "https://www.nasdaq.com/articles/polkadot-based-acala-raises-$7m-as-defi-grabs-land-on-another-blockchain-2020-08-27",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By August 2020 Acala had locked $52m in total value during a three-week testnet campaign, and in September 2021 its Build Acala crowdloan raised about $61m from over 2,600 contributors toward its Polkadot parachain slot and on-chain treasury.",
+          "source": "https://www.theblock.co/news/defi/2020-08-28-polkadot-based-defi-project-acala-raises-7-million-saft-76313",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Autonomous deception technology platform for enterprise cyber threat detection and threat hunting.",
@@ -28988,9 +29507,49 @@
       "hq_city": "Santa Clara",
       "hq_country": "United States",
       "name": "Acalvio",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.acalvio.com"
+      "website": "https://www.acalvio.com",
+      "funding_rounds": [
+        {
+          "id": "acalvio-combined-a-b-2016",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2016-07-26",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.acalvio.com/press-releases/acalvio-technologies-emerges-from-stealth-mode-announces-17-million-from-top-tier-vcs-accel-ignition-and-eileses/",
+          "note": "$17m in combined Series A and Series B funding announced as Acalvio emerged from stealth on 26 Jul 2016, from Accel Ventures, Ignition Partners and Eileses Capital; TechCrunch reported Accel led the Series A (September 2015) and Ignition led the Series B (June 2016), but the company declined to disclose the split between the rounds, so the combined $17m is encoded once with no stage. Later database-only rounds (about $18m in 2019 and $17m in 2022) have no primary announcement and are not encoded.",
+          "participants": [
+            "Accel Ventures",
+            "Ignition Partners",
+            "Eileses Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Santa Clara in 2015 by Ram Varadarajan (CEO, previously co-founder and CEO of Arcot Systems, acquired by CA Technologies), Raj Gopalakrishna (chief architect) and Sreenivas Gukal (chief product officer), together with Nat Natraj.",
+          "source": "https://fundraisingfox.com/companies/acalvio",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "ShadowPlex autonomous deception platform: it distributes decoys, honeytokens, deceptive credentials and data lures across endpoints, identity systems, networks, cloud workloads and OT environments, using Fluid Deception and adversary behaviour analytics so any interaction signals an attacker early.",
+          "source": "https://fundraisingfox.com/companies/acalvio",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Acalvio spent about two years in stealth before its July 2016 launch, by which time its core Deception 2.0 product was already built and the funding was earmarked for outreach, customer trials and scaling the operation.",
+          "source": "https://techcrunch.com/2016/07/26/acalvio-emerges-from-stealth-with-17m-to-bring-its-deception-based-cybersecurity-system-to-market/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Data observability platform for monitoring data pipelines, data quality and infrastructure spend.",
@@ -29060,9 +29619,88 @@
       "hq_city": "Campbell",
       "hq_country": "United States",
       "name": "Acceldata",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.acceldata.io"
+      "website": "https://www.acceldata.io",
+      "funding_rounds": [
+        {
+          "id": "acceldata-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-10-15",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://www.acceldata.io/newsroom/acceldata-raises-8-million-series-a",
+          "note": "$8.5m Series A round led by Sorenson Ventures, announced 15 Oct 2020, with Lightspeed and Emergent Ventures participating; the company had tripled revenue from 2019 to 2020 and added Global 2000 customers including Oracle, PubMatic and True Digital.",
+          "lead_investors": [
+            "Sorenson Ventures"
+          ],
+          "participants": [
+            "Lightspeed",
+            "Emergent Ventures"
+          ]
+        },
+        {
+          "id": "acceldata-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-09-28",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.acceldata.io/newsroom/acceldata-raises-35-million-series-b",
+          "note": "$35m Series B round led by Insight Partners, announced 28 Sep 2021, with new investor March Capital and existing investors Lightspeed, Sorenson Ventures and Emergent Ventures participating.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "March Capital",
+            "Lightspeed",
+            "Sorenson Ventures",
+            "Emergent Ventures"
+          ]
+        },
+        {
+          "id": "acceldata-series-c-2023",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2023-02-08",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.acceldata.io/newsroom/acceldata-raises-fifty-million-in-series-c-funding",
+          "note": "$50m Series C round led by March Capital, announced 8 Feb 2023, with Sanabil Investments, Industry Ventures and existing investor Insight Partners participating, taking total funding to nearly $100m, a cumulative figure noted here rather than encoded as a round. A later reported $10m Series C extension (October 2023, Prosperity7/Aramco Ventures) appears only in secondary listings, so it is not encoded.",
+          "lead_investors": [
+            "March Capital"
+          ],
+          "participants": [
+            "Sanabil Investments",
+            "Industry Ventures",
+            "Insight Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2018 by four engineers from the same Hortonworks team: Rohit Choudhary (CEO, former Hortonworks director of engineering), Ashwin Rajeeva (CTO), Raghu Mitra Kandikonda and Gaurav Nagar.",
+          "source": "https://presentofai.com/spotlight/acceldata.io",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Enterprise data observability platform (Data Observability Cloud) monitoring data pipelines, data quality, reliability and infrastructure spend across hybrid and multi-cloud environments for analytics and AI systems.",
+          "source": "https://www.acceldata.io/newsroom/acceldata-raises-fifty-million-in-series-c-funding",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By its October 2020 Series A Acceldata had tripled revenue year on year and signed customers including GE Digital, PhonePe, Michelin, Oracle and PubMatic; by February 2023 it had raised nearly $100m in total and positioned itself as the market leader in data observability.",
+          "source": "https://www.acceldata.io/newsroom/acceldata-raises-8-million-series-a",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "AI- and automation-driven platform for discovering, developing and scaling nanomaterials production, spun out of the University of Cambridge.",
