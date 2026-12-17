@@ -107,6 +107,7 @@ def healthy_responses(data_bodies=None):
         'version': VERSION,
         'manifest': f'v1/{VERSION}/manifest.json',
         'generated_at': '2026-11-23T10:45:08Z',
+        'source_revision': 'abc1234deadbeef',
         'tables': tables,
     }
     index_manifest = {
@@ -119,7 +120,12 @@ def healthy_responses(data_bodies=None):
          'workflows/partner-research.yml/runs?per_page=1'): (200, json.dumps({
             'workflow_runs': [{'status': 'completed', 'conclusion': 'success',
                                'created_at': '2026-11-23T09:00:00Z',
+                               'updated_at': '2026-11-23T09:20:00Z',
                                'html_url': 'https://example.com/run'}],
+        }).encode()),
+        ('https://api.github.com/repos/castlemilk/startup-atlas/'
+         'commits/abc1234deadbeef'): (200, json.dumps({
+            'commit': {'committer': {'date': '2026-11-23T10:43:08Z'}},
         }).encode()),
         INDEX + 'crawl-progress.json': (200, json.dumps({
             'version': 1, 'kind': 'crawl-progress',
@@ -192,6 +198,47 @@ class LoopHealthCheckTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             report = run(responses, make_data_dir(tmp))
             self.assertEqual(levels(report, 'crawl'), [health.WARN])
+
+    def test_latency_f2_f3_measured_ok(self):
+        with TemporaryDirectory() as tmp:
+            report = run(healthy_responses(), make_data_dir(tmp))
+            self.assertEqual(levels(report, 'latency-f2'), [health.OK])
+            self.assertEqual(levels(report, 'latency-f3'), [health.OK])
+            self.assertIn('push-to-index 2.0 min', report.render())
+            self.assertIn('automated loop 22.0 min', report.render())
+
+    def test_latency_slow_publish_is_red(self):
+        responses = healthy_responses()
+        key = [k for k in responses if '/commits/' in k][0]
+        responses[key] = (200, json.dumps({
+            'commit': {'committer': {'date': '2026-11-23T10:00:08Z'}},
+        }).encode())
+        with TemporaryDirectory() as tmp:
+            report = run(responses, make_data_dir(tmp))
+            self.assertEqual(levels(report, 'latency-f2'), [health.RED])
+            self.assertEqual(levels(report, 'latency-f3'), [health.RED])
+
+    def test_latency_pointer_ahead_of_content_is_warn_not_red(self):
+        # No-op publishes refresh source_revision in place, so the
+        # pointer can track a commit newer than the content version;
+        # that must not false-RED or claim an unproven latency.
+        responses = healthy_responses()
+        key = [k for k in responses if '/commits/' in k][0]
+        responses[key] = (200, json.dumps({
+            'commit': {'committer': {'date': '2026-11-23T12:00:00Z'}},
+        }).encode())
+        with TemporaryDirectory() as tmp:
+            report = run(responses, make_data_dir(tmp))
+            self.assertEqual(levels(report, 'latency-f2'), [health.WARN])
+            self.assertEqual(levels(report, 'latency-f3'), [])
+
+    def test_latency_api_failure_is_warn_unverified(self):
+        responses = healthy_responses()
+        key = [k for k in responses if '/commits/' in k][0]
+        responses[key] = (403, b'rate limited')
+        with TemporaryDirectory() as tmp:
+            report = run(responses, make_data_dir(tmp))
+            self.assertEqual(levels(report, 'latency-f2'), [health.WARN])
 
     def test_old_index_is_red(self):
         responses = healthy_responses()
