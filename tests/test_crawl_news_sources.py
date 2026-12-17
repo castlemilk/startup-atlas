@@ -4315,6 +4315,37 @@ ADDED_NEWSROOMS = [
     {'id': 'genie-ai-news',
      'name': 'Genie AI',
      'url': 'https://www.genieai.co/blog'},
+    # Slice 176 (#82): Gifted's blog
+    # (gifted.co/blog) is its dated
+    # first-party index, leading with
+    # 26 Oct and 19 Oct 2026 entries.
+    # Gimlet Labs' blog (gimletlabs.ai/blog)
+    # is its dated first-party index,
+    # leading with 1 Dec and 19 Nov 2026
+    # entries.
+    # Checked and not added this slice:
+    # Genies, Genome Medical and Gensyn
+    # (indexes undated live), Genius,
+    # Genki Robotics, Genre.ai, GetHarley,
+    # GetMega and Ghost (no dated
+    # first-party index found), Gheorg (no dates
+    # shown on live index), Gigster (blog
+    # index undated in fetched text),
+    # Gilmour Space (source-use hold,
+    # #213), and Genomics Medicine
+    # Ireland, Genoox, Geologie,
+    # Getable, GetGloby, GetGlue, GetGoing
+    # and Gfycat (no website on record).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'gifted-news',
+     'name': 'Gifted',
+     'url': 'https://gifted.co/blog'},
+    {'id': 'gimlet-labs-news',
+     'name': 'Gimlet Labs',
+     'url': 'https://gimletlabs.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
