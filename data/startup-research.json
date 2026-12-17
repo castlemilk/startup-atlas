@@ -86333,8 +86333,103 @@
       "hq_city": "Santa Monica",
       "hq_country": "United States",
       "name": "DogVacay",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "dogvacay-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-03-19",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://www.veterinarypracticenews.com/alternative-boarding-site-raises-1-million-to-fund-expansion/",
+          "note": "$1m seed led by First Round Capital; Andreessen Horowitz later joined seed at undisclosed amount, not counted separately.",
+          "lead_investors": [
+            "First Round Capital"
+          ],
+          "participants": [
+            "Science Inc.",
+            "Quest Venture Partners",
+            "Baroda Ventures"
+          ]
+        },
+        {
+          "id": "dogvacay-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-11-13",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/11/13/the-airbnb-for-pets-dogvacay-raises-6m-from-benchmark/",
+          "note": "$6m Series A led by Benchmark; cumulative over $7m then, not a separate round.",
+          "lead_investors": [
+            "Benchmark Capital"
+          ]
+        },
+        {
+          "id": "dogvacay-series-b-2013",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2013-10-09",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.fastcompany.com/3019782/dogvacay-looks-to-take-a-bigger-bite-of-the-11-billion-pet-care-industry/",
+          "note": "$15m Series B led by Foundation Capital; cumulative $22m at announcement.",
+          "lead_investors": [
+            "Foundation Capital"
+          ]
+        },
+        {
+          "id": "dogvacay-series-b1-2014",
+          "stage": "Series B1",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-11-10",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/11/10/dogvacay-airbnb-for-dogs-nabs-25m-in-funding/",
+          "note": "$25m Series B1 led by OMERS Ventures; cumulative $47m.",
+          "lead_investors": [
+            "OMERS Ventures"
+          ],
+          "participants": [
+            "GSV Capital",
+            "Science Inc.",
+            "First Round Capital",
+            "Benchmark",
+            "Foundation Capital",
+            "DAG Ventures"
+          ]
+        },
+        {
+          "id": "dogvacay-acquisition-rover-2017",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2017-03-29",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2017/03/29/rover-dogvacay-merge/",
+          "note": "Acquired by Rover in all-stock deal, terms undisclosed; database valuation figures excluded.",
+          "participants": [
+            "Rover"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded Mar 2012 by Aaron Hirschhorn and Karine Nissim.",
+          "source": "https://www.rover.com/blog/press-release/rapidly-growing-leaders-pet-care-services-rover-com-dogvacay-join-forces/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "On track for $70m gross merchandise volume in 2016; combined Rover/DogVacay bookings $150m in 2016.",
+          "source": "https://techcrunch.com/2016/10/05/dogvacay-inches-toward-profitability-with-pet-sitting-business/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dollar Shave Club is a direct-to-consumer subscription company that delivers razors, blades and other men's grooming products by mail and also sells through major US retailers. It was acquired by Unilever in 2016 in a reported $1 billion cash deal (a deal price, not a valuation). In October 2023 Unilever sold a 65% controlling stake to Nexus Capital Management, retaining 35%, and the company continues to operate, relocating its headquarters from Los Angeles to Durham, North Carolina in 2025.",
@@ -86482,9 +86577,32 @@
       "description": "Dolly Card (operated by Filmware, LLC, doing business as Dolly) is a production-native expense-management platform built exclusively for film, TV and commercial productions. It issues instant virtual and physical commercial cards to production crew, codes each transaction to a department and budget line item for production accountants, captures receipts by text, and offers vendor payments by ACH or paper check. Dolly is a financial technology company, not a bank; its cards are issued by Celtic Bank and Patriot Bank. The company is operating, with Netflix named among its customers.",
       "founders": [],
       "name": "Dolly Card",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://www.dollycard.com"
+      "website": "https://www.dollycard.com",
+      "profile_facts": [
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Filmware, LLC dba Dolly operates Dolly Card, prefunded commercial cards for film/TV production expenses; Visa via Stripe/Celtic Bank, Mastercard via Lithic/Patriot Bank. No verifiable primary/press funding round found; not Seattle moving startup Dolly.",
+          "source": "https://www.dollycard.com/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "A $5.7m production used Dolly virtual crew cards and budget coding to replace petty-cash tracking — customer production budget, not company funding.",
+          "source": "https://www.dollycard.com/customer-stories/the-artist",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "integrations",
+          "label": "Integrations",
+          "value": "Integrates GreenSlate, Vensure, Revolution; exports to Entertainment Partners SmartAccounting and Cast & Crew PSL+.",
+          "source": "https://www.dollycard.com/integrations",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dolomite is a decentralised finance (DeFi) lending and borrowing protocol — a next-generation money market and margin-trading platform — that lets users lend, borrow and trade against a wide range of onchain assets while retaining DeFi-native rights over collateral. It first launched on Arbitrum One in October 2022 and has since expanded to several other chains, with a DOLO token launched in 2025. The protocol remains operating; its web app and landing page were temporarily offline on 1–2 December 2026, with the team stating smart contracts and user funds were unaffected, and the site was live again thereafter.",
@@ -86499,9 +86617,60 @@
         }
       ],
       "name": "Dolomite",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.dolomite.io/"
+      "website": "https://www.dolomite.io/",
+      "funding_rounds": [
+        {
+          "id": "dolomite-loopring-investment-2018",
+          "stage": "Undisclosed investment",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://hackernoon.com/unlocking-the-future-of-defi-how-dolomite-is-redefining-the-crypto-landscape",
+          "note": "Loopring investment Apr 2018 to build initial Dolomite, amount undisclosed (month precision only, no announced_on).",
+          "participants": [
+            "Loopring"
+          ]
+        },
+        {
+          "id": "dolomite-funding-2023",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-05-12",
+          "amount_text": "$2.5 million",
+          "source": "https://www.prweb.com/releases/dolomite-closes-2-5-million-funding-round-to-revolutionize-decentralized-money-markets-and-hedging-820680727.html",
+          "note": "$2.5m funding round, release does not label seed; bare-$ kept amount_text. Database $900k Mar 2024 strategic and $3.4m cumulative excluded.",
+          "lead_investors": [
+            "Draper Goren Holm",
+            "NGC"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "WWVentures",
+            "RR2 Capital",
+            "6th Man Ventures",
+            "Token Metrics Ventures",
+            "Orchard Street Capital",
+            "Guanxi DAO"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Lehigh classmates Corey Caplan and Adam Knuckey, initially a DEX on Loopring.",
+          "source": "https://news.lehigh.edu/alums-take-on-crypto-trading",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Original DEX spun down by 2020; rebuilt lending/margin protocol launched Arbitrum Oct 2022, DOLO token 24 Apr 2025.",
+          "source": "https://hackernoon.com/unlocking-the-future-of-defi-how-dolomite-is-redefining-the-crypto-landscape",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Domino Data Lab provides an enterprise AI platform that lets large organisations build, deploy, scale and govern data science, machine learning and AI models, with collaboration, reproducibility and governance across cloud, on-premises and hybrid environments. Founded by three former Bridgewater Associates colleagues, it serves Fortune 100 and other regulated-industry customers. The company is operating and remains venture-backed, having raised a $100 million Series F round in October 2021.",
@@ -86881,8 +87050,50 @@
         }
       ],
       "name": "Donde Search",
-      "reviewed_at": "2026-12-08",
-      "source": "https://upwest.vc/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://upwest.vc/portfolio",
+      "funding_rounds": [
+        {
+          "id": "donde-search-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-02-13",
+          "amount_text": "$6.5 million",
+          "source": "https://venturebeat.com/technology/donde-raises-6-5-million-series-a-to-expand-its-visual-discovery-technology-and-help-e-commerce-sites-improve-search-merchandising-and-personalization",
+          "note": "$6.5m Series A led by Matrix Partners (TechCrunch rounded $6m); cumulative $10m is not a round; prior database seed/grant/accelerator amounts excluded; bare-$ for Israel-founded co kept amount_text. Not Cincinnati Dónde.",
+          "lead_investors": [
+            "Matrix Partners"
+          ]
+        },
+        {
+          "id": "donde-search-acquisition-shopify-2021",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-07-20",
+          "amount_text": "Undisclosed",
+          "source": "https://www.sec.gov/Archives/edgar/data/1594805/000159480522000011/shop-20211231_d2.htm",
+          "note": "Shopify filing: Donde Fashion Inc. acquired 20 Jul 2021; database $50.7m amount excluded.",
+          "participants": [
+            "Shopify"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by CEO Liat Zakay, ex-Israeli intelligence unit 8200 software/R&D manager.",
+          "source": "https://techcrunch.com/2019/02/12/donde-search-picks-up-6-million-to-help-fashion-retailers-with-visual-search/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Consumer visual apparel search 2014, pivoted enterprise retailers early 2018, Forever 21 partner.",
+          "source": "https://techcrunch.com/2019/02/12/donde-search-picks-up-6-million-to-help-fashion-retailers-with-visual-search/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "DoNotPay is a consumer-rights automation service that began in 2015 as a chatbot for contesting parking tickets and expanded into tools for cancelling subscriptions, claiming refunds, finding unclaimed money and generating legal documents, marketed as the 'world's first robot lawyer'. In September 2024 the US Federal Trade Commission announced a settlement over deceptive claims that the service could substitute for a human lawyer; a final order in January 2025 required $193,000 in monetary relief, notices to 2021-2023 subscribers, and barred unsubstantiated professional-substitution claims. The company remains operating under those conditions.",
@@ -87640,9 +87851,32 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Dorado Motorsports",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://f.inc/portfolio",
-      "website": "https://doradomotorsports.com/"
+      "website": "https://doradomotorsports.com/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by CEO Erez Frank and CTO Nick Kluger; no verifiable funding round in primary/press sources.",
+          "source": "https://thepack.news/dorado-renames-its-electric-dirt-bike-redtail-ex-raises-power-and-price/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Opened pre-orders Jul 2026 for full-size electric dirt bike (V3, renamed Redtail EX), no delivery date published.",
+          "source": "https://faste.com.au/dorado-redtail-ex-electric-dirt-bike/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Redtail EX: 7.2 kWh swappable battery, 50/75 hp, 80 mph, 80+ miles claimed trail range, est. US$11,870, US$350 deposit.",
+          "source": "https://faste.com.au/dorado-redtail-ex-electric-dirt-bike/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dorsia is a members-only hospitality platform that gives members access to coveted reservations at in-demand restaurants, nightlife venues and cultural events in cities around the globe. Members book prepaid tables through its app under tiered memberships. The company is based in Miami and named after the fictional restaurant in American Psycho.",
@@ -87818,9 +88052,39 @@
       "hq_city": "Norwood",
       "hq_country": "United States",
       "name": "DotProduct",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://dotproduct3d.com/"
+      "website": "https://dotproduct3d.com/",
+      "funding_rounds": [
+        {
+          "id": "dotproduct-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-10-22",
+          "amount_text": "Undisclosed",
+          "source": "https://lidarmag.com/2013/10/23/dotproduct-announces-investment-from-intel-capital/amp/",
+          "note": "Undisclosed seed from Intel Capital; Intel's US$65m across 16 companies was not DotProduct's amount.",
+          "participants": [
+            "Intel Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2012 by Rafael Spring, Mark Klusza and Brian Ahern.",
+          "source": "https://amerisurv.com/2013/06/10/dotproduct-appoints-tom-greaves-vp-of-marketing-and-sales/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "DPI-7 handheld 3D scanner: Android tablet + Phi.3D + RGB-D imager, under US$5,000.",
+          "source": "https://www.geoweeknews.com/articles/tablet-based-scanner-maker-scores-intel-capital-investment/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dotfile is a business verification (KYB) and AML compliance platform for fintechs and other regulated businesses, launched from the Hexa (formerly eFounders) startup studio. Its all-in-one customer verification platform orchestrates business registries, identity providers and screening sources through a single API to automate onboarding and ongoing monitoring. It is headquartered in Paris.",
@@ -87931,8 +88195,59 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Dots (Playdots)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "dots-playdots-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-12-16",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2014/12/22/playdots-spots-investors-for-10m-series-a/",
+          "note": "US$10m Series A as Playdots spun out of betaworks; database $9.9m variant and Series A1 excluded.",
+          "lead_investors": [
+            "Tencent",
+            "Greycroft Partners"
+          ],
+          "participants": [
+            "Northzone",
+            "CrunchFund",
+            "Slow Ventures",
+            "Alphaworks syndicate"
+          ]
+        },
+        {
+          "id": "dots-playdots-acquisition-take-two-2020",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2020-08-18",
+          "amount": 192000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20200818005293/en/Take-Two-Interactive-Software-to-Acquire-Mobile-Games-Developer-Playdots",
+          "note": "Take-Two agreed to acquire Playdots for US$192m ($90m cash + shares); database $195m excluded.",
+          "participants": [
+            "Take-Two Interactive Software"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded by Paul Murphy and Patrick Moberg within betaworks.",
+          "source": "https://techcrunch.com/2017/12/05/the-company-behind-dots-is-changing-ceos/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By Aug 2020 Dots/Two Dots/Dots & Co. 100m+ downloads combined, Two Dots 80m+.",
+          "source": "https://digitalmedianet.com/take-two-interactive-software-to-acquire-mobile-games-developer-playdots/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dotty, also presented as Dottyland, was an Estonian e-commerce startup aiming to build the Amazon for sustainable fashion and to make sustainable choices accessible to mass consumers. It developed an Impact2Earn model that sought to reward lower-impact consumption and remove the price barrier on sustainable products. Icebreaker.vc lists the company as inactive.",
@@ -87948,8 +88263,31 @@
       ],
       "hq_country": "Estonia",
       "name": "Dotty (Dottyland)",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.icebreaker.vc/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.icebreaker.vc/portfolio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Estonian co-founders Ketly Freirik (CEO) and Kärri Brewster-Palts, ex-fintech; no verifiable round, PitchBook early-stage entry excluded.",
+          "source": "https://web3forgood.substack.com/p/-this-week-in-web3forgood-739",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Impact2Earn model rewarding buying less, NFTs for community/idea validation.",
+          "source": "https://web3forgood.substack.com/p/-this-week-in-web3forgood-739",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Sustainable-fashion ecosystem valuing individual impact behaviour; distinct from Australian Dotty AR and Canadian Dotty retailer.",
+          "source": "https://karri-brewsterpalts.medium.com/making-saving-the-world-possible-for-everyone-a43ef7211f5",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Double, formerly known as Keeper, is a close management and practice management platform for accounting and bookkeeping firms. Its software automates month-end close workflows, client communication, file reviews and reporting, and is used by thousands of accounting firms. The company rebranded from Keeper to Double in October 2025.",
@@ -87967,9 +88305,44 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Double (formerly Keeper)",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.doublehq.com/"
+      "website": "https://www.doublehq.com/",
+      "funding_rounds": [
+        {
+          "id": "double-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-12-11",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20251210027851/en/Double-Raises-%246.5-Million-Series-A-from-Album-Ventures-Jack-Altman-and-Y-Combinator-to-Double-Accountants-Productivity",
+          "note": "$6.5m Series A led by Album Ventures; cumulative over $12.5m is not a round, earlier database seed figures excluded. Not Keeper tax app.",
+          "lead_investors": [
+            "Album Ventures"
+          ],
+          "participants": [
+            "Jack Altman",
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2020 by Ben Stein (CEO) and Kenny Song (CTO), formerly Keeper.",
+          "source": "https://www.borncapital.vc/portfolio/keeper/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "4,000+ North American accounting/bookkeeping firms using Double for month-end close by Dec 2025.",
+          "source": "https://www.borncapital.vc/portfolio/keeper/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "DoubleClick was an online advertising technology company that developed and provided Internet ad serving and management services, including its DART technology, to advertisers, web publishers and ad agencies. It was taken private by Hellman & Friedman and JMI Equity in 2005, and Google completed its acquisition of DoubleClick on March 11, 2008, later folding the brand into the Google Marketing Platform.",
@@ -88174,9 +88547,56 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Doubleword",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://doubleword.ai"
+      "website": "https://doubleword.ai",
+      "funding_rounds": [
+        {
+          "id": "doubleword-pre-seed-2023",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2023-10-12",
+          "amount_text": "$2.8 million",
+          "source": "https://resources.doubleword.ai/resources/exciting-news-titanml-raises-a-2-8-million-pre-seed-funding-round-to-make-large-language-model-deployment-far-faster-cheaper-and-easier",
+          "note": "$2.8m pre-seed as TitanML led by Octopus Ventures; bare-$ UK HQ kept amount_text.",
+          "lead_investors": [
+            "Octopus Ventures"
+          ]
+        },
+        {
+          "id": "doubleword-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-05-08",
+          "amount_text": "$12 million",
+          "source": "https://resources.doubleword.ai/resources/doubleword-series-a-announcement",
+          "note": "$12m Series A led by Dawn Capital (siliconcanals EUR 10.6m is same round converted); bare-$ amount_text.",
+          "lead_investors": [
+            "Dawn Capital"
+          ],
+          "participants": [
+            "K5 Tokyo Black",
+            "Clément Delangue",
+            "Florian Douetteau"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2021 as TitanML by Meryem Arik, Dr Jamie Dborin and Dr Fergus Finn.",
+          "source": "https://siliconcanals.com/uks-doubleword-secures-10-6m/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Self-hosted enterprise AI inference; scaled into US, Snowflake/Dataiku partnerships by Series A.",
+          "source": "https://resources.doubleword.ai/resources/doubleword-series-a-announcement",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dovetail is an Australian software company providing a customer intelligence / customer research platform that helps teams analyse interviews, survey responses, sales calls, support tickets and other customer feedback. It centralises that feedback and turns it into structured, summarised insights that product, research and customer teams use to make decisions.",
@@ -88388,17 +88808,69 @@
       "hq_city": "Gurugram",
       "hq_country": "India",
       "name": "DPanda",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.dpanda.in"
+      "website": "https://www.dpanda.in",
+      "funding_rounds": [
+        {
+          "id": "dpanda-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://lsip.com/company/dpanda/",
+          "note": "Lightspeed India 2022 seed, amount undisclosed (year precision only); database $250k/$2m excluded, $2.25m raised-to-date is cumulative.",
+          "participants": [
+            "Lightspeed India"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Site names Gaurav Gupta CEO/co-founder and Anuj Vohra co-founder; Lightspeed previously named Rajat Dhanda co-founder/CEO.",
+          "source": "https://www.dpanda.in/investors.html",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Reports ₹100 crore+ loans in nine months, 14 lenders, 100,000+ SKUs on ONDC.",
+          "source": "https://www.dpanda.in/investors.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dr AI was a Finnish company that provided AI text analytics for complex social media discussions, categorised by Icebreaker.vc under AI and social listening. Icebreaker lists Dr AI as an inactive portfolio company, and no live website or further public company details were found.",
       "founders": [],
       "hq_country": "Finland",
       "name": "Dr AI",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.icebreaker.vc/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.icebreaker.vc/portfolio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded Feb 2020 by academics Dr Miika Vähämaa, Dr Valtteri Kaartemo and Dr Mark D. West.",
+          "source": "https://www.g2.com/products/drai/discuss",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Full-service text analytics (social, feedback, forums, reviews, transcripts), 60+ languages, first results claimed within 24h.",
+          "source": "https://www.g2.com/products/drai/discuss",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Icebreaker.vc lists Dr AI as Finnish inactive AI social-listening co; no verifiable primary/press funding round found.",
+          "source": "https://www.icebreaker.vc/portfolio",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Draftboard is a relationship-intelligence platform that maps, validates and scores the connections in a user's network to surface the warmest introduction paths to sales prospects, investors, founders and job candidates. It began as a marketplace that let employers post referral bonuses publicly so anyone could refer candidates from their network, and has since expanded into an AI warm-intro agent for sales, fundraising and recruiting.",
