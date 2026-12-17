@@ -71791,8 +71791,134 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "D2iQ",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "d2iq-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2250000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/06/09/mesosphere-grabs-10m-in-series-a-funding-to-transform-datacenters/",
+          "note": "$2.25m seed as Mesosphere, disclosed retrospectively at Series A (2013, year only); database exact dates/variant totals excluded.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Kleiner Perkins",
+            "Foundation Capital",
+            "SV Angel",
+            "CrunchFund"
+          ]
+        },
+        {
+          "id": "d2iq-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-06-09",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://www.marketwired.com/news-release/2014/06/09/967900/0/en/mesosphere-closes-10-5m-series-a-funding-led-by-andreessen-horowitz-to-commercialize-google-like-datacenter-scale-with-the-power-of-mesos.html",
+          "note": "$10.5m Series A led by Andreessen Horowitz.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Data Collective",
+            "Fuel Capital"
+          ]
+        },
+        {
+          "id": "d2iq-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-12-08",
+          "amount": 36000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2014/12/08/967910/0/en/Mesosphere-Raises-36-Million-to-Accelerate-the-Roll-Out-of-World-s-First-Datacenter-Operating-System.html",
+          "note": "$36m Series B led by Khosla Ventures; cumulative ~$50m reported, not a round.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Fuel Capital",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "d2iq-series-c-2016",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-03-24",
+          "amount": 73500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/03/24/mesosphere-raises-73-5m-series-c-led-by-hpe-with-microsoft-as-strategic-investor/",
+          "note": "$73.5m Series C led by Hewlett Packard Enterprise with Microsoft strategic.",
+          "lead_investors": [
+            "Hewlett Packard Enterprise"
+          ],
+          "participants": [
+            "Microsoft",
+            "Andreessen Horowitz",
+            "Khosla Ventures",
+            "Fuel Capital",
+            "A Capital",
+            "Triangle Peak Partners"
+          ]
+        },
+        {
+          "id": "d2iq-series-d-2018",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-05-07",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/mesosphere-raises-125-million-series-d-financing-to-accelerate-hybrid-cloud-transformation-300643184.html",
+          "note": "$125m Series D co-led by T. Rowe Price Associates and Koch Disruptive Technologies; reported cumulative >$250m vs $247.25m sum of announced rounds.",
+          "lead_investors": [
+            "T. Rowe Price Associates",
+            "Koch Disruptive Technologies"
+          ],
+          "participants": [
+            "ZWC Ventures",
+            "Qatar Investment Authority",
+            "Andreessen Horowitz",
+            "Two Sigma Ventures",
+            "Khosla Ventures",
+            "Hewlett Packard Enterprise",
+            "SV Angel",
+            "Fuel Capital",
+            "Triangle Peak Partners"
+          ]
+        },
+        {
+          "id": "d2iq-acquisition-nutanix-2023",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://www.nutanix.com/blog/acquisition-of-d2iq-platform",
+          "note": "Nutanix acquired the D2iQ Kubernetes Platform/IP/team (reported Dec 2023, confirmed Jan 2024); asset/platform sale, price undisclosed — database $80m claim excluded.",
+          "participants": [
+            "Nutanix"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded as Mesosphere in 2013 by Florian Leibert, Benjamin Hindman (co-creator of Apache Mesos) and Tobias Knaup; renamed D2iQ in 2019.",
+          "source": "https://www.gsb.stanford.edu/faculty-research/case-studies/mesosphere-creating-lasting-value-top-open-source-software",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "May 2018: nearly tripled year-over-year revenue, 125+ enterprise customers in production including 30% of the Fortune 50.",
+          "source": "https://www.prnewswire.com/news-releases/mesosphere-raises-125-million-series-d-financing-to-accelerate-hybrid-cloud-transformation-300643184.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "D3 Global is building a DomainFi network that tokenizes existing and future internet domains as real-world assets, bridging traditional DNS domains (.com, .net, .ai, .org) with Web3 domain extensions via its Doma Protocol blockchain. The company raised a $5M seed round led by Shima Capital in September 2023 and a $25M Series A led by Paradigm, with participation from Coinbase Ventures, in January 2025. It remains an independent, operating company and a core contributor to Doma Protocol.",
@@ -71808,9 +71934,69 @@
       ],
       "hq_country": "United States",
       "name": "D3 Global",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.d3.inc"
+      "website": "https://www.d3.inc",
+      "funding_rounds": [
+        {
+          "id": "d3-global-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-09-05",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://coinpaper.com/2251/d3-raises-5-million-to-bring-new-web3-tl-ds-and-interoperability-to-the-dns",
+          "note": "$5m seed led by Shima Capital. Not D3 Bio.",
+          "lead_investors": [
+            "Shima Capital"
+          ],
+          "participants": [
+            "Lightshift",
+            "Dispersion Capital",
+            "VentureSouq",
+            "Infinite Capital",
+            "MZ Web3 Fund",
+            "Nonagon",
+            "Maelstrom",
+            "Paul Stahura"
+          ]
+        },
+        {
+          "id": "d3-global-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-01-29",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/d3-raises-25m-series-a-led-by-paradigm-announces-the-first-blockchain-for-internets-362m-domain-names-302362780.html",
+          "note": "$25m Series A led by Paradigm to build DomainFi on the Doma Protocol; $30m cumulative is the seed+Series A sum, not a round.",
+          "lead_investors": [
+            "Paradigm"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Sandeep Nailwal",
+            "Dharmesh Shah",
+            "Richard Kirkendall"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded May 2023; Fred Hsu (CEO), Paul Stahura, Shayan Rostam, Shay Chinn and Michael Ho listed at seed.",
+          "source": "https://domainincite.com/29040-blockchain-startup-gets-5-million-to-apply-for-gtlds",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Dec 2025 InterNetX partnership to begin tokenising 46m+ domains via Doma to Solana; announced inventory, not already tokenised.",
+          "source": "https://globenewswire.ca/news-release/2025/12/11/3203728/0/en/d3-and-internetx-partner-to-bring-over-46-million-domains-to-solana-as-tokenized-rwas.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Daffy (short for Donor-Advised Fund For You) is a charitable-giving platform built around a modern donor-advised fund, letting members set money aside in cash, stock or crypto, invest it tax-free, and donate to more than 1.5 million US nonprofits for a flat monthly membership fee rather than asset-based fees. The platform is operated as a nonprofit community, with technology built by Aside, Inc., and is backed by Ribbit Capital, XYZ Ventures and Coinbase Ventures. Daffy publicly launched in September 2021 and reports more than $2 billion in charitable assets.",
@@ -72132,9 +72318,162 @@
       "founders": [],
       "hq_country": "United States",
       "name": "Damora Therapeutics",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.damoratx.com"
+      "website": "https://www.damoratx.com",
+      "funding_rounds": [
+        {
+          "id": "damora-galecto-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://globalventuring.com/university/galecto-collects-90m-in-series-c/",
+          "note": "Galecto-lineage seed (the listed issuer later renamed Damora Therapeutics in Mar 2026 after acquiring private Damora in Nov 2025); amount undisclosed. A 2010 Novo Nordisk Foundation pre-seed grant is separate.",
+          "lead_investors": [
+            "Novo Seeds",
+            "Merck Serono Ventures"
+          ],
+          "participants": [
+            "Seed Capital",
+            "Sunstone Capital"
+          ]
+        },
+        {
+          "id": "damora-galecto-early-2013",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "$4 million",
+          "source": "https://globalventuring.com/university/galecto-collects-90m-in-series-c/",
+          "note": "Galecto early venture round reported as $4m; bare-$ for a Denmark/Sweden company kept as amount_text, no series letter assigned. Database Series B claim excluded.",
+          "participants": [
+            "Novo Seeds",
+            "Merck Serono Ventures",
+            "Seed Capital",
+            "Sunstone Capital"
+          ]
+        },
+        {
+          "id": "damora-galecto-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-10-26",
+          "amount": 79000000,
+          "currency": "EUR",
+          "source": "https://www.m-ventures.com/news/galecto-biotech-raises-79-million-in-series-c-financing-co-led-by-ysios-capital-and-orbimed-to-advance-galectin-inhibitor-to-lat",
+          "note": "EUR 79m Galecto Series C co-led by Ysios Capital and OrbiMed ($90m press figure is a conversion; Jan 2020 final tranche is the same round).",
+          "lead_investors": [
+            "Ysios Capital",
+            "OrbiMed"
+          ],
+          "participants": [
+            "HBM Healthcare Investments",
+            "Bristol Myers Squibb",
+            "Maverick Ventures",
+            "Seventure Partners",
+            "Novo Seeds",
+            "M Ventures",
+            "Sunstone Capital"
+          ]
+        },
+        {
+          "id": "damora-galecto-series-d-2020",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2020-09-25",
+          "amount": 64000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/novo-seeds-portfolio-company-galecto-raises-usd-64-million-to-accelerate-development-of-clinical-pipeline-301138316.html",
+          "note": "USD 64m Galecto Series D crossover led by Soleus Capital, co-led by Eir Ventures.",
+          "lead_investors": [
+            "Soleus Capital",
+            "Eir Ventures"
+          ],
+          "participants": [
+            "Novo Holdings",
+            "OrbiMed",
+            "Ysios Capital",
+            "HBM Healthcare Investments",
+            "Sunstone Capital",
+            "Bristol Myers Squibb",
+            "Seventure Partners",
+            "Maverick Ventures",
+            "Cormorant Asset Management",
+            "Janus Henderson"
+          ]
+        },
+        {
+          "id": "damora-galecto-ipo-2020",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2020-10-29",
+          "amount": 85000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.co.uk/news-releases/novo-seeds-portfolio-company-galecto-prices-initial-public-offering-on-the-nasdaq-global-market-874545301.html",
+          "note": "Galecto Nasdaq IPO (GLTO) priced Oct 2020: 5,666,667 shares at $15, $85m gross; overallotment exercise unconfirmed.",
+          "participants": [
+            "BofA Securities",
+            "SVB Leerink",
+            "Credit Suisse",
+            "Kempen"
+          ]
+        },
+        {
+          "id": "damora-pipe-2025",
+          "stage": "Public offering",
+          "stage_normalised": "Public offering",
+          "announced_on": "2025-11-10",
+          "amount": 284900000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1800315/000119312525338281/d98130d424b3.htm",
+          "note": "$284.9m gross post-IPO PIPE (Series C non-voting convertible preferred, not a venture Series C) concurrent with Galecto acquiring private Damora stock-for-stock; ~$267m net.",
+          "lead_investors": [
+            "Fairmount Funds Management"
+          ],
+          "participants": [
+            "Viking Global Investors",
+            "Venrock Healthcare",
+            "Janus Henderson",
+            "Wellington Management",
+            "RA Capital Management",
+            "Forbion",
+            "BB Biotech",
+            "Perceptive Advisors",
+            "Andreessen Horowitz Bio + Health"
+          ]
+        },
+        {
+          "id": "damora-public-offering-2026",
+          "stage": "Follow-on public offering",
+          "stage_normalised": "Public offering",
+          "announced_on": "2026-02-10",
+          "amount": 316300000,
+          "currency": "USD",
+          "source": "https://www.tmcnet.com/usubmit/-galecto-announces-closing-public-offering-full-exercise-the-/2026/02/12/10332207.htm",
+          "note": "$316.3m gross underwritten offering ($275m base plus full overallotment, counted once), ~$295.5m net; ATM aggregate sales and the unpriced Dec 2026 proposed offering are not encoded.",
+          "participants": [
+            "Jefferies",
+            "Leerink Partners",
+            "Evercore ISI",
+            "Guggenheim Securities"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Current Damora founded by Fairmount Funds Management (incorporated Aug 2025 under Peter Harwin to hold Paragon antibody options); Galecto, the listed issuer renamed Damora in 2026, was founded in 2011 by Hans Schambye, Ulf Nilsson, Hakon Leffler and Tariq Sethi.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526115922/R13.htm",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "DMR-001 anti-mutant-CALR entered Phase 1/1b CLARITY-101 in Q3 2026; cash/securities $528.5m at 30 Sep 2026 with runway into 2H 2029.",
+          "source": "https://www.nasdaq.com/press-release/damora-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dandelion Energy is a residential geothermal heating and cooling company that designs, drills and installs ground-source heat pump systems for homeowners and production homebuilders, including its Dandelion Geo heat pump launched nationwide in 2024. It spun out of Alphabet's X lab in 2017 and is described by GV and others as the leading home geothermal company in the United States. Its most recent disclosed round was a $40 million Series C in September 2024 led by GV.",
@@ -72436,8 +72775,51 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "DarcMatter",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.hashed.com/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.hashed.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "darcmatter-token-presale-2018",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-05-02",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://medium.com/@DarcMatter/darcmatter-coin-announces-strategic-investment-from-new-generation-financial-institution-trade-io-bc20b4f753eb",
+          "note": "trade.io $2m announced commitment into the DMC token public presale — not confirmed closed equity and part of a wider token sale whose total raised is unverifiable ($35m was the hard cap, not raised). Database early-round claims excluded.",
+          "participants": [
+            "trade.io"
+          ]
+        },
+        {
+          "id": "darcmatter-strategic-hashed-2018",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-06-08",
+          "amount_text": "Undisclosed",
+          "source": "https://finovate.com/darcmatter-partners-with-crypto-fund-hashed/",
+          "note": "Hashed strategic investment/partnership in the token project; amount undisclosed. No verifiable priced equity round in primary/press sources.",
+          "participants": [
+            "Hashed"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2014 by Sang H. Lee (CEO, ex-BNP Paribas) and Natasha Bansgopaul (COO), previously Return on Change.",
+          "source": "https://www.blackenterprise.com/award-winning-global-tech-firm/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Sep 2018: 2,400+ investors across 62+ countries and 150+ live fund products; ~25 staff with New York HQ plus Shanghai, Hong Kong and Seoul.",
+          "source": "https://www.blackenterprise.com/award-winning-global-tech-firm/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dare Drop is a gaming influencer-marketing platform that connects video game publishers with content creators on Twitch, YouTube and TikTok through reward-driven challenges called Dares and Drops, which creators complete to earn rewards such as game keys and in-game content for themselves and their audiences. The company is an a16z GAMES SPEEDRUN accelerator participant and reports working with publishers including Focus Entertainment, Team17 and Expansive Worlds. Its own site remains live and actively markets creator programmes and launch case studies.",
@@ -72450,9 +72832,38 @@
       ],
       "hq_country": "United States",
       "name": "Dare Drop",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://daredrop.com/"
+      "website": "https://daredrop.com/",
+      "funding_rounds": [
+        {
+          "id": "dare-drop-a16z-speedrun",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://speedrun.a16z.com/companies/dare-drop",
+          "note": "a16z speedrun Residency 002 backing; company amount/date undisclosed — current standard speedrun terms are not applied retroactively. No other verifiable round in primary/press sources.",
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2019 in San Francisco; Joe Bechtold is founder/CEO, previously led product for an influencer-marketing platform acquired by AT&T.",
+          "source": "https://speedrun.a16z.com/companies/dare-drop",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Company claim via a16z: helps publishers including EA and Focus Entertainment reach Twitch, YouTube and TikTok audiences, 4x more views per dollar than agencies.",
+          "source": "https://speedrun.a16z.com/companies/dare-drop",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Darwin Homes is an Austin-based, tech-enabled property management platform for single-family rental homes, automating leasing, tenant screening, rent collection and maintenance for property owners and residents. It was founded by two early DoorDash employees and backed by Khosla Ventures, Fifth Wall, Canvas Ventures and Pear. Pagaya Technologies completed its acquisition of Darwin Homes in January 2023, and Darwin continues to operate as a wholly-owned Pagaya subsidiary under its own brand and website, later powering the Adoor Property Management platform with Rithm Capital.",
@@ -72760,8 +73171,80 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Dash Radio",
-      "reviewed_at": "2026-12-08",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "dash-radio-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2015-06-03",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://hiphopwired.com/467216/dash-radio-live-1-million-listeners/",
+          "note": "$2m seed announced at hard launch Jun 2015; database dating/total claims excluded.",
+          "participants": [
+            "Slow Ventures",
+            "Mike Lazerow",
+            "Ryan Leslie",
+            "Orin Snyder",
+            "Start It Labs",
+            "Matt Michelsen",
+            "Adrian Peterson",
+            "Ronny Turiaf"
+          ]
+        },
+        {
+          "id": "dash-radio-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-10-24",
+          "amount": 8800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/10/24/dash-radio-seed-funding/",
+          "note": "$8.8m seed; TechCrunch names no lead (database lead claim excluded).",
+          "participants": [
+            "Nimble Ventures",
+            "Slow Ventures",
+            "Lazerow Ventures",
+            "Muzik",
+            "Arab Angel",
+            "G Ventures",
+            "Lindzon Capital Partners",
+            "Jason Flom",
+            "Orin Snyder",
+            "Kevin Tsujihara",
+            "Michael Zeisser"
+          ]
+        },
+        {
+          "id": "dash-radio-acquisition-litt-2023",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://radioinsight.com/headlines/264616/dash-radio-relaunches-as-litt-live/",
+          "note": "Acquired by Australian-based Litt Global Inc. in Nov 2023 and relaunched as Litt Live; terms undisclosed.",
+          "participants": [
+            "Litt Global Inc."
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Scott Keeney, a.k.a. DJ Skee; beta Aug 2014, hard launch Jun 2015.",
+          "source": "https://techcrunch.com/2018/10/24/dash-radio-seed-funding/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Oct 2018: 10m monthly listeners, 400+ shows across 75 stations.",
+          "source": "https://techcrunch.com/2018/10/24/dash-radio-seed-funding/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dashbird is a Tallinn-based monitoring and observability platform for serverless applications on AWS, giving engineering teams visibility into performance, errors, cost and security risks across Lambda and other managed cloud services without code changes. Founded in 2017, it raised a $2.1 million seed round led by Paladin Capital Group in 2020, with Passion Capital, Icebreaker VC and Lemonade Stand also participating. The company continues to operate its platform from its head office in Tallinn, with a second office opened in London in 2020.",
@@ -72857,8 +73340,66 @@
       "hq_city": "Sunnyvale",
       "hq_country": "United States",
       "name": "Dasient",
-      "reviewed_at": "2026-12-08",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "dasient-seed-2008",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2009-06-08",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/06/08/web-security-firm-dasient-to-launch-with-2-million-from-maples-scavlos-and-benhamou/",
+          "note": "~$2m seed raised fall 2008, announced Jun 2009 (rounded figure). Press later said $4m previously raised before the Google Ventures round, implying an unannounced interim raise not verifiable as a discrete round.",
+          "participants": [
+            "Mike Maples",
+            "Stratton Sclavos",
+            "Eric Benhamou"
+          ]
+        },
+        {
+          "id": "dasient-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-02-07",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/dasient-raises-new-round-of-funding-led-by-google-ventures-115477669.html",
+          "note": "New round led by Google Ventures, amount undisclosed; previous investors Benhamou Global Ventures, Floodgate and Radar Partners not stated to have joined this round.",
+          "lead_investors": [
+            "Google Ventures"
+          ]
+        },
+        {
+          "id": "dasient-acquisition-twitter-2012",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2012-01-23",
+          "amount": 19100000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/10/04/twitters-ma-has-ballooned-from-52-2m-last-year-to-over-417-5m-in-2013/",
+          "note": "Twitter acquired Dasient (announced 23 Jan 2012, terms then undisclosed); $19.1m figure from Twitter's S-1 as reported by TechCrunch.",
+          "participants": [
+            "Twitter"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded 2008 in Sunnyvale by Neil Daswani and Shariq Rizvi (ex-Google) and Ameet Ranadive (ex-McKinsey).",
+          "source": "https://techcrunch.com/2009/06/08/web-security-firm-dasient-to-launch-with-2-million-from-maples-scavlos-and-benhamou/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "2010: record sales in financial, media and e-commerce verticals, triple-digit customer growth and doubled team size.",
+          "source": "https://www.prnewswire.com/news-releases/dasient-raises-new-round-of-funding-led-by-google-ventures-115477669.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Data Elite Services, Inc. was the legal entity behind Data Elite (also styled DataElite), a San Francisco venture lab and early-stage fund for big-data startups launched in 2013. Backed by Andreessen Horowitz, Social+Capital Partnership, Formation8, Ron Conway and Anand Rajaraman, it offered portfolio companies funding (about US$150,000), three months of workspace and hands-on mentoring from senior data scientists at companies such as Facebook, Netflix and Zynga. No live website or evidence of ongoing operation was found, and it appears defunct.",
@@ -72876,8 +73417,52 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Data Elite Services",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "data-elite-services-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-08-27",
+          "amount": 239584,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1586151/000158615113000002/xslFormDX01/primary_doc.xml",
+          "note": "SEC Form D: Series A Preferred, $239,584 offering fully sold, first sale 27 Aug 2013, one unnamed investor. The separate Data Elite, L.P. $2.2m fund-vehicle Form D is not encoded as a company round."
+        },
+        {
+          "id": "data-elite-backing-2013",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2013-10-17",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2013/10/17/backed-by-socialcapital-a16z-and-formation8-data-elite-launches-lab-to-fund-and-advise-big-data-startups/",
+          "note": "Launch backing from Social+Capital, Andreessen Horowitz, Formation8, Ron Conway and Anand Rajaraman, amount undisclosed in press; likely corresponds to the Aug 2013 Form D offerings, so not double-counted as cash. The $150k-per-startup lab investment is money Data Elite invests in others.",
+          "participants": [
+            "Social+Capital Partnership",
+            "Andreessen Horowitz",
+            "Formation8",
+            "Ron Conway",
+            "Anand Rajaraman"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Tasso Argyros (founder of Aster Data, sold to Teradata for $300m in 2011) and Stamos Venios.",
+          "source": "https://techcrunch.com/2013/10/17/backed-by-socialcapital-a16z-and-formation8-data-elite-launches-lab-to-fund-and-advise-big-data-startups/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Inaugural class of seven big-data startups (including Unravel) selected from 200 applications, graduating May 2014.",
+          "source": "https://techcrunch.com/2014/05/01/first-class-graduates-from-data-elite-big-data-lab/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Databricks is a data and artificial intelligence platform company founded in 2013 in San Francisco by the original creators of Apache Spark from UC Berkeley's AMPLab. Its Data Intelligence Platform, built on the lakehouse architecture, unifies data engineering, data warehousing, analytics, governance and AI/ML workloads across AWS, Microsoft Azure and Google Cloud. The company remains independent and operating, led by co-founder and CEO Ali Ghodsi.",
@@ -73069,8 +73654,61 @@
       "hq_city": "Palo Alto",
       "hq_country": "United States",
       "name": "DataFleets",
-      "reviewed_at": "2026-12-08",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "datafleets-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-10-26",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://www.lw.com/en/news/latham-watkins-advises-datafleets-series-seed",
+          "note": "US$4.5m seed co-led by AME Cloud Ventures and Morado Ventures.",
+          "lead_investors": [
+            "AME Cloud Ventures",
+            "Morado Ventures"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Peterson Ventures",
+            "Mark Cuban",
+            "LG",
+            "Marty Chavez",
+            "Stanford-StartX Fund"
+          ]
+        },
+        {
+          "id": "datafleets-acquisition-liveramp-2021",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-02-17",
+          "amount": 67164000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/733269/000073326921000017/R12.htm",
+          "note": "LiveRamp acquired DataFleets (announced 8 Feb 2021, closed 17 Feb); SEC acquisition-date fair value of consideration $67.164m, vs rounded $68m+ press figure.",
+          "participants": [
+            "LiveRamp"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2018 by David Gilmore (CEO) and Nick Elledge (COO).",
+          "source": "https://www.adexchanger.com/data-exchanges/liveramp-acquires-privacy-focused-tech-company-datafleets/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "11-member team joined LiveRamp in the Feb 2021 acquisition, including assumed equity and retention incentives.",
+          "source": "https://www.adexchanger.com/data-exchanges/liveramp-acquires-privacy-focused-tech-company-datafleets/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "DataGravity was an American data management and security software company that pioneered 'data-aware storage', building storage and later software that could discover, classify and protect the data stored on it. Founded in 2012 in Nashua, New Hampshire, it pivoted in 2016 from storage appliances to behavioural data security software. It ceased day-to-day operations in June 2017, and in July 2017 HyTrust acquired its assets, integrating its technology into HyTrust's CloudAdvisor suite.",
@@ -73088,8 +73726,86 @@
       "hq_city": "Nashua",
       "hq_country": "United States",
       "name": "DataGravity",
-      "reviewed_at": "2026-12-08",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "datagravity-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://siliconangle.com/2013/01/29/datagravity-raises-30m-to-make-magic-of-netapp-emc-equallogic-smarts/",
+          "note": "$12m Series A in 2012 (year only; sources differ on month) from General Catalyst and Charles River Ventures.",
+          "participants": [
+            "General Catalyst Partners",
+            "Charles River Ventures"
+          ]
+        },
+        {
+          "id": "datagravity-series-b-2013",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2013-01-29",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/",
+          "note": "$30m Series B led by Andreessen Horowitz; $42m cumulative at that point, not a round.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Charles River Ventures",
+            "General Catalyst Partners"
+          ]
+        },
+        {
+          "id": "datagravity-series-c-2014",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-12-09",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://siliconangle.com/2014/12/09/blue-chip-investors-pile-on-to-datagravitys-analytical-storage/",
+          "note": "$50m Series C led by Accel; $92m cumulative across Series A-C. Database 2016 debt/$115m total excluded.",
+          "lead_investors": [
+            "Accel Partners"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Charles River Ventures",
+            "General Catalyst Partners"
+          ]
+        },
+        {
+          "id": "datagravity-acquisition-hytrust-2017",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2017-07-11",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2017/07/11/hytrust-raises-36m-and-acquires-datagravity/",
+          "note": "HyTrust acquired DataGravity for undisclosed terms (the $36m Series E in the same coverage is HyTrust's round, not DataGravity's).",
+          "participants": [
+            "HyTrust"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2012 by Paula Long (CEO, co-founder of EqualLogic) and John Joseph (president).",
+          "source": "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched the DataGravity Discovery Series data-aware storage platform in Aug 2014 and shipped it in Oct 2014.",
+          "source": "https://www.storagenewsletter.com/2014/12/10/datagravity-closes-50-million-series-c-round/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "DataHub is the commercial company behind the open-source DataHub metadata platform, which originated at LinkedIn and was open-sourced in 2020. Originally launched in 2021 as Acryl Data and now trading as DataHub, it sells DataHub Cloud, a managed enterprise platform for data discovery, observability, lineage and governance across data and AI assets. The company is headquartered in Palo Alto, California.",
@@ -73406,9 +74122,38 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Dataleap",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://f.inc/founders",
-      "website": "https://dataleap.ai"
+      "website": "https://dataleap.ai",
+      "funding_rounds": [
+        {
+          "id": "dataleap-yc-s2024",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount_text": "Undisclosed",
+          "source": "https://www.ycombinator.com/companies/dataleap",
+          "note": "Y Combinator Summer 2024 batch; company-specific cheque undisclosed (standard terms not assumed). Company states $3m raised cumulatively from YC and angels including Aravind Srinivas and Rahul Vohra — cumulative, undated, not a round; database seed figures excluded.",
+          "participants": [
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Jan-Hendrik Damm (ex-McKinsey, Google APM) and Jan-Hendrik Rüttinger (Oxford ML research), who met at CDTM Munich.",
+          "source": "https://www.ycombinator.com/companies/dataleap",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Company-stated 2026: thousands of agents deployed, revenue doubling every month, teams in Munich and San Francisco.",
+          "source": "https://jobs.ashbyhq.com/dataleap/664cee48-f04c-494a-9820-33681fc77999",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Dataline Labs is a London-based AI data analysis company founded in 2023. It is the company behind MIRA, an AI data platform that connects fragmented company data across systems, spreadsheets and legacy software and lets business leaders ask questions in plain English and get context-aware insights in seconds, without relying on technical teams. MIRA is ISO 27001 certified, is trusted by the UK Ministry of Defence, and is used across manufacturing, retail, real estate and finance.",
@@ -73426,9 +74171,43 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Dataline Labs",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-17",
       "source": "https://haatch.com/portfolio",
-      "website": "https://datalinelabs.com"
+      "website": "https://datalinelabs.com",
+      "funding_rounds": [
+        {
+          "id": "dataline-labs-pre-seed-2026",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2026-02-05",
+          "amount": 740000,
+          "currency": "GBP",
+          "source": "https://www.uktechnews.info/2026/02/05/dataline-labs-secures-740k-pre-seed-investment-led-by-haatch-ventures/",
+          "note": "£740k pre-seed (headline $1m) led by Haatch Ventures with British Business Bank and angels; a secondary £750k rounding is not encoded. Not Dataline (dataline.xyz). Innovate UK backing has no sourced amount/date.",
+          "lead_investors": [
+            "Haatch Ventures"
+          ],
+          "participants": [
+            "British Business Bank"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2023 in London by Evan Shapiro (CEO) and Chris Lawson (CTO).",
+          "source": "https://www.uktechnews.info/2026/02/05/dataline-labs-secures-740k-pre-seed-investment-led-by-haatch-ventures/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Selected for the UK Ministry of Defence Digital Supply Chain Hub Defence Testbed Accelerator; launching MIRA AI for plain-English querying of enterprise data, team of five at announcement.",
+          "source": "https://techfundingnews.com/dataline-labs-1m-pre-seed-uk-mod-data-ai/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Datanomik is a B2B open-finance and treasury platform for Latin America that aggregates a company's banking information through a single API, giving finance teams a unified view of balances, accounts and transactions across banks and countries. Launched out of Montevideo, it has since expanded its product into real-time treasury and cash management, with Brazil as a principal market. It remains an operating company.",
