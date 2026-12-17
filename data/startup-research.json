@@ -20537,9 +20537,46 @@
         }
       ],
       "name": "Aaru",
-      "reviewed_at": "2026-12-01",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.generalcatalyst.com/companies/aaru",
-      "website": "https://aaru.com"
+      "website": "https://aaru.com",
+      "funding_rounds": [
+        {
+          "id": "aaru-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-12-05",
+          "amount_text": "Over $50 million reported; exact size undisclosed",
+          "source": "https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation",
+          "note": "Series A led by Redpoint Ventures, reported by TechCrunch on 5 Dec 2025 citing people familiar with the deal: the exact size was not learned (one source put it above $50m) and some equity was sold at a $1bn headline valuation with lower tiers giving a blended valuation below $1bn, so no amount is encoded. Earlier seed/pre-seed backers named in coverage (A*, Abstract Ventures, Felicis, General Catalyst, Accenture Ventures, Z Fellows) had no disclosed amounts and are not encoded as rounds.",
+          "lead_investors": [
+            "Redpoint Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in March 2024 by Cameron Fink, Ned Koh and John Kessler, according to their LinkedIn profiles as reported by TechCrunch.",
+          "source": "https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI-powered prediction engine using multi-agent AI systems to simulate consumer behaviour and preferences from proprietary and public data, delivering audience predictions in minutes instead of surveys and focus groups; its flagship private-sector model is Lumen.",
+          "source": "https://www.businesswire.com/news/home/20250304679729/en/Accenture-Invests-in-and-Collaborates-with-AI-Powered-Agentic-Prediction-Engine-Aaru",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Customer partners include Accenture, EY, Interpublic Group and political campaigns, and its polling methodology accurately predicted the outcome of the New York Democratic primary; ARR was still below $10 million at its December 2025 Series A.",
+          "source": "https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Industrial safety and asset intelligence platform for frontline workers, unifying data from wearables, sensors and legacy systems.",
@@ -20551,9 +20588,80 @@
         }
       ],
       "name": "Aatmunn",
-      "reviewed_at": "2026-12-01",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.generalcatalyst.com/companies/aatmunn",
-      "website": "https://aatmunn.com"
+      "website": "https://aatmunn.com",
+      "funding_rounds": [
+        {
+          "id": "aatmunn-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-10-02",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://rcrwireless.com/20181002/internet-of-things/detroit-based-iiot-firm-guardhat-secures-20-financing-fuel-growth",
+          "note": "$20m Series A led by RTP Ventures for Detroit-based GuardHat (now Aatmunn), with 3M Ventures, Caterpillar Venture Capital, Revolution's Rise of the Rest Seed Fund, Silicon Valley Bank and Detroit Venture Partners participating; the company said total funding reached $24m after the round.",
+          "lead_investors": [
+            "RTP Ventures"
+          ],
+          "participants": [
+            "3M Ventures",
+            "Caterpillar Venture Capital",
+            "Revolution's Rise of the Rest Seed Fund",
+            "Silicon Valley Bank",
+            "Detroit Venture Partners"
+          ]
+        },
+        {
+          "id": "aatmunn-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-01-05",
+          "amount_text": "Undisclosed",
+          "source": "https://www.verdantix.com/expertise/blog/guardhat-raises-series-b-funding-to-capitalize-on-the-strong-rise-in-demand-for-connected-worker-solutions",
+          "note": "Series B led by General Catalyst, Durable Capital Partners and Annox Capital, announced in January 2021; the round size was not disclosed in coverage, which stated only that total funding raised reached $42m since the company's 2014 founding, so no amount is encoded.",
+          "lead_investors": [
+            "General Catalyst",
+            "Durable Capital Partners",
+            "Annox Capital"
+          ]
+        },
+        {
+          "id": "aatmunn-growth-2026",
+          "stage": "Growth Capital Partnership",
+          "stage_normalised": "Growth",
+          "announced_on": "2026-10-13",
+          "amount_text": "Up to $8 million",
+          "source": "https://aatmunn.com/media/memento-growth-partners",
+          "note": "Growth capital partnership with Memento Growth Partners, announced 13 Oct 2026, described by the company as an investment of up to $8m alongside existing investors, to fund sales and marketing expansion and continued R&D on the SPANR platform including AI integration; as the figure is a cap rather than a closed amount, no numeric amount is encoded.",
+          "participants": [
+            "Memento Growth Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Detroit in September 2014 as GuardHat by Saikat Dey, a former CEO of Severstal International who set out to improve safety after managing steel plants.",
+          "source": "https://techcrunch.com/2021/04/15/building-tech-for-worker-safety-guardhat-technologies-is-a-company-that-could-only-come-from-detroit/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "The SPANR platform is a unified data layer for the industrial frontline that connects devices from different manufacturers, normalises their data, links workflows and applies AI-powered insight across worker safety, gas detection, human condition monitoring, access zoning, asset tracking and inspections.",
+          "source": "https://aatmunn.com/media/memento-growth-partners",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Now trading as Aatmunn, the company serves more than 300 enterprises across the United States, Canada and Europe, and its software is trusted by more than 80,000 workers globally.",
+          "source": "https://aatmunn.com/media/memento-growth-partners",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "AI-native platform for tax, audit and CPA teams — an AI expert for accounting and tax firms.",
@@ -27333,9 +27441,30 @@
           "value": "Aave began as ETHLend; on 18 September 2018 ETHLend announced the launch of Aave as its new parent company, with ETHLend becoming a subsidiary brand under Aave.",
           "source": "https://www.prnewswire.co.uk/news-releases/ethlend-announces-launch-of-new-parent-company-aave-693558731.html",
           "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dates to 2017, when it was called ETHLend; it was developed by Stani Kulechov and his team, and ETHLend transitioned to Aave in January 2020. No priced equity round is encoded: Aave's funding has been token-based (see Traction).",
+          "source": "https://www.globalxetfs.com/articles/etf-education/aave-the-basics",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Decentralised lending and borrowing protocol that connects lenders and borrowers through smart contracts and liquidity pools: depositors earn interest by providing liquidity, borrowers draw crypto against collateral, and it also offers flash loans.",
+          "source": "https://www.globalxetfs.com/articles/etf-education/aave-the-basics",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Funding is token-only, so no funding round is encoded: ETHLend raised $16.2m in its 2017 ICO, Framework Ventures and Three Arrows Capital bought $3m of LEND tokens in July 2020, and Blockchain Capital, Standard Crypto and Blockchain.com Ventures made a $25m strategic token-related investment in October 2020, when Aave was the third-largest DeFi protocol with $1.3bn locked.",
+          "source": "https://decrypt.co/44653/aave-raises-25-million-to-bring-defi-to-institutions",
+          "reviewed_at": "2026-12-17"
         }
       ],
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://vcinfo.io/investors/electric-capital",
       "website": "https://aave.com"
     },
@@ -27355,9 +27484,68 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "Aazzur",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://haatch.com/portfolio",
-      "website": "https://aazzur.com"
+      "website": "https://aazzur.com",
+      "funding_rounds": [
+        {
+          "id": "aazzur-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 970000,
+          "currency": "EUR",
+          "source": "https://www.aazzur.com/news-press/aazzur-exceeds-target-by-raising-970000-in-seed-funding",
+          "note": "EUR970,000 of seed funding and services raised in January 2021, exceeding an EUR800,000 target; the round was led by Swen Nicolaus with astorya.vc participating and further investors linked through Angels Den and Brand & Co. No exact announcement day was given, so no announced date is encoded.",
+          "lead_investors": [
+            "Swen Nicolaus"
+          ],
+          "participants": [
+            "astorya.vc"
+          ]
+        },
+        {
+          "id": "aazzur-funding-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount": 2000000,
+          "currency": "GBP",
+          "source": "https://www.finextra.com/pressarticle/108547/aazzur-closes-2-million-funding-round",
+          "note": "GBP2m funding round led by Haatch Ventures, completed in October 2025 and announced in January 2026, with Alert Venture Foundry, Alumni Ventures, Great Stuff Ventures, Tyr Ventures and Tenity participating; the release states no stage label, so none is encoded.",
+          "lead_investors": [
+            "Haatch Ventures"
+          ],
+          "participants": [
+            "Alert Venture Foundry",
+            "Alumni Ventures",
+            "Great Stuff Ventures",
+            "Tyr Ventures",
+            "Tenity"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Berlin-based AAZZUR GmbH was founded in 2017 by co-founders Philipp Buschmann (CEO) and Martin Damaske (COO/CFO).",
+          "source": "https://www.preqin.com/data/profile/asset/aazzur/544654",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Embedded finance orchestration platform that lets brands and platforms integrate financial products — banking, cards, lending and wealth — faster and more cost-effectively, without building the infrastructure in-house.",
+          "source": "https://www.finextra.com/pressarticle/108547/aazzur-closes-2-million-funding-round",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Its GBP2m round completed in October 2025 was oversubscribed, with CEO Philipp Buschmann citing excellent year-on-year revenue growth as the business scaled its orchestration platform.",
+          "source": "https://www.finextra.com/pressarticle/108547/aazzur-closes-2-million-funding-round",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Real-time expense management startup whose app let employees photograph receipts and have expenses coded and reimbursed without end-of-month reports. A Y Combinator W14 company, Abacus was acquired by Certify in 2018 and its product later became Emburse Spend.",
@@ -27379,8 +27567,65 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Abacus",
-      "reviewed_at": "2026-12-05",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "abacus-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-10-31",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.privateequityinternational.com/bvp-and-general-catalyst-leads-3-5-mln-seed-round-for-abacus/",
+          "note": "$3.5m seed round led by Bessemer Venture Partners and General Catalyst, reported 31 Oct 2014, with Bloodstone Ventures, CrunchFund, FundersClub and Google Ventures among participants; VentureBeat's contemporaneous report adds Homebrew, Sherpalo and a number of angel investors.",
+          "lead_investors": [
+            "Bessemer Venture Partners",
+            "General Catalyst"
+          ],
+          "participants": [
+            "Bloodstone Ventures",
+            "CrunchFund",
+            "FundersClub",
+            "Google Ventures"
+          ]
+        },
+        {
+          "id": "abacus-acquisition-certify-2018",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2018-07-17",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2018/07/17/certify-acquires-real-time-expense-management-startup-and-yc-alum-abacus/",
+          "note": "Acquired by Certify on 17 Jul 2018 for undisclosed terms; the Abacus team joined Certify and the product continued independently. AlleyWatch put total funding raised at $3.6m, an unitemised total that is noted here rather than encoded as a round.",
+          "participants": [
+            "Certify"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in New York City in 2013 by Omar Qari, Ted Power and Josh Halickman; a Y Combinator W14 company.",
+          "source": "https://venturebeat.com/technology/abacus-nabs-3-5m-to-make-expense-reporting-as-easy-as-snapping-and-sharing-a-photo",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Mobile-first, real-time expense reporting and management: employees photograph receipts, link credit cards and are reimbursed the next day into their bank account, with approval and reporting tools for managers on mobile and desktop.",
+          "source": "https://venturebeat.com/technology/abacus-nabs-3-5m-to-make-expense-reporting-as-easy-as-snapping-and-sharing-a-photo",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its July 2018 acquisition by Certify, Abacus counted 1,000 customers including Betterment, Dropbox and GLG, and its team joined Certify while the product continued independently.",
+          "source": "https://techcrunch.com/2018/07/17/certify-acquires-real-time-expense-management-startup-and-yc-alum-abacus/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Enterprise AI platform that unifies a company's data and lets teams build AI agents, chatbots and search applications over it. The company began as RealityEngines.AI before rebranding to Abacus.AI in 2020.",
@@ -27415,9 +27660,109 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Abacus AI",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://abacus.ai"
+      "website": "https://abacus.ai",
+      "funding_rounds": [
+        {
+          "id": "abacus-ai-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-06-12",
+          "amount": 5250000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/06/12/realityengines-ai-raises-5-25m-seed-round-to-make-ml-easier-for-enterprises/",
+          "note": "$5.25m seed round for RealityEngines.AI (now Abacus.AI), led by Eric Schmidt and Ram Shriram with Khosla Ventures, Paul Buchheit, Deep Nishar, Elad Gil and Keval Desai participating, announced at the company's public launch on 12 Jun 2019.",
+          "lead_investors": [
+            "Eric Schmidt",
+            "Ram Shriram"
+          ],
+          "participants": [
+            "Khosla Ventures",
+            "Paul Buchheit",
+            "Deep Nishar",
+            "Elad Gil",
+            "Keval Desai"
+          ]
+        },
+        {
+          "id": "abacus-ai-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-07-14",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/07/14/realityengines-ai-becomes-abacus-ai-and-raises-13m-series-a/",
+          "note": "$13m Series A led by Index Ventures, announced 14 Jul 2020 alongside the rebrand from RealityEngines.AI to Abacus.AI and general availability of its autonomous AI service, taking total funding to $18.25m.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Eric Schmidt",
+            "Jerry Yang",
+            "Ram Shriram",
+            "Decibel Partners"
+          ]
+        },
+        {
+          "id": "abacus-ai-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-11-18",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/11/18/abacus-ai-raises-another-22m-and-launches-new-ai-modules/",
+          "note": "$22m Series B led by Coatue, with Decibel Ventures and Index Ventures participating, announced 18 Nov 2020 as the company launched its modular Abacus.AI Deconstructed product; total funding reached $40.3m.",
+          "lead_investors": [
+            "Coatue"
+          ],
+          "participants": [
+            "Decibel Ventures",
+            "Index Ventures"
+          ]
+        },
+        {
+          "id": "abacus-ai-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-10-27",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/10/27/abacus-ai-snags-50m-series-c-as-it-expands-into-computer-vision-use-cases/",
+          "note": "$50m Series C led by Tiger Global, with Coatue, Index Ventures and Alkeon Capital participating, announced 27 Oct 2021 as the company expanded into computer vision; the company's release put total funding at $90.3m raised in under 30 months.",
+          "lead_investors": [
+            "Tiger Global"
+          ],
+          "participants": [
+            "Coatue",
+            "Index Ventures",
+            "Alkeon Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Co-founded in San Francisco in 2019 as RealityEngines.AI by Bindu Reddy, Arvind Sundararajan and Siddartha Naidu; rebranded to Abacus.AI in July 2020.",
+          "source": "https://techcrunch.com/2020/07/14/realityengines-ai-becomes-abacus-ai-and-raises-13m-series-a/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "End-to-end enterprise AI platform that helps businesses put deep-learning systems into customer experience and business processes without building data pipelines and model training themselves, including vertically integrated use-case solutions and, from October 2021, computer vision.",
+          "source": "https://techcrunch.com/2021/10/27/abacus-ai-snags-50m-series-c-as-it-expands-into-computer-vision-use-cases/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By October 2021 the platform had 10,000 users who had created over 30,000 models, with 1-800-Flowers, Flex and Recorded Books among companies running models in production, and total funding of $90.3m raised in 30 months.",
+          "source": "https://techcrunch.com/2021/10/27/abacus-ai-snags-50m-series-c-as-it-expands-into-computer-vision-use-cases/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Biotechnology company launched by Third Rock Ventures to develop engineered regulatory T cell (Treg) therapies for autoimmune diseases, with programmes in progressive multiple sclerosis and type 1 diabetes. Abata Therapeutics ceased operations in 2025.",
@@ -27425,8 +27770,53 @@
       "hq_city": "Watertown",
       "hq_country": "United States",
       "name": "Abata Therapeutics",
-      "reviewed_at": "2026-12-05",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-17",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "abata-therapeutics-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-06-23",
+          "amount": 95000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/abata-therapeutics-launches-to-usher-in-new-era-of-cell-therapy-using-targeted-regulatory-t-cells-to-treat-serious-autoimmune-and-inflammatory-diseases",
+          "note": "$95m Series A financing led by Third Rock Ventures, announced at the company's launch on 23 Jun 2021, with ElevateBio, Lightspeed Venture Partners, Invus, Samsara BioCapital and the JDRF T1D Fund participating; the release notes the company was first seeded by Third Rock and ElevateBio with no seed amount disclosed, and a later Bristol Myers Squibb equity investment (Aug 2024) was undisclosed, so neither is encoded.",
+          "lead_investors": [
+            "Third Rock Ventures"
+          ],
+          "participants": [
+            "ElevateBio",
+            "Lightspeed Venture Partners",
+            "Invus",
+            "Samsara BioCapital",
+            "JDRF T1D Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Launched in Watertown, Massachusetts in 2021 by Third Rock Ventures; scientific founders named in the launch release include Diane Mathis, Michael Birnbaum, Roland Martin, Richard M. Ransohoff and Daniel Reich.",
+          "source": "https://www.businesswire.com/news/home/20230420005284/en/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Develops autologous regulatory T cell (Treg) therapies engineered to express T cell receptors recognising antigens at the site of autoimmune disease, targeting tissue inflammation without systemic immune suppression; lead programme in progressive multiple sclerosis, with further programmes in type 1 diabetes and inclusion body myositis.",
+          "source": "https://www.biospace.com/abata-therapeutics-launches-to-usher-in-new-era-of-cell-therapy-using-targeted-regulatory-t-cells-to-treat-serious-autoimmune-and-inflammatory-diseases",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Launched with $95m and an exclusive strategic partnership with ElevateBio (BaseCamp R&D and manufacturing); its lead progressive-MS programme addressed an estimated 45,000 US patients in its initial target population.",
+          "source": "https://www.biospace.com/abata-therapeutics-launches-to-usher-in-new-era-of-cell-therapy-using-targeted-regulatory-t-cells-to-treat-serious-autoimmune-and-inflammatory-diseases",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Carbon procurement platform that helps companies source, diligence and manage portfolios of nature-based and engineered carbon removal and environmental assets with transparent data.",
@@ -27444,9 +27834,61 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Abatable",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.ycombinator.com/companies/abatable",
-      "website": "https://www.abatable.com"
+      "website": "https://www.abatable.com",
+      "funding_rounds": [
+        {
+          "id": "abatable-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-11-10",
+          "amount_text": "$3 million",
+          "source": "https://abatable.com/blog/announcing-our-3m-seed-round",
+          "note": "Seed round announced by the company on 10 Nov 2021, with Global Founders Capital, Blue Bear Capital, Keiki Capital and Alumni Ventures participating and no lead investor stated; the company is London-based and announced the round in dollars, so the amount is kept as printed rather than assigned a currency.",
+          "participants": [
+            "Global Founders Capital",
+            "Blue Bear Capital",
+            "Keiki Capital",
+            "Alumni Ventures"
+          ]
+        },
+        {
+          "id": "abatable-funding-2023",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-04-13",
+          "amount_text": "$13.5 million",
+          "source": "https://www.einpresswire.com/article-print/627716508/abatable-raises-13-5-million-from-azora-and-completes-acquisition-of-ecosphere",
+          "note": "Funding round led by Azora Capital under its European Climate Solutions growth equity strategy, announced 13 Apr 2023; the contemporaneous release states no stage label (databases label it inconsistently as Series A or early VC), so none is encoded, and the amount is kept as printed. The raise accompanied Abatable's acquisition of nature-based carbon credits provider Ecosphere+.",
+          "lead_investors": [
+            "Azora Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in London in 2021 by Valerio Magliulo (CEO) and Maria Eugenia Filmanovic; a Y Combinator S21 company.",
+          "source": "https://www.einpresswire.com/article-print/627716508/abatable-raises-13-5-million-from-azora-and-completes-acquisition-of-ecosphere",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Carbon procurement and market intelligence platform for the voluntary carbon market, letting companies connect and transact with carbon project developers to execute science-aligned carbon procurement programmes for hard-to-abate emissions, combining market intelligence with advisory services.",
+          "source": "https://www.einpresswire.com/article-print/627716508/abatable-raises-13-5-million-from-azora-and-completes-acquisition-of-ecosphere",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By April 2023 Abatable had access to over 2,000 project developers, with over 150MtCO2e of carbon credits available to purchase in the following 18 months, and it acquired Ecosphere+, which had transacted over 45 million carbon credits for more than 200 businesses.",
+          "source": "https://www.einpresswire.com/article-print/627716508/abatable-raises-13-5-million-from-azora-and-completes-acquisition-of-ecosphere",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Munich industrial AI company whose software digitises machinery and material flows in quarries, mines and construction sites, giving operators real-time visibility of production, quality and equipment across heavy-industry plants.",
@@ -27472,9 +27914,52 @@
       "hq_city": "Munich",
       "hq_country": "Germany",
       "name": "abaut",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.bayernkapital.de/en/portfolio/portfolio-overview/abaut-gmbh/",
-      "website": "https://www.abaut.de"
+      "website": "https://www.abaut.de",
+      "funding_rounds": [
+        {
+          "id": "abaut-seed-plus-2025",
+          "stage": "Seed Plus",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-07-01",
+          "amount": 3200000,
+          "currency": "EUR",
+          "source": "https://www.equitypitcher.com/stories/abaut-gmbh-successfully-closes-32-million-seed-plus-financing-round",
+          "note": "EUR3.2m Seed Plus financing led by EquityPitcher Ventures, announced 1 Jul 2025, with Bayern Kapital, EIT RawMaterials and existing investor BAUER AG participating, to expand sales and marketing and AI algorithm development; database listings of earlier seed activity give no amounts and are not encoded.",
+          "lead_investors": [
+            "EquityPitcher Ventures"
+          ],
+          "participants": [
+            "Bayern Kapital",
+            "EIT RawMaterials",
+            "BAUER AG"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Munich, Germany in 2017; Sebastian Kaluza is founder and CEO, with Max-David Falkner (CFO), Markus Häupl (COO) and Matthias Wimmer (CTO) as co-founders.",
+          "source": "https://mining-report.de/english/blog/abaut-gmbh-closes-3-2-m-e-funding-round-to-drive-global-expansion-of-its-ai-operating-system-for-civil-engineering-and-surface-mining-operations/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI-powered platform (abaut OS / SiteView OS) plus a retrofit camera-and-sensor hardware kit that attaches to machines such as haul trucks regardless of brand or age, monitoring and analysing machine and material flows in real time for construction and raw-materials operations.",
+          "source": "https://www.equitypitcher.com/stories/abaut-gmbh-successfully-closes-32-million-seed-plus-financing-round",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its July 2025 round abaut was already in use in 18 countries across four continents, from mid-sized firms to large industrial enterprises; its homepage now states sites and plants equipped in more than 20 countries.",
+          "source": "https://mining-report.de/english/blog/abaut-gmbh-closes-3-2-m-e-funding-round-to-drive-global-expansion-of-its-ai-operating-system-for-civil-engineering-and-surface-mining-operations/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Home-care company that trains and certifies family members and friends as paid caregivers for children with complex medical needs under Medicaid, handling credentialing, payroll and care coordination for families and health plans.",
@@ -27488,16 +27973,114 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Abby Care",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://www.boxgroup.com/portfolio",
-      "website": "https://abbycare.org"
+      "website": "https://abbycare.org",
+      "funding_rounds": [
+        {
+          "id": "abby-care-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.inc.com/kevin-haynes/abby-care-82-million-dollars-fill-caregiver-gap/91421838",
+          "note": "$35m Series B led by Thrive Capital, with Sequoia Capital and Khosla Ventures participating. Abby Care's own Series C announcement dates this financing to Q3 2024, while Inc. and Axios coverage places the $35m raise in August 2025 alongside the company's partnership announcement with those firms; amount, stage and lead agree across sources but the timing conflicts, so no announced date is encoded.",
+          "lead_investors": [
+            "Thrive Capital"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "abby-care-series-c-2026",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-10-15",
+          "amount": 82000000,
+          "currency": "USD",
+          "source": "https://www.abbycare.org/blog/abby-care-series-c-raise",
+          "note": "$82m Series C led by Transformation Capital, announced 15 Oct 2026, with new investors CVS Health Ventures, Frist Cressey Ventures and Pivotal Ventures and existing investors Khosla Ventures, Thrive Capital and Sequoia Capital participating; AlleyWatch put total equity funding at $117m after the round, while a Forbes total of $45m before it implies earlier funding for which no priced round could be verified, so none is encoded.",
+          "lead_investors": [
+            "Transformation Capital"
+          ],
+          "participants": [
+            "CVS Health Ventures",
+            "Frist Cressey Ventures",
+            "Pivotal Ventures",
+            "Khosla Ventures",
+            "Thrive Capital",
+            "Sequoia Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Francisco in 2021 by Havi Nguyen, who is founder and CEO.",
+          "source": "https://www.alleywatch.com/2026/10/the-weekly-notable-startup-funding-report-10-19-26/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI-powered care-at-home platform that trains and certifies family members as paid caregivers under Medicaid, pairing them with dedicated RN Care Managers for clinical oversight and giving care teams and health plans real-time visibility into care delivered in the home.",
+          "source": "https://www.abbycare.org/blog/abby-care-series-c-raise",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Operates in eight US states serving thousands of families; patient census grew more than fivefold between the Series B and the October 2026 Series C, and the company reported 1.9 million hours of family care provided and a 38% reduction in hospitalisation after 120 days of care.",
+          "source": "https://www.abbycare.org/blog/abby-care-series-c-raise",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Neuroscience biotechnology company created by F-Prime Capital to translate emerging science on glia into treatments for brain disease. Abelian Therapeutics was acquired by Neumora Therapeutics in September 2020.",
       "founded_year": 2017,
       "name": "Abelian Therapeutics",
-      "reviewed_at": "2026-12-05",
-      "source": "https://www.fprimecapital.com/portfolio"
+      "reviewed_at": "2026-12-17",
+      "source": "https://www.fprimecapital.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "abelian-therapeutics-acquisition-neumora-2020",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "amount_text": "Undisclosed",
+          "source": "https://www.fprimecapital.com/company/abelian-therapeutics/",
+          "note": "Acquired by Neumora Therapeutics in September 2020 for undisclosed terms, becoming a wholly owned Neumora subsidiary (dissolved by 30 Jun 2023 per Neumora's S-1). No priced funding round is encoded: no primary announcement, reputable press article or filing states any funding amount for Abelian, and the only funding trace is an amount-less database entry.",
+          "participants": [
+            "Neumora Therapeutics"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Created by F-Prime Capital in 2017 and based in Boston, Massachusetts; no priced funding round was found in any primary or credible source, the only trace being an amount-less database entry, so no round other than its acquisition is encoded.",
+          "source": "https://www.fprimecapital.com/company/abelian-therapeutics/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Neuroscience biotech harnessing emerging science on the importance of glia in brain disease, working to translate glial-cell science into treatments for brain disease.",
+          "source": "https://www.genengnews.com/gen-edge/brain-wave-neumora-aims-precision-medicine-at-neuro-diseases-with-500m-launch-amgen-alliance/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Acquired by Neumora Therapeutics in September 2020 as one of the building-block companies assembled during Neumora's stealth period; it became a wholly owned subsidiary and was dissolved by 30 June 2023 per Neumora's S-1.",
+          "source": "https://www.fprimecapital.com/company/abelian-therapeutics/",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "School scheduling and resource-management platform (Abl, formerly Abl Schools) that helps districts and school leaders build master schedules, allocate staff and widen student access to advanced coursework.",
@@ -27511,9 +28094,82 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Abl",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-17",
       "source": "https://reachcapital.com",
-      "website": "https://ablschools.com"
+      "website": "https://ablschools.com",
+      "funding_rounds": [
+        {
+          "id": "abl-funding-2016",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2016-04-01",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/04/01/yammer-co-founder-adam-pisoni-raises-4-5-million-for-abl-schools/",
+          "note": "$4.5m first round of venture funding led by Owl Ventures, with Reach Capital and First Round Capital participating, raised in January 2016 and revealed by TechCrunch on 1 Apr 2016; TechCrunch states no stage label (EdSurge later called it a seed round closed in April 2016), so none is encoded.",
+          "lead_investors": [
+            "Owl Ventures"
+          ],
+          "participants": [
+            "Reach Capital",
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "abl-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-06-29",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/06/29/yammer-cofounder-adam-pisoni-just-raised-7-5-million-in-series-a-funding-for-his-new-company-abl/",
+          "note": "$7.5m Series A led by Rethink Education, announced 29 Jun 2017, with Sinovation Ventures and earlier backers Owl Ventures, Reach Capital and First Round Capital participating, taking total funding to $12m.",
+          "lead_investors": [
+            "Rethink Education"
+          ],
+          "participants": [
+            "Sinovation Ventures",
+            "Owl Ventures",
+            "Reach Capital",
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "abl-acquisition-betterlesson-2025",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-02-03",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/betterlesson-acquires-abl-302365364.html",
+          "note": "Acquired by BetterLesson, announced 3 Feb 2025, for undisclosed terms; East Wind served as exclusive financial advisor to Abl. No later priced round was verified: database claims of a Series B are internally inconsistent and unsupported by any primary or credible press source, so none is encoded.",
+          "participants": [
+            "BetterLesson"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in San Francisco in 2015 by Adam Pisoni, who previously co-founded Yammer (acquired by Microsoft for $1.2bn in 2012) and served as its CTO.",
+          "source": "https://techcrunch.com/2017/06/29/yammer-cofounder-adam-pisoni-just-raised-7-5-million-in-series-a-funding-for-his-new-company-abl/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Cloud-based time and resource management and master-scheduling software for middle and high schools, helping principals and superintendents create and adjust master schedules and allocate teachers, coaches and counsellors against student needs.",
+          "source": "https://techcrunch.com/2016/04/01/yammer-co-founder-adam-pisoni-raises-4-5-million-for-abl-schools/",
+          "reviewed_at": "2026-12-17"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By its February 2025 acquisition by BetterLesson, Abl had impacted more than 2 million students in 81 school districts across 19 states with its scheduling and programming platform.",
+          "source": "https://www.prnewswire.com/news-releases/betterlesson-acquires-abl-302365364.html",
+          "reviewed_at": "2026-12-17"
+        }
+      ]
     },
     {
       "description": "Collaborative small-business lender whose model let borrowers recruit friends, family and customers to fund the first quarter of a loan, with Able funding the rest at lower rates than alternative lenders. Able Lending, founded by the team behind Outbox, later closed.",
