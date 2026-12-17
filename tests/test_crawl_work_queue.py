@@ -96,10 +96,10 @@ class ClaimTests(unittest.TestCase):
         state = make_state(n_units=1)
         unit = cwq.claim_next(state, 'agent-a', T0, lease_seconds=60)
         with self.assertRaises(cwq.QueueError) as ctx:
-            cwq.heartbeat(state, unit['unit_id'], 'agent-b', T0)
+            cwq.heartbeat(state, unit['unit_id'], 'agent-b', T0, lease_id=unit['lease_id'])
         self.assertEqual(ctx.exception.code, 'NOT_HELD')
         later = T0 + timedelta(seconds=30)
-        cwq.heartbeat(state, unit['unit_id'], 'agent-a', later, lease_seconds=60)
+        cwq.heartbeat(state, unit['unit_id'], 'agent-a', later, lease_seconds=60, lease_id=unit['lease_id'])
         self.assertEqual(unit['lease_expires_at'],
                          cwq._iso(later + timedelta(seconds=60)))
 
@@ -133,7 +133,7 @@ class CompletionTests(unittest.TestCase):
         unit = cwq.claim_next(state, 'agent-a', T0)
         done, already = cwq.complete(state, unit['unit_id'], 'agent-a',
                                      'research/crawl/latest-portraits.json',
-                                     {'candidates': 5}, T0)
+                                     {'candidates': 5}, T0, lease_id=unit['lease_id'])
         self.assertFalse(already)
         self.assertEqual(done['status'], 'done')
         self.assertEqual(done['result']['result_ref'],
@@ -143,9 +143,9 @@ class CompletionTests(unittest.TestCase):
     def test_complete_is_idempotent_for_same_agent_and_ref(self):
         state = make_state(n_units=1)
         unit = cwq.claim_next(state, 'agent-a', T0)
-        cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-1', {}, T0)
+        cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-1', {}, T0, lease_id=unit['lease_id'])
         done, already = cwq.complete(state, unit['unit_id'], 'agent-a',
-                                     'ref-1', {}, T0 + timedelta(minutes=5))
+                                     'ref-1', {}, T0 + timedelta(minutes=5), lease_id=unit['lease_id'])
         self.assertTrue(already)
         self.assertEqual(done['status'], 'done')
 
@@ -153,11 +153,11 @@ class CompletionTests(unittest.TestCase):
         state = make_state(n_units=1)
         unit = cwq.claim_next(state, 'agent-a', T0)
         with self.assertRaises(cwq.QueueError) as ctx:
-            cwq.complete(state, unit['unit_id'], 'agent-b', 'ref-1', {}, T0)
+            cwq.complete(state, unit['unit_id'], 'agent-b', 'ref-1', {}, T0, lease_id=unit['lease_id'])
         self.assertEqual(ctx.exception.code, 'NOT_HELD')
-        cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-1', {}, T0)
+        cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-1', {}, T0, lease_id=unit['lease_id'])
         with self.assertRaises(cwq.QueueError) as ctx:
-            cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-2', {}, T0)
+            cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-2', {}, T0, lease_id=unit['lease_id'])
         self.assertEqual(ctx.exception.code, 'ALREADY_DONE')
 
     def test_late_completion_after_reclaim_is_rejected(self):
@@ -166,8 +166,21 @@ class CompletionTests(unittest.TestCase):
         later = T0 + timedelta(seconds=61)
         cwq.claim_next(state, 'agent-b', later)  # reclaims the expired unit
         with self.assertRaises(cwq.QueueError) as ctx:
-            cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-late', {}, later)
+            cwq.complete(state, unit['unit_id'], 'agent-a', 'ref-late', {}, later, lease_id=unit['lease_id'])
         self.assertEqual(ctx.exception.code, 'NOT_HELD')
+
+
+    def test_same_agent_label_does_not_resurrect_old_lease(self):
+        state = make_state(n_units=1)
+        old = dict(cwq.claim_next(state, 'agent-a', T0, lease_seconds=60))
+        later = T0 + timedelta(seconds=61)
+        fresh = cwq.claim_next(state, 'agent-a', later)
+        self.assertNotEqual(old['lease_id'], fresh['lease_id'])
+        with self.assertRaises(cwq.QueueError) as ctx:
+            cwq.complete(state, old['unit_id'], 'agent-a', 'old', {}, later, lease_id=old['lease_id'])
+        self.assertEqual(ctx.exception.code, 'NOT_HELD')
+        done, _ = cwq.complete(state, fresh['unit_id'], 'agent-a', 'new', {}, later, lease_id=fresh['lease_id'])
+        self.assertEqual(done['status'], 'done')
 
 
 class FailTests(unittest.TestCase):
@@ -175,11 +188,11 @@ class FailTests(unittest.TestCase):
         state = make_state(n_units=1)
         for attempt in (1, 2):
             unit = cwq.claim_next(state, 'agent-a', T0)
-            unit = cwq.fail(state, unit['unit_id'], 'agent-a', 'boom', T0)
+            unit = cwq.fail(state, unit['unit_id'], 'agent-a', 'boom', T0, lease_id=unit['lease_id'])
             self.assertEqual(unit['status'], 'pending')
             self.assertEqual(unit['last_error'], 'boom')
         unit = cwq.claim_next(state, 'agent-a', T0)
-        unit = cwq.fail(state, unit['unit_id'], 'agent-a', 'boom', T0)
+        unit = cwq.fail(state, unit['unit_id'], 'agent-a', 'boom', T0, lease_id=unit['lease_id'])
         self.assertEqual(unit['status'], 'dead')
         self.assertIsNone(cwq.claim_next(state, 'agent-a', T0))
 
@@ -187,7 +200,7 @@ class FailTests(unittest.TestCase):
         state = make_state(n_units=1)
         unit = cwq.claim_next(state, 'agent-a', T0)
         self.assertEqual(unit['attempts'], 1)
-        unit = cwq.release(state, unit['unit_id'], 'agent-a', T0)
+        unit = cwq.release(state, unit['unit_id'], 'agent-a', T0, lease_id=unit['lease_id'])
         self.assertEqual(unit['status'], 'pending')
         self.assertEqual(unit['attempts'], 0)
 
@@ -196,7 +209,7 @@ class StatusTests(unittest.TestCase):
     def test_status_summary(self):
         state = make_state(n_units=3)
         unit = cwq.claim_next(state, 'agent-a', T0)
-        cwq.complete(state, unit['unit_id'], 'agent-a', 'ref', {}, T0)
+        cwq.complete(state, unit['unit_id'], 'agent-a', 'ref', {}, T0, lease_id=unit['lease_id'])
         summary = cwq.status_summary(state, T0)
         self.assertEqual(summary['total'], 3)
         self.assertEqual(summary['by_status']['done'], 1)
