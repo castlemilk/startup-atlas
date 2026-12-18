@@ -31590,9 +31590,47 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Acrab",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.acrab.ai/news/6",
-      "website": "https://acrab.ai"
+      "website": "https://acrab.ai",
+      "funding_rounds": [
+        {
+          "id": "acrab-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 130000000,
+          "currency": "USD",
+          "source": "https://genaidaily.com/acrab-raises-130m-series-b-to-scale-agentic-ai-chip-platform/",
+          "note": "$130m Series B round raised in August 2026, led by existing backers Vertex Ventures Southeast Asia & India and Vertex Growth with new unnamed institutional investors from Europe and Southeast Asia participating, reported by GenAI Daily and Tech in Asia coverage republished by Vertex; no exact announcement day is given in the sources, so no date is encoded. The company emerged from stealth in June 2026 stating over $350m in cumulative financing since inception (its own release, 17 Jun 2026) and over $480m cumulatively after this round — those cumulative figures are noted here rather than encoded as rounds, as no individual earlier rounds are separately announced.",
+          "lead_investors": [
+            "Vertex Ventures Southeast Asia & India",
+            "Vertex Growth"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Singapore-headquartered company founded in 2024 and led by CEO Ken Phua; it emerged from stealth in June 2026 with early backing from Vertex Ventures SEA & India and Vertex Growth, the Temasek-backed Vertex platform.",
+          "source": "https://www.acrab.ai/news/6",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Full-stack edge agentic AI compute platform spanning purpose-built silicon, local LLM inference, operating systems and agent orchestration; its first-generation GELIX 1 is a 5-nanometre system-on-chip designed to run open-source models of up to 100 billion parameters locally, powering the Agent Box edge system.",
+          "source": "https://genaidaily.com/acrab-raises-130m-series-b-to-scale-agentic-ai-chip-platform/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Acrab reported over $350m in cumulative financing at its June 2026 stealth exit and over $480m after its August 2026 Series B; it was still pre-revenue at the Series B, reported first silicon bring-up in November 2025, and by late November 2026 reported mass production under way with a Chinese automotive customer.",
+          "source": "https://worldindebug.com/articles/singapore-acrab-gelix1-automotive-edge-production-2026/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Intent-based cross-chain bridge protocol, built by Risk Labs, that lets users move assets between blockchains through a single request fulfilled by third-party relayers.",
@@ -31608,9 +31646,68 @@
         }
       ],
       "name": "Across Protocol",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://across.to"
+      "website": "https://across.to",
+      "funding_rounds": [
+        {
+          "id": "across-token-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-11-24",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://across.to/blog/Strategic-Partnership-Established-With-Across-10MM-Success-Token-Sale",
+          "note": "$10m strategic token sale announced 24 Nov 2022 by Across: Hack VC, Placeholder and Blockchain Capital purchased 50 million Across Success Tokens from Risk Labs at a $200m valuation; this was a token sale, not a priced equity stage, so no stage is encoded.",
+          "participants": [
+            "Hack VC",
+            "Placeholder",
+            "Blockchain Capital"
+          ]
+        },
+        {
+          "id": "across-token-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-03-04",
+          "amount": 41000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2025-03-04-paradigm-leads-token-round-across-protocol-ethereum-344470",
+          "note": "$41m token sale round led by Paradigm, announced 4 Mar 2025 by The Block, with Bain Capital Crypto, Coinbase Ventures, Multicoin Capital and angel Sina Habinian participating; Risk Labs sold ACX tokens in two phases during 2024 (Q2 and Q4) and declined to disclose price or valuation. The Block states total capital raised of $51m, a cumulative figure noted here rather than encoded as a round. This was a token sale, not a priced equity stage, so no stage is encoded.",
+          "lead_investors": [
+            "Paradigm"
+          ],
+          "participants": [
+            "Bain Capital Crypto",
+            "Coinbase Ventures",
+            "Multicoin Capital",
+            "Sina Habinian"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Built by Risk Labs, the foundation behind UMA, and co-founded by Hart Lambur (Risk Labs co-founder) and John Shutt; the protocol launched in 2021 and its ACX token launched on 28 Nov 2022.",
+          "source": "https://www.theblock.co/news/deals/2025-03-04-paradigm-leads-token-round-across-protocol-ethereum-344470",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Intents-based cross-chain interoperability protocol: users state a single cross-chain request that is fulfilled by third-party relayers using an optimistic oracle, bonded relayers and single-sided liquidity pools, moving assets between Ethereum and Layer 2 networks in seconds; Across co-developed the ERC-7683 cross-chain intents standard.",
+          "source": "https://across.to/blog/Strategic-Partnership-Established-With-Across-10MM-Success-Token-Sale",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Across reported $19 billion in total volume processed by March 2025, including $1 billion in January 2025 alone, and cumulative capital raised of $51m across its two token rounds.",
+          "source": "https://www.ainvest.com/news/paradigm-leads-41m-token-protocol-unifying-ethereum-ecosystem-2503/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Defence technology company building Bullfrog, an autonomous counter-drone weapon station that retrofits standard machine guns with AI vision and robotic fire control.",
@@ -31667,9 +31764,72 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Act Security",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://act.security",
-      "website": "https://act.security"
+      "website": "https://act.security",
+      "funding_rounds": [
+        {
+          "id": "act-security-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.calcalistech.com/ctechnews/article/bjoj1121411x",
+          "note": "$20m seed round led by Team8 and Bessemer Venture Partners, with Hetz Ventures and Claltech participating, completed in 2025 and first reported in August 2025; Calcalist (CTech) reported the round and, on 29 Dec 2025, that the Series A followed four months later. No exact seed announcement date is given in the sources, so no date is encoded.",
+          "lead_investors": [
+            "Team8",
+            "Bessemer Venture Partners"
+          ],
+          "participants": [
+            "Hetz Ventures",
+            "Claltech"
+          ]
+        },
+        {
+          "id": "act-security-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-12-29",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.calcalistech.com/ctechnews/article/bjoj1121411x",
+          "note": "$40m Series A round led by U.S.-based Notable Capital, reported by Calcalist (CTech) on 29 Dec 2025, with Startpoint Capital and Claltech participating alongside the seed investors Team8, Bessemer Venture Partners, Hetz Ventures and Brightmind; the report states total funding of $60m since inception, a cumulative figure noted here rather than encoded as a round. Act later emerged from stealth on 28 Jul 2026 announcing the same $60m total.",
+          "lead_investors": [
+            "Notable Capital"
+          ],
+          "participants": [
+            "Startpoint Capital",
+            "Claltech",
+            "Team8",
+            "Bessemer Venture Partners",
+            "Hetz Ventures",
+            "Brightmind"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tel Aviv company founded in 2025 by the team behind Medigate (acquired by Claroty for about $400m): Jonathan Langer (CEO), Itay Kirshenbaum (CTO), Stephen Goldberg (CPO) and Ilai Fallach (Chief R&D Officer).",
+          "source": "https://www.calcalistech.com/ctechnews/article/bjoj1121411x",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Action-centric cloud security platform that identifies and removes excess access and permissions across cloud infrastructure for humans, workloads and AI agents, enforcing least-privilege boundaries across identity, network and data-center environments; it later launched Amphi, a free open-source cloud access management toolkit.",
+          "source": "https://www.cisotribune.com/vendors/spotlight/act-security",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Act raised $60m across its seed and Series A within months of founding, employed about 30 people at its December 2025 Series A, emerged from stealth on 28 Jul 2026, and announced its first acquisition about a month after launch.",
+          "source": "https://www.cisotribune.com/vendors/spotlight/act-security",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Copy data management and enterprise data-as-a-service platform for backup, disaster recovery and test data; acquired by Google in 2020 and folded into Google Cloud.",
@@ -31687,8 +31847,139 @@
       "hq_city": "Waltham",
       "hq_country": "United States",
       "name": "Actifio",
-      "reviewed_at": "2026-12-05",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-18",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "actifio-series-a-2010",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2010-07-21",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/12/04/google-agrees-to-actifio-takeover/",
+          "note": "$8m Series A round announced 21 Jul 2010, co-led by North Bridge Venture Partners and Greylock Partners, as summarised in Global Venturing's acquisition coverage of Actifio's full funding history.",
+          "lead_investors": [
+            "North Bridge Venture Partners",
+            "Greylock Partners"
+          ]
+        },
+        {
+          "id": "actifio-series-b-2010",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2010-09-30",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/12/04/google-agrees-to-actifio-takeover/",
+          "note": "$16m Series B round announced 30 Sep 2010, led by Advanced Technology Ventures with North Bridge Venture Partners and Greylock Partners participating, bringing total venture funding to $24m at the time (a cumulative figure noted here, not a round).",
+          "lead_investors": [
+            "Advanced Technology Ventures"
+          ],
+          "participants": [
+            "North Bridge Venture Partners",
+            "Greylock Partners"
+          ]
+        },
+        {
+          "id": "actifio-series-c-2011",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount": 33500000,
+          "currency": "USD",
+          "source": "https://a16z.com/solving-the-data-deluge/",
+          "note": "$33.5m Series C round led by Andreessen Horowitz in 2011, with existing investors North Bridge Venture Partners, Greylock Partners and Advanced Technology Ventures participating; Andreessen Horowitz partner Peter Levine joined the board. No exact announcement date is given in the sources, so no date is encoded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "North Bridge Venture Partners",
+            "Greylock Partners",
+            "Advanced Technology Ventures"
+          ]
+        },
+        {
+          "id": "actifio-series-d-2013",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/12/04/google-agrees-to-actifio-takeover/",
+          "note": "$50m Series D round led by Technology Crossover Ventures in 2013, with North Bridge Venture Partners, Andreessen Horowitz, Advanced Technology Ventures and 83North participating, at a reported valuation of about $500m; no exact announcement date is given in the sources, so no date is encoded.",
+          "lead_investors": [
+            "Technology Crossover Ventures"
+          ],
+          "participants": [
+            "North Bridge Venture Partners",
+            "Andreessen Horowitz",
+            "Advanced Technology Ventures",
+            "83North"
+          ]
+        },
+        {
+          "id": "actifio-series-e-2014",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2014-03-23",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/12/04/google-agrees-to-actifio-takeover/",
+          "note": "$100m Series E round announced 23 Mar 2014, led by Tiger Global Management with 83North, North Bridge Venture Partners, Technology Crossover Ventures, Advanced Technology Ventures and Andreessen Horowitz participating, at an implied valuation of $1.1bn; contemporaneous reporting put cumulative funding at $207.5m after the round, noted here rather than encoded as a round.",
+          "lead_investors": [
+            "Tiger Global Management"
+          ],
+          "participants": [
+            "83North",
+            "North Bridge Venture Partners",
+            "Technology Crossover Ventures",
+            "Advanced Technology Ventures",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "actifio-series-f-2018",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2018-08-08",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://siliconangle.com/2018/08/08/enterprise-data-service-firm-actifio-raises-100m-1-3b-valuation/",
+          "note": "$100m Series F round led by Crestline Investors, announced 8 Aug 2018 by SiliconANGLE, with Heritage Group, 83North, North Bridge Venture Partners, Advanced Technology Ventures, Andreessen Horowitz and other existing investors participating, at a $1.3bn valuation — the company's first raise since 2014. Later reporting put total funding at about $311.5m, a cumulative figure noted here rather than encoded as a round.",
+          "lead_investors": [
+            "Crestline Investors"
+          ],
+          "participants": [
+            "Heritage Group",
+            "83North",
+            "North Bridge Venture Partners",
+            "Advanced Technology Ventures",
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Waltham, Massachusetts in 2009 by Ash Ashutosh, who served as CEO; Actifio pioneered copy data management before its acquisition by Google.",
+          "source": "https://globalventuring.com/blog/2020/12/04/google-agrees-to-actifio-takeover/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Copy data management / enterprise data-as-a-service platform: it virtualises copies of production data for backup, disaster recovery, test data management and analytics, eliminating redundant data silos; after the Google acquisition its technology fed into Google Cloud backup and disaster recovery offerings.",
+          "source": "https://siliconangle.com/2018/08/08/enterprise-data-service-firm-actifio-raises-100m-1-3b-valuation/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Actifio raised over $307m in venture capital across its rounds, reached a $1.3bn valuation at its 2018 Series F, and was acquired by Google in December 2020 for an undisclosed amount.",
+          "source": "https://globalventuring.com/blog/2020/12/04/google-agrees-to-actifio-takeover/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Enterprise customer data platform that unifies customer data for audience building and campaign orchestration; acquired by Uniphore in 2024.",
@@ -31706,8 +31997,87 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "ActionIQ",
-      "reviewed_at": "2026-12-05",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-18",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "actioniq-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2017/10/24/actioniq-scores-30m/",
+          "note": "$13m Series A round in April 2017, led by Sequoia Capital with Bowery Capital, Amplify Partners, FirstMark Capital and Stanford's Stanford Engineering Venture Fund participating, as reported by Global Venturing from the company's Series B announcement; no exact announcement date is given, so no date is encoded.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Bowery Capital",
+            "Amplify Partners",
+            "FirstMark Capital",
+            "Stanford Engineering Venture Fund"
+          ]
+        },
+        {
+          "id": "actioniq-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-10-23",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/10/23/actioniq-nabs-30m-led-by-a16z-to-bring-big-data-power-to-marketers/",
+          "note": "$30m Series B round led by Andreessen Horowitz, announced 23 Oct 2017 by TechCrunch, with previous investors Sequoia Capital and FirstMark Capital participating and Shutterstock joining as a new strategic investor; the company stated total funding of $45m to date, a cumulative figure noted here rather than encoded as a round.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "FirstMark Capital",
+            "Shutterstock"
+          ]
+        },
+        {
+          "id": "actioniq-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-01-15",
+          "amount": 32000000,
+          "currency": "USD",
+          "source": "https://newyork.citybuzz.co/article/591606/actioniq-raises-32m-series-c",
+          "note": "$32m Series C round led by March Capital Partners, announced in January 2020 via Business Wire, with Sequoia Capital, Andreessen Horowitz and FirstMark Capital participating, bringing total capital raised to $75m (cumulative, noted here). In March 2021 ActionIQ extended the Series C to a $100m total round size including this $32m — an extension of this same round, reported by TechCrunch, and not encoded as a separate round to avoid double-counting.",
+          "lead_investors": [
+            "March Capital Partners"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Andreessen Horowitz",
+            "FirstMark Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in New York in 2014 by Tasso Argyros (CEO, previously founder of Aster Data, acquired by Teradata) and Nitay Joffe (previously a core HBase contributor at Facebook).",
+          "source": "https://techcrunch.com/2017/10/23/actioniq-nabs-30m-led-by-a16z-to-bring-big-data-power-to-marketers/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Enterprise customer data platform (CDP) that unifies customer data from email, CRM, clickstream and offline sources for audience building, analytics and personalised campaign orchestration, built for enterprise scale without heavy engineering support.",
+          "source": "https://newyork.citybuzz.co/article/591606/actioniq-raises-32m-series-c",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "ActionIQ reported total funding of about $145m after its Series C extension in 2021 and 100% year-over-year revenue growth at that time; it was acquired by Uniphore in December 2024 for an undisclosed amount.",
+          "source": "https://founderverse.weglobalstudios.com/news/46146",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Mobile performance marketing platform for acquiring and retargeting app customers for commerce and subscription brands; acquired by WPP's Xaxis in 2015.",
@@ -31725,8 +32095,49 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "ActionX",
-      "reviewed_at": "2026-12-05",
-      "source": "https://lererhippeau.com/portfolio"
+      "reviewed_at": "2026-12-18",
+      "source": "https://lererhippeau.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "actionx-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2015/03/31/corporate-backed-actionx-is-acquired-by-xaxis/",
+          "note": "$5m Series A round in 2013 backed by SoftBank Capital, Verizon Ventures and AOL Ventures, with Lerer Ventures, Golden Venture Partners and angel investors also participating, as reported by Global Venturing at the company's acquisition; no source names a lead investor and no exact announcement date is given, so neither is encoded. Database profiles that put total funding at $3m conflict with this contemporaneous $5m Series A report and are not followed.",
+          "participants": [
+            "SoftBank Capital",
+            "Verizon Ventures",
+            "AOL Ventures",
+            "Lerer Ventures",
+            "Golden Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "New York company (legal name Action Exchange, Inc.) founded in 2012 and led by co-founders Evan Schwartz (CEO) and Scott Marshall, who continued to lead the business after its acquisition.",
+          "source": "https://www.mediapost.com/publications/article/246741/wpps-xaxis-agrees-to-buy-mobile-platform-actionx.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Mobile performance marketing platform for acquiring and retargeting app and commerce customers, using mobile-first data, cross-screen targeting and dynamic creative to engage consumers across screens on the path to purchase.",
+          "source": "https://www.wpp.com/en/news/2015/03/xaxis-acquires-mobile-advertising-and-e-commerce-company-actionx-in-the-us",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "ActionX was acquired by WPP's Xaxis on 30 Mar 2015 for an undisclosed amount, and its technology became the basis of Xaxis's Light Reaction mobile performance business, launched across 20 markets in June 2015.",
+          "source": "https://mobilemarketingmagazine.com/xaxis-launches-light-reaction-for-mobile-first-performance/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Cloud workforce analytics and productivity platform that analyses activity data to show how work gets done across an organisation.",
@@ -31744,9 +32155,63 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "ActivTrak",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://en.wikipedia.org/wiki/ActivTrak",
-      "website": "https://www.activtrak.com"
+      "website": "https://www.activtrak.com",
+      "funding_rounds": [
+        {
+          "id": "activtrak-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-03-28",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.activtrak.com/news/activtrak-lands-20m-series-a-investment-from-elsewhere-partners/",
+          "note": "$20m Series A round led exclusively by Elsewhere Partners, announced 28 Mar 2019 by the company; as part of the deal Elsewhere operating advisor Rita Selvaggi became CEO. The company had grown to over 130,000 freemium sign-ups and 5,000 subscription customers with no prior outside capital.",
+          "lead_investors": [
+            "Elsewhere Partners"
+          ]
+        },
+        {
+          "id": "activtrak-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-11-17",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.activtrak.com/news/activtrak-raises-50-million-in-series-b-funding/",
+          "note": "$50m Series B round led by Sapphire Ventures, announced 17 Nov 2020 by the company, with Elsewhere Partners participating; the release states total funding to date of $77.5m, a cumulative figure noted here rather than encoded as a round (it implies about $7.5m of earlier undisclosed funding beyond the two announced rounds). A later undisclosed strategic investment by Francisco Partners in November 2025 has no amount in primary sources and is not encoded.",
+          "lead_investors": [
+            "Sapphire Ventures"
+          ],
+          "participants": [
+            "Elsewhere Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in Texas in 2012 (with roots to 2009) by Herb Axilrod and Anton Seidler, who bootstrapped the company to substantial customer traction before its first outside investment in 2019, when Rita Selvaggi became CEO.",
+          "source": "https://elsewhere.partners/blog/new-elsewhere-outlier-activtrak",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Cloud workforce analytics and productivity platform that collects desktop, application and web activity data and applies AI-driven analytics to show how work gets done, helping organisations optimise productivity across distributed teams.",
+          "source": "https://www.activtrak.com/news/activtrak-raises-50-million-in-series-b-funding/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "ActivTrak reported over 130,000 freemium sign-ups and 5,000 paying customers at its 2019 Series A, total funding of $77.5m by November 2020, later reported more than 9,500 organisations as customers and over $50m ARR in 2024, and took an undisclosed strategic investment from Francisco Partners in 2025.",
+          "source": "https://venturebeat.com/business/activtrak-raises-50-million-to-measure-remote-workers-productivity",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AI video analytics software that turns existing security cameras into threat-detection systems for guns, intruders and loitering; formerly Aegis AI.",
@@ -31764,9 +32229,70 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Actuate",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.chicagobooth.edu/why-booth/stories/a-blueprint-for-ai-products",
-      "website": "https://www.actuate.ai"
+      "website": "https://www.actuate.ai",
+      "funding_rounds": [
+        {
+          "id": "actuate-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.sourcesecurity.com/news/co/aegis-ai.html",
+          "note": "$8m Series A round led by Tribeca Venture Partners, announced in April 2021, with Scribble Ventures, OCA Ventures and Context Ventures joining and existing investors including Bling Capital supporting; the company reported deployments at more than 1,000 sites at the time. No exact announcement day is given in the source, so no date is encoded.",
+          "lead_investors": [
+            "Tribeca Venture Partners"
+          ],
+          "participants": [
+            "Scribble Ventures",
+            "OCA Ventures",
+            "Context Ventures",
+            "Bling Capital"
+          ]
+        },
+        {
+          "id": "actuate-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 11500000,
+          "currency": "USD",
+          "source": "https://www.preqin.com/data/profile/asset/actuate/333235",
+          "note": "$11.5m round in August 2024 led by Gray Line Partners, with Tribeca Venture Partners, Bling Capital, Tensility Venture Partners and Upside Partnership participating; the company describes this round as its Series B, which is followed here (some databases relabel it Series A). AlleyWatch's funding report of 14 Aug 2024 put total reported equity funding at $24.8m, a cumulative figure noted here rather than encoded as a round. An earlier database-only seed entry (about $2.2m, July 2019) has no primary announcement and is not encoded.",
+          "lead_investors": [
+            "Gray Line Partners"
+          ],
+          "participants": [
+            "Tribeca Venture Partners",
+            "Bling Capital",
+            "Tensility Venture Partners",
+            "Upside Partnership"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in New York in 2018 (legal entity Aegis Systems, Inc.) by Sonny Tai and Benjamin Ziomek; the company was originally known as Aegis AI before rebranding as Actuate.",
+          "source": "https://www.preqin.com/data/profile/asset/actuate/333235",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI video analytics software that turns existing security cameras into threat-detection systems — gun detection, intruder and loitering detection, crowd monitoring and camera-health checks — with automated alerts, deployed as software on installed camera infrastructure; in 2025 it launched Act Hub for agentic building management.",
+          "source": "https://www.sourcesecurity.com/news/co/aegis-ai.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Actuate reported more than 1,000 deployed sites and hundreds of customers by its April 2021 Series A, and total reported equity funding of about $24.8m by August 2024.",
+          "source": "https://startuply.vc/startup/actuate-vt10lm",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Enterprise SaaS platform founded as a B2B supply-chain platform with embedded buy-now-pay-later credit, now positioning around measuring GenAI productivity and return on investment.",
@@ -31788,9 +32314,47 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "Actyv.ai",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://inc42.com/buzz/saas-startup-actyv-ai-bags-12-mn-to-expand-global-footprint-scale-hiring/",
-      "website": "https://actyv.ai"
+      "website": "https://actyv.ai",
+      "funding_rounds": [
+        {
+          "id": "actyv-pre-series-a-2023",
+          "stage": "Pre-Series A",
+          "stage_normalised": "Pre-Series A",
+          "announced_on": "2023-01-12",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://africanewsline.ucoz.net/news/actyv_ai_raises_pre_series_a_funding_to_fuel_global_expansion_product_enhancement/2023-01-13-21070",
+          "note": "Pre-Series A funding totalling $12m from 1Digi Ventures (the family office of founder Raghunath Subramanian), announced 12 Jan 2023 via Business Wire, including an earlier $5m tranche from 1Digi Ventures in 2022; the $12m is the total size of the one Pre-Series A round including both tranches, encoded once here to avoid double-counting.",
+          "lead_investors": [
+            "1Digi Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Singapore-headquartered company founded in 2019 by Raghunath Subramanian (founder and Global CEO, a UiPath founding member), Ramkumar Thirumurthi and Raghu Venkat; four executives were elevated to co-founder status in April 2023.",
+          "source": "https://dealroom.co/companies/actyv/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Enterprise SaaS platform for B2B supply chains with embedded buy-now-pay-later credit and insurance — partner onboarding, distributor and retailer workflows and financing — now also positioning around operations intelligence and measuring GenAI productivity and transformation ROI.",
+          "source": "https://africanewsline.ucoz.net/news/actyv_ai_raises_pre_series_a_funding_to_fuel_global_expansion_product_enhancement/2023-01-13-21070",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its January 2023 raise actyv.ai reported BNPL throughput exceeding $100m in December 2022 and an ecosystem of over 25,000 distributors and retailers, with early enterprise customers reported by Forbes India including Britannia, Nivea, Adani Wilmar, Kotak Mahindra Bank and Axis Bank.",
+          "source": "https://presentofai.com/spotlight/actyv.ai",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Engineering intelligence platform that applied machine learning to engineering data to improve software delivery predictability; acquired by Via Transportation in 2023.",
@@ -31812,8 +32376,48 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Acumen",
-      "reviewed_at": "2026-12-05",
-      "source": "https://m.calcalistech.com/Article.aspx?guid=3895197"
+      "reviewed_at": "2026-12-18",
+      "source": "https://m.calcalistech.com/Article.aspx?guid=3895197",
+      "funding_rounds": [
+        {
+          "id": "acumen-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://founderverse.weglobalstudios.com/news/40500",
+          "note": "$7m seed round announced as the company emerged from stealth, reported by TechCrunch ('Acumen nabs $7M seed to keep engineering teams on track'), with Hetz, 10D, Crescendo and Jibe participating; no source names a lead investor and no exact announcement date is given, so neither is encoded. A PitchBook entry records $6.7m for an October 2020 seed — the TechCrunch $7m figure is followed here and the discrepancy is noted.",
+          "participants": [
+            "Hetz",
+            "10D",
+            "Crescendo",
+            "Jibe"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Israeli engineering-intelligence company founded in July 2019 by Nevo Alva (CEO, an experienced startup founder) and co-founders; the team spent its first 10 months building with a dozen design partners before a closed beta and public launch.",
+          "source": "https://founderverse.weglobalstudios.com/news/40500",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Engineering intelligence platform that collects data from engineering teams' planning and communication tools and applies machine learning to flag delivery risks and predictability problems, presented in a customisable dashboard with suggestions to prevent issues escalating.",
+          "source": "https://founderverse.weglobalstudios.com/news/40500",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Acumen had about 20 employees at its seed announcement with plans to reach 30, worked with beta customers for almost a year before launching, and was acquired by Via Transportation in 2023 (PitchBook records the acquisition completing 1 Jul 2023).",
+          "source": "https://pitchbook.com/profiles/company/432913-15",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Brand protection and anti-counterfeiting platform providing product authentication, supply-chain traceability, online brand protection, loyalty and warranty management.",
@@ -31830,9 +32434,32 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "Acviss Technologies",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://acviss.com/llm-info/",
-      "website": "https://acviss.com"
+      "website": "https://acviss.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Bengaluru company founded in December 2016 by Vikas Jain (founder and CEO), after encountering counterfeit products himself, with Kavita Jain as co-founder. No priced funding round is encoded: Acviss is bootstrapped and cash-flow positive from early on per Inc42 reporting, and database profiles list it as unfunded, with no external funding disclosed.",
+          "source": "https://acviss.com/llm-info/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Brand protection and anti-counterfeiting platform: Certify product authentication with non-clonable digital identities, Uniqolabel holographic security labels, Origin blockchain-based supply-chain traceability, and Truviss online brand protection monitoring 5,000+ marketplaces, plus loyalty and warranty management.",
+          "source": "https://exceptional.technology/acviss-anti-counterfeiting-certify-india/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Acviss reports 3.5 billion+ products secured and 140+ brands protected across 11 countries, holds granted patents and ISO 27001 and GS1 certifications, reported FY2022 revenue of INR 4.2 crore, and was named to Nasscom's Emerge 50 list in 2026.",
+          "source": "https://acviss.com/llm-info/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AI creative studio that generates, iterates and assembles advertising creative from a brand's own product photos, characters and locations.",
@@ -38537,8 +39164,50 @@
       "hq_city": "Sunnyvale",
       "hq_country": "United States",
       "name": "Acuvity",
-      "reviewed_at": "2026-12-05",
-      "source": "https://www.vcaonline.com/news/2024090510/acuvity-emerges-from-stealth-with-9m-to-bring-comprehensive-genai-security-to-the-enterprise/"
+      "reviewed_at": "2026-12-18",
+      "source": "https://www.vcaonline.com/news/2024090510/acuvity-emerges-from-stealth-with-9m-to-bring-comprehensive-genai-security-to-the-enterprise/",
+      "funding_rounds": [
+        {
+          "id": "acuvity-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://foundationcapital.com/ideas/a-battle-tested-founder-tackles-security-for-ai",
+          "note": "$9m seed round led by Foundation Capital, announced as the company emerged from stealth in September 2024, with angel investors including Jonathan Siddharth, Basil Alwan and Sri Reddy participating; Foundation Capital's own account describes the round and the company's 15-person team. No exact announcement day is given in that source, so no date is encoded.",
+          "lead_investors": [
+            "Foundation Capital"
+          ],
+          "participants": [
+            "Jonathan Siddharth",
+            "Basil Alwan",
+            "Sri Reddy"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sunnyvale, California company founded in 2023 by Satyam Sinha (CEO, formerly VP of Engineering at Palo Alto Networks) and Antoine Mercadal, who had worked together for more than eight years.",
+          "source": "https://foundationcapital.com/ideas/a-battle-tested-founder-tackles-security-for-ai",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI security and governance platform giving enterprises visibility and granular control over how employees and AI agents use generative AI tools, models and MCP servers — enforcing safe-use policies, monitoring confidential-data leakage and ensuring compliance.",
+          "source": "https://foundationcapital.com/ideas/a-battle-tested-founder-tackles-security-for-ai",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Acuvity had early enterprise customers and multiple proofs of concept within months of founding, raised only its $9m seed, and was acquired by Proofpoint on 12 Feb 2026 to anchor Proofpoint's AI agent security offering.",
+          "source": "https://www.startupsacquired.com/deals/proofpoint-acquires-acuvity",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Agemo is a London AI company that began as an applied AI research lab working on neurosymbolic reasoning through code and pivoted to CodeWords, a platform whose AI agent Cody builds and runs business automations from natural-language instructions.",
