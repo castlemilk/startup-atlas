@@ -798,6 +798,16 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:alteryx']['former_names'], ['SRC, LLC'])
         self.assertNotIn('website_history', entities['startup:alteryx'])
+        # Meta Platforms' former name (#68): the company's own
+        # newsroom announcement of 28 Oct 2021 ("The Facebook Company
+        # Is Now Meta") records the rename from Facebook, Inc. — no
+        # former website asserted, as facebook.com remains the live
+        # site of the Facebook product.
+        self.assertEqual(
+            entities['startup:meta-platforms']['former_names'],
+            ['Facebook, Inc.'])
+        self.assertNotIn(
+            'website_history', entities['startup:meta-platforms'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
