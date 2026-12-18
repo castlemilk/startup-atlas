@@ -41900,9 +41900,57 @@
       "hq_city": "Burlingame",
       "hq_country": "United States",
       "name": "Airmart",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.prweb.com/releases/airmart-raised-8-2m-to-make-ecommerce-more-affordable-for-food-producers-301936106.html",
-      "website": "https://goairmart.com"
+      "website": "https://goairmart.com",
+      "funding_rounds": [
+        {
+          "id": "airmart-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-06-08",
+          "amount": 8170000,
+          "currency": "USD",
+          "source": "https://pitchbook.com/profiles/company/235831-15",
+          "note": "$8.17 million seed round on 8 June 2021, per PitchBook's funding history (latest deal type Seed, $8.17 million); Parsers VC records the same round as a $8.2 million seed on 7 June 2021 and total funding of $16.4 million across two rounds."
+        },
+        {
+          "id": "airmart-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 8200000,
+          "currency": "USD",
+          "source": "https://dealroom.co/companies/airmart/",
+          "note": "$8.2 million Series A in September 2023 from investors including Andreessen Horowitz (a16z) and Craft Ventures, per Dealroom's company profile; no exact announcement day is given, so no date is encoded.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Craft Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Redwood City social commerce company founded in 2018 by Leo Liu and Yunliang Jiang, per Dealroom's company profile.",
+          "source": "https://dealroom.co/companies/airmart/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "A social commerce platform enabling merchants to quickly create an online shop and sell through social groups, communities, pop-up shops and social media, with product and inventory management, order and payment processing, fulfilment, customer acquisition through social sharing and wholesaler sourcing, per Parsers VC's profile.",
+          "source": "https://parsers.vc/startup/goairmart.com/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Airmart reports more than $8 million in venture funding, over $200 million in GMV and three million orders processed, with sellers in more than 10,000 cities, per the company's own publications.",
+          "source": "https://publications.goairmart.com/content/en/scaling-from-side-hustle-to-brand-how-airmart-powers-social-commerce-growth-drb2dmp6wj32e",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AI-native managed detection and response (MDR) service whose autonomous AI analyst investigates and triages security alerts, backed by a 24/7 human SOC team.",
@@ -41920,9 +41968,65 @@
       "hq_city": "Menlo Park",
       "hq_country": "United States",
       "name": "AirMDR",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://venturebeat.com/business/airmdr-raises-15-5m-to-bring-ai-analyst-driven-mdr-to-every-enterprise",
-      "website": "https://airmdr.com"
+      "website": "https://airmdr.com",
+      "funding_rounds": [
+        {
+          "id": "airmdr-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://cyberdefensewire.com/airmdr-closes-5-million-funding-round-to-advance-ai-native-managed-detection-and-response-mdr-service/",
+          "note": "$5 million seed round led by Foundation Capital with participation by Storm Ventures, announced as the company emerged from stealth in June 2024, per the company's Business Wire release; no exact announcement day is given, so no date is encoded.",
+          "lead_investors": [
+            "Foundation Capital"
+          ],
+          "participants": [
+            "Storm Ventures"
+          ]
+        },
+        {
+          "id": "airmdr-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://cyberdefensewire.com/airmdr-raises-15-5m-to-bring-ai-analyst-driven-mdr-to-every-enterprise-with-breakthrough-ai-soc-as-a-service/",
+          "note": "$10.5 million additional seed infusion in 2025 led by Race Capital with full participation from earlier backers Foundation Capital and Storm Ventures, taking AirMDR's seed total to $15.5 million, per the company's release around Black Hat 2025; no exact announcement day is given, so no date is encoded.",
+          "lead_investors": [
+            "Race Capital"
+          ],
+          "participants": [
+            "Foundation Capital",
+            "Storm Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Menlo Park AI-native MDR company founded in 2023 by Kumar Saurabh and Anthony Morris, per Dealroom's company profile; Saurabh previously held leadership and founding roles at ArcSight, Sumo Logic and LogicHub.",
+          "source": "https://dealroom.co/companies/airmdr/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "An AI-native managed detection and response service whose AI virtual analysts perform 80-90% of the triage, investigation and response work typically done by human analysts, delivered as an AI SOC-as-a-service for enterprise and SMB organisations.",
+          "source": "https://cyberdefensewire.com/airmdr-closes-5-million-funding-round-to-advance-ai-native-managed-detection-and-response-mdr-service/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AirMDR took its seed funding to $15.5 million in total in 2025 to scale sales, marketing and R&D, and was recognised in the 2025 Black Hat Startup Spotlight Competition, per the company's release.",
+          "source": "https://cyberdefensewire.com/airmdr-raises-15-5m-to-bring-ai-analyst-driven-mdr-to-every-enterprise-with-breakthrough-ai-soc-as-a-service/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Airobotics builds autonomous drone systems and aerial data platforms for industrial sites; the company was acquired by Ondas Holdings in January 2023.",
@@ -41940,9 +42044,69 @@
       "hq_city": "Petah Tikva",
       "hq_country": "Israel",
       "name": "Airobotics",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://en.globes.co.il/en/article-industrial-drone-co-airobotics-raises-325m-1001204392",
-      "website": "https://www.airoboticsdrones.com"
+      "website": "https://www.airoboticsdrones.com",
+      "funding_rounds": [
+        {
+          "id": "airobotics-series-c-2017",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-09-07",
+          "amount": 32500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/09/07/fully-autonomous-drone-maker-airobotics-nabs-32-5m-expands-into-defense/",
+          "note": "$32.5 million Series C announced 7 September 2017, led by BlueRun Ventures China with participation from Microsoft Ventures, OurCrowd and an unnamed strategic investor, taking total funding to $61 million, per TechCrunch and Globes reporting of the company's announcement.",
+          "lead_investors": [
+            "BlueRun Ventures China"
+          ],
+          "participants": [
+            "Microsoft Ventures",
+            "OurCrowd"
+          ]
+        },
+        {
+          "id": "airobotics-series-d-2018",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-10-31",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://dronelife.com/2018/10/31/automated-drones-are-a-major-drone-industry-sector-airobotics-scores-another-30-million/",
+          "note": "$30 million Series D announced 31 October 2018, led by Pavilion Capital with BlueRun Ventures, Charles River Ventures and OurCrowd also participating, taking total capital raised to $101 million, per the company's announcement reported by DroneLife.",
+          "lead_investors": [
+            "Pavilion Capital"
+          ],
+          "participants": [
+            "BlueRun Ventures",
+            "Charles River Ventures",
+            "OurCrowd"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Petah Tikva industrial drone company founded in 2014 by CEO Ran Krauss and VP R&D Meir Kliner, per Globes' reporting of the company's Series C.",
+          "source": "https://en.globes.co.il/en/article-industrial-drone-co-airobotics-raises-325m-1001204392",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "A fully automated end-to-end drone solution: the Optimus drone and its automated Airbase docking station, which launch, land and recharge without human intervention to collect aerial data and insights for industrial sites such as mines, refineries and seaports; Airobotics was the first company authorised by the Civil Aviation Authority of Israel to fly fully automated drones without a pilot.",
+          "source": "https://en.globes.co.il/en/article-industrial-drone-co-airobotics-raises-325m-1001204392",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Airobotics raised $101 million by its October 2018 Series D (about $117 million in total per PitchBook), listed on the Tel Aviv Stock Exchange in September 2021, and was acquired by Ondas Holdings in a merger completed 23 January 2023, with each Airobotics share exchanged for 0.16806 Ondas shares.",
+          "source": "https://www.american-robotics.com/post/ondas-holdings-completes-acquisition-of-airobotics",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AironWorks provides AI-driven cybersecurity training that simulates real-world social-engineering and phishing attacks for enterprise employees.",
@@ -41960,9 +42124,46 @@
       "hq_city": "Tokyo",
       "hq_country": "Japan",
       "name": "AironWorks",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://en.aironworks.com/",
-      "website": "https://en.aironworks.com"
+      "website": "https://en.aironworks.com",
+      "funding_rounds": [
+        {
+          "id": "aironworks-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://akta.pro/company-profiles/0002iiq/aironworks",
+          "note": "$3 million round in August 2024 led by SBI Investment, per akta's company profile, which describes AironWorks as venture-backed with about $16 million disclosed across two seed rounds including corporate venture participation from Salesforce Ventures and Rakuten; one secondary tracker lists the August 2024 round without a stage label, so the seed label follows akta's funding summary and no exact day is encoded.",
+          "lead_investors": [
+            "SBI Investment"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tokyo cybersecurity company founded in 2021 by Ani Terada and Gonen Krak, formerly known as Aniwo, per nstartup's company profile and CB Insights' account of the company.",
+          "source": "https://nstartup.me/startups/f0785176-df2d-45cd-837c-94479c73670f",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "An AI-native cybersecurity awareness and training platform that studies each customer organisation and automatically generates customised phishing simulations and educational content in real time across email, SMS, voice and deepfake attack vectors, with an automated training operations manager and an AI assistant for investigating suspicious emails.",
+          "source": "https://akta.pro/company-profiles/0002iiq/aironworks",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AironWorks reported its platform in use in 20 countries with more than 1,400 corporate clients and over 700,000 user IDs at the AI for Good Summit's Japan Pavilion session, and signed a Japan distribution partnership with SB C&S (SoftBank C&S) in January 2025.",
+          "source": "https://aiforgood.itu.int/japan-pavilion-showcases-ai-startups-tackling-global-challenges/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AirOps is a content engineering platform that helps marketing teams plan, create and optimise AI-powered content and search-visibility workflows.",
@@ -41984,9 +42185,65 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "AirOps",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.airops.com/ai-instructions",
-      "website": "https://www.airops.com"
+      "website": "https://www.airops.com",
+      "funding_rounds": [
+        {
+          "id": "airops-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-10-02",
+          "amount": 15500000,
+          "currency": "USD",
+          "source": "https://fundraisingfox.com/companies/airops",
+          "note": "$15.5 million Series A announced 2 October 2024, led by Unusual Ventures (Sandhya Hegde) with participation from Wing VC, Founder Collective, Xfund and Alt Capital, per Fundraising Fox's company profile summarising the company's announcement; Sacra records the same $15.5 million Series A in October 2024.",
+          "lead_investors": [
+            "Unusual Ventures"
+          ],
+          "participants": [
+            "Wing VC",
+            "Founder Collective",
+            "Xfund",
+            "Alt Capital"
+          ]
+        },
+        {
+          "id": "airops-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://sacra.com/c/airops/",
+          "note": "$40 million Series B in November 2025 led by Greylock at a $225 million valuation, per Sacra's company profile and Fortune reporting; no exact announcement day is given, so no date is encoded. Sacra also records AirOps' earlier $7 million seed in April 2023 led by Wing VC.",
+          "lead_investors": [
+            "Greylock"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Content engineering company founded in early 2022 by Alex Halliday (CEO) with Matt Hammel and Berna Gonzales (CTO), per Mavek's AirOps review; the company began as a workflow builder letting marketers chain language models, data sources and integrations into repeatable content pipelines.",
+          "source": "https://mavek.ai/blog/airops-review/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "A content engineering platform for marketing, SEO and growth teams managing brand visibility across traditional search and AI answer engines such as ChatGPT, Gemini, Perplexity and Google AI Overviews, combining visibility insights, bulk AI content workflows (Grids), Brand Kits and Knowledge Bases, and the Quill agent layer.",
+          "source": "https://sacra.com/c/airops/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AirOps raised $62.5 million across its announced rounds ($7 million seed, $15.5 million Series A and $40 million Series B) and reached a reported $225 million valuation at its November 2025 Series B led by Greylock.",
+          "source": "https://sacra.com/c/airops/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AirRobe is a circular-economy platform that lets fashion retailers offer resale, repair and rental of garments at the point of sale.",
@@ -42000,9 +42257,50 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "name": "AirRobe",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.investible.com/blog/investible-backs-retail-tech-startup-airrobe",
-      "website": "https://www.airrobe.com"
+      "website": "https://www.airrobe.com",
+      "funding_rounds": [
+        {
+          "id": "airrobe-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1140000,
+          "currency": "AUD",
+          "source": "https://www.preqin.com/data/profile/asset/airrobe-pty-ltd/398114",
+          "note": "AUD 1.14 million raised in 2020 led by Investible, with participation from investors including Alberts and Brisbane Angels, per Preqin's company profile; Preqin dates the round to June 2020 while Caplight records a seed round on 12 October 2020, so no exact date is encoded.",
+          "lead_investors": [
+            "Investible"
+          ],
+          "participants": [
+            "Alberts",
+            "Brisbane Angels"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Melbourne circular fashion company founded in 2018 and led by founder and CEO Hannon Comazzetto, per akta's company profile.",
+          "source": "https://akta.pro/company-profiles/0002b9s/airrobe",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "A circular fashion platform whose Circular Wardrobe technology connects fashion brands and their customers to the circular economy, streamlining the buying, selling and renting of pre-loved fashion at and after the point of sale, with an AirRobe for Brands recommerce offering for retailers.",
+          "source": "https://www.linkedin.com/company/airrobe",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AirRobe raised its initial seed round in 2020 led by Investible and a further round of about $1.28 million in 2024 from Access Capital Ventures, Atto Accelerator, Brisbane Angels and Tidal Ventures, per akta's company profile.",
+          "source": "https://akta.pro/company-profiles/0002b9s/airrobe",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "airSlate provides a no-code document workflow automation platform, including electronic signatures, PDF editing and form building; it began as pdfFiller.",
@@ -42027,11 +42325,67 @@
           "value": "airSlate was founded as pdfFiller; the Florida Division of Corporations name history for Airslate, Inc. records a name-change amendment filed 23 January 2019 whose old name was PDFFILLER, INC.",
           "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/NameHistory?aggregateId=forp-f17000005690-bef2a210-d659-453d-9eb9-55cd8f0f516d&entityId=F17000005690&CurrentPage=0&SearchTerm=AIRSIGN%20AIRSHIP%20GROUP%2C%20LLC&InquiryType=EntityName&inquiryDirectionType=CurrentList&SearchNameOrder=AIRSLATE%20F170000056901&ListNameOrder=AIRSIMULATORSERVICES%20P220000275420",
           "reviewed_at": "2026-12-05"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Workflow automation company founded in February 2008 as pdfFiller by Borya Shakhnovich and Vadim Yasinovsky, renamed airSlate in March 2019, per Silicon Valley Invest Club's company profile.",
+          "source": "https://siliconvalleyinvestclub.com/companies/airslate/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "A no-code business process automation and document management platform spanning workflow automation, e-signature (signNow), PDF editing (pdfFiller) and document management products, serving small and mid-sized businesses.",
+          "source": "https://markets.financialcontent.com/times-online/article/accesswire-2022-6-16-airslate-completes-515-million-financing-with-g-squared-uipath-for-125b-valuation?Language=english",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "airSlate serves over 100 million users worldwide, reached a $1.25 billion valuation and unicorn status with its June 2022 financing, and had raised about $185 million in total funding including debt, per TechFundingNews' report of the round.",
+          "source": "https://techfundingnews.com/ukrainian-unicorn-this-workflow-automation-startup-raises-51-5m-at-1-25b-valuation/",
+          "reviewed_at": "2026-12-18"
         }
       ],
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://builtin.com/articles/airslate-raises-40m",
-      "website": "https://www.airslate.com"
+      "website": "https://www.airslate.com",
+      "funding_rounds": [
+        {
+          "id": "airslate-funding-2021",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-01-12",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210112005152/en/airSlate-Announces-80-Million-in-Total-Capital-Raise-from-Morgan-Stanley-Expansion-Capital-General-Catalyst-and-HighSage-Ventures",
+          "note": "$40 million round announced 12 January 2021 led by Morgan Stanley Expansion Capital with General Catalyst and HighSage Ventures participating, taking total capital raised to $80 million, per the company's Business Wire release. No priced round stage is encoded: the release does not label the round's stage, so the stage is encoded as Unknown.",
+          "lead_investors": [
+            "Morgan Stanley Expansion Capital"
+          ],
+          "participants": [
+            "General Catalyst",
+            "HighSage Ventures"
+          ]
+        },
+        {
+          "id": "airslate-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-06-16",
+          "amount": 51500000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/airslate-1b-valuation-51m-round-hiring",
+          "note": "$51.5 million financing round announced 16 June 2022, co-led by G Squared and UiPath (UiPath Ventures) and valuing airSlate at $1.25 billion, per Built In's report of the company's announcement and the company's ACCESSWIRE release; the Series C label follows AlleyWatch's and other trackers' classification of the round.",
+          "lead_investors": [
+            "G Squared"
+          ],
+          "participants": [
+            "UiPath Ventures"
+          ]
+        }
+      ]
     },
     {
       "description": "Airsquire provides AI-powered construction verification software that compares site reality against BIM models and schedules; the company now also brands as Rhovation.",
@@ -42053,9 +42407,46 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Airsquire",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.airsquire.ai/about-us",
-      "website": "https://www.airsquire.ai"
+      "website": "https://www.airsquire.ai",
+      "funding_rounds": [
+        {
+          "id": "airsquire-early-stage-vc-2019",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-03-18",
+          "amount_text": "Undisclosed",
+          "source": "https://pitchbook.com/profiles/company/233626-42",
+          "note": "Early-stage VC round on 18 March 2019 with henQ as investor, amount undisclosed, per PitchBook's funding history; Silicon Canals reported the henQ investment in Q1 2019 as a six-figure capital injection of about half a million euros. No priced round stage is labelled by the sources, so the stage is encoded as Unknown.",
+          "participants": [
+            "henQ"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Singapore construction technology company founded in 2017 by Kyle Tan (CEO), Yanbin Zhong (CTO) and Helen Liu (CPO), with a European subsidiary in the Netherlands, per akta's company profile and the company's own team page.",
+          "source": "https://akta.pro/company-profiles/0009r4u/airsquire",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AirGo, a site progress capture solution that creates 360-degree virtual sites for construction projects, with mobile capture mapped to floor plans and a web dashboard for remote monitoring, time comparison, BIM comparison and reporting, per the company's About page.",
+          "source": "https://www.airsquire.ai/about-us",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Airsquire was accepted into Singapore's IMDA Spark Programme and works with the Building and Construction Authority on virtual TOP inspections, showcasing its 360-degree AI capture with the Singapore Contractors Association at IFAWPCA 2025, per IMDA's profile of the company.",
+          "source": "https://www.imda.gov.sg/resources/blog/blog-articles/2024/02/airsquire-and-invigilo-innovations-in-construction-tech",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Airstack built an API platform for querying and integrating Web3 data across blockchains and decentralised social protocols; it rebranded to Senpi in 2025.",
@@ -42116,8 +42507,58 @@
       "hq_city": "Miami Beach",
       "hq_country": "United States",
       "name": "Airstack",
-      "reviewed_at": "2026-12-05",
-      "source": "https://www.theblock.co/news/deals/2022-10-20-fab-com-founder-jason-goldberg-launches-polygon-backed-web3-project-178545"
+      "reviewed_at": "2026-12-18",
+      "source": "https://www.theblock.co/news/deals/2022-10-20-fab-com-founder-jason-goldberg-launches-polygon-backed-web3-project-178545",
+      "funding_rounds": [
+        {
+          "id": "airstack-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-05-02",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.linkedin.com/company/airstack-xyz",
+          "note": "$4 million seed financing announced 2 May 2024 at Farcon, led by Red Beard Ventures with participation from Superlayer, Polymorphic, Superscrypt, HashedEM, Delta Blockchain Fund, CSP DAO, Primal Capital, Kyber, NGC and Resolute Ventures, per the company's announcement; Airstack had previously raised a $3.85 million pre-seed in 2022 and a $3.9 million pre-seed in 2023.",
+          "lead_investors": [
+            "Red Beard Ventures"
+          ],
+          "participants": [
+            "Superlayer",
+            "Polymorphic",
+            "Superscrypt",
+            "HashedEM",
+            "Delta Blockchain Fund",
+            "CSP DAO",
+            "Primal Capital",
+            "Kyber",
+            "NGC",
+            "Resolute Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Web3 data platform founded in 2022 by Jason Goldberg (CEO), Sarvesh Jain (CTO) and Ignas Peciura (COO), who previously created Airstack's AI blockchain APIs and the Moxie Protocol, per Crowdfund Insider's account of the team's spin-out of Senpi.",
+          "source": "https://www.crowdfundinsider.com/2025/09/251688-ai-wallet-senpi-welcomes-4-million-seed/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "An API platform for querying and integrating Web3 data across blockchains and decentralised social protocols including Farcaster, ENS, Base, Ethereum, Lens, Polygon, Zora, POAP and XMTP, later building AI-powered onchain products and SocialFi experiences on Farcaster.",
+          "source": "https://www.linkedin.com/company/airstack-xyz",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Airstack raised about $11.75 million across its 2022 and 2023 pre-seeds and its May 2024 seed, and in 2025 its founding team spun out Senpi, an AI crypto wallet that raised its own $4 million seed led by Lemniscap and Coinbase Ventures in September 2025.",
+          "source": "https://www.crowdfundinsider.com/2025/09/251688-ai-wallet-senpi-welcomes-4-million-seed/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Airstride, formerly Partner Program AI, is an AI platform that helps B2B companies run and grow partner-led revenue programmes.",
@@ -42131,9 +42572,32 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Airstride",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://pitchbook.com/profiles/company/769736-53",
-      "website": "https://www.airstride.ai"
+      "website": "https://www.airstride.ai",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "London partner-revenue platform founded in 2024 by Hugo Rawlinson, formerly Partner Program AI, per Books of the Channel's guide to AI-native partnerships tools. No priced or disclosed funding round was found in the sources reviewed, so no funding round is encoded; the record is made non-thin through these profile facts.",
+          "source": "https://booksofthechannel.com/ai-native-partnerships-tools",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "A partner relationship management platform for B2B vendors selling through referral partners, resellers and MSPs: partner recruitment and onboarding, a white-labelled partner portal, deal registration, account mapping, training, incentives (tiers, MDF, SPIFs) and automated commission payouts, with Carmen, an always-on AI activation agent, and an MCP server exposing the partner programme inside AI assistants.",
+          "source": "https://attio.com/apps/airstride",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Airstride is offered free for up to three partners with its Elite plan from GBP 10,000 per year for unlimited partners, and integrates with CRMs including HubSpot, Salesforce, Attio, folk, Pipedrive, Dynamics 365 and Zoho, per PCNMobile's pricing and platform review of the company's published plans.",
+          "source": "https://pcnmobile.com/tools/airstride/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Airtable is a cloud collaboration platform that combines a spreadsheet interface with relational-database features for building custom business applications; it was acquired by Bending Spoons in 2026.",
@@ -42155,9 +42619,64 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Airtable",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://en.wikipedia.org/wiki/Airtable",
-      "website": "https://www.airtable.com"
+      "website": "https://www.airtable.com",
+      "funding_rounds": [
+        {
+          "id": "airtable-series-e-2021",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "amount": 270000000,
+          "currency": "USD",
+          "source": "https://en.wikipedia.org/wiki/Airtable",
+          "note": "$270 million Series E in March 2021 led by Greenoaks with participation from WndrCo, Caffeinated Capital, CRV and Thrive Capital, at a valuation of about $5.77 billion, per Wikipedia's account of the company's financing history; no exact announcement day is given, so no date is encoded.",
+          "lead_investors": [
+            "Greenoaks"
+          ],
+          "participants": [
+            "WndrCo",
+            "Caffeinated Capital",
+            "CRV",
+            "Thrive Capital"
+          ]
+        },
+        {
+          "id": "airtable-series-f-2021",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "amount": 735000000,
+          "currency": "USD",
+          "source": "https://en.wikipedia.org/wiki/Airtable",
+          "note": "$735 million Series F in December 2021 led by XN, boosting Airtable's valuation to about $11 billion ($11.7 billion post-money per Bloomberg), per Wikipedia and the company's announcement; secondary trackers differ on the exact December day, so no date is encoded.",
+          "lead_investors": [
+            "XN"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "San Francisco company founded in 2012 by Howie Liu, Andrew Ofstad and Emmett Nicholas, per Wikipedia.",
+          "source": "https://en.wikipedia.org/wiki/Airtable",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "A cloud collaboration platform combining a spreadsheet interface with relational database features, letting teams build collaborative applications for organising work, extended with interfaces, automations and app-building blocks.",
+          "source": "https://en.wikipedia.org/wiki/Airtable",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Airtable raised about $1.36 billion across seven rounds from seed to its December 2021 Series F, reaching a peak valuation of about $11.7 billion, per Multiples' funding history.",
+          "source": "https://multiples.vc/private-comps/airtable",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AIRTEAM Aerial Intelligence provides drone-based roof and building inspection software that turns aerial imagery into measurements, 3D models and condition reports for roofers, insurers and property managers.",
@@ -42171,9 +42690,44 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "AIRTEAM Aerial Intelligence",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.cbinsights.com/company/airteam1",
-      "website": "https://www.airteam.ai"
+      "website": "https://www.airteam.ai",
+      "funding_rounds": [
+        {
+          "id": "airteam-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-01-29",
+          "amount": 2700000,
+          "currency": "USD",
+          "source": "https://www.linkedin.com/company/airteamaerialintelligence",
+          "note": "$2.7 million seed round on 29 January 2024, per LinkedIn's funding data for the company; akta's profile confirms a $2.7 million round in January 2024 within about $5.4 million raised across five disclosed rounds. No lead investor is named in the sources, so none is encoded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Berlin drone software company founded by Thomas Bücheler (born Gorski), its founder and CEO and managing director of AIRTEAM Aerial Intelligence GmbH, registered in Berlin in November 2018, per ensun's interview with Bücheler and Implisense's company register profile.",
+          "source": "https://ensun.io/en/blog/expert-outlooks/expert-opinions-the-future-of-construction-drone-mapping",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "The Airteam Fusion Platform: cloud software that converts drone-captured imagery into precise 3D building models, measurements and planning data using computer vision and photogrammetry, automatically recognising roof and facade surfaces and outputting DIN-compliant geometric data for roofers, solar installers and contractors.",
+          "source": "https://akta.pro/company-profiles/0002c8s/airteam-aerial-intelligence",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Airteam reports more than 5,000 active tradesman customers and over 70,000 projects completed, with a team of more than 35 people, and has raised about $6.36 million in total per PitchBook, including backing from IBB Ventures and accelerator programmes including German Accelerator.",
+          "source": "https://akta.pro/company-profiles/0002c8s/airteam-aerial-intelligence",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Airtime was a social video-chat service that let groups of friends watch videos and listen to music together in real time.",
