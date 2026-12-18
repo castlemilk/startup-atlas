@@ -808,6 +808,14 @@ class SeedTests(unittest.TestCase):
             ['Facebook, Inc.'])
         self.assertNotIn(
             'website_history', entities['startup:meta-platforms'])
+        # Braze's former name (#68): the company's own article
+        # ("A Braze New World", 7 Dec 2017) records that Appboy
+        # was renamed Braze, officially as of 16 Nov 2017 — no
+        # former website is asserted.
+        self.assertEqual(
+            entities['startup:braze']['former_names'],
+            ['Appboy'])
+        self.assertNotIn('website_history', entities['startup:braze'])
         with_external = [e for e in entities.values()
                          if e.get('external_ids')]
         self.assertGreater(len(with_external), 250)
