@@ -111476,10 +111476,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-18T16:40:10Z",
+      "decision_note": "Checked queue evidence (StartX companies listing) and the lead website joinriff.com: the domain now serves Vegastars Casino, an unrelated online-gambling site (page crawled 2026-12-05), not the StartX company Riff. Approving would import a repurposed gambling domain, so the lead is rejected as-is.",
       "evidence_fingerprint": "e9ece2de2894932d649e1fd610eb764124658cd2f44985957f1335e249395f8a",
       "mentions": {
         "partners": [
