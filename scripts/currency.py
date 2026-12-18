@@ -91,6 +91,8 @@ _NUMBER = r"(?:[0-9]{1,3}(?:,[0-9]{3})+(?:\.[0-9]+)?|[0-9]+(?:\.[0-9]+)?)"
 SPACED_US_DOLLAR_MARKER = r"(?-i:US) +\$"
 _MARKER = rf"(?:{SPACED_US_DOLLAR_MARKER}|A\$|AU\$|US\$|USD\$|S\$|SG\$|NZ\$|C\$|CA\$|HK\$|[€£¥₹\$]|USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)"
 _TRAILING_CODE = re.compile(r"^\s+(USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)\b", re.I)
+_TRAILING_PAREN_CODE = re.compile(
+    r"^\s*\(\s*(USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)\s*\)", re.I)
 _QUAL = r"(?:~|approx(?:imately)?|about|around|roughly|over|more than|at least|above|exceeding|up to|less than|under|below|at most)"
 _MAG = r"(?:thousand|million|billion|[mM][nN]|[bB][nN]|[kKmMbB])"
 _WORDCUR = r"(?:dollars?|euros?|pounds?|yen|yuan|renminbi|rupees?)"
@@ -138,12 +140,33 @@ def _parse_single(text):
             # An explicit contradiction is not a bare dollar to resolve from HQ.
             currency = None
             conflict = True
+    bare_dollar = marker == "$"
+    if not conflict:
+        # An explicit trailing code is source evidence, not context
+        # (#1885): "$26.4M (USD)" and "$10 million AUD" state their
+        # currency outright, so a bare "$" carrying one is explicit —
+        # never an HQ-country assumption — and a code that contradicts
+        # an explicit marker or currency word is a conflict, exactly
+        # like the spaced-US case above.
+        rest = cleaned[match.end():]
+        suffix = _TRAILING_PAREN_CODE.match(rest) or _TRAILING_CODE.match(rest)
+        if suffix:
+            trailing = suffix[1].upper()
+            if bare_dollar and currency is None:
+                currency = trailing
+                bare_dollar = False
+            elif currency is not None and currency != trailing:
+                currency = None
+                conflict = True
+            if wordcur and WORD_CURRENCIES[wordcur.lower()] != trailing:
+                currency = None
+                conflict = True
     number = float(match.group("num").replace(",", ""))
     value = number * _magnitude_factor(match.group("mag"))
     qual = match.group("qual")
     qualifier = QUALIFIERS[qual.lower().rstrip(".")] if qual else None
     return {"currency": currency, "value": value, "qualifier": qualifier,
-            "bare_dollar": marker == "$", "spaced_us": spaced_us, "conflict": conflict}
+            "bare_dollar": bare_dollar, "spaced_us": spaced_us, "conflict": conflict}
 
 
 def _resolve_bare_dollar(parsed, context_country):

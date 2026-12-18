@@ -1283,8 +1283,19 @@ def _extract_draft_investors(item, investors):
     """
     if not investors:
         return [], []
+    # Single-word names match only in their exact capitalised form
+    # (#1885): case-insensitive matching read the common noun "arm"
+    # in "Teachers' Venture Growth, the late-stage venture and growth
+    # investment arm of Ontario Teachers' Pension Plan" as the
+    # investor Arm, stamping it as a Series D lead the source never
+    # named. Proper nouns are capitalised in source prose, so a
+    # lowercase single word is grammar, not a firm — the same rule
+    # #1441 applies to common-word startup names. Multi-word names
+    # stay case-insensitive: a lowercase multi-word phrase is not
+    # ordinary prose.
     patterns = [(canonical, re.compile(
-        r"(?<!\w)" + re.escape(canonical) + r"(?!\w)", re.I))
+        r"(?<!\w)" + re.escape(canonical) + r"(?!\w)",
+        0 if len(canonical.split()) == 1 else re.I))
         for canonical in investors.values()]
     texts = [item.get("title") or ""]
     for excerpts in (item.get("evidence") or {}).values():
@@ -1555,7 +1566,82 @@ def _hq_countries(data_dir):
             if startup.get("name") and startup.get("hq_country")}
 
 
-def _draft_currency(mention_text, normalised, hq_country=None):
+_EXPLICIT_MARKER_CURRENCIES = {
+    "A$": "AUD", "AU$": "AUD", "US$": "USD", "USD$": "USD",
+    "S$": "SGD", "SG$": "SGD", "NZ$": "NZD", "C$": "CAD",
+    "CA$": "CAD", "HK$": "HKD", "€": "EUR", "£": "GBP",
+}
+_EXPLICIT_CODE = r"(?:USD|AUD|EUR|GBP|JPY|SGD|CAD|NZD|HKD|CNY|INR)"
+_AMOUNT_MAGNITUDES = {
+    "k": 1e3, "thousand": 1e3, "m": 1e6, "mn": 1e6, "million": 1e6,
+    "b": 1e9, "bn": 1e9, "billion": 1e9,
+}
+_AMOUNT_CORE = (r"(?P<num>\d[\d,]*(?:\.\d+)?)\s*"
+                r"(?P<mag>thousand|million|billion|mn|bn|[kmb])?")
+
+
+def _candidate_amount_value(match):
+    value = float(match.group("num").replace(",", ""))
+    mag = match.group("mag")
+    if mag:
+        value *= _AMOUNT_MAGNITUDES[mag.lower()]
+    return value
+
+
+def _explicit_currency_for_value(item, value):
+    """Explicit currency the article itself states for this amount (#1885).
+
+    The draft amount is chosen because its mention appears in the
+    title, but titles often carry a bare "$" while the article body
+    states the currency explicitly for the same figure — Fluency's
+    headline "$1.5 million" against its own "raised A$1.5 million",
+    Fleet Space's "$26.4M (USD)" against an Australia-HQ assumption
+    of AUD. Every text the crawl kept for the item (title, evidence
+    excerpts, mention strings and their contexts) is searched for an
+    explicit marker, trailing code (bare or parenthesised) or leading
+    code bound to the same amount value. One distinct currency wins;
+    conflicting explicit statements yield None, so nothing is guessed.
+    """
+    if type(value) not in (int, float) or not value:
+        return None
+    texts = [item.get("title") or ""]
+    for mention in item.get("amount_mentions", []):
+        texts.append(mention.get("mention") or "")
+        texts.append(mention.get("context") or "")
+    for excerpts in (item.get("evidence") or {}).values():
+        for excerpt in excerpts:
+            if excerpt.get("text"):
+                texts.append(excerpt["text"])
+    marker_re = re.compile(
+        r"(?P<marker>A\$|AU\$|US\$|USD\$|S\$|SG\$|NZ\$|C\$|CA\$|HK\$"
+        r"|[€£])\s*" + _AMOUNT_CORE, re.I)
+    trailing_re = re.compile(
+        r"\$\s*" + _AMOUNT_CORE +
+        r"\s*(?:\(\s*(?P<paren>" + _EXPLICIT_CODE + r")\s*\)"
+        r"|\b(?P<plain>" + _EXPLICIT_CODE + r")\b)", re.I)
+    leading_re = re.compile(
+        r"\b(?P<code>" + _EXPLICIT_CODE + r")\s*\$?\s*" + _AMOUNT_CORE,
+        re.I)
+    found = set()
+    for text in texts:
+        if not text:
+            continue
+        for match in marker_re.finditer(text):
+            if _candidate_amount_value(match) == value:
+                found.add(_EXPLICIT_MARKER_CURRENCIES[
+                    match.group("marker").upper()])
+        for match in trailing_re.finditer(text):
+            if _candidate_amount_value(match) == value:
+                found.add((match.group("paren")
+                           or match.group("plain")).upper())
+        for match in leading_re.finditer(text):
+            if _candidate_amount_value(match) == value:
+                found.add(match.group("code").upper())
+    return next(iter(found)) if len(found) == 1 else None
+
+
+def _draft_currency(mention_text, normalised, hq_country=None,
+                    explicit_currency=None):
     """(currency, currency_basis) for a draft amount (#1732).
 
     An explicit marker's currency stands as parsed. A bare "$" — which
@@ -1563,10 +1649,16 @@ def _draft_currency(mention_text, normalised, hq_country=None):
     country — is resolved here from the recorded HQ country per
     docs/CURRENCY.md, with the assumption written on the draft; when
     the HQ country cannot resolve it the draft says so explicitly
-    instead of carrying a silent null.
+    instead of carrying a silent null. An explicit currency the
+    article states for the same amount anywhere in its text (#1885,
+    ``explicit_currency``) overrides any HQ-country assumption: the
+    source's own words outrank the firm's headquarters.
     """
     normalised = normalised or {}
     currency = normalised.get("currency")
+    if explicit_currency and (not currency
+                              or normalised.get("assumption")):
+        return explicit_currency, None
     if currency:
         assumption = normalised.get("assumption")
         return currency, f"assumed: {assumption}" if assumption else None
@@ -1683,7 +1775,8 @@ def _draft_round(item, investors=None, hq_country=None):
         # Resolve a bare "$" only after the split-total check, which
         # compares normalised currencies as the crawl parsed them.
         amount["currency"], amount["currency_basis"] = _draft_currency(
-            text, normalised, hq_country)
+            text, normalised, hq_country,
+            _explicit_currency_for_value(item, value))
         break
     if amount is None:
         return None
@@ -2046,7 +2139,8 @@ def _draft_value(item, mention, event, approximate, hq_country=None):
             ticker = ticker_match.group(2)
     date, date_basis = _draft_date(item, stage, mention.get("mention"))
     currency, currency_basis = _draft_currency(
-        mention.get("mention"), normalised, hq_country)
+        mention.get("mention"), normalised, hq_country,
+        _explicit_currency_for_value(item, normalised.get("value")))
     draft = {
         "startup": item.get("startup") or "",
         "amount": normalised.get("value"),
