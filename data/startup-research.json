@@ -33417,9 +33417,46 @@
       ],
       "hq_country": "Australia",
       "name": "Adatree",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://startupscaleup.com.au/directory-all/",
-      "website": "https://adatree.com.au/"
+      "website": "https://adatree.com.au/",
+      "funding_rounds": [
+        {
+          "id": "adatree-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "$1.2 million",
+          "source": "https://adatree.com.au/tag/business/",
+          "note": "Seed round of $1.2m closed by Adatree, announced on the company's own site in 2021 as nearly three-times oversubscribed, with Tyro Payments co-founder Peter Haig and Kerry Roxburgh joining as investors. The amount is kept as amount_text: the source uses a bare '$' for an Australian company, so the currency is not resolved to USD or AUD, and database totals conflict (CB Insights about $920k total raised, PitchBook $2.7m), so no cumulative total is encoded. A second round closed 28 Sep 2022 was announced as raising significantly more than the seed but with no amount disclosed in any source, so it is deliberately NOT encoded; the Fat Zebra acquisition (completed Dec 2023, announced Feb 2024) was also unpriced.",
+          "participants": [
+            "Peter Haig",
+            "Kerry Roxburgh"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Adatree was co-founded in 2019 by former Tyro Payments and Volt Bank employees Jill Berry (co-founder and CEO) and Shane Doolan. No priced round beyond its $1.2m seed is encoded: its September 2022 second round disclosed no amount, and database cumulative totals conflict.",
+          "source": "https://australianfintech.com.au/multi-award-winning-fintech-adatree-successfully-closes-second-funding-round/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "ACCC-accredited Consumer Data Right (CDR) data recipient and intermediary providing turnkey access to regulated, consented data sharing across Open Banking and expanding Open Energy use cases, including the Adatree Exchange, described as the world's first Open Data marketplace.",
+          "source": "https://www.fatzebra.com/blog/fat-zebra-steps-into-open-banking-with-adatree-acquisition",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its acquisition by Fat Zebra (completed December 2023) Adatree was connected to 114 data sources covering 99.73% of the household banking market share, and its 2022 raise release reported triple-digit percentage year-on-year growth since 2019.",
+          "source": "https://www.fatzebra.com/blog/fat-zebra-steps-into-open-banking-with-adatree-acquisition",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AI audio platform that converted written articles into narrated audio briefings for publishers (originally Ad Auris); acquired by Landbase in August 2025.",
@@ -33441,8 +33478,31 @@
       "hq_city": "Vancouver",
       "hq_country": "Canada",
       "name": "Adauris",
-      "reviewed_at": "2026-12-05",
-      "source": "https://f.inc/portfolio"
+      "reviewed_at": "2026-12-18",
+      "source": "https://f.inc/portfolio",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vancouver company founded by Logan Underwood (CEO), Tina Haertel (COO) and Varun Sharma, originally as Ad Auris. No priced venture round is encoded: the only priced support verified is Morgan Stanley Inclusive Ventures Lab's programme-standard $250,000 cohort investment in September 2023 (an accelerator investment, not a company-specific priced round announcement), and all other figures are conflicting aggregator or cumulative claims ($250k-$2m+) with no primary announcement, so none is treated as a verifiable priced round.",
+          "source": "https://www.adauris.ai/blog-posts/morgan-stanley-expands-global-inclusive-ventures-lab",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI audio platform (Ad Auris) that converts written articles into customised, podcast-like narrated audio for publishers, bloggers and writers, distributed via Spotify and Apple Podcasts; its consumer product Ad Auris Play let users choose articles to listen to.",
+          "source": "https://welcome.adauris.ai/post/an-audio-narration-option-for-publishers-and-listeners",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Publisher partners named by the company include The Conversation, The Nevada Independent and La Noticia; Adauris was acquired by Landbase in August 2025 for undisclosed terms, in coverage described largely as an acquihire, with its signal infrastructure reported to generate content achieving more than 10 million impressions per month.",
+          "source": "https://siliconangle.com/2025/08/14/ai-startup-landbase-buys-ai-startup-adauris-enhance-inbound-go-market-automation/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AI compliance platform that reviews financial-services marketing content against FCA and other regulatory rules before publication.",
@@ -33464,9 +33524,73 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Adclear",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://outwardvc.com/portfolio/",
-      "website": "https://adclear.ai"
+      "website": "https://adclear.ai",
+      "funding_rounds": [
+        {
+          "id": "adclear-pre-seed-2025",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-01-23",
+          "amount": 510000,
+          "currency": "GBP",
+          "source": "https://haatch.com/latest-news/backing-the-future-of-fintech-compliance-our-investment-in-adclear",
+          "note": "Pre-seed round of GBP 510,000 led by Haatch, announced 23 Jan 2025, with Force Over Mass Capital and Founders Capital participating; one outlet rounded the figure to GBP 500,000, and the precise investor-sourced GBP 510,000 is encoded. The amount is encoded in its sourced pound sterling currency.",
+          "lead_investors": [
+            "Haatch"
+          ],
+          "participants": [
+            "Force Over Mass Capital",
+            "Founders Capital"
+          ]
+        },
+        {
+          "id": "adclear-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-11-13",
+          "amount": 2100000,
+          "currency": "GBP",
+          "source": "https://haatch.com/latest-news/adclear-raises-ps2-1m-to-redefine-financial-promotions-compliance-with-ai",
+          "note": "Seed round of GBP 2.1m led by Outward VC, announced 13 Nov 2025, with AFG Partners, Tenity, Haatch, Force Over Mass Capital, Dan Cobley and Keith Grose participating; the EUR 2.4m and $2.75m figures in other headlines are conversions of the same round, not separate rounds. The amount is encoded in its sourced pound sterling currency.",
+          "lead_investors": [
+            "Outward VC"
+          ],
+          "participants": [
+            "AFG Partners",
+            "Tenity",
+            "Haatch",
+            "Force Over Mass Capital",
+            "Dan Cobley",
+            "Keith Grose",
+            "Ventures Together"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "London company founded in 2024 by Doni Hoti (CEO), Joe Jordan (CCO) and Cameron Ward.",
+          "source": "https://haatch.com/latest-news/adclear-raises-ps2-1m-to-redefine-financial-promotions-compliance-with-ai",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI-powered financial promotions compliance platform that automates checks on social posts, ad campaigns, website content, emails and product screens against FCA, ASA and other regulatory requirements, with an auditable trail.",
+          "source": "https://haatch.com/latest-news/adclear-raises-ps2-1m-to-redefine-financial-promotions-compliance-with-ai",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adclear is trusted by Lloyds Banking Group, PensionBee, Plum, Yonder, InvestEngine, ActivTrades and Trade Nation; it reported ARR up 10x since its January 2025 pre-seed, review times reduced by 88% on average, and a team of 8 at its November 2025 seed raise.",
+          "source": "https://ffnews.com/news/fintech-heavyweights-back-adclear-in-2-75m-round-to-bring-ai-to-financial-promotions-compliance",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Wealth-management technology platform giving advisers and family offices portfolio data aggregation, analytics and reporting across complex assets.",
@@ -33484,9 +33608,130 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Addepar",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.8vc.com/companies",
-      "website": "https://www.addepar.com"
+      "website": "https://www.addepar.com",
+      "funding_rounds": [
+        {
+          "id": "addepar-series-c-2014",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-05-13",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://addepar.com/blog/addepar-raises-usd50m-in-series-c-financing",
+          "note": "$50m Series C financing announced 13 May 2014 by the company, co-led by David O. Sacks and Valor Equity Partners, with Formation 8 Partners, Stanley Druckenmiller and Harrison LeFrak participating. Earlier funding is NOT itemised: the company said only that it had raised about $16m cumulatively before this round (a 2010 Series A and a 2011 round whose stage label and amount conflict across databases), so no earlier round is encoded.",
+          "lead_investors": [
+            "David O. Sacks",
+            "Valor Equity Partners"
+          ],
+          "participants": [
+            "Formation 8 Partners",
+            "Stanley Druckenmiller",
+            "Harrison LeFrak"
+          ]
+        },
+        {
+          "id": "addepar-series-d-2017",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2017-06-08",
+          "amount": 140000000,
+          "currency": "USD",
+          "source": "https://addepar.com/blog/addepar-raises-usd140-million-to-build-first-unified-platform-for-the-financial-world",
+          "note": "$140m Series D round announced 8 Jun 2017 by the company, co-led by Valor Equity Partners, 8VC and Harald McPike; some databases relabel this round 'Growth', but the company calls it Series D and that spelling is encoded.",
+          "lead_investors": [
+            "Valor Equity Partners",
+            "8VC",
+            "Harald McPike"
+          ]
+        },
+        {
+          "id": "addepar-westcap-2020",
+          "stage": "Unknown",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-03-19",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/addepar-announces-40-million-in-new-financing-301026637.html",
+          "note": "$40m in new financing from WestCap Group announced 19 Mar 2020 via PR Newswire; the release names no stage, so the stage is encoded as Unknown. Conflict flagged: some coverage of the November 2020 Series E suggests this $40m may form part of that round's arithmetic, while funding databases treat it as a separate round; it is encoded once, as this separate announced financing, and must not be summed with the Series E without that caveat.",
+          "lead_investors": [
+            "WestCap Group"
+          ]
+        },
+        {
+          "id": "addepar-series-e-2020",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2020-11-18",
+          "amount": 117000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/addepar-raises-117m-in-series-e-funding-301176167.html",
+          "note": "$117m Series E round led by WestCap Group, announced 18 Nov 2020 via PR Newswire, with 8VC and Sway Ventures participating; the release's statement that total funding reached approximately $325m is a cumulative figure noted here rather than encoded as a round.",
+          "lead_investors": [
+            "WestCap Group"
+          ],
+          "participants": [
+            "8VC",
+            "Sway Ventures"
+          ]
+        },
+        {
+          "id": "addepar-series-f-2021",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2021-06-15",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/addepar-announces-150m-investment-by-d1-capital-partners-exceeding-2b-valuation-301312488.html",
+          "note": "$150m Series F investment by D1 Capital Partners announced 15 Jun 2021 via PR Newswire, at a $2bn pre-money valuation; SEC-derived listings give $166.3m as the Form D amount sold for this round, a filing total that conflicts with the company-announced $150m and is NOT encoded as a separate round.",
+          "lead_investors": [
+            "D1 Capital Partners"
+          ]
+        },
+        {
+          "id": "addepar-series-g-2025",
+          "stage": "Series G",
+          "stage_normalised": "Series G",
+          "announced_on": "2025-05-13",
+          "amount": 230000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/addepar-raises-230-million-at-3-25-billion-valuation-in-series-g-investment-round-302453178.html",
+          "note": "$230m Series G round co-led by Vitruvian Partners and WestCap, announced 13 May 2025 via PR Newswire at a $3.25bn valuation, with 8VC, Valor Equity Partners and EDBI participating; earlier January 2025 press reports of $250m were superseded by the confirmed $230m and are NOT encoded. Addepar remains private; no IPO round exists.",
+          "lead_investors": [
+            "Vitruvian Partners",
+            "WestCap"
+          ],
+          "participants": [
+            "8VC",
+            "Valor Equity Partners",
+            "EDBI"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2009 by Joe Lonsdale, who remains Chairman of the Board and is a General Partner at 8VC; the company was founded in response to the 2008 global financial crisis.",
+          "source": "https://www.prnewswire.com/news-releases/addepar-raises-117m-in-series-e-funding-301176167.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Wealth-management technology and data platform specialising in data aggregation, analytics and reporting for complex investment portfolios, aggregating portfolio, market and client data for family offices, RIAs, private banks and institutional investors.",
+          "source": "https://www.prnewswire.com/news-releases/addepar-announces-150m-investment-by-d1-capital-partners-exceeding-2b-valuation-301312488.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its May 2025 Series G, clients used Addepar to manage and advise on more than $7 trillion in assets (up from $5 trillion a year earlier), adding over $25bn in new assets on average each week, serving more than 1,200 client firms across more than 50 countries.",
+          "source": "https://www.prnewswire.com/news-releases/addepar-raises-230-million-at-3-25-billion-valuation-in-series-g-investment-round-302453178.html",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Colombian buy-now-pay-later and digital banking platform offering point-of-sale credit and financial services across Latin America.",
@@ -33508,9 +33753,253 @@
       "hq_city": "Bogotá",
       "hq_country": "Colombia",
       "name": "Addi",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://addi.com"
+      "website": "https://addi.com",
+      "funding_rounds": [
+        {
+          "id": "addi-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 3800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/06/11/colombian-point-of-sale-lender-addi-nabs-12-5-million-from-andreessen-horowitz/",
+          "note": "Seed funding of $3.8m raised from September 2018 around incorporation, as broken out by TechCrunch ($2.3m initial plus a $1.5m internal round, reported as one $3.8m seed total and corroborated by LAVCA); the components are NOT encoded as separate rounds. Backers included Monashees, Andreessen Horowitz and Village Global.",
+          "participants": [
+            "Monashees",
+            "Andreessen Horowitz",
+            "Village Global"
+          ]
+        },
+        {
+          "id": "addi-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-06-11",
+          "amount": 12500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/06/11/colombian-point-of-sale-lender-addi-nabs-12-5-million-from-andreessen-horowitz/",
+          "note": "$12.5m Series A round led by Andreessen Horowitz, raised in April 2019 and announced 11 Jun 2019 by TechCrunch, with Monashees, Village Global and Sinai VC participating; one outlet reported $12.6m, and the primary $12.5m figure is encoded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Monashees",
+            "Village Global",
+            "Sinai VC"
+          ]
+        },
+        {
+          "id": "addi-series-a-extension-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-06-09",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://rss.globenewswire.com/news-release/2020/06/09/2045662/0/en/Colombian-Point-of-Sale-Financing-Platform-ADDI-Raises-15-Million-Series-A-extension.html",
+          "note": "$15m Series A extension led by Quona Capital, announced 9 Jun 2020 in the company's GlobeNewswire release, with Andreessen Horowitz, Monashees, S7 Ventures, Foundation Capital and Tom Stafford participating; the release states cumulative funding reached nearly $32m, a cumulative figure noted here rather than encoded as a round.",
+          "lead_investors": [
+            "Quona Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Monashees",
+            "S7 Ventures",
+            "Foundation Capital",
+            "Tom Stafford"
+          ]
+        },
+        {
+          "id": "addi-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-05-26",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://rss.globenewswire.com/news-release/2021/05/26/2236172/0/en/ADDI-Latin-America-s-leading-Buy-Now-Pay-Later-BNPL-Company-raises-65mm-in-new-funding-to-fund-growth-in-Colombia-and-Brazil.html",
+          "note": "$35m Series B equity round led by Union Square Ventures' Opportunity Fund, announced 26 May 2021 in the company's GlobeNewswire release, with 8VC, Citius Capital, Endeavor Catalyst, Marathon Fund, Andreessen Horowitz, Foundation Capital, Monashees and Quona Capital participating. The release's $65m headline combines this equity with $30m of debt from Architect Capital, which is encoded separately as a Debt round, NOT as part of this round.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "8VC",
+            "Citius Capital",
+            "Endeavor Catalyst",
+            "Marathon Fund",
+            "Andreessen Horowitz",
+            "Foundation Capital",
+            "Monashees",
+            "Quona Capital"
+          ]
+        },
+        {
+          "id": "addi-debt-2021",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2021-05-26",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://rss.globenewswire.com/news-release/2021/05/26/2236172/0/en/ADDI-Latin-America-s-leading-Buy-Now-Pay-Later-BNPL-Company-raises-65mm-in-new-funding-to-fund-growth-in-Colombia-and-Brazil.html",
+          "note": "$30m in debt funding from Architect Capital, announced 26 May 2021 alongside the Series B equity round in the same company release; encoded separately as Debt, not added to the equity round amount.",
+          "lead_investors": [
+            "Architect Capital"
+          ]
+        },
+        {
+          "id": "addi-series-b-extension-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-09-08",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/09/08/addi-raises-75m-to-advance-buy-now-pay-later-in-latam-nearly-triples-valuation/",
+          "note": "$75m Series B extension led by Greycroft, announced 8 Sep 2021 by TechCrunch, with GGV Capital, Citius Capital, Intersection Growth Partners, Union Square Ventures, Andreessen Horowitz, Endeavor Catalyst, Foundation Capital, Monashees and Quona Capital participating. TechCrunch's statements that the round total reached $140m and total raised reached $220m are cumulative figures that conflate the May 2021 debt tranche, noted here rather than encoded as round amounts.",
+          "lead_investors": [
+            "Greycroft"
+          ],
+          "participants": [
+            "GGV Capital",
+            "Citius Capital",
+            "Intersection Growth Partners",
+            "Union Square Ventures",
+            "Andreessen Horowitz",
+            "Endeavor Catalyst",
+            "Foundation Capital",
+            "Monashees",
+            "Quona Capital"
+          ]
+        },
+        {
+          "id": "addi-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-12-20",
+          "amount": 80000000,
+          "currency": "USD",
+          "source": "https://texxr.com/974170/addi-raises-80m-equity-125m-debt-700m",
+          "note": "$80m Series C equity round co-led by SoftBank Latin America Fund and GIC, announced 20 Dec 2021 at a $700m valuation, with Andreessen Horowitz, Union Square Ventures, Monashees and GGV Capital participating; January 2022 coverage rounding the combined raise to '$200m of debt and equity' is a combined figure, NOT encoded — the sourced split is $80m equity plus $125m debt, the debt encoded separately.",
+          "lead_investors": [
+            "SoftBank Latin America Fund",
+            "GIC"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Union Square Ventures",
+            "Monashees",
+            "GGV Capital"
+          ]
+        },
+        {
+          "id": "addi-debt-2021-dec",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2021-12-20",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.caplight.com/company/addi-financial-software",
+          "note": "$125m debt facility from Goldman Sachs dated 20 Dec 2021, paired with the Series C equity round above per Caplight's filing-based capital history; encoded only as this debt tranche, not as part of the Series C equity amount.",
+          "lead_investors": [
+            "Goldman Sachs"
+          ]
+        },
+        {
+          "id": "addi-growth-2024",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-03-20",
+          "amount": 36000000,
+          "currency": "USD",
+          "source": "https://contxto.com/en/colombia/colombian-fintech-addi-secures-86m-in-funding-round-led-by-goldman-sachs-and-singapores-gic/",
+          "note": "$36m equity tranche raised 20 Mar 2024 with Andreessen Horowitz, Union Square Ventures and GIC participating, reported by Bloomberg and Contxto; no Series letter was assigned in coverage (databases label it a venture/growth round), so the stage is encoded as Growth. The $86m headline combines this equity with $50m of Goldman Sachs debt, encoded separately.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Union Square Ventures",
+            "GIC"
+          ]
+        },
+        {
+          "id": "addi-debt-2024",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2024-03-20",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://contxto.com/en/colombia/colombian-fintech-addi-secures-86m-in-funding-round-led-by-goldman-sachs-and-singapores-gic/",
+          "note": "$50m debt tranche from Goldman Sachs, announced 20 Mar 2024 as part of the combined $86m raise; encoded separately as Debt, not added to the equity tranche.",
+          "lead_investors": [
+            "Goldman Sachs"
+          ]
+        },
+        {
+          "id": "addi-debt-vpc-2024",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2024-11-19",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20241119803829/en/addi-secures-100-million-credit-facility-from-victory-park-capital/",
+          "note": "$100m credit facility from Victory Park Capital, announced 19 Nov 2024 via Business Wire, to finance credit originations in Colombia; a facility amount, not a cumulative debt total.",
+          "lead_investors": [
+            "Victory Park Capital"
+          ]
+        },
+        {
+          "id": "addi-debt-jpm-2026",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260701615462/en/Addi-Announces-%2485-Million-Series-D-Led-by-Citius-and-Co-led-by-BTG-Pactual",
+          "note": "$150m structured credit facility arranged by J.P. Morgan, closed in April 2026 and disclosed in the company's 1 Jul 2026 Series D release (no exact day given, so no date is encoded); the release's statement that total debt commitments exceeded $680m is a cumulative figure noted here rather than encoded as a round.",
+          "lead_investors": [
+            "J.P. Morgan"
+          ]
+        },
+        {
+          "id": "addi-series-d-2026",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-07-01",
+          "amount": 85000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260701615462/en/Addi-Announces-%2485-Million-Series-D-Led-by-Citius-and-Co-led-by-BTG-Pactual",
+          "note": "$85m Series D equity round led by Citius and co-led by BTG Pactual's Private Capital Growth Strategy, announced 1 Jul 2026 via Business Wire, with GIC, Monashees, Quona Capital, Union Square Ventures and Andreessen Horowitz participating; some secondary coverage says $86m, and the company-announced $85m is encoded.",
+          "lead_investors": [
+            "Citius",
+            "BTG Pactual"
+          ],
+          "participants": [
+            "GIC",
+            "Monashees",
+            "Quona Capital",
+            "Union Square Ventures",
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Bogota company founded in 2018 by Santiago Suarez (CEO), Daniel Vallejo (CFO) and Elmer Ortega (CPO).",
+          "source": "https://rss.globenewswire.com/news-release/2020/06/09/2045662/0/en/Colombian-Point-of-Sale-Financing-Platform-ADDI-Raises-15-Million-Series-A-extension.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Buy-now-pay-later and point-of-sale financing platform presenting consumer loans as instalment plans at checkout, approvable in under 10 minutes, for online, mobile and physical-store merchants across Latin America.",
+          "source": "https://rss.globenewswire.com/news-release/2020/06/09/2045662/0/en/Colombian-Point-of-Sale-Financing-Platform-ADDI-Raises-15-Million-Series-A-extension.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By March 2024 Addi reported 2 million clients since inception, client growth of 60% in 2023 and more than 13,500 retailers using its system (up from about 1,000 in 2021), with COP 1.6 trillion (about $413m) in affiliated-store sales in 2023; by its July 2026 Series D it reported more than 5.5 million customers and 76,000 merchant partners.",
+          "source": "https://contxto.com/en/colombia/colombian-fintech-addi-secures-86m-in-funding-round-led-by-goldman-sachs-and-singapores-gic/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Generative AI marketing platform (Addlly AI) creating SEO and social content for brands and agencies in Southeast Asia.",
@@ -33528,9 +34017,32 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Addlly",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://techdirectory.sg/companies/addlly",
-      "website": "https://addlly.ai/"
+      "website": "https://addlly.ai/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Singapore company founded in March 2023 by Tina Chopra (co-founder and CEO) and Ronie Ganguly. No priced round is encoded: its January 2024 seed announcement disclosed only a SGD 5m valuation cap (a cap is not an amount raised, and the release's headline and body conflict on currency), and its February-March 2025 seed close disclosed only a cumulative total of over SGD 1.2m raised since inception with investors and round size explicitly undisclosed, so no single-round priced amount is verifiable.",
+          "source": "https://e27.co/addlly-ai-closed-seed-funding-round-to-expand-ai-content-agents-20250314/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Generative AI marketing platform building AI content agents that learn a company's products, strategy and brand guidelines to automate blogs, social media, newsletters and ads in multiple languages for brands and agencies.",
+          "source": "https://e27.co/addlly-ai-closed-seed-funding-round-to-expand-ai-content-agents-20250314/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Addlly reported over 20 clients across Southeast Asia with an average productivity boost of 50%, and through the IMDA AI Sandbox had onboarded more than 23 customers including government agencies, large corporations and SMEs.",
+          "source": "https://e27.co/addlly-ai-closed-seed-funding-round-to-expand-ai-content-agents-20250314/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Mobile programmatic advertising platform (Adelphic) for cross-device audience targeting; acquired by Viant in 2017.",
@@ -33548,8 +34060,79 @@
       "hq_city": "Waltham",
       "hq_country": "United States",
       "name": "Adelphic Mobile",
-      "reviewed_at": "2026-12-05",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-18",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "adelphic-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-03-13",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/03/13/adelphic-launch/",
+          "note": "$2m seed round led by Matrix Partners, announced at the company's public launch on 13 Mar 2012 by TechCrunch.",
+          "lead_investors": [
+            "Matrix Partners"
+          ]
+        },
+        {
+          "id": "adelphic-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-12-04",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/12/04/adelphic-google-ventures/",
+          "note": "$10m Series A round led by Google Ventures (now GV), announced 4 Dec 2012 by TechCrunch, with Matrix Partners participating; the three priced rounds total $23m, reconciling with the total reported at the Series B.",
+          "lead_investors": [
+            "Google Ventures"
+          ],
+          "participants": [
+            "Matrix Partners"
+          ]
+        },
+        {
+          "id": "adelphic-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-12-17",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.adexchanger.com/mobile/adelphic-racks-up-11-million-in-series-b-plans-to-spend-it-on-tech-and-global-expansion/",
+          "note": "$11m Series B round led by Blue Chip Venture Company with Google Ventures and Matrix Partners, announced 17 Dec 2014, bringing total funding to $23m. The Viant/Time Inc. acquisition announced 23 Jan 2017 is NOT encoded: its financial terms were not disclosed in any source found, and an approximately $43m acquisition figure in some secondary material was not verified.",
+          "lead_investors": [
+            "Blue Chip Venture Company"
+          ],
+          "participants": [
+            "Google Ventures",
+            "Matrix Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2010 by former Quattro Wireless executives Jennifer Lum and Changfeng Wang, who had worked together at the network Apple acquired to form iAd.",
+          "source": "https://techcrunch.com/2012/03/13/adelphic-launch/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Mobile demand-side programmatic platform whose Predictive Data Platform and AudienceCube technology use predictive modelling across about 30 signals to identify mobile users by age, gender, time and place for advertisers and publishers.",
+          "source": "https://techcrunch.com/2012/12/04/adelphic-google-ventures/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By December 2012 platform activity was approaching 20 billion transactions with a 22-person team, and by the December 2014 Series B it had 39 employees and agency trading-desk clients including Havas, Publicis Groupe, Horizon Media and Dentsu's Amnet; it was acquired by Viant in 2017 for undisclosed terms.",
+          "source": "https://www.adexchanger.com/mobile/adelphic-racks-up-11-million-in-series-b-plans-to-spend-it-on-tech-and-global-expansion/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Payments and invoicing platform for accounting firms and small businesses, automating invoice chasing and reconciliation.",
@@ -33567,15 +34150,113 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Adfin",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://adfin.com"
+      "website": "https://adfin.com",
+      "funding_rounds": [
+        {
+          "id": "adfin-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-07-05",
+          "amount": 4900000,
+          "currency": "USD",
+          "source": "https://www.indexventures.com/perspectives/adfin-deploys-decades-of-fintech-experience-to-transform-billing-with-49m-in-seed-funding/",
+          "note": "$4.9m seed round co-led by Index Ventures and Visionaries Club, raised in April 2024 and announced at the company's exit from stealth on 5 Jul 2024 by Index Ventures (also reported as EUR 4.5m, the same tranche in euros, not a separate round); some databases reclassify this tranche as Pre-Seed, and it is encoded once, as the Seed the investors announce.",
+          "lead_investors": [
+            "Index Ventures",
+            "Visionaries Club"
+          ],
+          "participants": [
+            "Eugene Danilkis",
+            "Guillaume Pousaz",
+            "David de Picciotto",
+            "Josef Bovet"
+          ]
+        },
+        {
+          "id": "adfin-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 8000000,
+          "currency": "EUR",
+          "source": "https://www.indexventures.com/perspectives/thats-adfin-financial-admin-finished/",
+          "note": "Second seed tranche of EUR 8m from existing investors Index Ventures and Visionaries Club, announced in February 2025 by Index Ventures (no exact day given, so no date is encoded), taking total funding to EUR 12.5m (EUR 4.5m + EUR 8m reconciles); one UK article's loose '$8m' paraphrase is NOT encoded — the sourced currency is euros. The amount is encoded in its sourced euro currency.",
+          "lead_investors": [
+            "Index Ventures",
+            "Visionaries Club"
+          ]
+        },
+        {
+          "id": "adfin-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 18000000,
+          "currency": "USD",
+          "source": "https://www.fintechfutures.com/venture-capital-funding/adfin-raises-18m-series-a",
+          "note": "$18m Series A round led by Index Ventures, announced in May 2026 by FinTech Futures, with Visionaries Club, Stephane Kurgan and Andrey Khusid participating, taking total funding to about $30m (a cumulative figure noted here rather than encoded); a UK report of the same round as GBP 13m is an FX equivalent, not a separate amount.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Visionaries Club",
+            "Stephane Kurgan",
+            "Andrey Khusid"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "London company founded in 2024 by Tom Pope (CEO, who built Tink's payments business before its acquisition by Visa) and Ciprian Diaconasu (CTO, a founding engineer at Mambu).",
+          "source": "https://www.indexventures.com/perspectives/adfin-deploys-decades-of-fintech-experience-to-transform-billing-with-49m-in-seed-funding/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Integrated payments and invoicing platform for accounting firms and small businesses: it sends invoices by email, SMS or WhatsApp, collects by Direct Debit, Open Banking, bank transfer or card, auto-chases with reminders, and syncs and reconciles with Xero and QuickBooks Online.",
+          "source": "https://www.accountingweb.co.uk/tech/tech-pulse/adfin-lands-eu8m-to-fix-broken-business-payment-market",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its February 2025 seed tranche Adfin was already handling payments for hundreds of businesses, with one large accounting practice consolidating four payment tools into Adfin for a 58% cost reduction and 3x more invoices paid on or before their due date; by its Series A, businesses using Adfin saw only 9% of invoices paid late, described as 7x better than the UK average.",
+          "source": "https://www.fintechfutures.com/venture-capital-funding/adfin-raises-18m-series-a",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Social advertising platform for creating and managing Facebook ad campaigns (\"Social advertising. Faster. Easier. Flawless.\").",
       "name": "AdHusky",
-      "reviewed_at": "2026-12-05",
-      "source": "https://startx.com/companies"
+      "reviewed_at": "2026-12-18",
+      "source": "https://startx.com/companies",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "San Francisco company founded in 2012 (formerly humanvest.co), with 1-10 employees per its LinkedIn profile; no individual founder names are disclosed in any press or company source verified, so none are asserted. No priced round is encoded: the only traces are accelerator memberships (StartX in 2013, First Floor Labs in 2014, a Microsoft Ventures Accelerator Seattle class in 2015) and an NSF grantee mention, all unpriced — the $25,000 no-equity gift reported for the Microsoft Ventures class generally was a class-generic figure, not an AdHusky-specific announced raise, so it is NOT encoded.",
+          "source": "https://www.linkedin.com/company/adhusky",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "One-stop, self-service Facebook advertising solution for small and medium business owners who need an effective, easy-to-use and affordable tool to create and manage Facebook ad campaigns.",
+          "source": "https://www.linkedin.com/company/adhusky",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "As of April 2015 AdHusky said it had helped more than 2,000 small business owners reach customers via Facebook, and it won the MediaXChange 2015 award from the Newspaper Association of America and first prize in the WIX app competition in San Francisco in March 2014.",
+          "source": "https://www.linkedin.com/company/adhusky",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Australian legal-technology company (Adieu Legal) whose platform helps separating couples reach collaborative, affordable divorce and financial settlements, now offering AI tools for family law.",
@@ -33588,9 +34269,44 @@
       "hq_city": "Brisbane",
       "hq_country": "Australia",
       "name": "Adieu",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://ventures.uq.edu.au/our-startups",
-      "website": "https://adieu.ai"
+      "website": "https://adieu.ai",
+      "funding_rounds": [
+        {
+          "id": "adieu-grant-2019",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2019-03-13",
+          "amount": 388652,
+          "currency": "AUD",
+          "source": "https://www.industry.gov.au/sites/default/files/2023-02/senate-order-2021-22-financial-year.pdf",
+          "note": "Government grant of AUD 388,652 to Adieu Technologies Pty Ltd under the Australian Government's Accelerating Commercialisation programme (Entrepreneurs' Programme), listed in the Senate Order report with a start date of 13 Mar 2019, to help Adieu commercialise its collaborative divorce product. This is a priced government grant, not equity; no verifiable priced equity (seed) round was found in any press, investor or company source, so no seed amount is encoded. The amount is encoded in Australian dollars, the currency of the Australian Government report."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Australian company presented by Andrew Wight (CEO of Adieu Legal in 2018) and Bill Wight, per a 2019 Impact Academy showcase listing. No priced equity round is encoded: the company's only priced funding verified is an Australian Government Accelerating Commercialisation grant, and no seed raise was found in any press, investor or company source.",
+          "source": "https://getthewordout.com.au/press-release/press-release-pitching-for-a-purpose-and-changing-tomorrow-impact-academys-showcase-and-marketplace-event-21-feb-2019/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Legal-technology platform that originally combined AI with family-law experts in a collaborative-divorce 'consensus accelerator' (with its Lumi chatbot) to help separating couples agree and legally finalise financial and parenting agreements; it now builds AI paralegals for family law firms that source disclosure, prepare disclosure schedules and balance sheets, and complete consent-order documents.",
+          "source": "https://www.alpma.com.au/media-releases/ai-based-divorce-platform-wins-adieu-legal-a-thought-leadership-award/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adieu Legal won the 2018 ALPMA/LexisNexis Thought Leadership Award, with trials bringing the process from first conversation to signed consent orders down to four to six weeks versus a quoted one to three years traditionally; its current profile (Springwood, Queensland, founded 2015, 2-10 employees) claims clients reach initial disclosure in an average of only 7 minutes of contact time.",
+          "source": "https://www.linkedin.com/company/adieuau",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "App advertising platform specialising in retargeting, churn prediction and connected-TV user acquisition for mobile app publishers; acquired by Entravision in 2023, then taken private in a 2025 management buyout.",
@@ -33608,9 +34324,98 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "Adikteev",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://salesdorado.com/prospection-commerciale/prospecter-startups-french-tech/",
-      "website": "https://www.adikteev.com"
+      "website": "https://www.adikteev.com",
+      "funding_rounds": [
+        {
+          "id": "adikteev-pre-seed-2012",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 600000,
+          "currency": "EUR",
+          "source": "https://www.ventechvc.com/stories/success-story-ventech-realizing-7x-return-upon-adikteevs-lbo",
+          "note": "Pre-seed backing of EUR 600,000 from Ventech in 2012, per Ventech's own investor account ('We first backed Adikteev at its pre-seed stage with EUR 600K'), confirmed by a 2018 company release as a first raise with Ventech in 2012; no exact announcement day is given, so no date is encoded. A database conversion listing the same round as $800k is NOT encoded separately. The amount is encoded in its sourced euro currency.",
+          "lead_investors": [
+            "Ventech"
+          ]
+        },
+        {
+          "id": "adikteev-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1100000,
+          "currency": "EUR",
+          "source": "https://globalventuring.com/blog/2017/02/09/adikteev-absorbs-trademob/",
+          "note": "Round of EUR 1.1m raised in October 2014 from ISAI Gestion and Ventech with angels Laurent Asscher and Cyril Vermeulen, per French press summaries and GlobalVenturing's corroboration of $1.4m raised from ISAI, Ventech and angels in 2014 — the USD figure is a conversion of the euro amount, not a second round. Stage labelling conflicts across databases (Seed in round-level records, grouped as Series A by Dealroom); Seed is encoded following the round-level record. The amount is encoded in its sourced euro currency.",
+          "lead_investors": [
+            "ISAI Gestion",
+            "Ventech"
+          ],
+          "participants": [
+            "Laurent Asscher",
+            "Cyril Vermeulen"
+          ]
+        },
+        {
+          "id": "adikteev-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-02-14",
+          "amount": 9700000,
+          "currency": "EUR",
+          "source": "https://techcrunch.com/2018/02/14/adikteev-raises-12-million-for-its-mobile-marketing-platform/",
+          "note": "Series B round led by Ring Capital and BNP Paribas Developpement, announced 14 Feb 2018 by TechCrunch as $12m, with ISAI, Ventech and Laurent Asscher participating; the company's French release gives the same round as EUR 9.7m, and the euro amount is encoded (the $12m is its USD reporting, not a second round). Some databases calling this round 'Series A' conflict with GlobeNewswire, Unquote and AdExchanger, which report Series B. The amount is encoded in its sourced euro currency.",
+          "lead_investors": [
+            "Ring Capital",
+            "BNP Paribas Developpement"
+          ],
+          "participants": [
+            "ISAI",
+            "Ventech",
+            "Laurent Asscher"
+          ]
+        },
+        {
+          "id": "adikteev-secondary-2025",
+          "stage": "Secondary",
+          "stage_normalised": "Secondary",
+          "amount": 30000000,
+          "currency": "EUR",
+          "source": "https://pentagramventures.com/2025/09/29/les-fondateurs-dadikteev-prennent-le-controle/",
+          "note": "Management buy-out in September 2025 in which founders Xavier Mariani and Emilien Eychenne regained a majority stake, with EUR 30m of equity injected by AgilaCapital for a minority stake, per Capital Finance reporting; an HP2 Partners post citing EUR 28m for the Agila investment conflicts and is NOT encoded, and the EUR 60m total operation size is NOT encoded because it includes non-equity financing. This was Adikteev's second MBO (the first, in 2022, was unpriced in sources found and is NOT encoded); no Entravision acquisition in 2023 was verified — sources instead show the founder/Agila MBO path. The amount is encoded in its sourced euro currency.",
+          "lead_investors": [
+            "AgilaCapital"
+          ],
+          "participants": [
+            "Xavier Mariani",
+            "Emilien Eychenne"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Paris company founded in November 2012 by Xavier Mariani (CEO) and Emilien Eychenne, who in the September 2025 management buy-out regained a majority stake in the company they founded.",
+          "source": "https://www.fusacq.com/buzz/le-specialiste-du-marketing-digital-adikteev-leve-97-m-a153425",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Mobile app retargeting and re-engagement platform operating a proprietary demand-side platform with machine-learning churn prediction, helping app publishers re-engage users and grow in-app revenue, and more recently connected-TV user acquisition.",
+          "source": "https://www.linkedin.com/company/adikteev/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By February 2018 Adikteev had worked with 500 clients on 3,000 campaigns with around 100 staff across Paris, Berlin, New York and San Francisco; Ventech reported expected 2025 revenue of $150m and $30m EBITDA, with 98% of sales abroad.",
+          "source": "https://www.ventechvc.com/stories/success-story-ventech-realizing-7x-return-upon-adikteevs-lbo",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Entertainment-technology company (later renamed Incention) that let creator communities co-develop and co-own stories, characters and narrative universes using web3 tooling.",
@@ -33648,8 +34453,46 @@
       "hq_city": "Santa Monica",
       "hq_country": "United States",
       "name": "Adim",
-      "reviewed_at": "2026-12-05",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-18",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "adim-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-06-07",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220607005295/en/Rob-McElhenney-Launches-New-Entertainment-Tech-Company-Adim-Empowering-Creators-to-Own-a-New-Generation-of-Content",
+          "note": "$5m seed round led by Chris Dixon, General Partner at a16z crypto, announced 7 Jun 2022 in the company's Business Wire launch release ('the company raised a $5MM seed round led by Chris Dixon'); no other participants are named in the release, and no later priced round for Adim or its successor Incention was verified — Incention's January 2025 launch coverage says it is backed by a16z crypto but was not disclosing funding, so no further amount is encoded.",
+          "lead_investors": [
+            "a16z crypto"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded in 2022 by Rob McElhenney, Chase Rosenblatt (CEO), Melissa Kaspers, Spencer Marell and Richard Rosenblatt, combining traditional creative development with web3 technology to reward creators with ownership.",
+          "source": "https://www.businesswire.com/news/home/20220607005295/en/Rob-McElhenney-Launches-New-Entertainment-Tech-Company-Adim-Empowering-Creators-to-Own-a-New-Generation-of-Content",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Entertainment platform (renamed Incention) built on Story's IP blockchain that lets IP holders, communities and AI agents co-develop franchises, with programmable licensing, revenue sharing and an AI agent 'Atlas' as creative co-pilot; its first IP is David S. Goyer's sci-fi franchise Emergence.",
+          "source": "https://techcrunch.com/2025/01/28/blade-writer-david-s-goyer-debuts-his-latest-sci-fi-franchise-on-incention-a-new-platform-built-on-story-blockchain/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adim's original model selected about 100 creators per cohort for virtual writers' rooms, awarding 'Core Character' NFTs conveying a share of the co-created IP, and its first short film Cammy & Mike was selected to premiere at the 2024 Austin Film Festival before the pivot to Incention, whose team was reported at six people at its January 2025 launch.",
+          "source": "https://gamesbeat.com/incention-bridges-hollywood-and-ai-with-debut-project-by-david-s-goyer-on-story-platform/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AI route-optimisation platform (Adiona Tech) helping fleet operators cut delivery costs, miles and emissions through machine-learning logistics planning.",
