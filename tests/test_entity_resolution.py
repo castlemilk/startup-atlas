@@ -650,6 +650,13 @@ class SeedTests(unittest.TestCase):
             entities['startup:doordash']['former_names'],
             ['Palo Alto Delivery Inc.'])
         self.assertNotIn('website_history', entities['startup:doordash'])
+        # dbt Labs' former name (#68): the company's own post of
+        # 30 June 2021 announced 'Goodbye Fishtown Analytics, Hello
+        # dbt Labs!' — no former website is asserted.
+        self.assertEqual(
+            entities['startup:dbt-labs']['former_names'],
+            ['Fishtown Analytics'])
+        self.assertNotIn('website_history', entities['startup:dbt-labs'])
         # UiPath's former name (#68): the Széchenyi Funds history of
         # Romania's first unicorn states DeskOver was renamed UiPath
         # in 2015 — no former website is asserted.
