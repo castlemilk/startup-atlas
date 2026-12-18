@@ -21,7 +21,12 @@ test('SQLite WASM searches the graph and preserves sourced startup records',asyn
     // that only mention Airtree through connections.
     assert.match(searchGraph(db,'airtree')[0].name,/^Airtree/);
     assert.equal(searchGraph(db,'airwallex')[0].name,'Airwallex');
-    assert.ok(searchGraph(db,'series h').some(x=>x.name==='Airwallex'));
+    // 'series h' matches every entity whose round context mentions a
+    // Series H round; tier-5 results rank alphabetically, so corpus
+    // growth pushes Airwallex past the default limit of 100 (rank 99 on
+    // 9db6c603, 102 after slice CP). Ask for a wider page: the assertion
+    // is that the context search finds Airwallex at all, not its rank.
+    assert.ok(searchGraph(db,'series h',500).some(x=>x.name==='Airwallex'));
     assert.ok(searchGraph(db,'Melanie Perkins').some(x=>x.kind==='person'));
     assert.ok(searchGraph(db,'Melanie Perkins').some(x=>x.id==='startup:canva'));
     assert.ok(searchGraph(db,'Startmate Accelerator').some(x=>x.kind==='programme'));
