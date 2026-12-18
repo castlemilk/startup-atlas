@@ -1691,7 +1691,8 @@ def extract_amount_mentions(parts,url,context_country=None,rate_bundle=None):
     pattern = re.compile(
         r'(?<!\w)(?:' + spaced_us
         + rf'USD\$|US\$|AU\$|A\$|NZ\$|CA\$|C\$|HK\$|SG\$|S\$|(?:{common_codes})\s*|[$£€])'
-        + rf'\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|mn\b|bn\b|[kmb]\b))?(?:\s+{suffix_codes}\b)?',
+        + rf'\s*\d[\d,.]*(?:\s*(?:million|billion|thousand|mn\b|bn\b|[kmb]\b))?(?:\s+{suffix_codes}\b)?'
+        + rf'(?:\s*\(\s*(?:{common_codes})\s*\))?',
         re.I)
     found=[]; seen=set()
     for raw in parts:
@@ -1707,6 +1708,9 @@ def extract_amount_mentions(parts,url,context_country=None,rate_bundle=None):
             # An explicit trailing code on a bare-dollar amount is source
             # evidence ("$10 million AUD"), unlike the company's location.
             suffix=re.fullmatch(r'\$\s*(.+?)\s+(USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD)',token,re.I)
+            if suffix is None:
+                # Parenthesised trailing code ("$26.4M (USD)", #1885).
+                suffix=re.fullmatch(r'\$\s*(.+?)\s*\(\s*(USD|AUD|EUR|GBP|SGD|NZD|CAD|HKD)\s*\)',token,re.I)
             parse_text=f'{suffix[2].upper()} {suffix[1]}' if suffix else token
             key=(token,context)
             if key not in seen:
