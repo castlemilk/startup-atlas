@@ -47,9 +47,11 @@ MAX_FETCH_WORKERS=8
 # bytes of graph JSON; by 15 Dec 2026 (2,687 startups, C10 slice AF) the
 # graph reached 16,882,379 bytes, past the old 16 MiB ceiling. By 16 Dec
 # 2026 (C10 slice AQ, 2,687 startups, 13,096 relationships) the built SQLite
-# reached 50,601,984 bytes, past the old 48 MiB ceiling. Keep headroom
+# reached 50,601,984 bytes, past the old 48 MiB ceiling. By 18 Dec 2026
+# (C10 slice CK, 2,687 startups, 13,998 relationships) the built SQLite
+# reached 58,826,752 bytes, past the 56 MiB ceiling. Keep headroom
 # for corpus growth; receipt-backed fetches still use the exact built size.
-DATA_LIMITS={'data/graph.json': 24 * 1024**2, 'data/atlas.sqlite': 56 * 1024**2}
+DATA_LIMITS={'data/graph.json': 24 * 1024**2, 'data/atlas.sqlite': 64 * 1024**2}
 RECEIPT_ENV='ATLAS_PAGES_DATA_RECEIPT'
 STYLESHEETS=('design-tokens.css','atlas-ui.css','landing.css','directory.css','treemap.css','graph.css','entity.css','profile.css','design-workbench.css','design-token-reference.css','design-recipes.css','design-aesthetic-tokens.css','design-aesthetic.css','signal-controls.css','atlas-sdk.css')
 KIT_DOCS=('DESIGN.md','UX-CONTRACT.md','EXPLORER-VIEWS.md','DESIGN-LAB.md','DESIGN-DIRECTION.md','COMPONENTS.md','TOKENS.md','IMPLEMENTATION-RECIPES.md','VIEW-DIRECTION-STUDIES.md','AESTHETIC-DIRECTION.md','SIGNAL-COMPONENTS.md','REFERENCE-EXTRACTION.md','UI-SDK.md')

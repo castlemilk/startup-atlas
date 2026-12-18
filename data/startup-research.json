@@ -21367,8 +21367,90 @@
         }
       ],
       "name": "Adludio",
-      "reviewed_at": "2026-12-01",
-      "source": "https://www.balderton.com/companies/"
+      "reviewed_at": "2026-12-18",
+      "source": "https://www.balderton.com/companies/",
+      "funding_rounds": [
+        {
+          "id": "adludio-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://europe.republic.com/future-ad-labs",
+          "note": "$1 million investment in 2013 led by Passion Capital with Balderton Capital and Ballpark Ventures participating, per the company's own Seedrs (Republic) campaign history for Future Ad Labs, Adludio's predecessor name; no exact announcement day is given, so no date is encoded. The campaign page also records GBP 620,000 raised in total by April 2013 across Seedrs and angels, a cumulative figure that overlaps this round and is NOT encoded separately.",
+          "lead_investors": [
+            "Passion Capital"
+          ],
+          "participants": [
+            "Balderton Capital",
+            "Ballpark Ventures"
+          ]
+        },
+        {
+          "id": "adludio-investment-2019",
+          "stage": "Unknown",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-05-02",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.prlog.org/12767807-adludio-secures-6-million-investment-with-backers-including-impulse-vc-and-dip-capital.pdf",
+          "note": "$6 million investment announced 2 May 2019, led by Impulse VC, Harbert European Growth Capital and DIP Capital with additional backing from existing investors; the announcement names no stage, so the stage is encoded as Unknown (some secondary databases relabel this round Series A or Series B inconsistently, and those labels are NOT followed).",
+          "lead_investors": [
+            "Impulse VC",
+            "Harbert European Growth Capital",
+            "DIP Capital"
+          ]
+        },
+        {
+          "id": "adludio-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-11-18",
+          "amount": 4000000,
+          "currency": "GBP",
+          "source": "https://www.mercia.co.uk/mercia-4m-investment-for-tech-firm-to-launch-us-expansion/",
+          "note": "GBP 4 million investment from Mercia's Northern Venture Capital Trust funds, announced 18 Nov 2021 by Mercia and described in contemporaneous UK coverage as a Series A follow-on; the pound-sterling figure is encoded, not the $4.9m USD conversion reported in US coverage.",
+          "lead_investors": [
+            "Mercia"
+          ]
+        },
+        {
+          "id": "adludio-series-b-2023",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-04-04",
+          "amount": 2000000,
+          "currency": "GBP",
+          "source": "https://londontechwatch.com/2023/04/adludio-mobile-advertising-ai-driven-attention-driven-interactive-paul-coggins/",
+          "note": "Further GBP 2 million investment from Mercia, announced 4 Apr 2023, described by CEO Paul Coggins in London TechWatch as Series B funding taking Mercia's total investment in Adludio to GBP 6 million; US coverage reported the same round as $2.5 million, a conversion that is NOT encoded separately. The pound-sterling figure is encoded.",
+          "lead_investors": [
+            "Mercia"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "London company founded by Paul Coggins (CEO); it began as Future Ad Labs (itself a merger involving Digital Spin) before rebranding to Adludio, and sources conflict on the founding year (2012 in company databases, 2015 in its LinkedIn profile), so no single year is asserted here.",
+          "source": "https://londontechwatch.com/2023/04/adludio-mobile-advertising-ai-driven-attention-driven-interactive-paul-coggins/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI-powered sensory mobile advertising platform producing interactive, immersive mobile creatives using touch, haptic and augmented-reality experiences, including the Adludio Direct SaaS platform for brands and publishers.",
+          "source": "https://www.prlog.org/12767807-adludio-secures-6-million-investment-with-backers-including-impulse-vc-and-dip-capital.pdf",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adludio's named clients include Adidas, Red Bull, Estee Lauder, Diageo, Unilever, McDonald's and Huawei; after Mercia's 2021 investment it reported 50% revenue growth in the US in 2022, with offices in London, New York and Los Angeles.",
+          "source": "https://businesscloud.co.uk/news/mercia-invests-another-2m-into-growing-adtech/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Mobile puzzle game developer and publisher building unique experiences for audiences worldwide.",
@@ -34510,9 +34592,57 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "name": "Adiona",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://stonechalk-frontend.vercel.app/future-tech-program",
-      "website": "https://www.adionatech.com"
+      "website": "https://www.adionatech.com",
+      "funding_rounds": [
+        {
+          "id": "adiona-pre-seed-2020",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 343000,
+          "currency": "AUD",
+          "source": "https://www.techinasia.com/ai-route-planning-enterprise-delivery?ref=recommender-1034859",
+          "note": "Pre-seed funding of AUD 343,000 raised in 2020 from Third Sphere and muru-D, per Tech in Asia's Startup Spotlight profile of Adiona Tech (which reports the figure as AU$343,000 / US$225,800); the Australian-dollar figure is encoded. The company says operations are otherwise funded mainly by recurring revenue and non-dilutive government grants, and database cumulative totals (about $550k) mix grants with equity and are NOT encoded.",
+          "participants": [
+            "Third Sphere",
+            "muru-D"
+          ]
+        },
+        {
+          "id": "adiona-grant-2021",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2021-06-10",
+          "amount": 250000,
+          "currency": "AUD",
+          "source": "https://www.adionatech.com/insights/adiona-recognized-as-winner-of-the-new-south-wales-government-covid-19-innovation-challenge-winner",
+          "note": "Equity-free investment of $250,000 won by Adiona as top winner of the NSW Government Innovation Districts COVID-19 Challenge, announced by the company on 10 Jun 2021; the award is from an Australian state government programme for an Australian company, so it is encoded in Australian dollars. This is a priced grant/prize, not equity. A separate AU$1.8m government research grant with UNSW is noted in the facts rather than encoded, as no priced grant instrument or date was verified for it."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sydney company co-founded by Richard Savoie (CEO, previously in engineering leadership at Micropace EP and Medtronic Vascular) and Quang Huynh (CTO, PhD in AI optimisation mathematics, formerly UNSW and Nanyang Technological University); the technology is a spinout of UNSW research.",
+          "source": "https://www.techinasia.com/ai-route-planning-enterprise-delivery?ref=recommender-1034859",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI route-optimisation platform (FlexOps) that plans over 100,000 stops in minutes while balancing vehicle capacity and driver preferences, plus Fleet Simulator for depot and EV-rollout modelling, EmissionSense parcel-level emissions tracking, and Radius Routing for park-once walk-many delivery.",
+          "source": "https://www.techinasia.com/ai-route-planning-enterprise-delivery?ref=recommender-1034859",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adiona reports processing over 60 million deliveries and cutting an estimated 16.2 million kg of carbon emissions, with clients including Australia Post, Telstra, Amazon and PepsiCo, a AU$1.8m government research grant with UNSW and the Home Delivery Service, and participation in the PepsiCo Greenhouse Program APAC.",
+          "source": "https://www.techinasia.com/ai-route-planning-enterprise-delivery?ref=recommender-1034859",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Personalised print-advertising platform producing individualised parcel inserts and automated direct mail for online retailers; acquired by Linehub in 2024.",
@@ -34526,9 +34656,32 @@
       "hq_city": "Munich",
       "hq_country": "Germany",
       "name": "Adnymics",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.bayernkapital.de/en/portfolio/portfolio-overview/adnymics-gmbh/",
-      "website": "https://adnymics.com"
+      "website": "https://adnymics.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Munich company founded in 2014; Linehub's acquisition coverage welcomes 'Dominik, Simon, and their team' without full founder names, and no primary source verified full individual founder names, so none are asserted. No priced round is encoded: the only verified funding statement is the cumulative 'over EUR 7 million in venture capital' in the April 2024 Linehub acquisition coverage — a cumulative total with no per-round amounts, dates or stages in any primary or reputable source (database round traces conflict and are unpriced or aggregator-only), so no round is treated as verifiable.",
+          "source": "https://www.sce.de/en/news-details/linehub-uebernimmt-adnymics-und-formt-europas-marktfuehrer-fuer-paketbeilagen.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Personalised print-advertising platform producing individualised parcel inserts and automated direct mail for online retailers, using customer profile and purchase history to generate fully customised product recommendations and content, plus the ParcelDealz insert-network platform developed in 2022.",
+          "source": "https://linehub.com/articles/adnymics-and-parceldealz-join-the-linehub-marketing-collective",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adnymics was acquired by the Dutch marketing collective Linehub in April 2024 (announced 8 Apr 2024), joining Affiliprint to form what the parties described as Europe's market leader for parcel inserts; it continues operating from Munich within the Linehub collective.",
+          "source": "https://www.sce.de/en/news-details/linehub-uebernimmt-adnymics-und-formt-europas-marktfuehrer-fuer-paketbeilagen.html",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "AI orchestration platform for healthcare revenue cycle management, automating denial research, appeals and billing workflows for hospitals and provider groups.",
@@ -34546,9 +34699,97 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Adonis",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://www.adonis.io"
+      "website": "https://www.adonis.io",
+      "funding_rounds": [
+        {
+          "id": "adonis-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5600000,
+          "currency": "USD",
+          "source": "https://adonis.io/news/adonis-raises-17-3-million-led-by-general-catalyst-to-transform-revenue-outcomes-for-healthcare-providers-across-the-united-states",
+          "note": "$5.6m seed round announced about six months before the May 2023 Series A, as stated in the company's own Series A release ('The current round comes on the heels of a $5.6M Seed round announced six months ago'); no exact announcement day or investor list is given in that release, so no date or investors are encoded."
+        },
+        {
+          "id": "adonis-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-05-17",
+          "amount": 17300000,
+          "currency": "USD",
+          "source": "https://adonis.io/news/adonis-raises-17-3-million-led-by-general-catalyst-to-transform-revenue-outcomes-for-healthcare-providers-across-the-united-states",
+          "note": "$17.3m Series A financing led by General Catalyst, announced 17 May 2023 in the company's PR Newswire release, with existing investors Bling Capital, Max Ventures and Homebrew participating, taking total raised to $22.9m (a cumulative figure noted here rather than encoded).",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Bling Capital",
+            "Max Ventures",
+            "Homebrew"
+          ]
+        },
+        {
+          "id": "adonis-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-06-25",
+          "amount": 31000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/adonis-raises-31-million-led-by-point72-private-investments-to-improve-healthcare-financial-outcomes-and-patient-experiences-through-ai-302181054.html",
+          "note": "$31m Series B financing led by Point72 Private Investments, announced 25 Jun 2024 via PR Newswire, with new investor Kin Ventures and existing investors General Catalyst, Bling Capital and Max Ventures participating, taking total raised to $54m (a cumulative figure noted here rather than encoded).",
+          "lead_investors": [
+            "Point72 Private Investments"
+          ],
+          "participants": [
+            "Kin Ventures",
+            "General Catalyst",
+            "Bling Capital",
+            "Max Ventures"
+          ]
+        },
+        {
+          "id": "adonis-series-c-2026",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-03-25",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://parsers.vc/startup/adonis.io/",
+          "note": "$40m Series C round led by Quadrille Capital with existing investors General Catalyst and Bling Capital participating, announced 25 Mar 2026 via PR Newswire and recorded in Parsers VC's filing-and-press round history, taking total funding to over $95m (a cumulative figure noted here rather than encoded; the four encoded rounds sum to $93.9m, consistent with database totals).",
+          "lead_investors": [
+            "Quadrille Capital"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Bling Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "New York company founded in 2022 by Akash Magoon (CEO) and Aman Magoon (CPO).",
+          "source": "https://www.prnewswire.com/news-releases/adoniss-revenue-surges-9x-capping-milestone-year-for-innovative-revenue-cycle-technology-company-302019716.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AI orchestration platform for healthcare revenue cycle management: a revenue intelligence and automation platform that integrates with providers' systems of record to predict claim denials, surface actionable alerts and automate denial research, appeals and billing workflows for hospitals and provider groups.",
+          "source": "https://www.prnewswire.com/news-releases/adonis-raises-31-million-led-by-point72-private-investments-to-improve-healthcare-financial-outcomes-and-patient-experiences-through-ai-302181054.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its March 2026 Series C, Adonis reported total funding of over $95 million since its 2022 founding, more than 4x revenue growth in 2025 and net revenue retention above 130%.",
+          "source": "https://parsers.vc/startup/adonis.io/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Melbourne medtech startup developing a credit-card-sized adrenaline delivery device using nasal delivery as a portable alternative to EpiPens for anaphylaxis.",
@@ -34565,8 +34806,42 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "name": "AdraCard",
-      "reviewed_at": "2026-12-05",
-      "source": "https://medtechactuator.com/"
+      "reviewed_at": "2026-12-18",
+      "source": "https://medtechactuator.com/",
+      "funding_rounds": [
+        {
+          "id": "adracard-grant-crcp",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "amount": 3000000,
+          "currency": "AUD",
+          "source": "https://www.bulletpoint.com.au/crc-p/",
+          "note": "Australian Government CRC-P (Cooperative Research Centres Projects) Round 17 grant of AUD 3,000,000 for the project 'Life-saver in your wallet: AdraCard delivers portable emergency healthcare', with AdraCard Pty Ltd leading partners including RMIT, Monash University, Robert Bosch (Australia), Mobius Medical and Device Technologies Australia; total project value AUD 7,525,040, project running 1 Jan 2024 to 31 Dec 2027. This is a priced government research grant, not equity; no announcement day is given in the recipient listing, so no date is encoded, and no priced equity round was verified in any source."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Melbourne company co-founded by Dr Liam Mahony (CEO) and Lachlan Timms while both were still university students, grown through Monash University's Generator incubator programme. No priced equity round is encoded: the only priced funding verified is the AUD 3m CRC-P government grant encoded as a Grant round.",
+          "source": "https://www.cooperativeresearch.org.au/resources/crc-p-profiles/adracard/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Credit-card-sized adrenaline delivery device using nasal delivery, designed as a portable alternative to EpiPen auto-injectors for anaphylaxis: the card contains adrenaline in an internal container, is intended for prescription and over-the-counter availability, and the platform is designed to be adaptable to other pharmaceuticals.",
+          "source": "https://www.cooperativeresearch.org.au/resources/crc-p-profiles/adracard/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "AdraCard was in the MedTech Actuator Origin 2022 cohort and its Accelerator Cohort 8, and its CRC-P project with university and industry partners aims to deliver a patented, validated prototype ready for in-human trials and commercialisation.",
+          "source": "https://medtechactuator.com/news00/meet-the-2022-medtech-actuator-origin-cohort",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Adblock recovery platform (Ad-Shield) helping publishers recover ad impressions and revenue lost to ad blockers.",
@@ -34584,9 +34859,51 @@
       "hq_city": "Seongnam",
       "hq_country": "South Korea",
       "name": "AdShield",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://ad-shield.io"
+      "website": "https://ad-shield.io",
+      "funding_rounds": [
+        {
+          "id": "adshield-pre-series-a-2024",
+          "stage": "Pre-Series A",
+          "stage_normalised": "Pre-Series A",
+          "announced_on": "2024-02-26",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.ad-shield.io/blog/announcing-our-pre-series-a-funding",
+          "note": "$2m Pre-Series A funding round led by Shorooq Partners, announced 26 Feb 2024, with existing investors Bass Investment and Hashed and key industry angels participating; the round was described as oversubscribed. An earlier seed tranche (about $833k in February 2022) appears only in database records (PitchBook) with no primary announcement, so it is deliberately NOT encoded.",
+          "lead_investors": [
+            "Shorooq Partners"
+          ],
+          "participants": [
+            "Bass Investment",
+            "Hashed"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Joon Yu (CEO and co-founder, who originally intended to build ad-blocking software) and Dustin Cha (co-founder and CSO); the founding team includes former adblock developers.",
+          "source": "https://www.mediapost.com/publications/article/400023/how-to-monetize-dark-traffic.html",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Next-generation adblock recovery platform that detects ad blocking from browsers, extensions, apps, VPNs and network-level sources and recovers blocked impressions for publishers while complying with the Better Ads Standards, sold on a pure revenue-share basis with no upfront or SaaS fee.",
+          "source": "https://www.tinytechfund.com/company/ad-shield-inc",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Ad-Shield reports consistently recovering over 90% of ad-blocked impressions, works with more than 500 publishers globally from the US and Seoul, and notes some publishers experience up to 65% adblock usage; it launched its product in 2023 after more than three years of R&D.",
+          "source": "https://www.ad-shield.io/blog/announcing-our-pre-series-a-funding",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Online merchandising platform (GrapheneHC) giving small and mid-sized retailers enterprise-grade site search, visual merchandising and product recommendations.",
@@ -34600,9 +34917,63 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Advanced Commerce",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://haatch.com/portfolio",
-      "website": "https://www.advancedcommerce.com"
+      "website": "https://www.advancedcommerce.com",
+      "funding_rounds": [
+        {
+          "id": "advanced-commerce-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1670000,
+          "currency": "GBP",
+          "source": "https://ifamagazine.com/haatch-ventures-and-wealth-club-lead-investment-into-merchandising-platform-advance-commerce/",
+          "note": "Investment round of GBP 1.67 million led by Haatch Ventures and Wealth Club alongside other private and institutional investors, reported by IFA Magazine; contemporaneous December 2022 coverage describes this as the late-2021 first Wealth Club fundraise of GBP 1.3 million under EIS co-invested by Haatch — the GBP 1.3m is the EIS portion of this same round, NOT a separate round, and the full GBP 1.67m round figure is encoded. No exact announcement day is given, so no date is encoded.",
+          "lead_investors": [
+            "Haatch Ventures",
+            "Wealth Club"
+          ]
+        },
+        {
+          "id": "advanced-commerce-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-12-23",
+          "amount": 1500000,
+          "currency": "GBP",
+          "source": "https://brandsjournal.com/wealth-club-leads-1-5m-funding-round-for-advanced-commerces-merchandising-platform/",
+          "note": "Second fundraise of GBP 1.5 million led by Wealth Club (GBP 1.3 million of it raised under the Enterprise Investment Scheme), reported 23 Dec 2022, co-invested by Haatch Ventures, taking Wealth Club clients' total invested to GBP 2.6 million across the two fundraises (a cumulative figure noted here rather than encoded).",
+          "lead_investors": [
+            "Wealth Club"
+          ],
+          "participants": [
+            "Haatch Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Founded by Andre Brown (founder and CEO), his second venture in this space after founding Attraqt, a merchandising platform used by over 300 enterprise retail clients including ASOS, The White Company and Screwfix, which he helped float on AIM in 2014; sources conflict on whether Advanced Commerce was founded in 2018 or 2020, so no single year is asserted here.",
+          "source": "https://retailtechinnovationhub.com/home/2022/12/23/uk-e-commerce-startup-advanced-commerce-bags-funding-for-merchandising-platform",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "GrapheneHC online merchandising platform combining three technologies in one — site search, visual merchandising and product recommendations — designed for merchandisers at small and mid-sized retailers, blending product attributes with site metrics to sequence product displays per shopper.",
+          "source": "https://brandsjournal.com/wealth-club-leads-1-5m-funding-round-for-advanced-commerces-merchandising-platform/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "By December 2022 Advanced Commerce had 31 signed clients with 15 live on the platform, including LK Bennett, The Conran Shop, Baby Mori, Pangaia and Anya Hindmarch, and by 2023 it reported 40 clients and a workforce of 20 after three oversubscribed fundraises.",
+          "source": "https://businesscloud.co.uk/news/advanced-commerce-ceo-shifting-stock-is-all-about-the-sequence/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "German health-IT company whose VMobil software is a fully mobile electronic patient chart replacing paper charts in hospitals; a spin-off of Friedrich-Alexander-Universität Erlangen-Nürnberg.",
@@ -34625,8 +34996,46 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "AdventAccess",
-      "reviewed_at": "2026-12-05",
-      "source": "https://startx.com/companies"
+      "reviewed_at": "2026-12-18",
+      "source": "https://startx.com/companies",
+      "funding_rounds": [
+        {
+          "id": "adventaccess-pre-series-a-2017",
+          "stage": "Pre-Series A",
+          "stage_normalised": "Pre-Series A",
+          "announced_on": "2017-12-12",
+          "amount": 2600000,
+          "currency": "SGD",
+          "source": "https://en.prnasia.com/releases/apac/Advent_Access_Raises_S_2_6_Million_Pre_Series_A_Financing-197155.shtml",
+          "note": "Pre-Series A financing of SGD 2.6 million closed and announced 12 Dec 2017 via PR Newswire, led by Accuron MedTech through the Med Tech Alliance (an accelerator appointed by SPRING SEEDS Capital), to advance the av-Guardian technology towards CE-mark filing and complete its international clinical trial; US coverage reported the same round as US$1.9m, a conversion that is NOT encoded separately. The Singapore-dollar figure is encoded.",
+          "lead_investors": [
+            "Accuron MedTech"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Singapore medtech company founded on Stanford Biodesign principles as a spin-off from the Agency for Science, Technology and Research (A*STAR), working with ETPL, A*STAR's commercialisation arm, on technology productisation and clinical validation; no individual founder names are asserted, as none were verified in the funding or company sources used.",
+          "source": "https://en.prnasia.com/releases/apac/Advent_Access_Raises_S_2_6_Million_Pre_Series_A_Financing-197155.shtml",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "The av-Guardian vascular access system: a device-guided needling platform using a small titanium implant placed above the arteriovenous fistula to engineer a high-quality tissue track, enabling reliable, less-painful vascular access and preserving fistula health for haemodialysis patients.",
+          "source": "https://ANZCTR.org.au/Trial/Registration/TrialReview.aspx?id=372178",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Advent Access completed a non-randomised safety and performance evaluation of av-Guardian in chronic haemodialysis patients (ANZCTR ACTRN12617000501347, six patients, recruitment completed) and has filed eight patents; its 2017 raise targeted CE-mark registration within 18 months in preparation for global commercialisation.",
+          "source": "https://www.cbinsights.com/company/advent-access",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Marketing data intelligence platform that connects and harmonises marketing, sales and performance data from hundreds of sources for analysis and reporting.",
@@ -34648,9 +35057,104 @@
       "hq_city": "Vienna",
       "hq_country": "Austria",
       "name": "Adverity",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.adverity.com"
+      "website": "https://www.adverity.com",
+      "funding_rounds": [
+        {
+          "id": "adverity-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-04-20",
+          "amount": 3200000,
+          "currency": "EUR",
+          "source": "https://www.adverity.com/blog/adverity-receives-3-million-series-a-funding-accelerate-growth",
+          "note": "Series A investment of EUR 3.2 million led by Mangrove Capital Partners, announced 20 Apr 2018 on the company's own blog, with existing investors Speedinvest, 42CAP and aws Founders Fund participating. The euro figure is encoded; the roughly $3.9m-$4m figures in other coverage are conversions of the same round.",
+          "lead_investors": [
+            "Mangrove Capital Partners"
+          ],
+          "participants": [
+            "Speedinvest",
+            "42CAP",
+            "aws Founders Fund"
+          ]
+        },
+        {
+          "id": "adverity-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-04-18",
+          "amount": 11000000,
+          "currency": "EUR",
+          "source": "https://techcrunch.com/2019/04/18/marketing-platform-startup-adverity-raises-12-4m-in-round-led-by-felix-capital/",
+          "note": "Series B round of EUR 11 million led by Felix Capital, announced 18 Apr 2019 by TechCrunch, with Sapphire Ventures and the SAP.iO fund participating and existing investors including Mangrove, Speedinvest, 42CAP and aws Founders Fund continuing to back the company; TechCrunch's $12.4m headline is the USD conversion of the same round, NOT a separate amount. The euro figure is encoded, taking total raised to EUR 15m at the time.",
+          "lead_investors": [
+            "Felix Capital"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "SAP.iO"
+          ]
+        },
+        {
+          "id": "adverity-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-04-21",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.adverity.com/press-releases/adverity-raises-30m-series-c-funding-round-by-sapphire-ventures",
+          "note": "Series C financing round of $30 million led by Sapphire Ventures, announced 21 Apr 2020 in the company's release, with Mangrove Capital Partners, Felix Capital, SAP.iO and aws Grunderfonds re-investing, taking total raised to $50 million (a cumulative figure noted here rather than encoded).",
+          "lead_investors": [
+            "Sapphire Ventures"
+          ],
+          "participants": [
+            "Mangrove Capital Partners",
+            "Felix Capital",
+            "SAP.iO",
+            "aws Grunderfonds"
+          ]
+        },
+        {
+          "id": "adverity-series-d-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-08-16",
+          "amount": 120000000,
+          "currency": "USD",
+          "source": "https://www.adverity.com/press-releases/adverity-series-d-120m-investment-softbank-vision-fund",
+          "note": "$120 million Series D financing round led by SoftBank Vision Fund 2, closed and announced 16 Aug 2021 in the company's release, with existing investor Sapphire Ventures participating, taking total funding to more than $165 million (a cumulative figure noted here rather than encoded); the roughly EUR 101m figure in European coverage is a conversion of the same round.",
+          "lead_investors": [
+            "SoftBank Vision Fund 2"
+          ],
+          "participants": [
+            "Sapphire Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vienna company founded in 2015 by Alexander Igelsbock (CEO), Martin Brunthaler and Andreas Glanzer; one later profile also names Vlad Gozman as a co-founder, a conflict noted here rather than resolved.",
+          "source": "https://www.private-equitynews.com/news/data-is-the-new-gold-announcing-our-investment-in-adverity/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Marketing data intelligence platform that connects and harmonises marketing, sales and performance data from hundreds of sources and delivers it for analysis and reporting, enabling data-driven marketing teams to make decisions faster, including its ROI Advisor feature for campaign tracking without third-party cookies.",
+          "source": "https://tech.eu/2021/08/16/adverity-raises-120-million-from-softbank-vision-fund-2/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adverity's clients at its Series C included IKEA, Red Bull, Unilever, MediaCom and IPG Mediabrands; it reported 100% growth in the twelve months to April 2020, with offices in Vienna, London and New York, and total funding of more than $165 million after its August 2021 Series D.",
+          "source": "https://tech.eu/2020/04/21/adverity-series-c/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Generative AI platform (Composer) that creates synthetic training data to improve machine-vision models for manufacturing quality inspection.",
@@ -34667,9 +35171,53 @@
       ],
       "hq_country": "United States",
       "name": "Advex",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://pear.vc/companies/",
-      "website": "https://www.advexai.com"
+      "website": "https://www.advexai.com",
+      "funding_rounds": [
+        {
+          "id": "advex-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-11-04",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2024110405/advex-ai-raises-3-5m-seed-round-launches-revolutionary-genai-synthetic-data-platform-for-ai-vision-in-manufacturing/",
+          "note": "$3.5 million seed funding round led by Construct Capital, announced 4 Nov 2024, with Pear VC, Emerson Collective and angels Arash Ferdowsi and Ankit Jain participating, alongside Advex's selection as a Top 20 Finalist at TechCrunch Disrupt 2024 Startup Battlefield. Conflict flagged: TechCrunch reported $3.6 million in total funding, 'the bulk' via a $3.1 million seed tranche the previous December — that breakdown is NOT encoded, as the company's own announcement is a single $3.5m seed round.",
+          "lead_investors": [
+            "Construct Capital"
+          ],
+          "participants": [
+            "Pear VC",
+            "Emerson Collective",
+            "Arash Ferdowsi",
+            "Ankit Jain"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "San Francisco company co-founded by Pedro Pachuca (CEO) and Qasim Wani (CTO), both former Google Brain engineers, about a year before its October 2024 public launch, with a headcount of six at launch.",
+          "source": "https://techcrunch.com/2024/10/28/how-advex-creates-synthetic-data-to-improve-machine-vision-for-manufacturers/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Generative AI platform (Composer) that automatically identifies gaps in a customer's machine-vision training data and uses a proprietary diffusion model to generate thousands of synthetic, labelled defect images from a small sample, training self-healing AI vision models for manufacturing quality inspection in hours rather than months.",
+          "source": "https://www.vcaonline.com/news/2024110405/advex-ai-raises-3-5m-seed-round-launches-revolutionary-genai-synthetic-data-platform-for-ai-vision-in-manufacturing/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its November 2024 seed announcement, seven of the world's largest manufacturers already used Advex's vision technology, with over 25 additional billion-dollar companies adopting it; Advex is an NVIDIA Inception member and was a Top 20 Finalist at TechCrunch Disrupt 2024 Startup Battlefield.",
+          "source": "https://www.vcaonline.com/news/2024110405/advex-ai-raises-3-5m-seed-round-launches-revolutionary-genai-synthetic-data-platform-for-ai-vision-in-manufacturing/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Global financial technology platform providing end-to-end payments, data and financial products for enterprise merchants; listed on Euronext Amsterdam.",
@@ -34687,9 +35235,79 @@
       "hq_city": "Amsterdam",
       "hq_country": "Netherlands",
       "name": "Adyen",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.adyen.com"
+      "website": "https://www.adyen.com",
+      "funding_rounds": [
+        {
+          "id": "adyen-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://dealroom.co/companies/adyen/",
+          "note": "$16 million Series A round in August 2011 led by Index Ventures with Felicis Ventures participating, per Dealroom's company timeline and corroborated by TechCrunch's Series B coverage ('it previously only raised $16 million, with its last money raised in 2011'); no exact announcement day is consistently given, so no date is encoded. Index's separately reported EUR 11.5 million contribution is part of this round, NOT an additional round.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "adyen-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-12-16",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://www.generalatlantic.com/media-article/adyen-raises-250-million-funding-accelerate-growth-global-payments-platform/",
+          "note": "$250 million Series B funding round led by General Atlantic, closed and announced 16 Dec 2014, with Temasek, Index Ventures and Felicis Ventures participating, at a reported $1.5 billion valuation; Adyen's total outside funding after this round and the 2015 ICONIQ investment was $266 million.",
+          "lead_investors": [
+            "General Atlantic"
+          ],
+          "participants": [
+            "Temasek",
+            "Index Ventures",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "adyen-growth-2015",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2015-09-30",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2015/09/30/adyen-iconiq/",
+          "note": "Growth investment by ICONIQ Capital as sole investor, announced 30 Sep 2015 by TechCrunch at a $2.3 billion valuation; the amount was not disclosed in any source, so it is encoded with amount_text Undisclosed. Adyen's June 2018 IPO on Euronext Amsterdam is deliberately NOT encoded as a round: it was a sale of existing shareholders' shares and the company received no proceeds.",
+          "lead_investors": [
+            "ICONIQ Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Amsterdam company founded in 2006 by Pieter van der Does (CEO) and Arnout Schuijff (CTO), who had previously founded Bibit, sold to Royal Bank of Scotland, where it became the basis of Worldpay.",
+          "source": "https://techcrunch.com/2018/06/13/dutch-payments-company-adyen-opens-at-e400-share-a-pop-of-67-now-valued-at-14-5b/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Global financial technology platform providing a single end-to-end infrastructure connecting directly to Visa, Mastercard and consumers' globally preferred payment methods, offering payments, data and financial products to enterprise merchants across online, mobile and in-store channels; Adyen holds a European banking licence.",
+          "source": "https://www.adyen.com/en_GB/press-and-media/adyen-raises-250-million",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "Adyen has been profitable since 2011; it listed on Euronext Amsterdam on 13 Jun 2018, pricing at EUR 240 per share for a EUR 7.1 billion market capitalisation and opening at EUR 400, with customers including Uber, Netflix, Spotify and eBay, which in 2018 made Adyen its primary payments partner.",
+          "source": "https://techcrunch.com/2018/06/13/dutch-payments-company-adyen-opens-at-e400-share-a-pop-of-67-now-valued-at-14-5b/",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Job search engine aggregating vacancies from thousands of sources, also supplying labour-market data to governments and researchers.",
@@ -34707,9 +35325,100 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Adzuna",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-18",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.adzuna.com"
+      "website": "https://www.adzuna.com",
+      "funding_rounds": [
+        {
+          "id": "adzuna-seed-2011",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 300000,
+          "currency": "GBP",
+          "source": "https://en.wikipedia.org/wiki/Adzuna",
+          "note": "Seed investment of GBP 300,000 from Passion Capital and angel investors with which Adzuna's beta site launched in April 2011, ahead of its public press launch in July 2011; no exact announcement day is given, so no date is encoded. The pound-sterling figure is encoded.",
+          "participants": [
+            "Passion Capital"
+          ]
+        },
+        {
+          "id": "adzuna-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-01-19",
+          "amount": 500000,
+          "currency": "GBP",
+          "source": "https://www.cbinsights.com/investor/the-accelerator-group",
+          "note": "Further investment of GBP 500,000 from Index Ventures and The Accelerator Group with existing investors including Passion Capital participating, announced 19 Jan 2012 in the company's press release; the release calls it financing following the previous year's seed round and names no new stage, so it is encoded as Seed. The pound-sterling figure is encoded.",
+          "participants": [
+            "Index Ventures",
+            "The Accelerator Group",
+            "Passion Capital"
+          ]
+        },
+        {
+          "id": "adzuna-unknown-2013",
+          "stage": "Unknown",
+          "stage_normalised": "Unknown",
+          "amount": 1000000,
+          "currency": "GBP",
+          "source": "https://en.wikipedia.org/wiki/Adzuna",
+          "note": "Further GBP 1 million raised in April 2013 from the same investors (Index Ventures, The Accelerator Group and Passion Capital); no source names a stage for this tranche — databases variously group it under Series A with conflicting dates — so the stage is encoded as Unknown and no exact day is given. The pound-sterling figure is encoded.",
+          "participants": [
+            "Index Ventures",
+            "The Accelerator Group",
+            "Passion Capital"
+          ]
+        },
+        {
+          "id": "adzuna-crowdfunding-2015",
+          "stage": "Crowdfunding",
+          "stage_normalised": "Crowdfunding",
+          "amount": 2000000,
+          "currency": "GBP",
+          "source": "https://en.wikipedia.org/wiki/Adzuna",
+          "note": "GBP 2 million raised in July 2015 from over 500 investors via a crowdfunding campaign on Crowdcube (TechCrunch's Series C coverage says over 400 Crowdcube investors were among Adzuna's backers); encoded as Crowdfunding, not as a venture stage. The pound-sterling figure is encoded.",
+          "participants": [
+            "Crowdcube investors"
+          ]
+        },
+        {
+          "id": "adzuna-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-05-18",
+          "amount": 8000000,
+          "currency": "GBP",
+          "source": "https://techcrunch.com/2018/05/18/adzuna-series-c/",
+          "note": "GBP 8 million Series C funding round from Smedvig Capital, announced 18 May 2018 by TechCrunch, taking total funding to GBP 12 million — which reconciles with the four earlier tranches encoded here (GBP 0.3m + 0.5m + 1m + 2m + 8m = GBP 11.8m, allowing for rounding in the reported total). The company's own announcement of the same round in US dollars ($10.7m) is a conversion, NOT a separate amount. The pound-sterling figure is encoded.",
+          "lead_investors": [
+            "Smedvig Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "London company founded in 2011 by Andrew Hunter (former head of marketing at Gumtree and VP marketing at Qype) and Doug Monro (former MD of Gumtree and COO of Zoopla), who met working at Gumtree in 2005.",
+          "source": "https://www.cbinsights.com/investor/the-accelerator-group",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Job search engine aggregating vacancies from thousands of job boards, employer websites and specialised portals into a single searchable database with salary statistics and labour-market data, also supplied to governments and researchers.",
+          "source": "https://techcrunch.com/2018/05/18/adzuna-series-c/",
+          "reviewed_at": "2026-12-18"
+        },
+        {
+          "key": "traction",
+          "label": "Traction",
+          "value": "At its May 2018 Series C, Adzuna operated in 16 countries, attracted 10 million visitors a month and disclosed over GBP 1 million in monthly revenue; in 2018 it won the contract to run the UK government's Find a Job service, and in June 2022 it acquired the enterprise job search engine Getwork for undisclosed terms.",
+          "source": "https://www.linkedin.com/company/adzuna",
+          "reviewed_at": "2026-12-18"
+        }
+      ]
     },
     {
       "description": "Email security company using autonomous AI agents to detect and neutralise phishing and social-engineering attacks before they reach employees.",
