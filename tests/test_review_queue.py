@@ -1706,6 +1706,53 @@ class NewsDraftTests(FixtureCase):
             "bare $ read as USD from United States HQ context "
             "(assumed)")
 
+    def test_explicit_parenthesised_currency_overrides_hq_assumption(self):
+        # Fleet Space Series B (#1885): the source states "$26.4M
+        # (USD)" explicitly; the draft recorded AUD from the firm's
+        # Australia HQ. The source's own currency wins.
+        item = self._fact_item(
+            "Fleet Space Technologies",
+            "Fleet Space Technologies Raises $26.4M Series B",
+            "$26.4M", 26400000.0, None, "2021-09-14",
+            "Fleet Space Technologies today announced it has raised "
+            "$26.4M (USD) in Series B funding.")
+        draft = queue_mod._draft_round(item, {}, "Australia")
+        self.assertEqual(draft["currency"], "USD")
+        self.assertNotIn("currency_basis", draft)
+
+    def test_explicit_body_currency_overrides_wrong_hq_assumption(self):
+        # Fluency Pre-Seed (#1885): the headline carries a bare "$"
+        # but the release body states "A$1.5 million"; the draft
+        # recorded USD from a (wrong) United States HQ record.
+        item = self._fact_item(
+            "Fluency", "Fluency Raises $1.5M Pre-Seed",
+            "$1.5M", 1500000.0, None, "2025-04-29",
+            "MELBOURNE, 29 April 2025 — Fluency has raised A$1.5 "
+            "million in pre-seed funding.")
+        draft = queue_mod._draft_round(item, {}, "United States")
+        self.assertEqual(draft["currency"], "AUD")
+        self.assertNotIn("currency_basis", draft)
+
+    def test_common_noun_arm_is_not_the_investor_arm(self):
+        # Fleet Space Series D (#1885): "led by Teachers' Venture
+        # Growth, the late-stage venture and growth investment arm
+        # of Ontario Teachers' Pension Plan" queued lead_investor
+        # "Arm" — a lowercase common noun, not the firm.
+        item = self._fact_item(
+            "Fleet Space Technologies",
+            "Fleet Space Technologies Raises A$150M Series D",
+            "A$150M", 150000000.0, "AUD", "2024-12-11",
+            "Fleet Space Technologies today announced its A$150M "
+            "Series D was led by Teachers' Venture Growth, the "
+            "late-stage venture and growth investment arm of "
+            "Ontario Teachers' Pension Plan.")
+        draft = queue_mod._draft_round(
+            item, self._investors("Teachers' Venture Growth", "Arm"),
+            "Australia")
+        self.assertEqual(
+            draft["lead_investor"], "Teachers' Venture Growth")
+        self.assertNotIn("Arm", draft.get("participants") or [])
+
     def test_bare_dollar_stays_explicitly_ambiguous_without_hq_rule(self):
         # Dotfile (#1732) is Paris-HQ: a bare "$" cannot resolve from
         # French context, and the draft must say so.

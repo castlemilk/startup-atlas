@@ -52,6 +52,22 @@ class ParseTests(unittest.TestCase):
                 self.assertEqual((result["currency"], result["value"], result["assumption"]),
                                  ("USD", 30_000_000, None))
 
+    def test_trailing_code_resolves_bare_dollar_without_hq_assumption(self):
+        # #1885: Fleet Space's "$26.4M (USD)" was read as AUD from its
+        # Australia HQ. A trailing code is explicit source evidence.
+        for token in ("$26.4M (USD)", "$26.4 million USD", "$10M (AUD)"):
+            with self.subTest(token=token):
+                result = currency.parse_amount(token, context_country="AU")
+                expected = "AUD" if "AUD" in token else "USD"
+                self.assertEqual(
+                    (result["currency"], result["assumption"]),
+                    (expected, None))
+
+    def test_trailing_code_contradicting_marker_stays_ambiguous(self):
+        result = currency.parse_amount("A$10M (USD)", context_country="AU")
+        self.assertEqual((result["currency"], result["status"]),
+                         (None, "ambiguous"))
+
     def test_spaced_us_dollar_cannot_override_conflicting_currency(self):
         for token in ("US $30m AUD", "US $30 million euros", "US $30m JPY",
                       "US $10m AUD–USD 20m", "US $10m–CAD 20m"):
@@ -192,6 +208,17 @@ class CrawlWiringTests(unittest.TestCase):
                          ["$10 million AUD", "$78.5 million", "€49 million"])
         self.assertEqual([row["normalised"].get("currency") for row in rows],
                          ["AUD", None, "EUR"])
+
+    def test_crawl_captures_parenthesised_trailing_currency(self):
+        # #1885: "$26.4M (USD)" — the parenthesised code is part of
+        # the mention and resolves it explicitly, with no HQ guess.
+        crawl = _load_crawl()
+        rows = crawl.extract_amount_mentions(
+            ["Fleet Space raises $26.4M (USD) in Series B funding"],
+            "https://example.com/press", rate_bundle=PINNED)
+        self.assertEqual(rows[0]["mention"], "$26.4M (USD)")
+        self.assertEqual(rows[0]["normalised"]["currency"], "USD")
+        self.assertIsNone(rows[0]["normalised"]["assumption"])
 
     def test_issuer_spaced_us_marker_and_lowercase_pronoun(self):
         crawl = _load_crawl()
