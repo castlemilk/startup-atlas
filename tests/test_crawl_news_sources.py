@@ -4370,6 +4370,30 @@ ADDED_NEWSROOMS = [
     {'id': 'gitguardian-news',
      'name': 'GitGuardian',
      'url': 'https://blog.gitguardian.com/'},
+    # Slice 178 (#82): Gensyn's research
+    # index (www.gensyn.ai/research) is its
+    # dated first-party index, leading with
+    # 17 Dec and 25 Nov 2026 entries
+    # (verified live). Slice 176 held
+    # Gensyn as undated on the index then
+    # checked; the /research index carries
+    # dates in fetched text.
+    # Checked and not added this slice:
+    # Glean (press index shows no dates in
+    # fetched text; blog index shows a
+    # single dated entry), Giza and
+    # GlamCorner (no dated first-party
+    # index found), GitHub and GitLab
+    # (platforms, not portfolio startups'
+    # own newsrooms), and Glafos (no
+    # website on record).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'gensyn-news',
+     'name': 'Gensyn',
+     'url': 'https://www.gensyn.ai/research'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
