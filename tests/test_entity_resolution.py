@@ -665,6 +665,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:elastic']['former_names'],
             ['Elasticsearch'])
         self.assertNotIn('website_history', entities['startup:elastic'])
+        # Meta Platforms' former name (#68): the company's own
+        # newsroom post of 28 October 2021 ('The Facebook Company Is
+        # Now Meta') announced the company brand change from Facebook
+        # to Meta — no former website is asserted.
+        self.assertEqual(
+            entities['startup:meta-platforms']['former_names'],
+            ['Facebook'])
+        self.assertNotIn(
+            'website_history', entities['startup:meta-platforms'])
         # UiPath's former name (#68): the Széchenyi Funds history of
         # Romania's first unicorn states DeskOver was renamed UiPath
         # in 2015 — no former website is asserted.
