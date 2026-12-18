@@ -636,6 +636,12 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:carta']['former_names'], ['eShares'])
         self.assertNotIn('website_history', entities['startup:carta'])
+        # Gusto's former name (#68): TechCrunch reported on
+        # 17 September 2015 that ZenPayroll changed its name to
+        # Gusto — no former website is asserted.
+        self.assertEqual(
+            entities['startup:gusto']['former_names'], ['ZenPayroll'])
+        self.assertNotIn('website_history', entities['startup:gusto'])
         # UiPath's former name (#68): the Széchenyi Funds history of
         # Romania's first unicorn states DeskOver was renamed UiPath
         # in 2015 — no former website is asserted.
