@@ -642,6 +642,14 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:gusto']['former_names'], ['ZenPayroll'])
         self.assertNotIn('website_history', entities['startup:gusto'])
+        # DoorDash's former name (#68): the company's Form 10-K for
+        # FY2020 states it was incorporated in 2013 as Palo Alto
+        # Delivery Inc. and changed its name to DoorDash, Inc. in
+        # 2015 — no former website is asserted.
+        self.assertEqual(
+            entities['startup:doordash']['former_names'],
+            ['Palo Alto Delivery Inc.'])
+        self.assertNotIn('website_history', entities['startup:doordash'])
         # UiPath's former name (#68): the Széchenyi Funds history of
         # Romania's first unicorn states DeskOver was renamed UiPath
         # in 2015 — no former website is asserted.
