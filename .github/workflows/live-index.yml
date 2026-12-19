@@ -40,6 +40,7 @@ jobs:
     # every other trigger (schedule, dispatch) runs unconditionally.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       ATLAS_SOURCE_REVISION: ${{ github.sha }}
     steps:
