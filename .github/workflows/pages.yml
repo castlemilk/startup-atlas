@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, cuttlefish, isolated, linux]
     outputs:
       data_receipt: ${{ steps.snapshot.outputs.data_receipt }}
     env:
@@ -211,7 +211,7 @@ jobs:
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, cuttlefish, isolated, linux]
     permissions:
       contents: read
       pages: write

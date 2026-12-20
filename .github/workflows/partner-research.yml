@@ -15,7 +15,7 @@ permissions:
   id-token: write
 jobs:
   crawl:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, cuttlefish, linux]
     # Issue #535: the company-profiles step adds a second full pass over
     # the approved company seeds on top of the portraits pass, so the job
     # budget grows from 15 to 30 minutes.

@@ -27,7 +27,7 @@ concurrency:
 
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, cuttlefish, isolated, linux]
     timeout-minutes: 10
     env:
       ATLAS_SOURCE_REVISION: ${{ github.sha }}

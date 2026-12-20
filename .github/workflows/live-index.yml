@@ -39,7 +39,7 @@ jobs:
     # A chained run only makes sense once the corpus publish succeeded;
     # every other trigger (schedule, dispatch) runs unconditionally.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, cuttlefish, isolated, linux]
     env:
       ATLAS_SOURCE_REVISION: ${{ github.sha }}
     steps:

@@ -30,7 +30,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   file-issues:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, cuttlefish, linux]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
