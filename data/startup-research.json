@@ -52543,8 +52543,76 @@
       "hq_city": "Redwood Shores",
       "hq_country": "United States",
       "name": "Altor Networks",
-      "reviewed_at": "2026-12-05",
-      "source": "https://www.crn.com/news/security/228600042/juniper-acquires-virtualization-security-ace-altor"
+      "reviewed_at": "2026-12-21",
+      "source": "https://www.crn.com/news/security/228600042/juniper-acquires-virtualization-security-ace-altor",
+      "funding_rounds": [
+        {
+          "id": "altor-networks-series-a-2008",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2008-04-22",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/altor-networks-gets-6m-for-virtualization-security",
+          "note": "$6 million round reported by VentureBeat (citing VentureWire) on 24 April 2008, provided by Accel Partners and Foundation Capital; PitchBook dates the deal 22 April 2008, which is encoded. VentureBeat described it as Altor's first funding; PitchBook separately records an earlier $1.22 million tranche (Oct 2007) and The Register mentions about $1.5 million in initial seed money - those conflicting early figures are not encoded as a separate round.",
+          "lead_investors": [
+            "Accel Partners",
+            "Foundation Capital"
+          ]
+        },
+        {
+          "id": "altor-networks-series-b-2010",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2010-03-02",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.theregister.com/off-prem/2010/12/06/juniper-gobbles-altor-networks-in-95m-startup-snack/1203552",
+          "note": "$10 million second round closed in March 2010 with DAG Ventures, Accel Partners, Foundation Capital and Juniper Networks (via its Junos Innovation Fund), per The Register and corroborating trade coverage; no single lead was named. Cumulative raised was consistently reported at about $16-17 million; no further round is derived from that total.",
+          "participants": [
+            "DAG Ventures",
+            "Accel Partners",
+            "Foundation Capital",
+            "Juniper Networks"
+          ]
+        },
+        {
+          "id": "altor-networks-acquisition-2010",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2010-12-06",
+          "amount": 95000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/12/06/juniper-networks-buys-virtualization-security-company-altor-networks-for-95-million/",
+          "note": "Juniper Networks acquired Altor Networks on 6 December 2010 for $95 million in cash (net of Juniper shares already owned), announced and closed the same day, per TechCrunch and The Register; PitchBook's $104 million figure conflicts with every contemporaneous report and is excluded.",
+          "lead_investors": [
+            "Juniper Networks"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding",
+          "label": "Founded 2007 in Redwood Shores",
+          "value": "Altor Networks was founded in 2007 and headquartered in Redwood Shores, California. Its founders were security and networking experts drawn from Check Point Software, Cisco and Oracle, positioning the company in the then-nascent virtualisation-security market.",
+          "source": "https://en.wikipedia.org/wiki/Altor_Networks",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Altor Virtual Firewall (VF)",
+          "value": "Altor's flagship product was the Altor Virtual Firewall (VF), which combined a VMware VMsafe-based hypervisor firewall with virtual-aware intrusion detection, plus monitoring and compliance reporting designed for virtual data centres and clouds rather than retrofitted physical appliances.",
+          "source": "https://www.crn.com/blogs-op-ed/emerging-vendors/222300993/altor-networks-security-virtually-speaking",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "exit",
+          "label": "Acquired by Juniper Networks, Dec 2010",
+          "value": "Juniper Networks acquired Altor on 6 December 2010 for $95 million in cash, net of shares Juniper already owned, to bolster security for virtualised servers and networks. Altor had raised roughly $16 million in venture funding beforehand.",
+          "source": "https://techcrunch.com/2010/12/06/juniper-networks-buys-virtualization-security-company-altor-networks-for-95-million/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altos Labs is a biotechnology company working on cellular rejuvenation programming to restore cell health and reverse disease, injury and age-related disability. It launched on 19 January 2022 with $3 billion in committed capital, with research institutes in the San Francisco Bay Area, San Diego and Cambridge, UK.",
@@ -52572,9 +52640,44 @@
       "hq_city": "Redwood City",
       "hq_country": "United States",
       "name": "Altos Labs",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.genengnews.com/news/altos-labs-launches-with-3b-and-a-focus-on-reversing-disease-aging/",
-      "website": "https://www.altoslabs.com"
+      "website": "https://www.altoslabs.com",
+      "funding_rounds": [
+        {
+          "id": "altos-labs-launch-financing-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-01-19",
+          "amount": 3000000000,
+          "currency": "USD",
+          "source": "https://www.genengnews.com/news/altos-labs-launches-with-3b-and-a-focus-on-reversing-disease-aging/",
+          "note": "Altos Labs launched on 19 January 2022 with $3 billion in committed capital, per its launch release reported by Genetic Engineering & Biotechnology News and Nature Biotechnology; the company stated no stage and did not disclose its investors (backers were described only as renowned company builders and investors, and reported names such as Jeff Bezos and ARCH Venture Partners were never confirmed by Altos), so no investors are encoded. Forge Global's invented Series A/B/C splits totalling $11.13 billion have no primary, trade or SEC support and are excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "mission",
+          "label": "Cellular rejuvenation programming to reverse disease",
+          "value": "Altos Labs launched on 19 January 2022 as a biotechnology company dedicated to unravelling the deep biology of cellular rejuvenation programming. Its mission is to restore cell health and resilience to reverse disease, injury and the disabilities that occur throughout life, building on work showing cells can reset their epigenetic clocks.",
+          "source": "https://www.genengnews.com/news/altos-labs-launches-with-3b-and-a-focus-on-reversing-disease-aging/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "structure-leadership",
+          "label": "Institute structure and leadership",
+          "value": "Altos is organised as three Institutes of Science (San Francisco Bay Area, San Diego, and Cambridge, UK) plus an Institute of Medicine to translate findings into medicines, with significant collaborations in Japan. Leadership at launch comprised incoming CEO Hal Barron (from GSK), founder and Chief Scientist Rick Klausner, founder and President Hans Bishop, and COO Ann Lee-Karlon, with Nobel laureate Shinya Yamanaka as a senior scientific advisor.",
+          "source": "https://cen.acs.org/business/start-ups/Altos-Labs-launches-3-billion/100/i3",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "dorian-acquisition",
+          "label": "Acquired Dorian Therapeutics (May 2025); still preclinical",
+          "value": "In May 2025 Altos bought Dorian Therapeutics, a small San Carlos company whose cellular-rejuvenation research began at Stanford University School of Medicine, broadening Altos into senescence-targeting senoblockers; terms were not disclosed. As of late 2026 Altos has disclosed no drug candidate, IND or clinical trial, remaining a basic-research-stage company despite its $3 billion launch capital.",
+          "source": "https://www.biopharmadive.com/news/pfizer-talzenna-prostate-sarepta-envision-altos-dorian/748686/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altrove uses AI prediction, automated laboratory synthesis and self-learning characterisation to discover and scale sustainable alternatives to critical materials such as rare earths and cobalt.",
@@ -52610,9 +52713,71 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "Altrove",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://tech.eu/2025/10/31/paris-based-altrove-raises-10-million-to-accelerate-ai-designed-alternatives-to-critical-materials/",
-      "website": "https://altrove.ai"
+      "website": "https://altrove.ai",
+      "funding_rounds": [
+        {
+          "id": "altrove-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-07-03",
+          "amount": 3700000,
+          "currency": "EUR",
+          "source": "https://tech.eu/2024/07/03/altrove-raises-eur37m-for-rare-earth-alternatives/",
+          "note": "EUR 3.7 million pre-seed announced 3 July 2024 led by Contrarian Ventures with participation from Emblem and angels Thomas Clozel, Julien Chaumond and Nikolaj Deichmann, per Tech.eu; Altrove was formed at Entrepreneur First. Some secondary write-ups phrase Contrarian and Emblem as joint leads; Tech.eu names Contrarian as lead.",
+          "lead_investors": [
+            "Contrarian Ventures"
+          ],
+          "participants": [
+            "Emblem",
+            "Thomas Clozel",
+            "Julien Chaumond",
+            "Nikolaj Deichmann"
+          ]
+        },
+        {
+          "id": "altrove-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-10-31",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://tech.eu/2025/10/31/paris-based-altrove-raises-10-million-to-accelerate-ai-designed-alternatives-to-critical-materials/",
+          "note": "$10 million seed announced 31 October 2025 led by Alven with participation from Bpifrance Digital Venture, Contrarian Ventures and Emblem, per Tech.eu, taking total raised to $14 million; legal adviser Goodwin separately described the same financing as EUR 7.7 million Series Seed - that is the same round, not a separate one. Sesamers' phantom EUR 12 million January 2025 round and EUR 33 million total are unsupported and excluded.",
+          "lead_investors": [
+            "Alven"
+          ],
+          "participants": [
+            "Bpifrance Digital Venture",
+            "Contrarian Ventures",
+            "Emblem"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding",
+          "label": "Founded early 2024 in Paris via Entrepreneur First",
+          "value": "Altrove (legal name Altrove Tech SAS) was founded in early 2024 in Paris by Cambridge alumnus Dr Joonatan Laulainen and second-time founder Thibaud Martin, who met at Entrepreneur First. The company was created to find substitutes for critical inorganic materials whose supply is geopolitically concentrated.",
+          "source": "https://tech.eu/2024/07/03/altrove-raises-eur37m-for-rare-earth-alternatives/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "technology",
+          "label": "Physics-based AI + automated synthesis lab",
+          "value": "Altrove combines physics-based AI models with an automated synthesis and self-learning characterisation lab to design, make and validate new inorganic materials - not merely predict them. By its October 2025 seed announcement it had demonstrated rare-earth-free magnetic materials for high-performance motors and non-toxic, lead-free materials for sensors and actuators.",
+          "source": "https://biobase.whitefordresearch.com/companies/altrove",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "commercial-traction",
+          "label": "12+ industrial partnerships",
+          "value": "By its $10 million seed announcement on 31 October 2025, Altrove said it had signed more than a dozen deals and partnerships with major players in automotive, electronics and energy. The seed capital is earmarked for scaling its automated synthesis and characterisation labs and bringing its first materials to industrial volume.",
+          "source": "https://www.jouinvest.com/altrove-ai-materials-paris/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altruist is a self-clearing custodian built exclusively for independent registered investment advisors (RIAs), combining custody, clearing, trading, billing and reporting in one platform. Vanguard announced its acquisition of Altruist in August 2026 and the deal has since closed.",
@@ -52637,9 +52802,152 @@
       "hq_city": "Culver City",
       "hq_country": "United States",
       "name": "Altruist",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.businesswire.com/news/home/20230412005541/en/Altruist-raises-112M-Series-D-to-take-on-Schwab-and-Fidelity-in-128-trillion-RIA-market/",
-      "website": "https://www.altruist.com"
+      "website": "https://www.altruist.com",
+      "funding_rounds": [
+        {
+          "id": "altruist-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-11-25",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://www.institutionalinvestor.com/article/2aucrzsa72lr93z248su8/ria-intel/altruist-partners-with-its-first-financial-planning-software-rightcapital",
+          "note": "$8.5 million Series A announced 25 November 2019 led by Venrock, with participation from Ron Carson and Bill McNabb, per the company's announcement as recorded by Institutional Investor (which describes the round as an $8.5 million 2019 round led by Venrock); an aggregator variant of $9 million dated September 2018 misdates the round to the founding year and is excluded, as is an aggregator-only undisclosed Series A second close in January 2021.",
+          "lead_investors": [
+            "Venrock"
+          ],
+          "participants": [
+            "Ron Carson",
+            "Bill McNabb"
+          ]
+        },
+        {
+          "id": "altruist-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-05-19",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.institutionalinvestor.com/article/2aucrzsa72lr93z248su8/ria-intel/altruist-partners-with-its-first-financial-planning-software-rightcapital",
+          "note": "$50 million Series B announced in May 2021 led by Insight Partners with participation from Vanguard Group and Venrock, per Institutional Investor; a $90 million Series B figure in one private-market aggregator conflicts with every contemporaneous report and is excluded, and Vanguard participated but did not lead.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Vanguard Group",
+            "Venrock"
+          ]
+        },
+        {
+          "id": "altruist-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-11-01",
+          "amount": 110000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20230412005541/en/Altruist-raises-112M-Series-D-to-take-on-Schwab-and-Fidelity-in-128-trillion-RIA-market/",
+          "note": "Previously undisclosed $110 million Series C raised in November 2021 led by Declaration Partners with participation from Venrock, Insight Partners and Vanguard Group, first revealed in Altruist's own Series D announcement on Business Wire (12 April 2023); no standalone 2021 announcement exists, so the date is month-precision (1 November 2021).",
+          "lead_investors": [
+            "Declaration Partners"
+          ],
+          "participants": [
+            "Venrock",
+            "Insight Partners",
+            "Vanguard Group"
+          ]
+        },
+        {
+          "id": "altruist-series-d-2023",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2023-04-12",
+          "amount": 112000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20230412005541/en/Altruist-raises-112M-Series-D-to-take-on-Schwab-and-Fidelity-in-128-trillion-RIA-market/",
+          "note": "$112 million Series D announced 12 April 2023 co-led by Insight Partners and new investor Adams Street Partners, per the company's Business Wire release, bringing total funding to more than $290 million; participants included Bill McNabb, Ron Carson and Marty Bicknell.",
+          "lead_investors": [
+            "Insight Partners",
+            "Adams Street Partners"
+          ],
+          "participants": [
+            "Bill McNabb",
+            "Ron Carson",
+            "Marty Bicknell"
+          ]
+        },
+        {
+          "id": "altruist-series-e-2024",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2024-05-02",
+          "amount": 169000000,
+          "currency": "USD",
+          "source": "https://www.clay.com/dossier/altruist-funding",
+          "note": "$169 million Series E announced 2 May 2024 led by ICONIQ Growth, valuing Altruist at over $1.5 billion after 550% revenue growth in 2023, per the company's announcement as recorded across trade coverage and aggregators (amount, lead and valuation consistent across all sources); participants included Granite Capital Management, Adams Street Partners and Sound Ventures.",
+          "lead_investors": [
+            "ICONIQ Growth"
+          ],
+          "participants": [
+            "Granite Capital Management",
+            "Adams Street Partners",
+            "Sound Ventures"
+          ]
+        },
+        {
+          "id": "altruist-series-f-2025",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2025-04-22",
+          "amount": 152000000,
+          "currency": "USD",
+          "source": "https://www.gic.com.sg/newsroom/all/altruist-raises-152m-series-f-led-by-gic-to-accelerate-innovation-for-growth-oriented-rias/",
+          "note": "$152 million Series F announced 22 April 2025 led by GIC at an approximately $1.9 billion valuation, per GIC's own newsroom release, bringing total funding to over $600 million (the six priced rounds sum to $601.5 million, which cross-checks); participants included Salesforce Ventures, Geodesic Capital, Baillie Gifford, Carson Family Office and ICONIQ Growth.",
+          "lead_investors": [
+            "GIC"
+          ],
+          "participants": [
+            "Salesforce Ventures",
+            "Geodesic Capital",
+            "Baillie Gifford",
+            "Carson Family Office",
+            "ICONIQ Growth"
+          ]
+        },
+        {
+          "id": "altruist-acquisition-2026",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2026-12-01",
+          "amount_text": "Undisclosed",
+          "source": "https://www.wealthmanagement.com/financial-technology/vanguard-closes-46-billion-deal-for-altruist",
+          "note": "Vanguard completed its acquisition of Altruist on 1 December 2026 under a definitive agreement announced 26 August 2026, per WealthManagement; Vanguard did not disclose terms - reported figures of about $4.0 billion (WSJ via Reuters) and $4.6 billion all-cash (Axios/WealthManagement) are unconfirmed press reports, so no amount is encoded. Altruist continues as a standalone Vanguard business under its existing brand and leadership."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding",
+          "label": "Founded 2018 by Jason Wenk in Culver City",
+          "value": "Altruist Corp was created in 2018 by Jason Wenk, an industry veteran who had previously founded and led multiple billion-dollar-plus technology-enabled RIAs. Headquartered in Culver City, California, it launched as an introducing broker-dealer in 2019 before building its own clearing capability.",
+          "source": "https://www.businesswire.com/news/home/20230412005541/en/Altruist-raises-112M-Series-D-to-take-on-Schwab-and-Fidelity-in-128-trillion-RIA-market/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "self-clearing-platform",
+          "label": "Self-clearing custodian built exclusively for RIAs",
+          "value": "In 2023 Altruist launched Altruist Clearing and became self-clearing, making it - on its own description - the first company to combine clearing, custody and a complete suite of advisory software (account opening, trading, reporting, billing) in one solution. It describes itself as the modern custodian built exclusively for independent registered investment advisors.",
+          "source": "https://www.businesswire.com/news/home/20230412005541/en/Altruist-raises-112M-Series-D-to-take-on-Schwab-and-Fidelity-in-128-trillion-RIA-market/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "ssg-acquisition-scale",
+          "label": "SSG acquisition made it the third-largest RIA custodian by firms served",
+          "value": "In March 2023 Altruist acquired Shareholders Service Group (SSG), a San Diego brokerage and custodial platform, adding more than 1,600 advisor firms and giving it close to 10% market share of RIA firms. By April 2025 it served over 4,700 advisors.",
+          "source": "https://www.wealthmanagement.com/financial-technology/altruist-acquires-ria-custodial-platform-shareholders-service-group",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "AltSchool built a personalised learning model and K-12 software platform, first through its own network of lab schools. In 2019 it handed the schools to Higher Ground Education and rebranded as Altitude Learning, a software company; operations stopped in 2025.",
@@ -52661,8 +52969,117 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "AltSchool",
-      "reviewed_at": "2026-12-05",
-      "source": "https://marketbrief.edweek.org/strategy-operations/ed-tech-provider-altschool-announces-sweeping-transformation/2019/06"
+      "reviewed_at": "2026-12-21",
+      "source": "https://marketbrief.edweek.org/strategy-operations/ed-tech-provider-altschool-announces-sweeping-transformation/2019/06",
+      "funding_rounds": [
+        {
+          "id": "altschool-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-10-01",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2014/03/18/former-googlers-altschool-raises-33m-from-founders-fund-and-a16z-to-reimagine-primary-education/",
+          "note": "Seed round dated October 2013 by PitchBook (month precision, aggregator-only date) with participation from First Round Capital, Harrison Metal, Baseline Ventures and Collaborative Fund; the amount is irreconcilable across sources (PitchBook $1.1 million, TechCrunch 'previously raised $3 million', VentureBeat '$4 million in seed funding'), so no amount is encoded rather than picking one figure.",
+          "participants": [
+            "First Round Capital",
+            "Harrison Metal",
+            "Baseline Ventures",
+            "Collaborative Fund"
+          ]
+        },
+        {
+          "id": "altschool-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-03-18",
+          "amount": 33000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/03/18/former-googlers-altschool-raises-33m-from-founders-fund-and-a16z-to-reimagine-primary-education/",
+          "note": "$33 million Series A announced 18 March 2014 co-led by Founders Fund and Andreessen Horowitz, per TechCrunch, with participation from First Round Capital, Harrison Metal, John Doerr, Jonathan Sackler, Learn Capital and Omidyar Network; Forge's $32.29 million is an aggregator cap-table figure for the same round.",
+          "lead_investors": [
+            "Founders Fund",
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "First Round Capital",
+            "Harrison Metal",
+            "John Doerr",
+            "Jonathan Sackler",
+            "Learn Capital",
+            "Omidyar Network"
+          ]
+        },
+        {
+          "id": "altschool-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-05-04",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.edsurge.com/news/2015-05-04-mark-zuckerberg-silicon-valley-investors-bet-100-million-on-altschool",
+          "note": "$100 million Series B announced 4 May 2015 led by Founders Fund, Andreessen Horowitz and Mark Zuckerberg and Priscilla Chan's donor-advised fund at Silicon Valley Community Foundation, per EdSurge; the headline round comprised $75 million of equity plus a $25 million debt facility for school expansion (WSJ via EdSurge) - it is encoded once at the announced $100 million and no separate debt round is encoded, to avoid double-counting. Cumulative funding after this round was reported as $133 million.",
+          "lead_investors": [
+            "Founders Fund",
+            "Andreessen Horowitz",
+            "Silicon Valley Community Foundation"
+          ],
+          "participants": [
+            "Emerson Collective",
+            "First Round Capital",
+            "Learn Capital",
+            "John Doerr",
+            "Harrison Metal",
+            "Jonathan Sackler",
+            "Omidyar Network",
+            "Adrian Aoun"
+          ]
+        },
+        {
+          "id": "altschool-series-c-2017",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-05-02",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://marketbrief.edweek.org/financing-investment/k-12-dealmaking-altschool-raises-40-million-revolution-prep-raises-4-million/2017/05",
+          "note": "$40 million Series C reported 2 May 2017 from an SEC filing (via Axios), per Education Week Market Brief; the filing said the round could total up to $80 million - that is a filing ceiling, not an amount raised, and is not encoded. PitchBook and Forge independently confirm a $40 million Series C on the same date; no investors were disclosed."
+        },
+        {
+          "id": "altschool-lms-sale-2021",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2021-01-15",
+          "amount_text": "Undisclosed",
+          "source": "https://www.edsurge.com/news/2021-01-15-the-edtech-company-formerly-known-as-altschool-sold-its-tech-so-what-s-left",
+          "note": "Sale of Altitude Learning's learning-management system (AltSchool's post-2019 name), together with a small product, design and engineering team, to Higher Ground Education, reported 15 January 2021 by EdSurge for undisclosed terms; this was an asset sale, not a whole-company acquisition - Altitude Learning continued as an education consulting and professional-development firm. Dealroom's aggregator-only $2.8 million April 2018 round is uncorroborated and excluded.",
+          "lead_investors": [
+            "Higher Ground Education"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-and-founders",
+          "label": "Founded 2013 in San Francisco by Ventilla and Mediratta",
+          "value": "AltSchool was founded in San Francisco in 2013 by Max Ventilla, a former Google executive and co-founder of Aardvark (acquired by Google in 2010), together with Bharat Mediratta. It opened its first micro-school in San Francisco's Dogpatch neighbourhood in September 2013, starting with about 20 students.",
+          "source": "https://techcrunch.com/2014/03/18/former-googlers-altschool-raises-33m-from-founders-fund-and-a16z-to-reimagine-primary-education/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "model-microschools-platform",
+          "label": "Micro-schools + personalised-learning platform",
+          "value": "AltSchool operated a network of small private K-8 lab (micro-)schools that doubled as testbeds for its own technology platform for personalised learning. At its peak the network reached nine sites in the Bay Area and New York before closures and consolidation from 2017 reduced it to four.",
+          "source": "https://www.edsurge.com/news/2015-05-04-mark-zuckerberg-silicon-valley-investors-bet-100-million-on-altschool",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "rebrand-altitude-learning-2019",
+          "label": "Rebrand to Altitude Learning (2019) and 2021 LMS sale",
+          "value": "In June 2019 AltSchool announced it would rebrand as Altitude Learning, stop operating schools directly, and focus on selling its personalised-learning software and professional services; its four remaining lab schools passed to Montessori operator Higher Ground Education. In January 2021 Altitude Learning sold the LMS itself to Higher Ground and continued as an education consulting organisation.",
+          "source": "https://marketbrief.edweek.org/strategy-operations/ed-tech-provider-altschool-announces-sweeping-transformation/2019/06",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "AltspaceVR was a social virtual reality platform where users met as avatars for live events, games and watch parties. Microsoft acquired it in October 2017 and shut the platform down on 10 March 2023.",
@@ -52697,8 +53114,91 @@
       "hq_city": "Redwood City",
       "hq_country": "United States",
       "name": "AltspaceVR",
-      "reviewed_at": "2026-12-05",
-      "source": "https://vrarwiki.com/wiki/AltspaceVR"
+      "reviewed_at": "2026-12-21",
+      "source": "https://vrarwiki.com/wiki/AltspaceVR",
+      "funding_rounds": [
+        {
+          "id": "altspacevr-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-09-11",
+          "amount": 5200000,
+          "currency": "USD",
+          "source": "https://roadtovr.com/altspacevr-seed-investment-5-2-million-svvr-13/",
+          "note": "$5.2 million seed total announced 11 September 2014, per Road to VR; this is the cumulative seed total (it more than doubled an initial roughly $2.5 million announced about two months earlier) and is encoded once - the earlier tranche is not added on top. No lead was named; participants included Dolby Family Ventures, Formation 8, Google Ventures, Tencent, Lux Capital, Foundation Capital, Rothenberg Ventures, SV Angel, Haystack Fund, Raine Ventures, Promus Ventures and Western Technology Investment.",
+          "participants": [
+            "Dolby Family Ventures",
+            "Formation 8",
+            "Google Ventures",
+            "Tencent",
+            "Lux Capital",
+            "Foundation Capital",
+            "Rothenberg Ventures",
+            "SV Angel",
+            "Haystack Fund",
+            "Raine Ventures",
+            "Promus Ventures",
+            "Western Technology Investment"
+          ]
+        },
+        {
+          "id": "altspacevr-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-07-29",
+          "amount": 10300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/07/29/pay-per-virtual-reality/",
+          "note": "$10.3 million Series A announced 29 July 2015, per TechCrunch and corroborating trade press, taking cumulative funding to about $15.7 million; Comcast Ventures was the new investor, with Tencent, Dolby Family Ventures, Raine Ventures, Lux Capital and others participating. Contemporaneous reports name no lead (TechCrunch's 2017 shutdown piece retrospectively calls it Raine Ventures-led - that conflict is recorded here and no lead is encoded); aggregator roundings to $10 million are the same round.",
+          "participants": [
+            "Comcast Ventures",
+            "Tencent",
+            "Dolby Family Ventures",
+            "Raine Ventures",
+            "Lux Capital",
+            "Western Technology Investment",
+            "Maven Ventures",
+            "Promus Ventures",
+            "Streamlined Ventures",
+            "Rothenberg Ventures"
+          ]
+        },
+        {
+          "id": "altspacevr-acquisition-2017",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2017-10-03",
+          "amount_text": "Undisclosed",
+          "source": "https://blogs.windows.com/windowsexperience/2017/10/03/the-era-of-windows-mixed-reality-begins-october-17/",
+          "note": "Microsoft acquired AltspaceVR, announced 3 October 2017 on Microsoft's Windows blog, for undisclosed terms. AltspaceVR had announced closure in July 2017 after a follow-on round fell through, kept operating from August 2017 with help from an unnamed third party, and was revealed in October to have been acquired by Microsoft; it continued as a standalone service under Microsoft.",
+          "lead_investors": [
+            "Microsoft"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-and-founders",
+          "label": "Founded 2013 in Redwood City",
+          "value": "AltspaceVR was founded in 2013 in Redwood City, California, by Eric Romo (CEO, a former SpaceX propulsion lead analyst), with Gavan Wilhite and David Gudmundson. Romo started the company in his home office before it became one of the earliest social VR platforms.",
+          "source": "https://gamesbeat.com/microsoft-resuscitates-altspacevr-for-social-mixed-reality/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product-social-vr-platform",
+          "label": "Social VR platform",
+          "value": "AltspaceVR let users meet as avatars in shared 3D virtual spaces for meetups, comedy shows, yoga, dance parties and large live events, joining via VR headsets or PC/Mac in 2D mode. Microsoft said it reached users in over 160 countries.",
+          "source": "https://blogs.windows.com/windowsexperience/2017/10/03/the-era-of-windows-mixed-reality-begins-october-17/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "shutdown-2023",
+          "label": "Shut down 10 March 2023",
+          "value": "Microsoft announced on 20 January 2023 that it would sunset AltspaceVR on 10 March 2023 and shift its VR focus to workplace experiences powered by Microsoft Mesh. Users were told to hold final events and download their data before the closure; the service went offline on that date.",
+          "source": "https://techcrunch.com/2023/01/21/rip-altspace-vr-microsoft/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altur builds AI agents for debt collection for banks and lenders, negotiating with debtors over voice and WhatsApp/chat channels while staying within banking regulations.",
@@ -52736,9 +53236,47 @@
       "hq_city": "Monterrey",
       "hq_country": "Mexico",
       "name": "Altur",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://masonq.com/2025/09/11/trending-%f0%9f%87%b2%f0%9f%87%bd-revolutionize-debt-collection-with-ai-powered-agents/",
-      "website": "https://altur.io"
+      "website": "https://altur.io",
+      "funding_rounds": [
+        {
+          "id": "altur-pre-seed-2025",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-09-01",
+          "amount": 500000,
+          "currency": "USD",
+          "source": "https://pitchbook.com/profiles/company/904250-35",
+          "note": "$500,000 pre-seed recorded by PitchBook and LinkedIn/Crunchbase-derived data dated 1 September 2025 (aggregator-only, month precision), with Y Combinator as the participant - Altur was the only Mexican company in Y Combinator's Summer 2025 batch. Aggregators record the same YC-era financing three ways (CB Insights: $500,000 convertible note June 2025 and $600,000 total; PitchBook: also a Seed entry dated 18 September 2025) and Dealroom's separate $125,000 seed is very likely the standard YC SAFE tranche component of the same $500,000 - all are encoded once here, not summed.",
+          "participants": [
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-and-founders",
+          "label": "Founded in Mexico City by Olave and Fernandez",
+          "value": "Altur was founded in Mexico City (founding year conflicting across aggregators: 2022 per LinkedIn/PitchBook, 2023 per YC-derived summaries) by Luis Olave (co-founder and CEO) and Pedro Fernandez (co-founder and CTO). The pair spent the two years before Altur operating debt collections in Mexico, and Altur was the only Mexican company in Y Combinator's Summer 2025 batch.",
+          "source": "https://www.ycombinator.com/companies/altur",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product-voice-ai-collections",
+          "label": "Voice AI agents for debt collection",
+          "value": "Altur provides autonomous voice and text agents that run debt collection and banking sales end to end - segmenting accounts, dialling, negotiating payment plans and handling objections, then following up on WhatsApp and SMS. Named customers on its site include R2, Compartamos Banco, DiDi and Albo.",
+          "source": "https://www.altur.io",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction-collections-volume",
+          "label": "$6M collected (company-reported)",
+          "value": "Altur reports that in the six months after launching in Mexico it collected over $6 million using only AI agents, with no human call-centre operators. This is a company-reported figure from its YC profile, not independently verified, and is collections processed for clients, not Altur revenue.",
+          "source": "https://www.ycombinator.com/companies/altur",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alveogene (styled AlveoGene) is a spin-out of the UK Respiratory Gene Therapy Consortium developing inhaled gene therapies for rare respiratory diseases on a proprietary lentiviral delivery platform. It was formed in July 2023 and launched on 14 September 2023.",
@@ -52784,9 +53322,48 @@
       "hq_city": "Oxford",
       "hq_country": "United Kingdom",
       "name": "Alveogene",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://alveogene.com/about-us/",
-      "website": "https://www.alveogene.com"
+      "website": "https://www.alveogene.com",
+      "funding_rounds": [
+        {
+          "id": "alveogene-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-09-14",
+          "amount_text": "Undisclosed",
+          "source": "https://www.americanpharmaceuticalreview.com/1315-News/607042-AlveoGene-Launches-to-Develop-Unique-Inhaled-Gene-Therapies-for-Rare-Respiratory-Disorders/",
+          "note": "Seed round at AlveoGene's launch on 14 September 2023, created by Oxford Science Enterprises, Harrington Discovery Institute and Old College Capital; the launch release discloses no amount, so none is encoded (CB Insights' $3.34 million total is aggregator-only with no primary corroboration). The roughly GBP 72 million repeatedly cited is grant funding to the UK Respiratory Gene Therapy Consortium over more than a decade that developed the underlying platform - it is not an AlveoGene round and is not encoded. A Series A raise described as in progress in early 2026 is unclosed and excluded.",
+          "participants": [
+            "Oxford Science Enterprises",
+            "Harrington Discovery Institute",
+            "Old College Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "origin-and-platform-licence",
+          "label": "Origin and InGenuiTy platform licence",
+          "value": "AlveoGene was created by Oxford Science Enterprises, Harrington Discovery Institute and Old College Capital in partnership with six leading scientists from the UK Respiratory Gene Therapy Consortium, and is the first company advanced by the Oxford-Harrington Rare Disease Centre Therapeutics Accelerator. It holds an exclusive licence to the consortium's InGenuiTy next-generation lentiviral delivery platform for respiratory diseases, excluding use of the CFTR gene.",
+          "source": "https://vet.ed.ac.uk/roslin/news-events/archive/2023/spinout-company-focuses-on-inhaled-gene-therapy",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "pipeline-candidates",
+          "label": "Pipeline - AVG-001 to AVG-004",
+          "value": "All AlveoGene candidates use the same InGenuiTy lentiviral backbone to deliver a transgene directly to the lung: AVG-001 for alpha-1 antitrypsin deficiency lung disease, AVG-002 for lethal neonatal surfactant protein B deficiency, AVG-003 for ABCA3 surfactant protein deficiency, and AVG-004, at an earlier triage stage, for idiopathic pulmonary fibrosis.",
+          "source": "https://alveogene.com/product-pipeline/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "avg002-fda-designations",
+          "label": "AVG-002 FDA designations",
+          "value": "The FDA granted AVG-002 Rare Pediatric Disease Designation on 15 November 2024 and Orphan Drug Designation on 3 December 2024 for lethal neonatal SP-B deficiency. On marketing authorisation AVG-002 would qualify for a tradable Priority Review Voucher.",
+          "source": "https://alveogene.com/press_release/alveogenes-novel-inhaled-gene-therapy-avg-002-receives-orphan-drug-designation-from-fda-for-lethal-neonatal-surfactant-protein-b-sp-b-deficiency/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alvin is a data lineage platform that automatically maps how data flows through tables, dashboards and pipelines so data teams can trace errors and improve data quality; it later focused on BigQuery cost optimisation.",
@@ -52813,9 +53390,54 @@
       "hq_city": "Tallinn",
       "hq_country": "Estonia",
       "name": "Alvin",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://siliconcanals.com/alvin-bags-6-1m-vc-project-a/",
-      "website": "https://alvin.ai"
+      "website": "https://alvin.ai",
+      "funding_rounds": [
+        {
+          "id": "alvin-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-10-12",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://siliconcanals.com/alvin-bags-6-1m-vc-project-a/",
+          "note": "$6 million seed round announced 12 October 2022 led by Project A Ventures, per Silicon Canals and VentureBeat (European coverage reports EUR 6.1 million - the same round with FX variance; aggregator $5.92 million figures are also this round, not a second one). Participants were Icebreaker.vc, Nomad Capital, Chris Schagen, Nick Handel and Ragnar Sass. The $740,000 January 2022 pre-seed led by Ingressive Capital belongs to a different company - the Kenyan personal-finance app Alvin (alvin.finance) - and is excluded.",
+          "lead_investors": [
+            "Project A Ventures"
+          ],
+          "participants": [
+            "Icebreaker.vc",
+            "Nomad Capital",
+            "Chris Schagen",
+            "Nick Handel",
+            "Ragnar Sass"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-and-headquarters",
+          "label": "Founded in Tallinn by Mashiter and Sahlen",
+          "value": "Alvin was founded in 2018 in Tallinn, Estonia, by Dan Mashiter (previously at Gousto and people.io) and Martin Sahlen. The company operates from Telliskivi, Tallinn, and built its team around data-platform experience.",
+          "source": "https://siliconcanals.com/alvin-bags-6-1m-vc-project-a/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "data-lineage-technology",
+          "label": "Automatic data-lineage graph",
+          "value": "Alvin's core technology automatically builds and maintains a highly accurate graph dataset representing connections between columns, tables, dashboards, SaaS platforms, jobs, ML models and people. Data teams use it to trace errors, run impact and regression analysis, detect pipeline inefficiencies and identify unused assets.",
+          "source": "https://techfundingnews.com/alvin-secures-6m-to-better-data-quality-and-maps-flows/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "bigquery-optimisation-platform",
+          "label": "Pivot to autonomous BigQuery cost optimisation",
+          "value": "Alvin has evolved from pure lineage to an autonomous BigQuery optimisation platform that sits between customer tools and BigQuery, analysing workloads in real time and selecting the most cost-effective execution method query by query. Google Cloud, where Alvin is a validated BigQuery partner, reports customers cutting BigQuery compute spend by 45-60%.",
+          "source": "https://cloud.google.com/customers/alvin-ai",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alyce is an AI-powered corporate gifting platform that recommends personalised gifts and lets recipients accept, exchange or donate them. Sendoso acquired Alyce's assets in February 2024.",
@@ -52829,8 +53451,104 @@
       "hq_city": "Boston",
       "hq_country": "United States",
       "name": "Alyce",
-      "reviewed_at": "2026-12-05",
-      "source": "https://bostonseed.com/expertise/"
+      "reviewed_at": "2026-12-21",
+      "source": "https://bostonseed.com/expertise/",
+      "funding_rounds": [
+        {
+          "id": "alyce-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-10-24",
+          "amount": 5300000,
+          "currency": "USD",
+          "source": "https://www.builtinboston.com/articles/alyce-raises-funding-corporate-gifting",
+          "note": "Seed round of $5.3 million announced 24 October 2017 led by Boston Seed Capital, per Built In Boston, with participation from Founder Collective, General Catalyst, Manifest Investment Partners and Golden Ventures; PitchBook records the close as 12 October 2017 (aggregator date variance) and Tracxn mislabels the round Series A - the contemporary reporting calls it the seed round.",
+          "lead_investors": [
+            "Boston Seed Capital"
+          ],
+          "participants": [
+            "Founder Collective",
+            "General Catalyst",
+            "Manifest Investment Partners",
+            "Golden Ventures"
+          ]
+        },
+        {
+          "id": "alyce-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-06-11",
+          "amount": 11500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/06/11/alyce-picks-up-11-5-million-series-a-to-help-companies-give-better-corporate-gifts/",
+          "note": "$11.5 million Series A announced 11 June 2019 led by Manifest Investment Partners, per TechCrunch, with participation from General Catalyst, Boston Seed Capital, Golden Ventures, Morningside and Victress Capital, bringing cumulative disclosed funding to $16.8 million; PitchBook's 31 May 2019 deal date is aggregator variance, not a separate round.",
+          "lead_investors": [
+            "Manifest Investment Partners"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Boston Seed Capital",
+            "Golden Ventures",
+            "Morningside",
+            "Victress Capital"
+          ]
+        },
+        {
+          "id": "alyce-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-04-08",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/04/08/alyce-an-ai-based-personalised-corporate-gifting-startup-raises-30m/",
+          "note": "$30 million Series B announced 8 April 2021 led by General Catalyst, per TechCrunch and the company's Business Wire release, with all incumbent investors participating; the release states total funding of $48 million, while the three verifiable rounds sum to $46.8 million - the roughly $1.2 million gap is unexplained (likely unannounced pre-seed or angel capital) and no fourth round is invented from it.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Boston Seed Capital",
+            "Golden Ventures",
+            "Manifest Investment Partners",
+            "Morningside",
+            "Victress Capital"
+          ]
+        },
+        {
+          "id": "alyce-acquisition-2024",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-02-01",
+          "amount_text": "Undisclosed",
+          "source": "https://martech.org/sendoso-acquires-alyce/",
+          "note": "Sendoso acquired Alyce's assets under an asset purchase agreement announced 1 February 2024, per MarTech; terms were not disclosed. Alyce initially continued as Alyce by Sendoso and has since been folded into the Sendoso platform.",
+          "lead_investors": [
+            "Sendoso"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-and-headquarters",
+          "label": "Founded 2015 in Boston by Greg Segall",
+          "value": "Alyce was founded in December 2015 in Boston, Massachusetts, by Greg Segall. It built an AI-powered Personal Experience platform for B2B sales, marketing and customer-success teams, headquartered in Boston throughout its independent life.",
+          "source": "https://techcrunch.com/2019/06/11/alyce-picks-up-11-5-million-series-a-to-help-companies-give-better-corporate-gifts/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "recipient-choice-personalisation",
+          "label": "Recipient-choice personalised gifting",
+          "value": "Alyce differentiated on recipient choice: its AI researched recipients' interests inside and outside work and let recipients choose, swap or decline a gift rather than receiving a pre-selected corporate gift. The platform integrated with CRM and marketing tools to trigger and track gifting, direct mail and swag as account-based outreach.",
+          "source": "https://martech.org/sendoso-acquires-alyce/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "sendoso-acquisition",
+          "label": "Acquired by Sendoso in February 2024",
+          "value": "Sendoso acquired Alyce's assets on 1 February 2024, combining two of the largest corporate-gifting platforms. Alyce operated as Alyce by Sendoso immediately after the deal and its recipient-choice features were subsequently integrated into Sendoso's sending platform, ending Alyce as a standalone product.",
+          "source": "https://martech.org/sendoso-acquires-alyce/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Ama (ama) is an AI recruitment agent for active sourcing and executive search: teams brief it on a role and it maps the whole market, grades candidates against the brief and drafts outreach, returning a shortlist in about 30 minutes. It is made in Germany, GDPR-compliant and hosted in the EU.",
@@ -52844,9 +53562,32 @@
       ],
       "hq_country": "Germany",
       "name": "Ama",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.heyama.ai/",
-      "website": "https://www.heyama.ai"
+      "website": "https://www.heyama.ai",
+      "profile_facts": [
+        {
+          "key": "founder-background",
+          "label": "Co-founded by Christian Angele",
+          "value": "Ama was co-founded by Christian Angele (co-founder and CEO), who previously ran executive searches himself and later led hiring at a fast-growing company where he hired 700 people in one year. He built ama to give search firms the market knowledge that previously required research time most teams did not have.",
+          "source": "https://www.heyama.ai/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "recruitment-agent-workflow",
+          "label": "Brief to talent map and shortlist in 30 minutes",
+          "value": "Recruiters brief ama's Recruitment Agent in a short chat with a job description; ama converts it into weighted criteria, builds a target-company list, grades every relevant profile in the market against 30+ criteria, ranks a shortlist and drafts personalised outreach for each person. The company claims the full cycle - brief to first messages - takes about 30 minutes.",
+          "source": "https://www.heyama.ai/how-it-works",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "eu-gdpr-hosting",
+          "label": "Made in Germany, EU-hosted and GDPR-compliant",
+          "value": "Ama is positioned as Made in Germany, hosted in the EU and GDPR-compliant, and ready for the EU AI Act. It works only from public professional profiles and external candidates - never employee data - and states customer and candidate data are never used to train AI models.",
+          "source": "https://www.heyama.ai/active-sourcing",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Amai Proteins designs new proteins computationally and produces them by precision fermentation, starting with sweelin, a sweet protein intended as a healthy, sustainable sugar substitute.",
@@ -52869,9 +53610,67 @@
       "hq_city": "Rehovot",
       "hq_country": "Israel",
       "name": "Amai Proteins",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://innovationisrael.org.il/en/article/sweet-tasting-innovation/",
-      "website": "https://amaiproteins.com"
+      "website": "https://amaiproteins.com",
+      "funding_rounds": [
+        {
+          "id": "amai-proteins-zora-2020",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-07-07",
+          "amount_text": "Undisclosed",
+          "source": "https://amaiproteins.com/news/",
+          "note": "Early backing from ZORA Ventures announced in July 2020 via the company's own news archive (the ZORA announcement 'Investing in Amai and the Case for Bits and Atoms'), with The Kitchen FoodTech Hub and the Israel Innovation Authority also listed as backers in Calcalist's 2020 profile; no primary source confirms an amount or a stage - an aggregator claim of $1 million Seed in April 2020 is unconfirmed, so the amount is undisclosed and no stage is encoded.",
+          "lead_investors": [
+            "ZORA Ventures"
+          ]
+        },
+        {
+          "id": "amai-proteins-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-09-06",
+          "amount": 11300000,
+          "currency": "USD",
+          "source": "https://www.calcalistech.com/ctech/articles/0,7340,L-3917233,00.html",
+          "note": "$11.3 million Series A reported by Calcalist CTech in September 2021 as recently completed, with participants including iAngels, Welltech1 Ventures, Zora Ventures, Sucden, BayWa, Dragones, SGInnovate, K3 Ventures and Japan-Israel Hi-Tech Ventures; no single lead was named. Aggregator splits of $6.025 million (2020) plus $5.25 million (July 2021) totalling about $11.275 million are most plausibly tranches of this same raise and are not double-counted; a $5 million SAFE recorded only in aggregators for March 2021 is likewise not encoded separately. The $100 million Series B reported in December 2022 was only an in-progress initial closing being finalised (FoodNavigator) with no confirmed completion, and is excluded.",
+          "participants": [
+            "iAngels",
+            "Welltech1 Ventures",
+            "Zora Ventures",
+            "Sucden",
+            "BayWa",
+            "Dragones",
+            "SGInnovate",
+            "K3 Ventures",
+            "Japan-Israel Hi-Tech Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-and-headquarters",
+          "label": "Founded 2016 in Rehovot by Dr Ilan Samish",
+          "value": "Amai Proteins was founded in 2016 in Rehovot, Israel, by Dr Ilan Samish ('Amai' means 'sweet' in Japanese). The company develops and commercialises IP-protected designer proteins for the food, beverage and dietary-supplement industries from its Rehovot base.",
+          "source": "https://www.prnewswire.com/apac/news-releases/sweelin-is-now-fda-gras-approved-clearing-the-path-for-accelerated-us-commercialization-302689463.html",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "sweelin-sweet-protein",
+          "label": "Sweelin - sweet protein about 3,000x sweeter than sugar",
+          "value": "Amai's lead product, sweelin, is a monellin-based sweet protein inspired by the serendipity berry, produced by precision fermentation and approximately 3,000 times sweeter than sugar weight-for-weight. It is designed to enable 40-70% sugar reduction in foods and drinks, and Amai reports a completed clinical study showing sweelin does not affect blood glucose, insulin or GLP-1 levels in healthy adults.",
+          "source": "https://www.prnewswire.com/apac/news-releases/sweelin-is-now-fda-gras-approved-clearing-the-path-for-accelerated-us-commercialization-302689463.html",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "regulatory-clearances-2026",
+          "label": "FDA GRAS, Singapore and Israel clearances in 2026",
+          "value": "In February 2026 the US FDA completed review of Amai's GRAS notice for sweelin (GRN No. 1269) and issued a 'no questions' response for use as a general sweetener, clearing US commercialisation. Amai followed this with Singapore Food Agency approval as a food additive in May 2026 and Israeli approval in August 2026.",
+          "source": "https://www.prnewswire.com/apac/news-releases/sweelin-approved-in-singapore-as-a-food-additive-expanding-amai-proteins-regulatory-footprint-into-asia-302780807.html",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Amara makes Amara Home, a voice-controlled tablet and docking station that lets older adults reach family messages, video calls, games and news entirely by voice, with no menus or passwords. It raised €3.7 million in pre-seed funding from ECONA, Caesar VC and IBB Ventures.",
