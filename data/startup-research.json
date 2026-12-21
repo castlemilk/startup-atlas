@@ -51325,9 +51325,66 @@
       "hq_city": "Woburn",
       "hq_country": "United States",
       "name": "Alsym Energy",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.businesswire.com/news/home/20220615005167/en/Alsym-Energy-Emerges-From-Stealth-To-Provide-Low-Cost-High-Performance-Rechargeable-Batteries",
-      "website": "https://alsym.com"
+      "website": "https://alsym.com",
+      "funding_rounds": [
+        {
+          "id": "alsym-energy-funding-2024",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-04-03",
+          "amount": 78000000,
+          "currency": "USD",
+          "source": "https://www.alsym.com/alsym-energy-announces-78m-funding-round-led-by-tata-limited-and-general-catalyst/",
+          "note": "$78 million funding round announced 3 April 2024 jointly led by Tata Limited and General Catalyst, with participation from Thrive Capital, Thomvest and Drads Capital, per the company's Business Wire release, which states no stage; aggregators conflict on the stage (SetterVC/Tracxn say Series B, PitchBook/CB Insights say Series C), so no stage is encoded. The company's June 2022 stealth-emergence release said $32 million had been raised to date at that point; aggregator splits of that cumulative figure into Series A/B tranches are incompatible and are not encoded as separate rounds.",
+          "lead_investors": [
+            "Tata Limited",
+            "General Catalyst"
+          ],
+          "participants": [
+            "Thrive Capital",
+            "Thomvest",
+            "Drads Capital"
+          ]
+        },
+        {
+          "id": "alsym-energy-mmap-grant-2025",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2025-04-24",
+          "amount": 200000,
+          "currency": "USD",
+          "source": "https://masstech.org/news/healey-driscoll-administration-awards-more-37-million-23-massachusetts-manufacturing-companies",
+          "note": "$200,000 Massachusetts Manufacturing Accelerate Program (MMAP) grant awarded 24 April 2025, per the Massachusetts Technology Collaborative announcement listing 'Alsym Energy, Malden - $200,000' among 23 recipients; aggregator copies giving a May 2025 date are superseded by the grantor's own award date.",
+          "lead_investors": [
+            "Massachusetts Technology Collaborative"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Co-founders",
+          "value": "Alsym was founded in 2015 and co-founded by Mukesh Chatter (President and CEO, previously co-founder of Nexabit Networks), MIT mechanical-engineering professor Kripa Varanasi, and RPI mechanical-engineering professor Nikhil Koratkar.",
+          "source": "https://www.businesswire.com/news/home/20220615005167/en/Alsym-Energy-Emerges-From-Stealth-To-Provide-Low-Cost-High-Performance-Rechargeable-Batteries",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product - Na-Series sodium-ion battery",
+          "value": "Alsym launched its Na-Series sodium-ion battery on 14 October 2025: a non-flammable, non-toxic cell purpose-built for stationary energy storage, rated for up to 10,000 cycles (about 20 years), using non-FEOC-sourced materials and aimed at data centres, utilities and renewable deployment.",
+          "source": "https://www.solarpowerworldonline.com/2025/10/alsym-energy-ready-to-scale-massachusetts-developed-sodium-ion-battery-cell/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Funding to stealth emergence",
+          "value": "Alsym emerged from stealth on 15 June 2022 stating it had raised $32 million to date, with Helios Climate Ventures named among its investors; that cumulative figure is recorded here rather than as a round because aggregator splits of it into individual tranches conflict with each other.",
+          "source": "https://www.businesswire.com/news/home/20220615005167/en/Alsym-Energy-Emerges-From-Stealth-To-Provide-Low-Cost-High-Performance-Rechargeable-Batteries",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alt is a marketplace and vault for graded collectible trading cards that lets collectors buy, sell, store, value and borrow against alternative assets, starting with sports cards.",
@@ -51341,9 +51398,120 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Alt",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://boardroom.tv/alt-trading-card-investment-platform-launch/",
-      "website": "https://alt.xyz"
+      "website": "https://alt.xyz",
+      "funding_rounds": [
+        {
+          "id": "alt-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-03-11",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2021/03/11/sports-trading-card-platform-alt-launches-with-31-million-in-funding-and-plenty-of-market-hype/",
+          "note": "Seed round led by First Round Capital, reported by TechCrunch at Alt's public launch on 11 March 2021; TechCrunch reported Alt had wrapped a seed and a Series A receiving more than $31 million across both rounds combined, and no per-round split was ever disclosed, so no amount is encoded on either round.",
+          "lead_investors": [
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "alt-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-11",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2021/03/11/sports-trading-card-platform-alt-launches-with-31-million-in-funding-and-plenty-of-market-hype/",
+          "note": "Series A led by Seven Seven Six, reported by TechCrunch at Alt's public launch on 11 March 2021 alongside the First Round-led seed; the more-than-$31 million reported was the combined total across the seed and Series A with no disclosed split, so no amount is encoded. Aggregators that book the whole $31 million as a single seed round mislabel the combined total.",
+          "lead_investors": [
+            "Seven Seven Six"
+          ],
+          "participants": [
+            "First Round Capital",
+            "John Collison",
+            "Patrick Collison",
+            "Thirty Five Ventures",
+            "SV Angel",
+            "BoxGroup",
+            "Chapter One",
+            "Addition Ventures",
+            "Sue Wagner"
+          ]
+        },
+        {
+          "id": "alt-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-11-11",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/11/11/collectible-card-trading-platform-alt-raises-75m-as-it-eyes-other-asset-categories-and-preps-its-mobile-launch/",
+          "note": "$75 million Series B announced 11 November 2021 led by Spearhead at a valuation the company stated as over $325 million, per TechCrunch, taking disclosed equity funding to $106 million; participants included Seven Seven Six, Breyer Capital, Tom Brady, Giannis Antetokounmpo, Alex Morgan and Candace Parker.",
+          "lead_investors": [
+            "Spearhead"
+          ],
+          "participants": [
+            "Seven Seven Six",
+            "Vibe Capital",
+            "Breyer Capital",
+            "Shrug Capital",
+            "Apollo Projects",
+            "Tom Brady",
+            "Giannis Antetokounmpo",
+            "Alex Morgan",
+            "Candace Parker",
+            "Marlon Humphrey"
+          ]
+        },
+        {
+          "id": "alt-debt-2022",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2022-07-21",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/en/news-release/2022/07/21/2483804/0/en/alt-announces-200-million-in-new-funding-led-by-atalaya-capital-management-as-it-launches-alt-advance-its-new-lending-product.html",
+          "note": "$200 million debt financing announced 21 July 2022 led by Atalaya Capital Management, per the company's GlobeNewswire release, to fund the launch of ALT Advance, its lending product letting users borrow against vaulted graded collectibles; this is debt, not equity, and aggregator totals that fold it into equity raised should not be used.",
+          "lead_investors": [
+            "Atalaya Capital Management"
+          ]
+        },
+        {
+          "id": "alt-debt-2025",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2025-07-18",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/trinity-capital-inc-provides-alt-platform-inc-with-up-to-40-million-asset-based-credit-facility-302508483.html",
+          "note": "Asset-based revolving credit facility of up to $40 million provided by Trinity Capital Inc., announced 18 July 2025 per the lender's PR Newswire release, supporting Alt's card-backed lending and instant cash advances; the $40 million is a committed maximum, not a drawn amount.",
+          "lead_investors": [
+            "Trinity Capital Inc."
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founder",
+          "label": "Founder",
+          "value": "Alt was founded and is led by CEO Leore Avidar, a longtime sports-card collector who previously co-founded the API company Lob; he built Alt to make buying alternative assets as easy and transparent as buying stocks.",
+          "source": "https://techcrunch.com/2021/03/11/sports-trading-card-platform-alt-launches-with-31-million-in-funding-and-plenty-of-market-hype/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product - marketplace, Vault and lending",
+          "value": "Alt is a full-service marketplace for investment-grade trading cards: users buy authenticated cards via fixed-price listings or weekly auctions, vault them in secure insured storage, and borrow cash against vaulted cards through its collateralised lending programme (ALT Advance).",
+          "source": "https://www.sfnet.com/home/industry-data-publications/the-secured-lender/tsl-express-daily-articles-news/tsl-express-daily-articles-news/2025/07/21/trinity-capital-inc.-provides-alt-platform-inc.-with-up-to-$40-million-asset-based-credit-facility",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Traction at Series B (Nov 2021)",
+          "value": "By November 2021 Alt users had stored over $70 million worth of cards in its Vault, the company had about 60 employees, and it had just hired eBay's former GM of collectibles, Nicole Colombo, as its first president ahead of its mobile-app launch.",
+          "source": "https://techcrunch.com/2021/11/11/collectible-card-trading-platform-alt-raises-75m-as-it-eyes-other-asset-categories-and-preps-its-mobile-launch/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "alt.bank is a Brazilian digital bank and card issuer focused on fair, transparent credit for underbanked consumers, known for its novücard with automatically increasing limits.",
@@ -51357,8 +51525,58 @@
       "hq_city": "São Paulo",
       "hq_country": "Brazil",
       "name": "alt.bank",
-      "reviewed_at": "2026-12-05",
-      "source": "https://technode.global/prnasia/alt-bank-migrates-card-operations-to-pismo-2/"
+      "reviewed_at": "2026-12-21",
+      "source": "https://technode.global/prnasia/alt-bank-migrates-card-operations-to-pismo-2/",
+      "funding_rounds": [
+        {
+          "id": "alt-bank-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-04",
+          "amount": 5500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/05/04/alt-bank-brazils-latest-fintech-targeting-the-unbanked-raises-5-5m/",
+          "note": "$5.5 million Series A announced 4 May 2021 led by Union Square Ventures - USV's first-ever investment in South America - per TechCrunch and USV's own announcement; no participants were named in either primary source. A July 2024 company boilerplate claim of 'more than $30 million in investment' led by USV cannot be reconciled with this single disclosed round and no additional round is invented from it; aggregator hints at undisclosed financings give no amounts or primary citations and are excluded.",
+          "lead_investors": [
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "alt-bank-loan-facility-2025",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2025-04-08",
+          "amount_text": "Undisclosed",
+          "source": "https://www.accialcapital.com/news/alt-bank-portfolio/",
+          "note": "Loan facility provided by Accial Capital, announced on the lender's site on 8 April 2025 (the article page itself is undated; the date is from the lender's news index); the amount and terms were not disclosed. The facility supports expanding access to fair, transparent credit in Brazil behind the NovuCard product.",
+          "lead_investors": [
+            "Accial Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founder",
+          "label": "Founder",
+          "value": "alt.bank was founded by serial entrepreneur Brad Liebmann, whose previous company Simply Business was acquired by US insurer Travelers in 2017 in a $480 million exit; he founded alt.bank with an explicit social mission to serve Brazil's unbanked.",
+          "source": "https://techcrunch.com/2021/05/04/alt-bank-brazils-latest-fintech-targeting-the-unbanked-raises-5-5m/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product - novucard",
+          "value": "alt.bank's flagship novucard, launched in July 2022, is described as Brazil's only credit card with automatically increasing limits, whose dynamic limit rises month by month as bills are paid on time and in full; the company also offers a turnkey white-label version of the card to businesses.",
+          "source": "https://www.aap.com.au/aapreleases/cision20240725ae68804/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Traction and target market",
+          "value": "Union Square Ventures said alt.bank targets the 100 million Brazilian adults who are underbanked or unbanked, and that one million Brazilians had downloaded its Android app by the time of USV's Series A investment in May 2021.",
+          "source": "https://www.usv.com/writing/alt-bank",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alta VR (now branded Alta) is a virtual-reality game studio best known for A Township Tale, an open-world multiplayer VR role-playing game; the game's servers were shut down in July 2026.",
@@ -51380,9 +51598,54 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "name": "Alta VR",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://techcrunch.com/2022/01/26/alta-closes-12-4m-seed-round-led-by-makers-fund-and-andreessen-horowitz/",
-      "website": "https://altavr.com"
+      "website": "https://altavr.com",
+      "funding_rounds": [
+        {
+          "id": "alta-vr-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-01-26",
+          "amount": 12400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/01/26/alta-closes-12-4m-seed-round-led-by-makers-fund-and-andreessen-horowitz/",
+          "note": "$12.4 million seed round announced 26 January 2022 co-led by Makers Fund and Andreessen Horowitz at a stated $62 million post-money valuation, with participation from Pioneer Fund, Boost VC, muru-D and Thomas Rice, per TechCrunch, corroborated the same day by Road to VR and GamesBeat; it is the only verifiable priced round for Alta - LinkedIn's claim of four rounds and over $12.8 million total implies earlier accelerator-era funding that no primary or trade source amounts, dates or stages, so no earlier round is encoded.",
+          "lead_investors": [
+            "Makers Fund",
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Pioneer Fund",
+            "Boost VC",
+            "muru-D",
+            "Thomas Rice"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Alta was founded in 2016 by Tima Anoshechkin (co-founder and CEO), Joel van de Vorstenbosch and Boramy Unn, as a Sydney- and San Francisco-based virtual-reality game studio; sources giving a 2022 founding date reflect the US incorporation of Alta Reality, Inc., not the studio's founding.",
+          "source": "https://techcrunch.com/2022/01/26/alta-closes-12-4m-seed-round-led-by-makers-fund-and-andreessen-horowitz/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product - A Township Tale",
+          "value": "Alta's flagship game A Township Tale is an open-world multiplayer VR RPG in which players inhabit a shared medieval-fantasy world, taking roles to survive, craft and build up a settlement together; it launched in pre-alpha on PC VR in 2018 and on Oculus Quest in July 2021, topping the Quest charts.",
+          "source": "https://roadtovr.com/township-tale-seed-investment-studio-alta/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "status",
+          "label": "Status - flagship game shut down in 2026",
+          "value": "Alta cancelled its second game, Reave, at the start of May 2026 and then closed A Township Tale: co-founder/CTO Joel van de Vorstenbosch announced its downloads and backend services would be taken down on 20 July 2026, after the studio explored and exhausted options to keep it live; no source confirms the studio itself has wound up, so only the game's shutdown is recorded.",
+          "source": "https://roadtovr.com/township-tale-shutting-down-july-2026/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altana builds an AI-powered model of the global supply chain, a shared product network that helps governments and enterprises manage trade compliance, risk and value-chain visibility.",
@@ -51404,9 +51667,117 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Altana",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://altana.ai/about/",
-      "website": "https://altana.ai"
+      "website": "https://altana.ai",
+      "funding_rounds": [
+        {
+          "id": "altana-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-11-24",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.cambridgenetwork.co.uk/news/altana-ai-secures-7-million-seed-funding-de-risk-global-supply-chains",
+          "note": "$7 million seed investment led by Amadeus Capital Partners with participation from Schematic Ventures, AlleyCorp and Working Capital - The Supply Chain Investment Fund, per the company's release republished by Cambridge Network; the release is undated in its republished form and the 24 November 2020 date is aggregator-sourced (Tracxn/Caplight), corroborated as November 2020 by FreightWaves' later coverage.",
+          "lead_investors": [
+            "Amadeus Capital Partners"
+          ],
+          "participants": [
+            "Schematic Ventures",
+            "AlleyCorp",
+            "Working Capital - The Supply Chain Investment Fund"
+          ]
+        },
+        {
+          "id": "altana-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-09-20",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.amadeuscapital.com/altana-ai-raises-15m-series-a-investment-to-build-the-single-source-of-truth-on-the-global-supply-chain/",
+          "note": "$15 million Series A led by GV (formerly Google Ventures), announced 20 September 2021 per Amadeus Capital's release, which states the round closed in May 2021 - aggregators dating it May 2021 use the close date; participants were Floating Point, Ridgeline Partners, Amadeus Capital Partners and Schematic Ventures, and total raised reached $22 million.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Floating Point",
+            "Ridgeline Partners",
+            "Amadeus Capital Partners",
+            "Schematic Ventures"
+          ]
+        },
+        {
+          "id": "altana-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-10-06",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://altana.ai/resources/news-and-press/series-b-funding",
+          "note": "$100 million Series B announced 6 October 2022 led by Activate Capital, per the company's own announcement, corroborated the same day by TechCrunch and SiliconANGLE, which put total raised at $122-123 million; some later summaries incorrectly add March Capital and Salesforce Ventures to this round - both were Series C participants and are excluded here on the primary release.",
+          "lead_investors": [
+            "Activate Capital"
+          ],
+          "participants": [
+            "OMERS Ventures",
+            "Prologis Ventures",
+            "Reefknot Investments",
+            "Four More Capital",
+            "GV",
+            "Amadeus Capital Partners",
+            "Floating Point",
+            "Ridgeline Partners"
+          ]
+        },
+        {
+          "id": "altana-series-c-2024",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2024-07-29",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20240729884964/en/Altana-Closes-%24200M-Series-C-to-Enable-the-Public-and-Private-Sectors-to-Take-Command-of-Global-Value-Chains",
+          "note": "$200 million Series C announced 29 July 2024 led by the US Innovative Technology Fund (USIT), per the company's Business Wire release, which stated a $1 billion valuation and total raised of about $322 million; Tracxn's $221 million figure and an SEC Form D summary's $221.4 million sold appear to be filing/total-sold figures, not the announced round size, and are not encoded as a separate round.",
+          "lead_investors": [
+            "US Innovative Technology Fund"
+          ],
+          "participants": [
+            "March Capital",
+            "Generation Investment Management",
+            "Salesforce Ventures",
+            "Friends and Family Capital",
+            "GV",
+            "Activate Capital",
+            "Floating Point",
+            "OMERS Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founding-and-hq",
+          "label": "Founded and headquartered in New York",
+          "value": "Altana Technologies, Inc. was founded in 2018 by Evan Smith, Peter Swartz and Raphael Tehranian and is headquartered in New York. The company describes itself as the network for trusted trade, connecting importers, suppliers, logistics providers and government agencies.",
+          "source": "https://altana.ai/about",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "federated-atlas-model",
+          "label": "Altana Atlas and federated learning",
+          "value": "Altana's platform, Altana Atlas, is a shared AI model of the global supply chain built on billions of data points. It uses a federated machine-learning architecture in which the model is delivered to customers' data rather than pooling sensitive data centrally, preserving privacy and sovereignty while producing shared risk intelligence.",
+          "source": "https://www.cambridgenetwork.co.uk/news/altana-ai-secures-7-million-seed-funding-de-risk-global-supply-chains",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "unicorn-series-c-2024",
+          "label": "Unicorn status, July 2024",
+          "value": "Altana reached a $1 billion valuation on its $200 million Series C in July 2024, led by Thomas Tull's US Innovative Technology Fund. The company positions the product as the world's first Value Chain Management System for governments and enterprises to manage security, procurement, compliance and global trade across multi-tier value chains.",
+          "source": "https://www.businesswire.com/news/home/20240729884964/en/Altana-Closes-%24200M-Series-C-to-Enable-the-Public-and-Private-Sectors-to-Take-Command-of-Global-Value-Chains",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altara builds AI agents and scientific-intelligence software that analyse fragmented R&D and manufacturing data for physical-science companies, improving experiments, product quality and yield.",
@@ -51424,9 +51795,53 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Altara",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://akta.pro/company-profiles/00vqltg/altara",
-      "website": "https://altara.ai"
+      "website": "https://altara.ai",
+      "funding_rounds": [
+        {
+          "id": "altara-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-05-05",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260505927252/en/Altara-Raises-$7M-to-Accelerate-Scientific-and-Industrial-Breakthroughs-with-Agentic-AI",
+          "note": "$7 million seed round announced 5 May 2026 led by Greylock, with participation from Neo, BoxGroup and Liquid 2 Ventures and Jeff Dean among the angels, per the company's Business Wire release, corroborated the same day by TechCrunch and Greylock's own post, which confirm it was the company's exit from stealth and its initial seed round; an aggregator claim of $7.6 million across two rounds including a 2023 round contradicts the primary record (founded 2025) and is excluded.",
+          "lead_investors": [
+            "Greylock"
+          ],
+          "participants": [
+            "Neo",
+            "BoxGroup",
+            "Liquid 2 Ventures",
+            "Jeff Dean"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders-harvard",
+          "label": "Founded 2025 by Tuecke and Yeo",
+          "value": "Altara was founded in 2025 in San Francisco by Eva Tuecke and Catherine Yeo, who met while studying computer science at Harvard University. Tuecke previously did particle physics research at Fermilab and worked at SpaceX; Yeo was an AI engineer at Warp and previously did AI research at IBM, MIT and Harvard.",
+          "source": "https://greylock.com/blog/introducing-altara-ai-for-the-physical-sciences/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "scientific-intelligence-platform",
+          "label": "Scientific intelligence platform for physical sciences",
+          "value": "Altara is building a scientific intelligence platform that uses AI agents to ingest and reason across fragmented, multimodal physical-sciences data - spreadsheets, instrument time series, wafer maps, images, PDFs and legacy on-prem systems - aiming to cut failure diagnosis and R&D analysis from weeks or months to minutes for semiconductors, batteries and advanced materials teams.",
+          "source": "https://www.businesswire.com/news/home/20260505927252/en/Altara-Raises-$7M-to-Accelerate-Scientific-and-Industrial-Breakthroughs-with-Agentic-AI",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "seed-and-stealth-exit-2026",
+          "label": "Out of stealth with a $7M Greylock-led seed",
+          "value": "Altara came out of stealth on 5 May 2026 announcing a $7 million seed round led by Greylock, with Neo, BoxGroup and Liquid 2 Ventures participating and Jeff Dean among the angels. Greylock partner Corinne Riley led the investment for the firm.",
+          "source": "https://techcrunch.com/2026/05/05/altara-secures-7m-to-bridge-the-data-gap-thats-slowing-down-physical-sciences/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altera is an applied AI research company building digital human beings — autonomous, socially intelligent AI agents — founded by researchers who left MIT in December 2023. It rebranded as Fundamental Research Labs in May 2025.",
@@ -51454,8 +51869,70 @@
       "hq_city": "Palo Alto",
       "hq_country": "United States",
       "name": "Altera",
-      "reviewed_at": "2026-12-05",
-      "source": "https://www.centralcharts.com/en/2757763-seed-innovations-limited-ord-1p/news/4670537-altera-closes-9m-seed-round-to-build-digital-human-beings-and-redefine-ai-agents"
+      "reviewed_at": "2026-12-21",
+      "source": "https://www.centralcharts.com/en/2757763-seed-innovations-limited-ord-1p/news/4670537-altera-closes-9m-seed-round-to-build-digital-human-beings-and-redefine-ai-agents",
+      "funding_rounds": [
+        {
+          "id": "altera-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-01-01",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://theaiinsider.tech/2024/05/13/altera-closes-9m-seed-round-to-build-digital-human-beings-and-redefine-ai-agents/",
+          "note": "$2 million pre-seed round from a16z SPEEDRUN and others, known only retrospectively from the May 2024 seed coverage ('following a $2 million pre-seed from a16z SPEEDRUN and others'), with secondary coverage dating it to January 2024 - no primary announcement and no exact day was found, so 1 January 2024 is a month-precision placeholder; the seed coverage's $11.1 million total implies $2.1 million raised before the seed, a $0.1 million discrepancy recorded here rather than resolved by inventing a figure.",
+          "participants": [
+            "a16z SPEEDRUN"
+          ]
+        },
+        {
+          "id": "altera-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-05-08",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://theaiinsider.tech/2024/05/13/altera-closes-9m-seed-round-to-build-digital-human-beings-and-redefine-ai-agents/",
+          "note": "$9 million seed round announced 8 May 2024 co-led by Patron and First Spark Ventures, with participation from a16z SPEEDRUN, Mitch Lasky, Stephen Lim, Vamos Ventures and Alumni Ventures, per the company's ACCESSWIRE release, corroborated by counsel Gunderson Dettmer's client news of the same date.",
+          "lead_investors": [
+            "Patron",
+            "First Spark Ventures"
+          ],
+          "participants": [
+            "a16z SPEEDRUN",
+            "Mitch Lasky",
+            "Stephen Lim",
+            "Greg Harper",
+            "Bob Meese",
+            "Rich Aldrich",
+            "Vamos Ventures",
+            "Alumni Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "mit-founders-digital-humans",
+          "label": "MIT lab spin-out building digital human beings",
+          "value": "Altera was founded in December 2023 by computational neuroscientist Robert Yang, who left an assistant professorship at MIT, with Andrew Ahn, Shuying Luo and Nico Christie; the co-founders shut down their MIT applied research lab to start the company. Its stated goal is building digital human beings - autonomous, socially intelligent agents that can learn, care and grow alongside people.",
+          "source": "https://theaiinsider.tech/2024/05/13/altera-closes-9m-seed-round-to-build-digital-human-beings-and-redefine-ai-agents/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "project-sid-piano",
+          "label": "Project Sid and the PIANO architecture",
+          "value": "Altera's Project Sid technical report (arXiv:2411.00114, 31 October 2024) introduced the PIANO (Parallel Information Aggregation via Neural Orchestration) architecture and simulated 10 to 1,000+ AI agents in Minecraft. The agents autonomously developed specialised roles, followed and changed collective rules, and engaged in cultural and religious transmission.",
+          "source": "https://arxiv.org/abs/2411.00114",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "rebrand-and-products-2025",
+          "label": "Renamed Fundamental Research Labs; Fairies and Shortcut",
+          "value": "The company renamed itself Fundamental Research Labs in May 2025 and moved from game agents toward general computer use, launching Fairies, a general-purpose desktop agent, and Shortcut, an Excel agent that Prosus said opened to the public in July 2025 after a waitlist of over 20,000. Atlas also carries a separate Fundamental Research Labs record, which already holds this company's $33 million Series A of August 2025 (led by Prosus Ventures), so that round is not duplicated on this record.",
+          "source": "https://www.prosus.com/news-insights/2025/prosus-leads-us-dollar-33-million-in-funding-in-fundamental-research-labs-secures",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altered State Machine (ASM) is a decentralised protocol for Non-Fungible Intelligence: ownable, trainable AI agents (ASM Brains) represented as NFTs and used across games, avatars and metaverse applications. ASM merged into Futureverse in the December 2022 roll-up of eight Web3 companies.",
@@ -51492,9 +51969,71 @@
       "hq_city": "Auckland",
       "hq_country": "New Zealand",
       "name": "Altered State Machine",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://app.dealroom.co/companies/altered_state_machine",
-      "website": "https://alteredstatemachine.xyz"
+      "website": "https://alteredstatemachine.xyz",
+      "funding_rounds": [
+        {
+          "id": "altered-state-machine-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-03-01",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://ventures.tcg.co/journal/artificial-intelligence-a-key-component-of-an-open-metaverse",
+          "note": "US$11 million seed round for March 2022: TCG's own post says 'TCG has led the Seed round' while Preqin describes the same round as led by TCG, 6th Man Ventures and AirTree Ventures, and AirTree calls it a 'US$11m strategic funding round' - the Seed normalisation rests on TCG's and Preqin's explicit seed wording, TCG is encoded as the sole lead on its own wording, and the March 2022 date is aggregator-sourced as no dated primary announcement was found.",
+          "lead_investors": [
+            "TCG"
+          ],
+          "participants": [
+            "6th Man Ventures",
+            "AirTree Ventures",
+            "Delphi Digital",
+            "Flamingo DAO",
+            "Warner Music Group",
+            "Coinbase Ventures",
+            "Outlier Ventures",
+            "Muse Capital",
+            "Dialectic",
+            "Blockchain Founders Fund",
+            "Raised in Space",
+            "Digital Asset Capital Management",
+            "Vendetta Capital"
+          ]
+        },
+        {
+          "id": "altered-state-machine-futureverse-merger-2022",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2022-12-15",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/futureverse-announces-merger-of-eight-web3-companies-with-united-goal-of-creating-an-open-metaverse-ecosystem-301704394.html",
+          "note": "Merger of eight Web3 companies into Futureverse announced 15 December 2022, per the PR Newswire release, corroborated the same week by GamesBeat; ASM was one of the eight rolled up, on undisclosed terms, so no amount is encoded. Futureverse's later $54 million Series A (July 2023) was a raise by the combined entity after ASM ceased to be independent and is NOT encoded on this record, and the April 2022 ASTO token generation event has no verifiable amount raised or primary announcement and is likewise not encoded as a round."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "non-fungible-intelligence",
+          "label": "Non-Fungible Intelligence: Brain, Memories, Form",
+          "value": "ASM is a decentralised protocol for creating, training, owning and trading AI agents as NFTs, a concept it calls Non-Fungible Intelligence. Each agent comprises a Brain (an NFT encoding a Genome Matrix of innate attributes), Memories (learned behavioural strategies stored as ML models) and a Form (its appearance and mode of operation).",
+          "source": "https://ventures.tcg.co/journal/artificial-intelligence-a-key-component-of-an-open-metaverse",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "asto-token-and-aifa",
+          "label": "ASTO token and first application AIFA",
+          "value": "ASM's ecosystem is powered by ASTO, an ERC-20 token used to train and mint agents, transact between agents and govern the protocol through the ElderDAO. Its first proving application was AIFA, a fantasy football-style game in which teams of autonomous AI agents compete in 4v4 matches.",
+          "source": "https://www.airtree.vc/open-source-vc/making-nfts-smart-our-investment-in-altered-state-machine",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "futureverse-and-ai-league",
+          "label": "Rolled into Futureverse; ASM powers FIFA's AI League",
+          "value": "ASM was one of eight Web3 companies merged into Futureverse in December 2022, becoming the AI layer of an open-metaverse stack built on The Root Network. Its protocol subsequently powered AI League, the FIFA-licensed 4v4 smart football game in which players act as coach and owner of AI teams.",
+          "source": "https://gamesbeat.com/ai-league-fifa-world-cup-mobile-game/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alteryx is an analytics automation platform for data preparation, blending and advanced analytics. It was founded in 1997 as SRC, LLC and renamed Alteryx in 2010 after its core product.",
@@ -51549,7 +52088,7 @@
       "hq_city": "Irvine",
       "hq_country": "United States",
       "name": "Alteryx",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.alteryx.com/about-us/newsroom/press-release/2010-03-24-src-llc-now-alteryx",
       "website": "https://www.alteryx.com",
       "profile_facts": [
@@ -51559,6 +52098,114 @@
           "value": "Alteryx was founded in 1997 as SRC, LLC and changed its company name to Alteryx in March 2010; the company's own press release of 24 March 2010, 'SRC, LLC is now Alteryx', announces the change to the name of its core product.",
           "source": "https://www.alteryx.com/about-us/newsroom/press-release/2010-03-24-src-llc-now-alteryx",
           "reviewed_at": "2026-12-06"
+        },
+        {
+          "key": "headquarters-irvine-california",
+          "label": "Headquarters",
+          "value": "Alteryx is headquartered in Irvine, California - its IPO prospectus gives its principal executive offices as 45 Michelson Drive, Suite 400, Irvine, CA 92612, and its 2024 take-private was announced from Irvine.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1689923/000119312517079425/d282071ds1a.htm",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "trifacta-acquisition-2022",
+          "label": "Trifacta acquisition",
+          "value": "Alteryx completed its acquisition of cloud data-engineering company Trifacta on 7 February 2022 for $400 million in cash, plus a roughly $75 million restricted-stock retention pool for Trifacta employees. Trifacta's product became the basis of Alteryx's Designer Cloud offering.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1689923/000119312522029926/d209904d8k.htm",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "nyse-listing-ayx-2017-2024",
+          "label": "NYSE listing (AYX), 2017-2024",
+          "value": "Alteryx listed its Class A common stock on the New York Stock Exchange under the ticker AYX from its March 2017 IPO until March 2024. On completion of the Clearlake/Insight acquisition on 19 March 2024 it became privately held and its stock ceased trading on the NYSE.",
+          "source": "https://clearlake.com/news/clearlake-capitalgroup-and-insight-partners-complete-acquisition-of-alteryx/",
+          "reviewed_at": "2026-12-21"
+        }
+      ],
+      "funding_rounds": [
+        {
+          "id": "alteryx-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-04-05",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/alteryx-secures-6m-series-a-funding-from-sap-ventures-119236749.html",
+          "note": "$6 million Series A announced 5 April 2011 from SAP Ventures (SAP Ventures Fund I), per the company's PR Newswire release, whose headline states the Series A; some aggregators file this round as 'Undisclosed', superseded by the primary release. SAP Ventures later renamed Sapphire Ventures - the same investor, not a second entity.",
+          "lead_investors": [
+            "SAP Ventures"
+          ]
+        },
+        {
+          "id": "alteryx-financing-2013",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2013-05-20",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/alteryx-raises-12-million-to-put-big-data-analytics-in-the-hands-of-all-business-analysts-208129931.html",
+          "note": "$12 million financing announced 20 May 2013 from Toba Capital and existing investor SAP Ventures, per the company's PR Newswire release, which states no stage; aggregators labelling it 'Series A' conflict with the 2011 round's own Series A label, so the primary source's unstaged wording is followed. Total raised after this round was $18 million, which cross-checks ($6M + $12M).",
+          "participants": [
+            "Toba Capital",
+            "SAP Ventures"
+          ]
+        },
+        {
+          "id": "alteryx-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-10-06",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/alteryx-secures-60-million-in-funding-to-meet-growing-global-demand-for-data-blending-and-advanced-analytics-278214961.html",
+          "note": "$60 million Series B announced 6 October 2014 led by Insight Venture Partners with participation from SAP Ventures and Toba Capital, per the company's PR Newswire release; total raised to date reached $78 million, which cross-checks.",
+          "lead_investors": [
+            "Insight Venture Partners"
+          ],
+          "participants": [
+            "SAP Ventures",
+            "Toba Capital"
+          ]
+        },
+        {
+          "id": "alteryx-series-c-2015",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2015-10-28",
+          "amount": 85000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/alteryx-secures-85-million-investment-to-address-the-data-blending-and-analytics-needs-of-260-million-underserved-data-workers-300167581.html",
+          "note": "$85 million investment round announced 28 October 2015 led by ICONIQ Capital and Insight Venture Partners with participation from Meritech Capital Partners, per the company's PR Newswire release, which itself states no stage; TechCrunch's 23 March 2017 coverage retrospectively identifies it as the company's Series C, which is the stage encoded. Total raised reached $163 million.",
+          "lead_investors": [
+            "ICONIQ Capital",
+            "Insight Venture Partners"
+          ],
+          "participants": [
+            "Meritech Capital Partners"
+          ]
+        },
+        {
+          "id": "alteryx-ipo-2017",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2017-03-24",
+          "amount": 126000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1689923/000119312517095583/d282071d424b4.htm",
+          "note": "Initial public offering priced 23 March 2017 and first traded on the NYSE (ticker AYX) on 24 March 2017: 9,000,000 Class A shares at $14.00 for $126 million gross, per the SEC prospectus (424B4); the $144.9 million figure in the S-1 registration-fee table is the maximum aggregate offering price including the underwriters' option, not the base raise, and after full greenshoe exercise the company sold 10.4 million shares for $131.4 million net proceeds per its 10-Q."
+        },
+        {
+          "id": "alteryx-acquisition-2024",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2024-03-19",
+          "amount": 4400000000,
+          "currency": "USD",
+          "source": "https://clearlake.com/news/clearlake-capitalgroup-and-insight-partners-complete-acquisition-of-alteryx/",
+          "note": "Clearlake Capital Group and Insight Partners completed their acquisition of Alteryx on 19 March 2024 at $48.25 per share in cash, a transaction value of about $4.4 billion including debt, per the acquirers' completion release; aggregators dating this 18 December 2023 use the definitive-agreement announcement date, not completion. The amount is a take-private transaction value, not capital raised by Alteryx.",
+          "lead_investors": [
+            "Clearlake Capital Group",
+            "Insight Partners"
+          ]
         }
       ]
     },
@@ -51609,9 +52256,62 @@
       "hq_city": "São Paulo",
       "hq_country": "Brazil",
       "name": "Altis",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.thecompanycheck.com/company/b/altis/eb1jvci818mxdjqlv",
-      "website": "https://altis.online"
+      "website": "https://altis.online",
+      "funding_rounds": [
+        {
+          "id": "altis-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-04-17",
+          "amount": 15000000,
+          "currency": "BRL",
+          "source": "https://magmapartners.com/post/magma-partners-invests-in-altis-to-turn-car-dealerships-into-lenders",
+          "note": "Seed round of R$15 million (about US$2.58-2.6 million) dated 17 April 2025 by PitchBook, with Magma Partners, Latitud and 99 Startups participating, per Magma Partners' own investment announcement (which gives no amount or date) corroborated by Pipeline/Valor's report of R$15 million raised from venture funds; the exact day is aggregator-only. Aggregator rows listing a second April 2025 'Debt - Conventional' round with the same investors and amount are the same round misclassified and are not encoded separately, and a PitchBook 'Early Stage VC' minority-stake purchase by UY3 (August 2026, amount undisclosed) maps to no controlled stage and is excluded.",
+          "participants": [
+            "Magma Partners",
+            "Latitud",
+            "99 Startups"
+          ]
+        },
+        {
+          "id": "altis-fidc-2025",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2025-12-23",
+          "amount": 50000000,
+          "currency": "BRL",
+          "source": "https://galapagoscapital.com/wp-content/uploads/2026/06/FIDC-Altis-Capital-Anuncio-de-Inicio.pdf",
+          "note": "FIDC (Fundo de Investimento em Direitos Creditorios / Credit Rights Investment Fund) offering of up to R$50 million structured by Galapagos Capital, registered with the CVM and announced 23 December 2025, per Galapagos Capital's CVM announcement (registration CVM/SRE/AUT/FDC/PRI/2025/2143), reported by LatAm Republic as a US$10 million raise to expand vehicle financing operations; the R$50 million is an authorised ceiling with a minimum placement of R$1 million in the filing, and Galapagos is the structurer/manager, not necessarily an investor. This is a securitisation vehicle to fund vehicle-loan origination, not equity.",
+          "participants": [
+            "Galapagos Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-2023-sao-paulo",
+          "label": "Founded 2023, Sao Paulo",
+          "value": "Altis was founded in 2023 and is headquartered in Sao Paulo, Brazil (its site gives its address as Av. Paulista, 509, Sala 1513, Sao Paulo). It builds embedded-lending infrastructure for car dealerships, resellers, marketplaces and other platforms.",
+          "source": "https://pitchbook.com/profiles/company/641790-01",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "banking-correspondent-model",
+          "label": "Banking-correspondent model",
+          "value": "Altis is not a bank and holds no lending licence of its own: it operates as a banking correspondent (correspondente bancario), supplying the technology, credit analysis and post-sale operation, while regulated partner financial institutions actually grant the credit.",
+          "source": "https://altis.online",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "founder-backgrounds-creditas-mercadolibre-kavak",
+          "label": "Founder backgrounds",
+          "value": "The founders brought Latin American fintech, credit and mobility operating experience: Luiz Eduardo Bettega sold his previous startup to Creditas, Pedro de Paula led credit at Mercado Libre and built the financing arm at Kavak, and Eduardo Renda worked on new revenue and financial products at Gringo and Kavak.",
+          "source": "https://magmapartners.com/post/magma-partners-invests-in-altis-to-turn-car-dealerships-into-lenders",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altitude AI builds an AI engineer for industrial automation: a generative AI platform that helps system integrators, OEMs and manufacturers write, review and troubleshoot PLC code, drawings and documentation. It began in robotics before focusing on industrial automation software.",
@@ -51634,9 +52334,60 @@
       "hq_city": "Salt Lake City",
       "hq_country": "United States",
       "name": "Altitude AI",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.getaltitudeai.com/about/",
-      "website": "https://www.getaltitudeai.com"
+      "website": "https://www.getaltitudeai.com",
+      "funding_rounds": [
+        {
+          "id": "altitude-ai-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-01-19",
+          "amount": 4110000,
+          "currency": "USD",
+          "source": "https://www.utahbusiness.com/industry/2023/04/03/venture-capital-spotlight-altitude-ai/",
+          "note": "Seed round of $4.11 million sold per the company's SEC Form D (filed under its earlier legal name Altitude Robots - the same company, whose 2023 product was robotic workstations before its pivot to industrial-automation software), dated 19 January 2023 by PitchBook with the Form D reporting a first sale of 6 January 2023; investors named by Kickstart Fund's own Utah Business essay are Kickstart Fund, Signal Peak Ventures, Fenton Founders Fund, Lerer Hippeau and Amplify.LA, with Kickstart featured but not explicitly called the lead in its own piece.",
+          "participants": [
+            "Kickstart Fund",
+            "Signal Peak Ventures",
+            "Fenton Founders Fund",
+            "Lerer Hippeau",
+            "Amplify.LA"
+          ]
+        },
+        {
+          "id": "altitude-ai-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-11-01",
+          "amount_text": "Undisclosed",
+          "source": "https://c2v.substack.com/p/c2v-november-notes-from-the-trenches-94c",
+          "note": "Second seed round dated 1 November 2024 by PitchBook (aggregator-only date and stage label), with C2 Ventures announced as an investor in its own November 2024 newsletter; the per-round amount was not disclosed in any source - PitchBook's $8.11 million company total minus the $4.11 million 2023 round implies about $4 million, but that inference is not encoded. A further PitchBook-only 'Early Stage VC' entry dated September 2025 has no announcement, amount or investor anywhere else, may re-date the 2024 seed, and is excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "headquarters-salt-lake-city-utah",
+          "label": "Headquarters",
+          "value": "Altitude AI is headquartered in downtown Salt Lake City, Utah, at 215 S State Street. Founder Ed Walker relocated from the San Francisco Bay Area to Salt Lake City during the pandemic and built the company there.",
+          "source": "https://pitchbook.com/profiles/company/506796-04",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "founder-ed-walker-background",
+          "label": "Founder background",
+          "value": "Founder and CEO Ed Walker worked on autonomous vehicles at Waymo (Google's self-driving car project) and on the first autonomous construction equipment at Built Robotics before founding Altitude AI. He graduated magna cum laude from Princeton University, where his computer science thesis focused on AI for Amazon's robotics systems.",
+          "source": "https://www.getaltitudeai.com/about/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "platform-coverage-66-platforms",
+          "label": "Platform coverage",
+          "value": "Altitude's AI reads documents, drawings and code across 66 PLC, robot, HMI and SCADA platforms, answers questions with the underlying evidence cited, and makes changes engineers can review rung by rung. The company says it is used by many of the top 10 largest control system integrators and saves teams over 50% of the time spent on documents, drawings and code.",
+          "source": "https://www.getaltitudeai.com/about/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alto (Alto Solutions, Inc.) is a self-directed IRA platform and custodian that lets individuals invest retirement funds in alternative assets such as startups, real estate and crypto. Eric Satz founded Alto in 2015 and the platform launched in 2018.",
@@ -51659,9 +52410,115 @@
       "hq_city": "Nashville",
       "hq_country": "United States",
       "name": "Alto",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.altoira.com/about",
-      "website": "https://www.altoira.com"
+      "website": "https://www.altoira.com",
+      "funding_rounds": [
+        {
+          "id": "alto-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-03-06",
+          "amount": 2800000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/en/news-release/2019/03/06/1748771/0/en/Alto-Raises-2-8-Million-Seed-Round-To-Help-Individual-Investors-Include-Startups-Real-Estate-Loans-Digital-Assets-and-Other-Alternatives-to-Diversify-Their-IRAs.html",
+          "note": "$2.8 million seed round announced 6 March 2019, per the company's GlobeNewswire release, which said it brought total funding to $3.8 million, implying about $1 million raised earlier for which no announcement, date or investors were found, so no earlier round is encoded; at announcement Alto was the exclusive IRA partner for AngelList.",
+          "participants": [
+            "Jake Gibson",
+            "Foundation Capital",
+            "Sequoia's Scout Fund",
+            "Amplify.LA",
+            "First Check",
+            "Green D Ventures"
+          ]
+        },
+        {
+          "id": "alto-seed-2019-aug",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-08-29",
+          "amount": 5400000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/en/news-release/2019/08/29/1908391/0/en/Alto-Completes-5-4-Million-Seed-Round-to-Put-Alternative-Investments-in-IRAs.html",
+          "note": "Second, separately announced seed round of $5.4 million announced 29 August 2019 led by Jefferson River Capital and Moment Ventures, per the company's GlobeNewswire release; no source calls it an extension, so the label stays Seed. A later private placement reported only by secondary sources conflicts on amount ($2.9 million vs $3.5 million) and month (October vs November 2020) and is excluded.",
+          "lead_investors": [
+            "Jefferson River Capital",
+            "Moment Ventures"
+          ],
+          "participants": [
+            "Foundation Capital",
+            "Sequoia's Scout Fund",
+            "Amplify.LA"
+          ]
+        },
+        {
+          "id": "alto-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-04-20",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/alto-closes-17-million-series-a-funding-round-to-accelerate-development-of-next-generation-alternative-investment-ira-platform-301272753.html",
+          "note": "$17 million Series A announced 20 April 2021 led by Unusual Ventures, per the company's PR Newswire release; SetterVC's 13 April 2021 date is likely the close rather than the announcement, and FinTech Magazine's $15 million body-text figure is an error against its own headline and every other source.",
+          "lead_investors": [
+            "Unusual Ventures"
+          ],
+          "participants": [
+            "Moment Ventures",
+            "Acrew Capital",
+            "Alpha Edison",
+            "Carta",
+            "Coinbase Ventures",
+            "Franklin Templeton",
+            "New York Life Ventures",
+            "Stone Ridge Holdings Group"
+          ]
+        },
+        {
+          "id": "alto-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-01-05",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/alto-closes-40-million-series-b-funding-round-to-help-more-people-use-682853",
+          "note": "$40 million Series B announced 5 January 2022 led by Advance Venture Partners (Alto's own blog misspells the lead as 'Advanced Venture Partners'), per the company's AccessWire release, corroborated by TechCrunch; Alto's own timeline places the close in December 2021, so the announcement date is encoded. At announcement Alto had over 15,000 IRA investors and about $1 billion in assets under custody.",
+          "lead_investors": [
+            "Advance Venture Partners"
+          ],
+          "participants": [
+            "Unusual Ventures",
+            "Acrew Capital",
+            "Alpha Edison",
+            "Foundation Capital",
+            "Gaingels",
+            "Coinbase Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "headquarters-nashville-tennessee",
+          "label": "Headquarters",
+          "value": "Alto Solutions, Inc. is based in Nashville, Tennessee, though it operates as a distributed/remote-first company and brings its team together at its Nashville HQ twice a year.",
+          "source": "https://www.altoira.com/about",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "angellist-exclusive-ira-partner-2019",
+          "label": "AngelList partnership",
+          "value": "At its March 2019 seed announcement Alto was the exclusive IRA partner for AngelList, the startup-investment platform, letting investors hold AngelList investments inside a self-directed Alto IRA.",
+          "source": "https://www.globenewswire.com/en/news-release/2019/03/06/1748771/0/en/Alto-Raises-2-8-Million-Seed-Round-To-Help-Individual-Investors-Include-Startups-Real-Estate-Loans-Digital-Assets-and-Other-Alternatives-to-Diversify-Their-IRAs.html",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "assets-under-custody-2b-2025",
+          "label": "Assets under custody",
+          "value": "Alto's own timeline records that it reached $2 billion in assets under custody in 2025, up from roughly $1 billion at its January 2022 Series B. In 2025 it also sold its CryptoIRA business to Public.com.",
+          "source": "https://www.altoira.com/about",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Altor Networks built security for virtual data centres, including the first firewall purpose-built for virtual networks. Juniper Networks acquired it in December 2010 for $95 million in cash.",
