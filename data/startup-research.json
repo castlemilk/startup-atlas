@@ -48980,9 +48980,32 @@
       "hq_city": "Mexico City",
       "hq_country": "Mexico",
       "name": "Aloi",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://fundraisingfox.com/companies/aloi-holdings",
-      "website": "https://aloi.tech"
+      "website": "https://aloi.tech",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aloi was founded in 2023 by Pedro Guerrero, Rodrigo Burgos and Samuel Giraldo Hoyos and is headquartered in Mexico City, per PitchBook; some Mexican press timelines place the founding in 2024.",
+          "source": "https://pitchbook.com/profiles/company/922425-94",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Aloi offers an AI-powered platform that unifies data from banks, CFDIs, ERPs and internal systems to reconcile, audit and centralise financial information for tax compliance with Mexico's SAT requirements, generating audit-ready documentation, recovering VAT and automatically producing DIOT filings.",
+          "source": "https://fundraisingfox.com/companies/aloi-holdings",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Funding status",
+          "value": "No priced round for the Mexican aloi.tech was verifiable: PitchBook lists two amount-undisclosed early-stage deals and a founder profile claims more than US$4.3 million raised prior to a Series A with no round breakdown, so no round is encoded; figures for a Swedish legal-tech company also named Aloi do not belong to this company.",
+          "source": "https://www.joinleland.com/pedro-guerrero",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Allos AI applies glass-box causal AI to reformulate complex small-molecule generic drugs, modelling how formulation, dosing, delivery and patient biology interact to drive clinical outcomes.",
@@ -50396,9 +50419,32 @@
       "hq_city": "Sacramento",
       "hq_country": "United States",
       "name": "AlmostApps",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://apis.io/providers/almostapps/",
-      "website": "https://almostapps.com"
+      "website": "https://almostapps.com",
+      "profile_facts": [
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AlmostApps' flagship product is Tailgate, described on its own site as a free-to-play mobile sports entertainment app making game day more fun for casual sports fans.",
+          "source": "https://www.almostapps.com/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "founders",
+          "label": "Founded / HQ",
+          "value": "AlmostApps (Almost) was founded in 2022 and is headquartered in Sacramento, California, per PitchBook; no primary source for the founding year or headquarters was found.",
+          "source": "https://pitchbook.com/profiles/company/615380-77",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Funding status",
+          "value": "PitchBook lists a single early-stage VC deal dated 1 May 2024 with Andreessen Horowitz and Parade Ventures and no disclosed amount, and no priced round was announced in any trade press searched, so no funding round is encoded for AlmostApps.",
+          "source": "https://pitchbook.com/profiles/company/615380-77",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Aloft built technology-enabled home appraisal and valuation services for lenders, combining a software platform with a network of appraisers; Inspectify acquired it in February 2025.",
@@ -50416,8 +50462,75 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Aloft",
-      "reviewed_at": "2026-12-05",
-      "source": "https://pitchbook.com/profiles/company/464339-62"
+      "reviewed_at": "2026-12-21",
+      "source": "https://pitchbook.com/profiles/company/464339-62",
+      "funding_rounds": [
+        {
+          "id": "aloft-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-03-25",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://pitchbook.com/profiles/company/464339-62",
+          "note": "$5 million seed round led by Andreessen Horowitz; the amount and lead are corroborated by the company's Series A release, which states Andreessen Horowitz led the seed and that the $20 million Series A brought total funds raised to $25 million, while the specific 25 March 2021 date is PitchBook's (aggregator) and no standalone seed release was found.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "aloft-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-11-18",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/aloft-raises-20m-series-a-to-accelerate-transformation-of-the-real-estate-appraisal-industry-301428490.html",
+          "note": "$20 million Series A announced 18 November 2021 led by Fifth Wall, with participation from Andreessen Horowitz, MetaProp, Spencer Rascoff (75 & Sunny), Chase Gilbert and Gokul Rajaram, per the company's PR Newswire release, which put total funds raised at $25 million.",
+          "lead_investors": [
+            "Fifth Wall"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "MetaProp",
+            "Spencer Rascoff",
+            "Chase Gilbert",
+            "Gokul Rajaram"
+          ]
+        },
+        {
+          "id": "aloft-acquisition-2025",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2025-02-26",
+          "amount_text": "Undisclosed",
+          "source": "https://www.geekwire.com/2025/inspectify-acquires-aloft-in-seattle-real-estate-startup-deal/",
+          "note": "Inspectify acquired Aloft in an all-cash transaction announced 26 February 2025 on undisclosed terms, per GeekWire and Inspectify's own announcement the same day; no amount is encoded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aloft was co-founded by Travis Soukup (CEO) and Yongxing Deng; GeekWire reported Deng left in 2023, and Soukup was a former Facebook manager who had worked at Clutter and at Modus.",
+          "source": "https://www.geekwire.com/2025/inspectify-acquires-aloft-in-seattle-real-estate-startup-deal/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Founded in 2021 and headquartered in Seattle, Aloft combined deep industry expertise, better data and standardised methodology to generate faster, simpler and more accurate home appraisal reports for lenders, operating in the Seattle and Portland metro areas at its Series A.",
+          "source": "https://www.prnewswire.com/news-releases/aloft-raises-20m-series-a-to-accelerate-transformation-of-the-real-estate-appraisal-industry-301428490.html",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "status",
+          "label": "Acquisition / exit status",
+          "value": "Aloft was acquired by Inspectify in an all-cash transaction announced on 26 February 2025 on undisclosed terms; the combined company would serve more than 300 existing clients with inspection, underwriting and valuation services.",
+          "source": "https://www.geekwire.com/2025/inspectify-acquires-aloft-in-seattle-real-estate-startup-deal/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alongside Finance builds on-chain crypto index products, led by AMKT, a token giving fully collateralised exposure to a market-capitalisation-weighted basket of the largest crypto assets.",
@@ -50461,8 +50574,52 @@
         }
       ],
       "name": "Alongside",
-      "reviewed_at": "2026-12-05",
-      "source": "https://techcrunch.com/2023/02/15/crypto-index-platform-alongside-raises-11m-led-by-a16z/"
+      "reviewed_at": "2026-12-21",
+      "source": "https://techcrunch.com/2023/02/15/crypto-index-platform-alongside-raises-11m-led-by-a16z/",
+      "funding_rounds": [
+        {
+          "id": "alongside-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-02-15",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/02/15/crypto-index-platform-alongside-raises-11m-led-by-a16z/",
+          "note": "$11 million seed round announced 15 February 2023 led by Andreessen Horowitz (a16z crypto), with participation from Coinbase Ventures, Franklin Templeton Investments, Village Global, Not Boring Capital and unnamed angels, per TechCrunch and corroborated by counsel Pillsbury's release; a SetterVC claim of only $5.5 million total contradicts the primary-sourced seed and is disregarded, and no second priced round was found.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Franklin Templeton Investments",
+            "Village Global",
+            "Not Boring Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Alongside was co-founded by Austin Diamond (CEO), Jun Ho Hong (head of engineering), Gauthier Le Meur (COO) and Rai Sur (CTO), per TechCrunch.",
+          "source": "https://techcrunch.com/2023/02/15/crypto-index-platform-alongside-raises-11m-led-by-a16z/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Alongside's first product, launched in January 2023, is the Alongside Crypto Market Index (AMKT), giving broad exposure to the crypto asset market through a single token, fully collateralised by the largest crypto assets weighted by market capitalisation and custodied by Coinbase at launch; Diamond described the company as building an on-chain Vanguard of low-fee index products.",
+          "source": "https://techcrunch.com/2023/02/15/crypto-index-platform-alongside-raises-11m-led-by-a16z/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Product evolution",
+          "value": "In November 2023 Alongside launched AMKT V2, migrating the product fully on-chain: V1 relied on a wrapped asset model with Coinbase as custodian, while V2 moves custody entirely on-chain with exposure to a basket of the top 15 cryptocurrencies through a single token, per The Block's reporting.",
+          "source": "https://btcnews.biz/cryptocurrencies/a16z-backed-crypto-index-platform-moves-on-chain-with-v2-launch/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alooma was a real-time data pipeline platform that streamed data from databases and SaaS tools into cloud data warehouses; Google acquired it in February 2019 for Google Cloud.",
@@ -50480,8 +50637,70 @@
       "hq_city": "Redwood City",
       "hq_country": "United States",
       "name": "Alooma",
-      "reviewed_at": "2026-12-05",
-      "source": "https://cloud.google.com/blog/topics/inside-google-cloud/google-announces-intent-to-acquire-alooma-to-simplify-cloud-migration"
+      "reviewed_at": "2026-12-21",
+      "source": "https://cloud.google.com/blog/topics/inside-google-cloud/google-announces-intent-to-acquire-alooma-to-simplify-cloud-migration",
+      "funding_rounds": [
+        {
+          "id": "alooma-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-08-18",
+          "amount": 3800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/03/14/alooma-scores-11-2-million-series-a-to-solve-data-science-pain-points/",
+          "note": "$3.8 million seed round from Lightspeed Venture Partners and Sequoia Capital; TechCrunch's contemporaneous Series A coverage confirms the amount and that the seed came from the same investors, while the specific 18 August 2014 date is aggregator-sourced (PitchBook/Tracxn) with no primary source for the exact day.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "alooma-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-03-14",
+          "amount": 11200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/03/14/alooma-scores-11-2-million-series-a-to-solve-data-science-pain-points/",
+          "note": "$11.2 million Series A announced 14 March 2016 led jointly by Lightspeed Venture Partners and Sequoia Capital, per TechCrunch and SiliconANGLE; Globes headlined the round as $11 million and PitchBook mis-dates the same round to January 2017, so the contemporaneous $11.2 million figure and March 2016 date are encoded.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "alooma-acquisition-2019",
+          "stage": "Acquisition",
+          "stage_normalised": "Acquisition",
+          "announced_on": "2019-02-19",
+          "amount_text": "Undisclosed",
+          "source": "https://cloud.google.com/blog/topics/inside-google-cloud/google-announces-intent-to-acquire-alooma-to-simplify-cloud-migration",
+          "note": "Google announced its intent to acquire Alooma on 19 February 2019; neither company disclosed terms, and the $100-150 million figure reported by Globes from market sources is an unconfirmed estimate that is not encoded as the amount."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founding and founders",
+          "value": "Alooma was founded in 2013 by Yoni Broyde and Yair Weinberger, and was headquartered in Redwood City, California, with a significant presence in Tel Aviv.",
+          "source": "https://techcrunch.com/2019/02/19/google-acquires-cloud-migration-platform-alooma/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Alooma provided a real-time data pipeline / ETL platform that let enterprises combine data from many sources into cloud data warehouses such as Google BigQuery, Amazon Redshift, Snowflake and Azure, handling and managing the pipelines for its users.",
+          "source": "https://techcrunch.com/2019/02/19/google-acquires-cloud-migration-platform-alooma/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "status",
+          "label": "Acquisition by Google",
+          "value": "Google announced its intent to acquire Alooma on 19 February 2019 to offer customers a streamlined, automated migration experience to Google Cloud; financial terms were not disclosed, and after closing Alooma would only accept new customers migrating to Google Cloud Platform.",
+          "source": "https://cloud.google.com/blog/topics/inside-google-cloud/google-announces-intent-to-acquire-alooma-to-simplify-cloud-migration",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Aloxy, a spin-off of imec and the University of Antwerp, makes plug-and-play industrial IoT sensors that remotely monitor manual valve positions and asset status in chemical and process plants.",
@@ -50527,9 +50746,92 @@
       "hq_city": "Antwerp",
       "hq_country": "Belgium",
       "name": "Aloxy",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.aloxy.io/publications/aloxy-raises-eu2m-to-launch-its-iot-solution-for-the-chemical-industry",
-      "website": "https://aloxy.io"
+      "website": "https://aloxy.io",
+      "funding_rounds": [
+        {
+          "id": "aloxy-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-09-07",
+          "amount": 2000000,
+          "currency": "EUR",
+          "source": "https://www.aloxy.io/publications/aloxy-raises-eu2m-to-launch-its-iot-solution-for-the-chemical-industry",
+          "note": "EUR 2 million Series A per Aloxy's own press release, which names the consortium of QBIC II, Innovation Fund, Engie Fabricom, The CoFoundry, Fidimec and the University of Antwerp, with Qbic leading the syndicate; the release as published carries no date and the 7 September 2018 date is PitchBook's (aggregator). Funds were for ATEX certification and starting volume production.",
+          "lead_investors": [
+            "Qbic II"
+          ],
+          "participants": [
+            "Innovation Fund",
+            "Engie Fabricom",
+            "The CoFoundry",
+            "Fidimec",
+            "University of Antwerp"
+          ]
+        },
+        {
+          "id": "aloxy-funding-round-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-06-16",
+          "amount": 3800000,
+          "currency": "EUR",
+          "source": "https://johncockerill.com/wp-content/uploads/2022/06/industrya-aloxy-en-pressrelease-20220615.pdf",
+          "note": "EUR 3.8 million funding round closed in June 2022 led by new investor Industrya, with participation from Qbic II, Innovation Fund, imec.istart and the University of Antwerp, per the John Cockerill / Industrya press release dated 16 June 2022; no stage label is given in the release, so the round is encoded stage-undisclosed rather than guessed as a Series B.",
+          "lead_investors": [
+            "Industrya"
+          ],
+          "participants": [
+            "Qbic II",
+            "Innovation Fund",
+            "imec.istart",
+            "University of Antwerp"
+          ]
+        },
+        {
+          "id": "aloxy-funding-round-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-03-11",
+          "amount": 7400000,
+          "currency": "EUR",
+          "source": "https://www.aloxy.io/publications/aloxy-raises-eu7-4-million-from-dow-venture-capital-emerson-ventures-and-existing-investors-to-accelerate-its-global-expansion",
+          "note": "EUR 7.4 million raised in March 2025 from new investors Dow Venture Capital and Emerson Ventures alongside existing investors Qbic Fund, Industrya Fund, Innovation Fund, imec.istart Fund and the University of Antwerp, per Aloxy's own press release; no stage label or lead is designated in the release, and the specific 11 March 2025 day comes from Silicon Canals / Preqin. A further roughly EUR 1.2 million raise mentioned only in a founder interview could not be sourced to a dated announcement and is excluded.",
+          "participants": [
+            "Dow Venture Capital",
+            "Emerson Ventures",
+            "Qbic Fund",
+            "Industrya Fund",
+            "Innovation Fund",
+            "imec.istart Fund",
+            "University of Antwerp"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Spin-off origin",
+          "value": "Aloxy was created in 2017 with the support of the imec.istart program as a spin-off of imec and the University of Antwerp (the company also states it was established in 2018), leveraging the institutions' low-power wireless IoT competences; its founders include Jan Coppens, Maarten Weyn, Glenn Ergeerts and Carl Stevens.",
+          "source": "https://www.aloxy.io/publications/aloxy-raises-eu2m-to-launch-its-iot-solution-for-the-chemical-industry",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Aloxy's industrial IoT solution combines wireless sensors and software to give real-time insight into manual operations in chemical and oil and gas plants, digitally monitoring the open/close position of manual valves, the activation of emergency showers and the status of line blinds using LPWAN technologies such as LoRaWAN.",
+          "source": "https://www.aloxy.io/publications/aloxy-raises-eu7-4-million-from-dow-venture-capital-emerson-ventures-and-existing-investors-to-accelerate-its-global-expansion",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Customers and reach",
+          "value": "As of March 2025 Aloxy was active in over 30 countries, with a customer base including Dow, Shell, BASF, Chevron and Halliburton; it is headquartered in Antwerp, Belgium, with a satellite office in Austin, Texas.",
+          "source": "https://www.aloxy.io/publications/aloxy-raises-eu7-4-million-from-dow-venture-capital-emerson-ventures-and-existing-investors-to-accelerate-its-global-expansion",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alpha-9 Oncology (formerly Alpha-9 Theranostics), a University of British Columbia spin-out, develops targeted radiopharmaceuticals for imaging and treating solid and hematologic cancers.",
@@ -50551,9 +50853,99 @@
       "hq_city": "Vancouver",
       "hq_country": "Canada",
       "name": "Alpha-9 Oncology",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://initiomedical.ca/ubc-biotech-spin-off-raises-75m-to-bring-cancer-treatments-to-patients/",
-      "website": "https://www.alpha9oncology.com"
+      "website": "https://www.alpha9oncology.com",
+      "funding_rounds": [
+        {
+          "id": "alpha-9-theranostics-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-04-28",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/alpha-9-theranostics-announces-11-million-series-a-financing-to-advance-portfolio-of-radiotherapeutics-and-diagnostics",
+          "note": "$11 million Series A announced 28 April 2021 led by Longitude Capital with participation from BVF Partners L.P. and insiders, per the company's Globe Newswire release; a Torys LLP page headlines the deal C$11 million while its own description calls it a US$11 million financing, so USD is encoded as best-supported, and PitchBook's $77K 2020 seed is aggregator-only and excluded.",
+          "lead_investors": [
+            "Longitude Capital"
+          ],
+          "participants": [
+            "BVF Partners L.P.",
+            "insiders"
+          ]
+        },
+        {
+          "id": "alpha-9-theranostics-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-12-14",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.a9oncology.com/category/press-releases/",
+          "note": "Oversubscribed $75 million Series B announced 14 December 2022 led by Nextech Invest, with participation from Frazier Life Sciences, Samsara BioCapital and Quark Venture plus existing investors Longitude Capital and BVF Partners, per Alpha-9's own press release; a Canadian Lawyer headline figure of $101,779,875 is the CAD equivalent of US$75 million, not a separate amount.",
+          "lead_investors": [
+            "Nextech Invest"
+          ],
+          "participants": [
+            "Frazier Life Sciences",
+            "Samsara BioCapital",
+            "Quark Venture",
+            "Longitude Capital",
+            "BVF Partners"
+          ]
+        },
+        {
+          "id": "alpha-9-oncology-series-c-2024",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2024-10-23",
+          "amount": 175000000,
+          "currency": "USD",
+          "source": "https://www.a9oncology.com/alpha-9-oncology-inc-announces-175-million-oversubscribed-series-c-financing-to-advance-robust-clinical-pipeline-of-radiopharmaceuticals/",
+          "note": "Oversubscribed $175 million Series C announced 23 October 2024 led by Lightspeed Venture Partners and Ascenta Capital, with participation from General Catalyst, a16z Bio + Health, RA Capital Management, Janus Henderson Investors, Delos Capital, Digitalis Ventures, Lumira Ventures, a healthcare fund managed by abrdn Inc., Frazier Life Sciences, Longitude Capital, Nextech Invest, BVF Partners LP and Samsara BioCapital, per the company's own press release; by this announcement the company had renamed from Alpha-9 Theranostics to Alpha-9 Oncology.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Ascenta Capital"
+          ],
+          "participants": [
+            "General Catalyst",
+            "a16z Bio + Health",
+            "RA Capital Management",
+            "Janus Henderson Investors",
+            "Delos Capital",
+            "Digitalis Ventures",
+            "Lumira Ventures",
+            "Frazier Life Sciences",
+            "Longitude Capital",
+            "Nextech Invest",
+            "BVF Partners LP",
+            "Samsara BioCapital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founding and founders",
+          "value": "Alpha-9 was founded in 2019 by researchers from the University of British Columbia and BC Cancer - Francois Benard, Kuo-Shyan Lin and David Perrin - and is based in Vancouver with a Boston presence.",
+          "source": "https://www.biospace.com/alpha-9-theranostics-announces-11-million-series-a-financing-to-advance-portfolio-of-radiotherapeutics-and-diagnostics",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Alpha-9 is a clinical-stage radiopharmaceutical company developing differentiated, highly targeted radiopharmaceuticals - imaging and therapeutic molecules - for solid and hematologic malignancies.",
+          "source": "https://www.a9oncology.com/alpha-9-oncology-inc-announces-175-million-oversubscribed-series-c-financing-to-advance-robust-clinical-pipeline-of-radiopharmaceuticals/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Total capital raised",
+          "value": "Across its three announced financings - the $11M Series A (2021), $75M Series B (2022) and $175M Series C (2024) - Alpha-9 raised $261 million to advance its clinical pipeline of radiopharmaceuticals.",
+          "source": "https://www.a9oncology.com/alpha-9-oncology-inc-announces-175-million-oversubscribed-series-c-financing-to-advance-robust-clinical-pipeline-of-radiopharmaceuticals/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alpha Impact was a social copy-trading platform for crypto that let users follow and automatically replicate experienced traders across exchanges; it has ceased operations.",
@@ -50571,9 +50963,52 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Alpha Impact",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://www.antler.co/blog/crypto-startup-alpha-impact-founders-series",
-      "website": "https://alphaimpact.fi"
+      "website": "https://alphaimpact.fi",
+      "funding_rounds": [
+        {
+          "id": "alpha-impact-token-sale-2021",
+          "stage": "Token purchase",
+          "stage_normalised": "Token sale",
+          "announced_on": "2021-04-23",
+          "amount": 3100000,
+          "currency": "USD",
+          "source": "https://www.antler.co/blog/crypto-startup-alpha-impact-founders-series",
+          "note": "$3.1 million raise completed 23 April 2021 led by LuneX Ventures with participation from Genesis Block Ventures, Solidity Ventures, SMO Capital and an undisclosed high-frequency trading firm, per DealStreetAsia's reporting; aggregators classify the round as an equity seed, but founder Hayden Hughes states in Antler's own founder interview that the company rejected VC term sheets in favour of a non-dilutive token fundraise, so it is encoded as a token sale on the founder's account with the classification conflict noted. Antler Singapore was an earlier investor for an undisclosed amount, not separately encoded.",
+          "lead_investors": [
+            "LuneX Ventures"
+          ],
+          "participants": [
+            "Genesis Block Ventures",
+            "Solidity Ventures",
+            "SMO Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founding and founders",
+          "value": "Alpha Impact was founded in 2020 in Singapore during the Antler Singapore cohort by Hayden Hughes (CEO) and Austin Chaird, who had first started trading crypto in 2017 and found it confusing for newcomers.",
+          "source": "https://www.antler.co/blog/crypto-startup-alpha-impact-founders-series",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Alpha Impact built a non-custodial social copy-trading network for crypto, designed to give a trader with $25 the same tools as one with 25 BTC, letting users follow and copy experienced traders and using the $IMPACT utility token for interactions between traders and investors on the platform.",
+          "source": "https://www.antler.co/blog/crypto-startup-alpha-impact-founders-series",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "status",
+          "label": "Ceased operations",
+          "value": "PitchBook lists Alpha Impact's status as Out of Business (profile last updated 7 August 2025), consistent with the copy-trading platform having ceased operations; no primary-source shutdown announcement with a date was found.",
+          "source": "https://pitchbook.com/profiles/company/465874-84",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "AlphaNova runs a collaborative AI-powered platform where quantitative researchers compete to build predictive trading models for asset prices and relative returns.",
@@ -50591,9 +51026,47 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "AlphaNova",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://pitchbook.com/profiles/company/819312-22",
-      "website": "https://www.alphanova.tech"
+      "website": "https://www.alphanova.tech",
+      "funding_rounds": [
+        {
+          "id": "alphanova-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-03-06",
+          "amount": 180000,
+          "currency": "USD",
+          "source": "https://pitchbook.com/profiles/company/819312-22",
+          "note": "$180,000 seed round from Antler dated 6 March 2025, per PitchBook and corroborated by nstartup, which agree on amount, stage, investor and date; the amount matches Antler MENAP's published standard inception investment of $180,000 via SAFE and Antler's MENAP page carries a testimonial from co-founder Marc Nunes, but no press release or trade-press coverage of the round was found, so the round is aggregator-sourced; akta.pro dates the Antler funding to December 2024 and the dated database records were preferred.",
+          "lead_investors": [
+            "Antler"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founding and HQ",
+          "value": "AlphaNova is a Singapore-based fintech and quantitative research company founded in 2024 by Marc Nunes and Alexey Shurygin, operating through the legal entity AlphaNova Capital Pte. Ltd.",
+          "source": "https://nstartup.me/startups/a288e774-a04d-44e4-9b2e-56dbcdd9aac7",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "AlphaNova turns financial forecasting problems into structured data-science competitions in which quant researchers submit predictive models for asset prices and relative returns, evaluated on held-out datasets, with top models eligible for licensing or integration into production trading strategies.",
+          "source": "https://nstartup.me/startups/a288e774-a04d-44e4-9b2e-56dbcdd9aac7",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Competitions",
+          "value": "AlphaNova runs recurring named challenges, including a Return Forecasting series, held bi-monthly with posted cash prizes ranging from $500 to $5,000 per contest.",
+          "source": "https://nstartup.me/startups/a288e774-a04d-44e4-9b2e-56dbcdd9aac7",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alpine Bio (formerly Nobell Foods, founded as Alpine Roads) uses molecular farming, engineering soybeans to produce dairy proteins such as casein, to make animal-free cheese and protein ingredients.",
@@ -50607,9 +51080,84 @@
       "hq_city": "South San Francisco",
       "hq_country": "United States",
       "name": "Alpine Bio",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://agfundernews.com/exclusive-molecular-farming-startup-nobell-foods-rebrands-as-alpine-bio-secures-10th-us-patent",
-      "website": "https://alpinebio.co"
+      "website": "https://alpinebio.co",
+      "funding_rounds": [
+        {
+          "id": "alpine-bio-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-03-01",
+          "amount": 125000,
+          "currency": "USD",
+          "source": "https://biobase.whitefordresearch.com/companies/alpine-bio",
+          "note": "$125,000 seed associated with Y Combinator's 2017 cohort; the company's own 2021 release confirms it launched from Y Combinator seed money in 2017, but the $125,000 figure is Dealroom-sourced only (aggregator) and consistent with YC's standard deal of the era, with no primary source stating the amount.",
+          "lead_investors": [
+            "Y Combinator"
+          ]
+        },
+        {
+          "id": "alpine-bio-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-09-13",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://vegnews.com/robert-downey-jr-nobell-foods-cheese",
+          "note": "$25 million Series A in 2019 attributed by VegNews (July 2021), with Andreessen Horowitz named as lead by SetterVC (aggregator); the company never announced the round in the press and its July 2021 release states only that it had raised over $25 million since launching from Y Combinator in 2017. An SEC Form D (first sale 13 September 2019, filed 20 August 2021) records $27,416,878 sold in an exempt equity offering, which does not exactly match the $25 million figure, and a Forge listing of a $10.65 million Series A dated 2017 is not reconciled and not encoded separately.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "alpine-bio-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-07-27",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/nobell-foods-raises-75m-series-b-to-introduce-cheese-made-from-plants-301342308.html",
+          "note": "$75 million Series B announced 27 July 2021 led by Breakthrough Energy Ventures per AgFunderNews, with participation from Andreessen Horowitz, FootPrint Coalition Ventures, Unovis, Germin8 Ventures, Fifty Years, AgFunder, Pear VC, GL Ventures and Mission Bay Capital, per the company's PR Newswire release, which put total funding at over $100 million; a Forge financing-table entry of $24.85 million for the same date conflicts with the company-announced $75 million and the company figure is encoded. Later Forge-listed Series B-2/B-3 entries (2025/2026) have no press or company confirmation and are excluded.",
+          "lead_investors": [
+            "Breakthrough Energy Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "FootPrint Coalition Ventures",
+            "Unovis",
+            "Germin8 Ventures",
+            "Fifty Years",
+            "AgFunder",
+            "Pear VC",
+            "GL Ventures",
+            "Mission Bay Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founding and founder",
+          "value": "Alpine Bio was founded in 2016 in San Francisco by Magi Richani, a project engineer who left her role at Shell, originally under the name Alpine Roads and later as Nobell Foods.",
+          "source": "https://startuply.vc/startup/nobell-foods-1o0qoj",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "The company engineers soybeans to produce casein, the key dairy protein responsible for cheese's melt and stretch, using a patented molecular farming platform to make cheeses that taste, melt, stretch and age like animal-derived cheese.",
+          "source": "https://www.prnewswire.com/news-releases/nobell-foods-raises-75m-series-b-to-introduce-cheese-made-from-plants-301342308.html",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "status",
+          "label": "Rebrand and platform expansion",
+          "value": "In April 2024 Nobell Foods rebranded as Alpine Bio, with Nobell becoming a division, signalling a broader molecular-farming platform beyond cheese; the company announced its tenth US patent at the rebrand.",
+          "source": "https://startuply.vc/startup/nobell-foods-1o0qoj",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alpine Start makes premium instant coffee and functional drink mixes from Colombian Arabica beans, designed for outdoor adventurers and travellers.",
@@ -50627,9 +51175,61 @@
       "hq_city": "Boulder",
       "hq_country": "United States",
       "name": "Alpine Start",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://vcnewsdaily.com/alpine-start-foods/venture-capital-funding/skhyvvmcvq",
-      "website": "https://alpinestartfoods.com"
+      "website": "https://alpinestartfoods.com",
+      "funding_rounds": [
+        {
+          "id": "alpine-start-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-10-30",
+          "amount": 1010000,
+          "currency": "USD",
+          "source": "https://pitchbook.com/profiles/company/221854-78",
+          "note": "$1.01 million seed round dated 30 October 2017 led by Slow Ventures; the company's own announcement (1 November 2017, also carried by FinSMEs) confirms the Slow Ventures investment but does not disclose the amount, so the amount and date are PitchBook's (aggregator), corroborated by Tracxn / The Company Check totals of $1.01 million; existing investors Steve Hughes (Sunrise Strategic Partners) and Hass Hassan (Greenmont Capital) were named in the company release as joined by Slow Ventures.",
+          "lead_investors": [
+            "Slow Ventures"
+          ],
+          "participants": [
+            "Steve Hughes",
+            "Hass Hassan"
+          ]
+        },
+        {
+          "id": "alpine-start-debt-2019",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2019-07-01",
+          "amount": 250000,
+          "currency": "USD",
+          "source": "https://tracxn.com/d/companies/alpine-start-foods/__3RDU9igrKrgzorO7TCOAVTGqhhIEk8kqenPpc05eRYQ",
+          "note": "$250,000 conventional debt round dated July 2019 classified by Tracxn and The Company Check (aggregators); PitchBook records a deal on 1 July 2019 without an amount and its $1.28 million total raised is consistent with the seed plus this debt, but no primary source for the debt was found, so the round is aggregator-sourced."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founding and founders",
+          "value": "Alpine Start was founded in 2016 in Boulder, Colorado by professional climber Matt Segal and Alex Hanifin to make a great-tasting, affordable instant coffee that can be prepared anywhere.",
+          "source": "https://vcnewsdaily.com/alpine-start-foods/venture-capital-funding/skhyvvmcvq",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product and distribution",
+          "value": "Alpine Start makes premium instant coffee from 100% Colombian Arabica and gained national distribution in grocery and sporting goods retailers including REI, HEB and Whole Foods.",
+          "source": "https://vcnewsdaily.com/alpine-start-foods/venture-capital-funding/skhyvvmcvq",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Crowdfunding - not a priced round",
+          "value": "Alpine Start funded its Benefits functional drink line via a Kickstarter campaign that ran through February 2021; the company also donates 1% of sales to 1% for the Planet and is a Protect Our Winters foundation partner. This crowdfunding is noted here only and is not encoded as a funding round.",
+          "source": "https://blog.gaiagps.com/out-and-back-podcast-matt-segal/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alrik is a transport and logistics platform for the construction supply chain that lets builders merchants and materials distributors plan, price and track deliveries while monitoring fleet emissions.",
@@ -50647,9 +51247,63 @@
       "hq_city": "Stockholm",
       "hq_country": "Sweden",
       "name": "Alrik",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-21",
       "source": "https://tech.eu/2024/04/03/alrik-raises-1m-seed-to-streamline-construction-transport/",
-      "website": "https://alrik.com"
+      "website": "https://alrik.com",
+      "funding_rounds": [
+        {
+          "id": "alrik-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-04-03",
+          "amount": 1000000,
+          "currency": "EUR",
+          "source": "https://tech.eu/2024/04/03/alrik-raises-1m-seed-to-streamline-construction-transport/",
+          "note": "EUR 1 million seed round announced 3 April 2024 from Pi Labs, reported consistently by Tech.eu, ArcticStartup, Tech Funding News and PropTech Connect; before this round the company had attracted angel investors including Olivier Bonnet, Adrian Frenzel, Camilla Giesecke and Phil Chambers with no disclosed amount or date, so no pre-seed round is encoded, and a rumoured EUR 2.2 million pre-seed could not be verified in any source.",
+          "lead_investors": [
+            "Pi Labs"
+          ]
+        },
+        {
+          "id": "alrik-funding-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-05-28",
+          "amount": 7000000,
+          "currency": "EUR",
+          "source": "https://tech.eu/2025/05/28/swedish-construction-logistics-startup-alrik-raises-7m-to-expand-across-europe/",
+          "note": "EUR 7 million raise announced 28 May 2025 led by People Ventures with participation from Pi Labs, per Tech.eu's headline and Business Matters, with PitchBook and Tracxn dollar figures converting to approximately EUR 7 million for this round; no stage label is given in any press source (Tracxn's Series B label is aggregator-only and unreliable, as the same source calls the 2024 seed a Series A), so the round is encoded stage-undisclosed. Conflict flagged: the Tech.eu article body and ArcticStartup state the round brought total funding to EUR 7 million and Tech.eu's funding explorer records the 2025 round as EUR 6.0 million (EUR 1.0 million in 2024 plus EUR 6.0 million in 2025 equals EUR 7.0 million total); the EUR 7 million round figure is encoded as the best-supported value with the conflict noted.",
+          "lead_investors": [
+            "People Ventures"
+          ],
+          "participants": [
+            "Pi Labs"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founding and founders",
+          "value": "Alrik was founded in 2022 in Stockholm and launched in 2023 by Nici Sunden-Cullberg, a former Morgan Stanley investment banker and ex-CEO of challenger bank Lendify, and Axel Enblad, former CEO of Nordic fintech firm Fakturino.",
+          "source": "https://techfundingnews.com/swedish-startup-alrik-raises-e1m-to-reduce-carbon-emissions-in-construction/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "product",
+          "label": "Product",
+          "value": "Alrik's platform connects merchants, suppliers, carriers, truck drivers and construction sites in one digital system, automating transport sourcing, invoicing and emissions tracking; the company says customers typically see a 25 percent cost reduction per delivery.",
+          "source": "https://tech.eu/2025/05/28/swedish-construction-logistics-startup-alrik-raises-7m-to-expand-across-europe/",
+          "reviewed_at": "2026-12-21"
+        },
+        {
+          "key": "traction",
+          "label": "Traction and customers",
+          "value": "Monthly shipments through Alrik's app grew from 2,000 to over 25,000 in a year, with a reported 10x increase in revenue; clients include Saint-Gobain, Renta, Byggmax, Sonsab, XL-Bygg and Karl Hedin.",
+          "source": "https://tech.eu/2025/05/28/swedish-construction-logistics-startup-alrik-raises-7m-to-expand-across-europe/",
+          "reviewed_at": "2026-12-21"
+        }
+      ]
     },
     {
       "description": "Alsym Energy develops non-flammable, low-cost rechargeable batteries made from abundant materials without lithium or cobalt, for stationary storage, marine and mobility applications.",
