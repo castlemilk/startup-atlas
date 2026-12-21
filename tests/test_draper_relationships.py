@@ -160,14 +160,19 @@ class DraperRealDataTests(unittest.TestCase):
                  if e['kind'] == 'member_of_network']
         self.assertEqual({(e['from'], e['to']) for e in edges},
                          {(entity_id, DVN) for entity_id in DRAPERS})
-        # Edge last_verified tracks each member's own reviewed_at: the F4
-        # partner-freshness sweep landed 2026-12-15 (PR #1622) re-stamped
-        # all three members' reviewed_at to 2026-12-14, so every edge
-        # carries that date once the graph is regenerated.
+        # Edge last_verified tracks each member's own reviewed_at in
+        # partners-reviewed.json. Derive the expectation from the data
+        # itself: F4 partner-freshness sweeps re-stamp reviewed_at
+        # (PR #1622 stamped 2026-12-14; PR #1917 stamped 2026-12-21),
+        # and a hard-coded sweep date breaks this test on every sweep.
+        member_names = {
+            'partner:draper-associates': 'Draper Associates',
+            'partner:draper-b1': 'Draper B1',
+            'partner:draper-startup-house': 'Draper Startup House',
+        }
         expected_verified = {
-            'partner:draper-associates': '2026-12-14',
-            'partner:draper-b1': '2026-12-14',
-            'partner:draper-startup-house': '2026-12-14',
+            entity_id: self.reviewed[name]['reviewed_at']
+            for entity_id, name in member_names.items()
         }
         for edge in edges:
             self.assertTrue(edge['source'].startswith('https://'))
