@@ -4417,6 +4417,26 @@ ADDED_NEWSROOMS = [
     {'id': 'glim-news',
      'name': 'Glim',
      'url': 'https://www.getglim.com/blog'},
+    # Slice 180 (#82): Glorify's blog
+    # (glorify-app.com/blog) is its dated
+    # first-party index, leading with
+    # 27 Nov and 28 Oct 2026 entries
+    # (verified live).
+    # Checked and not added this slice:
+    # Global Citizens and GlobalFair
+    # (no blog index; /blog 404),
+    # Glossier (blog index undated in
+    # fetched text), Glow (women's
+    # health; /blog serves its app
+    # homepage, no dated index), and
+    # GOAT Group (/news 404).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'glorify-news',
+     'name': 'Glorify',
+     'url': 'https://glorify-app.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
