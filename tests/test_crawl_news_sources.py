@@ -4394,6 +4394,29 @@ ADDED_NEWSROOMS = [
     {'id': 'gensyn-news',
      'name': 'Gensyn',
      'url': 'https://www.gensyn.ai/research'},
+    # Slice 179 (#82): Glim's blog
+    # (www.getglim.com/blog) is its dated
+    # first-party index, leading with
+    # 16 Dec and 15 Apr 2026 entries
+    # (verified live).
+    # Checked and not added this slice:
+    # Glass (G-Commerce) and Glass Imaging
+    # (no dated first-party index found),
+    # Glide and Glimpse (blog indexes
+    # undated in fetched text), Glider and
+    # Glidian (no blog index; /blog 404),
+    # GLO Pharma (Ourself blog index
+    # undated in fetched text), GlobalBees
+    # (blog index not verifiable, 403),
+    # and Glow Security and Glossbird
+    # (no blog index; /blog 404).
+    # Candidates from these sources stay
+    # review-only and unattributed until
+    # article evidence matches, per the
+    # existing frontier tests.
+    {'id': 'glim-news',
+     'name': 'Glim',
+     'url': 'https://www.getglim.com/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
