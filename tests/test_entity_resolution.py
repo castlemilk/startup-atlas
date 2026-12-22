@@ -702,6 +702,17 @@ class SeedTests(unittest.TestCase):
             entities['startup:grab']['former_names'],
             ['GrabTaxi'])
         self.assertNotIn('website_history', entities['startup:grab'])
+        # GitHub's former name (#68): the company's own blog
+        # post of 22 January 2010 states 'We originally
+        # incorporated Logical Awesome LLC prior to launching
+        # GitHub' and announced it was operating as GitHub,
+        # Inc. from 1 January 2010 after changing the name on
+        # converting from an LLC to a C-Corp. No former website
+        # is asserted.
+        self.assertEqual(
+            entities['startup:github']['former_names'],
+            ['Logical Awesome'])
+        self.assertNotIn('website_history', entities['startup:github'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
