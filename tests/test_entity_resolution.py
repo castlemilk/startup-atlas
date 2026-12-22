@@ -681,6 +681,17 @@ class SeedTests(unittest.TestCase):
             entities['startup:groupon']['former_names'],
             ['ThePoint.com'])
         self.assertNotIn('website_history', entities['startup:groupon'])
+        # Discord's former name (#68): Global Venturing's
+        # February 2016 funding report describes the company as
+        # 'Discord, formerly game developer Hammer & Chisel' —
+        # the studio founded in 2012, under which name the 2013
+        # Series A and February 2015 rounds were raised before
+        # the May 2015 Discord launch. No former website is
+        # asserted.
+        self.assertEqual(
+            entities['startup:discord']['former_names'],
+            ['Hammer & Chisel'])
+        self.assertNotIn('website_history', entities['startup:discord'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
