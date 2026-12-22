@@ -665,6 +665,13 @@ class SeedTests(unittest.TestCase):
             entities['startup:arcadia']['former_names'],
             ['Arcadia Power'])
         self.assertNotIn('website_history', entities['startup:arcadia'])
+        # Box's former name (#68): the company's own SEC filing
+        # states 'We changed our name from Box.Net, Inc. to Box,
+        # Inc. in November 2011' — no former website is asserted.
+        self.assertEqual(
+            entities['startup:box']['former_names'],
+            ['Box.net'])
+        self.assertNotIn('website_history', entities['startup:box'])
         # Elastic's former name (#68): the company's own press
         # release of 10 March 2015 announced it was changing its
         # company name from Elasticsearch to Elastic — no former
