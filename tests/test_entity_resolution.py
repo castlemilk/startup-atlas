@@ -672,6 +672,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:box']['former_names'],
             ['Box.net'])
         self.assertNotIn('website_history', entities['startup:box'])
+        # Groupon's former name (#68): the company's own Form
+        # 10-K states it was incorporated on 15 January 2008
+        # under the name 'ThePoint.com, Inc.' and officially
+        # changed its name to Groupon, Inc. on 16 June 2009 —
+        # no former website is asserted.
+        self.assertEqual(
+            entities['startup:groupon']['former_names'],
+            ['ThePoint.com'])
+        self.assertNotIn('website_history', entities['startup:groupon'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
