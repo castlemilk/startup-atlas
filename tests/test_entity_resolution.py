@@ -713,6 +713,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:github']['former_names'],
             ['Logical Awesome'])
         self.assertNotIn('website_history', entities['startup:github'])
+        # Grafana Labs' former name (#68): the company's own
+        # history states 'Grafana Labs (formerly known as
+        # Raintank) was founded in 2014' — the company rebranded
+        # from Raintank to Grafana Labs in March 2017. No former
+        # website is asserted.
+        self.assertEqual(
+            entities['startup:grafana-labs']['former_names'],
+            ['Raintank'])
+        self.assertNotIn('website_history', entities['startup:grafana-labs'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
