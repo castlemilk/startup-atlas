@@ -692,6 +692,16 @@ class SeedTests(unittest.TestCase):
             entities['startup:discord']['former_names'],
             ['Hammer & Chisel'])
         self.assertNotIn('website_history', entities['startup:discord'])
+        # Grab's former name (#68): the company's own press
+        # release of 28 January 2016 announced 'GrabTaxi,
+        # Southeast Asia's leading ride-hailing platform,
+        # rebrands to Grab today', bringing GrabTaxi, GrabCar,
+        # GrabBike, GrabHitch and GrabExpress under the single
+        # Grab brand. No former website is asserted.
+        self.assertEqual(
+            entities['startup:grab']['former_names'],
+            ['GrabTaxi'])
+        self.assertNotIn('website_history', entities['startup:grab'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
