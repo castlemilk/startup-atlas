@@ -672,6 +672,14 @@ class SeedTests(unittest.TestCase):
             entities['startup:box']['former_names'],
             ['Box.net'])
         self.assertNotIn('website_history', entities['startup:box'])
+        # Faire's former name (#68): the company's own design blog
+        # states 'we were rebranding our company from "Indigo
+        # Fair" to Faire' almost two years into the company —
+        # no former website is asserted.
+        self.assertEqual(
+            entities['startup:faire']['former_names'],
+            ['Indigo Fair'])
+        self.assertNotIn('website_history', entities['startup:faire'])
         # Elastic's former name (#68): the company's own press
         # release of 10 March 2015 announced it was changing its
         # company name from Elasticsearch to Elastic — no former
