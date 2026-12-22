@@ -657,6 +657,14 @@ class SeedTests(unittest.TestCase):
             entities['startup:dbt-labs']['former_names'],
             ['Fishtown Analytics'])
         self.assertNotIn('website_history', entities['startup:dbt-labs'])
+        # Arcadia's former name (#68): the company's own
+        # company-history page records it was originally launched
+        # as Arcadia Power in 2014 and rebranded to Arcadia in
+        # 2019 — no former website is asserted.
+        self.assertEqual(
+            entities['startup:arcadia']['former_names'],
+            ['Arcadia Power'])
+        self.assertNotIn('website_history', entities['startup:arcadia'])
         # Elastic's former name (#68): the company's own press
         # release of 10 March 2015 announced it was changing its
         # company name from Elasticsearch to Elastic — no former
