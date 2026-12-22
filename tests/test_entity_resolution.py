@@ -722,6 +722,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:grafana-labs']['former_names'],
             ['Raintank'])
         self.assertNotIn('website_history', entities['startup:grafana-labs'])
+        # Bloom Institute of Technology's former name (#68): the
+        # company's own announcement states 'Lambda School has
+        # become Bloom Institute of Technology' — the school was
+        # founded as Lambda School in 2017 and rebranded in
+        # November 2021. No former website is asserted.
+        self.assertEqual(
+            entities['startup:bloom-institute-of-technology']['former_names'],
+            ['Lambda School'])
+        self.assertNotIn('website_history', entities['startup:bloom-institute-of-technology'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
