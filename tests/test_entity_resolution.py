@@ -768,6 +768,17 @@ class SeedTests(unittest.TestCase):
         self.assertNotIn(
             'website_history',
             entities['startup:forage-formerly-insidesherpa'])
+        # Fluid's former name (#68): the company's own
+        # announcement, dated 5 Dec 2026 and headlined 'Clusy
+        # Inc. is now Fluid', states the name change from Clusy
+        # Inc. to Fluid and the home moving to fluid.sh — the
+        # former website host clusy.io is asserted.
+        self.assertEqual(
+            entities['startup:fluid-formerly-clusy-inc']['former_names'],
+            ['Clusy Inc.'])
+        self.assertEqual(
+            entities['startup:fluid-formerly-clusy-inc']['website_history'],
+            ['clusy.io'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
