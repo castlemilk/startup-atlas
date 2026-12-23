@@ -796,6 +796,14 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:gel']['former_names'], ['EdgeDB'])
         self.assertNotIn('website_history', entities['startup:gel'])
+        # Gem's former name (#68): the company's own
+        # announcement of 12 March 2019, 'ZenSourcer
+        # Announces Rebrand to Gem and $9M in Series A
+        # Funding', records the rebrand from ZenSourcer
+        # to Gem, with no former website asserted.
+        self.assertEqual(
+            entities['startup:gem']['former_names'], ['ZenSourcer'])
+        self.assertNotIn('website_history', entities['startup:gem'])
         # Google's former name (#68): the company's own
         # story states 'They called this search engine
         # Backrub' and 'Soon after, Backrub was renamed
