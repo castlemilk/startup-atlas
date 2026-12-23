@@ -247,13 +247,32 @@ export function indexFounders(graph) {
   return founders;
 }
 
+// Hairline strips: a tile whose area is ample but whose shape the squarified
+// split leaves a few dozen px on the short side (a 10:1 sibling ratio forces
+// the smaller tile into a strip whatever cut is chosen). 'x' is a wide, short
+// strip — the value-row treatment reads along it; 'y' is a narrow, tall strip
+// whose content the stylesheet runs down the long axis. '' is a normal tile.
+export function tileStrip(tile) {
+  if (!tile || !(tile.width > 0) || !(tile.height > 0)) return '';
+  if (tile.width >= 160 && tile.height < 64 && tile.width / tile.height >= 4) return 'x';
+  if (tile.height >= 160 && tile.width < 64 && tile.height / tile.width >= 4) return 'y';
+  return '';
+}
+
 // The founder circles a tile can carry: all of the company's founders when
-// the tile is large enough for one more line, [] otherwise. Calibrated like
-// tileTicker to the default board, whose narrow columns run ~100-130px wide;
-// below that the row would crowd the name and value it sits between.
+// the tile has room for them, [] otherwise. This gate is the single authority
+// for the row's visibility — the stylesheet must not re-hide what it admits.
+// The binding constraint is height (mark, name, one 20px circle row and the
+// value stack to ~120px); a circle row needs only ~72px of width, and on the
+// default board (chart ~1030px wide beside the inspector) the narrow columns
+// run ~90-132px, so a 100px width gate silently dropped founders from tiles
+// that otherwise render in full. Tall strips stack the circles in a column
+// instead, admitted when the long axis leaves room for the whole stack.
 export function tileFounders(tile, founders) {
   if (!tile || !Array.isArray(founders) || !founders.length) return [];
-  return tile.width >= 100 && tile.height >= 120 ? founders : [];
+  if (tile.width >= 72 && tile.height >= 120) return founders;
+  if (tileStrip(tile) === 'y' && tile.height >= 120 + founders.length * 24) return founders;
+  return [];
 }
 
 export function makeView(graph, {metric = 'valuation', currency = 'USD', query = '', period = 'all', group:grouping = 'decade', dimensions, companies = graph.entities, marketCaps = [], companyValues = new Map(), privateValuations = []} = {}) {
