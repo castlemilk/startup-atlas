@@ -731,6 +731,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:bloom-institute-of-technology']['former_names'],
             ['Lambda School'])
         self.assertNotIn('website_history', entities['startup:bloom-institute-of-technology'])
+        # Contentful's former name (#68): founder Sascha
+        # Konietzke's own company history states he started
+        # building StorageRoom in 2010 and, with Paolo Negri,
+        # rebuilt it from scratch as Contentful in 2012.
+        # No former website is asserted.
+        self.assertEqual(
+            entities['startup:contentful']['former_names'],
+            ['StorageRoom'])
+        self.assertNotIn('website_history', entities['startup:contentful'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
