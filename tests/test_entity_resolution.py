@@ -759,6 +759,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:airtable']['former_names'],
             ['Formagrid'])
         self.assertNotIn('website_history', entities['startup:airtable'])
+        # Forage's former name (#68): TechCrunch reported on
+        # 17 Sep 2020 that InsideSherpa had rebranded to Forage
+        # alongside its Series A — no former website asserted.
+        self.assertEqual(
+            entities['startup:forage-formerly-insidesherpa']['former_names'],
+            ['InsideSherpa'])
+        self.assertNotIn(
+            'website_history',
+            entities['startup:forage-formerly-insidesherpa'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
