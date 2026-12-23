@@ -804,6 +804,15 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:gem']['former_names'], ['ZenSourcer'])
         self.assertNotIn('website_history', entities['startup:gem'])
+        # Dialpad's former name (#68): the company's own
+        # announcement of 7 March 2016, 'Switch.co Renames
+        # as Dialpad', records that it 'has changed its
+        # name from Switch.co' and describes Dialpad as
+        # 'Formerly known as Switch.co', with no former
+        # website asserted.
+        self.assertEqual(
+            entities['startup:dialpad']['former_names'], ['Switch.co'])
+        self.assertNotIn('website_history', entities['startup:dialpad'])
         # Google's former name (#68): the company's own
         # story states 'They called this search engine
         # Backrub' and 'Soon after, Backrub was renamed
