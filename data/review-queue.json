@@ -153440,10 +153440,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-23T19:38:57Z",
+      "decision_note": "Checked evidence https://www.scribble.vc/portfolio on 2026-12-24: the page headings are 'Portfolio.' and 'Past Investments.' - 'Past Investments' is a section heading on Scribble's portfolio page, not a company/portfolio entry, and no company of that name appears there. Lead is a heading-harvest artefact (same class as open issue #1729), website null, confidence 0.40.",
       "evidence_fingerprint": "1db3eb825b6baec3200c5af2ad54d76bbedcce5a08a54455a6f9fd2561225944",
       "mentions": {
         "partners": [
