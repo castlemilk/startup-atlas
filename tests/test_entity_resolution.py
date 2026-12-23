@@ -796,6 +796,15 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:gel']['former_names'], ['EdgeDB'])
         self.assertNotIn('website_history', entities['startup:gel'])
+        # Google's former name (#68): the company's own
+        # story states 'They called this search engine
+        # Backrub' and 'Soon after, Backrub was renamed
+        # Google (phew)' — the Stanford search engine of
+        # Page and Brin, renamed before incorporation,
+        # with no former website asserted.
+        self.assertEqual(
+            entities['startup:google']['former_names'], ['Backrub'])
+        self.assertNotIn('website_history', entities['startup:google'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
