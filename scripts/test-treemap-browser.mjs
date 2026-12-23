@@ -283,6 +283,55 @@ try {
   assert.deepEqual(reviewedCanva.slice(3),['normal','none']);
   await until(()=>evaluate("document.querySelector('#treemap-chart [data-company=\"startup:revolut\"] .treemap-logo img').getBoundingClientRect().height>100"),'The leading treemap mark should use the available height');
   await screenshot('company-value-desktop.png');
+  // The 1920x959 board is wider but SHORTER than this suite's 1440x1100
+  // board (the chart is 57vh: ~1206x547 beside the inspector, not 1033x580),
+  // and that geometry is where the 23 Dec 2026 live check found Synthesia
+  // still a hairline sliver, UiPath's founder row missing and the valuation
+  // pill over the Wayve wordmark / wrapped on Airwallex and PsiQuantum.
+  // Assert the rendered geometry at that size, not just the model.
+  await command('Emulation.setDeviceMetricsOverride',{width:1920,height:959,deviceScaleFactor:1,mobile:false});
+  await until(()=>evaluate("Math.abs(document.querySelector('#treemap-chart').getBoundingClientRect().width-1206)<24"),'The chart must take the 1920-viewport board width');
+  await evaluate('document.fonts.ready.then(()=>true)');
+  const wideTiles=await evaluate(`(() => {
+    const tile=id=>document.querySelector('#treemap-chart [data-company="'+id+'"]');
+    const rect=el=>{const r=el.getBoundingClientRect();return {left:r.left,top:r.top,right:r.right,bottom:r.bottom};};
+    const inside=(inner,outer)=>inner.left>=outer.left-1&&inner.right<=outer.right+1&&inner.top>=outer.top-1&&inner.bottom<=outer.bottom+1;
+    const synthesia=tile('startup:synthesia'), uipath=tile('startup:uipath');
+    const synRect=rect(synthesia), synName=synthesia.querySelector('.treemap-tile-name');
+    const uiFounders=[...uipath.querySelectorAll('.treemap-founder-circle')];
+    const pillClear=id=>{
+      const t=tile(id), pill=t.querySelector('[data-figure-basis]'), logo=t.querySelector('.treemap-logo');
+      if(!pill||!logo) return false;
+      const p=rect(pill), l=rect(logo);
+      return p.bottom<=l.top+1 || p.left>=l.right-1;
+    };
+    const pillOneLine=id=>{
+      const pill=tile(id).querySelector('[data-figure-basis]');
+      const label=pill.querySelector('span');
+      return getComputedStyle(label).display==='none' || pill.getBoundingClientRect().height<=26;
+    };
+    return {
+      synthesiaStrip:synthesia.classList.contains('treemap-tile-strip-y'),
+      synthesiaNameInside:synName.getClientRects().length>0 && inside(rect(synName),synRect),
+      synthesiaFounders:[...synthesia.querySelectorAll('.treemap-founder-circle')].filter(c=>inside(rect(c),synRect)).length,
+      uipathFounders:uiFounders.length,
+      uipathFoundersInside:uiFounders.every(c=>inside(rect(c),rect(uipath))),
+      wayvePillClear:pillClear('startup:wayve'),
+      airwallexPillOneLine:pillOneLine('startup:airwallex'),
+      psiquantumPillOneLine:pillOneLine('startup:psiquantum'),
+    };
+  })()`);
+  assert.ok(wideTiles.synthesiaStrip,'Synthesia must take the tall-strip treatment at 1920x959');
+  assert.ok(wideTiles.synthesiaNameInside,"Synthesia's name must render inside its strip at 1920x959");
+  assert.equal(wideTiles.synthesiaFounders,4,"Synthesia's founders must stack inside its strip at 1920x959");
+  assert.equal(wideTiles.uipathFounders,2,'UiPath must show both founder circles at 1920x959');
+  assert.ok(wideTiles.uipathFoundersInside,"UiPath's founder circles must sit inside its tile at 1920x959");
+  assert.ok(wideTiles.wayvePillClear,'The Wayve pill must clear the wordmark at 1920x959');
+  assert.ok(wideTiles.airwallexPillOneLine,'The Airwallex pill must stay a one-line chip at 1920x959');
+  assert.ok(wideTiles.psiquantumPillOneLine,'The PsiQuantum pill must stay a one-line chip at 1920x959');
+  await screenshot('company-value-1920.png');
+  await command('Emulation.setDeviceMetricsOverride',{width:1440,height:1100,deviceScaleFactor:1,mobile:false});
+  await until(()=>evaluate("Math.abs(document.querySelector('#treemap-chart').getBoundingClientRect().width-1033)<24"),'The chart must return to the 1440-viewport board width');
   await click('#treemap-chart [data-company="startup:wise"]');
   assert.match(await text('#treemap-figure-panel'),/Recorded public market cap.*Shares used/s);
   await click('#treemap-chart [data-company="startup:revolut"]');
