@@ -143734,6 +143734,54 @@
       }
     },
     {
+      "id": "startup-lead:numeral-io",
+      "kind": "startup-lead",
+      "subject": "startup:numeral-io",
+      "subject_key": "numeral-io",
+      "candidates": [],
+      "evidence": [
+        "https://www.hexa.com/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-23T20:49:29Z",
+      "run": "burn-down-2026-12-23-1983",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0b88602ede6282174badf976b6beaf87c54eb9431420ffe7c67a8582a089563c",
+      "mentions": {
+        "partners": [
+          "Hexa"
+        ],
+        "website": "https://www.numeral.io/"
+      }
+    },
+    {
+      "id": "startup-lead:numeral#2",
+      "kind": "startup-lead",
+      "subject": "startup:numeral",
+      "subject_key": "numeral",
+      "candidates": [],
+      "evidence": [
+        "https://salesforceventures.com/portfolio"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-23T20:49:29Z",
+      "run": "burn-down-2026-12-23-1983",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "25ec13d7eb25a12de74c66bb9978b4013dcac9dd44c50c4f31703c287b5d22d7",
+      "mentions": {
+        "partners": [
+          "Salesforce Ventures"
+        ],
+        "website": "https://numeral.com"
+      }
+    },
+    {
       "id": "startup-lead:numeric",
       "kind": "startup-lead",
       "subject": "startup:numeric",
@@ -153804,10 +153852,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-singapore-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-23T21:38:48Z",
+      "decision_note": "Cited Antler portfolio evidence; CB Insights and PitchBook list Pawjourr, Singapore pet-creator marketplace founded 2019, investors incl. Antler; own site pawjourr.com (recorded website exactly) live and branded Pawjourr; absent from startup-research.json corpus.",
       "evidence_fingerprint": "ed4c86f315279b15a444f559c134d133892f5ee79c3be82e7bc924d82b8ad379",
       "mentions": {
         "partners": [],
@@ -154016,10 +154064,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-singapore-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-23T21:38:48Z",
+      "decision_note": "Cited Antler portfolio evidence; Preqin and TheCompanyCheck list Payd (Payd Sdn Bhd, Kuala Lumpur, founded 2020, earned wage access) with website justpayd.com and Antler as investor; justpayd.com live-verified in browser as branded PAYD EWA platform (now on Setlary infrastructure, name/team retained); absent from corpus.",
       "evidence_fingerprint": "ed4c86f315279b15a444f559c134d133892f5ee79c3be82e7bc924d82b8ad379",
       "mentions": {
         "partners": [],
@@ -223325,54 +223373,6 @@
           "Lightspeed"
         ],
         "website": null
-      }
-    },
-    {
-      "id": "startup-lead:numeral#2",
-      "kind": "startup-lead",
-      "subject": "startup:numeral",
-      "subject_key": "numeral",
-      "candidates": [],
-      "evidence": [
-        "https://salesforceventures.com/portfolio"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-23T20:49:29Z",
-      "run": "burn-down-2026-12-23-1983",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "25ec13d7eb25a12de74c66bb9978b4013dcac9dd44c50c4f31703c287b5d22d7",
-      "mentions": {
-        "partners": [
-          "Salesforce Ventures"
-        ],
-        "website": "https://numeral.com"
-      }
-    },
-    {
-      "id": "startup-lead:numeral-io",
-      "kind": "startup-lead",
-      "subject": "startup:numeral-io",
-      "subject_key": "numeral-io",
-      "candidates": [],
-      "evidence": [
-        "https://www.hexa.com/companies"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-23T20:49:29Z",
-      "run": "burn-down-2026-12-23-1983",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "0b88602ede6282174badf976b6beaf87c54eb9431420ffe7c67a8582a089563c",
-      "mentions": {
-        "partners": [
-          "Hexa"
-        ],
-        "website": "https://www.numeral.io/"
       }
     }
   ]
