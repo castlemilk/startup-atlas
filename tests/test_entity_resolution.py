@@ -813,6 +813,16 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:dialpad']['former_names'], ['Switch.co'])
         self.assertNotIn('website_history', entities['startup:dialpad'])
+        # Dagster Labs' former name (#68): the company's own
+        # announcement of 21 August 2023, 'Introducing
+        # Dagster Labs', records that 'the company formerly
+        # known as Elementl is now doing business as Dagster
+        # Labs' and that Elementl 'is changing its name to
+        # Dagster Labs', with no former website asserted.
+        self.assertEqual(
+            entities['startup:dagster-labs']['former_names'], ['Elementl'])
+        self.assertNotIn(
+            'website_history', entities['startup:dagster-labs'])
         # Google's former name (#68): the company's own
         # story states 'They called this search engine
         # Backrub' and 'Soon after, Backrub was renamed
