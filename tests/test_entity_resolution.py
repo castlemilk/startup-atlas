@@ -740,6 +740,17 @@ class SeedTests(unittest.TestCase):
             entities['startup:contentful']['former_names'],
             ['StorageRoom'])
         self.assertNotIn('website_history', entities['startup:contentful'])
+        # BlaBlaCar's former name (#68): the company's own
+        # history states Frédéric Mazzella founded the company
+        # in 2006, 'giving birth to Covoiturage.fr', and that
+        # the platform was renamed BlaBlaCar — the former
+        # website host covoiturage.fr is asserted.
+        self.assertEqual(
+            entities['startup:blablacar']['former_names'],
+            ['Covoiturage.fr'])
+        self.assertEqual(
+            entities['startup:blablacar']['website_history'],
+            ['covoiturage.fr'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
