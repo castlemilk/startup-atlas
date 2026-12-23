@@ -143720,10 +143720,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-23T20:49:29Z",
+      "decision_note": "Split per #1983: this lead conflated two distinct companies named Numeral. Salesforce Ventures evidence is the US Numeral (Numeral Two, Inc., numeral.com), AI sales-tax/VAT/GST compliance, founded San Francisco 2023; re-proposed as startup-lead:numeral#2. Hexa evidence is the French Numeral (numeral.io), Hexa studio payments infrastructure, founded Paris 2021, acquired by Mambu Dec 2024 (now Mambu Payments); re-proposed as startup-lead:numeral-io.",
       "evidence_fingerprint": "f4429724db78ef0881686e7153c278cb59e32df8b14dd8cc369147c15d3fb8f1",
       "mentions": {
         "partners": [
@@ -223325,6 +223325,54 @@
           "Lightspeed"
         ],
         "website": null
+      }
+    },
+    {
+      "id": "startup-lead:numeral#2",
+      "kind": "startup-lead",
+      "subject": "startup:numeral",
+      "subject_key": "numeral",
+      "candidates": [],
+      "evidence": [
+        "https://salesforceventures.com/portfolio"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-23T20:49:29Z",
+      "run": "burn-down-2026-12-23-1983",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "25ec13d7eb25a12de74c66bb9978b4013dcac9dd44c50c4f31703c287b5d22d7",
+      "mentions": {
+        "partners": [
+          "Salesforce Ventures"
+        ],
+        "website": "https://numeral.com"
+      }
+    },
+    {
+      "id": "startup-lead:numeral-io",
+      "kind": "startup-lead",
+      "subject": "startup:numeral-io",
+      "subject_key": "numeral-io",
+      "candidates": [],
+      "evidence": [
+        "https://www.hexa.com/companies"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-23T20:49:29Z",
+      "run": "burn-down-2026-12-23-1983",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "0b88602ede6282174badf976b6beaf87c54eb9431420ffe7c67a8582a089563c",
+      "mentions": {
+        "partners": [
+          "Hexa"
+        ],
+        "website": "https://www.numeral.io/"
       }
     }
   ]
