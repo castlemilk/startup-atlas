@@ -391,7 +391,7 @@
   letter-spacing:-.035em;
   font-variant-numeric:tabular-nums;
 }
-.treemap-tile-identity { display:flex; flex-direction:column; align-items:start; gap:7px; min-width:0; width:100%; }
+.treemap-tile-identity { display:flex; flex-direction:column; align-items:start; gap:7px; min-width:0; min-height:0; width:100%; }
 .treemap-tile-copy { display:block; min-width:0; width:100%; }
 .treemap-tile-name { display:block; font:680 clamp(15px,7cqi,23px)/1.13 var(--atlas-font-body); overflow-wrap:anywhere; }
 .treemap-tile-meta {
@@ -428,10 +428,22 @@
 .treemap-logo[data-logo-canvas] img { mix-blend-mode:darken; }
 .treemap-logo[data-logo-canvas=cream] img { filter:brightness(1.13); }
 .treemap-tile .treemap-logo:has(img:not([hidden])) {
-  --treemap-logo-height:clamp(26px,48cqh,116px);
+  /* The mark shares the tile with the pill reserve, the name/meta copy, the
+     founder row and the value (~96px of stack on a mid-size tile). Sizing it
+     from the tile's full height alone (48cqh) overfilled ~160px-tall tiles:
+     the bottom-anchored stack overflowed at the top and the mark slid up
+     under the figure-basis pill (Wayve at the 1920x959 board, 23 Dec 2026). */
+  --treemap-logo-height:clamp(26px,min(48cqh,calc(100cqh - 96px)),116px);
   width:min(100%,270px);
   height:var(--treemap-logo-height);
 }
+/* The mark is the one flexible-height element in a tile's stack. When the
+   fixed elements still add up to more than the tile holds, the mark absorbs
+   the difference (its image scales inside the box) instead of the stack
+   overflowing: bottom-anchored tiles clip at the top, which put the mark
+   under the pill and, on value-column tiles, pushed the founder row and
+   ticker out of the visible box. */
+.treemap-tile .treemap-tile-identity > .treemap-logo { flex:0 1 auto; min-height:0; }
 .treemap-tile .treemap-logo img { object-position:left center; }
 .treemap-tile .treemap-logo[data-logo-canvas]:has(img:not([hidden])) {
   max-width:min(236px,calc(var(--treemap-logo-height) * 3));
@@ -476,7 +488,7 @@
   font:650 11px/1.17 var(--atlas-font-body);
 }
 .treemap-tile.tiny .treemap-logo { width:26px; height:26px; font-size:12px; }
-.treemap-tile.tiny .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:clamp(22px,48cqh,44px); }
+.treemap-tile.tiny .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:clamp(22px,min(48cqh,calc(100cqh - 58px)),44px); }
 .treemap-tile.mark-only .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:min(52px,100cqh); }
 .treemap-tile.tiny.mark-only:has(.treemap-logo) .treemap-tile-copy { display:none; }
 .treemap-tile.micro { padding:0; }
@@ -496,7 +508,11 @@
   .treemap-tile.treemap-value-column .treemap-figure-basis > span { display:inline; }
 }
 .treemap-tile.treemap-value-column .treemap-value { display:block; font-size:14px; }
-.treemap-tile.treemap-value-column .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:clamp(20px,calc(100cqh - 42px),44px); }
+/* The old 42px reserve covered only the column's top padding: the name,
+   founder row, value and ticker below the mark take ~120px, so on a
+   ~160px-tall column tile (UiPath at the 1920x959 board) the mark kept its
+   full 44px and the stack overflowed, squeezing the founder row out. */
+.treemap-tile.treemap-value-column .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:clamp(20px,calc(100cqh - 120px),44px); }
 .treemap-tile.treemap-value-column[aria-pressed=true] .treemap-tile-selection { display:none; }
 .treemap-tile.treemap-value-row .treemap-tile-inner { flex-direction:row; align-items:center; justify-content:start; gap:6px; padding:2px 6px; }
 .treemap-tile.treemap-value-row .treemap-tile-identity { display:block; width:auto; min-width:0; }
@@ -513,16 +529,23 @@
    the long axis — mark on top, the name and value reading vertically, and
    the founder circles stacked in a column — instead of the mark-only
    fallback hiding everything but a squeezed logo. */
-.treemap-tile.treemap-tile-strip-y .treemap-tile-inner { flex-direction:column; align-items:center; justify-content:flex-start; padding:26px 2px 8px; gap:7px; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-inner { flex-direction:column; align-items:center; justify-content:flex-start; padding:24px 2px 8px; gap:5px; }
 .treemap-tile.treemap-tile-strip-y .treemap-figure-basis { inset:2px 2px auto auto; }
-.treemap-tile.treemap-tile-strip-y .treemap-tile-identity { display:flex; align-items:center; gap:7px; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-identity { display:flex; align-items:center; gap:4px; }
 .treemap-tile.treemap-tile-strip-y .treemap-tile-copy { width:auto; }
-.treemap-tile.treemap-tile-strip-y .treemap-tile-name { display:block; writing-mode:vertical-rl; white-space:nowrap; font-size:12px; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-name { display:block; writing-mode:vertical-rl; white-space:nowrap; font-size:11px; }
 .treemap-tile.treemap-tile-strip-y .treemap-tile-meta { display:none; }
-.treemap-tile.treemap-tile-strip-y .treemap-logo { width:22px; height:22px; font-size:10px; }
-.treemap-tile.treemap-tile-strip-y .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:30px; width:100%; }
-.treemap-tile.treemap-tile-strip-y .treemap-tile-founders { flex-direction:column; }
-.treemap-tile.treemap-tile-strip-y .treemap-value { display:block; writing-mode:vertical-rl; white-space:nowrap; font-size:12px; }
+.treemap-tile.treemap-tile-strip-y .treemap-logo { width:20px; height:20px; font-size:10px; }
+.treemap-tile.treemap-tile-strip-y .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:24px; width:100%; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-founders { flex-direction:column; gap:3px; }
+.treemap-tile.treemap-tile-strip-y .treemap-founder-circle { width:18px; height:18px; }
+.treemap-tile.treemap-tile-strip-y .treemap-value { display:block; writing-mode:vertical-rl; white-space:nowrap; font-size:11px; }
+/* A strip under 40px wide is also .micro, whose rules hide the identity and
+   zero the inner padding. The strip treatment is the more specific intent —
+   state it at higher specificity so it does not depend on source order
+   (Synthesia's strip is 35px wide at the 1920x959 board). */
+.treemap-tile.micro.treemap-tile-strip-y .treemap-tile-inner { padding:24px 2px 8px; }
+.treemap-tile.micro.treemap-tile-strip-y .treemap-tile-identity { display:flex; }
 .treemap-tile.compact .treemap-logo:not(:has(img:not([hidden]))) { width:30px; height:30px; font-size:12px; }
 .treemap-list .treemap-logo { width:42px; height:30px; font-size:12px; }
 .treemap-list .treemap-logo.logo-wide { width:60px; }
