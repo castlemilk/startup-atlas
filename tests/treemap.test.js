@@ -393,9 +393,17 @@ test('hairline strips are classified by their long axis (Synthesia, 23 Dec 2026)
 test('tall strips carry their founders stacked when the long axis has room',()=>{
   const four=[1,2,3,4].map(n=>({id:'p'+n,name:'Founder '+n,initials:'F'+n,photo:''}));
   assert.equal(model.tileFounders({width:40.1,height:366.3},four),four,'Synthesia-sized strip: 366px holds the name, value and four stacked circles');
-  assert.deepEqual(model.tileFounders({width:40.1,height:200},four),[],'four stacked circles need 216px of long axis');
+  assert.deepEqual(model.tileFounders({width:40.1,height:200},four),[],'four stacked circles plus the fixed strip stack need more than 200px of long axis');
   assert.equal(model.tileFounders({width:40.1,height:200},four.slice(0,1)).length,1);
   assert.deepEqual(model.tileFounders({width:40.1,height:100},four),[],'below strip height the gate stays shut');
+  // The gate charges the strip for its vertical name: a named 9-character
+  // strip admits its four circles at the 1920x959 board height (344px) but
+  // not at the compact-density height (297px), where the stack of mark,
+  // name, circles and value would overflow and clip.
+  const named={width:34.6,height:343.7,entity:{name:'Synthesia'}};
+  assert.equal(model.tileFounders(named,four),four,'the 1920x959 strip holds the whole stack');
+  assert.deepEqual(model.tileFounders({...named,height:297.3},four),[],'at compact-density height the circles wait rather than clip the value');
+  assert.deepEqual(model.tileFounders({...named,height:263.8},four),[]);
 });
 
 test('published narrow-column tiles keep their founder portraits at desktop board sizes (UiPath, 23 Dec 2026)',async()=>{
@@ -421,6 +429,43 @@ test('published narrow-column tiles keep their founder portraits at desktop boar
     assert.notEqual(strip,'',`Synthesia is a hairline strip at ${width}x${height}`);
     if(strip==='y') assert.equal(model.tileFounders(synthesia,founders.get('startup:synthesia')).length,4,`Synthesia founders stack in its tall strip at ${width}x${height}`);
     else assert.deepEqual(model.tileFounders(synthesia,founders.get('startup:synthesia')),[],'a 32px-tall row strip has no room for circles; the row treatment carries its name and value');
+  }
+});
+
+test('published tiles at the 1920x959 board keep their treatments (Synthesia strip, UiPath founders)',async()=>{
+  const published=JSON.parse(await readFile('data/graph.json','utf8'));
+  const evidence=JSON.parse(await readFile('data/treemap-evidence.json','utf8'));
+  const indexed=model.indexTreemapEvidence(published,evidence);
+  const companyValues=model.indexCompanyValues(published,indexed);
+  const dimensions=indexCompanies(published,indexed.technology);
+  const companies=published.entities.filter(entity=>entity.kind==='startup');
+  const view=makeView(published,{metric:model.COMPANY_VALUE,currency:'USD',group:'technology',dimensions,companies,marketCaps:indexed.marketCaps,companyValues,privateValuations:indexed.privateValuations});
+  const founders=model.indexFounders(published);
+  // A 1920x959 viewport is the deceptive case: the page caps at 1640px and
+  // the inspector takes 350px, so the chart is ~1206px wide, but at 57vh it
+  // is only ~547px tall — shorter than the 1440x1100 board (1033x580) the
+  // earlier regression used, and shorter still in compact density (~479px)
+  // or at the chart's 430px floor. The first strip/founder fix was verified
+  // only at the taller boards and did not survive this geometry.
+  for(const [width,height] of [[1206,547],[1206,479],[1206,430]]) {
+    const tiles=new Map(model.groupedTreemap(view.groups,width,height,{heading:44}).flatMap(group=>group.tiles).map(tile=>[tile.id,tile]));
+    const uipath=tiles.get('startup:uipath');
+    assert.equal(model.tileFounders(uipath,founders.get('startup:uipath')).length,2,`UiPath founders at ${width}x${height}`);
+    assert.equal(model.tileTicker(uipath),'NYSE: PATH',`UiPath ticker at ${width}x${height}`);
+    const synthesia=tiles.get('startup:synthesia');
+    assert.equal(model.tileStrip(synthesia),'y',`Synthesia is a tall strip at ${width}x${height}`);
+    assert.equal(model.tileFounders(synthesia,founders.get('startup:synthesia')).length,height>=500?4:0,
+      `Synthesia founders stack only when the whole strip stack fits at ${width}x${height}`);
+    // Airwallex and PsiQuantum sit in the value-column band (70-132px wide,
+    // 116px+ tall) at this board, where the pill renders as an icon-only
+    // chip; Wayve's wider tile keeps the labelled pill, clear of its mark
+    // by the reserved top padding (asserted in the browser suite).
+    for(const id of ['startup:airwallex','startup:psiquantum']) {
+      const tile=tiles.get(id);
+      assert.ok(tile.width>=70&&tile.width<132&&tile.height>=116,`${id} is a value-column tile at ${width}x${height}`);
+    }
+    const wayve=tiles.get('startup:wayve');
+    assert.ok(wayve.width>=132,`Wayve is a standard tile, not a value column, at ${width}x${height}`);
   }
 });
 
