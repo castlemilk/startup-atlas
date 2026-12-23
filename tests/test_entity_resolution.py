@@ -787,6 +787,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:gainsight']['former_names'],
             ['JBara Software'])
         self.assertNotIn('website_history', entities['startup:gainsight'])
+        # Gel's former name (#68): the company's own
+        # announcement, 'EdgeDB is now Gel and Postgres is
+        # the future', states 'EdgeDB is rebranding as Gel'
+        # and that nothing changes aside from the name — the
+        # same company, same team and same mission, with no
+        # former website asserted.
+        self.assertEqual(
+            entities['startup:gel']['former_names'], ['EdgeDB'])
+        self.assertNotIn('website_history', entities['startup:gel'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
