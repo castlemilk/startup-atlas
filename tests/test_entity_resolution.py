@@ -823,6 +823,16 @@ class SeedTests(unittest.TestCase):
             entities['startup:dagster-labs']['former_names'], ['Elementl'])
         self.assertNotIn(
             'website_history', entities['startup:dagster-labs'])
+        # Buildkite's former name (#68): the company's own
+        # announcement of 12 December 2014, 'Goodbye Buildbox,
+        # Hello Buildkite', records 'From today onwards we have
+        # a new name: Buildkite', after a name clash with
+        # another software company at buildbox.com, with no
+        # former website asserted.
+        self.assertEqual(
+            entities['startup:buildkite']['former_names'], ['Buildbox'])
+        self.assertNotIn(
+            'website_history', entities['startup:buildkite'])
         # Google's former name (#68): the company's own
         # story states 'They called this search engine
         # Backrub' and 'Soon after, Backrub was renamed
