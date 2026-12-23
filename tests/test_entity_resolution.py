@@ -779,6 +779,14 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:fluid-formerly-clusy-inc']['website_history'],
             ['clusy.io'])
+        # Gainsight's former name (#68): the company's own
+        # Series A announcement, dated 17 Apr 2013, opens
+        # 'Gainsight, formerly known as JBara Software' — the
+        # founding name, with no former website asserted.
+        self.assertEqual(
+            entities['startup:gainsight']['former_names'],
+            ['JBara Software'])
+        self.assertNotIn('website_history', entities['startup:gainsight'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
