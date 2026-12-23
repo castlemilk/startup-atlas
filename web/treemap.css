@@ -456,7 +456,10 @@
   box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--atlas-ink) 18%,transparent);
 }
 .treemap-founder-circle img { width:100%; height:100%; object-fit:cover; }
-.treemap-tile.tiny .treemap-tile-founders { display:none; }
+/* Founder-row visibility is decided once, by tileFounders in
+   treemap-model.js; no size class re-hides what the gate admits. (A class
+   rule here used to hide the row on every sub-112px tile, including the
+   narrow columns the gate is calibrated for, so their circles never showed.) */
 .treemap-card .treemap-founder-circle { width:22px; height:22px; font-size:10px; }
 .treemap-tile.compact .treemap-tile-inner { padding:8px; }
 .treemap-tile.compact .treemap-tile-identity { gap:5px; }
@@ -481,8 +484,17 @@
 .treemap-tile.micro .treemap-tile-identity { display:none; }
 .treemap-tile.micro:focus-visible .treemap-tile-inner { outline-offset:-2px; }
 .treemap-tile.treemap-value-column .treemap-tile-inner { justify-content:end; padding:36px 6px 7px; }
-.treemap-tile.treemap-value-column .treemap-figure-basis { inset:4px 4px auto; padding:4px 6px; white-space:normal; }
-.treemap-tile.treemap-value-column .treemap-figure-basis > span { display:inline; }
+/* The column pill stays a one-line chip pinned to the top-right corner, like
+   every other tile: the full-width inset and wrapping it used to get here
+   let it cover the wordmark below it on tall-content tiles, and the label
+   override defeated the tiny tile's icon-only treatment. No tile in this
+   layout band (70-132px wide) can fit the one-line label beside the icon,
+   so the label shows only if the band ever widens past it. */
+.treemap-tile.treemap-value-column .treemap-figure-basis { inset:4px 4px auto auto; padding:4px 6px; white-space:nowrap; }
+.treemap-tile.treemap-value-column .treemap-figure-basis > span { display:none; }
+@container (min-width:134px) {
+  .treemap-tile.treemap-value-column .treemap-figure-basis > span { display:inline; }
+}
 .treemap-tile.treemap-value-column .treemap-value { display:block; font-size:14px; }
 .treemap-tile.treemap-value-column .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:clamp(20px,calc(100cqh - 42px),44px); }
 .treemap-tile.treemap-value-column[aria-pressed=true] .treemap-tile-selection { display:none; }
@@ -496,6 +508,21 @@
 @container (min-width:230px) {
   .treemap-tile.treemap-value-row .treemap-figure-basis > span { display:inline; }
 }
+/* Tall hairline strips (tileStrip 'y' in treemap-model.js): the tile's area
+   is ample but its width fits nothing horizontal, so the content runs down
+   the long axis — mark on top, the name and value reading vertically, and
+   the founder circles stacked in a column — instead of the mark-only
+   fallback hiding everything but a squeezed logo. */
+.treemap-tile.treemap-tile-strip-y .treemap-tile-inner { flex-direction:column; align-items:center; justify-content:flex-start; padding:26px 2px 8px; gap:7px; }
+.treemap-tile.treemap-tile-strip-y .treemap-figure-basis { inset:2px 2px auto auto; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-identity { display:flex; align-items:center; gap:7px; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-copy { width:auto; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-name { display:block; writing-mode:vertical-rl; white-space:nowrap; font-size:12px; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-meta { display:none; }
+.treemap-tile.treemap-tile-strip-y .treemap-logo { width:22px; height:22px; font-size:10px; }
+.treemap-tile.treemap-tile-strip-y .treemap-logo:has(img:not([hidden])) { --treemap-logo-height:30px; width:100%; }
+.treemap-tile.treemap-tile-strip-y .treemap-tile-founders { flex-direction:column; }
+.treemap-tile.treemap-tile-strip-y .treemap-value { display:block; writing-mode:vertical-rl; white-space:nowrap; font-size:12px; }
 .treemap-tile.compact .treemap-logo:not(:has(img:not([hidden]))) { width:30px; height:30px; font-size:12px; }
 .treemap-list .treemap-logo { width:42px; height:30px; font-size:12px; }
 .treemap-list .treemap-logo.logo-wide { width:60px; }

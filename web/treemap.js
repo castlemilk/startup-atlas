@@ -4,7 +4,7 @@ import { entityHref, kindName } from './graph-model.js';
 import { logoFor, logoClassFor } from './logos.js';
 import {
   COLOURS, COMPANY_VALUE, GROUPS, METRICS, cohort, cohortNames, colourEncoding, companyContext, companyFigure, currencies,
-  formatValue, groupedTreemap, indexCompanyValues, indexFounders, loadTreemapEvidence, makeView, tileFounders, tileTicker, treemap, validYear,
+  formatValue, groupedTreemap, indexCompanyValues, indexFounders, loadTreemapEvidence, makeView, tileFounders, tileStrip, tileTicker, treemap, validYear,
 } from './treemap-model.js';
 import { animateAtlasChange, canAnimateAtlasChange, icon } from './atlas-ui.js';
 import { companyPlaceLabel, countryName, explorationHref, filterCompanies, hasCompanyScope, indexCompanies, multipleHeadquarters, readExploration, writeExploration } from './atlas-exploration.js';
@@ -388,6 +388,11 @@ function tileMarkup(tile, aggregate = false) {
     : tile.width < 112 || tile.height < 80 ? 'tiny' : tile.width < 220 || tile.height < 150 ? 'compact' : '';
   const valueLayout = !basis ? '' : tile.width >= 180 && tile.height >= 22 && tile.height < 64 ? ' treemap-value-row'
     : tile.width >= 70 && tile.width < 132 && tile.height >= 116 ? ' treemap-value-column' : '';
+  // Hairline strips keep their content through the strip treatments instead
+  // of the mark-only fallback: wide strips read as a value row even without a
+  // figure basis, tall strips run their content down the long axis.
+  const strip = tileStrip(tile);
+  const stripLayout = strip === 'x' && !valueLayout ? ' treemap-value-row' : strip === 'y' ? ' treemap-tile-strip-y' : '';
   const meta = aggregate ? `${countLabel(tile.count)} · Explore ↗`
     : event ? datedFigure(event,basis || state.metric)
     : entity.summary || (validYear(entity.founded_year) ? `Founded ${entity.founded_year}` : '');
@@ -396,9 +401,9 @@ function tileMarkup(tile, aggregate = false) {
     : [name, valueBases[basis], figureAmount(tile), event ? meta : '', tile.newerUnplotted ? newerFigure(basis || state.metric) : '', colour.detail || colour.name].filter(Boolean).join(', ');
   const target = aggregate ? `data-period="${esc(tile.id)}"`
     : `data-company="${esc(tile.id)}" aria-pressed="${state.selected === tile.id}" aria-controls="treemap-detail"`;
-  const markOnly = !valueLayout && (tile.width < 70 || tile.height < 70);
+  const markOnly = !valueLayout && !strip && (tile.width < 70 || tile.height < 70);
   const ticker = aggregate ? '' : tileTicker(tile);
-  return `<button type="button" class="treemap-tile ${size}${valueLayout}${markOnly ? ' mark-only' : ''}${state.metric === 'companies' && !aggregate ? ' count-company' : ''}"
+  return `<button type="button" class="treemap-tile ${size}${valueLayout}${stripLayout}${markOnly ? ' mark-only' : ''}${state.metric === 'companies' && !aggregate ? ' count-company' : ''}"
     ${target} aria-label="${esc(description)}"${basis ? ` title="${esc(description)}"` : ''} style="${tileBounds(tile)};--tile-color:${colour.fill}">
     <span class="treemap-tile-inner">
       ${aggregate ? '' : '<span class="treemap-tile-selection" aria-hidden="true">Selected</span>'}

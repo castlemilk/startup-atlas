@@ -369,11 +369,59 @@ test('tile founders render only on tiles large enough for the extra row (#415)',
   const founders=[{id:'p1',name:'Ada Lovelace',initials:'AL',photo:''}];
   assert.equal(model.tileFounders({width:128,height:236},founders),founders);
   assert.equal(model.tileFounders({width:100,height:120},founders),founders);
-  assert.deepEqual(model.tileFounders({width:99,height:120},founders),[]);
+  assert.equal(model.tileFounders({width:72,height:120},founders),founders,'a circle row fits from 72px wide; height is the binding constraint');
+  assert.deepEqual(model.tileFounders({width:71,height:120},founders),[]);
   assert.deepEqual(model.tileFounders({width:100,height:119},founders),[]);
   assert.deepEqual(model.tileFounders({width:400,height:400},[]),[]);
   assert.deepEqual(model.tileFounders({width:400,height:400},undefined),[]);
   assert.deepEqual(model.tileFounders(null,founders),[]);
+});
+
+test('hairline strips are classified by their long axis (Synthesia, 23 Dec 2026)',()=>{
+  assert.equal(model.tileStrip({width:40.1,height:366.3}),'y','a tall 9:1 strip reads down its long axis');
+  assert.equal(model.tileStrip({width:29.6,height:320.5}),'y');
+  assert.equal(model.tileStrip({width:340.6,height:31.9}),'x','a wide 10:1 strip reads as a row');
+  assert.equal(model.tileStrip({width:421.4,height:366.3}),'','a merely large tile is not a strip');
+  assert.equal(model.tileStrip({width:123.7,height:169.7}),'');
+  assert.equal(model.tileStrip({width:170,height:50}),'','a 3.4:1 tile keeps the standard treatment');
+  assert.equal(model.tileStrip({width:63,height:200}),'','width 63+ is a narrow tile, not a strip');
+  assert.equal(model.tileStrip({width:40,height:159}),'','a short narrow tile is not a strip');
+  assert.equal(model.tileStrip(null),'');
+  assert.equal(model.tileStrip({width:0,height:400}),'');
+});
+
+test('tall strips carry their founders stacked when the long axis has room',()=>{
+  const four=[1,2,3,4].map(n=>({id:'p'+n,name:'Founder '+n,initials:'F'+n,photo:''}));
+  assert.equal(model.tileFounders({width:40.1,height:366.3},four),four,'Synthesia-sized strip: 366px holds the name, value and four stacked circles');
+  assert.deepEqual(model.tileFounders({width:40.1,height:200},four),[],'four stacked circles need 216px of long axis');
+  assert.equal(model.tileFounders({width:40.1,height:200},four.slice(0,1)).length,1);
+  assert.deepEqual(model.tileFounders({width:40.1,height:100},four),[],'below strip height the gate stays shut');
+});
+
+test('published narrow-column tiles keep their founder portraits at desktop board sizes (UiPath, 23 Dec 2026)',async()=>{
+  const published=JSON.parse(await readFile('data/graph.json','utf8'));
+  const evidence=JSON.parse(await readFile('data/treemap-evidence.json','utf8'));
+  const indexed=model.indexTreemapEvidence(published,evidence);
+  const companyValues=model.indexCompanyValues(published,indexed);
+  const dimensions=indexCompanies(published,indexed.technology);
+  const companies=published.entities.filter(entity=>entity.kind==='startup');
+  const view=makeView(published,{metric:model.COMPANY_VALUE,currency:'USD',group:'technology',dimensions,companies,marketCaps:indexed.marketCaps,companyValues,privateValuations:indexed.privateValuations});
+  const founders=model.indexFounders(published);
+  // The chart beside the inspector is ~1030px wide at a 1440px viewport and
+  // ~1216px on a large monitor; UiPath's column lands at 91-107px wide in
+  // that range, under the old 100px gate (and under the stylesheet's old
+  // sub-112px hide), so its circles vanished while its card showed them.
+  for(const [width,height] of [[1033,580],[1033,513],[1216,520],[1400,580]]) {
+    const tiles=new Map(model.groupedTreemap(view.groups,width,height,{heading:44}).flatMap(group=>group.tiles).map(tile=>[tile.id,tile]));
+    const uipath=model.tileFounders(tiles.get('startup:uipath'),founders.get('startup:uipath'));
+    assert.equal(uipath.length,2,`UiPath founders at ${width}x${height}`);
+    assert.ok(uipath.some(founder=>founder.photo),'UiPath carries a photographed founder');
+    const synthesia=tiles.get('startup:synthesia');
+    const strip=model.tileStrip(synthesia);
+    assert.notEqual(strip,'',`Synthesia is a hairline strip at ${width}x${height}`);
+    if(strip==='y') assert.equal(model.tileFounders(synthesia,founders.get('startup:synthesia')).length,4,`Synthesia founders stack in its tall strip at ${width}x${height}`);
+    else assert.deepEqual(model.tileFounders(synthesia,founders.get('startup:synthesia')),[],'a 32px-tall row strip has no room for circles; the row treatment carries its name and value');
+  }
 });
 
 test('Australia includes Culture Amp in company count, not point valuations',async()=>{
