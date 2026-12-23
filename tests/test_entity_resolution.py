@@ -751,6 +751,14 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:blablacar']['website_history'],
             ['covoiturage.fr'])
+        # Airtable's former name (#68): Wikipedia's infobox lists
+        # 'Former name: Formagrid Inc.' and CB Insights records
+        # the company 'was formerly known as Formagrid' — the
+        # founding corporate name, with no former website asserted.
+        self.assertEqual(
+            entities['startup:airtable']['former_names'],
+            ['Formagrid'])
+        self.assertNotIn('website_history', entities['startup:airtable'])
         # Faire's former name (#68): the company's own design blog
         # states 'we were rebranding our company from "Indigo
         # Fair" to Faire' almost two years into the company —
