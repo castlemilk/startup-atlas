@@ -267,11 +267,21 @@ export function tileStrip(tile) {
 // default board (chart ~1030px wide beside the inspector) the narrow columns
 // run ~90-132px, so a 100px width gate silently dropped founders from tiles
 // that otherwise render in full. Tall strips stack the circles in a column
-// instead, admitted when the long axis leaves room for the whole stack.
+// instead, admitted only when the long axis leaves room for the WHOLE strip
+// stack: the fixed allowance below covers the strip's padding, its mark and
+// its vertical value (~128px), the name runs vertically at ~10.5px per
+// character, and each stacked circle takes ~21px. The first strip gate
+// counted only the circles and a flat 120px, so on shorter boards (the
+// chart is 57vh — a 1920x959 viewport gives it ~547px, compact density
+// ~479px) it admitted circles whose stack then overflowed the strip and
+// clipped the last circles and the value out of view.
 export function tileFounders(tile, founders) {
   if (!tile || !Array.isArray(founders) || !founders.length) return [];
   if (tile.width >= 72 && tile.height >= 120) return founders;
-  if (tileStrip(tile) === 'y' && tile.height >= 120 + founders.length * 24) return founders;
+  if (tileStrip(tile) === 'y') {
+    const nameChars = String(tile.entity?.name ?? tile.name ?? '').length;
+    if (tile.height >= 128 + nameChars * 10.5 + founders.length * 21) return founders;
+  }
   return [];
 }
 
