@@ -751,6 +751,16 @@ class SeedTests(unittest.TestCase):
         self.assertEqual(
             entities['startup:blablacar']['website_history'],
             ['covoiturage.fr'])
+        # Copper (CRM)'s former name (#68): the company's own
+        # rename announcement states 'We've changed our name:
+        # ProsperWorks is now Copper' and 'When we founded
+        # ProsperWorks in 2014, we set out to disrupt the world
+        # of traditional CRM software' — no former website is
+        # asserted.
+        self.assertEqual(
+            entities['startup:copper-crm']['former_names'],
+            ['ProsperWorks'])
+        self.assertNotIn('website_history', entities['startup:copper-crm'])
         # Airtable's former name (#68): Wikipedia's infobox lists
         # 'Former name: Formagrid Inc.' and CB Insights records
         # the company 'was formerly known as Formagrid' — the
