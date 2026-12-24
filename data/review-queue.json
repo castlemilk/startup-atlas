@@ -155059,10 +155059,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-24T15:38:51Z",
+      "decision_note": "Checked both evidence pages on 2026-12-25: Salesforce Ventures portfolio lists 61 companies as logos with no 'People' entry, and the full USV companies list (260+ entries, Abridge to Paradev) contains no company named People. Lead has no website and confidence 0.40 is below the 0.65 startup-lead gate. Generic navigation word, not a startup. Same defect class as open issue #1729.",
       "evidence_fingerprint": "a61a39bea15d6ff10bdd7c5a330449b1d6ae84e49aca79be669e1247f45940df",
       "mentions": {
         "partners": [
