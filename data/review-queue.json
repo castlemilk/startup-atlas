@@ -155999,10 +155999,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-24T15:39:04Z",
+      "decision_note": "Checked both evidence pages on 2026-12-25: Salesforce Ventures portfolio (61 logo entries) has no 'Perspectives' company, and Sapphire Ventures companies list (23andMe to Zesty, incl. full P section: Paper, Paradox, Pendo, Ping Identity etc.) has no 'Perspectives' entry. Lead has no website and confidence 0.40 is below the 0.65 gate. Generic navigation word, not a startup. Same defect class as open issue #1729.",
       "evidence_fingerprint": "2b446c255b6e50d82b0e3177fee2d081fc5edff9bf3151ca068e16363c357943",
       "mentions": {
         "partners": [
