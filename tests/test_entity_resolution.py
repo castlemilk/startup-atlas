@@ -833,6 +833,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:buildkite']['former_names'], ['Buildbox'])
         self.assertNotIn(
             'website_history', entities['startup:buildkite'])
+        # Celestia's former name (#68): the project's own
+        # announcement of 15 June 2021, 'LazyLedger is now
+        # Celestia', records 'we are henceforth rebranding
+        # LazyLedger as Celestia', with no former website
+        # asserted.
+        self.assertEqual(
+            entities['startup:celestia']['former_names'], ['LazyLedger'])
+        self.assertNotIn(
+            'website_history', entities['startup:celestia'])
         # Google's former name (#68): the company's own
         # story states 'They called this search engine
         # Backrub' and 'Soon after, Backrub was renamed
