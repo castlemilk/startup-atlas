@@ -16402,7 +16402,44 @@
       ],
       "hq_country": "Israel",
       "founded_year": 2016,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-24",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015",
+          "source": "https://partechpartners.com/companies/apollo-shield",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Gilad Beeri (CTO) and Nimo Shkedy (CEO)",
+          "source": "https://www.ycombinator.com/blog/apolloshield/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Palo Alto, California, United States (at launch; its founders are ex-IDF Unit 8200, Israel)",
+          "source": "https://www.fastcompany.com/3063250/the-anti-drone-arms-race-is-taking-off",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The ApolloShield anti-drone system — a ground-based radio-frequency unit that detects unauthorised drones and forces them to return to their controller",
+          "source": "https://techcrunch.com/2016/08/17/apollo-shield-launches-system-that-sends-unwanted-drones-home/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding",
+          "value": "No discrete funding round is encoded: TechCrunch (17 Aug 2016) reported only cumulative funding of about $500,000 from Y Combinator (Summer 2016 batch) and unnamed angel investors, and the ~$2.5M seed totals in aggregator profiles have no primary or trade-press announcement",
+          "source": "https://techcrunch.com/2016/08/17/apollo-shield-launches-system-that-sends-unwanted-drones-home/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "name": "Applied",
@@ -65439,9 +65476,88 @@
       "hq_city": "Munich",
       "hq_country": "Germany",
       "name": "apaleo",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.bayernkapital.de/en/portfolio/portfolio-overview/apaleo/",
-      "website": "https://apaleo.com/"
+      "website": "https://apaleo.com/",
+      "funding_rounds": [
+        {
+          "id": "apaleo-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-06-26",
+          "amount_text": "Undisclosed",
+          "source": "https://www.hospitalitynet.org/news/4083435/apaleo-announces-completion-of-seed-financing-round",
+          "note": "Company release via Hospitality Net (26 Jun 2017): apaleo completed its seed financing round backed by the apaAngels group; no amount was disclosed.",
+          "participants": [
+            "apaAngels"
+          ]
+        },
+        {
+          "id": "apaleo-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-31",
+          "amount": 4500000,
+          "currency": "EUR",
+          "source": "https://apaleo.com/blog/apaleo-funding-round-series-a",
+          "note": "Company announcement: apaleo closed a EUR 4.5 million Series A led by Force Over Mass, with Redalpine and Bayern Kapital participating; the round date (31 Mar 2021) is from the company's Hospitality Net release.",
+          "lead_investors": [
+            "Force Over Mass"
+          ],
+          "participants": [
+            "Redalpine",
+            "Bayern Kapital"
+          ]
+        },
+        {
+          "id": "apaleo-growth-equity-2024",
+          "stage": "Growth equity (numbered stage not disclosed)",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-11-20",
+          "amount": 20000000,
+          "currency": "EUR",
+          "source": "https://apaleo.com/blog/apaleo-secures-20-million-growth-equity-investment",
+          "note": "Company announcement (20 Nov 2024): apaleo secured a EUR 20 million growth equity investment led by PSG Equity. The company calls it growth equity, not a Series B (Dealroom's 'Series B' label for the same round is aggregator-only). A 2023 extension that took the Series A total to EUR 9M (Redalpine) is not encoded separately, as sources state a cumulative total, not new money.",
+          "lead_investors": [
+            "PSG Equity"
+          ],
+          "participants": [
+            "Redalpine",
+            "FOMCAP IV",
+            "Rockaway Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://www.redalpine.com/post/apaleo-extends-its-series-a-round-to-9m",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Uli Pillau (co-founder and CEO) and Martin Reichenbach (co-founder and COO)",
+          "source": "https://apaleo.com/blog/apaleo-funding-round-series-a",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Munich, Germany",
+          "source": "https://apaleo.com/blog/apaleo-funding-round-series-a",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "apaleo — an API-first, open cloud property management platform (PMS) for hotels and serviced apartments, with an app store of connected hospitality applications",
+          "source": "https://apaleo.com/blog/apaleo-secures-20-million-growth-equity-investment",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apcera was a San Francisco-based cloud infrastructure company whose Continuum platform provided policy-driven container and application management, orchestration and governance across on-premises and cloud infrastructure. Ericsson acquired a majority stake in the company in September 2014 for cloud policy compliance. Apcera was subsequently wound down and is defunct, with its platform discontinued.",
@@ -65466,8 +65582,55 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Apcera",
-      "reviewed_at": "2026-12-06",
-      "source": "https://www.computerworld.com/article/1387428/ericsson-acquires-majority-stake-in-apcera-for-cloud-policy-compliance-2.html"
+      "reviewed_at": "2026-12-24",
+      "source": "https://www.computerworld.com/article/1387428/ericsson-acquires-majority-stake-in-apcera-for-cloud-policy-compliance-2.html",
+      "funding_rounds": [
+        {
+          "id": "apcera-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-05-18",
+          "amount": 2200000,
+          "currency": "USD",
+          "source": "https://cloudtimes.org/2012/05/18/apcera-secret-revealed/",
+          "note": "CloudTimes (18 May 2012): Apcera had raised a $2.2 million seed round from True Ventures, Andreessen Horowitz and Kleiner Perkins; VentureBeat corroborates '$7.2 million total including a $2.2 million seed round in 2012'. No trade-press source states a separate Series A amount — the ~$5M figure in aggregators is arithmetic on the $7.2M total and is not encoded. Ericsson's September 2014 majority-stake acquisition is an exit, not a round.",
+          "participants": [
+            "True Ventures",
+            "Andreessen Horowitz",
+            "Kleiner Perkins"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://news.cision.com/ericsson/r/ericsson-acquires-majority-stake-in-enterprise-it-cloud-company-apcera%2Cc2245505",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Derek Collison (founder and CEO)",
+          "source": "https://news.cision.com/ericsson/r/ericsson-acquires-majority-stake-in-enterprise-it-cloud-company-apcera%2Cc2245505",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://news.cision.com/ericsson/r/ericsson-acquires-majority-stake-in-enterprise-it-cloud-company-apcera%2Cc2245505",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Continuum — a next-generation platform-as-a-service (PaaS) for policy-driven container and application management; Ericsson acquired a majority stake in Apcera in September 2014",
+          "source": "https://news.cision.com/ericsson/r/ericsson-acquires-majority-stake-in-enterprise-it-cloud-company-apcera%2Cc2245505",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apeel Sciences is a Goleta, California-based food technology company that makes a plant-based edible coating applied to fresh fruits and vegetables to slow moisture loss and oxidation and extend shelf life. Its coating is sold to produce suppliers and retailers to help reduce food waste across the supply chain. The company raised a US$250 million Series E round in 2021.",
@@ -65504,9 +65667,158 @@
       "hq_city": "Goleta",
       "hq_country": "United States",
       "name": "Apeel Sciences",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://news.crunchbase.com/startups/new-250m-round-helps-apeel-sciences-make-saving-food-more-appealing/",
-      "website": "https://apeel.com/"
+      "website": "https://apeel.com/",
+      "funding_rounds": [
+        {
+          "id": "apeel-sciences-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1250000,
+          "currency": "USD",
+          "source": "https://agfundernews.com/food-waste-tech-startups-moving-mainstream-as-andreessen-and-dbl-invest-in-apeel-sciences",
+          "note": "AgFunderNews: after a $100K Bill & Melinda Gates Foundation grant, Apeel raised a $1.25 million seed round in January 2014 (month precision only in source, so no announced_on is encoded). Aggregator variants of later rounds ($5.75M/$5.8M Series A) are excluded."
+        },
+        {
+          "id": "apeel-sciences-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://agfundernews.com/food-waste-tech-startups-moving-mainstream-as-andreessen-and-dbl-invest-in-apeel-sciences",
+          "note": "AgFunderNews: Apeel raised a $6 million Series A led by Upfront Ventures in July 2015 (month precision only in source, so no announced_on is encoded).",
+          "lead_investors": [
+            "Upfront Ventures"
+          ]
+        },
+        {
+          "id": "apeel-sciences-series-b-2016",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-12-13",
+          "amount": 33000000,
+          "currency": "USD",
+          "source": "https://agfundernews.com/food-waste-tech-startups-moving-mainstream-as-andreessen-and-dbl-invest-in-apeel-sciences",
+          "note": "AgFunderNews (13 Dec 2016): Apeel closed a $33 million Series B co-led by Andreessen Horowitz and DBL Partners.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "DBL Partners"
+          ],
+          "participants": [
+            "S2G Ventures",
+            "Tao Capital Partners",
+            "Powerplant Ventures",
+            "Upfront Ventures"
+          ]
+        },
+        {
+          "id": "apeel-sciences-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-08-02",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://agfundernews.com/apeel-sciences-closes-70m-series-c-former-whole-foods-exec-joins-board",
+          "note": "AgFunderNews (2 Aug 2018): Apeel closed a $70 million Series C led by Viking Global Investors (company release dated 31 Jul 2018 in other trade outlets).",
+          "lead_investors": [
+            "Viking Global Investors"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Upfront Ventures",
+            "S2G Ventures"
+          ]
+        },
+        {
+          "id": "apeel-sciences-series-d-2020",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2020-05-26",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/05/26/preventing-food-waste-nets-apeel-250-million-from-singapores-government-oprah-and-katy-perry/",
+          "note": "TechCrunch (26 May 2020): Apeel raised $250 million in a Series D; AgFunderNews' report of the same round names Singapore's GIC as lead investor.",
+          "lead_investors": [
+            "GIC"
+          ],
+          "participants": [
+            "Viking Global Investors",
+            "Upfront Ventures",
+            "Tao Capital Partners",
+            "Rock Creek Group"
+          ]
+        },
+        {
+          "id": "apeel-sciences-round-2020",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-10-27",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://perishablenews.com/produce/apeel-adds-30m-in-new-funding-to-help-smallholder-farmers-join-the-global-food-system/",
+          "note": "Company release via Perishable News (27 Oct 2020): Apeel added $30 million in new funding from the International Finance Corporation (IFC), Temasek and Astanor Ventures to help smallholder farmers join the global food system. The release does not label the stage; aggregator 'Series D extension' labels are not used.",
+          "participants": [
+            "International Finance Corporation (IFC)",
+            "Temasek",
+            "Astanor Ventures"
+          ]
+        },
+        {
+          "id": "apeel-sciences-series-e-2021",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2021-08-18",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/08/18/apeel-bites-into-another-250m-funding-round-at-a-2b-valuation-to-accelerate-fresh-food-supply-chains/",
+          "note": "TechCrunch (18 Aug 2021): Apeel raised $250 million in a Series E led by Temasek at a $2 billion valuation, taking total raised above $635 million.",
+          "lead_investors": [
+            "Temasek"
+          ],
+          "participants": [
+            "Mirae Asset Global Investments",
+            "GIC",
+            "Viking Global Investors",
+            "Disruptive",
+            "Andreessen Horowitz",
+            "Tenere Capital",
+            "Sweetwater Private Equity",
+            "Tao Capital Partners",
+            "K3 Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://agfundernews.com/apeel-sciences-closes-70m-series-c-former-whole-foods-exec-joins-board",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "James Rogers, with co-founders Jenny Du and Louis Perez",
+          "source": "https://ask-nature.sfo3.digitaloceanspaces.com/wp-content/uploads/2020/11/31140840/Apeel-Sciences-Fact-Sheet-and-FAQs_Europe-ENGLISH.pdf",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Goleta, California, United States",
+          "source": "https://agfundernews.com/apeel-sciences-closes-70m-series-c-former-whole-foods-exec-joins-board",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Apeel — a plant-based edible coating (an 'extra peel') applied to fresh produce to slow moisture loss and oxidation and extend shelf life",
+          "source": "https://perishablenews.com/produce/apeel-adds-30m-in-new-funding-to-help-smallholder-farmers-join-the-global-food-system/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apeiron is a blockchain-based play-and-earn god game developed by Singapore-based studio Foonie Magus, combining god-game simulation with card-based action-adventure combat and NFT planet and character assets, using a tri-token system. In April 2022 it closed a US$10 million seed round led by South Korean blockchain investor Hashed. Including pre-seed funding and NFT sales, it had raised over US$17 million at that point.",
@@ -65521,9 +65833,70 @@
       "hq_city": "Singapore",
       "hq_country": "Singapore",
       "name": "Apeiron",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://technode.global/2022/04/26/singapore-game-developer-foonie-magus-raises-over-17m-for-nft-game-apeiron/",
-      "website": "https://apeironnft.com/"
+      "website": "https://apeironnft.com/",
+      "funding_rounds": [
+        {
+          "id": "apeiron-pre-seed-2022",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2022-04-25",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2022/04/25/2428615/0/en/Apeiron-is-raising-26-2M-to-Shake-Up-the-NFT-Gaming-Landscape.html",
+          "note": "Company GlobeNewswire release (25 Apr 2022), with the tranche split corroborated by TechNode Global: Foonie Magus raised $3 million in pre-seed funding for Apeiron, alongside a $10 million seed and $4.5 million of NFT sales (the NFT sales are not a funding round and are not encoded)."
+        },
+        {
+          "id": "apeiron-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-04-26",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://technode.global/2022/04/26/singapore-game-developer-foonie-magus-raises-over-17m-for-nft-game-apeiron/",
+          "note": "TechNode Global (26 Apr 2022): Singapore developer Foonie Magus closed a $10 million seed round for Apeiron; Hashed is named as lead in the investor's own release headline, with DeFiance Capital, Morningstar Ventures, Spartan Group and De-Fi Capital participating.",
+          "lead_investors": [
+            "Hashed"
+          ],
+          "participants": [
+            "DeFiance Capital",
+            "Morningstar Ventures",
+            "Spartan Group",
+            "De-Fi Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021 (Foonie Magus, the studio behind Apeiron, was established in 2021)",
+          "source": "https://www.gaming.net/frank-cheng-ceo-of-foonie-magus-interview-series/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Frank Cheng (creator and CEO of Foonie Magus)",
+          "source": "https://technode.global/2022/04/26/singapore-game-developer-foonie-magus-raises-over-17m-for-nft-game-apeiron/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Singapore",
+          "source": "https://technode.global/2022/04/26/singapore-game-developer-foonie-magus-raises-over-17m-for-nft-game-apeiron/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Apeiron — an NFT-based play-and-earn god game combining god-game simulation with card-based action-adventure combat",
+          "source": "https://technode.global/2022/04/26/singapore-game-developer-foonie-magus-raises-over-17m-for-nft-game-apeiron/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apex Security is a Tel Aviv, Israel-based AI security company whose platform gives organizations visibility into their AI activity, lets them define and enforce AI-use policies, and detects and responds to AI attacks. It emerged from stealth in May 2024 with a US$7 million seed round co-led by Index Ventures and Sequoia Capital. Tenable acquired Apex in 2025 and folded its technology into the Tenable One platform.",
@@ -65543,8 +65916,58 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "Apex Security",
-      "reviewed_at": "2026-12-06",
-      "source": "https://www.indexventures.com/perspectives/apex-emerges-from-stealth-with-7-million-in-seed-funding-to-empower-secure-enterprise-ai-adoption/"
+      "reviewed_at": "2026-12-24",
+      "source": "https://www.indexventures.com/perspectives/apex-emerges-from-stealth-with-7-million-in-seed-funding-to-empower-secure-enterprise-ai-adoption/",
+      "funding_rounds": [
+        {
+          "id": "apex-security-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-05-02",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.indexventures.com/perspectives/apex-emerges-from-stealth-with-7-million-in-seed-funding-to-empower-secure-enterprise-ai-adoption/",
+          "note": "Index Ventures announcement (2 May 2024): Apex emerged from stealth with a $7 million seed round co-led by Sequoia Capital and Index Ventures. Tenable announced its intent to acquire Apex on 29 May 2025 (terms undisclosed in the primary release) — an exit, not a round.",
+          "lead_investors": [
+            "Sequoia Capital",
+            "Index Ventures"
+          ],
+          "participants": [
+            "Sam Altman",
+            "Clément Delangue"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.indexventures.com/perspectives/apex-emerges-from-stealth-with-7-million-in-seed-funding-to-empower-secure-enterprise-ai-adoption/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Matan Derman (CEO) and Tomer Avni (CPO)",
+          "source": "https://www.indexventures.com/perspectives/apex-emerges-from-stealth-with-7-million-in-seed-funding-to-empower-secure-enterprise-ai-adoption/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Tel Aviv, Israel",
+          "source": "https://en.globes.co.il/en/article-tenable-acquires-israeli-ai-cybersecurity-co-apex-1001511715",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Apex AI security platform — visibility into enterprise AI activity, AI-use policy enforcement, and detection and response for AI attacks",
+          "source": "https://www.indexventures.com/perspectives/apex-emerges-from-stealth-with-7-million-in-seed-funding-to-empower-secure-enterprise-ai-adoption/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apex.AI is a Palo Alto, California-based software company building safety-certified software for autonomous mobility, centred on Apex.OS, a meta-operating system based on ROS 2 for developing production-grade autonomous driving applications. Its software is designed to meet the ISO 26262 ASIL D automotive functional-safety standard. The company raised a US$15.5 million Series A round in 2018, led by Canaan with participation from seed investor Lightspeed Venture Partners.",
@@ -65566,9 +65989,82 @@
       "hq_city": "Palo Alto",
       "hq_country": "United States",
       "name": "Apex.AI",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://techcrunch.com/2018/11/15/apex-ai-raises-15-5-million-for-autonomous-vehicle-software/",
-      "website": "https://www.apex.ai/"
+      "website": "https://www.apex.ai/",
+      "funding_rounds": [
+        {
+          "id": "apex-ai-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-11-12",
+          "amount": 15500000,
+          "currency": "USD",
+          "source": "https://www.apex.ai/post/announcing-apex-ai",
+          "note": "Company announcement: Apex.AI closed a $15.5 million Series A led by Canaan, with seed investor Lightspeed Venture Partners participating; TechCrunch reported the round on 15 Nov 2018. The earlier seed amount was not disclosed in a primary source and is not encoded separately.",
+          "lead_investors": [
+            "Canaan"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "apex-ai-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-12-14",
+          "amount": 56500000,
+          "currency": "USD",
+          "source": "https://www.apex.ai/post/announcing-apex-ai-s-56-5m-series-b",
+          "note": "Company announcement (14 Dec 2021): Apex.AI raised a $56.5 million Series B led by Orillion, taking total raised to $74 million per TechCrunch.",
+          "lead_investors": [
+            "Orillion"
+          ],
+          "participants": [
+            "ZF",
+            "Continental AG",
+            "AGCO",
+            "InMotion Ventures",
+            "Airbus Ventures",
+            "Toyota Ventures",
+            "HELLA Ventures",
+            "Volvo Group Venture Capital",
+            "Canaan",
+            "Lightspeed Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://www.apex.ai/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jan Becker and Dejan Pangercic",
+          "source": "https://www.apex.ai/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Palo Alto, California, United States",
+          "source": "https://www.apex.ai/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Apex.OS — a safety-certified, ROS 2-based meta-operating system for autonomous and software-defined vehicles (with Apex.Grace and Apex.Ida)",
+          "source": "https://www.apex.ai/about",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apex Space is a Los Angeles, California-based spacecraft manufacturer that designs and builds productized, configurable satellite bus platforms — its Aries, Nova and Comet lines — at scale, instead of building each satellite to order. It manufactures the buses at its Factory One facility in Los Angeles for commercial and government constellation customers. In June 2026 the company announced it had raised over US$200 million in new growth funding.",
@@ -65588,18 +66084,181 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Apex Space",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.apexspace.com/news/apex-announces-additional-fundraising-at-2b-valuation-to-scale-high-rate-satellite-production-for-proliferated-constellations",
-      "website": "https://www.apexspace.com/"
+      "website": "https://www.apexspace.com/",
+      "funding_rounds": [
+        {
+          "id": "apex-space-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-10-24",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://www.satellitetoday.com/finance/2022/10/24/new-spacecraft-manufacturer-apex-debuts-with-7-5m-in-funding/",
+          "note": "Via Satellite (24 Oct 2022): Apex emerged from stealth with more than $7.5 million in funding led by Andreessen Horowitz.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "XYZ Venture Capital",
+            "J2 Ventures",
+            "Lux Capital",
+            "Village Global"
+          ]
+        },
+        {
+          "id": "apex-space-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-06-22",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://shieldcap.com/announcements/shield-capital-andreessen-horowitz-colead-apex-series-a-funding-round",
+          "note": "Shield Capital announcement (22 Jun 2023): Shield Capital and Andreessen Horowitz co-led Apex's $16 million Series A, taking total raised above $27 million.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Shield Capital"
+          ]
+        },
+        {
+          "id": "apex-space-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-06-12",
+          "amount": 95000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/apex-raises-95m-in-series-b-funding-to-increase-productized-satellite-bus-manufacturing-302170161.html",
+          "note": "Company PRNewswire release (12 Jun 2024): Apex raised $95 million in a Series B led by XYZ Venture Capital and co-led by CRV, to increase productized satellite bus manufacturing.",
+          "lead_investors": [
+            "XYZ Venture Capital",
+            "CRV"
+          ],
+          "participants": [
+            "Upfront Ventures",
+            "8VC",
+            "Toyota Ventures",
+            "Point72 Ventures",
+            "Mirae Asset Capital",
+            "Outsiders Fund",
+            "GSBackers",
+            "Andreessen Horowitz",
+            "Shield Capital",
+            "J2 Ventures",
+            "Ravelin",
+            "Baiju Bhatt",
+            "Avalon Capital Group"
+          ]
+        },
+        {
+          "id": "apex-space-series-c-2025",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-04-29",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/apex-raises-200-million-in-series-c-funding-to-increase-productized-satellite-bus-manufacturing-302440649.html",
+          "note": "Company PRNewswire release (29 Apr 2025): Apex raised $200 million in a Series C led by Point72 Ventures and co-led by 8VC.",
+          "lead_investors": [
+            "Point72 Ventures",
+            "8VC"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Washington Harbour Partners",
+            "StepStone Group"
+          ]
+        },
+        {
+          "id": "apex-space-series-d-2025",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2025-09-12",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://www.apexspace.com/news/apex-raises-200-million-series-d-financing",
+          "note": "Company announcement (12 Sep 2025): Apex raised $200 million in a Series D led by Interlagos at a valuation above $1 billion, to scale high-rate satellite production.",
+          "lead_investors": [
+            "Interlagos"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022",
+          "source": "https://www.apexspace.com/news/apex-raises-200-million-series-d-financing",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ian Cinnamon (CEO) and Maximilian Benassi (CTO)",
+          "source": "https://www.apexspace.com/news/apex-raises-200-million-series-d-financing",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Angeles, California, United States",
+          "source": "https://www.apexspace.com/news/apex-raises-200-million-series-d-financing",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Productized satellite bus platforms — the Aries line, followed by Nova and Comet — manufactured at scale at its Factory One facility in Los Angeles",
+          "source": "https://shieldcap.com/announcements/shield-capital-andreessen-horowitz-colead-apex-series-a-funding-round",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "APIContext provides continuous, outside-in monitoring for APIs, applications, websites and AI infrastructure, validating performance, conformance and resiliency and alerting teams to silent failures. It was formed as APIContext Inc. through the merger of APImetrics and Contxt, announced in 2023 and completed in January 2024. The combined company is based in the United States, with offices in Seattle, London, Edinburgh and Portland.",
       "founders": [],
       "hq_country": "United States",
       "name": "APIContext",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://apicontext.com/about",
-      "website": "https://apicontext.com/"
+      "website": "https://apicontext.com/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023 (formed through the merger of APImetrics and Contxt, announced 14 Sep 2023; the combined company was announced as formed in January 2024)",
+          "source": "https://apicontext.com/blog/apicontext-to-acquire-apimetrics",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David O'Neill and Nick Denny (APImetrics) with Mayur Upadhyaya, Niall Burns and Jamie Beckland (Contxt)",
+          "source": "https://www.geekwire.com/2023/seattle-startup-apimetrics-merges-with-contxt-combining-api-monitoring-and-security-companies/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Seattle, Washington, United States (with offices in London, Edinburgh and Portland, Oregon)",
+          "source": "https://apicontext.com/blog/apicontext-to-acquire-apimetrics",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The APIContext platform — continuous outside-in monitoring of APIs, applications, websites and AI infrastructure for performance, conformance, privacy/security and resiliency",
+          "source": "https://apicontext.com/blog/apicontext-to-acquire-apimetrics",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding",
+          "value": "No funding round is encoded: no primary or trade-press funding announcement for APIContext Inc. was found, PitchBook's round claims are aggregator-only, and the $550,000 GeekWire reported for predecessor Contxt is not attributable to APIContext",
+          "source": "https://www.geekwire.com/2023/seattle-startup-apimetrics-merges-with-contxt-combining-api-monitoring-and-security-companies/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "API3 is a decentralized, first-party oracle project that lets API providers deliver data directly to blockchain applications without third-party oracle intermediaries, using its Airnode middleware to create decentralized APIs (dAPIs). It is governed by the API3 DAO, with the API3 Foundation as its Cayman Islands legal entity. In November 2020 API3 raised a US$3 million seed round led by Placeholder, with participation including Pantera Capital, CoinFund, Digital Currency Group and Hashed.",
@@ -65645,9 +66304,82 @@
       "hq_city": "George Town",
       "hq_country": "Cayman Islands",
       "name": "API3",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.businesswire.com/news/home/20210708005353/en/API3-Launches-Authoritative-DAO-and-Staking",
-      "website": "https://api3.org/"
+      "website": "https://api3.org/",
+      "funding_rounds": [
+        {
+          "id": "api3-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-11-12",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20201112005673/en/API3-Raises-%243M-to-Solve-the-Blockchain-API-Connectivity-Problem",
+          "note": "Company BusinessWire release (12 Nov 2020): API3 raised $3 million in a private fundraising round led by Placeholder to solve the blockchain API connectivity problem; trade press (VentureBeat/Decrypt) labelled the round a seed.",
+          "lead_investors": [
+            "Placeholder"
+          ],
+          "participants": [
+            "Pantera Capital",
+            "Accomplice",
+            "CoinFund",
+            "Digital Currency Group",
+            "Hashed",
+            "Solidity Ventures",
+            "Equilibrium",
+            "Rarestone Capital",
+            "Block0"
+          ]
+        },
+        {
+          "id": "api3-strategic-round-2024",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-05-29",
+          "amount_text": "4 million USDC",
+          "source": "https://blog.api3.org/api3-concludes-strategic-treasury-diversification-round-lead-by-dwf-labs/",
+          "note": "API3 announcement (29 May 2024): API3 concluded a strategic treasury diversification round led by DWF Labs, allocating 1,423,500 API3 tokens at 2.81 USDC per token. The round was denominated in USDC, so it is encoded via amount_text with no numeric amount/currency rather than converted to USD. A further $3M deal dated Nov 2022 appears only in PitchBook and is excluded.",
+          "lead_investors": [
+            "DWF Labs"
+          ],
+          "participants": [
+            "Spartan Group",
+            "Laser Digital",
+            "Caladan"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://assets-cms.kraken.com/files/51n36hrp/facade/752697975cc0979b51bb6d140fb624ce488518cc.pdf",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Heikki Vänttinen, Burak Benligiray and Saša Milić",
+          "source": "https://assets-cms.kraken.com/files/51n36hrp/facade/752697975cc0979b51bb6d140fb624ce488518cc.pdf",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "governance",
+          "label": "Governance",
+          "value": "Governed by the API3 DAO, with the API3 Foundation as its Cayman Islands foundation entity; the project is decentralised and no primary-source headquarters statement was found, so none is encoded",
+          "source": "https://blog.api3.org/api3-concludes-strategic-treasury-diversification-round-lead-by-dwf-labs/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Decentralised APIs (dAPIs) — a first-party oracle network letting API providers deliver data directly to blockchain applications via Airnode",
+          "source": "https://www.businesswire.com/news/home/20201112005673/en/API3-Raises-%243M-to-Solve-the-Blockchain-API-Connectivity-Problem",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apiable is a Helsinki-based API portal platform that helps companies create, secure, market and monetize API products, with self-service partner onboarding, usage-based billing and analytics on top of an existing API gateway. It operates as Apiable Oy. In November 2022 it raised a US$500,000 pre-seed round led by Icebreaker.vc.",
@@ -65670,9 +66402,54 @@
       "hq_city": "Helsinki",
       "hq_country": "Finland",
       "name": "Apiable",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.eu-startups.com/2022/11/finnish-startup-apiable-secures-fresh-funding-to-help-companies-join-the-api-economy/",
-      "website": "https://apiable.io/"
+      "website": "https://apiable.io/",
+      "funding_rounds": [
+        {
+          "id": "apiable-pre-seed-2022",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2022-11-25",
+          "amount": 500000,
+          "currency": "USD",
+          "source": "https://www.eu-startups.com/2022/11/finnish-startup-apiable-secures-fresh-funding-to-help-companies-join-the-api-economy/",
+          "note": "EU-Startups (25 Nov 2022), corroborated by Tech.eu and ArcticStartup the same day: Apiable raised $500,000 in a pre-seed round led by Icebreaker.vc. No other primary/trade-press round was found; a PitchBook accelerator entry with no amount is excluded.",
+          "lead_investors": [
+            "Icebreaker.vc"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://www.eu-startups.com/2022/11/finnish-startup-apiable-secures-fresh-funding-to-help-companies-join-the-api-economy/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Allan Knabe (co-founder and CEO)",
+          "source": "https://www.eu-startups.com/2022/11/finnish-startup-apiable-secures-fresh-funding-to-help-companies-join-the-api-economy/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Helsinki, Finland",
+          "source": "https://www.eu-startups.com/2022/11/finnish-startup-apiable-secures-fresh-funding-to-help-companies-join-the-api-economy/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Apiable API portal platform — no-code API Portals-as-a-Service to create, secure, market and monetise API products on top of an existing API gateway",
+          "source": "https://www.eu-startups.com/2022/11/finnish-startup-apiable-secures-fresh-funding-to-help-companies-join-the-api-economy/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apigee was an API management and predictive analytics company that helped enterprises design, secure, deploy, monitor and monetize APIs. It was founded in 2004 as Sonoa Systems and rebranded as Apigee in 2010. Google acquired Apigee in 2016 in a deal worth $625 million, and Apigee is now operated as Google Cloud's API management product.",
@@ -65693,8 +66470,89 @@
       ],
       "hq_country": "United States",
       "name": "Apigee",
-      "reviewed_at": "2026-12-06",
-      "source": "https://venturebeat.com/business/google-to-acquire-api-management-provider-apigee-for-625m"
+      "reviewed_at": "2026-12-24",
+      "source": "https://venturebeat.com/business/google-to-acquire-api-management-provider-apigee-for-625m",
+      "funding_rounds": [
+        {
+          "id": "apigee-series-e-2013",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2013-07-31",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/07/31/apigee-raises-35m-for-api-management-platform/",
+          "note": "TechCrunch (31 Jul 2013): Apigee raised $35 million in a Series E led by a fund managed by a BlackRock subsidiary. Earlier Series A–D amounts appear only in aggregators and are not encoded.",
+          "participants": [
+            "Accenture",
+            "Bay Partners",
+            "Focus Ventures",
+            "Norwest Venture Partners",
+            "SAP Ventures",
+            "Third Point Ventures"
+          ]
+        },
+        {
+          "id": "apigee-round-2014",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2014-04-29",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/2014/04/29/the-api-is-the-thing-apigee-raises-another-60m/",
+          "note": "VentureBeat (29 Apr 2014): Apigee raised another $60 million, taking total raised to $171 million; the source names no stage (aggregator 'Series E' labels for this round are not used).",
+          "participants": [
+            "Pine River Capital Management",
+            "Wellington Management",
+            "Bay Partners",
+            "Norwest Venture Partners",
+            "SAP Ventures",
+            "Third Point",
+            "Accenture",
+            "BlackRock",
+            "Focus Ventures"
+          ]
+        },
+        {
+          "id": "apigee-ipo-2015",
+          "stage": "IPO",
+          "stage_normalised": "IPO",
+          "announced_on": "2015-04-29",
+          "amount": 87000000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1324772/000119312515146388/d804501d424b4.htm",
+          "note": "SEC Form 424B4 prospectus: Apigee completed its initial public offering of 5,115,000 shares at $17.00 per share (NASDAQ: APIC), raising approximately $87 million gross; TechCrunch reported its first trading day on 24 Apr 2015. Google's $625 million acquisition of Apigee (announced Sep 2016) is an exit, not a round."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2004 (incorporated in Delaware in June 2004, renamed Sonoa Systems later that year and renamed Apigee in 2010)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1324772/000119312515146388/d804501d424b4.htm",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Raj Singh and Ravi Chandra",
+          "source": "https://en.wikipedia.org/wiki/Apigee",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Jose, California, United States",
+          "source": "https://www.sec.gov/Archives/edgar/data/1324772/000119312515146388/d804501d424b4.htm",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Apigee Edge — an API management platform for designing, securing, deploying, monitoring and monetising APIs (with Apigee Insights for predictive analytics)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1324772/000119312515146388/d804501d424b4.htm",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apiiro is an application security company whose platform gives security and development teams visibility into code, APIs and software supply-chain risk, helping them prioritize and remediate risks before release to the cloud. It was founded by former members of an Israeli Defense Forces cybersecurity unit and has operations in Tel Aviv and New York. In November 2022 it raised a US$100 million Series B led by General Catalyst, with participation from Greylock and Kleiner Perkins, bringing its total raised to $135 million.",
@@ -65732,9 +66590,72 @@
         }
       ],
       "name": "Apiiro",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://en.globes.co.il/en/article-israeli-cybersecurity-co-apiiro-raises-100m-1001428869",
-      "website": "https://apiiro.com/"
+      "website": "https://apiiro.com/",
+      "funding_rounds": [
+        {
+          "id": "apiiro-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-10-13",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/apiiro-disrupts-devsecops-market-with-company-launch-raises-35-million-from-greylock-and-kleiner-perkins-301150756.html",
+          "note": "Company PRNewswire release (13 Oct 2020), reported by Calcalist as a Series A: Apiiro launched with $35 million raised from Greylock Partners and Kleiner Perkins.",
+          "lead_investors": [
+            "Greylock Partners",
+            "Kleiner Perkins"
+          ]
+        },
+        {
+          "id": "apiiro-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-11-03",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/11/03/applications-security-startup-apiiro-pulls-in-100m-series-b-from-a-list-investors/",
+          "note": "TechCrunch (3 Nov 2022): Apiiro raised a $100 million Series B led by General Catalyst, taking total raised to $135 million; corroborated by Globes and the company's GlobeNewswire release.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "Kleiner Perkins"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://en.globes.co.il/en/article-palo-alto-close-to-buying-israeli-cyber-co-apiiro-1001425046",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Idan Plotnik (CEO) and Yonatan Eldar (CTO)",
+          "source": "https://www.calcalistech.com/ctech/articles/0,7340,L-3859030,00.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States (headquarters), with research and development in Tel Aviv, Israel",
+          "source": "https://www.crn.com/news/security/apiiro-raises-100m-after-palo-alto-networks-reportedly-ends-takeover-talks",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Apiiro Code Risk Platform — a cloud-native application security (ASPM) platform giving visibility into code, APIs and software supply-chain risk",
+          "source": "https://www.prnewswire.com/news-releases/apiiro-disrupts-devsecops-market-with-company-launch-raises-35-million-from-greylock-and-kleiner-perkins-301150756.html",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apiphany is an AI platform for physical product engineering and manufacturing teams, based in San Francisco. It connects and analyses unstructured engineering data from systems including PLM, ERP, CAD, design specifications, technical requirements, test results and FMEAs, turning it into real-time intelligence on safety, product performance and program delivery risk for sectors such as automotive, aerospace, medtech and energy.",
@@ -65759,9 +66680,46 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Apiphany",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://apiphany.ai/about",
-      "website": "https://www.apiphany.ai"
+      "website": "https://www.apiphany.ai",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://pitchbook.com/profiles/company/600460-84",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rebecca Trachtenberg (founder and CEO)",
+          "source": "https://apiphany.ai/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.linkedin.com/company/apiphanyai",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Apiphany — a physics-first AI platform for physical product engineering that turns unstructured engineering data (PLM, ERP, CAD, specifications, test results, FMEAs) into real-time insight",
+          "source": "https://apiphany.ai/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding",
+          "value": "No funding round is encoded: no primary or trade-press funding announcement was found, and PitchBook's undisclosed-amount 'Early Stage VC' entry (Sep 2024) is aggregator-only. Company job posts name only unnamed investors. Not to be confused with Apiphani (Boston), a different company",
+          "source": "https://apiphany.ai/about",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apna is a jobs and professional networking platform for India's blue- and grey-collar and early-career workforce, headquartered in Bengaluru. It connects workers such as carpenters, painters and field sales agents with employers through professional communities, and helps them learn skills and find jobs. Apna raised a US$8 million Series A from Lightspeed India and Sequoia Capital India in 2020.",
@@ -65786,9 +66744,115 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "Apna",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://yourstory.com/2020/08/funding-alert-apnaco-raises-8-million-lightspeed-sequoia/",
-      "website": "https://apna.co"
+      "website": "https://apna.co",
+      "funding_rounds": [
+        {
+          "id": "apna-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-09-01",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://inc42.com/buzz/recruitment-startup-apna-bags-8-mn-to-help-grey-blue-collar-workers/",
+          "note": "Inc42 (1 Sep 2020): Apna raised $8 million in a Series A from existing investors Lightspeed India and Sequoia Capital India, with Greenoaks Capital and Rocketship VC joining. (The $8M is the Series A, not a seed; conflicting aggregator seed figures have no primary/trade-press announcement and are excluded.)",
+          "participants": [
+            "Lightspeed India",
+            "Sequoia Capital India",
+            "Greenoaks Capital",
+            "Rocketship VC"
+          ]
+        },
+        {
+          "id": "apna-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-03-01",
+          "amount": 12500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/03/01/apple-alum-jobs-app-apna-for-india-workers-raises-12-5-million/",
+          "note": "TechCrunch (1 Mar 2021): Apna raised $12.5 million in an extended Series A led by Sequoia Capital India and Greenoaks Capital.",
+          "lead_investors": [
+            "Sequoia Capital India",
+            "Greenoaks Capital"
+          ],
+          "participants": [
+            "Lightspeed India",
+            "Rocketship VC"
+          ]
+        },
+        {
+          "id": "apna-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-06-15",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://yourstory.com/2021/06/funding-alert-networking-jobs-platform-apna-series-b-funding-insight-partners-tiger-global",
+          "note": "YourStory (15 Jun 2021): Apna raised a $70 million Series B led by Insight Partners and Tiger Global at a $570 million valuation.",
+          "lead_investors": [
+            "Insight Partners",
+            "Tiger Global"
+          ],
+          "participants": [
+            "Sequoia Capital India",
+            "Lightspeed India",
+            "Greenoaks Capital",
+            "Rocketship VC"
+          ]
+        },
+        {
+          "id": "apna-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-09-15",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/09/15/tiger-global-led-100m-investment-makes-apna-indias-fastest-unicorn/",
+          "note": "TechCrunch (15 Sep 2021): Apna raised $100 million in a Series C led by Tiger Global at a $1.1 billion valuation, making it India's fastest unicorn.",
+          "lead_investors": [
+            "Tiger Global"
+          ],
+          "participants": [
+            "Owl Ventures",
+            "Insight Partners",
+            "Sequoia Capital India",
+            "Maverick Ventures",
+            "GSV Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://inc42.com/buzz/recruitment-startup-apna-bags-8-mn-to-help-grey-blue-collar-workers/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nirmit Parikh (founder and CEO)",
+          "source": "https://inc42.com/buzz/recruitment-startup-apna-bags-8-mn-to-help-grey-blue-collar-workers/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Bengaluru, Karnataka, India",
+          "source": "https://yourstory.com/2021/06/funding-alert-networking-jobs-platform-apna-series-b-funding-insight-partners-tiger-global",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Apna app — a jobs and professional networking platform for India's blue- and grey-collar and early-career workforce",
+          "source": "https://yourstory.com/2021/06/funding-alert-networking-jobs-platform-apna-series-b-funding-insight-partners-tiger-global",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apollo GraphQL is a San Francisco-based developer platform company that builds open-source and commercial GraphQL technologies, including Apollo Client, Apollo Server and GraphOS, which composes multiple services into a single supergraph that applications can query. It originated as the team behind the Meteor framework. Apollo raised a US$22 million growth round co-led by Andreessen Horowitz and Matrix Partners in 2019.",
@@ -65833,9 +66897,78 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Apollo GraphQL",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://venturebeat.com/business/apollo-raises-22-million-for-graphql-tools-and-services",
-      "website": "https://www.apollographql.com"
+      "website": "https://www.apollographql.com",
+      "funding_rounds": [
+        {
+          "id": "apollo-graphql-series-c-2019",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2019-06-12",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/06/12/apollo-raises-22m-for-its-graphql-platform/",
+          "note": "TechCrunch (12 Jun 2019): Apollo raised $22 million co-led by Andreessen Horowitz and Matrix Partners; the company called it its first venture capital round / growth funding and SiliconANGLE labelled it Series C. VentureBeat noted $31.2M in earlier Meteor-era rounds with no primary breakdown, so no earlier rounds are encoded.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Matrix Partners"
+          ],
+          "participants": [
+            "Trinity Ventures",
+            "Webb Investment Network"
+          ]
+        },
+        {
+          "id": "apollo-graphql-series-d-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-08-17",
+          "amount": 130000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210817005374/en/Apollo-GraphQL-Announces-130-Million-Series-D-Investment-to-Power-the-Future-of-Graph-and-Application-Development",
+          "note": "Company BusinessWire release (17 Aug 2021): Apollo GraphQL announced a $130 million Series D led by Insight Partners at a valuation above $1.5 billion.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Matrix Partners",
+            "Trinity Ventures",
+            "Next47"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016 (as Apollo Graph; its predecessor Meteor Development Group was founded in 2011)",
+          "source": "https://venturebeat.com/business/apollo-raises-22-million-for-graphql-tools-and-services",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Geoff Schmidt and Matt DeBergalis",
+          "source": "https://a16z.com/announcement/apollo-graphql/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.businesswire.com/news/home/20210817005374/en/Apollo-GraphQL-Announces-130-Million-Series-D-Investment-to-Power-the-Future-of-Graph-and-Application-Development",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Apollo GraphQL platform (now GraphOS) — open-source and commercial GraphQL technology including Apollo Client, Apollo Server and supergraph composition",
+          "source": "https://www.businesswire.com/news/home/20210817005374/en/Apollo-GraphQL-Announces-130-Million-Series-D-Investment-to-Power-the-Future-of-Graph-and-Application-Development",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apollo Atomics is an MIT spinoff headquartered in Cambridge, Massachusetts, developing compact, factory-built pressurized water reactors. Its core innovation is a redesigned, far smaller steam generator, intended to shrink overall plant size while using proven PWR technology, commercially available fuel and existing supply chains, with reactor sizes spanning 10 to 300 MW for data centres, industrial users and other large energy customers. Apollo Atomics raised a US$31 million seed round led by FCVC in August 2026.",
@@ -65875,9 +67008,63 @@
       "hq_city": "Cambridge",
       "hq_country": "United States",
       "name": "Apollo Atomics",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://mgmtboston.com/news/apollo-atomics-31m-seed",
-      "website": "https://apolloatomics.com"
+      "website": "https://apolloatomics.com",
+      "funding_rounds": [
+        {
+          "id": "apollo-atomics-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-08-20",
+          "amount": 31000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/apollo-atomics-secures-31-million-to-turn-proven-reactor-technology-into-a-factory-built-product-302856089.html",
+          "note": "Company PRNewswire release (20 Aug 2026): Apollo Atomics secured $31 million in seed financing led by FCVC, described as substantially oversubscribed; founder-post reporting splits the $31M into $26M equity plus $5M equipment financing, and the company release's $31M total is used. Aggregator Y Combinator standard-deal figures ($125K/$500K) are excluded.",
+          "lead_investors": [
+            "FCVC"
+          ],
+          "participants": [
+            "Y Combinator",
+            "Telesoft Partners",
+            "Alumni Ventures",
+            "Robinhood Ventures",
+            "Nucleation Capital",
+            "Pelion VC",
+            "Duke Capital Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025",
+          "source": "https://www.neimagazine.com/news/capital-raise-for-compact-pwrs/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Assil Halimi and Drew Walker",
+          "source": "https://www.prnewswire.com/news-releases/apollo-atomics-secures-31-million-to-turn-proven-reactor-technology-into-a-factory-built-product-302856089.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Cambridge, Massachusetts, United States",
+          "source": "https://www.prnewswire.com/news-releases/apollo-atomics-secures-31-million-to-turn-proven-reactor-technology-into-a-factory-built-product-302856089.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Compact, factory-built pressurised water reactors — the A-10 (10 MWe), A-50 (50 MWe) and A-300 (300 MWe), built around a redesigned, far smaller steam generator",
+          "source": "https://www.prnewswire.com/news-releases/apollo-atomics-secures-31-million-to-turn-proven-reactor-technology-into-a-factory-built-product-302856089.html",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Aporeto was a San Jose, California-based cloud-native security company whose platform used machine identity-based microsegmentation to secure applications, containers and microservices independently of the underlying network, building on its open-source Trireme project. It raised a US$11.2 million Series A led by Norwest Venture Partners in 2017, following a seed round led by Wing Venture Capital. Palo Alto Networks acquired Aporeto for approximately US$150 million in cash in a deal announced in November 2019 and completed that December, folding its technology into Prisma Cloud.",
@@ -65921,8 +67108,90 @@
       "hq_city": "San Jose",
       "hq_country": "United States",
       "name": "Aporeto",
-      "reviewed_at": "2026-12-06",
-      "source": "https://www.prnewswire.com/news-releases/palo-alto-networks-announces-intent-to-acquire-aporeto-300964886.html"
+      "reviewed_at": "2026-12-24",
+      "source": "https://www.prnewswire.com/news-releases/palo-alto-networks-announces-intent-to-acquire-aporeto-300964886.html",
+      "funding_rounds": [
+        {
+          "id": "aporeto-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 3300000,
+          "currency": "USD",
+          "source": "https://www.wing.vc/content/aporeto-and-the-future-of-cloud-native-security",
+          "note": "Wing Venture Capital: Wing led Aporeto's $3.3 million seed round in late 2015, with Data Collective Venture Capital (DCVC) participating; the round was reported retrospectively by SiliconANGLE in May 2017, so no announced_on is encoded.",
+          "lead_investors": [
+            "Wing Venture Capital"
+          ],
+          "participants": [
+            "Data Collective Venture Capital (DCVC)"
+          ]
+        },
+        {
+          "id": "aporeto-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-05-18",
+          "amount": 11200000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/aporeto-raises-11-2-million-to-help-build-a-more-secure-cloud",
+          "note": "VentureBeat (18 May 2017): Aporeto raised an $11.2 million Series A led by Norwest Venture Partners. Norwest's own '$14.5M investment' wording is cumulative ($11.2M plus the $3.3M seed) and is not used as the round amount.",
+          "lead_investors": [
+            "Norwest Venture Partners"
+          ],
+          "participants": [
+            "Wing Venture Capital"
+          ]
+        },
+        {
+          "id": "aporeto-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-01-30",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.securityweek.com/cloud-security-firm-aporeto-raises-20-million/",
+          "note": "SecurityWeek / company BusinessWire release (30 Jan 2019): Aporeto raised a $20 million Series B led by Comcast Ventures. Palo Alto Networks' ~$150 million acquisition of Aporeto (announced Nov 2019) is an exit, not a round.",
+          "lead_investors": [
+            "Comcast Ventures"
+          ],
+          "participants": [
+            "National Grid Partners",
+            "Telia Ventures",
+            "Wing Venture Capital",
+            "Norwest Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015",
+          "source": "https://www.wing.vc/content/aporeto-and-the-future-of-cloud-native-security",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dimitri Stiliadis, Satyam Sinha and Amir Sharif",
+          "source": "https://www.wing.vc/content/aporeto-and-the-future-of-cloud-native-security",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Jose, California, United States",
+          "source": "https://www.finsmes.com/2019/01/aporeto-raises-20m-in-series-b-funding.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Aporeto Identity-Powered Security — identity-based microsegmentation and Zero Trust security for cloud applications, containers and microservices, originating from the open-source Trireme project",
+          "source": "https://venturebeat.com/business/aporeto-raises-11-2-million-to-help-build-a-more-secure-cloud",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apostle Inc is a biotechnology company developing liquid-biopsy technologies based on magnetic nanoparticles, notably the Apostle MiniMax kit for isolating circulating cell-free DNA (cfDNA) from a standard blood draw, sold through an exclusive partnership with Beckman Coulter Life Sciences. It is a Stanford StartX company and in May 2019 completed a $3.3 million Series A round led by ShangBay Capital, with StartX Fund and Amino Capital participating. Its own 2023 catalogue gives its headquarters address as 3589 Nevada St, Pleasanton, CA.",
@@ -65953,9 +67222,46 @@
       "hq_city": "Pleasanton",
       "hq_country": "United States",
       "name": "Apostle Inc",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.apostlebio.com/assets/img/news/Apostle_news_release_Series_A.pdf",
-      "website": "https://apostlebio.com"
+      "website": "https://apostlebio.com",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (formation announced 3 Apr 2017 in Sunnyvale, California)",
+          "source": "https://www.stemcell.tv/category/biotechnology/page/81",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David Dongliang Ge (President and CEO) and Bo Zhang (VP Chemistry), named in the company's 2017 formation release",
+          "source": "https://www.stemcell.tv/category/biotechnology/page/81",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Menlo Park, California, United States",
+          "source": "https://www.apostlebio.com/assets/img/news/Apostle_news_release_01232020_PMWC.pdf",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Apostle MiniMax High Efficiency Cell-Free DNA Isolation Kit — liquid-biopsy cfDNA isolation from a standard blood draw, distributed exclusively through Beckman Coulter Life Sciences",
+          "source": "https://www.laboratorynetwork.com/doc/apostle-inc-enters-partnership-with-beckman-coulter-life-sciences-0001",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding",
+          "value": "No funding round is encoded: no primary or trade-press funding announcement was found, the seed and Series A entries in aggregator profiles have obfuscated amounts/dates, and the Beckman Coulter relationship is a distribution partnership, not an investment",
+          "source": "https://www.laboratorynetwork.com/doc/apostle-inc-enters-partnership-with-beckman-coulter-life-sciences-0001",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Apostro began in 2022 as a risk-management and security platform designed to track, mitigate and prevent economic smart-contract exploits in DeFi protocols. It has since pivoted to curating on-chain money markets for professional and institutional traders, with specialised vaults for BTCfi and stablecoins and a proprietary risk-intel engine, as described on the Coinbase Ventures portfolio page. It is backed by Coinbase Ventures, Inception Capital and Lemniscap.",
@@ -65982,9 +67288,46 @@
         }
       ],
       "name": "Apostro",
-      "reviewed_at": "2026-12-06",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.coinbase.com/en-in/ventures/portfolio",
-      "website": "https://www.apostro.xyz/"
+      "website": "https://www.apostro.xyz/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022",
+          "source": "https://www.prnewswire.com/news-releases/introducing-apostro-a-risk-management-platform-to-enhance-web3-security-301532077.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tim Ismiliaev (founder and CTO) and Kate Kurbanova (co-founder and COO)",
+          "source": "https://www.prnewswire.com/news-releases/introducing-apostro-a-risk-management-platform-to-enhance-web3-security-301532077.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Warsaw, Poland (per the company's April 2022 launch release; later aggregator listings showing a Tortola, BVI legal domicile are not used)",
+          "source": "https://www.prnewswire.com/news-releases/introducing-apostro-a-risk-management-platform-to-enhance-web3-security-301532077.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Apostro risk-management platform for DeFi — tracking, mitigating and preventing economic smart-contract exploits, with real-time transaction monitoring as its MVP flagship feature; it has since pivoted to curating on-chain money markets",
+          "source": "https://www.prnewswire.com/news-releases/apostro-creates-a-new-trust-layer-for-defi-with-mvp-launch-301553876.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding",
+          "value": "No funding round is encoded: the company's two PRNewswire launch releases (Apr and May 2022) name no round, amount or investors, no trade-press funding announcement was found, and a 2023 PitchBook 'Early Stage VC' entry is aggregator-only",
+          "source": "https://www.prnewswire.com/news-releases/introducing-apostro-a-risk-management-platform-to-enhance-web3-security-301532077.html",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "App.net, operated by Mixed Media Labs, was an ad-free, subscription-funded social networking and microblogging service — a developer-friendly alternative to Twitter — that let users write messages of up to 256 characters and gave developers infrastructure to build social applications. It launched on 8 August 2012 after a crowdfunding campaign that raised approximately $750,000 from over 11,000 backers, and Andreessen Horowitz invested in its Series A and Series B rounds. It went into maintenance-only mode in May 2014 and shut down permanently in March 2017.",
