@@ -790,6 +790,16 @@ class SeedTests(unittest.TestCase):
             entities['startup:ampleforth']['former_names'],
             ['Fragments'])
         self.assertNotIn('website_history', entities['startup:ampleforth'])
+        # Anomali's former name (#68): the company's own press
+        # release of 21 April 2016 states 'The company rebranded
+        # itself in February 2016, changing its name from
+        # ThreatStream to Anomali' — ThreatStream was retained
+        # as the name of the company's threat intelligence
+        # platform, so no former website is asserted.
+        self.assertEqual(
+            entities['startup:anomali']['former_names'],
+            ['ThreatStream'])
+        self.assertNotIn('website_history', entities['startup:anomali'])
         # Airtable's former name (#68): Wikipedia's infobox lists
         # 'Former name: Formagrid Inc.' and CB Insights records
         # the company 'was formerly known as Formagrid' — the
