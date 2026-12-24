@@ -770,6 +770,16 @@ class SeedTests(unittest.TestCase):
             entities['startup:consensys']['former_names'],
             ['Consensus Systems'])
         self.assertNotIn('website_history', entities['startup:consensys'])
+        # Docker, Inc.'s former name (#68): the company's own
+        # press release of 29 October 2013 is titled 'dotCloud,
+        # Inc. is now Docker, Inc.' and announced the name
+        # change effective immediately — the dotCloud PaaS kept
+        # the old name and was sold in 2014, so no former
+        # website is asserted.
+        self.assertEqual(
+            entities['startup:docker-inc']['former_names'],
+            ['dotCloud'])
+        self.assertNotIn('website_history', entities['startup:docker-inc'])
         # Airtable's former name (#68): Wikipedia's infobox lists
         # 'Former name: Formagrid Inc.' and CB Insights records
         # the company 'was formerly known as Formagrid' — the
