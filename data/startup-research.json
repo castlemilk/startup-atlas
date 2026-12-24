@@ -15947,7 +15947,76 @@
           "source": "https://www.usv.com/portfolio/company/anon"
         }
       ],
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-24",
+      "funding_rounds": [
+        {
+          "id": "anon-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-04-24",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/04/24/anon-is-building-an-automated-authentication-layer-for-the-gen-ai-age/",
+          "note": "TechCrunch (24 Apr 2024), corroborating the company's BusinessWire release the same day: Anon's $6.5 million funding comprised a pre-seed of around $2 million led by Impatient Ventures and ex/ante and a seed of around $4.5 million (see the Seed round). Amounts are the trade-press approximations, encoded as stated. Excluded: an aggregator-only '$8.3M Seed, Nov 2024, led by Forerunner' with no company, investor or trade-press source; Sierra's later acquisition post states Anon raised more than $13M in total, but no further round is sourced, so none is encoded.",
+          "lead_investors": [
+            "Impatient Ventures",
+            "ex/ante"
+          ]
+        },
+        {
+          "id": "anon-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-04-24",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20240424160030/en/Anon-Debuts-Integration-Platform-for-the-Internet-with-%246.5M-Funding",
+          "note": "Company BusinessWire release (24 Apr 2024): Anon debuted its integration platform with $6.5 million in funding; the seed tranche of around $4.5 million (per TechCrunch's breakdown of the same announcement) was led by Union Square Ventures and Abstract Ventures, with Blocktower Ventures and angels Ryan Hoover, Gokul Rajaram, Scott Belsky and Amjad Masad participating across the announcement.",
+          "lead_investors": [
+            "Union Square Ventures",
+            "Abstract Ventures"
+          ],
+          "participants": [
+            "Blocktower Ventures",
+            "Ryan Hoover",
+            "Gokul Rajaram",
+            "Scott Belsky",
+            "Amjad Masad"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023 (started in March 2023)",
+          "source": "https://cerebralvalley.beehiiv.com/p/anon-agents-passport-every-site-internet",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Daniel Mason (co-founder and CEO) and Kai Aichholz",
+          "source": "https://www.businesswire.com/news/home/20240424160030/en/Anon-Debuts-Integration-Platform-for-the-Internet-with-%246.5M-Funding",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.businesswire.com/news/home/20240424160030/en/Anon-Debuts-Integration-Platform-for-the-Internet-with-%246.5M-Funding",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Anon's integration platform for the AI internet: a developer toolkit/API and SDK for user-permissioned integrations with services that have no APIs, letting AI agents authenticate and act on users' accounts",
+          "source": "https://www.businesswire.com/news/home/20240424160030/en/Anon-Debuts-Integration-Platform-for-the-Internet-with-%246.5M-Funding",
+          "reviewed_at": "2026-12-24"
+        }
+      ],
+      "hq_city": "San Francisco",
+      "hq_country": "United States"
     },
     {
       "name": "Ansight",
@@ -15989,7 +16058,44 @@
       "hq_city": "Brisbane",
       "hq_country": "Australia",
       "founded_year": 2026,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-24",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2026 (emerged publicly as a Startmate Winter '26 accelerator cohort company; no primary source states a founding year — a CB Insights claim of a $80K convertible note is aggregator-only, internally inconsistent and excluded, and Tracxn lists Ansight as unfunded, so no funding round is encoded)",
+          "source": "https://www.startmate.com/writing/ansight-founder-story",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Martin Mora and Matthew Robbins",
+          "source": "https://www.startmate.com/writing/meet-our-winter-26-accelerator-cohort",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Brisbane, Australia",
+          "source": "https://www.startmate.com/writing/meet-our-winter-26-accelerator-cohort",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Ansight: an SDK inside a mobile app plus a resident host and the ansight CLI, streaming runtime evidence (screenshots, UI trees, touches, logs, network requests and telemetry) so a coding agent can inspect, drive and verify a live app",
+          "source": "https://www.ansight.ai/faq",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "origin",
+          "label": "Origin",
+          "value": "Pivoted from Red-Point, the founders' augmented-reality climbing-guide app; Robbins is a long-time Microsoft MVP and builder of MFractor",
+          "source": "https://www.startmate.com/writing/ansight-founder-story",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "name": "Antares Aerospace",
@@ -16027,7 +16133,44 @@
       "hq_city": "Sydney",
       "hq_country": "Australia",
       "founded_year": 2025,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-24",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025 (a Sydney company established in 2025 to build reusable small launch vehicles)",
+          "source": "https://dayone.fm/people/lachlan-bramble/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Lachlan Bramble (co-founder and CEO) and Ronan Kohlhoff (co-founder and CTO), who met building rockets together at UNSW",
+          "source": "https://www.startmate.com/writing/meet-our-winter-26-accelerator-cohort",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, Australia",
+          "source": "https://www.startmate.com/writing/meet-our-winter-26-accelerator-cohort",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Vela, a two-stage reusable orbital launch vehicle (liquid oxygen/methane, booster designed for recovery at sea and reuse) delivering dedicated small-satellite missions at rideshare prices, up to 550 kg to LEO",
+          "source": "https://antaresaerospace.com.au/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "backing",
+          "label": "Backing",
+          "value": "Backed by Y Combinator (W27), Startmate (Winter '26 cohort) and NextGen Ventures per the company's own site; no primary source discloses any investment amount — PitchBook's $120K accelerator figure is aggregator-only and excluded, so no funding round is encoded. This is the Australian launch company, not Antares Nuclear of the United States",
+          "source": "https://antaresaerospace.com.au/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "name": "Anthro Energy",
@@ -16058,7 +16201,82 @@
       "hq_city": "Alameda",
       "hq_country": "United States",
       "founded_year": 2021,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-24",
+      "funding_rounds": [
+        {
+          "id": "anthro-energy-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-10-19",
+          "amount": 7200000,
+          "currency": "USD",
+          "source": "https://www.prweb.com/releases/Anthro_Raises_7_2M_in_Seed_Funding_to_Shape_the_Future_of_Energy_Storage/prweb18961370.htm",
+          "note": "Company PRWeb release (19 Oct 2022): Anthro Energy raised an oversubscribed $7.2 million seed round co-led by Union Square Ventures and Energy Revolution Ventures, with Voyager Ventures, Emerson Collective, Nor'easter Ventures, Ultratech Capital Partners and the Stanford President's Venture Fund participating; corroborated by TechCrunch the same day.",
+          "lead_investors": [
+            "Union Square Ventures",
+            "Energy Revolution Ventures"
+          ],
+          "participants": [
+            "Voyager Ventures",
+            "Emerson Collective",
+            "Nor'easter Ventures",
+            "Ultratech Capital Partners",
+            "Stanford President's Venture Fund"
+          ]
+        },
+        {
+          "id": "anthro-energy-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-02-29",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2024022905/anthro-closes-20m-series-a-financing-and-completes-un-38-3-battery-certification/",
+          "note": "Company announcement (San Jose, 29 Feb 2024): Anthro closed an oversubscribed $20 million Series A led by Collaborative Fund, with Union Square Ventures, Emerson Collective, Voyager Ventures, Energy Revolution Ventures, Ultratech Capital Partners, Nor'easter Ventures and Overlap Holdings participating, alongside completion of UN 38.3 battery certification; corroborated by Collaborative Fund's own post. Government grants and awards (a $24.9M DOE award and others) are non-equity funding and are not encoded as rounds.",
+          "lead_investors": [
+            "Collaborative Fund"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "Emerson Collective",
+            "Voyager Ventures",
+            "Energy Revolution Ventures",
+            "Ultratech Capital Partners",
+            "Nor'easter Ventures",
+            "Overlap Holdings"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021 (spun out of Stanford in 2021)",
+          "source": "https://www.anthroenergy.com/company/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David Mackanic (co-founder and CEO) and Joe Papp (co-founder and CTO)",
+          "source": "https://www.anthroenergy.com/company/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Alameda, California, United States (located in San Jose at the 2022 seed)",
+          "source": "https://www.anthroenergy.com/company/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Anthro Proteus, a patented injectable phase-change polymer electrolyte that replaces flammable liquid electrolyte, entering cells as a liquid and solidifying during formation, drop-in compatible with existing battery manufacturing",
+          "source": "https://www.anthroenergy.com/company/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "name": "Ao Air",
@@ -61174,9 +61392,76 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Animoto",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.madrona.com/companies/",
-      "website": "https://animoto.com/"
+      "website": "https://animoto.com/",
+      "funding_rounds": [
+        {
+          "id": "animoto-series-b-2009",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2009-06-17",
+          "amount": 4400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/06/17/animoto-is-already-cash-flow-positive-but-raises-another-round-to-go-to-11/",
+          "note": "TechCrunch (17 Jun 2009): Animoto raised a $4.4 million Series B led by Madrona Venture Group, taking total raised to about $5M. A prior $600K (2007) is described only as angel/personal money with inconsistent aggregator stage labels, so it is not encoded as a separate round.",
+          "lead_investors": [
+            "Madrona Venture Group"
+          ],
+          "participants": [
+            "Amazon.com",
+            "SoftTech VC",
+            "Bruce Livingstone"
+          ]
+        },
+        {
+          "id": "animoto-series-c-2011",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2011-06-29",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.spectrumequity.com/news/animoto-receives-investment-from-spectrum-equity/",
+          "note": "Investor release (Spectrum Equity, Jun 2011): Animoto completed a $25 million financing led by Spectrum Equity Investors, with participation from existing investors Madrona Venture Group and Amazon.com; corroborated by GeekWire (29 Jun 2011), whose date is encoded.",
+          "lead_investors": [
+            "Spectrum Equity Investors"
+          ],
+          "participants": [
+            "Madrona Venture Group",
+            "Amazon.com"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2006 (founded in August 2006)",
+          "source": "https://www.prnewswire.com/news-releases/animoto-celebrates-10-years-of-online-video-creation-300502468.html",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jason Hsiao, Brad Jefferson, Stevie Clifton and Tom Clifton",
+          "source": "https://www.madrona.com/companies/consumer-marketplace/?status=exit&cat=consumer-marketplace&stage=acceleration",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, New York, United States",
+          "source": "https://www.spectrumequity.com/news/animoto-receives-investment-from-spectrum-equity/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Animoto, a cloud-based online video builder using its Cinematic Artificial Intelligence technology to turn photos, video clips and music into professional-quality videos",
+          "source": "https://www.prnewswire.com/news-releases/animoto-celebrates-10-years-of-online-video-creation-300502468.html",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "ANINE BING is a Los Angeles-based global fashion house that designs and sells modern wardrobe essentials for women, blending Scandinavian simplicity with American energy. Its range covers clothing, footwear, accessories and fragrance, sold online and through brick-and-mortar stores worldwide. In 2018 it closed a $15 million Series A financing led by Index Ventures, Greycroft Partners and Felix Capital to fund international growth and retail expansion.",
@@ -61196,9 +61481,64 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "ANINE BING",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.aninebing.com/pages/fall-2023",
-      "website": "https://www.aninebing.com"
+      "website": "https://www.aninebing.com",
+      "funding_rounds": [
+        {
+          "id": "anine-bing-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-09-06",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.indexventures.com/perspectives/anine-bing-closes-15m-series-a-financing-round-in-august-2018-led-by-index-ventures/",
+          "note": "Investor release (Index Ventures, 6 Sep 2018): ANINE BING closed a $15 million Series A financing round in August 2018 led by Index Ventures, Greycroft Partners and Felix Capital; corroborated by FashionUnited the same day. Aggregator-named extra participants are not in the primary release and are not encoded.",
+          "lead_investors": [
+            "Index Ventures",
+            "Greycroft Partners",
+            "Felix Capital"
+          ]
+        },
+        {
+          "id": "anine-bing-round-2019",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://monocle.com/publication/the-entrepreneurs/",
+          "note": "Monocle (trade press): ANINE BING raised $13.5 million less than a year after its August 2018 Series A. No primary source names this round's stage or investors — aggregators conflict (Series B / Early VC) — so no stage, date or investors are encoded. Later aggregator-only items (a 2025 convertible note, a 2026 round) have no primary/trade source and are excluded entirely."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://www.indexventures.com/perspectives/anine-bing-closes-15m-series-a-financing-round-in-august-2018-led-by-index-ventures/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Anine Bing (founder and Chief Creative Officer) and Nicolai Nielsen (founder and CEO)",
+          "source": "https://www.indexventures.com/perspectives/anine-bing-closes-15m-series-a-financing-round-in-august-2018-led-by-index-ventures/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Angeles, California, United States",
+          "source": "https://en.wikipedia.org/wiki/Anine_Bing_Corp",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Women's wardrobe essentials and statement pieces blending Scandinavian simplicity with American energy; bestsellers include the Quinn blazer, Kate jeans, Luca jackets and Rosie sweaters",
+          "source": "https://www.indexventures.com/perspectives/anine-bing-closes-15m-series-a-financing-round-in-august-2018-led-by-index-ventures/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Cueven is an Australian technology company developing CueAI, a platform for airborne-hazard detection and decision support in mining.",
@@ -61252,9 +61592,80 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Ankar AI",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://atomico.com/insights/our-investment-in-ankar-building-the-operating-system-for-innovation",
-      "website": "https://ankar.ai/"
+      "website": "https://ankar.ai/",
+      "funding_rounds": [
+        {
+          "id": "ankar-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-05-28",
+          "amount": 3000000,
+          "currency": "GBP",
+          "source": "https://tech.eu/2025/05/28/ankar-raises-3m-seed-to-protect-intellectual-property-with-ai-powered-platform",
+          "note": "Tech.eu (28 May 2025): London-based Ankar raised a GBP 3 million seed round led by Index Ventures, with participation from Daphni, Motier Ventures, BOOOM and Puzzle Ventures and angels Olivier Pomel and Julien Chaumond.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Daphni",
+            "Motier Ventures",
+            "BOOOM",
+            "Puzzle Ventures",
+            "Olivier Pomel",
+            "Julien Chaumond"
+          ]
+        },
+        {
+          "id": "ankar-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-12-17",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://atomico.com/insights/our-investment-in-ankar-building-the-operating-system-for-innovation",
+          "note": "Lead investor release (Atomico, 17 Dec 2025): Atomico led Ankar's $20 million Series A, with Index Ventures, Norrsken VC and Daphni participating, bringing total funding to $24 million.",
+          "lead_investors": [
+            "Atomico"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Norrsken VC",
+            "Daphni"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://tech.eu/2025/05/28/ankar-raises-3m-seed-to-protect-intellectual-property-with-ai-powered-platform",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tamar Gomez and Wiem Gharbi, both former Palantir employees",
+          "source": "https://atomico.com/insights/our-investment-in-ankar-building-the-operating-system-for-innovation",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom",
+          "source": "https://tech.eu/2025/05/28/ankar-raises-3m-seed-to-protect-intellectual-property-with-ai-powered-platform",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Ankar, an AI operating system for innovation that unifies the patent lifecycle (novelty and prior-art analysis, invention disclosure to draft application, examiner-response workflow) for IP and R&D teams",
+          "source": "https://atomico.com/insights/our-investment-in-ankar-building-the-operating-system-for-innovation",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anki was a San Francisco consumer robotics company that brought robotics and AI into consumer products, best known for the Anki Drive and Overdrive racing games and the Cozmo and Vector home robots. It shut down in May 2019 after a late-stage financing fell through, and its assets were acquired by Digital Dream Labs in December 2019.",
@@ -61291,8 +61702,93 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Anki",
-      "reviewed_at": "2026-12-05",
-      "source": "https://en.wikipedia.org/wiki/Anki_(American_company)"
+      "reviewed_at": "2026-12-24",
+      "source": "https://en.wikipedia.org/wiki/Anki_(American_company)",
+      "funding_rounds": [
+        {
+          "id": "anki-series-b-2013",
+          "stage": "Series A and Series B (combined total disclosed)",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-06-10",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/06/10/anki-debuts-at-wwdc-with-an-ai-car-racing-game-raises-50m-from-a16z-and-others/",
+          "note": "TechCrunch (10 Jun 2013, WWDC debut): Andreessen Horowitz, Index Ventures and Two Sigma invested a total of $50 million in Series A and Series B funding. No primary/trade source splits the $50M between the two rounds — aggregator splits appear only in unsourced secondary blogs and are excluded — so the combined total is encoded once, on the Series B.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Two Sigma"
+          ]
+        },
+        {
+          "id": "anki-series-c-2014",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2014-09-29",
+          "amount": 55000000,
+          "currency": "USD",
+          "source": "https://strictlyvc.com/2014/09/29/strictlyvc-september-29-2014/",
+          "note": "StrictlyVC (trade press, 29 Sep 2014, reporting Recode): Anki raised $55 million in Series C funding led by J.P. Morgan, with participation from Andreessen Horowitz, Index Ventures and Two Sigma, taking total funding to $105 million; corroborated by Fast Company. No company press release survives (the company is defunct).",
+          "lead_investors": [
+            "J.P. Morgan"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Index Ventures",
+            "Two Sigma"
+          ]
+        },
+        {
+          "id": "anki-series-d-2016",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2016-06-28",
+          "amount": 52500000,
+          "currency": "USD",
+          "source": "https://www.privateequityinternational.com/anki-takes-in-52-5-mln/",
+          "note": "PE Hub / Private Equity International (28 Jun 2016): Anki raised $52.5 million in Series D funding led by J.P. Morgan with participation from Andreessen Horowitz, Index Ventures and Two Sigma, per a company spokesperson. The stated $182.5M cumulative total exceeds the sourced rounds by about $25M; that gap appears only in aggregator round tables with no primary/trade source, so no further round is encoded.",
+          "lead_investors": [
+            "J.P. Morgan"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Index Ventures",
+            "Two Sigma"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2010",
+          "source": "https://www.cs.cmu.edu/news/2013/startup-ri-alums-gets-high-profile-spot-apple-wwdc",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Boris Sofman, Mark Palatucci and Hanns Tappeiner (Carnegie Mellon Robotics Institute alumni)",
+          "source": "https://www.cs.cmu.edu/news/2013/startup-ri-alums-gets-high-profile-spot-apple-wwdc",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.privateequityinternational.com/anki-takes-in-52-5-mln/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Cozmo, a palm-sized consumer robot launched in October 2016 (preceded by Anki Drive in 2013 and followed by Vector in 2018); Anki shut down in April 2019 and its assets were acquired by Digital Dream Labs in December 2019",
+          "source": "https://venturebeat.com/ai/robotics-startup-anki-shuts-down-after-burning-through-almost-200-million",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Ankorstore is a European B2B wholesale marketplace connecting independent brands with independent retailers, facilitating transactions without owning inventory or warehouses. Founded in Paris in November 2019, it raised a €250 million Series C in January 2022 led by Bond and Tiger Global.",
@@ -61468,9 +61964,73 @@
       ],
       "hq_country": "United States",
       "name": "Ankyra Therapeutics",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.businesswire.com/news/home/20211112005421/en/Ankyra-Therapeutics-Announces-45-Million-Series-B-Financing-and-Appoints-Howard-L.-Kaufman-M.D.-as-Chief-Medical-Officer",
-      "website": "https://ankyratx.com/"
+      "website": "https://ankyratx.com/",
+      "funding_rounds": [
+        {
+          "id": "ankyra-round-2020",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount": 14500000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/corporate/daily-deal-round-up-november-15-2021/",
+          "note": "Global Corporate Venturing (trade press, 15 Nov 2021): Ankyra had raised $14.5 million in May 2020, with Mithril Capital and Polaris Partners as existing investors. The 'Series A' label for this round appears only in aggregator tables (which also list an unsourced $400K seed), and no company release for the 2020 round was found, so no stage is encoded.",
+          "participants": [
+            "Polaris Partners",
+            "Mithril Capital"
+          ]
+        },
+        {
+          "id": "ankyra-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-11-12",
+          "amount": 45000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211112005421/en/Ankyra-Therapeutics-Announces-%2445-Million-Series-B-Financing-and-Appoints-Howard-L.-Kaufman-M.D.-as-Chief-Medical-Officer",
+          "note": "Company BusinessWire release (12 Nov 2021): closing of a $45 million Series B financing; new investors Borealis Ventures, Fidelity Management & Research Company, GV, Sands Capital Ventures and Spring Mountain Capital joined existing investors Polaris Partners and Mithril Capital. No lead investor is named in the release, so none is encoded.",
+          "participants": [
+            "Borealis Ventures",
+            "Fidelity Management & Research Company LLC",
+            "GV",
+            "Sands Capital Ventures",
+            "Spring Mountain Capital",
+            "Polaris Partners",
+            "Mithril Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://www.businesswire.com/news/home/20211112005421/en/Ankyra-Therapeutics-Announces-%2445-Million-Series-B-Financing-and-Appoints-Howard-L.-Kaufman-M.D.-as-Chief-Medical-Officer",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tillman Gerngross (co-founder and Executive Chairman), Darrell J. Irvine and K. Dane Wittrup",
+          "source": "https://ankyratx.com/our-founders/darrell-irvine-ph-d/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Cambridge, Massachusetts, United States (the November 2021 Series B release said Boston; later releases say Cambridge)",
+          "source": "https://www.businesswire.com/news/home/20240601270271/en/Ankyra-Therapeutics-Announces-Trial-in-Progress-Poster-Presentation-at-2024-ASCO-Meeting-and-Approval-of-ANK-101-Phase-1-Protocol-Amendment",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "ANK-101 (tolododekin alfa), a first-in-class anchored IL-12 immunotherapy — interleukin-12 linked via an alum-binding peptide to aluminium hydroxide, given intratumorally; in a Phase 1 trial in advanced solid tumours",
+          "source": "https://www.businesswire.com/news/home/20240601270271/en/Ankyra-Therapeutics-Announces-Trial-in-Progress-Poster-Presentation-at-2024-ASCO-Meeting-and-Approval-of-ANK-101-Phase-1-Protocol-Amendment",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Annette is a Paris-based medical support platform for chronic obesity care and patients using GLP-1 treatments such as Wegovy, providing clinician-led follow-up coordinated through a companion app with a multidisciplinary team including dietitians, activity coaches and psychologists, on a €49 monthly subscription. It raised €2 million in 2025.",
@@ -61499,9 +62059,61 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "Annette",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.eu-startups.com/2025/12/addressing-europes-obesity-burden-french-medtech-startup-annette-closes-e2-million-round-for-structured-glp-1-support/",
-      "website": "https://annette.care/"
+      "website": "https://annette.care/",
+      "funding_rounds": [
+        {
+          "id": "annette-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-12-04",
+          "amount": 2000000,
+          "currency": "EUR",
+          "source": "https://www.eu-startups.com/2025/12/addressing-europes-obesity-burden-french-medtech-startup-annette-closes-e2-million-round-for-structured-glp-1-support/",
+          "note": "EU-Startups (4 Dec 2025): Annette closed a EUR 2 million round led by Redstone, Ring Capital and AFI Ventures, with Clover VC, Gfund, Hexa and angels participating. The stage label 'Seed' is from the company's counsel's release (Parallel Avocats: 'Annette in its EUR 2m Seed financing round backed by Redstone, Ring Capital, AFI Ventures and Generations'); EU-Startups itself does not name the stage. No other sourced round was found.",
+          "lead_investors": [
+            "Redstone",
+            "Ring Capital",
+            "AFI Ventures"
+          ],
+          "participants": [
+            "Clover VC",
+            "Gfund",
+            "Hexa"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://www.eu-startups.com/2025/12/addressing-europes-obesity-burden-french-medtech-startup-annette-closes-e2-million-round-for-structured-glp-1-support/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "François-Xavier Trancart (CEO) and Gwen Le Calvez (co-founder and Chief Product and Technology Officer), two repeat entrepreneurs",
+          "source": "https://www.eu-startups.com/2025/12/addressing-europes-obesity-burden-french-medtech-startup-annette-closes-e2-million-round-for-structured-glp-1-support/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Paris, France",
+          "source": "https://www.eu-startups.com/2025/12/addressing-europes-obesity-burden-french-medtech-startup-annette-closes-e2-million-round-for-structured-glp-1-support/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "A clinical companion app coordinating a multidisciplinary team (dietitians, physical-activity coaches, psychologists, physicians) delivering follow-up for GLP-1 and chronic-obesity patients",
+          "source": "https://www.eu-startups.com/2025/12/addressing-europes-obesity-burden-french-medtech-startup-annette-closes-e2-million-round-for-structured-glp-1-support/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anoma is an intent-centric distributed operating system for Web3, stewarded by the Swiss-based Anoma Foundation with research and development by Heliax. Users express desired outcomes (intents) rather than constructing transactions, and the protocol handles counterparty discovery, execution and settlement across chains. The Anoma Foundation raised a US$25 million third fundraising round in 2023.",
@@ -61547,9 +62159,112 @@
       "hq_city": "Zug",
       "hq_country": "Switzerland",
       "name": "Anoma",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://anoma.net/about",
-      "website": "https://anoma.net"
+      "website": "https://anoma.net",
+      "funding_rounds": [
+        {
+          "id": "anoma-token-sale-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-04-27",
+          "amount": 6750000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/tech/2021/04/27/anoma-network-raises-675m-to-make-exchanging-crypto-assets-easy-and-private",
+          "note": "CoinDesk (27 Apr 2021): Anoma raised $6.75 million (CHF 6 million) led by Polychain Capital. CoinDesk issued an explicit correction that the fundraising was a private token sale, not a seed round, so no seed stage is encoded; aggregator listings labelling it Seed were excluded on that basis.",
+          "lead_investors": [
+            "Polychain Capital"
+          ],
+          "participants": [
+            "Electric Capital",
+            "Coinbase Ventures",
+            "FBG Capital",
+            "CMS Holdings",
+            "Lemniscap",
+            "Cygni Labs",
+            "Walden Bridge Capital"
+          ]
+        },
+        {
+          "id": "anoma-round-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-11-17",
+          "amount": 26000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2021/11/17/anoma-foundation-raises-26m-to-simplify-exchanging-cryptocurrencies",
+          "note": "CoinDesk (17 Nov 2021): the Anoma Foundation raised $26 million (CHF 24 million) at a roughly $260 million valuation, led by Polychain Capital via a SAFT; corroborated by TechCrunch the same day. Neither source names a stage — aggregator labels (Series A / Series B / Private Round) conflict and are excluded.",
+          "lead_investors": [
+            "Polychain Capital"
+          ],
+          "participants": [
+            "Electric Capital",
+            "Zola Global",
+            "CMCC",
+            "Maven 11 Capital",
+            "Fifth Era"
+          ]
+        },
+        {
+          "id": "anoma-round-2023",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-05-31",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://anoma.foundation/press/anoma-foundation-3rd-fundraising-round-garners-usd-25m-for-intent-centric-architecture",
+          "note": "Anoma Foundation press release (Zug, 31 May 2023): the Foundation's third fundraising round garnered $25 million, co-led by returning fund CMCC Global with participation from Electric Capital and the other investors listed. The Foundation names no stage; aggregator labels of Series C are excluded. A 2025 community round ($2.5M on Echo) is documented only indirectly via Blockworks disclosures and is not encoded, and a reported 2024 raise was only 'in talks' reporting, never an announced closed round.",
+          "lead_investors": [
+            "CMCC Global"
+          ],
+          "participants": [
+            "Electric Capital",
+            "Delphi Digital",
+            "Dialectic",
+            "KR1",
+            "Spartan",
+            "NGC",
+            "MH Ventures",
+            "Bixin Ventures",
+            "No Limit",
+            "WAGMI",
+            "Plassa",
+            "Perridon Ventures",
+            "Anagram",
+            "Factor"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020 (the idea for Anoma came in 2020)",
+          "source": "https://anoma.net/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Adrian Brink, Christopher Goes and Awa Sun Yin, who met while working in the Cosmos ecosystem",
+          "source": "https://anoma.net/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Zug, Switzerland (the Anoma Foundation, a Swiss foundation stewarding the Anoma ecosystem, has its registered seat in Zug)",
+          "source": "https://anoma.net/about",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Anoma protocol, an intent-centric distributed operating system for self-sovereign coordination; the Foundation also funds Namada",
+          "source": "https://anoma.foundation/press/anoma-foundation-3rd-fundraising-round-garners-usd-25m-for-intent-centric-architecture",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anomali is a cybersecurity company providing threat intelligence and security operations products, now positioned as an AI-driven Agentic SOC platform that unifies security data, threat intelligence and governed automated response for enterprise and government customers. It was founded as ThreatStream and rebranded to Anomali in 2016, with ThreatStream retained as a product name.",
@@ -61589,9 +62304,117 @@
       "hq_city": "Redwood City",
       "hq_country": "United States",
       "name": "Anomali",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://anomali.com/",
-      "website": "https://anomali.com/"
+      "website": "https://anomali.com/",
+      "funding_rounds": [
+        {
+          "id": "anomali-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-02-20",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.anomali.com/press/threatstream-secures-series-a-financing-from-google-ventures-to-advance-cyb",
+          "note": "Company press release (as ThreatStream, Redwood City, 20 Feb 2014): raised $4 million in Series A funding led by Google Ventures, with participation from Paladin Capital Group, Cloudera CEO Tom Reilly and former ArcSight CTO Hugh Njemanze.",
+          "lead_investors": [
+            "Google Ventures (GV)"
+          ],
+          "participants": [
+            "Paladin Capital Group",
+            "Tom Reilly",
+            "Hugh Njemanze"
+          ]
+        },
+        {
+          "id": "anomali-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-12-04",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://www.paladincapgroup.com/threatstream-lands-22-million-in-series-b-funding-led-by-general-catalyst-partners/",
+          "note": "Investor (Paladin) republication of the company release (4 Dec 2014): ThreatStream landed $22 million in Series B funding led by General Catalyst Partners, joined by new investor IVP and existing investors Google Ventures and Paladin Capital Group; corroborated by TechCrunch and SecurityWeek.",
+          "lead_investors": [
+            "General Catalyst Partners"
+          ],
+          "participants": [
+            "Institutional Venture Partners (IVP)",
+            "Google Ventures",
+            "Paladin Capital Group"
+          ]
+        },
+        {
+          "id": "anomali-series-c-2016",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-04-21",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.anomali.com/press/anomali-lands-30-million-in-series-c-funding-led-by-institutional-venture-p",
+          "note": "Company press release (21 Apr 2016): Anomali landed $30 million in Series C funding led by Institutional Venture Partners (IVP), joined by General Catalyst, GV and Paladin Capital Group, taking total funding to more than $56 million since launching in 2013; the release also follows the February 2016 rebrand from ThreatStream to Anomali.",
+          "lead_investors": [
+            "Institutional Venture Partners (IVP)"
+          ],
+          "participants": [
+            "General Catalyst Partners",
+            "GV",
+            "Paladin Capital Group"
+          ]
+        },
+        {
+          "id": "anomali-series-d-2018",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-01-17",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.paladincapgroup.com/anomali-raises-40-million-in-series-d-funding-announces-new-executive-hires/",
+          "note": "Investor (Paladin) republication of the company release (17 Jan 2018): Anomali raised an oversubscribed $40 million Series D led by Lumia Capital, joined by Deutsche Telekom Capital Partners, Telstra and Sozo Ventures and returning investors GV, General Catalyst, IVP and Paladin, taking total investment to $96 million; corroborated by SecurityWeek. Excluded: a roughly $290K 'Series Seed' (Jan 2013) and a $192.91M total — aggregator-only, no primary or trade-press source found.",
+          "lead_investors": [
+            "Lumia Capital"
+          ],
+          "participants": [
+            "Deutsche Telekom Capital Partners (DTCP)",
+            "Telstra",
+            "Sozo Ventures",
+            "GV",
+            "General Catalyst",
+            "IVP",
+            "Paladin Capital Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013 (founded as ThreatStream; rebranded to Anomali in February 2016)",
+          "source": "https://www.businesswire.com/news/home/20220901005881/en/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Greg Martin and Colby DeRodeff (founded as ThreatStream in 2013); Hugh Njemanze is also carried by the company as President and Founder",
+          "source": "https://en.wikipedia.org/wiki/Anomali",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Redwood City, California, United States",
+          "source": "https://www.anomali.com/press/anomali-lands-30-million-in-series-c-funding-led-by-institutional-venture-p",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "ThreatStream, its threat intelligence platform (now ThreatStream Next-Gen, within Anomali's intelligence-native Agentic SOC platform, alongside Anomali Match)",
+          "source": "https://www.anomali.com/press/anomali-lands-30-million-in-series-c-funding-led-by-institutional-venture-p",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anomaly (legal name Anomaly Insights, Inc.) is an AI-powered healthcare payments / payer intelligence platform that analyses claims data to predict and prevent denials, billing and payment errors before claims are filed, helping providers and payers improve payment accuracy. It raised a US$12 million Series A in 2021 (US$17 million total including an earlier US$5 million seed).",
@@ -61622,9 +62445,89 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Anomaly",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://techcrunch.com/2021/10/26/anomaly-announces-17m-in-funding-to-tackle-a-300b-healthcare-problem/",
-      "website": "https://findanomaly.com/"
+      "website": "https://findanomaly.com/",
+      "funding_rounds": [
+        {
+          "id": "anomaly-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-10-26",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://alleywatch.com/2021/11/anomaly-medical-bill-accuracy-error-detection-platform-claims-review-jacob-shiff/",
+          "note": "AlleyWatch founder interview (Nov 2021): co-founder Jacob Shiff states Anomaly raised $17 million in total, comprising a $12M Series A and a previously undisclosed $5M Seed from early 2021. The company's own PR Newswire release (26 Oct 2021) announced only the combined $17M without the split, so the split rests on the founder interview; the combined announcement date is encoded."
+        },
+        {
+          "id": "anomaly-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-10-26",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.pymnts.com/news/investment-tracker/2021/healthcare-payments-platform-anomaly-raises-17m/",
+          "note": "PYMNTS (trade press, 26 Oct 2021), reporting the company's PR Newswire release: Anomaly raised $17 million in Series A and seed funding, led by RRE Ventures with participation from Link Ventures and existing investors Madrona Venture Group, Declaration Partners and Redesign Health; the $12M Series A portion is per the AlleyWatch founder interview cited in the Seed round note.",
+          "lead_investors": [
+            "RRE Ventures"
+          ],
+          "participants": [
+            "Link Ventures",
+            "Madrona Venture Group",
+            "Declaration Partners",
+            "Redesign Health"
+          ]
+        },
+        {
+          "id": "anomaly-round-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-05-13",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260513966755/en/Anomaly-Secures-an-Additional-%2417M-to-Fundamentally-Change-How-Health-Systems-Engage-With-Payers",
+          "note": "Company BusinessWire release (13 May 2026): Anomaly (legal name Anomaly Insights) secured an additional $17 million, led by Sound Ventures with Alumni Ventures, Link Ventures, Redesign Health and RRE Ventures participating, taking total raised to $34 million. The release names no stage — aggregator labels (Series B / Later Stage VC) are excluded. Excluded also: PitchBook's $52.2M total raised, contradicted by the company's own $34M total.",
+          "lead_investors": [
+            "Sound Ventures"
+          ],
+          "participants": [
+            "Alumni Ventures",
+            "Link Ventures",
+            "Redesign Health",
+            "RRE Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://www.businesswire.com/news/home/20260513966755/en/Anomaly-Secures-an-Additional-%2417M-to-Fundamentally-Change-How-Health-Systems-Engage-With-Payers",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jacob Shiff and Jon Hoffman, both at Redesign Health when they started Anomaly",
+          "source": "https://alleywatch.com/2021/11/anomaly-medical-bill-accuracy-error-detection-platform-claims-review-jacob-shiff/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, New York, United States",
+          "source": "https://www.businesswire.com/news/home/20260513966755/en/Anomaly-Secures-an-Additional-%2417M-to-Fundamentally-Change-How-Health-Systems-Engage-With-Payers",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Smart Response, AI-powered software driven by Anomaly's claim prediction engine that predicts actionable claim denials, within its AI payer intelligence / precision payments platform",
+          "source": "https://www.prnewswire.com/news-releases/anomaly-announces-ai-powered-smart-response-to-prevent-claim-denials-and-rework-with-precision-301609412.html",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anomer Bio is a UK biotechnology company developing glycan-targeted small-molecule drugs — synthetic monosaccharides designed to reprogram the sugar (glycan) layer that controls cell communication — initially aimed at immune and fibrotic diseases. It builds computational models of sugar processing (ANOMAPPER) and designs and screens sugar-reprogramming drugs (ANOMAKER), and is backed by Haatch and SOSV/IndieBio at pre-seed stage.",
@@ -61678,9 +62581,46 @@
       ],
       "hq_country": "United Kingdom",
       "name": "Anomer Bio",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://anomer.bio",
-      "website": "https://anomer.bio"
+      "website": "https://anomer.bio",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024 (incorporated as Glyconix Ltd on 3 December 2024; renamed Anomer Bio Ltd on 17 September 2025, per UK Companies House)",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/16114335/filing-history?category=accounts",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dr Sophie James (CEO) and Dr Marcos Burger Ramos, researchers from the Francis Crick Institute and Oxford",
+          "source": "https://sosv.com/company/anomer-bio/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom",
+          "source": "https://sosv.com/company/anomer-bio/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "A platform designing synthetic monosaccharide small-molecule therapeutics that selectively block synthesis of disease-driving glycans, comprising ANOMAPPER (decodes the sugar layer from omics data) and ANOMAKER (designs, screens and tests sugar-reprogramming drugs)",
+          "source": "https://www.anomer.bio",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "lead-programme",
+          "label": "Lead programme",
+          "value": "Lead programme focuses on Sanfilippo syndrome, a rare disorder caused by pathogenic glycan accumulation. No funding round is encoded: investor SOSV's profile gives only an $800K mixed dilutive/non-dilutive aggregate and a $1.2M raise in progress, and the CEO said in April 2026 the pre-seed was still only about half raised — aggregator round tables (PitchBook/Preqin) have no primary or trade-press source with an amount",
+          "source": "https://sosv.com/company/anomer-bio/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anrok is a sales-tax, VAT and GST compliance platform built for software and digital-goods companies, automating nexus/exposure monitoring, registration, real-time tax calculation, filing and remittance through integrations with billing and finance systems. It raised a US$30 million Series B in 2024 led by Khosla Ventures, with participation from Index Ventures and Sequoia Capital.",
@@ -61718,9 +62658,107 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Anrok",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.cbinsights.com/company/anrok",
-      "website": "https://www.anrok.com"
+      "website": "https://www.anrok.com",
+      "funding_rounds": [
+        {
+          "id": "anrok-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-06-14",
+          "amount": 4300000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20210614005074/en/Anrok-Secures-%244.3M-in-Seed-Funding-Launches-Modern-Sales-Tax-Solution-for-SaaS-Businesses",
+          "note": "Company BusinessWire release (14 Jun 2021): Anrok secured $4.3 million in seed funding co-led by Index Ventures and Sequoia Capital, launching its sales tax solution for SaaS businesses; corroborated by TechCrunch. Aggregators mislabelling this round Series A are contradicted by the primary release.",
+          "lead_investors": [
+            "Index Ventures",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "anrok-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-01",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220301005403/en/Anrok-Raises-%2420M-in-New-Funding-to-Help-SaaS-Companies-Manage-Sales-Tax-on-Software",
+          "note": "Company BusinessWire release (1 Mar 2022): Anrok raised $20 million in new funding (its Series A, per the company's own announcement) from existing investors Index Ventures and Sequoia Capital, at a valuation north of $100M.",
+          "lead_investors": [
+            "Index Ventures",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "anrok-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.anrok.com/resources/announcing-anroks-30-million-series-b",
+          "note": "Company announcement (Apr 2024): Anrok raised a $30 million Series B led by Khosla Ventures, with Sequoia Capital, Index Ventures and angels Karen Peacock, David Faugno and Alex Estevez participating. The company page does not state an exact day (aggregator days of 10-11 Apr are unverified), so no announced date is encoded. Forge's relabelled round table contradicts the primary releases and is excluded.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "Index Ventures",
+            "Karen Peacock",
+            "David Faugno",
+            "Alex Estevez"
+          ]
+        },
+        {
+          "id": "anrok-series-c-2025",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2025-10-21",
+          "amount": 55000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20251015978298/en/",
+          "note": "Company BusinessWire release (Oct 2025; company announcement dated 21 Oct 2025): Anrok raised a $55 million Series C led by Spark Capital, with Sapphire Ventures, Khosla Ventures, Sequoia Capital and Index Ventures participating, bringing total funding to over $100 million. Aggregator figures of $55.31M are not used.",
+          "lead_investors": [
+            "Spark Capital"
+          ],
+          "participants": [
+            "Sapphire Ventures",
+            "Khosla Ventures",
+            "Sequoia Capital",
+            "Index Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://www.anrok.com/resources/announcing-anroks-30-million-series-b",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Michelle Valentine (CEO) and Kannan Goundan",
+          "source": "https://www.anrok.com/resources/announcing-anroks-30-million-series-b",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.businesswire.com/news/home/20210614005074/en/Anrok-Secures-%244.3M-in-Seed-Funding-Launches-Modern-Sales-Tax-Solution-for-SaaS-Businesses",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Anrok, the global sales tax, VAT and GST compliance platform for software and digital-goods companies (nexus monitoring, registration, calculation, filing, remittance and reconciliation)",
+          "source": "https://www.anrok.com/resources/announcing-series-c",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "AnswerIQ applied artificial intelligence to customer support ticket routing, automating ticket triage and resolution and helping human support agents answer questions faster, integrating with service desks such as Zendesk and Salesforce Service Cloud. It raised a $5 million Series A from Madrona Venture Group in 2017 and was acquired by Freshworks in 2020.",
@@ -61749,9 +62787,58 @@
       ],
       "hq_country": "United States",
       "name": "AnswerIQ",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.geekwire.com/2020/freshworks-acquires-seattle-ai-startup-answeriq-bolster-ai-powered-customer-service-tech/",
-      "website": "https://www.answeriq.com/"
+      "website": "https://www.answeriq.com/",
+      "funding_rounds": [
+        {
+          "id": "answeriq-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-08-03",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.answeriq.com/blog/smartassist-io-announces-5-million-series-a-from-madrona-venture-group-to-apply-ai-at-scale-to-customer-support",
+          "note": "Company release (3 Aug 2017, as SmartAssist.io, the company's former name): a $5 million Series A from Madrona Venture Group, with GE Ventures and Kernel Labs also investors; the company was a spin-out built on Wise.io technology GE Digital had acquired. Corroborated by GeekWire. TechCrunch's February 2020 acquisition coverage confirms this was its last funding round before Freshworks acquired AnswerIQ on 26 Feb 2020 (terms undisclosed; the acquisition is not a funding round).",
+          "lead_investors": [
+            "Madrona Venture Group"
+          ],
+          "participants": [
+            "GE Ventures",
+            "Kernel Labs"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://www.geekwire.com/2020/freshworks-acquires-seattle-ai-startup-answeriq-bolster-ai-powered-customer-service-tech/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Pradeep Rathinam (CEO) and Prashant Luthra (CTO)",
+          "source": "https://www.answeriq.com/blog/smartassist-io-announces-5-million-series-a-from-madrona-venture-group-to-apply-ai-at-scale-to-customer-support",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Seattle, Washington, United States",
+          "source": "https://www.answeriq.com/blog/smartassist-io-announces-5-million-series-a-from-madrona-venture-group-to-apply-ai-at-scale-to-customer-support",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AnswerIQ Triage, AI that learns from past support tickets to classify and route each new ticket to the right group or agent, plus Recommended Response and automated responses; acquired by Freshworks in February 2020",
+          "source": "https://www.answeriq.com/product/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Antares, legally Antares Nuclear, Inc. and formerly Antares Industries, Inc., designs and factory-produces transportable fission microreactors for defense, space, and other strategic power needs. Its R1 microreactor is designed to deliver 100 kWe to 1 MWe for six or more years without refueling.",
@@ -61782,9 +62869,114 @@
       "hq_city": "Torrance",
       "hq_country": "United States",
       "name": "Antares",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://antaresindustries.com/",
-      "website": "https://antaresindustries.com"
+      "website": "https://antaresindustries.com",
+      "funding_rounds": [
+        {
+          "id": "antares-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-10-30",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.antaresindustries.com/updates/antares-secures-30-million-series-a-to-accelerate-defense-space-and-industrial-focused-nuclear-energy",
+          "note": "Company announcement (30 Oct 2024, as Antares Industries): a $30 million Series A co-led by Alt Capital and Caffeinated Capital, with Rogue, Uncommon Capital, Shrug, Banter Capital, Box Group and Shine Capital participating, bringing total capital raised to more than $38 million. The implied roughly $8M seed is aggregator/Form D-only with no announcement, so it is not encoded.",
+          "lead_investors": [
+            "Alt Capital",
+            "Caffeinated Capital"
+          ],
+          "participants": [
+            "Rogue",
+            "Uncommon Capital",
+            "Shrug",
+            "Banter Capital",
+            "Box Group",
+            "Shine Capital"
+          ]
+        },
+        {
+          "id": "antares-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-12-02",
+          "amount": 96000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20251202017776/en/Antares-Raises-%2496-Million-in-Series-B-Funding-to-Accelerate-Nuclear-Microreactor-Development",
+          "note": "Company BusinessWire release (2 Dec 2025): Antares raised $96 million in Series B funding ($71 million new equity plus $25 million debt) led by Shine Capital, with Alt Capital, Caffeinated, FiftyThree Stations, Industrious and others participating, taking total raised to over $130 million; corroborated by TechCrunch.",
+          "lead_investors": [
+            "Shine Capital"
+          ],
+          "participants": [
+            "Alt Capital",
+            "Caffeinated Capital",
+            "FiftyThree Stations",
+            "Industrious"
+          ]
+        },
+        {
+          "id": "antares-series-c-2026",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-07-27",
+          "amount": 470000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20260727569769/en/Antares-Raises-%24470M-Series-C-to-Deploy-Nuclear-Microreactors-for-Critical-Missions",
+          "note": "Company BusinessWire release (27 Jul 2026): Antares raised $470 million in Series C funding ($370 million equity plus $100 million debt) co-led by Paradigm and Caffeinated Capital, with Point72 Ventures, Shine Capital, Industrious Ventures and others participating, weeks after its Mark-0 reactor reached criticality at Idaho National Laboratory.",
+          "lead_investors": [
+            "Paradigm",
+            "Caffeinated Capital"
+          ],
+          "participants": [
+            "Point72 Ventures",
+            "Shine Capital",
+            "Industrious Ventures"
+          ]
+        },
+        {
+          "id": "antares-series-d-2026",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-12-14",
+          "amount": 465000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20261214000893/en/",
+          "note": "Company BusinessWire release (14 Dec 2026): Antares announced a $465 million Series D at a $4 billion post-money valuation, led by Paradigm (equity portion); the round is a mix of equity and debt with the split not disclosed, and no other investor is named in the release or TechCrunch's corroborating coverage. A December 2026 Form D ($205.2M sold) names no round and is not encoded separately.",
+          "lead_investors": [
+            "Paradigm"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jordan Bramble (CEO) and Julia DeWahl (President)",
+          "source": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Torrance, California, United States (2024 coverage said Redondo Beach; 2025-26 releases are datelined Torrance)",
+          "source": "https://www.businesswire.com/news/home/20260727569769/en/Antares-Raises-%24470M-Series-C-to-Deploy-Nuclear-Microreactors-for-Critical-Missions",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The R1 microreactor, a transportable factory-produced fission microreactor producing 100 kW to 1 MW of electricity (sodium heat-pipe cooled, TRISO fuel), via the Mark-0 and Mark-1 programme",
+          "source": "https://techcrunch.com/2025/12/02/microreactor-startup-antares-raises-96m-for-land-sea-and-space-based-nuclear-power/",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Antelope is a German sports-technology company, now marketed as Antelope by Beurer, that makes electrical muscle stimulation (EMS) training apparel — a suit of shirt, shorts and a booster unit — paired with a free app offering over 40 workout programs. It participated in Stanford University's StartX programme and was acquired by Ulm-based Beurer in December 2019.",
@@ -61806,9 +62998,46 @@
       "hq_city": "Frankfurt",
       "hq_country": "Germany",
       "name": "Antelope",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://tech.eu/2017/06/16/antelope-ems-sports/",
-      "website": "https://www.antelope.de"
+      "website": "https://www.antelope.de",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://tech.eu/2017/06/16/antelope-ems-sports/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Kay Rathschlag, Philipp Schwarz and Patrick Thumm",
+          "source": "https://tech.eu/2017/06/16/antelope-ems-sports/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Frankfurt am Main, Germany (brand now operated by Beurer in Ulm)",
+          "source": "https://tech.eu/2017/06/16/antelope-ems-sports/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The ANTELOPE.SUIT (now the Evolution EMS Suit): full-body mobile electrical-muscle-stimulation sportswear with integrated electrodes, a Booster control unit and the Antelope Go app",
+          "source": "https://www.antelope-shop.com/en/about-us/evolution-experience/",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "owner",
+          "label": "Owner",
+          "value": "Acquired by Beurer GmbH, announced 11 December 2019, and now sold as Antelope by Beurer; terms undisclosed. No closed venture round is encoded: Tech.eu reported in 2017 only that the company had raised through equity and crowdfunding channels and planned a $7-10M Series A — a sought round, not a raised one — and aggregator crowdfunding totals have no primary source",
+          "source": "https://www.beurer.com/web/we-bilder/presse/2019/Antelope/Beurer-Antelope-1219_EN.pdf",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anthill is a talent management and frontline-workforce platform for the deskless workforce, using skills data, people science and AI-powered messaging and workflow automation to help employers connect with, develop and retain frontline and deskless employees. It was later acquired by Humanly to expand its AI hiring platform into post-hire engagement.",
@@ -61837,9 +63066,60 @@
       "hq_city": "Chicago",
       "hq_country": "United States",
       "name": "Anthill",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.humanly.io/blog/humanly-acquires-anthill-ai-hiring-platform",
-      "website": "https://www.anthill.co"
+      "website": "https://www.anthill.co",
+      "funding_rounds": [
+        {
+          "id": "anthill-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-08-12",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://www.prweb.com/releases/chicago_based_startup_anthill_raises_3_million_in_seed_funding/prweb18118497.htm",
+          "note": "Company PRWeb release (12 Aug 2021): Chicago-based Anthill raised $3 million in seed funding led by Rethink Education, with Origin Ventures, BBG Ventures, The Fund and Jobs for the Future participating; corroborated by Built In Chicago. Excluded: aggregator tranche tables (TheCompanyCheck/PitchBook) listing smaller seeds and later rounds with no primary source, and the acquirer Humanly's later approximate $10M cumulative figure, which is not a discrete round.",
+          "lead_investors": [
+            "Rethink Education"
+          ],
+          "participants": [
+            "Origin Ventures",
+            "BBG Ventures",
+            "The Fund",
+            "Jobs for the Future (JFF)"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://www.prweb.com/releases/chicago_based_startup_anthill_raises_3_million_in_seed_funding/prweb18118497.htm",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Muriel Clauson (co-founder and CEO) and Young Jae Kim (co-founder and CTO)",
+          "source": "https://www.prweb.com/releases/chicago_based_startup_anthill_raises_3_million_in_seed_funding/prweb18118497.htm",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Chicago, Illinois, United States",
+          "source": "https://www.prweb.com/releases/chicago_based_startup_anthill_raises_3_million_in_seed_funding/prweb18118497.htm",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Anthill, a talent management platform for the deskless workforce based on skills data and people science, paired with a mobile/SMS experience for employees",
+          "source": "https://www.prweb.com/releases/chicago_based_startup_anthill_raises_3_million_in_seed_funding/prweb18118497.htm",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anthrogen is a San Francisco AI/biotech research lab engineering what it calls post-modality biology: it develops AI systems, including protein foundation models such as its Odyssey family, and experimental infrastructure to design and build modular biological machines and new-to-nature peptides for human health and manufacturing. It began as Arctic Capture, working on CO2-consuming microbes to make chemicals and fuels from atmospheric CO2, and raised a $4M seed round co-led by Regen Ventures and BoxGroup with Y Combinator participation.",
@@ -61884,9 +63164,65 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Anthrogen",
-      "reviewed_at": "2026-12-05",
+      "reviewed_at": "2026-12-24",
       "source": "https://www.ycombinator.com/companies/anthrogen",
-      "website": "https://anthrogen.com"
+      "website": "https://anthrogen.com",
+      "funding_rounds": [
+        {
+          "id": "anthrogen-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-11-12",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.synbiobeta.com/read/anthrogen-raises-4m-to-tackle-carbon-emissions-with-co2-consuming-microbes-and-ai",
+          "note": "SynBioBeta (trade press, Nov 2024): Anthrogen raised $4 million in seed funding co-led by Regen Ventures and BoxGroup, with Y Combinator, Wayfinder Ventures, Liquid 2 Ventures, Soma Capital, Ritual Capital, Collaborative Fund, Pioneer Fund and angels including Paul Graham participating; reported by Axios on 12 Nov 2024, whose date is encoded. At announcement the thesis was AI-designed enzymes and CO2-consuming microbes for chemicals; the company has since pivoted to post-modality biology. Excluded: PitchBook's extra roughly $0.5M (a presumed standard YC deal) — aggregator-only, no primary disclosure.",
+          "lead_investors": [
+            "Regen Ventures",
+            "BoxGroup"
+          ],
+          "participants": [
+            "Y Combinator",
+            "Wayfinder Ventures",
+            "Liquid 2 Ventures",
+            "Soma Capital",
+            "Ritual Capital",
+            "Collaborative Fund",
+            "Pioneer Fund",
+            "Paul Graham"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023 (founded as Arctic Capture in 2023; rebranded Anthrogen in 2024, Y Combinator S24)",
+          "source": "https://www.synbiobeta.com/read/anthrogen-raises-4m-to-tackle-carbon-emissions-with-co2-consuming-microbes-and-ai",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ankit Singhal (CEO), Connor Lee (CTO) and Vignesh Karthik, all Columbia University students at founding; Y Combinator currently lists Singhal and Lee as active founders",
+          "source": "https://www.ycombinator.com/companies/anthrogen",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.synbiobeta.com/read/anthrogen-raises-4m-to-tackle-carbon-emissions-with-co2-consuming-microbes-and-ai",
+          "reviewed_at": "2026-12-24"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Odyssey, a family of multimodal protein language models jointly modelling sequence and structure (released October 2025 at up to 102B parameters), within Anthrogen's post-modality biology platform",
+          "source": "https://anthrogen.co/research/odyssey",
+          "reviewed_at": "2026-12-24"
+        }
+      ]
     },
     {
       "description": "Anthropic, PBC is an American artificial intelligence public benefit corporation focused on AI safety and research. It builds reliable, interpretable and steerable frontier AI systems, principally the Claude family of large language models, offered to consumers, businesses, developers and government agencies.",
