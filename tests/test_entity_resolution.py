@@ -761,6 +761,15 @@ class SeedTests(unittest.TestCase):
             entities['startup:copper-crm']['former_names'],
             ['ProsperWorks'])
         self.assertNotIn('website_history', entities['startup:copper-crm'])
+        # Consensys's former name (#68): the company's own
+        # history states 'November 2014 Block 0: Consensus
+        # Systems (Consensys) is founded by Joseph Lubin' —
+        # ConsenSys is the contracted styling of the founding
+        # name; no former website is asserted.
+        self.assertEqual(
+            entities['startup:consensys']['former_names'],
+            ['Consensus Systems'])
+        self.assertNotIn('website_history', entities['startup:consensys'])
         # Airtable's former name (#68): Wikipedia's infobox lists
         # 'Former name: Formagrid Inc.' and CB Insights records
         # the company 'was formerly known as Formagrid' — the
