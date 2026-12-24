@@ -780,6 +780,16 @@ class SeedTests(unittest.TestCase):
             entities['startup:docker-inc']['former_names'],
             ['dotCloud'])
         self.assertNotIn('website_history', entities['startup:docker-inc'])
+        # Ampleforth's former name (#68): Crowdfund Insider
+        # reported on 10 December 2018 that 'Fragments has
+        # rebranded itself as Ampleforth' as it introduced its
+        # Amples token; the bound profile fact
+        # (former-name-fragments) already records this in the
+        # research file — no former website is asserted.
+        self.assertEqual(
+            entities['startup:ampleforth']['former_names'],
+            ['Fragments'])
+        self.assertNotIn('website_history', entities['startup:ampleforth'])
         # Airtable's former name (#68): Wikipedia's infobox lists
         # 'Former name: Formagrid Inc.' and CB Insights records
         # the company 'was formerly known as Formagrid' — the
