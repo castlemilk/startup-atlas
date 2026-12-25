@@ -800,6 +800,16 @@ class SeedTests(unittest.TestCase):
             entities['startup:anomali']['former_names'],
             ['ThreatStream'])
         self.assertNotIn('website_history', entities['startup:anomali'])
+        # Clearco's former name (#68): the company's own
+        # announcement of 20 April 2021 (PR Newswire, source
+        # Clearco) states it was 'rebranding as Clearco', that
+        # 'The move from Clearbanc to Clearco really signals our
+        # move beyond capital', and that it was 'Co-founded as
+        # Clearbanc in 2015' — no former website is asserted.
+        self.assertEqual(
+            entities['startup:clearco']['former_names'],
+            ['Clearbanc'])
+        self.assertNotIn('website_history', entities['startup:clearco'])
         # Airtable's former name (#68): Wikipedia's infobox lists
         # 'Former name: Formagrid Inc.' and CB Insights records
         # the company 'was formerly known as Formagrid' — the
