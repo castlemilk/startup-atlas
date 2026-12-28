@@ -216,6 +216,10 @@ STAGE_LESS_SPELLINGS = {
     'Majority investment',
     'Majority investment (undisclosed)',
     'Matched funding (Maori Development Fund)',
+    # ArrowPoint Communications round landed by C10 slice DS
+    # (29 Dec 2026): the contemporaneous source's own term for the
+    # small December 1998 raise names no priced equity stage.
+    'Mini round',
     'New capital (mixed equity, customer-value and warehouse)',
     'New funding (no series label announced)',
     'New funding (unlabelled)',
