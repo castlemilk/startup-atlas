@@ -1582,6 +1582,40 @@
       }
     },
     {
+      "id": "fact:crediflow-ai:unknown:1500000",
+      "kind": "fact",
+      "subject": "startup:crediflow-ai",
+      "subject_key": "crediflow-ai:unknown:1500000",
+      "candidates": [],
+      "evidence": [
+        "https://www.crediflow.ai/blog",
+        "https://www.crediflow.ai/blog/crediflow-ai-in-the-press-funding-round"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-28T21:21:50Z",
+      "run": "74",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "edc516aa1049f6f8349d886df7138cd9ec10d9a98faf5c2536c0d8e1391f0725",
+      "draft_round": {
+        "startup": "Crediflow AI",
+        "amount": 1500000,
+        "currency": "GBP",
+        "stage": null,
+        "date": "2026-11-04",
+        "date_basis": "article-publication",
+        "source_url": "https://www.crediflow.ai/blog/crediflow-ai-in-the-press-funding-round",
+        "lead_investor": "NPIF II – PXN Equity Finance",
+        "participants": [
+          "Haatch",
+          "Angel investors"
+        ],
+        "investors_source": "crawl-extracted (unverified)"
+      }
+    },
+    {
       "id": "fact:custodia-bank:series-a:37000000",
       "kind": "fact",
       "subject": "startup:custodia-bank",
@@ -166679,10 +166713,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-india-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-28T21:38:09Z",
+      "decision_note": "Inc42 Minicorn Tracker table lists R For Rabbit (2014, Ahmedabad, Ecommerce); own site rforrabbit.com live and branded R for Rabbit baby products. Exact name+website match.",
       "evidence_fingerprint": "bb23bdf3245579cc5198a1e559fc927e0f8f6c12e2a996313ec9e56b9fef6886",
       "mentions": {
         "partners": [],
@@ -166945,10 +166979,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-04T23:40:55Z",
       "run": "portfolio-harvest-slice-d-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-28T21:38:09Z",
+      "decision_note": "VCinfo Denver Ventures page lists RADICL -> radicl.com (Series A, 3 Feb 2026); own site radicl.com live and branded RADICL managed cybersecurity. Exact name+website match.",
       "evidence_fingerprint": "7f82f6b840a3d8b825998348f0908d5e038f01b6150e29065e0368e6de115169",
       "mentions": {
         "partners": [
@@ -167113,10 +167147,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-india-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-28T21:38:09Z",
+      "decision_note": "Inc42 Indian AI Startup Tracker (via NewsPoint) lists Raga AI -> raga.ai (Bengaluru, 2022); own site raga.ai live and branded RagaAI (Ivy AI agents). Website exact, name is the same brand.",
       "evidence_fingerprint": "fc194e913fc0900b7f5bd9a0b0b0785ece07c0dbcbe7e6c86bf5fac46728fb9d",
       "mentions": {
         "partners": [],
@@ -167183,10 +167217,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-france-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-28T21:38:09Z",
+      "decision_note": "Station F Future 40 2024 page lists Raidium -> www.raidium.eu exactly; own site raidium.eu live and branded Raidium (radiology foundation models). Exact name+website match.",
       "evidence_fingerprint": "2b49ffdaa1d9b30067cc5bd37ec9844a5761f301e5a2afe7f12f9ff98bf5847e",
       "mentions": {
         "partners": [],
@@ -167206,10 +167240,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-28T21:38:09Z",
+      "decision_note": "Sunflower Capital portfolio lists Railway -> railway.app (Infra, deploy software instantly); own site railway.app live and branded Railway cloud provider. Exact name+website match.",
       "evidence_fingerprint": "bdbc4325c714bed64a8fcf6dd7c7c4f705cf0d5958e10f818a693c429889bf72",
       "mentions": {
         "partners": [
@@ -223373,40 +223407,6 @@
           "Lightspeed"
         ],
         "website": null
-      }
-    },
-    {
-      "id": "fact:crediflow-ai:unknown:1500000",
-      "kind": "fact",
-      "subject": "startup:crediflow-ai",
-      "subject_key": "crediflow-ai:unknown:1500000",
-      "candidates": [],
-      "evidence": [
-        "https://www.crediflow.ai/blog",
-        "https://www.crediflow.ai/blog/crediflow-ai-in-the-press-funding-round"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-28T21:21:50Z",
-      "run": "74",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "edc516aa1049f6f8349d886df7138cd9ec10d9a98faf5c2536c0d8e1391f0725",
-      "draft_round": {
-        "startup": "Crediflow AI",
-        "amount": 1500000.0,
-        "currency": "GBP",
-        "stage": null,
-        "date": "2026-11-04",
-        "date_basis": "article-publication",
-        "source_url": "https://www.crediflow.ai/blog/crediflow-ai-in-the-press-funding-round",
-        "lead_investor": "NPIF II – PXN Equity Finance",
-        "participants": [
-          "Haatch",
-          "Angel investors"
-        ],
-        "investors_source": "crawl-extracted (unverified)"
       }
     }
   ]
