@@ -4467,6 +4467,27 @@ ADDED_NEWSROOMS = [
     {'id': 'granola-news',
      'name': 'Granola',
      'url': 'https://www.granola.ai/blog'},
+    # Slice 182 (#82), verified live on 2026-12-28 (UTC) on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Graphlit's blog is titled "Graphlit Blog", leads
+    # with dated entries (28 May 2026, 20 May 2026) and carries its
+    # own product announcements; Gravis Robotics' news index is
+    # titled "News / Latest News", leads with its own funding
+    # announcement "Gravis Robotics Raises $200M for Construction
+    # Autonomy" (17 Aug 2026) and a dated $23M raise (28 Nov 2025).
+    # Checked and not added this slice: Granular (granular.ag/news
+    # yielded no extractable text — unverified, not asserted
+    # absent), Graphite (already held in slice 181: blog serves on
+    # graphite.com while its recorded website is graphite.dev).
+    # Candidates from these sources stay review-only and
+    # unattributed until article evidence matches, per the existing
+    # frontier tests.
+    {'id': 'graphlit-news',
+     'name': 'Graphlit',
+     'url': 'https://www.graphlit.com/blog'},
+    {'id': 'gravis-robotics-news',
+     'name': 'Gravis Robotics',
+     'url': 'https://gravisrobotics.com/news'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
