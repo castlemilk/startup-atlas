@@ -31,6 +31,7 @@ import sys
 from contextlib import contextmanager
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -161,6 +162,7 @@ def reclaim_expired(state, moment):
             unit['claimed_by'] = None
             unit['claimed_at'] = None
             unit['lease_expires_at'] = None
+            unit['lease_id'] = None
             reclaimed.append(unit['unit_id'])
     return reclaimed
 
@@ -172,8 +174,10 @@ def _find(state, unit_id):
     raise QueueError('NOT_FOUND', f'No work unit with id {unit_id}.')
 
 
-def _held_by(unit, agent_id):
-    return unit['status'] == 'claimed' and unit.get('claimed_by') == agent_id
+def _held_by(unit, agent_id, lease_id):
+    return (isinstance(lease_id, str) and bool(lease_id)
+            and unit['status'] == 'claimed' and unit.get('claimed_by') == agent_id
+            and unit.get('lease_id') == lease_id)
 
 
 def claim_next(state, agent_id, moment, *, lease_seconds=DEFAULT_LEASE_SECONDS,
@@ -199,6 +203,7 @@ def claim_next(state, agent_id, moment, *, lease_seconds=DEFAULT_LEASE_SECONDS,
             continue
         unit['status'] = 'claimed'
         unit['claimed_by'] = agent_id
+        unit['lease_id'] = str(uuid4())
         unit['claimed_at'] = _iso(moment)
         unit['lease_expires_at'] = _iso(moment + timedelta(seconds=lease_seconds))
         unit['attempts'] += 1
@@ -206,10 +211,10 @@ def claim_next(state, agent_id, moment, *, lease_seconds=DEFAULT_LEASE_SECONDS,
     return None
 
 
-def heartbeat(state, unit_id, agent_id, moment, *, lease_seconds=DEFAULT_LEASE_SECONDS):
+def heartbeat(state, unit_id, agent_id, moment, *, lease_id=None, lease_seconds=DEFAULT_LEASE_SECONDS):
     unit = _find(state, unit_id)
     reclaim_expired(state, moment)
-    if not _held_by(unit, agent_id):
+    if not _held_by(unit, agent_id, lease_id):
         raise QueueError('NOT_HELD',
                          f'Unit {unit_id} is not claimed by {agent_id} '
                          f'(status {unit["status"]}, claimed_by {unit.get("claimed_by")}).')
@@ -217,11 +222,11 @@ def heartbeat(state, unit_id, agent_id, moment, *, lease_seconds=DEFAULT_LEASE_S
     return unit
 
 
-def complete(state, unit_id, agent_id, result_ref, outcome, moment):
-    """Record a unit's result. Idempotent for the same agent + result_ref.
+def complete(state, unit_id, agent_id, result_ref, outcome, moment, *, lease_id=None):
+    """Record a unit's result. Idempotent for the same lease + agent + result_ref.
 
     Returns (unit, already_done). A late completion is accepted only while
-    the unit is still held by the same agent (an expired lease that nobody
+    the unit is still held by the same agent and lease ID (an expired lease that nobody
     else re-claimed is reclaimed lazily first, so a late completion after
     re-claim is rejected as NOT_HELD rather than overwriting the new
     holder's work).
@@ -231,13 +236,14 @@ def complete(state, unit_id, agent_id, result_ref, outcome, moment):
     unit = _find(state, unit_id)
     if unit['status'] == 'done':
         result = unit.get('result') or {}
-        if result.get('completed_by') == agent_id and result.get('result_ref') == result_ref:
+        if (lease_id and unit.get('lease_id') == lease_id
+                and result.get('completed_by') == agent_id and result.get('result_ref') == result_ref):
             return unit, True
         raise QueueError('ALREADY_DONE',
                          f'Unit {unit_id} is already done with a different '
                          'result; the stored result stands.')
     reclaim_expired(state, moment)
-    if not _held_by(unit, agent_id):
+    if not _held_by(unit, agent_id, lease_id):
         raise QueueError('NOT_HELD',
                          f'Unit {unit_id} is not claimed by {agent_id} '
                          f'(status {unit["status"]}, claimed_by {unit.get("claimed_by")}).')
@@ -255,14 +261,15 @@ def complete(state, unit_id, agent_id, result_ref, outcome, moment):
     return unit, False
 
 
-def fail(state, unit_id, agent_id, error, moment):
+def fail(state, unit_id, agent_id, error, moment, *, lease_id=None):
     """Record a failure: back to pending while attempts remain, else dead."""
     unit = _find(state, unit_id)
     reclaim_expired(state, moment)
-    if not _held_by(unit, agent_id):
+    if not _held_by(unit, agent_id, lease_id):
         raise QueueError('NOT_HELD',
                          f'Unit {unit_id} is not claimed by {agent_id} '
                          f'(status {unit["status"]}, claimed_by {unit.get("claimed_by")}).')
+    unit['lease_id'] = None
     unit['last_error'] = str(error) if error else 'unspecified failure'
     unit['claimed_by'] = None
     unit['claimed_at'] = None
@@ -271,14 +278,15 @@ def fail(state, unit_id, agent_id, error, moment):
     return unit
 
 
-def release(state, unit_id, agent_id, moment):
+def release(state, unit_id, agent_id, moment, *, lease_id=None):
     """Voluntarily give a unit back without consuming an attempt."""
     unit = _find(state, unit_id)
     reclaim_expired(state, moment)
-    if not _held_by(unit, agent_id):
+    if not _held_by(unit, agent_id, lease_id):
         raise QueueError('NOT_HELD',
                          f'Unit {unit_id} is not claimed by {agent_id} '
                          f'(status {unit["status"]}, claimed_by {unit.get("claimed_by")}).')
+    unit['lease_id'] = None
     unit['attempts'] = max(0, unit['attempts'] - 1)
     unit['status'] = 'pending'
     unit['claimed_by'] = None
@@ -369,22 +377,26 @@ def main(argv=None):
     p = sub.add_parser('heartbeat', help='Extend a held unit lease')
     p.add_argument('--agent', required=True)
     p.add_argument('--unit-id', required=True)
+    p.add_argument('--lease-id', required=True)
     p.add_argument('--lease-seconds', type=int, default=DEFAULT_LEASE_SECONDS)
 
     p = sub.add_parser('complete', help='Record a held unit result (idempotent)')
     p.add_argument('--agent', required=True)
     p.add_argument('--unit-id', required=True)
+    p.add_argument('--lease-id', required=True)
     p.add_argument('--result-ref', required=True)
     p.add_argument('--outcome-json', default='{}')
 
     p = sub.add_parser('fail', help='Fail a held unit (retry or dead)')
     p.add_argument('--agent', required=True)
     p.add_argument('--unit-id', required=True)
+    p.add_argument('--lease-id', required=True)
     p.add_argument('--error', required=True)
 
     p = sub.add_parser('release', help='Give a held unit back, attempt refunded')
     p.add_argument('--agent', required=True)
     p.add_argument('--unit-id', required=True)
+    p.add_argument('--lease-id', required=True)
 
     p = sub.add_parser('sweep', help='Reclaim expired leases now')
     p = sub.add_parser('status', help='Queue counts by status')
@@ -419,22 +431,22 @@ def main(argv=None):
             _print({'status': 'claimed', 'unit': unit} if unit else {'status': 'no_work'})
         elif args.command == 'heartbeat':
             with locked_update(args.queue) as state:
-                unit = heartbeat(state, args.unit_id, args.agent, moment,
+                unit = heartbeat(state, args.unit_id, args.agent, moment, lease_id=args.lease_id,
                                  lease_seconds=args.lease_seconds)
             _print({'status': 'ok', 'unit': unit})
         elif args.command == 'complete':
             outcome = json.loads(args.outcome_json)
             with locked_update(args.queue) as state:
                 unit, already = complete(state, args.unit_id, args.agent,
-                                         args.result_ref, outcome, moment)
+                                         args.result_ref, outcome, moment, lease_id=args.lease_id)
             _print({'status': 'ok', 'already_done': already, 'unit': unit})
         elif args.command == 'fail':
             with locked_update(args.queue) as state:
-                unit = fail(state, args.unit_id, args.agent, args.error, moment)
+                unit = fail(state, args.unit_id, args.agent, args.error, moment, lease_id=args.lease_id)
             _print({'status': 'ok', 'unit': unit})
         elif args.command == 'release':
             with locked_update(args.queue) as state:
-                unit = release(state, args.unit_id, args.agent, moment)
+                unit = release(state, args.unit_id, args.agent, moment, lease_id=args.lease_id)
             _print({'status': 'ok', 'unit': unit})
         elif args.command == 'sweep':
             with locked_update(args.queue) as state:

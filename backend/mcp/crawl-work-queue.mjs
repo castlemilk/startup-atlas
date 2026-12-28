@@ -18,6 +18,7 @@
  * Design: distributed-crawl-design.md (goal workspace, 27 Nov 2026) and
  * docs/CRAWL-COORDINATION.md (the contract this implements).
  */
+import { randomUUID } from 'node:crypto';
 import { AdminError } from './admin.mjs';
 import { EntryError } from '../../scripts/catalogue-entries.mjs';
 
@@ -46,6 +47,7 @@ export function reclaimExpired(queue, now = new Date()) {
       unit.claimed_by = null;
       unit.claimed_at = null;
       unit.lease_expires_at = null;
+      unit.lease_id = null;
       reclaimed.push(unit.unit_id);
     }
   }
@@ -58,8 +60,9 @@ function findUnit(queue, unitId) {
   return unit;
 }
 
-function heldBy(unit, agentId) {
-  return unit.status === 'claimed' && unit.claimed_by === agentId;
+function heldBy(unit, agentId, leaseId) {
+  return typeof leaseId === 'string' && leaseId.length > 0 &&
+    unit.status === 'claimed' && unit.claimed_by === agentId && unit.lease_id === leaseId;
 }
 
 function notHeld(unit, agentId) {
@@ -79,6 +82,7 @@ export function claimNext(queue, agentId, { now = new Date(), leaseSeconds = DEF
     if (scopeId && unit.scope_id !== scopeId) continue;
     unit.status = 'claimed';
     unit.claimed_by = agentId;
+    unit.lease_id = randomUUID();
     unit.claimed_at = isoSeconds(now);
     unit.lease_expires_at = isoSeconds(new Date(now.getTime() + leaseSeconds * 1000));
     unit.attempts = (unit.attempts ?? 0) + 1;
@@ -87,29 +91,29 @@ export function claimNext(queue, agentId, { now = new Date(), leaseSeconds = DEF
   return null;
 }
 
-export function heartbeatUnit(queue, unitId, agentId, { now = new Date(), leaseSeconds = DEFAULT_LEASE_SECONDS } = {}) {
+export function heartbeatUnit(queue, unitId, agentId, { now = new Date(), leaseSeconds = DEFAULT_LEASE_SECONDS, leaseId } = {}) {
   const unit = findUnit(queue, unitId);
   reclaimExpired(queue, now);
-  if (!heldBy(unit, agentId)) throw notHeld(unit, agentId);
+  if (!heldBy(unit, agentId, leaseId)) throw notHeld(unit, agentId);
   unit.lease_expires_at = isoSeconds(new Date(now.getTime() + leaseSeconds * 1000));
   return unit;
 }
 
-/** Record a unit's result. Idempotent for the same agent + result_ref. */
-export function completeUnit(queue, unitId, agentId, resultRef, outcome, { now = new Date() } = {}) {
+/** Record a unit's result. Idempotent for the same lease + agent + result_ref. */
+export function completeUnit(queue, unitId, agentId, resultRef, outcome, { now = new Date(), leaseId } = {}) {
   if (typeof resultRef !== 'string' || !resultRef.trim()) {
     throw new EntryError('VALIDATION_ERROR', 'result_ref must be a non-empty string.');
   }
   const unit = findUnit(queue, unitId);
   if (unit.status === 'done') {
     const result = unit.result ?? {};
-    if (result.completed_by === agentId && result.result_ref === resultRef) {
+    if (leaseId && unit.lease_id === leaseId && result.completed_by === agentId && result.result_ref === resultRef) {
       return { unit, alreadyDone: true };
     }
     throw new EntryError('ALREADY_DONE', `Unit ${unitId} is already done with a different result; the stored result stands.`);
   }
   reclaimExpired(queue, now);
-  if (!heldBy(unit, agentId)) throw notHeld(unit, agentId);
+  if (!heldBy(unit, agentId, leaseId)) throw notHeld(unit, agentId);
   unit.status = 'done';
   unit.result = {
     result_ref: resultRef,
@@ -125,11 +129,12 @@ export function completeUnit(queue, unitId, agentId, resultRef, outcome, { now =
 }
 
 /** Record a failure: back to pending while attempts remain, else dead. */
-export function failUnit(queue, unitId, agentId, error, { now = new Date() } = {}) {
+export function failUnit(queue, unitId, agentId, error, { now = new Date(), leaseId } = {}) {
   const unit = findUnit(queue, unitId);
   reclaimExpired(queue, now);
-  if (!heldBy(unit, agentId)) throw notHeld(unit, agentId);
+  if (!heldBy(unit, agentId, leaseId)) throw notHeld(unit, agentId);
   unit.last_error = error ? String(error) : 'unspecified failure';
+  unit.lease_id = null;
   unit.claimed_by = null;
   unit.claimed_at = null;
   unit.lease_expires_at = null;
@@ -191,25 +196,26 @@ export class CrawlWorkQueue {
   async mutate(fn, message) {
     const { queue, sha, source } = await this.load();
     const result = fn(queue);
+    if (result.alreadyDone) return { source, ...result, commit: null };
     const saved = await this.store.saveJson(CRAWL_QUEUE_PATH, queue, sha, message);
     return { source, ...result, commit: saved.commit };
   }
 
-  async heartbeat({ unitId, agentId, leaseSeconds }) {
+  async heartbeat({ unitId, agentId, leaseSeconds, leaseId }) {
     return this.mutate(
-      queue => ({ unit: heartbeatUnit(queue, unitId, agentId, { leaseSeconds }) }),
+      queue => ({ unit: heartbeatUnit(queue, unitId, agentId, { leaseSeconds, leaseId }) }),
       `crawl-queue: heartbeat ${unitId} by ${agentId}`);
   }
 
-  async complete({ unitId, agentId, resultRef, outcome }) {
+  async complete({ unitId, agentId, resultRef, outcome, leaseId }) {
     return this.mutate(
-      queue => completeUnit(queue, unitId, agentId, resultRef, outcome),
+      queue => completeUnit(queue, unitId, agentId, resultRef, outcome, { leaseId }),
       `crawl-queue: complete ${unitId} by ${agentId}`);
   }
 
-  async fail({ unitId, agentId, error }) {
+  async fail({ unitId, agentId, error, leaseId }) {
     return this.mutate(
-      queue => ({ unit: failUnit(queue, unitId, agentId, error) }),
+      queue => ({ unit: failUnit(queue, unitId, agentId, error, { leaseId }) }),
       `crawl-queue: fail ${unitId} by ${agentId}`);
   }
 

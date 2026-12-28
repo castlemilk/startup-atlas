@@ -596,7 +596,7 @@ queue").
 
 Each unit carries `unit_id` (`cwu-<run_id>-<seq>`), `run_id`,
 `status` (`pending`, `claimed`, `done`, `failed`, `dead`),
-`claimed_by` / `claimed_at` / `lease_expires_at`, `attempts` /
+`claimed_by` / `claimed_at` / `lease_expires_at` / `lease_id`, `attempts` /
 `max_attempts` (default 3), `result` and `last_error`. Shards
 default to 10 ids; with `--agents N` the shard size is tuned to
 roughly two shards per agent, so faster agents take a second shard
@@ -612,7 +612,7 @@ precedent; tools accept `lease_seconds` from 60 to 14,400) — and
 expired leases return to `pending` lazily, on the next mutating
 operation, and status reads report them as pending (the CLI
 `sweep` command forces a reclaim). Completion is idempotent:
-repeating a completion with the same `agent_id` and `result_ref`
+repeating a completion with the same `lease_id`, `agent_id` and `result_ref`
 returns `already_done: true` and writes nothing; a completion
 with a different result is refused with `ALREADY_DONE`. A late
 completion is accepted only while the unit is still held by the
@@ -654,6 +654,7 @@ Extend the lease on a unit you hold.
 | --- | --- | --- | --- |
 | `agent_id` | string ≥ 1 char | yes | Must be the current holder. |
 | `unit_id` | string ≥ 1 char | yes | |
+| `lease_id` | string | yes | Exact ID from the current claim. |
 | `lease_seconds` | integer 60–14400 | no | Default 1800 (30 min). |
 
 Returns: `{ ok: true, source, unit, commit }`. Fails with
@@ -670,11 +671,12 @@ review-queue/corpus path.
 | --- | --- | --- | --- |
 | `agent_id` | string ≥ 1 char | yes | Must be the current holder. |
 | `unit_id` | string ≥ 1 char | yes | |
+| `lease_id` | string | yes | Exact ID from the current claim. |
 | `result_ref` | string ≥ 1 char | yes | Pointer to the output: snapshot path, artifact, staged findings file or PR. |
 | `outcome` | object | no | Free-form summary of the result. |
 
 Returns: `{ ok: true, source, unit, already_done, commit }` —
-`already_done: true` when the same `agent_id` + `result_ref` was
+`already_done: true` when the same `lease_id` + `agent_id` + `result_ref` was
 already recorded (no write made).
 
 #### `atlas_admin_crawl_fail` — write
@@ -685,6 +687,7 @@ Fail a unit you hold, recording the error.
 | --- | --- | --- | --- |
 | `agent_id` | string ≥ 1 char | yes | Must be the current holder. |
 | `unit_id` | string ≥ 1 char | yes | |
+| `lease_id` | string | yes | Exact ID from the current claim. |
 | `error` | string ≥ 1 char | yes | Recorded as the unit's `last_error`. |
 
 Returns: `{ ok: true, source, unit, commit }` — the unit is back
@@ -702,7 +705,8 @@ Read-only queue summary; expired leases are reported as pending
 Returns: `{ ok: true, source, total, by_status, runs }` — counts
 by status, overall and per run.
 
-**The CLI.** `scripts/crawl_work_queue.py` exposes the same state
+**The CLI.** Pass `--lease-id` to heartbeat, complete, fail, or release.
+`scripts/crawl_work_queue.py` exposes the same state
 machine from a checkout, against the same queue file (`--queue`
 overrides the default `data/crawl-work-queue.json`):
 `enqueue --run-id <id> [--modes <list>|all] [--gap-report <file>]
@@ -730,7 +734,7 @@ python3 scripts/crawl_work_queue.py enqueue --run-id dcrawl-$(date -u +%Y%m%d)-a
 # Each agent loops until claim returns no work — via /mcp/admin:
 #   atlas_admin_crawl_claim    { agent_id: "agent-1", run_id: "dcrawl-…" }
 #   … do the unit's crawl, heartbeat on long units …
-#   atlas_admin_crawl_complete { agent_id: "agent-1", unit_id: "cw-…",
+#   atlas_admin_crawl_complete { agent_id: "agent-1", unit_id: "cw-…", lease_id: "…",
 #                                result_ref: "<snapshot/artifact/PR>",
 #                                outcome: { … } }
 # or via the CLI: crawl_work_queue.py claim --agent agent-1 … complete …

@@ -323,15 +323,23 @@ named uncovered entities are first-class work. Agents then loop:
   pending unit under a lease (default 30 min). Exactly one agent holds
   a unit: the Contents API sha makes a racing claim fail and retry on
   the next unit. Returns `unit: null` when the pool is drained.
-- `atlas_admin_crawl_heartbeat` (`agent_id`, `unit_id`) — extends the
+Carry the `lease_id` returned by each claim into all mutations. A restart
+under the same worker label does not inherit the previous lease. A completion
+retry with the same lease, holder and result returns the saved result without
+writing another commit. Before deploying this schema change, drain all
+pre-existing active claims or let their leases expire, then require workers
+to reread tool schemas. Older workers fail closed rather than altering a new
+lease.
+
+- `atlas_admin_crawl_heartbeat` (`agent_id`, `unit_id`, `lease_id`) — extends the
   lease on a unit you hold.
-- `atlas_admin_crawl_complete` (`agent_id`, `unit_id`, `result_ref`,
+- `atlas_admin_crawl_complete` (`agent_id`, `unit_id`, `lease_id`, `result_ref`,
   `outcome`) — records where the unit's output landed. Idempotent for
   the same agent + `result_ref` (`already_done: true`); a different
   result on a done unit is refused. Completing a unit publishes
   nothing — outputs still flow through the review queue and corpus
   path as before.
-- `atlas_admin_crawl_fail` (`agent_id`, `unit_id`, `error`) — the unit
+- `atlas_admin_crawl_fail` (`agent_id`, `unit_id`, `lease_id`, `error`) — the unit
   returns to pending while attempts remain (default max 3), then is
   marked `dead` and stays visible as the failure record.
 - `atlas_admin_crawl_status` (`run_id` optional) — read-only counts by
