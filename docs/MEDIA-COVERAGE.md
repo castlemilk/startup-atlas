@@ -1,6 +1,6 @@
 # Media coverage report
 
-Generated 2026-12-05 from data revision 56f0089a by `npm run report:media-coverage` (#85).
+Generated 2026-12-28 from data revision 25515e24 by `npm run report:media-coverage` (#85).
 Counts are computed from the committed records, `web/logos.js`, the public asset
 manifests in `web/assets/manifests/` and the committed graph snapshot, not live fetches.
 
@@ -16,22 +16,25 @@ includes remote photo references; these report totals are not directly comparabl
 
 | Entity kind | Total | Discovered | Published | Downloaded | Approved | Graph-resolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Startup logos | 248 | 70 (28%) | 70 (28%) | 70 (28%) | 69 (28%) | 73 (29%) |
+| Startup logos | 2687 | 71 (3%) | 71 (3%) | 71 (3%) | 70 (3%) | 81 (3%) |
 | Partner logos | 16 | 13 (81%) | 13 (81%) | 13 (81%) | 12 (75%) | 13 (81%) |
 | Provider logos | 92 | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) | 83 (90%) |
-| Portfolio company logos | 202 | 18 (9%) | 7 (3%) | 7 (3%) | 7 (3%) | 49 (24%) |
-| Portraits (founders & partner people) | 561 | 335 (60%) | 329 (59%) | 329 (59%) | 329 (59%) | 329 (59%) |
+| Portfolio company logos | 202 | 18 (9%) | 7 (3%) | 7 (3%) | 7 (3%) | 50 (25%) |
+| Portraits (founders & partner people) | 5645 | 1766 (31%) | 1760 (31%) | 1760 (31%) | 1746 (31%) | 1817 (32%) |
 
-Public asset manifests on file: 486.
+Public asset manifests on file: 1898.
 Graph-resolved can exceed a kind's own discovered count where the graph carries an image
 reference from another record (for example a partner portfolio listing) that the
 kind's own records do not carry.
 
 ## Startup logos
 
-<details><summary>Not downloaded (178)</summary>
+<details><summary>Not downloaded (2616)</summary>
 
+- Linktree — no source-attributed image reference
+- Capi Money — no source-attributed image reference
 - Exergenics — no source-attributed image reference
+- Re-Leased — no source-attributed image reference
 - PsiQuantum — no source-attributed image reference
 - 90 Seconds — no source-attributed image reference
 - A Cloud Guru — no source-attributed image reference
@@ -62,7 +65,6 @@ kind's own records do not carry.
 - Alt. Leather — no source-attributed image reference
 - Alta — no source-attributed image reference
 - Alts — no source-attributed image reference
-- Amber Electric — no source-attributed image reference
 - Ambience Healthcare — no source-attributed image reference
 - Amblea — no source-attributed image reference
 - AMBOSS — no source-attributed image reference
@@ -209,6 +211,2442 @@ kind's own records do not carry.
 - 3Com — no source-attributed image reference
 - 3YOURMIND — no source-attributed image reference
 - 42Floors — no source-attributed image reference
+- 3Y Health — no source-attributed image reference
+- 451 Degrees — no source-attributed image reference
+- 4screen — no source-attributed image reference
+- 5.Y — no source-attributed image reference
+- 500px — no source-attributed image reference
+- 51WORLD — no source-attributed image reference
+- 52 Entertainment — no source-attributed image reference
+- 5B — no source-attributed image reference
+- 6dot — no source-attributed image reference
+- 6sense — no source-attributed image reference
+- 7 Cups — no source-attributed image reference
+- 7AI — no source-attributed image reference
+- 80,000 Hours — no source-attributed image reference
+- 83 Sciences — no source-attributed image reference
+- 8 Myles — no source-attributed image reference
+- 8tracks — no source-attributed image reference
+- 900.care — no source-attributed image reference
+- 99dresses — no source-attributed image reference
+- 9D Labs — no source-attributed image reference
+- 9fin — no source-attributed image reference
+- A-Alpha Bio — no source-attributed image reference
+- A Bit Lucky — no source-attributed image reference
+- A.Capital — no source-attributed image reference
+- A51 — no source-attributed image reference
+- Aalo Atomics — no source-attributed image reference
+- Aaptiv — no source-attributed image reference
+- Aaron.ai — no source-attributed image reference
+- 64x Bio — no source-attributed image reference
+- 8090 Labs — no source-attributed image reference
+- 8flow — no source-attributed image reference
+- A&B Smart Materials — no source-attributed image reference
+- A-Frame Brands — no source-attributed image reference
+- A.Team — no source-attributed image reference
+- A0X — no source-attributed image reference
+- Aanika — no source-attributed image reference
+- Aave — no source-attributed image reference
+- Aazzur — no source-attributed image reference
+- Abacus — no source-attributed image reference
+- Abacus AI — no source-attributed image reference
+- Abata Therapeutics — no source-attributed image reference
+- Abatable — no source-attributed image reference
+- abaut — no source-attributed image reference
+- Abby Care — no source-attributed image reference
+- Abelian Therapeutics — no source-attributed image reference
+- Abl — no source-attributed image reference
+- Able Lending — no source-attributed image reference
+- Ablemind — no source-attributed image reference
+- Ableton — no source-attributed image reference
+- Ably — no source-attributed image reference
+- about.me — no source-attributed image reference
+- Abra — no source-attributed image reference
+- Abstract — no source-attributed image reference
+- Abstractive Health — no source-attributed image reference
+- AcadArena — no source-attributed image reference
+- Acala — no source-attributed image reference
+- Acalvio — no source-attributed image reference
+- Acceldata — no source-attributed image reference
+- Accelerated Materials — no source-attributed image reference
+- Accent Therapeutics — no source-attributed image reference
+- AccessFintech — no source-attributed image reference
+- Accevia — no source-attributed image reference
+- Accion Systems — no source-attributed image reference
+- Acclaim — no source-attributed image reference
+- Accolade — no source-attributed image reference
+- Accompany Health — no source-attributed image reference
+- Accomplish — no source-attributed image reference
+- Accorded — no source-attributed image reference
+- Accrual — no source-attributed image reference
+- Accrue — no source-attributed image reference
+- AccuraGen — no source-attributed image reference
+- Accurator — no source-attributed image reference
+- AceLab — no source-attributed image reference
+- Acely — no source-attributed image reference
+- Acerta — no source-attributed image reference
+- Acheel — no source-attributed image reference
+- Achira — no source-attributed image reference
+- Ackcio — no source-attributed image reference
+- Acko — no source-attributed image reference
+- Acme Packet — no source-attributed image reference
+- aCommerce — no source-attributed image reference
+- Acopia Networks — no source-attributed image reference
+- Acrab — no source-attributed image reference
+- Across Protocol — no source-attributed image reference
+- Allen Control Systems — no source-attributed image reference
+- Act Security — no source-attributed image reference
+- Actifio — no source-attributed image reference
+- ActionIQ — no source-attributed image reference
+- ActionX — no source-attributed image reference
+- ActivTrak — no source-attributed image reference
+- Actuate — no source-attributed image reference
+- Actyv.ai — no source-attributed image reference
+- Acumen — no source-attributed image reference
+- Acviss Technologies — no source-attributed image reference
+- Ad Army — no source-attributed image reference
+- Adaface — no source-attributed image reference
+- Adagio Therapeutics — no source-attributed image reference
+- Adapt Framework — no source-attributed image reference
+- Adapter — no source-attributed image reference
+- Adapt Insurance — no source-attributed image reference
+- Adaptio — no source-attributed image reference
+- Adaptive Innovations — no source-attributed image reference
+- Adaptive — no source-attributed image reference
+- Adaptive ML — no source-attributed image reference
+- Adaptive Security — no source-attributed image reference
+- Adaptyv Bio — no source-attributed image reference
+- Adatree — no source-attributed image reference
+- Adauris — no source-attributed image reference
+- Adclear — no source-attributed image reference
+- Addepar — no source-attributed image reference
+- Addi — no source-attributed image reference
+- Addlly — no source-attributed image reference
+- Adelphic Mobile — no source-attributed image reference
+- Adfin — no source-attributed image reference
+- AdHusky — no source-attributed image reference
+- Adieu — no source-attributed image reference
+- Adikteev — no source-attributed image reference
+- Adim — no source-attributed image reference
+- Adiona — no source-attributed image reference
+- Adnymics — no source-attributed image reference
+- Adonis — no source-attributed image reference
+- AdraCard — no source-attributed image reference
+- AdShield — no source-attributed image reference
+- Advanced Commerce — no source-attributed image reference
+- ADVANOVA — no source-attributed image reference
+- AdventAccess — no source-attributed image reference
+- Adverity — no source-attributed image reference
+- Advex — no source-attributed image reference
+- Adyen — no source-attributed image reference
+- Adzuna — no source-attributed image reference
+- AegisAI — no source-attributed image reference
+- Aembit — no source-attributed image reference
+- Aeon — no source-attributed image reference
+- Aepona — no source-attributed image reference
+- Aera Therapeutics — no source-attributed image reference
+- Aerdos — no source-attributed image reference
+- Aerial Intel — no source-attributed image reference
+- Aerit — no source-attributed image reference
+- Aerleum — no source-attributed image reference
+- Aerodome — no source-attributed image reference
+- Aerodrome — no source-attributed image reference
+- AeroFS — no source-attributed image reference
+- Aerohive — no source-attributed image reference
+- AeroScout — no source-attributed image reference
+- AeroVect — no source-attributed image reference
+- Aether Bio — no source-attributed image reference
+- Aether Biomedical — no source-attributed image reference
+- Aetherflux — no source-attributed image reference
+- Aetlan — no source-attributed image reference
+- Aevo — no source-attributed image reference
+- Aevoloop — no source-attributed image reference
+- Affinda — no source-attributed image reference
+- Affine — no source-attributed image reference
+- Affinia Therapeutics — no source-attributed image reference
+- Affirm — no source-attributed image reference
+- Affirmed Networks — no source-attributed image reference
+- Afori — no source-attributed image reference
+- Afresh Technologies — no source-attributed image reference
+- Afriex — no source-attributed image reference
+- AfterHour — no source-attributed image reference
+- Afterpay — no source-attributed image reference
+- AfterQuery — no source-attributed image reference
+- Ag Intellisense — no source-attributed image reference
+- Again — no source-attributed image reference
+- Agathos — no source-attributed image reference
+- Agency — no source-attributed image reference
+- Agent — no source-attributed image reference
+- Agent Astra — no source-attributed image reference
+- Agentcard — no source-attributed image reference
+- Agentero — no source-attributed image reference
+- Agentio — no source-attributed image reference
+- AgentMail — no source-attributed image reference
+- AgentSync — no source-attributed image reference
+- AgentWeb — no source-attributed image reference
+- AgentSpark — no source-attributed image reference
+- Aghanim — no source-attributed image reference
+- Agentic Data Intelligence — no source-attributed image reference
+- Agile Analog — no source-attributed image reference
+- Agile Robots — no source-attributed image reference
+- Agile Space Industries — no source-attributed image reference
+- AgileAlgo — no source-attributed image reference
+- Agili8 — no source-attributed image reference
+- Aglide — no source-attributed image reference
+- AgLocal — no source-attributed image reference
+- Agolo — no source-attributed image reference
+- Agora — no source-attributed image reference
+- AGRA Farming Technologies — no source-attributed image reference
+- Agree — no source-attributed image reference
+- AgriChain — no source-attributed image reference
+- AgriWebb — no source-attributed image reference
+- Agryco — no source-attributed image reference
+- Agscent — no source-attributed image reference
+- Agtonomy — no source-attributed image reference
+- AgVend — no source-attributed image reference
+- Ahana — no source-attributed image reference
+- AI Gizmo — no source-attributed image reference
+- AI Palette — no source-attributed image reference
+- AI Seer — no source-attributed image reference
+- ai.work — no source-attributed image reference
+- Aibidia — no source-attributed image reference
+- Aida Technologies — no source-attributed image reference
+- Aidaly — no source-attributed image reference
+- AiFi — no source-attributed image reference
+- Aignostics — no source-attributed image reference
+- AI Hospitality Group — no source-attributed image reference
+- AIM Intelligent Machines — no source-attributed image reference
+- Air — no source-attributed image reference
+- Air Doctor — no source-attributed image reference
+- AIR Platforms — no source-attributed image reference
+- Air Protein — no source-attributed image reference
+- Air Space Intelligence — no source-attributed image reference
+- Aira Technologies — no source-attributed image reference
+- Airalo — no source-attributed image reference
+- Airbase — no source-attributed image reference
+- Airbnb — no source-attributed image reference
+- Airbound — no source-attributed image reference
+- Airbrite — no source-attributed image reference
+- Airbuds — no source-attributed image reference
+- Airbyte — no source-attributed image reference
+- Aircall — no source-attributed image reference
+- AirGarage — no source-attributed image reference
+- Airgentic — no source-attributed image reference
+- Airgo Networks — no source-attributed image reference
+- Airly — no source-attributed image reference
+- Airmart — no source-attributed image reference
+- AirMDR — no source-attributed image reference
+- Airobotics — no source-attributed image reference
+- AironWorks — no source-attributed image reference
+- AirOps — no source-attributed image reference
+- AirRobe — no source-attributed image reference
+- airSlate — no source-attributed image reference
+- Airsquire — no source-attributed image reference
+- Airstack — no source-attributed image reference
+- Airstride — no source-attributed image reference
+- Airtable — no source-attributed image reference
+- AIRTEAM Aerial Intelligence — no source-attributed image reference
+- Airtime — no source-attributed image reference
+- Airtm — no source-attributed image reference
+- Airware — no source-attributed image reference
+- AIsa — no source-attributed image reference
+- Aitan — no source-attributed image reference
+- AIUC — no source-attributed image reference
+- AIVA — no source-attributed image reference
+- Aiven — no source-attributed image reference
+- Aizen Therapeutics — no source-attributed image reference
+- Ajaib — no source-attributed image reference
+- Ajax — no source-attributed image reference
+- AKA Identity — no source-attributed image reference
+- AKASA — no source-attributed image reference
+- Akasa Air — no source-attributed image reference
+- Akaysha Energy — no source-attributed image reference
+- Akhetonics — no source-attributed image reference
+- Akita Software — no source-attributed image reference
+- Akita Health — no source-attributed image reference
+- AKKO — no source-attributed image reference
+- Aklivity — no source-attributed image reference
+- Akoya Biosciences — no source-attributed image reference
+- Aktis Oncology — no source-attributed image reference
+- Akur8 — no source-attributed image reference
+- Alakazam — no source-attributed image reference
+- Alan — no source-attributed image reference
+- Alariss — no source-attributed image reference
+- Alaro — no source-attributed image reference
+- Alation — no source-attributed image reference
+- Alba Orbital — no source-attributed image reference
+- Albacore — no source-attributed image reference
+- Albert — no source-attributed image reference
+- albo — no source-attributed image reference
+- alcemy — no source-attributed image reference
+- Alchemy — no source-attributed image reference
+- Alchemy Health — no source-attributed image reference
+- Alchemy Nano — no source-attributed image reference
+- Alchemyst AI — no source-attributed image reference
+- Alecto — no source-attributed image reference
+- Alector — no source-attributed image reference
+- Aledade — no source-attributed image reference
+- Aleo — no source-attributed image reference
+- Aleph Surgical — no source-attributed image reference
+- Alephee — no source-attributed image reference
+- Alertive — no source-attributed image reference
+- Alesca Life — no source-attributed image reference
+- Alethea — no source-attributed image reference
+- Alethio Therapeutics — no source-attributed image reference
+- Alex Bank — no source-attributed image reference
+- AlfaDocs — no source-attributed image reference
+- Alfred — no source-attributed image reference
+- Alfresco — no source-attributed image reference
+- Algorand — no source-attributed image reference
+- Algorithmia — no source-attributed image reference
+- Algorithmic Biologics — no source-attributed image reference
+- AlgoViral — no source-attributed image reference
+- Alguna — no source-attributed image reference
+- ALICE — no source-attributed image reference
+- Alice & Bob — no source-attributed image reference
+- ALICE Technologies — no source-attributed image reference
+- AlienVault — no source-attributed image reference
+- Alife — no source-attributed image reference
+- Aligned — no source-attributed image reference
+- Aligned Carbon — no source-attributed image reference
+- Aligned Marketplace — no source-attributed image reference
+- Alinea Health — no source-attributed image reference
+- Alinor — no source-attributed image reference
+- AliveCor — no source-attributed image reference
+- Alivexis — no source-attributed image reference
+- Alix — no source-attributed image reference
+- Alixia — no source-attributed image reference
+- Alkimiya — no source-attributed image reference
+- Alkira — no source-attributed image reference
+- All Day Kitchens — no source-attributed image reference
+- All Def Digital — no source-attributed image reference
+- All Gravy — no source-attributed image reference
+- Allara Health — no source-attributed image reference
+- Allay Therapeutics — no source-attributed image reference
+- Allbirds — no source-attributed image reference
+- Allego — no source-attributed image reference
+- Alleviate Health — no source-attributed image reference
+- Alliance DAO — no source-attributed image reference
+- Allocate — no source-attributed image reference
+- Aloi — no source-attributed image reference
+- Allos — no source-attributed image reference
+- Alloverse — no source-attributed image reference
+- Alloy Automation — no source-attributed image reference
+- Alloy Therapeutics — no source-attributed image reference
+- Alloyed — no source-attributed image reference
+- Allrites — no source-attributed image reference
+- Allset — no source-attributed image reference
+- Allstacks — no source-attributed image reference
+- Allume Energy — no source-attributed image reference
+- Alluvial — no source-attributed image reference
+- Alluxio — no source-attributed image reference
+- Ally.io — no source-attributed image reference
+- AllyO — no source-attributed image reference
+- Alma — no source-attributed image reference
+- Almanac — no source-attributed image reference
+- AlmostApps — no source-attributed image reference
+- Aloft — no source-attributed image reference
+- Alongside — no source-attributed image reference
+- Alooma — no source-attributed image reference
+- Aloxy — no source-attributed image reference
+- Alpha-9 Oncology — no source-attributed image reference
+- Alpha Impact — no source-attributed image reference
+- AlphaNova — no source-attributed image reference
+- Alpine Bio — no source-attributed image reference
+- Alpine Start — no source-attributed image reference
+- Alrik — no source-attributed image reference
+- Alsym Energy — no source-attributed image reference
+- Alt — no source-attributed image reference
+- alt.bank — no source-attributed image reference
+- Alta VR — no source-attributed image reference
+- Altana — no source-attributed image reference
+- Altara — no source-attributed image reference
+- Altera — no source-attributed image reference
+- Altered State Machine — no source-attributed image reference
+- Alteryx — no source-attributed image reference
+- Altis — no source-attributed image reference
+- Altitude AI — no source-attributed image reference
+- Alto — no source-attributed image reference
+- Altor Networks — no source-attributed image reference
+- Altos Labs — no source-attributed image reference
+- Altrove — no source-attributed image reference
+- Altruist — no source-attributed image reference
+- AltSchool — no source-attributed image reference
+- AltspaceVR — no source-attributed image reference
+- Altur — no source-attributed image reference
+- Alveogene — no source-attributed image reference
+- Alvin — no source-attributed image reference
+- Alyce — no source-attributed image reference
+- Ama — no source-attributed image reference
+- Amai Proteins — no source-attributed image reference
+- Amara — no source-attributed image reference
+- AmazingCo — no source-attributed image reference
+- Ambee — no source-attributed image reference
+- Amber Group — no source-attributed image reference
+- Amber Networks — no source-attributed image reference
+- Amber Therapeutics — no source-attributed image reference
+- Amberdata — no source-attributed image reference
+- Acuvity — no source-attributed image reference
+- Agemo — no source-attributed image reference
+- Aggregate Knowledge — no source-attributed image reference
+- Agora Brands — no source-attributed image reference
+- Aku — no source-attributed image reference
+- Amberjack — no source-attributed image reference
+- Ambient.ai — no source-attributed image reference
+- Ambiguous AI — no source-attributed image reference
+- Ambition — no source-attributed image reference
+- Ambrook — no source-attributed image reference
+- AMCA — no source-attributed image reference
+- AMCC — no source-attributed image reference
+- AMEE — no source-attributed image reference
+- Amen — no source-attributed image reference
+- American Operator — no source-attributed image reference
+- American Terawatt — no source-attributed image reference
+- Amfi — no source-attributed image reference
+- Amiato — no source-attributed image reference
+- AmigoCloud — no source-attributed image reference
+- Amino — no source-attributed image reference
+- Amino Apps — no source-attributed image reference
+- AminoChain — no source-attributed image reference
+- Amiqus Resolution — no source-attributed image reference
+- Amora — no source-attributed image reference
+- AMP — no source-attributed image reference
+- AMP Fund — no source-attributed image reference
+- AMP Robotics — no source-attributed image reference
+- Amper Technologies — no source-attributed image reference
+- Amperity — no source-attributed image reference
+- Ampersand — no source-attributed image reference
+- AmperVue — no source-attributed image reference
+- Amphiform — no source-attributed image reference
+- Amphora Medical — no source-attributed image reference
+- Ample — no source-attributed image reference
+- Ample Hills Creamery — no source-attributed image reference
+- Ampleforth — no source-attributed image reference
+- Amplifold — no source-attributed image reference
+- Amplitude — no source-attributed image reference
+- AMT — no source-attributed image reference
+- AMW — no source-attributed image reference
+- Amwoodo — no source-attributed image reference
+- Amytis — no source-attributed image reference
+- Anagram — no source-attributed image reference
+- Qventus — no source-attributed image reference
+- Anamaya AI — no source-attributed image reference
+- Anaplan — no source-attributed image reference
+- Anara — no source-attributed image reference
+- Ancestry — no source-attributed image reference
+- Anchor — no source-attributed image reference
+- Anchorage Digital — no source-attributed image reference
+- Anchr — no source-attributed image reference
+- Ancient8 — no source-attributed image reference
+- Ancora Biotech — no source-attributed image reference
+- &AI — no source-attributed image reference
+- Andela — no source-attributed image reference
+- Andera — no source-attributed image reference
+- Andesite — no source-attributed image reference
+- AndesML — no source-attributed image reference
+- Andjaro — no source-attributed image reference
+- Ando — no source-attributed image reference
+- Andor Health — no source-attributed image reference
+- Andrena — no source-attributed image reference
+- Andromeda Surgical — no source-attributed image reference
+- Anduin — no source-attributed image reference
+- Anduril Industries — no source-attributed image reference
+- Angaza — no source-attributed image reference
+- AngelList — no source-attributed image reference
+- Angle Labs — no source-attributed image reference
+- Angle Health — no source-attributed image reference
+- Anifie — no source-attributed image reference
+- Anima — no source-attributed image reference
+- Animaj — no source-attributed image reference
+- Animoca Brands — no source-attributed image reference
+- Animoto — no source-attributed image reference
+- ANINE BING — no source-attributed image reference
+- Cueven — no source-attributed image reference
+- Ankar AI — no source-attributed image reference
+- Anki — no source-attributed image reference
+- Ankorstore — no source-attributed image reference
+- Ankyra Therapeutics — no source-attributed image reference
+- Annette — no source-attributed image reference
+- Anoma — no source-attributed image reference
+- Anomali — no source-attributed image reference
+- Anomaly — no source-attributed image reference
+- Anomer Bio — no source-attributed image reference
+- Anrok — no source-attributed image reference
+- AnswerIQ — no source-attributed image reference
+- Antares — no source-attributed image reference
+- Antelope — no source-attributed image reference
+- Anthill — no source-attributed image reference
+- Anthrogen — no source-attributed image reference
+- Anthropic — no source-attributed image reference
+- Anti Ordinary — no source-attributed image reference
+- Antihero Studios — no source-attributed image reference
+- Antioch — no source-attributed image reference
+- Antiva Biosciences — no source-attributed image reference
+- Antropi Robotics — no source-attributed image reference
+- Any.do — no source-attributed image reference
+- Anycart — no source-attributed image reference
+- Anyone AI — no source-attributed image reference
+- AnyRoad — no source-attributed image reference
+- Anyscale — no source-attributed image reference
+- AnyTax — no source-attributed image reference
+- Anything — no source-attributed image reference
+- AnyTopic — no source-attributed image reference
+- Anyword — no source-attributed image reference
+- Anzen Insurance — no source-attributed image reference
+- Anzenna — no source-attributed image reference
+- AO Labs — no source-attributed image reference
+- apaleo — no source-attributed image reference
+- Apcera — no source-attributed image reference
+- Apeel Sciences — no source-attributed image reference
+- Apeiron — no source-attributed image reference
+- Apex Security — no source-attributed image reference
+- Apex.AI — no source-attributed image reference
+- Apex Space — no source-attributed image reference
+- APIContext — no source-attributed image reference
+- API3 — no source-attributed image reference
+- Apiable — no source-attributed image reference
+- Apigee — no source-attributed image reference
+- Apiiro — no source-attributed image reference
+- Apiphany — no source-attributed image reference
+- Apna — no source-attributed image reference
+- Apollo GraphQL — no source-attributed image reference
+- Apollo Atomics — no source-attributed image reference
+- Aporeto — no source-attributed image reference
+- Apostle Inc — no source-attributed image reference
+- Apostro — no source-attributed image reference
+- App.net — no source-attributed image reference
+- Apparate Labs — no source-attributed image reference
+- Appcharge — no source-attributed image reference
+- AppDynamics — no source-attributed image reference
+- Appfluence — no source-attributed image reference
+- AppFog — no source-attributed image reference
+- AppIQ — no source-attributed image reference
+- Appirio — no source-attributed image reference
+- Applied Atomics — no source-attributed image reference
+- Applied Compute — no source-attributed image reference
+- Applied Electrodynamics — no source-attributed image reference
+- Applied EV — no source-attributed image reference
+- Applied Intuition — no source-attributed image reference
+- AppLovin — no source-attributed image reference
+- ApplyBoard — no source-attributed image reference
+- Apply Stickers — no source-attributed image reference
+- AppNavi — no source-attributed image reference
+- Apportable — no source-attributed image reference
+- Approvals Track — no source-attributed image reference
+- AppsForBharat — no source-attributed image reference
+- Apptentive — no source-attributed image reference
+- Apptimize — no source-attributed image reference
+- Apptio — no source-attributed image reference
+- Appurify — no source-attributed image reference
+- AppZen — no source-attributed image reference
+- Aprende Institute — no source-attributed image reference
+- Apriso — no source-attributed image reference
+- Apromore — no source-attributed image reference
+- Apron — no source-attributed image reference
+- Apropose — no source-attributed image reference
+- APstem Therapeutics — no source-attributed image reference
+- Study Notes — no source-attributed image reference
+- AptDeco — no source-attributed image reference
+- Apteligent — no source-attributed image reference
+- Aptos Labs — no source-attributed image reference
+- Apty — no source-attributed image reference
+- Aqemia — no source-attributed image reference
+- Aqmen — no source-attributed image reference
+- Aqua Security — no source-attributed image reference
+- Aquant — no source-attributed image reference
+- Aquantia — no source-attributed image reference
+- Aquanzo — no source-attributed image reference
+- Ara — no source-attributed image reference
+- Aradigm — no source-attributed image reference
+- Arago — no source-attributed image reference
+- Aranya — no source-attributed image reference
+- Aratherm — no source-attributed image reference
+- Aravita — no source-attributed image reference
+- Arbitrum — no source-attributed image reference
+- Arbor — no source-attributed image reference
+- Arbor Networks — no source-attributed image reference
+- Arboreal AI — no source-attributed image reference
+- Arborum Labs — no source-attributed image reference
+- Arc Boats — no source-attributed image reference
+- Arca Wealth — no source-attributed image reference
+- Arcade — no source-attributed image reference
+- Arcadia — no source-attributed image reference
+- Arcadia Finance — no source-attributed image reference
+- Arcee AI — no source-attributed image reference
+- Arceus — no source-attributed image reference
+- Arch Labs — no source-attributed image reference
+- Archangel Lightworks — no source-attributed image reference
+- Archer Protect — no source-attributed image reference
+- Archisen — no source-attributed image reference
+- Architect Financial Technologies — no source-attributed image reference
+- Archive Resale — no source-attributed image reference
+- Archon Biosciences — no source-attributed image reference
+- Arch Systems — no source-attributed image reference
+- Archway — no source-attributed image reference
+- Arcium — no source-attributed image reference
+- Arcjet — no source-attributed image reference
+- Arcol — no source-attributed image reference
+- ArcPrime — no source-attributed image reference
+- Arctic Wolf — no source-attributed image reference
+- Arctis AI — no source-attributed image reference
+- Arcus Biosciences — no source-attributed image reference
+- Arda Therapeutics — no source-attributed image reference
+- Ardor — no source-attributed image reference
+- Areal — no source-attributed image reference
+- Arena (Arena Intelligence) — no source-attributed image reference
+- Ares Interactive — no source-attributed image reference
+- Areteia Therapeutics — no source-attributed image reference
+- Arga Labs — no source-attributed image reference
+- Argent — no source-attributed image reference
+- Argmax — no source-attributed image reference
+- Argo — no source-attributed image reference
+- Argon Networks — no source-attributed image reference
+- Argos — no source-attributed image reference
+- Argyle — no source-attributed image reference
+- Aria Pharmaceuticals — no source-attributed image reference
+- Aril — no source-attributed image reference
+- Arimo — no source-attributed image reference
+- Arinex Group — no source-attributed image reference
+- Ario — no source-attributed image reference
+- Ario Living — no source-attributed image reference
+- Arisinfra Solutions Ltd — no source-attributed image reference
+- Aristotle — no source-attributed image reference
+- AristotleHQ — no source-attributed image reference
+- Arithmedics — no source-attributed image reference
+- Arive (getarive.com) — no source-attributed image reference
+- Arivu Labs (Agara) — no source-attributed image reference
+- Arize AI — no source-attributed image reference
+- Ark.com — no source-attributed image reference
+- Arkimedes — no source-attributed image reference
+- Arkive (Decentralized Museum) — no source-attributed image reference
+- Arkose Labs — no source-attributed image reference
+- Arkten — no source-attributed image reference
+- Arlan Biotech — no source-attributed image reference
+- Armada — no source-attributed image reference
+- Armada Brands — no source-attributed image reference
+- Armadin — no source-attributed image reference
+- Armis — no source-attributed image reference
+- ARMO BioSciences — no source-attributed image reference
+- Armstrong Robotics — no source-attributed image reference
+- Aromyx — no source-attributed image reference
+- Arondite — no source-attributed image reference
+- Around — no source-attributed image reference
+- Arpeggi Labs — no source-attributed image reference
+- Arpelos Biosciences — no source-attributed image reference
+- Arphie — no source-attributed image reference
+- ARQ — no source-attributed image reference
+- Arrakis Security — no source-attributed image reference
+- Array (fintech) — no source-attributed image reference
+- Arrcus — no source-attributed image reference
+- ArriVent BioPharma — no source-attributed image reference
+- Arrowhead (voice AI) — no source-attributed image reference
+- ArrowPoint Communications — no source-attributed image reference
+- Arsanis — no source-attributed image reference
+- Art of Sport — no source-attributed image reference
+- Artemis (crypto data platform) — no source-attributed image reference
+- Artemis Security — no source-attributed image reference
+- Arteria AI — no source-attributed image reference
+- Arterys — no source-attributed image reference
+- Arthur AI — no source-attributed image reference
+- Artie — no source-attributed image reference
+- Artifact AI — no source-attributed image reference
+- Artificial (lab automation) — no source-attributed image reference
+- Artificial Brains — no source-attributed image reference
+- Artificial Societies — no source-attributed image reference
+- Artillery Games — no source-attributed image reference
+- ArtNight — no source-attributed image reference
+- Artsy — no source-attributed image reference
+- Arturo — no source-attributed image reference
+- Aruba Networks — no source-attributed image reference
+- Arundo Analytics — no source-attributed image reference
+- Arvist — no source-attributed image reference
+- Arvo — no source-attributed image reference
+- Arweave — no source-attributed image reference
+- Arxlight — no source-attributed image reference
+- Aryeo — no source-attributed image reference
+- Asana — no source-attributed image reference
+- Ascend (insurance payments) — no source-attributed image reference
+- Ascension (critical minerals) — no source-attributed image reference
+- Ascent RNA — no source-attributed image reference
+- Ascerta — no source-attributed image reference
+- Ascléa — no source-attributed image reference
+- Asendia AI — no source-attributed image reference
+- Asha Health — no source-attributed image reference
+- Ashler — no source-attributed image reference
+- AsiaVerify — no source-attributed image reference
+- Asimov — no source-attributed image reference
+- Ask Gina — no source-attributed image reference
+- Ask Sage — no source-attributed image reference
+- Aslan Protects — no source-attributed image reference
+- Aspect Health — no source-attributed image reference
+- Aspen Neuroscience — no source-attributed image reference
+- AspenNav — no source-attributed image reference
+- Aspire (business finance platform) — no source-attributed image reference
+- Aspire Health — no source-attributed image reference
+- AspireIQ — no source-attributed image reference
+- Aspora — no source-attributed image reference
+- Assembly Made — no source-attributed image reference
+- AssemblyAI — no source-attributed image reference
+- ATEC — no source-attributed image reference
+- Assert AI — no source-attributed image reference
+- Asserts.ai — no source-attributed image reference
+- Asseta — no source-attributed image reference
+- Asseti — no source-attributed image reference
+- Assis — no source-attributed image reference
+- Assist (assi.st) — no source-attributed image reference
+- Assort Health — no source-attributed image reference
+- Astar Network — no source-attributed image reference
+- Astelia — no source-attributed image reference
+- Astol — no source-attributed image reference
+- Astra (Astra Finance) — no source-attributed image reference
+- Astra Space — no source-attributed image reference
+- Astral — no source-attributed image reference
+- Astral Systems — no source-attributed image reference
+- Astranis — no source-attributed image reference
+- Astrid — no source-attributed image reference
+- Astro (web framework) — no source-attributed image reference
+- Astro Mechanica — no source-attributed image reference
+- AstroSure — no source-attributed image reference
+- AstroTalk — no source-attributed image reference
+- Astrobee (AI ontology) — no source-attributed image reference
+- Astronomer — no source-attributed image reference
+- At-Bay — no source-attributed image reference
+- assetbird — no source-attributed image reference
+- Attini — no source-attributed image reference
+- Atech (AI hardware) — no source-attributed image reference
+- Atelier Missor — no source-attributed image reference
+- Athelas — no source-attributed image reference
+- Athletes First — no source-attributed image reference
+- Athlytic — no source-attributed image reference
+- Athos — no source-attributed image reference
+- Atlantic Money — no source-attributed image reference
+- Atlar — no source-attributed image reference
+- Atlas (Atlas Motion) — no source-attributed image reference
+- Atlys — no source-attributed image reference
+- Atmanity — no source-attributed image reference
+- Atmo (AI weather forecasting) — no source-attributed image reference
+- Ato (AI companion device) — no source-attributed image reference
+- AtoB — no source-attributed image reference
+- Atollogy — no source-attributed image reference
+- Atom Computing — no source-attributed image reference
+- Atom Limbs — no source-attributed image reference
+- AtomBeam Technologies — no source-attributed image reference
+- Atomic (Atomic Supply) — no source-attributed image reference
+- Atorie — no source-attributed image reference
+- Atria Health and Research Institute — no source-attributed image reference
+- Atrix AI — no source-attributed image reference
+- AttackIQ — no source-attributed image reference
+- Attentive — no source-attributed image reference
+- AttoTude — no source-attributed image reference
+- Auctor — no source-attributed image reference
+- Audacy (space communications) — no source-attributed image reference
+- Audeara — no source-attributed image reference
+- AUDIENCES — no source-attributed image reference
+- Audiomob — no source-attributed image reference
+- Audioread — no source-attributed image reference
+- Audius (music streaming) — no source-attributed image reference
+- Audos — no source-attributed image reference
+- Augmedix — no source-attributed image reference
+- Augment (logistics) — no source-attributed image reference
+- Augment Code — no source-attributed image reference
+- Augmentir — no source-attributed image reference
+- Augmodo — no source-attributed image reference
+- Augury — no source-attributed image reference
+- August (legal AI) — no source-attributed image reference
+- August AI — no source-attributed image reference
+- August Health — no source-attributed image reference
+- Augustus — no source-attributed image reference
+- Aumsat Technologies — no source-attributed image reference
+- AURA AERO — no source-attributed image reference
+- Aura Network — no source-attributed image reference
+- Aura Vision — no source-attributed image reference
+- Aurelius Systems — no source-attributed image reference
+- Aurigami — no source-attributed image reference
+- aurio — no source-attributed image reference
+- Auris Health — no source-attributed image reference
+- Auris Tech — no source-attributed image reference
+- Aurora Solar — no source-attributed image reference
+- Aurora Innovation — no source-attributed image reference
+- auryx — no source-attributed image reference
+- Auth0 — no source-attributed image reference
+- Authy — no source-attributed image reference
+- AuthZed — no source-attributed image reference
+- Autoverse Studios — no source-attributed image reference
+- AutoFi — no source-attributed image reference
+- Autograph — no source-attributed image reference
+- Autolus Therapeutics — no source-attributed image reference
+- Automata — no source-attributed image reference
+- Automatic Labs, Inc — no source-attributed image reference
+- Automaton (RADAR) — no source-attributed image reference
+- autone — no source-attributed image reference
+- Autonomous Minds — no source-attributed image reference
+- Autonomys Network — no source-attributed image reference
+- AutoPricer — no source-attributed image reference
+- Autoscience Institute — no source-attributed image reference
+- Autumn — no source-attributed image reference
+- Autumn Adeigbo — no source-attributed image reference
+- Auxilius.ai — no source-attributed image reference
+- auxmoney — no source-attributed image reference
+- Avails Medical — no source-attributed image reference
+- Avalanche (Ava Labs) — no source-attributed image reference
+- Avalanche Energy — no source-attributed image reference
+- Avalon Corp — no source-attributed image reference
+- Avalow — no source-attributed image reference
+- Avamar — no source-attributed image reference
+- Avant-garde Health — no source-attributed image reference
+- Avantis — no source-attributed image reference
+- Avarra — no source-attributed image reference
+- Aven — no source-attributed image reference
+- Aveni — no source-attributed image reference
+- Aventus (Aventus Platform) — no source-attributed image reference
+- Avere Systems — no source-attributed image reference
+- AVES Reality — no source-attributed image reference
+- Avi Medical — no source-attributed image reference
+- Avi Networks — no source-attributed image reference
+- Aviary Health — no source-attributed image reference
+- Aviate — no source-attributed image reference
+- Aviatrix — no source-attributed image reference
+- AvidXchange — no source-attributed image reference
+- Aviva (Aviva Crédito) — no source-attributed image reference
+- Avoca — no source-attributed image reference
+- Avocado Guild — no source-attributed image reference
+- AVVISTA — no source-attributed image reference
+- AWA Studios — no source-attributed image reference
+- Awardco — no source-attributed image reference
+- Away — no source-attributed image reference
+- Axelar — no source-attributed image reference
+- Axial — no source-attributed image reference
+- Sky Mavis — no source-attributed image reference
+- Axilon — no source-attributed image reference
+- Axiom AI — no source-attributed image reference
+- Axiom Exergy — no source-attributed image reference
+- Axion (Axion Ray) — no source-attributed image reference
+- Axios — no source-attributed image reference
+- AxisNow — no source-attributed image reference
+- Axitech — no source-attributed image reference
+- axiTrust — no source-attributed image reference
+- Axle Health — no source-attributed image reference
+- Axo Neurotech — no source-attributed image reference
+- Axon (Axon Labs) — no source-attributed image reference
+- Axoni — no source-attributed image reference
+- Axonius — no source-attributed image reference
+- Ayasdi — no source-attributed image reference
+- Ayoh Foods — no source-attributed image reference
+- Ayr Energy — no source-attributed image reference
+- Azra Games — no source-attributed image reference
+- Aztec Network — no source-attributed image reference
+- B-clipse — no source-attributed image reference
+- B12 — no source-attributed image reference
+- B3 (Base) — no source-attributed image reference
+- Baarzo — no source-attributed image reference
+- Baba (Medicare care advocacy) — no source-attributed image reference
+- Babbel — no source-attributed image reference
+- babelforce — no source-attributed image reference
+- Babylon (Babylon Labs) — no source-attributed image reference
+- BabyNoggin — no source-attributed image reference
+- BabyQuip — no source-attributed image reference
+- Back Market — no source-attributed image reference
+- Backbone (Backbone Labs) — no source-attributed image reference
+- BackChannel — no source-attributed image reference
+- BackEngine — no source-attributed image reference
+- Backflip AI — no source-attributed image reference
+- Backpack (Backpack Exchange) — no source-attributed image reference
+- Backstory — no source-attributed image reference
+- Badger Maps — no source-attributed image reference
+- Balance (B2B payments) — no source-attributed image reference
+- Balanced (Balanced Payments) — no source-attributed image reference
+- Ballers Bridge — no source-attributed image reference
+- BallerTV — no source-attributed image reference
+- Balsa — no source-attributed image reference
+- Bamboo DCM — no source-attributed image reference
+- BAND (band.ai) — no source-attributed image reference
+- Bandana — no source-attributed image reference
+- Bankuish — no source-attributed image reference
+- Bannerman — no source-attributed image reference
+- Bansho — no source-attributed image reference
+- Banyan Security — no source-attributed image reference
+- Bare (funeral services) — no source-attributed image reference
+- Barefoot Networks — no source-attributed image reference
+- Barinthus Biotherapeutics — no source-attributed image reference
+- BARK — no source-attributed image reference
+- Barkbus — no source-attributed image reference
+- Basalt (Basalt AI) — no source-attributed image reference
+- Base Power — no source-attributed image reference
+- Basecamp Research — no source-attributed image reference
+- Based (BasedApp) — no source-attributed image reference
+- Baserow — no source-attributed image reference
+- Bash.gg — no source-attributed image reference
+- Basis (stablecoin) — no source-attributed image reference
+- Bastion (stablecoin infrastructure) — no source-attributed image reference
+- Baton (logistics) — no source-attributed image reference
+- Baton AI — no source-attributed image reference
+- Battlebound — no source-attributed image reference
+- Battlesnake — no source-attributed image reference
+- BaubleBar — no source-attributed image reference
+- Bayesian Health — no source-attributed image reference
+- Meldium (BBA Inc) — no source-attributed image reference
+- BBN Technologies — no source-attributed image reference
+- BridgeBio Oncology Therapeutics — no source-attributed image reference
+- Beacon Biosignals — no source-attributed image reference
+- Beacon Photonics — no source-attributed image reference
+- Beacons.ai — no source-attributed image reference
+- Beam Therapeutics — no source-attributed image reference
+- Beaming Health — no source-attributed image reference
+- Beautiful.ai — no source-attributed image reference
+- Bebop (enterprise platform) — no source-attributed image reference
+- Because (personal care brand) — no source-attributed image reference
+- BeConfident — no source-attributed image reference
+- Beddr — no source-attributed image reference
+- Bedrock Robotics — no source-attributed image reference
+- Beeble — no source-attributed image reference
+- BeeHero — no source-attributed image reference
+- beehiiv — no source-attributed image reference
+- Beek — no source-attributed image reference
+- Behance — no source-attributed image reference
+- Behavox — no source-attributed image reference
+- Believer — no source-attributed image reference
+- Bell Biosystems — no source-attributed image reference
+- Belli — no source-attributed image reference
+- Belo — no source-attributed image reference
+- Belong (Belong Home) — no source-attributed image reference
+- BelozFi — no source-attributed image reference
+- Beltic — no source-attributed image reference
+- Beme (video-sharing app) — no source-attributed image reference
+- BEMPU Health — no source-attributed image reference
+- BenchFlow — no source-attributed image reference
+- Benchling — no source-attributed image reference
+- Benson Hill — no source-attributed image reference
+- Ber Sarai Labs — no source-attributed image reference
+- Berachain — no source-attributed image reference
+- BeReal — no source-attributed image reference
+- Berry Health — no source-attributed image reference
+- Beside — no source-attributed image reference
+- Bestow — no source-attributed image reference
+- BETA Data — no source-attributed image reference
+- Betable — no source-attributed image reference
+- BetDEX — no source-attributed image reference
+- Better Health (medical supplies) — no source-attributed image reference
+- BetterBank — no source-attributed image reference
+- BetterBrain AI — no source-attributed image reference
+- Betterleap — no source-attributed image reference
+- BetterUp — no source-attributed image reference
+- Betty Labs — no source-attributed image reference
+- Beu — no source-attributed image reference
+- Bevel (health app) — no source-attributed image reference
+- Beyond Odds Technologies — no source-attributed image reference
+- BeyondTrucks — no source-attributed image reference
+- Bezi — no source-attributed image reference
+- Bhanzu — no source-attributed image reference
+- BharatPe — no source-attributed image reference
+- BibliU — no source-attributed image reference
+- Biconomy — no source-attributed image reference
+- Big Distraction Co. — no source-attributed image reference
+- Big Health — no source-attributed image reference
+- Big Sur AI — no source-attributed image reference
+- BigCommerce — no source-attributed image reference
+- Bigger Games — no source-attributed image reference
+- BigHat Biosciences — no source-attributed image reference
+- Bigscreen — no source-attributed image reference
+- Bikky — no source-attributed image reference
+- Billie (B2B BNPL) — no source-attributed image reference
+- Billion Hearts — no source-attributed image reference
+- Billy Bets — no source-attributed image reference
+- Bilt Rewards — no source-attributed image reference
+- Binaris — no source-attributed image reference
+- Binary Korea — no source-attributed image reference
+- Bindwell — no source-attributed image reference
+- BioAge Labs — no source-attributed image reference
+- BioCaptiva — no source-attributed image reference
+- BioCatch — no source-attributed image reference
+- Biodock — no source-attributed image reference
+- Bioliberty — no source-attributed image reference
+- biomodal — no source-attributed image reference
+- Biophoundry — no source-attributed image reference
+- Bioptimus — no source-attributed image reference
+- BioSerenity — no source-attributed image reference
+- Bioz — no source-attributed image reference
+- Birchal — no source-attributed image reference
+- Birchbox — no source-attributed image reference
+- Birches Health — no source-attributed image reference
+- Bird Global — no source-attributed image reference
+- Bird Buddy — no source-attributed image reference
+- Birdie — no source-attributed image reference
+- Birdies — no source-attributed image reference
+- Birdstop — no source-attributed image reference
+- BIT ODD — no source-attributed image reference
+- BitBull Capital — no source-attributed image reference
+- Bitcasa — no source-attributed image reference
+- BitClout — no source-attributed image reference
+- Bitmain — no source-attributed image reference
+- Bitnomial — no source-attributed image reference
+- BitPay — no source-attributed image reference
+- Bitrig — no source-attributed image reference
+- bitsCrunch — no source-attributed image reference
+- Bitski — no source-attributed image reference
+- Bitso — no source-attributed image reference
+- Bitte — no source-attributed image reference
+- Bitterroot Bio — no source-attributed image reference
+- Bitwise Asset Management — no source-attributed image reference
+- BitYota — no source-attributed image reference
+- Bizible — no source-attributed image reference
+- BlaBlaCar — no source-attributed image reference
+- Black Bull Biochar — no source-attributed image reference
+- Black Duck Software — no source-attributed image reference
+- Black Forest Labs — no source-attributed image reference
+- Black Goblin — no source-attributed image reference
+- Black Ore Technologies — no source-attributed image reference
+- Blackford Analysis — no source-attributed image reference
+- BlackLake Technology — no source-attributed image reference
+- Blackletter — no source-attributed image reference
+- Blacksmith — no source-attributed image reference
+- Black SMS — no source-attributed image reference
+- BlackThorn Therapeutics — no source-attributed image reference
+- Blackwall — no source-attributed image reference
+- Blackwing — no source-attributed image reference
+- Blade Air Mobility — no source-attributed image reference
+- Blaise — no source-attributed image reference
+- Blameless — no source-attributed image reference
+- Blank Street — no source-attributed image reference
+- Blanket — no source-attributed image reference
+- Blavity — no source-attributed image reference
+- Blend Labs — no source-attributed image reference
+- Blendoor — no source-attributed image reference
+- Blidz — no source-attributed image reference
+- Blink Health — no source-attributed image reference
+- Blobtown — no source-attributed image reference
+- Block Renovation — no source-attributed image reference
+- Block Earner — no source-attributed image reference
+- Block Green — no source-attributed image reference
+- Blockaid — no source-attributed image reference
+- Blockchain.com — no source-attributed image reference
+- Blockdaemon — no source-attributed image reference
+- Blocknative — no source-attributed image reference
+- BlockOdyssey — no source-attributed image reference
+- Blockrize — no source-attributed image reference
+- Blockspring — no source-attributed image reference
+- BlockTower Capital — no source-attributed image reference
+- Blockworks — no source-attributed image reference
+- BlocPower — no source-attributed image reference
+- Bloglovin' — no source-attributed image reference
+- Bloom (teen investing) — no source-attributed image reference
+- Bloom Credit — no source-attributed image reference
+- Bloom Farms — no source-attributed image reference
+- Bloom Institute of Technology — no source-attributed image reference
+- Bloom & Wild — no source-attributed image reference
+- BloomNation — no source-attributed image reference
+- Bloomreach — no source-attributed image reference
+- Bloomscape — no source-attributed image reference
+- BloomThat — no source-attributed image reference
+- Blooper AI — no source-attributed image reference
+- Blox (real estate AI) — no source-attributed image reference
+- bloXroute — no source-attributed image reference
+- Blue Bottle Coffee — no source-attributed image reference
+- Blue J — no source-attributed image reference
+- Blue Nile — no source-attributed image reference
+- Blue Vision Labs — no source-attributed image reference
+- Blue Water Autonomy — no source-attributed image reference
+- Blueberry (agentic marketer) — no source-attributed image reference
+- Bluebirds — no source-attributed image reference
+- Bluebox Security — no source-attributed image reference
+- Bluecore Energy — no source-attributed image reference
+- Bluecrew — no source-attributed image reference
+- Bluefin Labs — no source-attributed image reference
+- BlueKnight — no source-attributed image reference
+- BlueLabs — no source-attributed image reference
+- Bluepha — no source-attributed image reference
+- Blueprint Finance — no source-attributed image reference
+- Blueprint.io — no source-attributed image reference
+- BlueStacks — no source-attributed image reference
+- Bluevine — no source-attributed image reference
+- BlueVoyant — no source-attributed image reference
+- Blume — no source-attributed image reference
+- Blunetic — no source-attributed image reference
+- BMSer Technology — no source-attributed image reference
+- Boardwalk — no source-attributed image reference
+- BOB (Build on Bitcoin) — no source-attributed image reference
+- Bobsled — no source-attributed image reference
+- Bobyard — no source-attributed image reference
+- Bocada — no source-attributed image reference
+- Bodygram — no source-attributed image reference
+- BoilingData — no source-attributed image reference
+- Boku — no source-attributed image reference
+- Bold (healthy aging) — no source-attributed image reference
+- Bolna — no source-attributed image reference
+- Bolt Financial — no source-attributed image reference
+- BOLTX — no source-attributed image reference
+- Boltz — no source-attributed image reference
+- Bondaval — no source-attributed image reference
+- Bonfire (web3 creator platform) — no source-attributed image reference
+- Bonfire Studios — no source-attributed image reference
+- Bonnet — no source-attributed image reference
+- Bonobos — no source-attributed image reference
+- Bookkeep — no source-attributed image reference
+- Boom Supersonic — no source-attributed image reference
+- Boom Fantasy — no source-attributed image reference
+- Boondoggle AI — no source-attributed image reference
+- Boosted Boards — no source-attributed image reference
+- Booster Fuels — no source-attributed image reference
+- Bop.fm — no source-attributed image reference
+- Border0 — no source-attributed image reference
+- Botto — no source-attributed image reference
+- Boulevard — no source-attributed image reference
+- Bounce (luggage storage) — no source-attributed image reference
+- Bounti — no source-attributed image reference
+- Bowery Valuation — no source-attributed image reference
+- Box — no source-attributed image reference
+- Boxbot — no source-attributed image reference
+- Boxee — no source-attributed image reference
+- Boxtree — no source-attributed image reference
+- Bracket Computing — no source-attributed image reference
+- Bracket.Game — no source-attributed image reference
+- Braid Social — no source-attributed image reference
+- Brain.fm — no source-attributed image reference
+- Brainiac — no source-attributed image reference
+- Brainly — no source-attributed image reference
+- BrainTripping — no source-attributed image reference
+- Braintrust Data — no source-attributed image reference
+- Brami — no source-attributed image reference
+- Branch — no source-attributed image reference
+- Branch International — no source-attributed image reference
+- Branch Media — no source-attributed image reference
+- Brave — no source-attributed image reference
+- Brave Health — no source-attributed image reference
+- Braveheart Bio — no source-attributed image reference
+- Braze — no source-attributed image reference
+- Brazen — no source-attributed image reference
+- Breaking Change — no source-attributed image reference
+- Breakr — no source-attributed image reference
+- Breather — no source-attributed image reference
+- Sovrun — no source-attributed image reference
+- Breef — no source-attributed image reference
+- Bretton AI — no source-attributed image reference
+- Brevard — no source-attributed image reference
+- BrewBird — no source-attributed image reference
+- Brewster — no source-attributed image reference
+- Brex — no source-attributed image reference
+- Brico — no source-attributed image reference
+- Bridge Neurotech — no source-attributed image reference
+- BridgeHealthAI — no source-attributed image reference
+- Bridgetown Research — no source-attributed image reference
+- BrieflyAI — no source-attributed image reference
+- Bright Moments DAO — no source-attributed image reference
+- Brighter — no source-attributed image reference
+- Brightfield — no source-attributed image reference
+- BrightGo — no source-attributed image reference
+- BrightHire — no source-attributed image reference
+- BrightInsight — no source-attributed image reference
+- Brightline (pediatric behavioral health) — no source-attributed image reference
+- Brightside Health — no source-attributed image reference
+- Brigit — no source-attributed image reference
+- BrikMate — no source-attributed image reference
+- Brilliant Planet — no source-attributed image reference
+- BRINC — no source-attributed image reference
+- Brio (AI sales training) — no source-attributed image reference
+- Brit + Co — no source-attributed image reference
+- Brite Payments — no source-attributed image reference
+- BRKZ — no source-attributed image reference
+- Brocade Communications Systems — no source-attributed image reference
+- Brodie Rec League — no source-attributed image reference
+- Bromium — no source-attributed image reference
+- Brown Girl Magazine — no source-attributed image reference
+- Browser Use — no source-attributed image reference
+- Bruukki — no source-attributed image reference
+- Brydge (Web3) — no source-attributed image reference
+- Brydge AI — no source-attributed image reference
+- BRYTER — no source-attributed image reference
+- BSX — no source-attributed image reference
+- BTCC — no source-attributed image reference
+- Bucket — no source-attributed image reference
+- Budbreak Innovations — no source-attributed image reference
+- Budgie Health — no source-attributed image reference
+- Buena — no source-attributed image reference
+- BufferBox — no source-attributed image reference
+- Bug Labs — no source-attributed image reference
+- Bugsnag — no source-attributed image reference
+- BuildingConnected — no source-attributed image reference
+- Buildkite — no source-attributed image reference
+- BuildOps — no source-attributed image reference
+- Buildots — no source-attributed image reference
+- buildspace — no source-attributed image reference
+- BuildZoom — no source-attributed image reference
+- Built Technologies — no source-attributed image reference
+- Built AI — no source-attributed image reference
+- Bump Technologies — no source-attributed image reference
+- Buoyant — no source-attributed image reference
+- Burbuxa — no source-attributed image reference
+- Burst (FSA/HSA platform) — no source-attributed image reference
+- Bustle Digital Group — no source-attributed image reference
+- Butter Insurance — no source-attributed image reference
+- Butter Systems — no source-attributed image reference
+- Button — no source-attributed image reference
+- Button Labs — no source-attributed image reference
+- Buuteeq — no source-attributed image reference
+- Buywander — no source-attributed image reference
+- BuzzFeed — no source-attributed image reference
+- BuzzTrail — no source-attributed image reference
+- BYJU'S — no source-attributed image reference
+- bZx — no source-attributed image reference
+- C TWO — no source-attributed image reference
+- C14 — no source-attributed image reference
+- C2FO — no source-attributed image reference
+- Cabana — no source-attributed image reference
+- CacheCash — no source-attributed image reference
+- Cacheflow — no source-attributed image reference
+- Cachet — no source-attributed image reference
+- Cactus (commercial real estate AI) — no source-attributed image reference
+- Cadana — no source-attributed image reference
+- Cadence (healthcare) — no source-attributed image reference
+- Cadre — no source-attributed image reference
+- Caffeine — no source-attributed image reference
+- Cala Health — no source-attributed image reference
+- Caladan Bio — no source-attributed image reference
+- Calder — no source-attributed image reference
+- California Forever — no source-attributed image reference
+- Calista Technologies — no source-attributed image reference
+- Caliza — no source-attributed image reference
+- Calm — no source-attributed image reference
+- Calven — no source-attributed image reference
+- Camber (scientific computing) — no source-attributed image reference
+- Cambio AI — no source-attributed image reference
+- Cambium — no source-attributed image reference
+- Cambly — no source-attributed image reference
+- Cambridge Mobile Telematics — no source-attributed image reference
+- Cameo — no source-attributed image reference
+- Camley — no source-attributed image reference
+- CAMP — no source-attributed image reference
+- CAMP4 Therapeutics — no source-attributed image reference
+- Campus — no source-attributed image reference
+- Camu (tax automation) — no source-attributed image reference
+- Canal — no source-attributed image reference
+- Candid Hospitality — no source-attributed image reference
+- Candid Health — no source-attributed image reference
+- Candis — no source-attributed image reference
+- Canopy Care — no source-attributed image reference
+- Canopy Labs (digital humans) — no source-attributed image reference
+- Cantina — no source-attributed image reference
+- Canto Reality — no source-attributed image reference
+- Canvas Networks — no source-attributed image reference
+- Capa (cross-border payments) — no source-attributed image reference
+- Capably — no source-attributed image reference
+- Capbase — no source-attributed image reference
+- Cape — no source-attributed image reference
+- Capella Space — no source-attributed image reference
+- CapExpert — no source-attributed image reference
+- Capital.xyz — no source-attributed image reference
+- Capitalize.io — no source-attributed image reference
+- Capitol AI — no source-attributed image reference
+- Capitolis — no source-attributed image reference
+- Caplight — no source-attributed image reference
+- Capriza — no source-attributed image reference
+- Mirage (AI video) — no source-attributed image reference
+- CaptivateIQ — no source-attributed image reference
+- Caraway Health — no source-attributed image reference
+- CarBirds — no source-attributed image reference
+- Carbon — no source-attributed image reference
+- Carbonated — no source-attributed image reference
+- Carda Health — no source-attributed image reference
+- Cardiogram — no source-attributed image reference
+- Cardly — no source-attributed image reference
+- Cardurion Pharmaceuticals — no source-attributed image reference
+- CareBridge — no source-attributed image reference
+- Carecode — no source-attributed image reference
+- Career Karma — no source-attributed image reference
+- CareLineLive — no source-attributed image reference
+- Caretaker — no source-attributed image reference
+- cargo.one — no source-attributed image reference
+- Carma — no source-attributed image reference
+- CARMERA — no source-attributed image reference
+- Carnival Mobile — no source-attributed image reference
+- Carrick Therapeutics — no source-attributed image reference
+- Carry1st — no source-attributed image reference
+- Cartesia — no source-attributed image reference
+- Cartography Biosciences — no source-attributed image reference
+- Cartwheel Care — no source-attributed image reference
+- Casa (bitcoin self-custody) — no source-attributed image reference
+- Casa Technologies — no source-attributed image reference
+- Casai — no source-attributed image reference
+- Casap — no source-attributed image reference
+- CasaPay — no source-attributed image reference
+- Cascade (neo-brokerage) — no source-attributed image reference
+- Casetext — no source-attributed image reference
+- Cashmere Finance — no source-attributed image reference
+- Cask Data — no source-attributed image reference
+- Casper Sleep — no source-attributed image reference
+- Castelion — no source-attributed image reference
+- Castle (account security) — no source-attributed image reference
+- Castlepoint Systems — no source-attributed image reference
+- Catalog (B2B commerce) — no source-attributed image reference
+- Catalys — no source-attributed image reference
+- Catalyx Space — no source-attributed image reference
+- Catch Social — no source-attributed image reference
+- Catchpoint — no source-attributed image reference
+- Category Labs — no source-attributed image reference
+- Catena Labs — no source-attributed image reference
+- Cato Networks — no source-attributed image reference
+- Causal — no source-attributed image reference
+- Causalus — no source-attributed image reference
+- Causaly — no source-attributed image reference
+- Cavalla — no source-attributed image reference
+- Caviar — no source-attributed image reference
+- Cazena — no source-attributed image reference
+- Cazoo — no source-attributed image reference
+- Cedalio — no source-attributed image reference
+- Cedar (healthcare payments) — no source-attributed image reference
+- Cedexis — no source-attributed image reference
+- Cega (DeFi derivatives) — no source-attributed image reference
+- Celequest — no source-attributed image reference
+- Celestia — no source-attributed image reference
+- Cellanome — no source-attributed image reference
+- Cellares — no source-attributed image reference
+- Cellino — no source-attributed image reference
+- Cellular Intelligence — no source-attributed image reference
+- Celo — no source-attributed image reference
+- Celona — no source-attributed image reference
+- Celsius Therapeutics — no source-attributed image reference
+- Celtra — no source-attributed image reference
+- Census (reverse ETL) — no source-attributed image reference
+- Censys — no source-attributed image reference
+- Centricity WealthTech — no source-attributed image reference
+- Centrifuge — no source-attributed image reference
+- Ceramic Network — no source-attributed image reference
+- Cerebras Systems — no source-attributed image reference
+- Cerenion — no source-attributed image reference
+- Cerevance — no source-attributed image reference
+- CertiK — no source-attributed image reference
+- Certora — no source-attributed image reference
+- CFO.ai — no source-attributed image reference
+- Chai Discovery — no source-attributed image reference
+- Chaima — no source-attributed image reference
+- Chainalysis — no source-attributed image reference
+- Chainflip — no source-attributed image reference
+- Chainguard — no source-attributed image reference
+- ChainPatrol — no source-attributed image reference
+- Chamber (private key security) — no source-attributed image reference
+- Change.org — no source-attributed image reference
+- CHAOS Industries — no source-attributed image reference
+- Chaos Labs — no source-attributed image reference
+- Character.AI — no source-attributed image reference
+- Chargebee — no source-attributed image reference
+- Chariot Defense — no source-attributed image reference
+- Charm Finance (DeFi) — no source-attributed image reference
+- Charta Health — no source-attributed image reference
+- Chartbeat — no source-attributed image reference
+- ChartHop — no source-attributed image reference
+- Chatdesk — no source-attributed image reference
+- Chatitive — no source-attributed image reference
+- Chatous — no source-attributed image reference
+- Check — no source-attributed image reference
+- Checkout 51 — no source-attributed image reference
+- Checkr — no source-attributed image reference
+- Cheddar (news network) — no source-attributed image reference
+- Cheers (credit builder) — no source-attributed image reference
+- Chemist2U — no source-attributed image reference
+- Chestnut (insurance distribution) — no source-attributed image reference
+- Chia Network — no source-attributed image reference
+- Chime — no source-attributed image reference
+- CHIP Professionals — no source-attributed image reference
+- Chipper Cash — no source-attributed image reference
+- Choiz — no source-attributed image reference
+- Chorus Training — no source-attributed image reference
+- Chowbus — no source-attributed image reference
+- Chromatic — no source-attributed image reference
+- Chronosphere — no source-attributed image reference
+- Chubbies — no source-attributed image reference
+- ChurchSpace — no source-attributed image reference
+- Chute — no source-attributed image reference
+- Cider — no source-attributed image reference
+- Ciena — no source-attributed image reference
+- Ciety — no source-attributed image reference
+- Ciitizen — no source-attributed image reference
+- CipherCloud — no source-attributed image reference
+- Ciphero — no source-attributed image reference
+- CipherOwl — no source-attributed image reference
+- CipherStash — no source-attributed image reference
+- Circa News — no source-attributed image reference
+- CircleCI — no source-attributed image reference
+- CircleUp — no source-attributed image reference
+- CircuitHub — no source-attributed image reference
+- CircuitLab — no source-attributed image reference
+- Circular (tech subscription) — no source-attributed image reference
+- Ciridae — no source-attributed image reference
+- Citadel Defense — no source-attributed image reference
+- Citizen (public safety app) — no source-attributed image reference
+- Cityblock Health — no source-attributed image reference
+- Civitai — no source-attributed image reference
+- Clad — no source-attributed image reference
+- Clad Insurance — no source-attributed image reference
+- Clari — no source-attributed image reference
+- Clarifai — no source-attributed image reference
+- Clarifeye — no source-attributed image reference
+- Clarify (autonomous CRM) — no source-attributed image reference
+- Clark (tutoring platform) — no source-attributed image reference
+- Class Companion — no source-attributed image reference
+- ClassDojo — no source-attributed image reference
+- Class Technologies (ClassEDU) — no source-attributed image reference
+- Classmates.com — no source-attributed image reference
+- ClassPass — no source-attributed image reference
+- Clay (Clay Labs) — no source-attributed image reference
+- Clayton Farms — no source-attributed image reference
+- CleanCo — no source-attributed image reference
+- Clear Gene — no source-attributed image reference
+- Clear Labs — no source-attributed image reference
+- ClearBrain — no source-attributed image reference
+- Clearco — no source-attributed image reference
+- Clearcover — no source-attributed image reference
+- ClearSlide — no source-attributed image reference
+- ClearStory Data — no source-attributed image reference
+- Clementine (AI games) — no source-attributed image reference
+- Clerk — no source-attributed image reference
+- Clever — no source-attributed image reference
+- Clever Care Health Plan — no source-attributed image reference
+- Clickable — no source-attributed image reference
+- ClickHouse — no source-attributed image reference
+- ClickUp — no source-attributed image reference
+- Climate X — no source-attributed image reference
+- Climatic — no source-attributed image reference
+- Clinkle — no source-attributed image reference
+- Clipboard (web clipping service) — no source-attributed image reference
+- CliQr Technologies — no source-attributed image reference
+- Clock & Cloud — no source-attributed image reference
+- Clockwork Labs — no source-attributed image reference
+- Close Easy — no source-attributed image reference
+- Closing Theory Studios — no source-attributed image reference
+- CloudBees — no source-attributed image reference
+- Cloudburst Technologies — no source-attributed image reference
+- CloudCoreo — no source-attributed image reference
+- Cloudera — no source-attributed image reference
+- CloudHealth — no source-attributed image reference
+- CloudTrucks — no source-attributed image reference
+- Clova (AI creative studio) — no source-attributed image reference
+- Clover Health — no source-attributed image reference
+- Clover Network — no source-attributed image reference
+- Clozd — no source-attributed image reference
+- CLST — no source-attributed image reference
+- Clubhouse — no source-attributed image reference
+- Clubs Poker — no source-attributed image reference
+- Clue — no source-attributed image reference
+- Clumio — no source-attributed image reference
+- Cluso — no source-attributed image reference
+- Fluid (formerly Clusy Inc.) — no source-attributed image reference
+- Clutch (credit-union fintech) — no source-attributed image reference
+- Clutter — no source-attributed image reference
+- Cmd — no source-attributed image reference
+- Co:Create — no source-attributed image reference
+- Coachendo — no source-attributed image reference
+- Coactive AI — no source-attributed image reference
+- Coalition — no source-attributed image reference
+- Coast (fleet payments) — no source-attributed image reference
+- Cobblestone Labs — no source-attributed image reference
+- Cobl — no source-attributed image reference
+- Cockroach Labs — no source-attributed image reference
+- Coco and Breezy — no source-attributed image reference
+- Cocoon — no source-attributed image reference
+- Coda — no source-attributed image reference
+- Codat — no source-attributed image reference
+- Code Climate — no source-attributed image reference
+- Codecademy — no source-attributed image reference
+- CodeCombat — no source-attributed image reference
+- Codefresh — no source-attributed image reference
+- CodeSignal — no source-attributed image reference
+- Code States — no source-attributed image reference
+- Codex — no source-attributed image reference
+- Codi — no source-attributed image reference
+- Codified — no source-attributed image reference
+- Cofactory — no source-attributed image reference
+- CoFiX — no source-attributed image reference
+- Cognosys — no source-attributed image reference
+- Cohere — no source-attributed image reference
+- Cohesity — no source-attributed image reference
+- Coho Data — no source-attributed image reference
+- Cohort — no source-attributed image reference
+- Coily — no source-attributed image reference
+- Coin Metrics — no source-attributed image reference
+- Coin98 — no source-attributed image reference
+- CoinDCX — no source-attributed image reference
+- Coinfeeds — no source-attributed image reference
+- Coinflow — no source-attributed image reference
+- Coinmine — no source-attributed image reference
+- CoinSwitch — no source-attributed image reference
+- CoinTracker — no source-attributed image reference
+- Collaborate.com — no source-attributed image reference
+- Collections Labs — no source-attributed image reference
+- Collective.work — no source-attributed image reference
+- Collective Health — no source-attributed image reference
+- Collective Retreats — no source-attributed image reference
+- Collectly — no source-attributed image reference
+- College Pulse — no source-attributed image reference
+- Collibra — no source-attributed image reference
+- Colossus — no source-attributed image reference
+- Comanche Biopharma — no source-attributed image reference
+- Comeet — no source-attributed image reference
+- Comento — no source-attributed image reference
+- Comfy Workflows — no source-attributed image reference
+- comma.ai — no source-attributed image reference
+- Command Zero — no source-attributed image reference
+- CommandK — no source-attributed image reference
+- CommerceIQ — no source-attributed image reference
+- Common — no source-attributed image reference
+- Common Room — no source-attributed image reference
+- Common Sense Machines — no source-attributed image reference
+- Commonwealth — no source-attributed image reference
+- Communion — no source-attributed image reference
+- Community Gaming — no source-attributed image reference
+- Community Labs — no source-attributed image reference
+- Companion (dog training) — no source-attributed image reference
+- Compass Reg — no source-attributed image reference
+- Compass Therapeutics — no source-attributed image reference
+- Complex Polygon — no source-attributed image reference
+- CompliMind — no source-attributed image reference
+- ComplyAdvantage — no source-attributed image reference
+- Complyance — no source-attributed image reference
+- Compose (database platform) — no source-attributed image reference
+- Composo — no source-attributed image reference
+- Compound (DeFi protocol) — no source-attributed image reference
+- Comprehend Systems — no source-attributed image reference
+- Compular — no source-attributed image reference
+- comstruct — no source-attributed image reference
+- Concurrence — no source-attributed image reference
+- Conduct — no source-attributed image reference
+- ConductorAI — no source-attributed image reference
+- Conduit — no source-attributed image reference
+- Conduit Tech — no source-attributed image reference
+- Confida — no source-attributed image reference
+- Confide — no source-attributed image reference
+- ConfigAI — no source-attributed image reference
+- ConfigHub — no source-attributed image reference
+- Conflixis — no source-attributed image reference
+- Confluent — no source-attributed image reference
+- Confluera — no source-attributed image reference
+- Connax — no source-attributed image reference
+- Connectiva Systems — no source-attributed image reference
+- Everclear (formerly Connext) — no source-attributed image reference
+- Consensys — no source-attributed image reference
+- Constance Therapeutics — no source-attributed image reference
+- Constructor — no source-attributed image reference
+- Contactually — no source-attributed image reference
+- Contentful — no source-attributed image reference
+- Context.ai — no source-attributed image reference
+- Continua — no source-attributed image reference
+- Contraline — no source-attributed image reference
+- Control4 — no source-attributed image reference
+- Convercent — no source-attributed image reference
+- Convex — no source-attributed image reference
+- Convey (AI teammates) — no source-attributed image reference
+- Cool Planet Energy Systems — no source-attributed image reference
+- Coop Records — no source-attributed image reference
+- Coplay — no source-attributed image reference
+- Copper (CRM) — no source-attributed image reference
+- Coram AI — no source-attributed image reference
+- Cord (collaboration platform) — no source-attributed image reference
+- Cord Project — no source-attributed image reference
+- Corduro — no source-attributed image reference
+- Core Loop — no source-attributed image reference
+- CoreOS — no source-attributed image reference
+- Corrily — no source-attributed image reference
+- Cortea — no source-attributed image reference
+- Cortexa — no source-attributed image reference
+- Cortisonic — no source-attributed image reference
+- Corvus AI — no source-attributed image reference
+- Cosmart — no source-attributed image reference
+- Cosmos (visual discovery platform) — no source-attributed image reference
+- Cosmos (blockchain network) — no source-attributed image reference
+- Cota Robotics — no source-attributed image reference
+- Cotool — no source-attributed image reference
+- Cotopaxi — no source-attributed image reference
+- Counsel Health — no source-attributed image reference
+- Couple — no source-attributed image reference
+- Coupleness — no source-attributed image reference
+- Courier — no source-attributed image reference
+- Covalent — no source-attributed image reference
+- Covalent Networks — no source-attributed image reference
+- Covariant — no source-attributed image reference
+- Covenant — no source-attributed image reference
+- CovenantIQ — no source-attributed image reference
+- Cover — no source-attributed image reference
+- Cover Genius — no source-attributed image reference
+- Covera Health — no source-attributed image reference
+- Coverbase — no source-attributed image reference
+- Coverstar — no source-attributed image reference
+- CoverWallet — no source-attributed image reference
+- Covestor — no source-attributed image reference
+- Coviu — no source-attributed image reference
+- Cowboy — no source-attributed image reference
+- Cowboy Space Corporation — no source-attributed image reference
+- Cozy (property management) — no source-attributed image reference
+- Cozy Finance — no source-attributed image reference
+- Crabi — no source-attributed image reference
+- Cradle — no source-attributed image reference
+- Craftsvilla — no source-attributed image reference
+- Crash Override — no source-attributed image reference
+- Crater Studios — no source-attributed image reference
+- CREATE Medicines — no source-attributed image reference
+- Createra — no source-attributed image reference
+- Creatio — no source-attributed image reference
+- Creative Juice — no source-attributed image reference
+- CreativeLive — no source-attributed image reference
+- CreatorDAO — no source-attributed image reference
+- Crediflow AI — no source-attributed image reference
+- Credit Benchmark — no source-attributed image reference
+- Credit Karma — no source-attributed image reference
+- CreditBook — no source-attributed image reference
+- Creditop — no source-attributed image reference
+- Credora — no source-attributed image reference
+- Credyt — no source-attributed image reference
+- Cresta — no source-attributed image reference
+- Crew (recruiting CRM) — no source-attributed image reference
+- Crewpoint — no source-attributed image reference
+- Crews by CORE — no source-attributed image reference
+- Crexi — no source-attributed image reference
+- Cribl — no source-attributed image reference
+- Criteo — no source-attributed image reference
+- Cross River Bank — no source-attributed image reference
+- Crossbeam — no source-attributed image reference
+- Crossing Minds — no source-attributed image reference
+- Crossmint — no source-attributed image reference
+- Crosswire (identity security) — no source-attributed image reference
+- CrowdAmp — no source-attributed image reference
+- Crowd Cow — no source-attributed image reference
+- Crowdery — no source-attributed image reference
+- CrowdMed — no source-attributed image reference
+- CrowdMob — no source-attributed image reference
+- CrowdRise — no source-attributed image reference
+- CrowdTangle — no source-attributed image reference
+- Cruise (self-driving) — no source-attributed image reference
+- Crusoe Energy — no source-attributed image reference
+- Crux (clean energy capital platform) — no source-attributed image reference
+- Crypto Tax (DoubleXSoft) — no source-attributed image reference
+- Cryptohunt (crypto education platform) — no source-attributed image reference
+- CryptoQuant — no source-attributed image reference
+- Crypto Tax Calculator (Australian crypto tax software) — no source-attributed image reference
+- Cryptoys — no source-attributed image reference
+- Crypt TV — no source-attributed image reference
+- CTRL-labs — no source-attributed image reference
+- Cue (formerly Greplin) — no source-attributed image reference
+- CueIn — no source-attributed image reference
+- Cuenca — no source-attributed image reference
+- Cult of the North — no source-attributed image reference
+- Culture Wireless — no source-attributed image reference
+- Cumulus Networks — no source-attributed image reference
+- CUR8 — no source-attributed image reference
+- Curie.Bio — no source-attributed image reference
+- Curio (NFT analytics) — no source-attributed image reference
+- Currencycloud — no source-attributed image reference
+- Current (fintech) — no source-attributed image reference
+- Cursor — no source-attributed image reference
+- Curtsy — no source-attributed image reference
+- Curv — no source-attributed image reference
+- Curve Health — no source-attributed image reference
+- Custodia Bank — no source-attributed image reference
+- Cut+Dry — no source-attributed image reference
+- Cutover — no source-attributed image reference
+- Cutr — no source-attributed image reference
+- CX2 — no source-attributed image reference
+- Cyber (formerly CyberConnect) — no source-attributed image reference
+- CyberGRX — no source-attributed image reference
+- Cyera — no source-attributed image reference
+- CYGNVS — no source-attributed image reference
+- Cymbal (live events) — no source-attributed image reference
+- Cymbal (blockchain explorer) — no source-attributed image reference
+- Cyngn — no source-attributed image reference
+- Cypher (crypto neobank) — no source-attributed image reference
+- Cypherock — no source-attributed image reference
+- Cyphort — no source-attributed image reference
+- Cypress (Cypress.io) — no source-attributed image reference
+- Cytely — no source-attributed image reference
+- D2G Oncology — no source-attributed image reference
+- D2iQ — no source-attributed image reference
+- D3 Global — no source-attributed image reference
+- Daffy — no source-attributed image reference
+- Daily (Daily.co) — no source-attributed image reference
+- Daily Harvest — no source-attributed image reference
+- Damora Therapeutics — no source-attributed image reference
+- Dandelion Energy — no source-attributed image reference
+- Dapper Labs — no source-attributed image reference
+- DarcMatter — no source-attributed image reference
+- Dare Drop — no source-attributed image reference
+- Darwin Homes — no source-attributed image reference
+- Darwinbox — no source-attributed image reference
+- Dash Radio — no source-attributed image reference
+- Dashbird — no source-attributed image reference
+- Dasient — no source-attributed image reference
+- Data Elite Services — no source-attributed image reference
+- Databricks — no source-attributed image reference
+- Datacoral — no source-attributed image reference
+- DataFleets — no source-attributed image reference
+- DataGravity — no source-attributed image reference
+- DataHub (Acryl Data) — no source-attributed image reference
+- Dataiku — no source-attributed image reference
+- Dataleap — no source-attributed image reference
+- Dataline Labs — no source-attributed image reference
+- Datanomik — no source-attributed image reference
+- Datanyze — no source-attributed image reference
+- DataPad — no source-attributed image reference
+- DataRobot — no source-attributed image reference
+- DataSnipper — no source-attributed image reference
+- DataStax — no source-attributed image reference
+- Datorama — no source-attributed image reference
+- Datos IO — no source-attributed image reference
+- Datrium — no source-attributed image reference
+- Datum (industrial AI) — no source-attributed image reference
+- Datum Source — no source-attributed image reference
+- Daydream — no source-attributed image reference
+- Daze (messaging app) — no source-attributed image reference
+- dbt Labs — no source-attributed image reference
+- Dealops — no source-attributed image reference
+- Dealpath — no source-attributed image reference
+- DeBank — no source-attributed image reference
+- Decagon — no source-attributed image reference
+- Decentraland — no source-attributed image reference
+- Decibel Therapeutics — no source-attributed image reference
+- Decide (shopping research service) — no source-attributed image reference
+- Decima2 — no source-attributed image reference
+- Decisionly — no source-attributed image reference
+- Deck — no source-attributed image reference
+- Decodable — no source-attributed image reference
+- Deel — no source-attributed image reference
+- Deep Sentinel — no source-attributed image reference
+- Deepcell — no source-attributed image reference
+- deepdots — no source-attributed image reference
+- DeepFlow (human-AI orchestration) — no source-attributed image reference
+- Deepgram — no source-attributed image reference
+- DeepL — no source-attributed image reference
+- Deeplify — no source-attributed image reference
+- DeepMap — no source-attributed image reference
+- Deepnote — no source-attributed image reference
+- DeepScribe — no source-attributed image reference
+- deepset — no source-attributed image reference
+- DeepTrust — no source-attributed image reference
+- Deeptune — no source-attributed image reference
+- Deepr — no source-attributed image reference
+- Deeto — no source-attributed image reference
+- Defense Unicorns — no source-attributed image reference
+- Deferred — no source-attributed image reference
+- Defined Networking — no source-attributed image reference
+- Definitive — no source-attributed image reference
+- Deft Robotics — no source-attributed image reference
+- Degreed — no source-attributed image reference
+- dejavu — no source-attributed image reference
+- Delicious — no source-attributed image reference
+- Delabs Games — no source-attributed image reference
+- Delighted — no source-attributed image reference
+- Deliveroo — no source-attributed image reference
+- Deliverr — no source-attributed image reference
+- Delivus — no source-attributed image reference
+- Delphia Therapeutics — no source-attributed image reference
+- Delphix — no source-attributed image reference
+- Delve Bio — no source-attributed image reference
+- Demand-Genius — no source-attributed image reference
+- Demox Labs — no source-attributed image reference
+- Denali Therapeutics — no source-attributed image reference
+- Dentio — no source-attributed image reference
+- Depict — no source-attributed image reference
+- Deputy — no source-attributed image reference
+- DerivaDEX — no source-attributed image reference
+- DermaScan — no source-attributed image reference
+- Descope — no source-attributed image reference
+- Descript — no source-attributed image reference
+- Design.com — no source-attributed image reference
+- Desktop Metal — no source-attributed image reference
+- Desmos — no source-attributed image reference
+- DeSo — no source-attributed image reference
+- Destruction Labz — no source-attributed image reference
+- Deteqt — no source-attributed image reference
+- Determined AI — no source-attributed image reference
+- /dev/agents — no source-attributed image reference
+- DevAI — no source-attributed image reference
+- Devoted Health — no source-attributed image reference
+- DevZero — no source-attributed image reference
+- Dexterity — no source-attributed image reference
+- DFINITY Foundation — no source-attributed image reference
+- DFlow — no source-attributed image reference
+- DFNS — no source-attributed image reference
+- Dgraph Labs — no source-attributed image reference
+- Decentralised Gaming Ventures — no source-attributed image reference
+- Dharma — no source-attributed image reference
+- Dia&Co — no source-attributed image reference
+- Dialog — no source-attributed image reference
+- Dialogue — no source-attributed image reference
+- Dialpad — no source-attributed image reference
+- Diem — no source-attributed image reference
+- :Different — no source-attributed image reference
+- Digg — no source-attributed image reference
+- Digit — no source-attributed image reference
+- Digital Diagnostics — no source-attributed image reference
+- Digital Metal, Inc. — no source-attributed image reference
+- Digital Surgery — no source-attributed image reference
+- DigitalOcean — no source-attributed image reference
+- Digits — no source-attributed image reference
+- DimensionalOS — no source-attributed image reference
+- DIMO — no source-attributed image reference
+- Diode (Diode Computers) — no source-attributed image reference
+- Disco (commerce media network) — no source-attributed image reference
+- Discord — no source-attributed image reference
+- Dishpatch — no source-attributed image reference
+- Dispatch (robotics) — no source-attributed image reference
+- Distance Technologies — no source-attributed image reference
+- Distelli — no source-attributed image reference
+- Distributional — no source-attributed image reference
+- District — no source-attributed image reference
+- Diverge Health — no source-attributed image reference
+- District Cover — no source-attributed image reference
+- Distyl AI — no source-attributed image reference
+- Divibank — no source-attributed image reference
+- Divide — no source-attributed image reference
+- Divvy Homes — no source-attributed image reference
+- DIY.org — no source-attributed image reference
+- DLDB — no source-attributed image reference
+- DNAnexus — no source-attributed image reference
+- Do (meeting productivity platform) — no source-attributed image reference
+- Docker, Inc. — no source-attributed image reference
+- Doctor On Demand — no source-attributed image reference
+- Doctronic — no source-attributed image reference
+- DayOneDream (DOD) — no source-attributed image reference
+- DODO Exchange — no source-attributed image reference
+- Doeat — no source-attributed image reference
+- DogVacay — no source-attributed image reference
+- Dollar Shave Club — no source-attributed image reference
+- Dolly Card — no source-attributed image reference
+- Dolomite — no source-attributed image reference
+- Domino Data Lab — no source-attributed image reference
+- Domo — no source-attributed image reference
+- Donde Search — no source-attributed image reference
+- DoNotPay — no source-attributed image reference
+- DoorDash — no source-attributed image reference
+- Doppler (secrets management) — no source-attributed image reference
+- Doorstead — no source-attributed image reference
+- dope.security — no source-attributed image reference
+- Doppel — no source-attributed image reference
+- Dorado Motorsports — no source-attributed image reference
+- Dorsia — no source-attributed image reference
+- DOSS — no source-attributed image reference
+- DotProduct — no source-attributed image reference
+- Dotfile — no source-attributed image reference
+- Dots (Playdots) — no source-attributed image reference
+- Dotty (Dottyland) — no source-attributed image reference
+- Double (formerly Keeper) — no source-attributed image reference
+- DoubleClick — no source-attributed image reference
+- Double Robotics — no source-attributed image reference
+- Doubleword — no source-attributed image reference
+- Dovetail — no source-attributed image reference
+- Doxel — no source-attributed image reference
+- DPanda — no source-attributed image reference
+- Dr AI — no source-attributed image reference
+- Draftboard — no source-attributed image reference
+- DraftWise — no source-attributed image reference
+- Drakula — no source-attributed image reference
+- Drata — no source-attributed image reference
+- Dream Games — no source-attributed image reference
+- Dream Technologies — no source-attributed image reference
+- Dream Voyage Inc. — no source-attributed image reference
+- Dreambound — no source-attributed image reference
+- DreamForge (AI game platform) — no source-attributed image reference
+- DreamPark — no source-attributed image reference
+- Dremio — no source-attributed image reference
+- Dren Bio — no source-attributed image reference
+- Drill Creative — no source-attributed image reference
+- DRiP (Drip Labs) — no source-attributed image reference
+- Drishti — no source-attributed image reference
+- Driver AI — no source-attributed image reference
+- Doctor Now — no source-attributed image reference
+- DroneDeploy — no source-attributed image reference
+- Dropzone AI — no source-attributed image reference
+- DSRV — no source-attributed image reference
+- DualEntry — no source-attributed image reference
+- DuckDuckGo — no source-attributed image reference
+- DueDeal — no source-attributed image reference
+- Duffel — no source-attributed image reference
+- Antidote (formerly Duku AI) — no source-attributed image reference
+- Duna — no source-attributed image reference
+- Dune Analytics — no source-attributed image reference
+- Duo Security — no source-attributed image reference
+- Duolingo — no source-attributed image reference
+- Dupe — no source-attributed image reference
+- Duvo AI — no source-attributed image reference
+- Dwell — no source-attributed image reference
+- Dwolla — no source-attributed image reference
+- dYdX — no source-attributed image reference
+- Dynamic Labs — no source-attributed image reference
+- Dyno Therapeutics — no source-attributed image reference
+- E-3 Tech — no source-attributed image reference
+- E-Pal — no source-attributed image reference
+- Earendil — no source-attributed image reference
+- Earli — no source-attributed image reference
+- Earlybird — no source-attributed image reference
+- Earlywork — no source-attributed image reference
+- Earn.com — no source-attributed image reference
+- EarnBetter — no source-attributed image reference
+- Earnest — no source-attributed image reference
+- EarnIn — no source-attributed image reference
+- Earth AI — no source-attributed image reference
+- Earthflow AI — no source-attributed image reference
+- Easel AI — no source-attributed image reference
+- Easol — no source-attributed image reference
+- Easy Expense — no source-attributed image reference
+- EasyPost — no source-attributed image reference
+- Eaze — no source-attributed image reference
+- eBest — no source-attributed image reference
+- eBrands — no source-attributed image reference
+- Echodyne — no source-attributed image reference
+- Eclypsium — no source-attributed image reference
+- Eco — no source-attributed image reference
+- ecton — no source-attributed image reference
+- Eden Workplace — no source-attributed image reference
+- Eden Brew — no source-attributed image reference
+- Edgar — no source-attributed image reference
+- Gel — no source-attributed image reference
+- EdgeSpring — no source-attributed image reference
+- Editas Medicine — no source-attributed image reference
+- Edmodo — no source-attributed image reference
+- Edra — no source-attributed image reference
+- Edrolo — no source-attributed image reference
+- eesel AI — no source-attributed image reference
+- Effectiv — no source-attributed image reference
+- Efficient Computer — no source-attributed image reference
+- eHealth — no source-attributed image reference
+- Eigen Technologies — no source-attributed image reference
+- EigenLayer — no source-attributed image reference
+- Eightfold AI — no source-attributed image reference
+- Eisen — no source-attributed image reference
+- Eka Robotics — no source-attributed image reference
+- El Dorado — no source-attributed image reference
+- Elastic — no source-attributed image reference
+- ElasticBox — no source-attributed image reference
+- Elastifile — no source-attributed image reference
+- Elba — no source-attributed image reference
+- Electio — no source-attributed image reference
+- ElectraLith — no source-attributed image reference
+- Electroflow — no source-attributed image reference
+- Elegen — no source-attributed image reference
+- DELV (formerly Element Finance) — no source-attributed image reference
+- Elementary — no source-attributed image reference
+- Dagster Labs — no source-attributed image reference
+- Elevaate — no source-attributed image reference
+- Elementor — no source-attributed image reference
+- Elementum — no source-attributed image reference
+- Tilly Therapy — no source-attributed image reference
+- Elevate Labs — no source-attributed image reference
+- ElevenLabs — no source-attributed image reference
+- Elevify — no source-attributed image reference
+- Elevio — no source-attributed image reference
+- Eligible — no source-attributed image reference
+- Elio Labs — no source-attributed image reference
+- EliseAI — no source-attributed image reference
+- Elite Sweets — no source-attributed image reference
+- EllaMD — no source-attributed image reference
+- Elo — no source-attributed image reference
+- Elodie Games — no source-attributed image reference
+- Elph — no source-attributed image reference
+- Elroy Air — no source-attributed image reference
+- Elsa AI — no source-attributed image reference
+- Elsewhere — no source-attributed image reference
+- Elto — no source-attributed image reference
+- Elwood Technologies — no source-attributed image reference
+- Elyos — no source-attributed image reference
+- Embark Veterinary — no source-attributed image reference
+- Emburse — no source-attributed image reference
+- EmCasa — no source-attributed image reference
+- Empathy — no source-attributed image reference
+- Employment Hero — no source-attributed image reference
+- Enable — no source-attributed image reference
+- Enam Inc — no source-attributed image reference
+- Enclave — no source-attributed image reference
+- Endaoment — no source-attributed image reference
+- Endeca — no source-attributed image reference
+- Endor Labs — no source-attributed image reference
+- Endowus — no source-attributed image reference
+- Endra — no source-attributed image reference
+- EnergyBank — no source-attributed image reference
+- EngFlow — no source-attributed image reference
+- Enhance Labs — no source-attributed image reference
+- Enigma.art — no source-attributed image reference
+- Enigma AI Labs — no source-attributed image reference
+- Enjamb Labs — no source-attributed image reference
+- Enjoy — no source-attributed image reference
+- Enlaza Therapeutics — no source-attributed image reference
+- Eno — no source-attributed image reference
+- Enrich — no source-attributed image reference
+- Ense — no source-attributed image reference
+- enSilo — no source-attributed image reference
+- Entelexo Biotherapeutics — no source-attributed image reference
+- Ento — no source-attributed image reference
+- EntoZyme — no source-attributed image reference
+- Entropy (crypto custody) — no source-attributed image reference
+- EntryLevel — no source-attributed image reference
+- Envoy — no source-attributed image reference
+- Eon (cloud backup) — no source-attributed image reference
+- Endeavor Optical Networks — no source-attributed image reference
+- Eperoto — no source-attributed image reference
+- Ephemera — no source-attributed image reference
+- Ephemeral Tattoo — no source-attributed image reference
+- Epic Games — no source-attributed image reference
+- Epiminds — no source-attributed image reference
+- Epirus — no source-attributed image reference
+- ePropulsion — no source-attributed image reference
+- Epsagon — no source-attributed image reference
+- EQL — no source-attributed image reference
+- EQRx — no source-attributed image reference
+- Equal IQ — no source-attributed image reference
+- Equals — no source-attributed image reference
+- Era — no source-attributed image reference
+- Erasca — no source-attributed image reference
+- Erebor Bank — no source-attributed image reference
+- Esper (policy management) — no source-attributed image reference
+- Espresso Systems — no source-attributed image reference
+- Estimote — no source-attributed image reference
+- Eternal (NFT marketplace) — no source-attributed image reference
+- Ethena (synthetic dollar protocol) — no source-attributed image reference
+- Etherscan — no source-attributed image reference
+- Ethic — no source-attributed image reference
+- EthonAI — no source-attributed image reference
+- Ethos Technologies — no source-attributed image reference
+- Begun (formerly Ethos) — no source-attributed image reference
+- Etleap — no source-attributed image reference
+- Etsy — no source-attributed image reference
+- Euclid Power — no source-attributed image reference
+- Euler Finance — no source-attributed image reference
+- Evariant — no source-attributed image reference
+- Eve — no source-attributed image reference
+- Eve.com — no source-attributed image reference
+- Even (earned wage access) — no source-attributed image reference
+- Eventbrite — no source-attributed image reference
+- Eventus — no source-attributed image reference
+- EvenUp — no source-attributed image reference
+- Ever.green — no source-attributed image reference
+- Everesteer — no source-attributed image reference
+- Everlab — no source-attributed image reference
+- Everlane — no source-attributed image reference
+- Everlaw — no source-attributed image reference
+- Evernote — no source-attributed image reference
+- EverString — no source-attributed image reference
+- Evervault — no source-attributed image reference
+- Everyday Devices — no source-attributed image reference
+- Everyme — no source-attributed image reference
+- Everyrealm — no source-attributed image reference
+- Tharsis Labs — no source-attributed image reference
+- Evokoa — no source-attributed image reference
+- Evolv (talent intelligence) — no source-attributed image reference
+- Ex-Human — no source-attributed image reference
+- Exa — no source-attributed image reference
+- Exabeam — no source-attributed image reference
+- ExactTarget — no source-attributed image reference
+- Excellent — no source-attributed image reference
+- Exowatt — no source-attributed image reference
+- Expedock — no source-attributed image reference
+- Expel — no source-attributed image reference
+- Experiment — no source-attributed image reference
+- Expert360 — no source-attributed image reference
+- explaino — no source-attributed image reference
+- Exponent Energy — no source-attributed image reference
+- Exposure — no source-attributed image reference
+- Extensity — no source-attributed image reference
+- Extra (credit-building debit card) — no source-attributed image reference
+- Extraordinary Money — no source-attributed image reference
+- Eyecandy Robotics — no source-attributed image reference
+- Eyecue Insights — no source-attributed image reference
+- Eyeview — no source-attributed image reference
+- ezCater — no source-attributed image reference
+- Ezra Climate — no source-attributed image reference
+- Ezra AI Labs — no source-attributed image reference
+- Fab.com — no source-attributed image reference
+- Fable Food — no source-attributed image reference
+- Fabrion — no source-attributed image reference
+- FaceU — no source-attributed image reference
+- Meta Platforms — no source-attributed image reference
+- Facefeed — no source-attributed image reference
+- Facet (financial planning) — no source-attributed image reference
+- Facet Amtech — no source-attributed image reference
+- Factor (energy pricing) — no source-attributed image reference
+- Factor House — no source-attributed image reference
+- Factory Intelligence — no source-attributed image reference
+- Factual — no source-attributed image reference
+- Fair Supply — no source-attributed image reference
+- FairClaims — no source-attributed image reference
+- Faire — no source-attributed image reference
+- Fairground — no source-attributed image reference
+- fal — no source-attributed image reference
+- FalconX — no source-attributed image reference
+- Falkin — no source-attributed image reference
+- Fan Controlled Football — no source-attributed image reference
+- Fanatics — no source-attributed image reference
+- FanCraze — no source-attributed image reference
+- Fanhouse — no source-attributed image reference
+- Fantom Foundation — no source-attributed image reference
+- Faraday Loop — no source-attributed image reference
+- Faraway — no source-attributed image reference
+- Farcaster (Merkle Manufactory) — no source-attributed image reference
+- FarmRaise — no source-attributed image reference
+- Farther — no source-attributed image reference
+- Fashionara — no source-attributed image reference
+- Fashivly — no source-attributed image reference
+- Fathom (medical coding) — no source-attributed image reference
+- Fathom (AI meeting notetaker) — no source-attributed image reference
+- Favorited — no source-attributed image reference
+- Fearn — no source-attributed image reference
+- Feathery — no source-attributed image reference
+- Federato — no source-attributed image reference
+- FeedBurner — no source-attributed image reference
+- Feedplan — no source-attributed image reference
+- Feedzai — no source-attributed image reference
+- Feeld — no source-attributed image reference
+- Fei Labs — no source-attributed image reference
+- Félix Pago — no source-attributed image reference
+- Felk — no source-attributed image reference
+- Felt — no source-attributed image reference
+- Fenris Creations — no source-attributed image reference
+- Ferry Health — no source-attributed image reference
+- Fetch (pet insurance) — no source-attributed image reference
+- Fetcher — no source-attributed image reference
+- Fi — no source-attributed image reference
+- Fiddler AI — no source-attributed image reference
+- FidoCure — no source-attributed image reference
+- Fidu — no source-attributed image reference
+- Fieldbook — no source-attributed image reference
+- Fieldguide — no source-attributed image reference
+- FiftyThree — no source-attributed image reference
+- Fig — no source-attributed image reference
+- Fig.1 Beauty — no source-attributed image reference
+- Figma — no source-attributed image reference
+- Figure 1 — no source-attributed image reference
+- Filiz — no source-attributed image reference
+- Filmhub — no source-attributed image reference
+- Fin Analytics — no source-attributed image reference
+- Finaloop — no source-attributed image reference
+- Finix — no source-attributed image reference
+- Finnadvance — no source-attributed image reference
+- Finschia — no source-attributed image reference
+- FinVolution Group — no source-attributed image reference
+- FIOR — no source-attributed image reference
+- Firebase — no source-attributed image reference
+- Fireblocks — no source-attributed image reference
+- Firebolt — no source-attributed image reference
+- Firefly Health — no source-attributed image reference
+- Fireglass — no source-attributed image reference
+- Fireworks AI — no source-attributed image reference
+- Firmable — no source-attributed image reference
+- First AML — no source-attributed image reference
+- First Day Entertainment — no source-attributed image reference
+- First Person Labs — no source-attributed image reference
+- First Resonance — no source-attributed image reference
+- Firstbase — no source-attributed image reference
+- Fishtail — no source-attributed image reference
+- Fitbit — no source-attributed image reference
+- Fitbod — no source-attributed image reference
+- Fitogether — no source-attributed image reference
+- Five9 — no source-attributed image reference
+- Fiveable — no source-attributed image reference
+- Fivecast — no source-attributed image reference
+- Fiverr — no source-attributed image reference
+- Fivestars — no source-attributed image reference
+- Fivetran — no source-attributed image reference
+- Fixably — no source-attributed image reference
+- Fixed (parking ticket app) — no source-attributed image reference
+- Fizz (college social app) — no source-attributed image reference
+- FL0 — no source-attributed image reference
+- Flagship (creator commerce) — no source-attributed image reference
+- FlashHoops — no source-attributed image reference
+- Flashbots — no source-attributed image reference
+- flatfair — no source-attributed image reference
+- Flatfile — no source-attributed image reference
+- Flatiron Health — no source-attributed image reference
+- Flatpay — no source-attributed image reference
+- flavrs — no source-attributed image reference
+- Flax Health — no source-attributed image reference
+- Fleek (fashion marketplace) — no source-attributed image reference
+- Fleet Space Technologies — no source-attributed image reference
+- Fleex — no source-attributed image reference
+- Flexity — no source-attributed image reference
+- Flexport — no source-attributed image reference
+- FlickPlay — no source-attributed image reference
+- FlightCar — no source-attributed image reference
+- Flightfox — no source-attributed image reference
+- Flink (Mexican fintech) — no source-attributed image reference
+- Flip (sneaker marketplace) — no source-attributed image reference
+- Flipboard — no source-attributed image reference
+- Flipcash — no source-attributed image reference
+- Flipside Crypto — no source-attributed image reference
+- Flixster — no source-attributed image reference
+- Flock Safety — no source-attributed image reference
+- Flock Homes — no source-attributed image reference
+- Flockjay — no source-attributed image reference
+- Floobits — no source-attributed image reference
+- FloQast — no source-attributed image reference
+- FLORA — no source-attributed image reference
+- Flossy — no source-attributed image reference
+- Flow — no source-attributed image reference
+- Flow Specialty — no source-attributed image reference
+- Flow.bio — no source-attributed image reference
+- Flowcarbon — no source-attributed image reference
+- Fluid (Instadapp) — no source-attributed image reference
+- Flowhaven — no source-attributed image reference
+- Flowstate (Joana Technologies) — no source-attributed image reference
+- FlowX.AI — no source-attributed image reference
+- Flurry — no source-attributed image reference
+- Flutter (gesture recognition) — no source-attributed image reference
+- Flux (PCB design) — no source-attributed image reference
+- Fly.io — no source-attributed image reference
+- Flyhomes — no source-attributed image reference
+- Flyway Health — no source-attributed image reference
+- Flywheel (Flywheel.io) — no source-attributed image reference
+- Folio (folio.co) — no source-attributed image reference
+- Folks Finance — no source-attributed image reference
+- Fomo (fomo.family) — no source-attributed image reference
+- Fond (formerly AnyPerk) — no source-attributed image reference
+- Fondion — no source-attributed image reference
+- Fonoa — no source-attributed image reference
+- For Me Tips — no source-attributed image reference
+- Forage (formerly InsideSherpa) — no source-attributed image reference
+- Fordefi — no source-attributed image reference
+- Foremark Legal — no source-attributed image reference
+- Forerunner — no source-attributed image reference
+- Foresight Diagnostics — no source-attributed image reference
+- Forethought — no source-attributed image reference
+- Forma (joinforma.com) — no source-attributed image reference
+- Formal — no source-attributed image reference
+- Formation (formation.dev) — no source-attributed image reference
+- Formation Bio — no source-attributed image reference
+- Formative — no source-attributed image reference
+- Formidable (formidable.work) — no source-attributed image reference
+- Forta Network — no source-attributed image reference
+- Forte Global — no source-attributed image reference
+- Forte Labs, Inc. — no source-attributed image reference
+- Fortify Education — no source-attributed image reference
+- Forty Seven, Inc. — no source-attributed image reference
+- Forus (formerly Tandem) — no source-attributed image reference
+- ForUsAll — no source-attributed image reference
+- Superorder (formerly Forward Kitchens) — no source-attributed image reference
+- Found (banking) — no source-attributed image reference
+- Found (weight care) — no source-attributed image reference
+- Foundation (foundation.app) — no source-attributed image reference
+- Mithril (formerly Foundry) — no source-attributed image reference
+- Foundry Lab — no source-attributed image reference
+- Fountain — no source-attributed image reference
+- Foursquare — no source-attributed image reference
+- Fourthwall — no source-attributed image reference
+- Foxy (foxy.in) — no source-attributed image reference
+- Fractal Software — no source-attributed image reference
+- Fractal (fractal.is) — no source-attributed image reference
+- Fragment (fragment.ai) — no source-attributed image reference
+- Fragmetric — no source-attributed image reference
+- Frame Security — no source-attributed image reference
+- Framer — no source-attributed image reference
+- Francium — no source-attributed image reference
+- Frank (withfrank.org) — no source-attributed image reference
+- FrankieOne — no source-attributed image reference
+- Freatic — no source-attributed image reference
+- FREE NOW — no source-attributed image reference
+- Freeflow (freeflow.ai) — no source-attributed image reference
+- Freely Payments — no source-attributed image reference
+- Freenome — no source-attributed image reference
+- Freespira — no source-attributed image reference
+- FreeWill — no source-attributed image reference
+- Freight Tiger — no source-attributed image reference
+- FreightWaves — no source-attributed image reference
+- FreshCut — no source-attributed image reference
+- FreshMenu — no source-attributed image reference
+- Friends With Benefits — no source-attributed image reference
+- frnt — no source-attributed image reference
+- Front — no source-attributed image reference
+- Bevado — no source-attributed image reference
+- Frontera Health — no source-attributed image reference
+- Frubana — no source-attributed image reference
+- Fruga — no source-attributed image reference
+- Fudo — no source-attributed image reference
+- Fullcast — no source-attributed image reference
+- FullContact — no source-attributed image reference
+- Fullview — no source-attributed image reference
+- Function Health — no source-attributed image reference
+- Function Oncology — no source-attributed image reference
+- Fundamental Research Labs — no source-attributed image reference
+- Fundboard — no source-attributed image reference
+- FundersClub — no source-attributed image reference
+- Fundin — no source-attributed image reference
+- Funding Circle — no source-attributed image reference
+- FURI Sport — no source-attributed image reference
+- FurtherAI — no source-attributed image reference
+- Fusion-io — no source-attributed image reference
+- Future Kitchen — no source-attributed image reference
+- Future Nostalgia Studios — no source-attributed image reference
+- Future Primitive — no source-attributed image reference
+- Futurestream.tv — no source-attributed image reference
+- Futureverse — no source-attributed image reference
+- Fyto — no source-attributed image reference
+- g8keep — no source-attributed image reference
+- Gabber — no source-attributed image reference
+- GAIB — no source-attributed image reference
+- Gainsight — no source-attributed image reference
+- Gainspeed — no source-attributed image reference
+- Galadyne — no source-attributed image reference
+- Galileo Health — no source-attributed image reference
+- Galileo Technology — no source-attributed image reference
+- Gallant — no source-attributed image reference
+- Gallatin AI — no source-attributed image reference
+- Galvant — no source-attributed image reference
+- Galxe — no source-attributed image reference
+- Galxyz — no source-attributed image reference
+- Gama Space — no source-attributed image reference
+- Gamebeast — no source-attributed image reference
+- GamerXSociety — no source-attributed image reference
+- Gamma — no source-attributed image reference
+- Gardens Interactive — no source-attributed image reference
+- Garner Health — no source-attributed image reference
+- Garrison — no source-attributed image reference
+- Gate Bioscience — no source-attributed image reference
+- Gather Town — no source-attributed image reference
+- GatherHQ — no source-attributed image reference
+- Gatsby Labs — no source-attributed image reference
+- Gatsby, Inc. — no source-attributed image reference
+- Gauntlet — no source-attributed image reference
+- Gaya — no source-attributed image reference
+- GC Therapeutics — no source-attributed image reference
+- Geckoboard — no source-attributed image reference
+- Gelato — no source-attributed image reference
+- Gem — no source-attributed image reference
+- Gem Security — no source-attributed image reference
+- General Compute Inc — no source-attributed image reference
+- General Translation — no source-attributed image reference
+- Generalist AI — no source-attributed image reference
+- Genesis AI — no source-attributed image reference
+- Genesis Global — no source-attributed image reference
+- Genesis Molecular AI — no source-attributed image reference
+- Genie — no source-attributed image reference
+- Genie AI — no source-attributed image reference
+- Genie Mobility — no source-attributed image reference
+- Geniebook — no source-attributed image reference
+- Genies — no source-attributed image reference
+- Genius — no source-attributed image reference
+- Genki Robotics — no source-attributed image reference
+- Genome Medical — no source-attributed image reference
+- Genomics Medicine Ireland — no source-attributed image reference
+- Genoox — no source-attributed image reference
+- Genre.ai — no source-attributed image reference
+- Gensyn — no source-attributed image reference
+- Geologie — no source-attributed image reference
+- Getable — no source-attributed image reference
+- GetGloby — no source-attributed image reference
+- GetGlue — no source-attributed image reference
+- GetGoing — no source-attributed image reference
+- GetHarley — no source-attributed image reference
+- GetMega — no source-attributed image reference
+- Gfycat — no source-attributed image reference
+- GGFolks — no source-attributed image reference
+- Ghost (inventory marketplace) — no source-attributed image reference
+- Ghost (personal AI computer) — no source-attributed image reference
+- Gifted — no source-attributed image reference
+- Gigster — no source-attributed image reference
+- Gimlet Labs — no source-attributed image reference
+- Giphy — no source-attributed image reference
+- Girlboss — no source-attributed image reference
+- GitButler — no source-attributed image reference
+- GitGuardian — no source-attributed image reference
+- GitHub — no source-attributed image reference
+- GitLab — no source-attributed image reference
+- Giza — no source-attributed image reference
+- Glafos — no source-attributed image reference
+- GlamCorner — no source-attributed image reference
+- Glass (G-Commerce) — no source-attributed image reference
+- Glass Imaging — no source-attributed image reference
+- Glean — no source-attributed image reference
+- Glide (Financial Software) — no source-attributed image reference
+- Glider — no source-attributed image reference
+- Glidian — no source-attributed image reference
+- Glif — no source-attributed image reference
+- Glim — no source-attributed image reference
+- Glimpse — no source-attributed image reference
+- GLO Pharma — no source-attributed image reference
+- Global Citizens — no source-attributed image reference
+- GlobalBees — no source-attributed image reference
+- GlobalFair — no source-attributed image reference
+- Glorify (Christian devotional app) — no source-attributed image reference
+- Glossbird — no source-attributed image reference
+- Glossier — no source-attributed image reference
+- Glow Security — no source-attributed image reference
+- Glow Protocol — no source-attributed image reference
+- Glow (women's health) — no source-attributed image reference
+- Glyf — no source-attributed image reference
+- GOAT Group — no source-attributed image reference
+- Gobble — no source-attributed image reference
+- GoCardless — no source-attributed image reference
+- Going Merry — no source-attributed image reference
+- Goldbelly — no source-attributed image reference
+- Golden — no source-attributed image reference
+- Goldfinch — no source-attributed image reference
+- Goliath Data — no source-attributed image reference
+- Gomble Games — no source-attributed image reference
+- Good Dog — no source-attributed image reference
+- Good Eggs — no source-attributed image reference
+- GoodData.AI — no source-attributed image reference
+- Goodfire — no source-attributed image reference
+- Goody — no source-attributed image reference
+- Google — no source-attributed image reference
+- goop — no source-attributed image reference
+- Gorgias — no source-attributed image reference
+- goTenna — no source-attributed image reference
+- Gowalla — no source-attributed image reference
+- Gowid — no source-attributed image reference
+- Grab — no source-attributed image reference
+- Grace — no source-attributed image reference
+- Gradio — no source-attributed image reference
+- Gradual — no source-attributed image reference
+- Caristo Diagnostics — no source-attributed image reference
+- Cartherics — no source-attributed image reference
+- CodeHS — no source-attributed image reference
+- Carina Biotech — no source-attributed image reference
+- Carv — no source-attributed image reference
+- CodeRabbit — no source-attributed image reference
+- Dagger — no source-attributed image reference
+- ClimaSens — no source-attributed image reference
+- BrightAI — no source-attributed image reference
+- Circeus — no source-attributed image reference
+- Grafana Labs — no source-attributed image reference
+- Graft — no source-attributed image reference
+- Graft Concepts — no source-attributed image reference
+- GRAIL — no source-attributed image reference
+- Grailed — no source-attributed image reference
+- Granola — no source-attributed image reference
+- Granular — no source-attributed image reference
+- The Graph — no source-attributed image reference
+- Graphite — no source-attributed image reference
+- Graphlit — no source-attributed image reference
+- Gravis Robotics — no source-attributed image reference
+- Greatly Health — no source-attributed image reference
+- Green Labs — no source-attributed image reference
+- Greenlight — no source-attributed image reference
+- Greether — no source-attributed image reference
+- Greg (Gregarious) — no source-attributed image reference
+- Grego AI — no source-attributed image reference
+- Gremlin — no source-attributed image reference
+- Greply (Streem) — no source-attributed image reference
+- Grepr — no source-attributed image reference
+- Grid — no source-attributed image reference
+- Gridraven — no source-attributed image reference
+- Gridsight — no source-attributed image reference
+- Gridsnap — no source-attributed image reference
+- Gritt — no source-attributed image reference
+- Groma — no source-attributed image reference
+- Groove Health — no source-attributed image reference
+- Grounded Plants — no source-attributed image reference
+- Groupon — no source-attributed image reference
+- Grove AI — no source-attributed image reference
+- Grow Inc — no source-attributed image reference
+- Growth Networks — no source-attributed image reference
+- Grubhub — no source-attributed image reference
+- Gryps — no source-attributed image reference
+- Guard Owl — no source-attributed image reference
+- Guardant Health — no source-attributed image reference
+- Guardrail — no source-attributed image reference
+- Guatson — no source-attributed image reference
+- Guideline — no source-attributed image reference
+- Guilde — no source-attributed image reference
+- Zentry — no source-attributed image reference
+- Gunstar Metaverse — no source-attributed image reference
+- Gushwork — no source-attributed image reference
+- Gusto — no source-attributed image reference
+- Gym Class — no source-attributed image reference
+- Hackermeter — no source-attributed image reference
+- Hackpad — no source-attributed image reference
+- Hadrian — no source-attributed image reference
+- Hadron — no source-attributed image reference
+- Haedal Protocol — no source-attributed image reference
 
 </details>
 
@@ -454,12 +2892,18 @@ kind's own records do not carry.
 
 ## Portraits (founders & partner people)
 
-<details><summary>Not downloaded (232)</summary>
+<details><summary>Not downloaded (3885)</summary>
 
 - Bill Bartee (Main Sequence) — reference is remote-only, no local asset published
 - Phoebe Pincus (Startmate) — reference is remote-only, no local asset published
 - Ben Simai (Startmate) — reference is remote-only, no local asset published
 - Emma Grife (Startmate) — reference is remote-only, no local asset published
+- Alex Zaccaria (Linktree) — no source-attributed image reference
+- Anthony Zaccaria (Linktree) — no source-attributed image reference
+- Nick Humphreys (Linktree) — no source-attributed image reference
+- Mitch Riley (Capi Money) — no source-attributed image reference
+- Scott Liddle (Capi Money) — no source-attributed image reference
+- Tom Watson (Capi Money) — no source-attributed image reference
 - Iain Stewart (Exergenics) — no source-attributed image reference
 - Tim Stewart (Exergenics) — no source-attributed image reference
 - Chris Raethke (Bugcrowd) — no source-attributed image reference
@@ -484,6 +2928,7 @@ kind's own records do not carry.
 - Storm Drury (Vixia) — no source-attributed image reference
 - Chris Hood (Go1) — no source-attributed image reference
 - Taavet Hinrikus (Wise) — no source-attributed image reference
+- Tom Wallace (Re-Leased) — no source-attributed image reference
 - Benny Kleist (Eucalyptus) — no source-attributed image reference
 - Alexey Mitko (Eucalyptus) — no source-attributed image reference
 - Numa Bertron (JigSpace) — no source-attributed image reference
@@ -512,8 +2957,8 @@ kind's own records do not carry.
 - William Cosby (Unseen) — no source-attributed image reference
 - Bin Rong (Facere AI) — no source-attributed image reference
 - Nick Erskine-Shaw (90 Seconds) — no source-attributed image reference
+- Özkan Akkilic (ablefy) — no source-attributed image reference
 - Glenn Fowler (Accelo) — no source-attributed image reference
-- Christine Higgins (Accelo) — no source-attributed image reference
 - Amy Stewart (Accelo) — no source-attributed image reference
 - Nathan Scully (Adora) — no source-attributed image reference
 - Omar Salem (Adora) — no source-attributed image reference
@@ -541,6 +2986,9 @@ kind's own records do not carry.
 - Ilya Vensky (Ao Air) — no source-attributed image reference
 - Theo Fellgett (Applied) — no source-attributed image reference
 - Nelson Smith (Aquila) — no source-attributed image reference
+- Sara Prickett (Aravax) — no source-attributed image reference
+- Robyn O’Hehir (Aravax) — no source-attributed image reference
+- Jenny Rolland (Aravax) — no source-attributed image reference
 - Jordan Walsh (Arinex Live) — no source-attributed image reference
 - Jacob Thomas (Arinex Live) — no source-attributed image reference
 - Will Hunter (Astrix Astronautics) — no source-attributed image reference
@@ -577,7 +3025,6 @@ kind's own records do not carry.
 - Ian Wheal (Breedr) — no source-attributed image reference
 - Katherine McConnell (Brighte) — no source-attributed image reference
 - David Wei (Brosa) — no source-attributed image reference
-- Richard Li (Brosa) — no source-attributed image reference
 - Ignacio Solorzano (Bugster) — no source-attributed image reference
 - Blaze O'Byrne (Byron) — no source-attributed image reference
 - Wilm Kranz (Byron) — no source-attributed image reference
@@ -634,59 +3081,3722 @@ kind's own records do not carry.
 - Ross Pearson (DHI-AI) — no source-attributed image reference
 - Will Warren (0x) — no source-attributed image reference
 - Amir Bandeali (0x) — no source-attributed image reference
-- Caren Maio (100) — no source-attributed image reference
 - Vishal Patel (100) — no source-attributed image reference
 - Shawn Sullivan (100) — no source-attributed image reference
-- Ian Proulx (1047 Games) — no source-attributed image reference
 - Nicholas Bagamian (1047 Games) — no source-attributed image reference
 - Alex Shashou (10Beauty) — no source-attributed image reference
 - Justin Effron (10Beauty) — no source-attributed image reference
 - Karoliina Korppoo (10th Muse) — no source-attributed image reference
 - Hasan Sukkar (11x) — no source-attributed image reference
-- David Hassell (15Five) — no source-attributed image reference
-- Shane Metcalf (15Five) — no source-attributed image reference
-- Nazar Ivaniv (15Five) — no source-attributed image reference
 - Mauro Levi D'Ancona (180° Seguros) — no source-attributed image reference
 - Alex Körner (180° Seguros) — no source-attributed image reference
 - Franco Lamping (180° Seguros) — no source-attributed image reference
 - Jen Nwankwo (1910 Genetics) — no source-attributed image reference
-- Anuvrat Rao (1BStories) — no source-attributed image reference
 - Ravi Hamsa (1BStories) — no source-attributed image reference
 - Stacie Chan (1BStories) — no source-attributed image reference
 - Kevin Diau (1Climate) — no source-attributed image reference
 - Kyle Patel (1Climate) — no source-attributed image reference
 - Amanda Kahlow (1mind) — no source-attributed image reference
-- Dave Teare (1Password) — no source-attributed image reference
-- Roustem Karimov (1Password) — no source-attributed image reference
-- Sara Teare (1Password) — no source-attributed image reference
-- Natalia Karimov (1Password) — no source-attributed image reference
 - Cesar Kuriyama (1 Second Everyday) — no source-attributed image reference
 - Michael Bruno (1stDibs) — no source-attributed image reference
-- Keyan Kazemian (222) — no source-attributed image reference
-- Danial Hashemi (222) — no source-attributed image reference
-- Arman Roshannai (222) — no source-attributed image reference
-- Linda Avey (23andMe) — no source-attributed image reference
-- Paul Cusenza (23andMe) — no source-attributed image reference
-- Anne Wojcicki (23andMe) — no source-attributed image reference
-- Q Zhao (2RedBeans) — no source-attributed image reference
 - Jeff Shi (2RedBeans) — no source-attributed image reference
 - Patrick Amihood (2RedBeans) — no source-attributed image reference
 - Sophie Michelin (360 Health Technologies) — no source-attributed image reference
-- Nicolas Hernandez (360Learning) — no source-attributed image reference
 - Guillaume Alary (360Learning) — no source-attributed image reference
 - Sébastien Mignot (360Learning) — no source-attributed image reference
 - Florian Ziesche (36ZERO Vision) — no source-attributed image reference
-- Zeeshan Karamat (36ZERO Vision) — no source-attributed image reference
-- Robert Metcalfe (3Com) — no source-attributed image reference
-- Howard Charney (3Com) — no source-attributed image reference
-- Bruce Borden (3Com) — no source-attributed image reference
 - Greg Shaw (3Com) — no source-attributed image reference
 - Stephan Kühr (3YOURMIND) — no source-attributed image reference
 - Aleksander Ciszek (3YOURMIND) — no source-attributed image reference
 - Tobias Wunner (3YOURMIND) — no source-attributed image reference
-- Jason Freedman (42Floors) — no source-attributed image reference
 - James Bracy (42Floors) — no source-attributed image reference
 - Jon Bracy (42Floors) — no source-attributed image reference
-- Ben Ehmke (42Floors) — no source-attributed image reference
+- Patrick Giblin (451 Degrees) — no source-attributed image reference
+- Simon Hecker (4screen) — no source-attributed image reference
+- Christoph Mahlert (4screen) — no source-attributed image reference
+- Christophe Bacon (5.Y) — no source-attributed image reference
+- Vasily Malanin (5.Y) — no source-attributed image reference
+- Li Yi (51WORLD) — no source-attributed image reference
+- Dustin Chang (6sense) — no source-attributed image reference
+- Premal Shah (6sense) — no source-attributed image reference
+- Shane Moriah (6sense) — no source-attributed image reference
+- Glen Moriarty (7 Cups) — no source-attributed image reference
+- Eric Riesel (83 Sciences) — no source-attributed image reference
+- Myles Powell (8 Myles) — no source-attributed image reference
+- David Porter (8tracks) — no source-attributed image reference
+- Remi Gabillet (8tracks) — no source-attributed image reference
+- Thomas Arnaudo (900.care) — no source-attributed image reference
+- Nikki Durkin (99dresses) — no source-attributed image reference
+- Steven Hunter (9fin) — no source-attributed image reference
+- David Younger (A-Alpha Bio) — no source-attributed image reference
+- Randolph Lopez (A-Alpha Bio) — no source-attributed image reference
+- Frederic Descamps (A Bit Lucky) — no source-attributed image reference
+- Jordan Maynard (A Bit Lucky) — no source-attributed image reference
+- Ronny Conway (A.Capital) — no source-attributed image reference
+- Marina Katava (A51) — no source-attributed image reference
+- Matt Loszak (Aalo Atomics) — no source-attributed image reference
+- Yasir Arafat (Aalo Atomics) — no source-attributed image reference
+- Ethan Agarwal (Aaptiv) — no source-attributed image reference
+- Richard von Schaewen (Aaron.ai) — no source-attributed image reference
+- Iwan Lappo-Danilewski (Aaron.ai) — no source-attributed image reference
+- Tobias Wagenführer (Aaron.ai) — no source-attributed image reference
+- Pamela Silver (64x Bio) — no source-attributed image reference
+- Jeff Way (64x Bio) — no source-attributed image reference
+- David Thompson (64x Bio) — no source-attributed image reference
+- Chamath Palihapitiya (8090 Labs) — no source-attributed image reference
+- Sina Sojoodi (8090 Labs) — no source-attributed image reference
+- Boaz Hecht (8flow) — no source-attributed image reference
+- Josh Russ (8flow) — no source-attributed image reference
+- Yev Goldin (8flow) — no source-attributed image reference
+- Amaury Van Trappen (A&B Smart Materials) — no source-attributed image reference
+- Benjamin White (A&B Smart Materials) — no source-attributed image reference
+- Ari Bloom (A-Frame Brands) — no source-attributed image reference
+- Hill Harper (A-Frame Brands) — no source-attributed image reference
+- Raphael Ouzan (A.Team) — no source-attributed image reference
+- Kobi Mastri (A.Team) — no source-attributed image reference
+- Daniel Beltrán (A0X) — no source-attributed image reference
+- Vishaal Bhuyan (Aanika) — no source-attributed image reference
+- Ellen Jorgensen (Aanika) — no source-attributed image reference
+- Stani Kulechov (Aave) — no source-attributed image reference
+- Philipp Buschmann (Aazzur) — no source-attributed image reference
+- Martin Damaske (Aazzur) — no source-attributed image reference
+- Omar Qari (Abacus) — no source-attributed image reference
+- Josh Halickman (Abacus) — no source-attributed image reference
+- Ted Power (Abacus) — no source-attributed image reference
+- Siddartha Naidu (Abacus AI) — no source-attributed image reference
+- Valerio Magliulo (Abatable) — no source-attributed image reference
+- Maria Eugenia Filmanovic (Abatable) — no source-attributed image reference
+- Sebastian Kaluza (abaut) — no source-attributed image reference
+- Max-David Falkner (abaut) — no source-attributed image reference
+- Markus Häupl (abaut) — no source-attributed image reference
+- Matthias Wimmer (abaut) — no source-attributed image reference
+- Havi Nguyen (Abby Care) — no source-attributed image reference
+- Adam Pisoni (Abl) — no source-attributed image reference
+- Evan Baehr (Able Lending) — no source-attributed image reference
+- Will Davis (Able Lending) — no source-attributed image reference
+- Katarina Kjell (Ablemind) — no source-attributed image reference
+- Sverker Sikstrom (Ablemind) — no source-attributed image reference
+- Oscar Kjell (Ablemind) — no source-attributed image reference
+- Gerhard Behles (Ableton) — no source-attributed image reference
+- Robert Henke (Ableton) — no source-attributed image reference
+- Matthew O'Riordan (Ably) — no source-attributed image reference
+- Paddy Byers (Ably) — no source-attributed image reference
+- Tony Conrad (about.me) — no source-attributed image reference
+- Ryan Freitas (about.me) — no source-attributed image reference
+- Tim Young (about.me) — no source-attributed image reference
+- Bill Barhydt (Abra) — no source-attributed image reference
+- Josh Brewer (Abstract) — no source-attributed image reference
+- Kevin Smith (Abstract) — no source-attributed image reference
+- Vince Hartman (Abstractive Health) — no source-attributed image reference
+- Ariane Lim (AcadArena) — no source-attributed image reference
+- Kevin Hoang (AcadArena) — no source-attributed image reference
+- Justin Banusing (AcadArena) — no source-attributed image reference
+- Bryan Chen (Acala) — no source-attributed image reference
+- Fuyao Jiang (Acala) — no source-attributed image reference
+- Ram Varadarajan (Acalvio) — no source-attributed image reference
+- Nicholas Jose (Accelerated Materials) — no source-attributed image reference
+- Robert Copeland (Accent Therapeutics) — no source-attributed image reference
+- Chuan He (Accent Therapeutics) — no source-attributed image reference
+- Howard Chang (Accent Therapeutics) — no source-attributed image reference
+- Roy Saadon (AccessFintech) — no source-attributed image reference
+- Steve Fazio (AccessFintech) — no source-attributed image reference
+- Smita Saxena (Accevia) — no source-attributed image reference
+- Natalya Bailey (Accion Systems) — no source-attributed image reference
+- Louis Perna (Accion Systems) — no source-attributed image reference
+- Jared King (Acclaim) — no source-attributed image reference
+- Matt Teumer (Acclaim) — no source-attributed image reference
+- Tom Spann (Accolade) — no source-attributed image reference
+- J. Michael Cline (Accolade) — no source-attributed image reference
+- Rahul Rajkumar (Accompany Health) — no source-attributed image reference
+- Robert Kocher (Accompany Health) — no source-attributed image reference
+- Frank Cheung (Accorded) — no source-attributed image reference
+- Thomas Bedington (Accorded) — no source-attributed image reference
+- Cosmin Nicolaescu (Accrual) — no source-attributed image reference
+- Siddarth Chandrasekaran (Accrual) — no source-attributed image reference
+- Michael Hershfield (Accrue) — no source-attributed image reference
+- Elie Patti (Accurator) — no source-attributed image reference
+- Vardhan Mehta (AceLab) — no source-attributed image reference
+- Dries Carmeliet (AceLab) — no source-attributed image reference
+- Vivian Midha Shen (Acely) — no source-attributed image reference
+- Greta Cutulenco (Acerta) — no source-attributed image reference
+- Jean-Christophe Petkovich (Acerta) — no source-attributed image reference
+- Sebastian Fischmeister (Acerta) — no source-attributed image reference
+- Francky Défossé (Acheel) — no source-attributed image reference
+- Ralph Ruimy (Acheel) — no source-attributed image reference
+- John Chodera (Achira) — no source-attributed image reference
+- Theofanis Karaletsos (Achira) — no source-attributed image reference
+- Zavain Dar (Achira) — no source-attributed image reference
+- Nimantha Baranasuriya (Ackcio) — no source-attributed image reference
+- Mobashir Mohammad (Ackcio) — no source-attributed image reference
+- Varun Dua (Acko) — no source-attributed image reference
+- Ruchi Deepak (Acko) — no source-attributed image reference
+- Andy Ory (Acme Packet) — no source-attributed image reference
+- Patrick MeLampy (Acme Packet) — no source-attributed image reference
+- Paul Srivorakul (aCommerce) — no source-attributed image reference
+- Tom Srivorakul (aCommerce) — no source-attributed image reference
+- John Srivorakul (aCommerce) — no source-attributed image reference
+- Cheng Wu (Acopia Networks) — no source-attributed image reference
+- Ken Phua (Acrab) — no source-attributed image reference
+- Hart Lambur (Across Protocol) — no source-attributed image reference
+- John Shutt (Across Protocol) — no source-attributed image reference
+- Steven Simoni (Allen Control Systems) — no source-attributed image reference
+- Luke Allen (Allen Control Systems) — no source-attributed image reference
+- Mike Wior (Allen Control Systems) — no source-attributed image reference
+- Ash Ashutosh (Actifio) — no source-attributed image reference
+- David Chang (Actifio) — no source-attributed image reference
+- Tasso Argyros (ActionIQ) — no source-attributed image reference
+- Nitay Joffe (ActionIQ) — no source-attributed image reference
+- Evan Schwartz (ActionX) — no source-attributed image reference
+- Scott Marshall (ActionX) — no source-attributed image reference
+- Herb Axilrod (ActivTrak) — no source-attributed image reference
+- Anton Seidler (ActivTrak) — no source-attributed image reference
+- Sonny Tai (Actuate) — no source-attributed image reference
+- Ben Ziomek (Actuate) — no source-attributed image reference
+- Raghunath Subramanian (Actyv.ai) — no source-attributed image reference
+- Raghu Venkat (Actyv.ai) — no source-attributed image reference
+- Ramkumar Thirumurthi (Actyv.ai) — no source-attributed image reference
+- Nevo Alva (Acumen) — no source-attributed image reference
+- Daniel Shir (Acumen) — no source-attributed image reference
+- Itamar Mula (Acumen) — no source-attributed image reference
+- Vikas Jain (Acviss Technologies) — no source-attributed image reference
+- Kavita Jain (Acviss Technologies) — no source-attributed image reference
+- Adrien Châtillon (Ad Army) — no source-attributed image reference
+- Gabriel Villafuerte (Ad Army) — no source-attributed image reference
+- Siddhartha Gunti (Adaface) — no source-attributed image reference
+- Deepti Chopra (Adaface) — no source-attributed image reference
+- Tillman Gerngross (Adagio Therapeutics) — no source-attributed image reference
+- Laura Walker (Adagio Therapeutics) — no source-attributed image reference
+- Aleksandr Bulkin (Adapt Framework) — no source-attributed image reference
+- David Sparks (Adapt Framework) — no source-attributed image reference
+- Adam Ghetti (Adapter) — no source-attributed image reference
+- David Bader (Adapter) — no source-attributed image reference
+- Jacob Simon (Adapt Insurance) — no source-attributed image reference
+- Alex Wendland (Adaptive Innovations) — no source-attributed image reference
+- Ryan Tolsma (Adaptive Innovations) — no source-attributed image reference
+- Logan Stinson (Adaptive Innovations) — no source-attributed image reference
+- Hunter Stinson (Adaptive Innovations) — no source-attributed image reference
+- Matt Calvano (Adaptive) — no source-attributed image reference
+- Henry Bradlow (Adaptive) — no source-attributed image reference
+- Francisco Enriquez (Adaptive) — no source-attributed image reference
+- Julien Launay (Adaptive ML) — no source-attributed image reference
+- Baptiste Pannier (Adaptive ML) — no source-attributed image reference
+- Daniel Hesslow (Adaptive ML) — no source-attributed image reference
+- Axel Marmet (Adaptive ML) — no source-attributed image reference
+- Brian Long (Adaptive Security) — no source-attributed image reference
+- Andrew Jones (Adaptive Security) — no source-attributed image reference
+- Amir Shahein (Adaptyv Bio) — no source-attributed image reference
+- Moustafa Houmani (Adaptyv Bio) — no source-attributed image reference
+- Jill Berry (Adatree) — no source-attributed image reference
+- Shane Doolan (Adatree) — no source-attributed image reference
+- Logan Underwood (Adauris) — no source-attributed image reference
+- Tina Haertel (Adauris) — no source-attributed image reference
+- Varun Sharma (Adauris) — no source-attributed image reference
+- Doni Hoti (Adclear) — no source-attributed image reference
+- Joe Jordan (Adclear) — no source-attributed image reference
+- Cameron Ward (Adclear) — no source-attributed image reference
+- Joe Lonsdale (Addepar) — no source-attributed image reference
+- Jason Mirra (Addepar) — no source-attributed image reference
+- Santiago Suarez (Addi) — no source-attributed image reference
+- Daniel Vallejo (Addi) — no source-attributed image reference
+- Elmer Ortega (Addi) — no source-attributed image reference
+- Tina Chopra (Addlly) — no source-attributed image reference
+- Ronie Ganguly (Addlly) — no source-attributed image reference
+- Jennifer Lum (Adelphic Mobile) — no source-attributed image reference
+- Changfeng Wang (Adelphic Mobile) — no source-attributed image reference
+- Tom Pope (Adfin) — no source-attributed image reference
+- Ciprian Diaconasu (Adfin) — no source-attributed image reference
+- Andrew Wight (Adieu) — no source-attributed image reference
+- Xavier Mariani (Adikteev) — no source-attributed image reference
+- Emilien Eychenne (Adikteev) — no source-attributed image reference
+- Melissa Kaspers (Adim) — no source-attributed image reference
+- Richard Savoie (Adiona) — no source-attributed image reference
+- Quang Huynh (Adiona) — no source-attributed image reference
+- Dominik Romer (Adnymics) — no source-attributed image reference
+- Akash Magoon (Adonis) — no source-attributed image reference
+- Aman Magoon (Adonis) — no source-attributed image reference
+- Liam Mahony (AdraCard) — no source-attributed image reference
+- Lachlan Timms (AdraCard) — no source-attributed image reference
+- Joon Yu (AdShield) — no source-attributed image reference
+- Dustin Cha (AdShield) — no source-attributed image reference
+- André Brown (Advanced Commerce) — no source-attributed image reference
+- Peh Ruey Feng (AdventAccess) — no source-attributed image reference
+- Alexander Igelsböck (Adverity) — no source-attributed image reference
+- Martin Brunthaler (Adverity) — no source-attributed image reference
+- Andreas Glänzer (Adverity) — no source-attributed image reference
+- Pedro Pachuca (Advex) — no source-attributed image reference
+- Qasim Wani (Advex) — no source-attributed image reference
+- Pieter van der Does (Adyen) — no source-attributed image reference
+- Arnout Schuijff (Adyen) — no source-attributed image reference
+- Andrew Hunter (Adzuna) — no source-attributed image reference
+- Doug Monro (Adzuna) — no source-attributed image reference
+- Cy Khormaee (AegisAI) — no source-attributed image reference
+- Ryan Luo (AegisAI) — no source-attributed image reference
+- David Goldschlag (Aembit) — no source-attributed image reference
+- Kevin Sapp (Aembit) — no source-attributed image reference
+- Tim Seithe (Aeon) — no source-attributed image reference
+- Samuel Frey (Aeon) — no source-attributed image reference
+- Gilbert Little (Aepona) — no source-attributed image reference
+- Feng Zhang (Aera Therapeutics) — no source-attributed image reference
+- Adam Heffez (Aerial Intel) — no source-attributed image reference
+- Omkar Joshi (Aerial Intel) — no source-attributed image reference
+- Derrick Liu (Aerial Intel) — no source-attributed image reference
+- Alexander Perrien (Aerit) — no source-attributed image reference
+- Sébastien Fiedorow (Aerleum) — no source-attributed image reference
+- Steven Bardey (Aerleum) — no source-attributed image reference
+- Rahul Sidhu (Aerodome) — no source-attributed image reference
+- Kenaniah Cerny (Aerodome) — no source-attributed image reference
+- Alexander Cutler (Aerodrome) — no source-attributed image reference
+- Yuri Sagalov (AeroFS) — no source-attributed image reference
+- Changming Liu (Aerohive) — no source-attributed image reference
+- Yuval Bar-Gil (AeroScout) — no source-attributed image reference
+- Raymond Wang (AeroVect) — no source-attributed image reference
+- Eugenio Donati (AeroVect) — no source-attributed image reference
+- Pavle Jeremić (Aether Bio) — no source-attributed image reference
+- Jay Zaveri (Aether Bio) — no source-attributed image reference
+- Dhruv Agrawal (Aether Biomedical) — no source-attributed image reference
+- Faith Jiwakhan (Aether Biomedical) — no source-attributed image reference
+- Baiju Bhatt (Aetherflux) — no source-attributed image reference
+- Julian Koh (Aevo) — no source-attributed image reference
+- Ken Chan (Aevo) — no source-attributed image reference
+- Manuel Häußler (Aevoloop) — no source-attributed image reference
+- Philipp Keßler (Aevoloop) — no source-attributed image reference
+- Ben Toner (Affinda) — no source-attributed image reference
+- Tim Toner (Affinda) — no source-attributed image reference
+- Sean Nolan (Affinia Therapeutics) — no source-attributed image reference
+- Rick Modi (Affinia Therapeutics) — no source-attributed image reference
+- Luk Vandenberghe (Affinia Therapeutics) — no source-attributed image reference
+- Nathan Gettings (Affirm) — no source-attributed image reference
+- Hassan Ahmed (Affirmed Networks) — no source-attributed image reference
+- Stephan Noll (Affirmed Networks) — no source-attributed image reference
+- Terry Durand (Affirmed Networks) — no source-attributed image reference
+- Timothy Mortsolf (Affirmed Networks) — no source-attributed image reference
+- Fabian Wesemann (Afori) — no source-attributed image reference
+- Sergi Baños (Afori) — no source-attributed image reference
+- Matt Schwartz (Afresh Technologies) — no source-attributed image reference
+- Nathan Fenner (Afresh Technologies) — no source-attributed image reference
+- Volodymyr Kuleshov (Afresh Technologies) — no source-attributed image reference
+- Tope Alabi (Afriex) — no source-attributed image reference
+- John Obirije (Afriex) — no source-attributed image reference
+- Kevin Xu (AfterHour) — no source-attributed image reference
+- Nick Molnar (Afterpay) — no source-attributed image reference
+- Anthony Eisen (Afterpay) — no source-attributed image reference
+- Spencer Mateega (AfterQuery) — no source-attributed image reference
+- Carlos Georgescu (AfterQuery) — no source-attributed image reference
+- Danny Tang (AfterQuery) — no source-attributed image reference
+- Andres Ruiz (Ag Intellisense) — no source-attributed image reference
+- Kim Bender (Ag Intellisense) — no source-attributed image reference
+- Torbjørn Ølshøj Jensen (Again) — no source-attributed image reference
+- Max Kufner (Again) — no source-attributed image reference
+- Andrew Trees (Agathos) — no source-attributed image reference
+- Alex Reibman (Agency) — no source-attributed image reference
+- Adam Silverman (Agency) — no source-attributed image reference
+- Shawn Qiu (Agency) — no source-attributed image reference
+- Aunim Hossain (Agent) — no source-attributed image reference
+- Nathan Villagaray-Carski (Agent) — no source-attributed image reference
+- Pierre-Antoine Rohr Lacoste (Agent Astra) — no source-attributed image reference
+- Artur Zhdanov (Agent Astra) — no source-attributed image reference
+- Rhu Hashemi (Agent Astra) — no source-attributed image reference
+- Karen Serfaty (Agentcard) — no source-attributed image reference
+- Felipe Abello (Agentcard) — no source-attributed image reference
+- Luis Pino (Agentero) — no source-attributed image reference
+- Arthur Leopold (Agentio) — no source-attributed image reference
+- Jonathan Meyers (Agentio) — no source-attributed image reference
+- Haakam Aujla (AgentMail) — no source-attributed image reference
+- Michael Kim (AgentMail) — no source-attributed image reference
+- Adi Singh (AgentMail) — no source-attributed image reference
+- Niji Sabharwal (AgentSync) — no source-attributed image reference
+- Jenn Knight (AgentSync) — no source-attributed image reference
+- Andrey Marey (AgentWeb) — no source-attributed image reference
+- Egor Kuzmichev (AgentWeb) — no source-attributed image reference
+- Konstantin Golubitsky (Aghanim) — no source-attributed image reference
+- Constantin Andry (Aghanim) — no source-attributed image reference
+- Albert Tugushev (Aghanim) — no source-attributed image reference
+- Michael Hulse (Agile Analog) — no source-attributed image reference
+- Zhaopeng Chen (Agile Robots) — no source-attributed image reference
+- Peter Meusel (Agile Robots) — no source-attributed image reference
+- Daudi Barnes (Agile Space Industries) — no source-attributed image reference
+- Jeffrey Max (Agile Space Industries) — no source-attributed image reference
+- Tony Tay (AgileAlgo) — no source-attributed image reference
+- Francis Lee (AgileAlgo) — no source-attributed image reference
+- Esther Oh (Agili8) — no source-attributed image reference
+- Patrick D. McGuckian (Aglide) — no source-attributed image reference
+- Oliver Colebourne (Aglide) — no source-attributed image reference
+- Naithan Jones (AgLocal) — no source-attributed image reference
+- Mohamed AlTantawy (Agolo) — no source-attributed image reference
+- Sage Wohns (Agolo) — no source-attributed image reference
+- Nick van Eck (Agora) — no source-attributed image reference
+- Drake Evans (Agora) — no source-attributed image reference
+- Joe McGrady (Agora) — no source-attributed image reference
+- Alex Montanari (AGRA Farming Technologies) — no source-attributed image reference
+- Marty Ringlein (Agree) — no source-attributed image reference
+- Will Hubbard (Agree) — no source-attributed image reference
+- Evan Dudla (Agree) — no source-attributed image reference
+- Caile Ditterich (AgriChain) — no source-attributed image reference
+- Sam Webb (AgriChain) — no source-attributed image reference
+- Justin Webb (AgriWebb) — no source-attributed image reference
+- Kevin Baum (AgriWebb) — no source-attributed image reference
+- John Fargher (AgriWebb) — no source-attributed image reference
+- Paolin Pascot (Agryco) — no source-attributed image reference
+- Clément Le Fournis (Agryco) — no source-attributed image reference
+- Dinh Nguyen (Agryco) — no source-attributed image reference
+- Bronwyn Darlington (Agscent) — no source-attributed image reference
+- Tim Bucher (Agtonomy) — no source-attributed image reference
+- Alexander Reichert (AgVend) — no source-attributed image reference
+- Eli Rosenberg (AgVend) — no source-attributed image reference
+- Dipti Borkar (Ahana) — no source-attributed image reference
+- Steven Mih (Ahana) — no source-attributed image reference
+- David Simmen (Ahana) — no source-attributed image reference
+- Shweta Saxena (AI Gizmo) — no source-attributed image reference
+- Somsubhra GanChoudhuri (AI Palette) — no source-attributed image reference
+- Himanshu Upreti (AI Palette) — no source-attributed image reference
+- Dennis Yap (AI Seer) — no source-attributed image reference
+- Maor Ezer (ai.work) — no source-attributed image reference
+- Nir Nahum (ai.work) — no source-attributed image reference
+- Hannu-Tapani Leppänen (Aibidia) — no source-attributed image reference
+- Tan Geok Leng (Aida Technologies) — no source-attributed image reference
+- Shonali Krishnaswamy (Aida Technologies) — no source-attributed image reference
+- Maggie Norris (Aidaly) — no source-attributed image reference
+- Steve Gu (AiFi) — no source-attributed image reference
+- Ying Zheng (AiFi) — no source-attributed image reference
+- João Diogo Falcão (AiFi) — no source-attributed image reference
+- Viktor Matyas (Aignostics) — no source-attributed image reference
+- Maximilian Alber (Aignostics) — no source-attributed image reference
+- Frederick Klauschen (Aignostics) — no source-attributed image reference
+- Klaus-Robert Müller (Aignostics) — no source-attributed image reference
+- Sloan Dean (AI Hospitality Group) — no source-attributed image reference
+- Kishan Dahya (AI Hospitality Group) — no source-attributed image reference
+- Adam Sadilek (AIM Intelligent Machines) — no source-attributed image reference
+- Shane Hegde (Air) — no source-attributed image reference
+- Tyler Strand (Air) — no source-attributed image reference
+- Efrat Sagi-Ofir (Air Doctor) — no source-attributed image reference
+- Glenn Carvajal (AIR Platforms) — no source-attributed image reference
+- Arbi Abeshi (AIR Platforms) — no source-attributed image reference
+- Joe Burdis (AIR Platforms) — no source-attributed image reference
+- Lisa Dyson (Air Protein) — no source-attributed image reference
+- John Reed (Air Protein) — no source-attributed image reference
+- Phillip Buckendorf (Air Space Intelligence) — no source-attributed image reference
+- Kris Dorosz (Air Space Intelligence) — no source-attributed image reference
+- Lucas Kukielka (Air Space Intelligence) — no source-attributed image reference
+- Ahmet Bahadir Ozdemir (Airalo) — no source-attributed image reference
+- Abraham Burak (Airalo) — no source-attributed image reference
+- Duran Akcaylier (Airalo) — no source-attributed image reference
+- Thejo Kote (Airbase) — no source-attributed image reference
+- Brian Chesky (Airbnb) — no source-attributed image reference
+- Joe Gebbia (Airbnb) — no source-attributed image reference
+- Nathan Blecharczyk (Airbnb) — no source-attributed image reference
+- Naman Pushp (Airbound) — no source-attributed image reference
+- Chris Tsai (Airbrite) — no source-attributed image reference
+- Brian Nguyen (Airbrite) — no source-attributed image reference
+- Peter Shih (Airbrite) — no source-attributed image reference
+- Gilles Poupardin (Airbuds) — no source-attributed image reference
+- Gawen Arab (Airbuds) — no source-attributed image reference
+- Michel Tricot (Airbyte) — no source-attributed image reference
+- Jean Lafleur (Airbyte) — no source-attributed image reference
+- Xavier Durand (Aircall) — no source-attributed image reference
+- Jonathon Barkl (AirGarage) — no source-attributed image reference
+- Chelsea Border (AirGarage) — no source-attributed image reference
+- Scott Fitsimones (AirGarage) — no source-attributed image reference
+- Brett Matson (Airgentic) — no source-attributed image reference
+- Archie Hooper (Airgentic) — no source-attributed image reference
+- Gregory Raleigh (Airgo Networks) — no source-attributed image reference
+- David Johnson (Airgo Networks) — no source-attributed image reference
+- Geert Awater (Airgo Networks) — no source-attributed image reference
+- Wiktor Warchałowski (Airly) — no source-attributed image reference
+- Michał Misiek (Airly) — no source-attributed image reference
+- Aleksander Konior (Airly) — no source-attributed image reference
+- Maria Gregorio (Airmart) — no source-attributed image reference
+- Kumar Saurabh (AirMDR) — no source-attributed image reference
+- Srikant Vissamsetti (AirMDR) — no source-attributed image reference
+- Ran Krauss (Airobotics) — no source-attributed image reference
+- Meir Kliner (Airobotics) — no source-attributed image reference
+- Ani Terada (AironWorks) — no source-attributed image reference
+- Gonen Krak (AironWorks) — no source-attributed image reference
+- Alex Halliday (AirOps) — no source-attributed image reference
+- Matt Hammel (AirOps) — no source-attributed image reference
+- Berna Gonzalez (AirOps) — no source-attributed image reference
+- Hannon Comazzetto (AirRobe) — no source-attributed image reference
+- Vadim Yasinovsky (airSlate) — no source-attributed image reference
+- Borya Shakhnovich (airSlate) — no source-attributed image reference
+- Kyle Tan (Airsquire) — no source-attributed image reference
+- Yanbin Zhong (Airsquire) — no source-attributed image reference
+- Yue You (Airsquire) — no source-attributed image reference
+- Deepesh Nath (Airstack) — no source-attributed image reference
+- Sarvesh Jain (Airstack) — no source-attributed image reference
+- Vysakh Nair (Airstack) — no source-attributed image reference
+- Max Edwards (Airstride) — no source-attributed image reference
+- Howie Liu (Airtable) — no source-attributed image reference
+- Andrew Ofstad (Airtable) — no source-attributed image reference
+- Emmett Nicholas (Airtable) — no source-attributed image reference
+- Thomas Bücheler (AIRTEAM Aerial Intelligence) — no source-attributed image reference
+- Sean Parker (Airtime) — no source-attributed image reference
+- Shawn Fanning (Airtime) — no source-attributed image reference
+- Joey Liaw (Airtime) — no source-attributed image reference
+- Ruben Galindo Steckel (Airtm) — no source-attributed image reference
+- Antonio Garcia Aerenlund (Airtm) — no source-attributed image reference
+- Jonathan Downey (Airware) — no source-attributed image reference
+- Jordan Liu (AIsa) — no source-attributed image reference
+- Udi Oster (Aitan) — no source-attributed image reference
+- Daniel Almog (Aitan) — no source-attributed image reference
+- Rune Kvist (AIUC) — no source-attributed image reference
+- Rajiv Dattani (AIUC) — no source-attributed image reference
+- Lucía Marí Sanguino (AIVA) — no source-attributed image reference
+- Paula Rodriguez Jou (AIVA) — no source-attributed image reference
+- Hannu Valtonen (Aiven) — no source-attributed image reference
+- Mika Eloranta (Aiven) — no source-attributed image reference
+- Ajay Kshatriya (Aizen Therapeutics) — no source-attributed image reference
+- David Van Valen (Aizen Therapeutics) — no source-attributed image reference
+- Anderson Sumarli (Ajaib) — no source-attributed image reference
+- Yada Piyajomkwan (Ajaib) — no source-attributed image reference
+- Alex Weinberger (Ajax) — no source-attributed image reference
+- Jack Weinberger (Ajax) — no source-attributed image reference
+- William Lin (AKA Identity) — no source-attributed image reference
+- Rob Fry (AKA Identity) — no source-attributed image reference
+- Vinay Dube (Akasa Air) — no source-attributed image reference
+- Aditya Ghosh (Akasa Air) — no source-attributed image reference
+- Nick Carter (Akaysha Energy) — no source-attributed image reference
+- Paul Curnow (Akaysha Energy) — no source-attributed image reference
+- Michael Kissner (Akhetonics) — no source-attributed image reference
+- Leonardo Del Bino (Akhetonics) — no source-attributed image reference
+- Jean Yang (Akita Software) — no source-attributed image reference
+- Danielle Clanaman (Akita Health) — no source-attributed image reference
+- Jared Brier (AKKO) — no source-attributed image reference
+- Eric Schneider (AKKO) — no source-attributed image reference
+- Leonid Lukyanov (Aklivity) — no source-attributed image reference
+- John Fallows (Aklivity) — no source-attributed image reference
+- Garry Nolan (Akoya Biosciences) — no source-attributed image reference
+- Todd Foley (Aktis Oncology) — no source-attributed image reference
+- Patrick Baeuerle (Aktis Oncology) — no source-attributed image reference
+- Brian Goodman (Aktis Oncology) — no source-attributed image reference
+- Samuel Falmagne (Akur8) — no source-attributed image reference
+- Brune de Linares (Akur8) — no source-attributed image reference
+- Jean-Charles Samuelian (Alan) — no source-attributed image reference
+- Charles Gorintin (Alan) — no source-attributed image reference
+- Joyce Zhang Gray (Alariss) — no source-attributed image reference
+- Nicholas Manske (Alariss) — no source-attributed image reference
+- Willem Jongert (Alaro) — no source-attributed image reference
+- Igor Adamski (Alaro) — no source-attributed image reference
+- Tom Walkinshaw (Alba Orbital) — no source-attributed image reference
+- Dante Vaisbort (Albacore) — no source-attributed image reference
+- John Huddleston (Albacore) — no source-attributed image reference
+- Yinon Ravid (Albert) — no source-attributed image reference
+- Andrzej Baraniak (Albert) — no source-attributed image reference
+- Ángel Sahagún (albo) — no source-attributed image reference
+- Leopold Spenner (alcemy) — no source-attributed image reference
+- Robert Meyer (alcemy) — no source-attributed image reference
+- Nikil Viswanathan (Alchemy) — no source-attributed image reference
+- Joe Lau (Alchemy) — no source-attributed image reference
+- Sid Viswanathan (Alchemy Health) — no source-attributed image reference
+- Peter Park (Alchemy Health) — no source-attributed image reference
+- Khanjan Desai (Alchemy Nano) — no source-attributed image reference
+- Chong Shen (Alchemy Nano) — no source-attributed image reference
+- Uttaran Nayak (Alchemyst AI) — no source-attributed image reference
+- Anuran Roy (Alchemyst AI) — no source-attributed image reference
+- Will Rice (Alecto) — no source-attributed image reference
+- Arnon Rosenthal (Alector) — no source-attributed image reference
+- Farzad Mostashari (Aledade) — no source-attributed image reference
+- Mat Kendall (Aledade) — no source-attributed image reference
+- Michael Beller (Aleo) — no source-attributed image reference
+- Dylan McGuire (Aleph Surgical) — no source-attributed image reference
+- Ryan McGuire (Aleph Surgical) — no source-attributed image reference
+- Gastón Zelerteins (Alephee) — no source-attributed image reference
+- Javier Neumann (Alephee) — no source-attributed image reference
+- Jonathan Saiegh (Alephee) — no source-attributed image reference
+- Nirav Shah (Alertive) — no source-attributed image reference
+- Noah Manders (Alertive) — no source-attributed image reference
+- Jorge Sanchez (Alertive) — no source-attributed image reference
+- Stuart Oda (Alesca Life) — no source-attributed image reference
+- Lisa Kaplan (Alethea) — no source-attributed image reference
+- Adam Mead (Alethio Therapeutics) — no source-attributed image reference
+- Beth Psaila (Alethio Therapeutics) — no source-attributed image reference
+- Simon Beitz (Alex Bank) — no source-attributed image reference
+- Craig Fenwick (Alex Bank) — no source-attributed image reference
+- Fabian Zolk (AlfaDocs) — no source-attributed image reference
+- Daniel Moreno (Alfred) — no source-attributed image reference
+- John Newton (Alfresco) — no source-attributed image reference
+- John Powell (Alfresco) — no source-attributed image reference
+- Silvio Micali (Algorand) — no source-attributed image reference
+- Diego Oppenheimer (Algorithmia) — no source-attributed image reference
+- Kenny Daniel (Algorithmia) — no source-attributed image reference
+- Manoj Gopalkrishnan (Algorithmic Biologics) — no source-attributed image reference
+- Jonathan Baker (AlgoViral) — no source-attributed image reference
+- Philip Howson (AlgoViral) — no source-attributed image reference
+- Aleks Đekić (Alguna) — no source-attributed image reference
+- Jamie MacLeod (Alguna) — no source-attributed image reference
+- Justin Effron (ALICE) — no source-attributed image reference
+- Alexander Shashou (ALICE) — no source-attributed image reference
+- Dmitry Koltunov (ALICE) — no source-attributed image reference
+- Théau Peronnin (Alice & Bob) — no source-attributed image reference
+- Raphaël Lescanne (Alice & Bob) — no source-attributed image reference
+- René Morkos (ALICE Technologies) — no source-attributed image reference
+- Dominique Karg (AlienVault) — no source-attributed image reference
+- Julio Casal (AlienVault) — no source-attributed image reference
+- Alberto Román (AlienVault) — no source-attributed image reference
+- Paxton Maeder-York (Alife) — no source-attributed image reference
+- Gal Aga (Aligned) — no source-attributed image reference
+- Gal Deitsch (Aligned) — no source-attributed image reference
+- Yotam Sela (Aligned) — no source-attributed image reference
+- John Provine (Aligned Carbon) — no source-attributed image reference
+- Crystale Dunn Lapham (Aligned Marketplace) — no source-attributed image reference
+- Taylor Larsen (Aligned Marketplace) — no source-attributed image reference
+- Peter Monaco (Aligned Marketplace) — no source-attributed image reference
+- Alex Wess (Aligned Marketplace) — no source-attributed image reference
+- Fernando Ribeiro (Alinea Health) — no source-attributed image reference
+- Willian Menegali (Alinea Health) — no source-attributed image reference
+- David Albert (AliveCor) — no source-attributed image reference
+- Bruce Satchwell (AliveCor) — no source-attributed image reference
+- Kim Barnett (AliveCor) — no source-attributed image reference
+- S. Roy Kimura (Alivexis) — no source-attributed image reference
+- Kazuki Ohno (Alivexis) — no source-attributed image reference
+- Alexandra Mysoor (Alix) — no source-attributed image reference
+- Hugh Tamassia (Alix) — no source-attributed image reference
+- Helen Y. Chen (Alixia) — no source-attributed image reference
+- Olof Mollstedt (Alixia) — no source-attributed image reference
+- Leo Zhang (Alkimiya) — no source-attributed image reference
+- Ricardo Grobel (Alkimiya) — no source-attributed image reference
+- Amir Khan (Alkira) — no source-attributed image reference
+- Atif Khan (Alkira) — no source-attributed image reference
+- Ken Chong (All Day Kitchens) — no source-attributed image reference
+- Matt Sawchuk (All Day Kitchens) — no source-attributed image reference
+- Andro Radonich (All Day Kitchens) — no source-attributed image reference
+- Russell Simmons (All Def Digital) — no source-attributed image reference
+- Jonatan Marc Rasmussen (All Gravy) — no source-attributed image reference
+- Kristian Lundager (All Gravy) — no source-attributed image reference
+- Rachel Blank (Allara Health) — no source-attributed image reference
+- Tim Brown (Allbirds) — no source-attributed image reference
+- Joey Zwillinger (Allbirds) — no source-attributed image reference
+- Yuchun Lee (Allego) — no source-attributed image reference
+- Mark Magnacca (Allego) — no source-attributed image reference
+- John Xu (Alleviate Health) — no source-attributed image reference
+- Saathvik Boompelli (Alleviate Health) — no source-attributed image reference
+- Imran Khan (Alliance DAO) — no source-attributed image reference
+- Qiao Wang (Alliance DAO) — no source-attributed image reference
+- Pedro Guerrero (Aloi) — no source-attributed image reference
+- Rodrigo Burgos (Aloi) — no source-attributed image reference
+- Samuel Giraldo Hoyos (Aloi) — no source-attributed image reference
+- Aditya Iyer (Allos) — no source-attributed image reference
+- Tobias Kask (Alloverse) — no source-attributed image reference
+- Patrik Sjöberg (Alloverse) — no source-attributed image reference
+- Sara Du (Alloy Automation) — no source-attributed image reference
+- Gregg Mojica (Alloy Automation) — no source-attributed image reference
+- Errik Anderson (Alloy Therapeutics) — no source-attributed image reference
+- Roger Reed (Alloyed) — no source-attributed image reference
+- Riaz Mehta (Allrites) — no source-attributed image reference
+- Stas Matviyenko (Allset) — no source-attributed image reference
+- Anna Polishchuk (Allset) — no source-attributed image reference
+- Hersh Tapadia (Allstacks) — no source-attributed image reference
+- Jeremy Freeman (Allstacks) — no source-attributed image reference
+- Cameron Knox (Allume Energy) — no source-attributed image reference
+- Andrew Justo (Allume Energy) — no source-attributed image reference
+- Mara Schmiedt (Alluvial) — no source-attributed image reference
+- Matt Leisinger (Alluvial) — no source-attributed image reference
+- Haoyuan Li (Alluxio) — no source-attributed image reference
+- Amelia Wong (Alluxio) — no source-attributed image reference
+- Vetri Vellore (Ally.io) — no source-attributed image reference
+- Sahil Sahni (AllyO) — no source-attributed image reference
+- Ankit Somani (AllyO) — no source-attributed image reference
+- Harry Ritter (Alma) — no source-attributed image reference
+- Adam Nathan (Almanac) — no source-attributed image reference
+- Nathan Taylor Thompson (Almanac) — no source-attributed image reference
+- Travis Soukup (Aloft) — no source-attributed image reference
+- Yongxing Deng (Aloft) — no source-attributed image reference
+- Austin Diamond (Alongside) — no source-attributed image reference
+- Jun Ho Hong (Alongside) — no source-attributed image reference
+- Gauthier Le Meur (Alongside) — no source-attributed image reference
+- Yoni Broyde (Alooma) — no source-attributed image reference
+- Yair Weinberger (Alooma) — no source-attributed image reference
+- Jan Coppens (Aloxy) — no source-attributed image reference
+- Glenn Ergeerts (Aloxy) — no source-attributed image reference
+- Carl Stevens (Aloxy) — no source-attributed image reference
+- François Bénard (Alpha-9 Oncology) — no source-attributed image reference
+- Kuo-Shyan Lin (Alpha-9 Oncology) — no source-attributed image reference
+- David Perrin (Alpha-9 Oncology) — no source-attributed image reference
+- Hayden Hughes (Alpha Impact) — no source-attributed image reference
+- Austin Chaird (Alpha Impact) — no source-attributed image reference
+- Marc Nunes (AlphaNova) — no source-attributed image reference
+- Alexey Shurygin (AlphaNova) — no source-attributed image reference
+- Magi Richani (Alpine Bio) — no source-attributed image reference
+- Matt Segal (Alpine Start) — no source-attributed image reference
+- Alex Hanifin (Alpine Start) — no source-attributed image reference
+- Nici Sundén-Cullberg (Alrik) — no source-attributed image reference
+- Axel Enblad (Alrik) — no source-attributed image reference
+- Mukesh Chatter (Alsym Energy) — no source-attributed image reference
+- Kripa Varanasi (Alsym Energy) — no source-attributed image reference
+- Nikhil Koratkar (Alsym Energy) — no source-attributed image reference
+- Leore Avidar (Alt) — no source-attributed image reference
+- Brad Liebmann (alt.bank) — no source-attributed image reference
+- Tima Anoshechkin (Alta VR) — no source-attributed image reference
+- Joel van de Vorstenbosch (Alta VR) — no source-attributed image reference
+- Boramy Unn (Alta VR) — no source-attributed image reference
+- Evan Smith (Altana) — no source-attributed image reference
+- Peter Swartz (Altana) — no source-attributed image reference
+- Raphael Tehranian (Altana) — no source-attributed image reference
+- Eva Tuecke (Altara) — no source-attributed image reference
+- Catherine Yeo (Altara) — no source-attributed image reference
+- Andrew Ahn (Altera) — no source-attributed image reference
+- Shuying Luo (Altera) — no source-attributed image reference
+- Nico Christie (Altera) — no source-attributed image reference
+- Aaron McDonald (Altered State Machine) — no source-attributed image reference
+- Phil Williams (Altered State Machine) — no source-attributed image reference
+- Hal Smith Stevens (Altered State Machine) — no source-attributed image reference
+- Luiz Eduardo Bettega (Altis) — no source-attributed image reference
+- Pedro De Paula (Altis) — no source-attributed image reference
+- Eduardo Renda (Altis) — no source-attributed image reference
+- Ed Walker (Altitude AI) — no source-attributed image reference
+- Eric Satz (Alto) — no source-attributed image reference
+- Thibaud Martin (Altrove) — no source-attributed image reference
+- Joonatan Laulainen (Altrove) — no source-attributed image reference
+- David Gudmundson (AltspaceVR) — no source-attributed image reference
+- Luis Olave (Altur) — no source-attributed image reference
+- Dan Mashiter (Alvin) — no source-attributed image reference
+- Martin Sahlén (Alvin) — no source-attributed image reference
+- Greg Segall (Alyce) — no source-attributed image reference
+- Ilan Samish (Amai Proteins) — no source-attributed image reference
+- Philipp Hartz (Amara) — no source-attributed image reference
+- Richard Hector (Amara) — no source-attributed image reference
+- Silvia Hope (AmazingCo) — no source-attributed image reference
+- Jeremy Cox (AmazingCo) — no source-attributed image reference
+- Nick Brozovic (AmazingCo) — no source-attributed image reference
+- Daniel Cox (AmazingCo) — no source-attributed image reference
+- Wayne Huo (Amber Group) — no source-attributed image reference
+- Tony He (Amber Group) — no source-attributed image reference
+- Thomas Zhu (Amber Group) — no source-attributed image reference
+- Prakash Bhalerao (Amber Networks) — no source-attributed image reference
+- Amar Gupta (Amber Networks) — no source-attributed image reference
+- Tongtong Gong (Amberdata) — no source-attributed image reference
+- Satyam Sinha (Acuvity) — no source-attributed image reference
+- Antoine Mercadel (Acuvity) — no source-attributed image reference
+- Aymeric Zhuo (Agemo) — no source-attributed image reference
+- Osman Ramadan (Agemo) — no source-attributed image reference
+- Paul Martino (Aggregate Knowledge) — no source-attributed image reference
+- Chris Law (Aggregate Knowledge) — no source-attributed image reference
+- Jesse Horwitz (Agora Brands) — no source-attributed image reference
+- Ben Cogan (Agora Brands) — no source-attributed image reference
+- Ray Cao (Agora Brands) — no source-attributed image reference
+- Adaeze Onwumere (Aku) — no source-attributed image reference
+- Philip Lee (Ambiguous AI) — no source-attributed image reference
+- Dan Hsiao (Ambiguous AI) — no source-attributed image reference
+- Eli Giovanetti (AMCA) — no source-attributed image reference
+- Howard Bobb (AMCC) — no source-attributed image reference
+- Joseph Mingione (AMCC) — no source-attributed image reference
+- Florian Weber (Amen) — no source-attributed image reference
+- Ricki Vester Gregersen (Amen) — no source-attributed image reference
+- Arani Bhattacharyay (American Terawatt) — no source-attributed image reference
+- Robert Parker (American Terawatt) — no source-attributed image reference
+- Victor Chernetsky (AmigoCloud) — no source-attributed image reference
+- Roger Billerey-Mosier (Amino) — no source-attributed image reference
+- Maudie Shah (Amino) — no source-attributed image reference
+- Sumul Shah (Amino) — no source-attributed image reference
+- Ben Anderson (Amino Apps) — no source-attributed image reference
+- Yin Wang (Amino Apps) — no source-attributed image reference
+- Caspar Barnes (AminoChain) — no source-attributed image reference
+- Max Matthews (AminoChain) — no source-attributed image reference
+- Philip House (Amper Technologies) — no source-attributed image reference
+- Brian Smith (Ample Hills Creamery) — no source-attributed image reference
+- Jackie Cuscuna (Ample Hills Creamery) — no source-attributed image reference
+- Evan Kuo (Ampleforth) — no source-attributed image reference
+- Maximilian Urban (Amplifold) — no source-attributed image reference
+- Enzo Kopperger (Amplifold) — no source-attributed image reference
+- Christian Johnston (AMT) — no source-attributed image reference
+- Wilfried Fischer (AMW) — no source-attributed image reference
+- Avijit Rajak (Amwoodo) — no source-attributed image reference
+- Eva Steele (Amytis) — no source-attributed image reference
+- Freddie Starkey (Amytis) — no source-attributed image reference
+- Sue Haddleton (Anaplan) — no source-attributed image reference
+- Dan Taggart (Ancestry) — no source-attributed image reference
+- Howard Xu (Ancient8) — no source-attributed image reference
+- Nathan L (Ancient8) — no source-attributed image reference
+- William Phan (Ancient8) — no source-attributed image reference
+- Roland Buelow (Ancora Biotech) — no source-attributed image reference
+- Ben Buelow (Ancora Biotech) — no source-attributed image reference
+- Tinah Hong (Andera) — no source-attributed image reference
+- Alexandre Ramin (Andjaro) — no source-attributed image reference
+- Benoit Ozan (Andjaro) — no source-attributed image reference
+- James Smits (Andrena) — no source-attributed image reference
+- Alin Bui (Anduin) — no source-attributed image reference
+- Bryan Silverthorn (Angaza) — no source-attributed image reference
+- Victoria Arch (Angaza) — no source-attributed image reference
+- Babak Nivi (AngelList) — no source-attributed image reference
+- Guillaume Nervo (Angle Labs) — no source-attributed image reference
+- Picodes (Angle Labs) — no source-attributed image reference
+- Tom Clifton (Animoto) — no source-attributed image reference
+- Nicolai Bing (ANINE BING) — no source-attributed image reference
+- Mathieu Alengrin (Ankorstore) — no source-attributed image reference
+- Gwen Le Calvez (Annette) — no source-attributed image reference
+- Kannan Goundan (Anrok) — no source-attributed image reference
+- Kay Rathschlag (Antelope) — no source-attributed image reference
+- Philipp Schwarz (Antelope) — no source-attributed image reference
+- Patrick Thumm (Antelope) — no source-attributed image reference
+- Young-Jae Kim (Anthill) — no source-attributed image reference
+- Liam Norris (Anti Ordinary) — no source-attributed image reference
+- Brodie Robinson (Anti Ordinary) — no source-attributed image reference
+- Frank Yan (Antihero Studios) — no source-attributed image reference
+- Alex Langshur (Antioch) — no source-attributed image reference
+- Michael Calvey (Antioch) — no source-attributed image reference
+- Colton Swingle (Antioch) — no source-attributed image reference
+- Collin Schlager (Antioch) — no source-attributed image reference
+- Omer Perchik (Any.do) — no source-attributed image reference
+- Rafael Szuminski (Anyone AI) — no source-attributed image reference
+- Philipp Moritz (Anyscale) — no source-attributed image reference
+- Dhruv Amin (Anything) — no source-attributed image reference
+- Marcus Lowe (Anything) — no source-attributed image reference
+- Sam Wesley (AnyTopic) — no source-attributed image reference
+- Adam Habari (Anyword) — no source-attributed image reference
+- Matan Derman (Apex Security) — no source-attributed image reference
+- Max Benassi (Apex Space) — no source-attributed image reference
+- Allan Knabe (Apiable) — no source-attributed image reference
+- Satyam Sinha (Aporeto) — no source-attributed image reference
+- Wenqi Zeng (Apostle Inc) — no source-attributed image reference
+- Tim Ismiliaev (Apostro) — no source-attributed image reference
+- Pablo Diaz-Gutierrez (Appfluence) — no source-attributed image reference
+- Mike O'Brien (Appirio) — no source-attributed image reference
+- Carsten Neumann (AppNavi) — no source-attributed image reference
+- Ian Fischer (Apportable) — no source-attributed image reference
+- Sky Kelsey (Apptentive) — no source-attributed image reference
+- Paul McLachlan (Apptio) — no source-attributed image reference
+- Chris Will (Apriso) — no source-attributed image reference
+- Simon Raboczi (Apromore) — no source-attributed image reference
+- Maxine Lim (Apropose) — no source-attributed image reference
+- Jeeyun Kim (Apteligent) — no source-attributed image reference
+- Phil Delansay (Aquantia) — no source-attributed image reference
+- Bill Woodruff (Aquantia) — no source-attributed image reference
+- Jasper Wheeler (Ara) — no source-attributed image reference
+- Stuart Clark (Ara) — no source-attributed image reference
+- Nicolas Muller (Arago) — no source-attributed image reference
+- Eliott Sarrey (Arago) — no source-attributed image reference
+- Ambroise Müller (Arago) — no source-attributed image reference
+- Aryamika Bhatia Ondaatje (Aranya) — no source-attributed image reference
+- Pooja Rajdev (Arborum Labs) — no source-attributed image reference
+- Mark McQuade (Arcee AI) — no source-attributed image reference
+- Jason Trigg (Arch Labs) — no source-attributed image reference
+- Joel Stein (Arch Labs) — no source-attributed image reference
+- Sam McLane (Arctic Wolf) — no source-attributed image reference
+- Matthew Thurston (Arctic Wolf) — no source-attributed image reference
+- Leon Stawowiak (Arctis AI) — no source-attributed image reference
+- Itamar Lesuisse (Argent) — no source-attributed image reference
+- Ryan Atallah (Argo) — no source-attributed image reference
+- Michael Grady (Argon Networks) — no source-attributed image reference
+- Maximilian Reeker (Arive (getarive.com)) — no source-attributed image reference
+- Matthew Ford (Arkose Labs) — no source-attributed image reference
+- Axel Hansen (Armstrong Robotics) — no source-attributed image reference
+- Jonah Varon (Armstrong Robotics) — no source-attributed image reference
+- Dominik Zane (Around) — no source-attributed image reference
+- Matt Zakutny (Around) — no source-attributed image reference
+- Evan Dhillon (Arpeggi Labs) — no source-attributed image reference
+- Kyle Dhillon (Arpeggi Labs) — no source-attributed image reference
+- Michael Chen (Arphie) — no source-attributed image reference
+- Tal Baron (Arrakis Security) — no source-attributed image reference
+- Omer Efrat (Arrakis Security) — no source-attributed image reference
+- Ron Shani (Arrakis Security) — no source-attributed image reference
+- Phillip Zedalis (Array (fintech)) — no source-attributed image reference
+- Derek Yeung (Arrcus) — no source-attributed image reference
+- Stuart Lutzker (ArriVent BioPharma) — no source-attributed image reference
+- Carter Springall (Artifact AI) — no source-attributed image reference
+- Pankaj Manglik (Aruba Networks) — no source-attributed image reference
+- William Jones (Arweave) — no source-attributed image reference
+- Brendan Quinlan (Aryeo) — no source-attributed image reference
+- Chase Reid (Aslan Protects) — no source-attributed image reference
+- Ansel Tessier (Aslan Protects) — no source-attributed image reference
+- Elad Katz (Aspect Health) — no source-attributed image reference
+- Jean-Baptiste Lacambre (AspenNav) — no source-attributed image reference
+- Marine Slingue (AspenNav) — no source-attributed image reference
+- Brad Smith (Aspire Health) — no source-attributed image reference
+- Jonathan Pease (Asseta) — no source-attributed image reference
+- Danial Afzal (Asseta) — no source-attributed image reference
+- Raphael Machioni (Assis) — no source-attributed image reference
+- Vagner Dutra (Assis) — no source-attributed image reference
+- Giovanni Vatieri (Assist (assi.st)) — no source-attributed image reference
+- Adam London (Astra Space) — no source-attributed image reference
+- Nate Moore (Astro (web framework)) — no source-attributed image reference
+- Hatim Kantawalla (AstroSure) — no source-attributed image reference
+- Vladimir Baran (Atech (AI hardware)) — no source-attributed image reference
+- David Stålmarck (Atech (AI hardware)) — no source-attributed image reference
+- Massoud Movahhed Ghaleh Nouri (Atelier Missor) — no source-attributed image reference
+- Missor Movahhed Ghaleh Nouri (Atelier Missor) — no source-attributed image reference
+- David Dunn (Athletes First) — no source-attributed image reference
+- Christopher Wiebe (Athos) — no source-attributed image reference
+- Neeraj Baid (Atlantic Money) — no source-attributed image reference
+- Johannes Elgh (Atlar) — no source-attributed image reference
+- Christian Mochen (Atlas (Atlas Motion)) — no source-attributed image reference
+- Tom Baron (Atlas (Atlas Motion)) — no source-attributed image reference
+- Carlo Dela Rosa (Atlas (Atlas Motion)) — no source-attributed image reference
+- Neal Suidan (Atomic (Atomic Supply)) — no source-attributed image reference
+- Ethan Lo (Attentive) — no source-attributed image reference
+- Ralph Ewig (Audacy (space communications)) — no source-attributed image reference
+- Sam Avery (Audacy (space communications)) — no source-attributed image reference
+- Forrest Browning (Audius (music streaming)) — no source-attributed image reference
+- Phil Huber (Augmentir) — no source-attributed image reference
+- Lawrence Fan (Augmentir) — no source-attributed image reference
+- Justin Schram (August Health) — no source-attributed image reference
+- Joshua Becker (Augustus) — no source-attributed image reference
+- Peter Lieck (Augustus) — no source-attributed image reference
+- Chetan Soni (Aumsat Technologies) — no source-attributed image reference
+- Fabien Raison (AURA AERO) — no source-attributed image reference
+- Steve Nguyen (Aura Network) — no source-attributed image reference
+- Jonathon Blok (Aura Vision) — no source-attributed image reference
+- John Marmaduke (Aurelius Systems) — no source-attributed image reference
+- EY Tan (Aurigami) — no source-attributed image reference
+- William Stanley Bungay (Auris Tech) — no source-attributed image reference
+- Peter Pham (Autoverse Studios) — no source-attributed image reference
+- Jonathan Palan (AutoFi) — no source-attributed image reference
+- Martin Pule (Autolus Therapeutics) — no source-attributed image reference
+- Jerry Jariyasunant (Automatic Labs, Inc) — no source-attributed image reference
+- Ljuba Miljkovic (Automatic Labs, Inc) — no source-attributed image reference
+- Harry Glucksmann-Cheslaw (autone) — no source-attributed image reference
+- Philip Kamp (auxmoney) — no source-attributed image reference
+- Jeremy Nusser (Avalow) — no source-attributed image reference
+- Sehaj Singh (Avantis) — no source-attributed image reference
+- David Knight (Avarra) — no source-attributed image reference
+- Matt Huang (Avarra) — no source-attributed image reference
+- Scot McIntosh (Avarra) — no source-attributed image reference
+- Chris Iezzoni (Avarra) — no source-attributed image reference
+- Murtada Shah (Aven) — no source-attributed image reference
+- Collin Wikman (Aven) — no source-attributed image reference
+- Michael L. Kazar (Avere Systems) — no source-attributed image reference
+- Florian Albert (AVES Reality) — no source-attributed image reference
+- Severin Knebel (AVES Reality) — no source-attributed image reference
+- Matthias Heger (AVES Reality) — no source-attributed image reference
+- Murali Basavaiah (Avi Networks) — no source-attributed image reference
+- Vivek Vishwanath (Aviary Health) — no source-attributed image reference
+- William Choi (Aviate) — no source-attributed image reference
+- David Miller (AvidXchange) — no source-attributed image reference
+- David Hernández (Aviva (Aviva Crédito)) — no source-attributed image reference
+- Amran Frey (Aviva (Aviva Crédito)) — no source-attributed image reference
+- Israel García (Aviva (Aviva Crédito)) — no source-attributed image reference
+- Mike Sonnenberg (Awardco) — no source-attributed image reference
+- Andy Ho (Sky Mavis) — no source-attributed image reference
+- Tu Doan (Sky Mavis) — no source-attributed image reference
+- Nathan Jackrazi (Axo Neurotech) — no source-attributed image reference
+- Harlan Sexton (Ayasdi) — no source-attributed image reference
+- Zac Williamson (Aztec Network) — no source-attributed image reference
+- Lorenz Heine (Babbel) — no source-attributed image reference
+- Toine Diepstraten (Babbel) — no source-attributed image reference
+- Tristan Yver (Backpack (Backpack Exchange)) — no source-attributed image reference
+- Armand Brown (Ballers Bridge) — no source-attributed image reference
+- Gerald Cannon (Ballers Bridge) — no source-attributed image reference
+- Aaron Hawkey (BallerTV) — no source-attributed image reference
+- Paul Rosania (Balsa) — no source-attributed image reference
+- Larry Zhang (Bandana) — no source-attributed image reference
+- Yoshio Turner (Banyan Security) — no source-attributed image reference
+- Pat Bosshart (Barefoot Networks) — no source-attributed image reference
+- Dan Lenoski (Barefoot Networks) — no source-attributed image reference
+- Matt Meeker (BARK) — no source-attributed image reference
+- Henrik Werdelin (BARK) — no source-attributed image reference
+- Patrick Riley (Barkbus) — no source-attributed image reference
+- Edison Lim (Based (BasedApp)) — no source-attributed image reference
+- Zac L. (Based (BasedApp)) — no source-attributed image reference
+- Nader Al-Naji (Basis (stablecoin)) — no source-attributed image reference
+- Lawrence Diao (Basis (stablecoin)) — no source-attributed image reference
+- Josh Chen (Basis (stablecoin)) — no source-attributed image reference
+- Nate Robert (Baton (logistics)) — no source-attributed image reference
+- Adam Hensel (Battlebound) — no source-attributed image reference
+- Christopher Poulton (Beacon Photonics) — no source-attributed image reference
+- Marissa Pittard (Beaming Health) — no source-attributed image reference
+- Alexi Suvacioglu (Because (personal care brand)) — no source-attributed image reference
+- Luca Gualco (Because (personal care brand)) — no source-attributed image reference
+- Robson Amorim (BeConfident) — no source-attributed image reference
+- Felipe Tiozo (BeConfident) — no source-attributed image reference
+- Felipe Silva (BeConfident) — no source-attributed image reference
+- Luan Cavallaro (BeConfident) — no source-attributed image reference
+- Boris Sofman (Bedrock Robotics) — no source-attributed image reference
+- Kevin Peterson (Bedrock Robotics) — no source-attributed image reference
+- Tom Eliaz (Bedrock Robotics) — no source-attributed image reference
+- Ajay Gummalla (Bedrock Robotics) — no source-attributed image reference
+- Itai Kanot (BeeHero) — no source-attributed image reference
+- Benjamin Hargett (beehiiv) — no source-attributed image reference
+- Jake Hurd (beehiiv) — no source-attributed image reference
+- Kiryl Trembovolski (Behavox) — no source-attributed image reference
+- Michael Chow (Believer) — no source-attributed image reference
+- Steven Snow (Believer) — no source-attributed image reference
+- Dan Bell (Bell Biosystems) — no source-attributed image reference
+- Edwin Rager (Belo) — no source-attributed image reference
+- Owen Savir (Belong (Belong Home)) — no source-attributed image reference
+- Tyler Infelise (Belong (Belong Home)) — no source-attributed image reference
+- Matt Hackett (Beme (video-sharing app)) — no source-attributed image reference
+- Bingran You (BenchFlow) — no source-attributed image reference
+- Pankaj Gupta (Ber Sarai Labs) — no source-attributed image reference
+- Smokey the Bera (Berachain) — no source-attributed image reference
+- Papa Bear (Berachain) — no source-attributed image reference
+- Homme Bera (Berachain) — no source-attributed image reference
+- Dev Bear (Berachain) — no source-attributed image reference
+- Alexis Barreyat (BeReal) — no source-attributed image reference
+- Kévin Perreau (BeReal) — no source-attributed image reference
+- Fredua Akosa (Berry Health) — no source-attributed image reference
+- Maxime Germain (Beside) — no source-attributed image reference
+- Bobby Giangeruso (Beside) — no source-attributed image reference
+- Justin Bureau (Beside) — no source-attributed image reference
+- Li Shouguo (BETA Data) — no source-attributed image reference
+- Christopher Griffin (Betable) — no source-attributed image reference
+- Stuart Tonner (BetDEX) — no source-attributed image reference
+- Abhishek Bhargava (BetterBrain AI) — no source-attributed image reference
+- Anna Melano (Betterleap) — no source-attributed image reference
+- Grey Nguyen (Bevel (health app)) — no source-attributed image reference
+- Ben Yang (Bevel (health app)) — no source-attributed image reference
+- Julian Park (Bezi) — no source-attributed image reference
+- Denys Bastov (Bezi) — no source-attributed image reference
+- Uday Kiran (Bhanzu) — no source-attributed image reference
+- Krishnakanth JSS (Bhanzu) — no source-attributed image reference
+- Srinivas Jonnalagadda (Bhanzu) — no source-attributed image reference
+- Daniel Engelke (BibliU) — no source-attributed image reference
+- Ryan White (BibliU) — no source-attributed image reference
+- Ellis Gecan (BibliU) — no source-attributed image reference
+- Sachin Tomar (Biconomy) — no source-attributed image reference
+- Vinod Ramachandran (Big Sur AI) — no source-attributed image reference
+- Arnaud Weber (Big Sur AI) — no source-attributed image reference
+- Eddie Machaalani (BigCommerce) — no source-attributed image reference
+- Hakan Ulvan (Bigger Games) — no source-attributed image reference
+- Yağız Akpek (Bigger Games) — no source-attributed image reference
+- Erkan Gürel (Bigger Games) — no source-attributed image reference
+- Darshan Shankar (Bigscreen) — no source-attributed image reference
+- Christian Grobe (Billie (B2B BNPL)) — no source-attributed image reference
+- Matthias Knecht (Billie (B2B BNPL)) — no source-attributed image reference
+- Joe O'Rourke (Billy Bets) — no source-attributed image reference
+- Navvye Anand (Bindwell) — no source-attributed image reference
+- Michael Lee (Biodock) — no source-attributed image reference
+- Conan Bradley (Bioliberty) — no source-attributed image reference
+- Shéa Quinn (Bioliberty) — no source-attributed image reference
+- Pierre-Yves Frouin (BioSerenity) — no source-attributed image reference
+- Daniel Levitt (Bioz) — no source-attributed image reference
+- Gwen Le Calvez (Birdie) — no source-attributed image reference
+- Jani Lintunen (BIT ODD) — no source-attributed image reference
+- Taneli Oksama (BIT ODD) — no source-attributed image reference
+- Joe DiPasquale (BitBull Capital) — no source-attributed image reference
+- Kevin Blackham (Bitcasa) — no source-attributed image reference
+- Nader Al-Naji (BitClout) — no source-attributed image reference
+- Matthew Wraith (Bitnomial) — no source-attributed image reference
+- Jacob Xiao (Bitrig) — no source-attributed image reference
+- Donnie Dinch (Bitski) — no source-attributed image reference
+- Patrick Tescher (Bitski) — no source-attributed image reference
+- Ben Peters (Bitso) — no source-attributed image reference
+- Pablo Gonzalez (Bitso) — no source-attributed image reference
+- Nate Geier (Bitte) — no source-attributed image reference
+- Lou Lange (Bitterroot Bio) — no source-attributed image reference
+- Dev Patel (BitYota) — no source-attributed image reference
+- Harmeek Bedi (BitYota) — no source-attributed image reference
+- Peter Thompson (Bizible) — no source-attributed image reference
+- Patrick Esser (Black Forest Labs) — no source-attributed image reference
+- Gabrielle Haley (Black Goblin) — no source-attributed image reference
+- Pavel Kapovski (Black Ore Technologies) — no source-attributed image reference
+- Ben Panter (Blackford Analysis) — no source-attributed image reference
+- Zhou Yuxiang (BlackLake Technology) — no source-attributed image reference
+- David Stewart (Blackletter) — no source-attributed image reference
+- Tyler Weitzman (Black SMS) — no source-attributed image reference
+- Hugh Rosen (BlackThorn Therapeutics) — no source-attributed image reference
+- Shahmeer Navid (Blackwing) — no source-attributed image reference
+- Zorayr Khalapyan (Blackwing) — no source-attributed image reference
+- Alex Nucci (Blanket) — no source-attributed image reference
+- Ricardo Vazquez (Blanket) — no source-attributed image reference
+- Markus Haverinen (Blidz) — no source-attributed image reference
+- Matthew Chaiken (Blink Health) — no source-attributed image reference
+- Luke Sherwin (Block Renovation) — no source-attributed image reference
+- Charlie Karaboga (Block Earner) — no source-attributed image reference
+- Jordan Momtazi (Block Earner) — no source-attributed image reference
+- Bastian Becker (Block Green) — no source-attributed image reference
+- Sebastien Hess (Block Green) — no source-attributed image reference
+- Raz Niv (Blockaid) — no source-attributed image reference
+- Thomas Harrison (Blockrize) — no source-attributed image reference
+- Daniel Gren (Bloglovin') — no source-attributed image reference
+- Patrik Ring (Bloglovin') — no source-attributed image reference
+- Mattias Swenson (Bloglovin') — no source-attributed image reference
+- Sonny Mo (Bloom (teen investing)) — no source-attributed image reference
+- Sam Yang (Bloom (teen investing)) — no source-attributed image reference
+- Ben Stanway (Bloom & Wild) — no source-attributed image reference
+- Gregg Weisstein (BloomNation) — no source-attributed image reference
+- Raj De Datta (Bloomreach) — no source-attributed image reference
+- Uri Klarman (bloXroute) — no source-attributed image reference
+- Lukas Platinsky (Blue Vision Labs) — no source-attributed image reference
+- Sean Rich (Blueberry (agentic marketer)) — no source-attributed image reference
+- Nima Mozhgani (Blueberry (agentic marketer)) — no source-attributed image reference
+- Michele Casertano (Bluecrew) — no source-attributed image reference
+- Li Teng (Bluepha) — no source-attributed image reference
+- Zhang Haoqian (Bluepha) — no source-attributed image reference
+- Sajeel Purewal (Blueprint.io) — no source-attributed image reference
+- Jay Vaishnav (BlueStacks) — no source-attributed image reference
+- Sahaya Christen C (Blunetic) — no source-attributed image reference
+- Jake Graham (Bobsled) — no source-attributed image reference
+- Andy Jefferson (Bobsled) — no source-attributed image reference
+- Michael Ding (Bobyard) — no source-attributed image reference
+- Cory Bear (Bocada) — no source-attributed image reference
+- Liam Scanlan (Bocada) — no source-attributed image reference
+- Dan Forsberg (BoilingData) — no source-attributed image reference
+- Ron Hirson (Boku) — no source-attributed image reference
+- Hari Arul (Bold (healthy aging)) — no source-attributed image reference
+- Maitreya Wagh (Bolna) — no source-attributed image reference
+- Prateek Sachan (Bolna) — no source-attributed image reference
+- Melissa Zhang (Bonfire (web3 creator platform)) — no source-attributed image reference
+- Eliot Makabu (Bonnet) — no source-attributed image reference
+- Ruth Ku (Bookkeep) — no source-attributed image reference
+- Joe Wilding (Boom Supersonic) — no source-attributed image reference
+- Assaf Einat (Boom Fantasy) — no source-attributed image reference
+- Raj Thaker (Boondoggle AI) — no source-attributed image reference
+- Tyler Raugh (Booster Fuels) — no source-attributed image reference
+- Cesar Devers (Bowery Valuation) — no source-attributed image reference
+- Austin Oehlerking (Boxbot) — no source-attributed image reference
+- Avner Ronen (Boxee) — no source-attributed image reference
+- Tom Sella (Boxee) — no source-attributed image reference
+- Braulio Chavez (Boxtree) — no source-attributed image reference
+- Tom Gillis (Bracket Computing) — no source-attributed image reference
+- Jason Lango (Bracket Computing) — no source-attributed image reference
+- Matthew Cahill (Braid Social) — no source-attributed image reference
+- Chris Piro (Braid Social) — no source-attributed image reference
+- Adam Hewett (Brain.fm) — no source-attributed image reference
+- Junaid Kalmadi (Brain.fm) — no source-attributed image reference
+- Tomasz Kraus (Brainly) — no source-attributed image reference
+- Łukasz Haluch (Brainly) — no source-attributed image reference
+- Cemre Güngör (Branch Media) — no source-attributed image reference
+- Brian Bondy (Brave) — no source-attributed image reference
+- Mark Ghermezian (Braze) — no source-attributed image reference
+- Ryan Healy (Brazen) — no source-attributed image reference
+- Dan Ware (Breakr) — no source-attributed image reference
+- Rotimi Omosheyin (Breakr) — no source-attributed image reference
+- Jeth Ang (Sovrun) — no source-attributed image reference
+- Nico Odulio (Sovrun) — no source-attributed image reference
+- Alex Jin (Bretton AI) — no source-attributed image reference
+- Edward Swiac (Brico) — no source-attributed image reference
+- Jinal Shah (BridgeHealthAI) — no source-attributed image reference
+- Giovanni Colella (Brightline (pediatric behavioral health)) — no source-attributed image reference
+- Josef Pipoly (BrikMate) — no source-attributed image reference
+- Adam Taylor (Brilliant Planet) — no source-attributed image reference
+- Anjelika Temple (Brit + Co) — no source-attributed image reference
+- Zach Rosen (Brydge (Web3)) — no source-attributed image reference
+- Yang Linke (BTCC) — no source-attributed image reference
+- Huang Xiaoyu (BTCC) — no source-attributed image reference
+- Julia Lam (Bucket) — no source-attributed image reference
+- John Sichi (Bucket) — no source-attributed image reference
+- Ertai Liu (Budbreak Innovations) — no source-attributed image reference
+- Moritz von Hase (Buena) — no source-attributed image reference
+- James Smith (Bugsnag) — no source-attributed image reference
+- Simon Maynard (Bugsnag) — no source-attributed image reference
+- Steve Chew (BuildOps) — no source-attributed image reference
+- Farza Majeed (buildspace) — no source-attributed image reference
+- Firoz Noordeen (Built AI) — no source-attributed image reference
+- Andy Huibers (Bump Technologies) — no source-attributed image reference
+- Shubhi Jain (Burst (FSA/HSA platform)) — no source-attributed image reference
+- Siddhartha Dabral (Button) — no source-attributed image reference
+- Mike Pritchett (BuzzTrail) — no source-attributed image reference
+- Tom Bean (bZx) — no source-attributed image reference
+- Erich Grant (C14) — no source-attributed image reference
+- Reeve Thompson (Cabana) — no source-attributed image reference
+- Jeremy Gordon (Cabana) — no source-attributed image reference
+- Brian Zotter (Cacheflow) — no source-attributed image reference
+- Ryan Williams (Cadre) — no source-attributed image reference
+- Sam Roberts (Caffeine) — no source-attributed image reference
+- Mike Kobida (Caladan Bio) — no source-attributed image reference
+- Rob Jauquet (Caladan Bio) — no source-attributed image reference
+- Neal Margulis (Calista Technologies) — no source-attributed image reference
+- Ezra Kebrab (Caliza) — no source-attributed image reference
+- Alex Tew (Calm) — no source-attributed image reference
+- Jeremy Pollak (Calven) — no source-attributed image reference
+- Dan Jackson (Calven) — no source-attributed image reference
+- Aristotle Socrates (Camber (scientific computing)) — no source-attributed image reference
+- Sameer Shariff (Cambly) — no source-attributed image reference
+- William V. Powers (Cambridge Mobile Telematics) — no source-attributed image reference
+- Felipe Carvalho (Camu (tax automation)) — no source-attributed image reference
+- Yuri Danilchenko (Camu (tax automation)) — no source-attributed image reference
+- Nick Holroyd-Doveton (Candid Hospitality) — no source-attributed image reference
+- Christopher Becker (Candis) — no source-attributed image reference
+- Amu Varma (Canopy Labs (digital humans)) — no source-attributed image reference
+- Elias Fizesan (Canopy Labs (digital humans)) — no source-attributed image reference
+- Daniel Klaus (Cantina) — no source-attributed image reference
+- Guelmy Levit Salcedo (Capa (cross-border payments)) — no source-attributed image reference
+- Rafa Pulido (Capably) — no source-attributed image reference
+- Nicolas Trésegnie (Capably) — no source-attributed image reference
+- Greg Miaskiewicz (Capbase) — no source-attributed image reference
+- Stefan Nagey (Capbase) — no source-attributed image reference
+- John Doyle (Cape) — no source-attributed image reference
+- Nicholas Espinoza (Cape) — no source-attributed image reference
+- Payam Banazadeh (Capella Space) — no source-attributed image reference
+- Will Woods (Capella Space) — no source-attributed image reference
+- Luke Johnson (CapExpert) — no source-attributed image reference
+- Pete Stahl (CapExpert) — no source-attributed image reference
+- Devan Telken (CapExpert) — no source-attributed image reference
+- Jordi Hays (Capital.xyz) — no source-attributed image reference
+- Sarah Chase (Capital.xyz) — no source-attributed image reference
+- Luke Morris (Capitalize.io) — no source-attributed image reference
+- Soren Craig (Capitalize.io) — no source-attributed image reference
+- Shaun Modi (Capitol AI) — no source-attributed image reference
+- Tom Hallaran (Capitol AI) — no source-attributed image reference
+- Gil Mandelzis (Capitolis) — no source-attributed image reference
+- Tom Glocer (Capitolis) — no source-attributed image reference
+- Igor Teleshevsky (Capitolis) — no source-attributed image reference
+- Javier Avalos (Caplight) — no source-attributed image reference
+- Justin Moore (Caplight) — no source-attributed image reference
+- Yuval Scarlat (Capriza) — no source-attributed image reference
+- Amnon Landan (Capriza) — no source-attributed image reference
+- Oren Ariel (Capriza) — no source-attributed image reference
+- Ronnen Armon (Capriza) — no source-attributed image reference
+- Gaurav Misra (Mirage (AI video)) — no source-attributed image reference
+- Dwight Churchill (Mirage (AI video)) — no source-attributed image reference
+- Mark Schopmeyer (CaptivateIQ) — no source-attributed image reference
+- Conway Teng (CaptivateIQ) — no source-attributed image reference
+- Hubert Wong (CaptivateIQ) — no source-attributed image reference
+- Lori Evans Bernstein (Caraway Health) — no source-attributed image reference
+- Joshua Tauber (Caraway Health) — no source-attributed image reference
+- Joseph DeSimone (Carbon) — no source-attributed image reference
+- Alex Ermoshkin (Carbon) — no source-attributed image reference
+- Edward Samulski (Carbon) — no source-attributed image reference
+- Travis Boatman (Carbonated) — no source-attributed image reference
+- Lloyd Tullues (Carbonated) — no source-attributed image reference
+- Harry DiFrancesco (Carda Health) — no source-attributed image reference
+- Andrew West (Carda Health) — no source-attributed image reference
+- Brandon Ballinger (Cardiogram) — no source-attributed image reference
+- Johnson Hsieh (Cardiogram) — no source-attributed image reference
+- Patrick Gaskin (Cardly) — no source-attributed image reference
+- Tom Clift (Cardly) — no source-attributed image reference
+- Michael E. Mendelsohn (Cardurion Pharmaceuticals) — no source-attributed image reference
+- Brad Smith (CareBridge) — no source-attributed image reference
+- Bill Frist (CareBridge) — no source-attributed image reference
+- Thomaz Srougi (Carecode) — no source-attributed image reference
+- Pedro Magalhães (Carecode) — no source-attributed image reference
+- Ruben Harris (Career Karma) — no source-attributed image reference
+- Artur Meyster (Career Karma) — no source-attributed image reference
+- Timur Meyster (Career Karma) — no source-attributed image reference
+- Josh Hough (CareLineLive) — no source-attributed image reference
+- Susannah Vila (Caretaker) — no source-attributed image reference
+- Roger Graham (Caretaker) — no source-attributed image reference
+- Moritz Claussen (cargo.one) — no source-attributed image reference
+- Oliver Neumann (cargo.one) — no source-attributed image reference
+- Mike Rötgers (cargo.one) — no source-attributed image reference
+- Lachlan MacGregor (Carma) — no source-attributed image reference
+- Yosuke Hall (Carma) — no source-attributed image reference
+- Ro Gupta (CARMERA) — no source-attributed image reference
+- Justin Day (CARMERA) — no source-attributed image reference
+- Guy Horrocks (Carnival Mobile) — no source-attributed image reference
+- Cody Bunea (Carnival Mobile) — no source-attributed image reference
+- Elaine Sullivan (Carrick Therapeutics) — no source-attributed image reference
+- Cordel Robbin-Coker (Carry1st) — no source-attributed image reference
+- Lucy Hoffman (Carry1st) — no source-attributed image reference
+- Tinotenda Mundangepfupfu (Carry1st) — no source-attributed image reference
+- Karan Goel (Cartesia) — no source-attributed image reference
+- Albert Gu (Cartesia) — no source-attributed image reference
+- Arjun Desai (Cartesia) — no source-attributed image reference
+- Brandon Yang (Cartesia) — no source-attributed image reference
+- Kevin Parker (Cartography Biosciences) — no source-attributed image reference
+- Ansu Satpathy (Cartography Biosciences) — no source-attributed image reference
+- Howard Chang (Cartography Biosciences) — no source-attributed image reference
+- Joe English (Cartwheel Care) — no source-attributed image reference
+- Juliana Chen (Cartwheel Care) — no source-attributed image reference
+- Daniel Tartakovsky (Cartwheel Care) — no source-attributed image reference
+- Jeremy Welch (Casa (bitcoin self-custody)) — no source-attributed image reference
+- Jameson Lopp (Casa (bitcoin self-custody)) — no source-attributed image reference
+- Nick Neuman (Casa (bitcoin self-custody)) — no source-attributed image reference
+- Michael York (Casa Technologies) — no source-attributed image reference
+- Michael Mizrahi (Casa Technologies) — no source-attributed image reference
+- Nico Barawid (Casai) — no source-attributed image reference
+- María del Carmen Herrerías Salazar (Casai) — no source-attributed image reference
+- Shanthi Shanmugam (Casap) — no source-attributed image reference
+- Saisi Peter (Casap) — no source-attributed image reference
+- Risto Klausen (CasaPay) — no source-attributed image reference
+- Kevin Britz (Cascade (neo-brokerage)) — no source-attributed image reference
+- Arjun Rao (Cascade (neo-brokerage)) — no source-attributed image reference
+- Jake Heller (Casetext) — no source-attributed image reference
+- Pablo Arredondo (Casetext) — no source-attributed image reference
+- Laura Safdie (Casetext) — no source-attributed image reference
+- Shashank Khanna (Cashmere Finance) — no source-attributed image reference
+- Rebecca Lee (Cashmere Finance) — no source-attributed image reference
+- Charlotte McGinn (Cashmere Finance) — no source-attributed image reference
+- Jonathan Gray (Cask Data) — no source-attributed image reference
+- Nitin Motgi (Cask Data) — no source-attributed image reference
+- Philip Krim (Casper Sleep) — no source-attributed image reference
+- Neil Parikh (Casper Sleep) — no source-attributed image reference
+- T. Luke Sherwin (Casper Sleep) — no source-attributed image reference
+- Jeff Chapin (Casper Sleep) — no source-attributed image reference
+- Gabriel Flateman (Casper Sleep) — no source-attributed image reference
+- Bryon Hargis (Castelion) — no source-attributed image reference
+- Sean Pitt (Castelion) — no source-attributed image reference
+- Andrew Kreitz (Castelion) — no source-attributed image reference
+- Johan Brissmyr (Castle (account security)) — no source-attributed image reference
+- Sebastian Wallin (Castle (account security)) — no source-attributed image reference
+- Rachael Greaves (Castlepoint Systems) — no source-attributed image reference
+- Gavin McKay (Castlepoint Systems) — no source-attributed image reference
+- Julien Bellemare (Catalog (B2B commerce)) — no source-attributed image reference
+- Maxime Poitevineau-Millin (Catalog (B2B commerce)) — no source-attributed image reference
+- Rifath Shaarook (Catalyx Space) — no source-attributed image reference
+- Clinton D Antony (Catalyx Space) — no source-attributed image reference
+- Keerthan Chand Aluvala (Catalyx Space) — no source-attributed image reference
+- Saqib Hussain (Catalyx Space) — no source-attributed image reference
+- Cem Kozinoglu (Catch Social) — no source-attributed image reference
+- Mehdi Daoudi (Catchpoint) — no source-attributed image reference
+- Dritan Suljoti (Catchpoint) — no source-attributed image reference
+- Veronica Ellis (Catchpoint) — no source-attributed image reference
+- J. Scotte Barkan (Catchpoint) — no source-attributed image reference
+- Keone Hon (Category Labs) — no source-attributed image reference
+- James Hunsaker (Category Labs) — no source-attributed image reference
+- Eunice Giarta (Category Labs) — no source-attributed image reference
+- Sean Neville (Catena Labs) — no source-attributed image reference
+- Matt Venables (Catena Labs) — no source-attributed image reference
+- Shlomo Kramer (Cato Networks) — no source-attributed image reference
+- Gur Shatz (Cato Networks) — no source-attributed image reference
+- Taimur Abdaal (Causal) — no source-attributed image reference
+- Lukas Köbis (Causal) — no source-attributed image reference
+- Pauli Puirava (Causalus) — no source-attributed image reference
+- Wintom Zecarias (Causalus) — no source-attributed image reference
+- Yiannis Kiachopoulos (Causaly) — no source-attributed image reference
+- Artur Saudabayev (Causaly) — no source-attributed image reference
+- Victor Boyd (Cavalla) — no source-attributed image reference
+- Mohammad Nafisi (Cavalla) — no source-attributed image reference
+- Jason Wang (Caviar) — no source-attributed image reference
+- Shawn Tsao (Caviar) — no source-attributed image reference
+- Richard Din (Caviar) — no source-attributed image reference
+- Andy Zhang (Caviar) — no source-attributed image reference
+- Abel Lin (Caviar) — no source-attributed image reference
+- Prat Moghe (Cazena) — no source-attributed image reference
+- Alex Chesterman (Cazoo) — no source-attributed image reference
+- Luciana Reznik (Cedalio) — no source-attributed image reference
+- Guido Marucci Blas (Cedalio) — no source-attributed image reference
+- Nicolás Magni (Cedalio) — no source-attributed image reference
+- Florian Otto (Cedar (healthcare payments)) — no source-attributed image reference
+- Arel Lidow (Cedar (healthcare payments)) — no source-attributed image reference
+- Julien Coulon (Cedexis) — no source-attributed image reference
+- Marty Kagan (Cedexis) — no source-attributed image reference
+- Arisa Toyosaki (Cega (DeFi derivatives)) — no source-attributed image reference
+- Winston Zhang (Cega (DeFi derivatives)) — no source-attributed image reference
+- Diaz Nesamoney (Celequest) — no source-attributed image reference
+- Mustafa Al-Bassam (Celestia) — no source-attributed image reference
+- Ismail Khoffi (Celestia) — no source-attributed image reference
+- John Adler (Celestia) — no source-attributed image reference
+- Mostafa Ronaghi (Cellanome) — no source-attributed image reference
+- Fabian Gerlinghaus (Cellares) — no source-attributed image reference
+- Omar Kurdi (Cellares) — no source-attributed image reference
+- Alex Pesch (Cellares) — no source-attributed image reference
+- Nabiha Saklayen (Cellino) — no source-attributed image reference
+- Marinna Madrid (Cellino) — no source-attributed image reference
+- Matthias Wagner (Cellino) — no source-attributed image reference
+- Micha Breakstone (Cellular Intelligence) — no source-attributed image reference
+- Jonathan Rosenfeld (Cellular Intelligence) — no source-attributed image reference
+- Olivier Pourquié (Cellular Intelligence) — no source-attributed image reference
+- Allon Klein (Cellular Intelligence) — no source-attributed image reference
+- Jay Shendure (Cellular Intelligence) — no source-attributed image reference
+- Cliff Tabin (Cellular Intelligence) — no source-attributed image reference
+- Rene Reinsberg (Celo) — no source-attributed image reference
+- Marek Olszewski (Celo) — no source-attributed image reference
+- Sep Kamvar (Celo) — no source-attributed image reference
+- Rajeev Shah (Celona) — no source-attributed image reference
+- Mehmet Yavuz (Celona) — no source-attributed image reference
+- Ravi Mulam (Celona) — no source-attributed image reference
+- Vinay Anneboina (Celona) — no source-attributed image reference
+- Aviv Regev (Celsius Therapeutics) — no source-attributed image reference
+- Jeffrey Bluestone (Celsius Therapeutics) — no source-attributed image reference
+- Vijay Kuchroo (Celsius Therapeutics) — no source-attributed image reference
+- Christoph Lengauer (Celsius Therapeutics) — no source-attributed image reference
+- Ramnik Xavier (Celsius Therapeutics) — no source-attributed image reference
+- Miha Mikek (Celtra) — no source-attributed image reference
+- Maja Mikek (Celtra) — no source-attributed image reference
+- Matevž Klanjšek (Celtra) — no source-attributed image reference
+- Boris Jabes (Census (reverse ETL)) — no source-attributed image reference
+- Bradley Buda (Census (reverse ETL)) — no source-attributed image reference
+- Anton Vaynshtok (Census (reverse ETL)) — no source-attributed image reference
+- Sean Lynch (Census (reverse ETL)) — no source-attributed image reference
+- Zakir Durumeric (Censys) — no source-attributed image reference
+- David Adrian (Censys) — no source-attributed image reference
+- J. Alex Halderman (Censys) — no source-attributed image reference
+- Manu Awasthy (Centricity WealthTech) — no source-attributed image reference
+- Aditya Shankar (Centricity WealthTech) — no source-attributed image reference
+- Gaurav Tiwari (Centricity WealthTech) — no source-attributed image reference
+- Manish Sharma (Centricity WealthTech) — no source-attributed image reference
+- Pushpendra Singh (Centricity WealthTech) — no source-attributed image reference
+- Lucas Vogelsang (Centrifuge) — no source-attributed image reference
+- Martin Quensel (Centrifuge) — no source-attributed image reference
+- Michael Sena (Ceramic Network) — no source-attributed image reference
+- Danny Zuckerman (Ceramic Network) — no source-attributed image reference
+- Joel Thorstensson (Ceramic Network) — no source-attributed image reference
+- Andrew Feldman (Cerebras Systems) — no source-attributed image reference
+- Gary Lauterbach (Cerebras Systems) — no source-attributed image reference
+- Michael James (Cerebras Systems) — no source-attributed image reference
+- Sean Lie (Cerebras Systems) — no source-attributed image reference
+- Jean-Philippe Fricker (Cerebras Systems) — no source-attributed image reference
+- Jukka Kortelainen (Cerenion) — no source-attributed image reference
+- Ilkka Juuso (Cerenion) — no source-attributed image reference
+- Timo Koskela (Cerenion) — no source-attributed image reference
+- Eero Väyrynen (Cerenion) — no source-attributed image reference
+- Brad Margus (Cerevance) — no source-attributed image reference
+- Mark Carlton (Cerevance) — no source-attributed image reference
+- Ronghui Gu (CertiK) — no source-attributed image reference
+- Zhong Shao (CertiK) — no source-attributed image reference
+- Mooly Sagiv (Certora) — no source-attributed image reference
+- Shelly Grossman (Certora) — no source-attributed image reference
+- Siqi Chen (CFO.ai) — no source-attributed image reference
+- Arya Asemanfar (CFO.ai) — no source-attributed image reference
+- Joshua Meier (Chai Discovery) — no source-attributed image reference
+- Jack Dent (Chai Discovery) — no source-attributed image reference
+- Matthew McPartlon (Chai Discovery) — no source-attributed image reference
+- Jacques Boitreaud (Chai Discovery) — no source-attributed image reference
+- Michael Gronager (Chainalysis) — no source-attributed image reference
+- Jan Møller (Chainalysis) — no source-attributed image reference
+- Jonathan Levin (Chainalysis) — no source-attributed image reference
+- Simon Harman (Chainflip) — no source-attributed image reference
+- Dan Lorenc (Chainguard) — no source-attributed image reference
+- Kim Lewandowski (Chainguard) — no source-attributed image reference
+- Matt Moore (Chainguard) — no source-attributed image reference
+- Ville Aikas (Chainguard) — no source-attributed image reference
+- Scott Nichols (Chainguard) — no source-attributed image reference
+- Nikita Varabei (ChainPatrol) — no source-attributed image reference
+- Umar Ahmed (ChainPatrol) — no source-attributed image reference
+- Vito Giovannetti (ChainPatrol) — no source-attributed image reference
+- William Allen (Chamber (private key security)) — no source-attributed image reference
+- Bryan Latten (Chamber (private key security)) — no source-attributed image reference
+- Ben Rattray (Change.org) — no source-attributed image reference
+- John Tenet (CHAOS Industries) — no source-attributed image reference
+- Bo Marr (CHAOS Industries) — no source-attributed image reference
+- Gavin Hood (CHAOS Industries) — no source-attributed image reference
+- Brett Cummings (CHAOS Industries) — no source-attributed image reference
+- Omer Goldberg (Chaos Labs) — no source-attributed image reference
+- Noam Shazeer (Character.AI) — no source-attributed image reference
+- Daniel De Freitas (Character.AI) — no source-attributed image reference
+- Krish Subramanian (Chargebee) — no source-attributed image reference
+- Rajaraman Santhanam (Chargebee) — no source-attributed image reference
+- Saravanan KP (Chargebee) — no source-attributed image reference
+- Thiyagarajan Thiyagu (Chargebee) — no source-attributed image reference
+- Adam Warmoth (Chariot Defense) — no source-attributed image reference
+- Justin Liu (Charta Health) — no source-attributed image reference
+- Scott Morris (Charta Health) — no source-attributed image reference
+- Billy Chasen (Chartbeat) — no source-attributed image reference
+- Ian White (ChartHop) — no source-attributed image reference
+- Aneto Okonkwo (Chatdesk) — no source-attributed image reference
+- Andrew Olaleye (Chatdesk) — no source-attributed image reference
+- Andy Hollenbeck (Chatitive) — no source-attributed image reference
+- Mike McMurray (Chatitive) — no source-attributed image reference
+- Daniel Pirone (Chatitive) — no source-attributed image reference
+- Parth Bhakta (Chatous) — no source-attributed image reference
+- Kevin Guo (Chatous) — no source-attributed image reference
+- Dmitri Karpman (Chatous) — no source-attributed image reference
+- Andrew Brown (Check) — no source-attributed image reference
+- Eric Stromberg (Check) — no source-attributed image reference
+- Noah Godfrey (Checkout 51) — no source-attributed image reference
+- Pema Hegan (Checkout 51) — no source-attributed image reference
+- Andrew McGrath (Checkout 51) — no source-attributed image reference
+- Daniel Yanisse (Checkr) — no source-attributed image reference
+- Jonathan Perichon (Checkr) — no source-attributed image reference
+- Jon Steinberg (Cheddar (news network)) — no source-attributed image reference
+- Matthew Cullen (Chemist2U) — no source-attributed image reference
+- David Zhang (Chestnut (insurance distribution)) — no source-attributed image reference
+- Bram Cohen (Chia Network) — no source-attributed image reference
+- Ryan Singer (Chia Network) — no source-attributed image reference
+- Chris Britt (Chime) — no source-attributed image reference
+- Ryan King (Chime) — no source-attributed image reference
+- Dana L. Wilson (CHIP Professionals) — no source-attributed image reference
+- Ham Serunjogi (Chipper Cash) — no source-attributed image reference
+- Maijid Moujaled (Chipper Cash) — no source-attributed image reference
+- Franco Lacrampette (Choiz) — no source-attributed image reference
+- Ignacio D’Anunzio (Choiz) — no source-attributed image reference
+- Iain Taylor (Chorus Training) — no source-attributed image reference
+- Linxin Wen (Chowbus) — no source-attributed image reference
+- Suyu Zhang (Chowbus) — no source-attributed image reference
+- Zoltan Olah (Chromatic) — no source-attributed image reference
+- Tom Coleman (Chromatic) — no source-attributed image reference
+- Dominic Nguyen (Chromatic) — no source-attributed image reference
+- Martin Mao (Chronosphere) — no source-attributed image reference
+- Rob Skillington (Chronosphere) — no source-attributed image reference
+- Kyle Hency (Chubbies) — no source-attributed image reference
+- Tom Montgomery (Chubbies) — no source-attributed image reference
+- Preston Rutherford (Chubbies) — no source-attributed image reference
+- Rainer Castillo (Chubbies) — no source-attributed image reference
+- Day Edwards (ChurchSpace) — no source-attributed image reference
+- Emmanuel Brown (ChurchSpace) — no source-attributed image reference
+- Ranvir Gujral (Chute) — no source-attributed image reference
+- Gregarious Narain (Chute) — no source-attributed image reference
+- Gaurav Sharma (Chute) — no source-attributed image reference
+- Michael Wang (Cider) — no source-attributed image reference
+- Yu Oppel (Cider) — no source-attributed image reference
+- Fenco Lin (Cider) — no source-attributed image reference
+- David Huber (Ciena) — no source-attributed image reference
+- Kevin Kimberlin (Ciena) — no source-attributed image reference
+- Anil Sethi (Ciitizen) — no source-attributed image reference
+- Premal Shah (Ciitizen) — no source-attributed image reference
+- Brian Carlsen (Ciitizen) — no source-attributed image reference
+- Pravin Kothari (CipherCloud) — no source-attributed image reference
+- Saoud Khalifah (Ciphero) — no source-attributed image reference
+- Rob Gross (Ciphero) — no source-attributed image reference
+- Sen Tian (Ciphero) — no source-attributed image reference
+- Leo Liang (CipherOwl) — no source-attributed image reference
+- Ming Jiang (CipherOwl) — no source-attributed image reference
+- Dan Draper (CipherStash) — no source-attributed image reference
+- Matt Galligan (Circa News) — no source-attributed image reference
+- Ben Huh (Circa News) — no source-attributed image reference
+- Arsenio Santos (Circa News) — no source-attributed image reference
+- Paul Biggar (CircleCI) — no source-attributed image reference
+- Allen Rohner (CircleCI) — no source-attributed image reference
+- Ryan Caldbeck (CircleUp) — no source-attributed image reference
+- Rory Eakin (CircleUp) — no source-attributed image reference
+- Andrew Seddon (CircuitHub) — no source-attributed image reference
+- Jonathon Friedman (CircuitHub) — no source-attributed image reference
+- Humberto Evans (CircuitLab) — no source-attributed image reference
+- Mike Robbins (CircuitLab) — no source-attributed image reference
+- Nick Ramsay (Circular (tech subscription)) — no source-attributed image reference
+- George Oliver (Circular (tech subscription)) — no source-attributed image reference
+- Pantha Roy (Circular (tech subscription)) — no source-attributed image reference
+- Yaniv Bernstein (Circular (tech subscription)) — no source-attributed image reference
+- Jack Soslow (Ciridae) — no source-attributed image reference
+- Jack Weissenberger (Ciridae) — no source-attributed image reference
+- Daniel Magy (Citadel Defense) — no source-attributed image reference
+- Joseph Makol (Citadel Defense) — no source-attributed image reference
+- Henrik Borgstrom (Citadel Defense) — no source-attributed image reference
+- Andrew Frame (Citizen (public safety app)) — no source-attributed image reference
+- Luis Samaniego (Citizen (public safety app)) — no source-attributed image reference
+- JD Maresco (Citizen (public safety app)) — no source-attributed image reference
+- Iyah Romm (Cityblock Health) — no source-attributed image reference
+- Toyin Ajayi (Cityblock Health) — no source-attributed image reference
+- Bay Gross (Cityblock Health) — no source-attributed image reference
+- Justin Maier (Civitai) — no source-attributed image reference
+- Maxfield Hulker (Civitai) — no source-attributed image reference
+- Briant Diehl (Civitai) — no source-attributed image reference
+- Jason Rudin (Clad) — no source-attributed image reference
+- Andy Byrne (Clari) — no source-attributed image reference
+- Venkat Rangan (Clari) — no source-attributed image reference
+- Matthew Zeiler (Clarifai) — no source-attributed image reference
+- Mathieu Grisolia (Clarifeye) — no source-attributed image reference
+- Louis-Philippe Kronek (Clarifeye) — no source-attributed image reference
+- Maxime Mouchet (Clarifeye) — no source-attributed image reference
+- Patrick Thompson (Clarify (autonomous CRM)) — no source-attributed image reference
+- Austin Hay (Clarify (autonomous CRM)) — no source-attributed image reference
+- Ondrej Hrebicek (Clarify (autonomous CRM)) — no source-attributed image reference
+- Megan O'Connor (Clark (tutoring platform)) — no source-attributed image reference
+- Sam Gimbel (Clark (tutoring platform)) — no source-attributed image reference
+- Avery Pan (Class Companion) — no source-attributed image reference
+- Sam Chaudhary (ClassDojo) — no source-attributed image reference
+- Liam Don (ClassDojo) — no source-attributed image reference
+- Michael Chasen (Class Technologies (ClassEDU)) — no source-attributed image reference
+- Randy Conrads (Classmates.com) — no source-attributed image reference
+- Payal Kadakia (ClassPass) — no source-attributed image reference
+- Mary Biggins (ClassPass) — no source-attributed image reference
+- Kareem Amin (Clay (Clay Labs)) — no source-attributed image reference
+- Nicolae Rusan (Clay (Clay Labs)) — no source-attributed image reference
+- Varun Anand (Clay (Clay Labs)) — no source-attributed image reference
+- Clayton Mooney (Clayton Farms) — no source-attributed image reference
+- Danen Pool (Clayton Farms) — no source-attributed image reference
+- Spencer Matthews (CleanCo) — no source-attributed image reference
+- Justin Hicklin (CleanCo) — no source-attributed image reference
+- Brandon Steelman (Clear Gene) — no source-attributed image reference
+- Sasan Amini (Clear Labs) — no source-attributed image reference
+- Mahni Ghorashi (Clear Labs) — no source-attributed image reference
+- Bilal Mahmood (ClearBrain) — no source-attributed image reference
+- Eric Pollmann (ClearBrain) — no source-attributed image reference
+- Michele Romanow (Clearco) — no source-attributed image reference
+- Andrew D'Souza (Clearco) — no source-attributed image reference
+- Ivan Gritsiniak (Clearco) — no source-attributed image reference
+- Charlie Feng (Clearco) — no source-attributed image reference
+- Tanay Delima (Clearco) — no source-attributed image reference
+- Kyle Nakatsuji (Clearcover) — no source-attributed image reference
+- Derek Brigham (Clearcover) — no source-attributed image reference
+- Al Lieb (ClearSlide) — no source-attributed image reference
+- Jim Benton (ClearSlide) — no source-attributed image reference
+- Sharmila Mulligan (ClearStory Data) — no source-attributed image reference
+- John Cieslewicz (ClearStory Data) — no source-attributed image reference
+- Vaibhav Nivargi (ClearStory Data) — no source-attributed image reference
+- Ramon Iglesias (Clementine (AI games)) — no source-attributed image reference
+- Colin Sidoti (Clerk) — no source-attributed image reference
+- Braden Sidoti (Clerk) — no source-attributed image reference
+- Tyler Bosmeny (Clever) — no source-attributed image reference
+- Dan Carroll (Clever) — no source-attributed image reference
+- Rafael Garcia (Clever) — no source-attributed image reference
+- Myong Lee (Clever Care Health Plan) — no source-attributed image reference
+- David Kidder (Clickable) — no source-attributed image reference
+- Aaron Katz (ClickHouse) — no source-attributed image reference
+- Alexey Milovidov (ClickHouse) — no source-attributed image reference
+- Yury Izrailevsky (ClickHouse) — no source-attributed image reference
+- Zeb Evans (ClickUp) — no source-attributed image reference
+- Alex Yurkowski (ClickUp) — no source-attributed image reference
+- Lukky Ahmed (Climate X) — no source-attributed image reference
+- Kamil Kluza (Climate X) — no source-attributed image reference
+- Eric Kau (Climatic) — no source-attributed image reference
+- Allie Melnick (Climatic) — no source-attributed image reference
+- Lucas Duplan (Clinkle) — no source-attributed image reference
+- Gary Flake (Clipboard (web clipping service)) — no source-attributed image reference
+- Gaurav Manglik (CliQr Technologies) — no source-attributed image reference
+- Tenry Fu (CliQr Technologies) — no source-attributed image reference
+- Juhana Aalto (Clock & Cloud) — no source-attributed image reference
+- Chris Purcell (Clock & Cloud) — no source-attributed image reference
+- Toni Tenlenius (Clock & Cloud) — no source-attributed image reference
+- Riku Hellgren (Clock & Cloud) — no source-attributed image reference
+- Tyler Cloutier (Clockwork Labs) — no source-attributed image reference
+- Alessandro Asoni (Clockwork Labs) — no source-attributed image reference
+- Ankith Harathi (Closing Theory Studios) — no source-attributed image reference
+- Nitin Rajinikanth (Closing Theory Studios) — no source-attributed image reference
+- Sacha Labourey (CloudBees) — no source-attributed image reference
+- François Dechery (CloudBees) — no source-attributed image reference
+- Evan Kohlmann (Cloudburst Technologies) — no source-attributed image reference
+- Jason Needham (CloudCoreo) — no source-attributed image reference
+- Paul Allen (CloudCoreo) — no source-attributed image reference
+- Christophe Bisciglia (Cloudera) — no source-attributed image reference
+- Amr Awadallah (Cloudera) — no source-attributed image reference
+- Jeff Hammerbacher (Cloudera) — no source-attributed image reference
+- Mike Olson (Cloudera) — no source-attributed image reference
+- Joe Kinsella (CloudHealth) — no source-attributed image reference
+- Dan Phillips (CloudHealth) — no source-attributed image reference
+- Tobenna Arodiogbu (CloudTrucks) — no source-attributed image reference
+- Jin Shieh (CloudTrucks) — no source-attributed image reference
+- George Ezenna (CloudTrucks) — no source-attributed image reference
+- Will Wang (Clova (AI creative studio)) — no source-attributed image reference
+- Ryan Bailey (Clova (AI creative studio)) — no source-attributed image reference
+- Vivek Garipalli (Clover Health) — no source-attributed image reference
+- Kris Gale (Clover Health) — no source-attributed image reference
+- Leonard Speiser (Clover Network) — no source-attributed image reference
+- John Beatty (Clover Network) — no source-attributed image reference
+- Kelvin Zheng (Clover Network) — no source-attributed image reference
+- Andrew Peterson (Clozd) — no source-attributed image reference
+- Spencer Dent (Clozd) — no source-attributed image reference
+- Michael Guzik (CLST) — no source-attributed image reference
+- Paul Davison (Clubhouse) — no source-attributed image reference
+- Rohan Seth (Clubhouse) — no source-attributed image reference
+- Jon Kaplowitz (Clubs Poker) — no source-attributed image reference
+- Ida Tin (Clue) — no source-attributed image reference
+- Hans Raffauf (Clue) — no source-attributed image reference
+- Moritz von Buttlar (Clue) — no source-attributed image reference
+- Mike LaVigne (Clue) — no source-attributed image reference
+- Poojan Kumar (Clumio) — no source-attributed image reference
+- Woon Ho Jung (Clumio) — no source-attributed image reference
+- Kaustubh Patil (Clumio) — no source-attributed image reference
+- Nana Parry (Cluso) — no source-attributed image reference
+- Daniel Parry (Cluso) — no source-attributed image reference
+- Joshua McGovern (Cluso) — no source-attributed image reference
+- Ju Lin (Fluid (formerly Clusy Inc.)) — no source-attributed image reference
+- Eldar Hasanov (Fluid (formerly Clusy Inc.)) — no source-attributed image reference
+- Fouzil Ali (Fluid (formerly Clusy Inc.)) — no source-attributed image reference
+- Nicholas Hinrichsen (Clutch (credit-union fintech)) — no source-attributed image reference
+- Christopher Coleman (Clutch (credit-union fintech)) — no source-attributed image reference
+- Ari Mir (Clutter) — no source-attributed image reference
+- Brian Thomas (Clutter) — no source-attributed image reference
+- Jake King (Cmd) — no source-attributed image reference
+- Milun Tesovic (Cmd) — no source-attributed image reference
+- Tara Fung (Co:Create) — no source-attributed image reference
+- Alberto Simon (Co:Create) — no source-attributed image reference
+- Wala Loubani (Coachendo) — no source-attributed image reference
+- Cody Coleman (Coactive AI) — no source-attributed image reference
+- Will Gaviria Rojas (Coactive AI) — no source-attributed image reference
+- Joshua Motta (Coalition) — no source-attributed image reference
+- John Hering (Coalition) — no source-attributed image reference
+- Daniel Simon (Coast (fleet payments)) — no source-attributed image reference
+- Andrew Woolf (Coast (fleet payments)) — no source-attributed image reference
+- Jason Scharff (Cobblestone Labs) — no source-attributed image reference
+- Jack Mastrangelo (Cobblestone Labs) — no source-attributed image reference
+- Damien Hontang (Cobl) — no source-attributed image reference
+- Spencer Kimball (Cockroach Labs) — no source-attributed image reference
+- Peter Mattis (Cockroach Labs) — no source-attributed image reference
+- Ben Darnell (Cockroach Labs) — no source-attributed image reference
+- Corianna Dotson (Coco and Breezy) — no source-attributed image reference
+- Brianna Dotson (Coco and Breezy) — no source-attributed image reference
+- Mahima Chawla (Cocoon) — no source-attributed image reference
+- Lauren Dai (Cocoon) — no source-attributed image reference
+- Amber Feng (Cocoon) — no source-attributed image reference
+- Shishir Mehrotra (Coda) — no source-attributed image reference
+- Alex DeNeui (Coda) — no source-attributed image reference
+- Peter Lord (Codat) — no source-attributed image reference
+- Alex Cardona (Codat) — no source-attributed image reference
+- David Hoare (Codat) — no source-attributed image reference
+- Bryan Helmkamp (Code Climate) — no source-attributed image reference
+- Noah Davis (Code Climate) — no source-attributed image reference
+- Zach Sims (Codecademy) — no source-attributed image reference
+- Ryan Bubinski (Codecademy) — no source-attributed image reference
+- Nick Winter (CodeCombat) — no source-attributed image reference
+- Matt Lott (CodeCombat) — no source-attributed image reference
+- Oleg Verhovsky (Codefresh) — no source-attributed image reference
+- Raziel Tabib (Codefresh) — no source-attributed image reference
+- Dan Garfield (Codefresh) — no source-attributed image reference
+- Tigran Sloyan (CodeSignal) — no source-attributed image reference
+- Aram Shatakhtsyan (CodeSignal) — no source-attributed image reference
+- Sophia Baik (CodeSignal) — no source-attributed image reference
+- Haonan Li (Codex) — no source-attributed image reference
+- Momo Ong (Codex) — no source-attributed image reference
+- Victor Yaw (Codex) — no source-attributed image reference
+- Christelle Rohaut (Codi) — no source-attributed image reference
+- Dave Schuman (Codi) — no source-attributed image reference
+- Yatharth Gupta (Codified) — no source-attributed image reference
+- Joey Castro Spartz (Cofactory) — no source-attributed image reference
+- Sully Omar (Cognosys) — no source-attributed image reference
+- Homam Malkawi (Cognosys) — no source-attributed image reference
+- Aidan Gomez (Cohere) — no source-attributed image reference
+- Ivan Zhang (Cohere) — no source-attributed image reference
+- Nick Frosst (Cohere) — no source-attributed image reference
+- Mohit Aron (Cohesity) — no source-attributed image reference
+- Ramana Jonnala (Coho Data) — no source-attributed image reference
+- Andrew Warfield (Coho Data) — no source-attributed image reference
+- Keir Fraser (Coho Data) — no source-attributed image reference
+- Séraphie de Tracy (Cohort) — no source-attributed image reference
+- Nathan Barraillé (Cohort) — no source-attributed image reference
+- Asha Christian (Coily) — no source-attributed image reference
+- Tim Rice (Coin Metrics) — no source-attributed image reference
+- Nic Carter (Coin Metrics) — no source-attributed image reference
+- Aleksei Nokhrin (Coin Metrics) — no source-attributed image reference
+- Thanh Le (Coin98) — no source-attributed image reference
+- Nguyen The Vinh (Coin98) — no source-attributed image reference
+- Sumit Gupta (CoinDCX) — no source-attributed image reference
+- Neeraj Khandelwal (CoinDCX) — no source-attributed image reference
+- Moyi Dang (Coinfeeds) — no source-attributed image reference
+- Bhavya Agarwal (Coinfeeds) — no source-attributed image reference
+- Daniel Lev (Coinflow) — no source-attributed image reference
+- Benjamin Meeder (Coinflow) — no source-attributed image reference
+- Jake Montgomery (Coinflow) — no source-attributed image reference
+- Farbood Nivi (Coinmine) — no source-attributed image reference
+- Justin Lambert (Coinmine) — no source-attributed image reference
+- Ashish Singhal (CoinSwitch) — no source-attributed image reference
+- Govind Soni (CoinSwitch) — no source-attributed image reference
+- Vimal Sagar Tiwari (CoinSwitch) — no source-attributed image reference
+- Jon Lerner (CoinTracker) — no source-attributed image reference
+- Chandan Lodha (CoinTracker) — no source-attributed image reference
+- Matt Cutler (Collaborate.com) — no source-attributed image reference
+- David Greenstein (Collaborate.com) — no source-attributed image reference
+- Tony Xiao (Collections Labs) — no source-attributed image reference
+- Jordan Lee (Collections Labs) — no source-attributed image reference
+- Jean de Rauglaudre (Collective.work) — no source-attributed image reference
+- Vianney de Drouas (Collective.work) — no source-attributed image reference
+- Paul Vidal (Collective.work) — no source-attributed image reference
+- Ali Diab (Collective Health) — no source-attributed image reference
+- Rajaie Batniji (Collective Health) — no source-attributed image reference
+- Peter Mack (Collective Retreats) — no source-attributed image reference
+- Cristina DeVito (Collective Retreats) — no source-attributed image reference
+- Levon Brutyan (Collectly) — no source-attributed image reference
+- Maxim Mizotin (Collectly) — no source-attributed image reference
+- Terren Klein (College Pulse) — no source-attributed image reference
+- Robin Jayaswal (College Pulse) — no source-attributed image reference
+- Felix Van de Maele (Collibra) — no source-attributed image reference
+- Stijn Christiaens (Collibra) — no source-attributed image reference
+- Pieter De Leenheer (Collibra) — no source-attributed image reference
+- Damien Trog (Collibra) — no source-attributed image reference
+- Joseph Delong (Colossus) — no source-attributed image reference
+- Mike Young (Comanche Biopharma) — no source-attributed image reference
+- Scott Johnson (Comanche Biopharma) — no source-attributed image reference
+- Omer Tadjer (Comeet) — no source-attributed image reference
+- Tommy Dikerman (Comeet) — no source-attributed image reference
+- Omer Gottlieb (Comeet) — no source-attributed image reference
+- Jaeseong Lee (Comento) — no source-attributed image reference
+- Jinkyu Ha (Comento) — no source-attributed image reference
+- Changseop Kim (Comento) — no source-attributed image reference
+- Dylan Molina (Comfy Workflows) — no source-attributed image reference
+- Subhash Ramesh (Comfy Workflows) — no source-attributed image reference
+- George Hotz (comma.ai) — no source-attributed image reference
+- Dov Yoran (Command Zero) — no source-attributed image reference
+- Dean De Beer (Command Zero) — no source-attributed image reference
+- Alfred Huger (Command Zero) — no source-attributed image reference
+- Jayesh Sidhwani (CommandK) — no source-attributed image reference
+- Rohan Prabhu (CommandK) — no source-attributed image reference
+- Guru Hariharan (CommerceIQ) — no source-attributed image reference
+- Brad Hargreaves (Common) — no source-attributed image reference
+- Linda Lian (Common Room) — no source-attributed image reference
+- Tom Kleinpeter (Common Room) — no source-attributed image reference
+- Viraj Mody (Common Room) — no source-attributed image reference
+- Francis Luu (Common Room) — no source-attributed image reference
+- Tejas Kulkarni (Common Sense Machines) — no source-attributed image reference
+- Max Kleiman-Weiner (Common Sense Machines) — no source-attributed image reference
+- Josh Tenenbaum (Common Sense Machines) — no source-attributed image reference
+- Vikash Mansinghka (Common Sense Machines) — no source-attributed image reference
+- Dillon Chen (Commonwealth) — no source-attributed image reference
+- Drew Stone (Commonwealth) — no source-attributed image reference
+- Raymond Zhong (Commonwealth) — no source-attributed image reference
+- Chris Gonsalves (Community Gaming) — no source-attributed image reference
+- Tate Berenbaum (Community Labs) — no source-attributed image reference
+- John Honchariw (Companion (dog training)) — no source-attributed image reference
+- Errik Anderson (Compass Therapeutics) — no source-attributed image reference
+- Thomas Schuetz (Compass Therapeutics) — no source-attributed image reference
+- Addison Hardy (Complex Polygon) — no source-attributed image reference
+- Marwan Roushdy (Complex Polygon) — no source-attributed image reference
+- Carl-Magnus von Behr (CompliMind) — no source-attributed image reference
+- Jan Blümel (CompliMind) — no source-attributed image reference
+- Charles Delingpole (ComplyAdvantage) — no source-attributed image reference
+- Richa Kaul (Complyance) — no source-attributed image reference
+- Jason McCay (Compose (database platform)) — no source-attributed image reference
+- Sebastian Fox (Composo) — no source-attributed image reference
+- Luke Markham (Composo) — no source-attributed image reference
+- Geoffrey Hayes (Compound (DeFi protocol)) — no source-attributed image reference
+- Robert Leshner (Compound (DeFi protocol)) — no source-attributed image reference
+- Jud Gardner (Comprehend Systems) — no source-attributed image reference
+- Rick Morrison (Comprehend Systems) — no source-attributed image reference
+- Emil Krutmeijer (Compular) — no source-attributed image reference
+- Fabian Årén (Compular) — no source-attributed image reference
+- Johannes Henriksson (Compular) — no source-attributed image reference
+- Rasmus Andersson (Compular) — no source-attributed image reference
+- Henric Meinhardt (comstruct) — no source-attributed image reference
+- Jonas Beckort (comstruct) — no source-attributed image reference
+- Ali Khokhar (Concurrence) — no source-attributed image reference
+- John Xing (Concurrence) — no source-attributed image reference
+- Jan Philipp Haas (Conduct) — no source-attributed image reference
+- Philipp Hoefer (Conduct) — no source-attributed image reference
+- Henry Thompson (Conduct) — no source-attributed image reference
+- Zachary Long (ConductorAI) — no source-attributed image reference
+- Benjamin Fichter (ConductorAI) — no source-attributed image reference
+- Eric Schwartz (ConductorAI) — no source-attributed image reference
+- Andrew Huang (Conduit) — no source-attributed image reference
+- Shelby Breger (Conduit Tech) — no source-attributed image reference
+- Marisa Reddy (Conduit Tech) — no source-attributed image reference
+- Wouter de Bie (Confida) — no source-attributed image reference
+- Howard Lerman (Confide) — no source-attributed image reference
+- Jon Brod (Confide) — no source-attributed image reference
+- Dan Sutera (Confide) — no source-attributed image reference
+- Jeff Grossman (Confide) — no source-attributed image reference
+- Ayush Kumar (ConfigAI) — no source-attributed image reference
+- Sagnik Dutta (ConfigAI) — no source-attributed image reference
+- Alexis Richardson (ConfigHub) — no source-attributed image reference
+- Brian Grant (ConfigHub) — no source-attributed image reference
+- Jesper Joergensen (ConfigHub) — no source-attributed image reference
+- Aaron Narva (Conflixis) — no source-attributed image reference
+- Joseph Bergen (Conflixis) — no source-attributed image reference
+- Vincent Wan (Conflixis) — no source-attributed image reference
+- Jay Kreps (Confluent) — no source-attributed image reference
+- Jun Rao (Confluent) — no source-attributed image reference
+- Neha Narkhede (Confluent) — no source-attributed image reference
+- Abhijit Ghosh (Confluera) — no source-attributed image reference
+- Bipul Sinha (Confluera) — no source-attributed image reference
+- Niloy Mukherjee (Confluera) — no source-attributed image reference
+- Avi Basu (Connectiva Systems) — no source-attributed image reference
+- Arjun Bhuptani (Everclear (formerly Connext)) — no source-attributed image reference
+- Layne Haber (Everclear (formerly Connext)) — no source-attributed image reference
+- Rahul Sethuram (Everclear (formerly Connext)) — no source-attributed image reference
+- Joseph Lubin (Consensys) — no source-attributed image reference
+- Constance Finley (Constance Therapeutics) — no source-attributed image reference
+- Eli Finkelshteyn (Constructor) — no source-attributed image reference
+- Dan McCormick (Constructor) — no source-attributed image reference
+- Zvi Band (Contactually) — no source-attributed image reference
+- Tony Cappaert (Contactually) — no source-attributed image reference
+- Jeff Carbonella (Contactually) — no source-attributed image reference
+- Sascha Konietzke (Contentful) — no source-attributed image reference
+- Paolo Negri (Contentful) — no source-attributed image reference
+- Henry Scott-Green (Context.ai) — no source-attributed image reference
+- Alex Gamble (Context.ai) — no source-attributed image reference
+- David Petrou (Continua) — no source-attributed image reference
+- John Herr (Contraline) — no source-attributed image reference
+- Kevin Eisenfrats (Contraline) — no source-attributed image reference
+- Eric Smith (Control4) — no source-attributed image reference
+- Mark Morgan (Control4) — no source-attributed image reference
+- Will West (Control4) — no source-attributed image reference
+- Patrick Quinlan (Convercent) — no source-attributed image reference
+- James Cowling (Convex) — no source-attributed image reference
+- Jamie Turner (Convex) — no source-attributed image reference
+- Sujay Jayakar (Convex) — no source-attributed image reference
+- Rohan Chopra (Convey (AI teammates)) — no source-attributed image reference
+- Mike Cheiky (Cool Planet Energy Systems) — no source-attributed image reference
+- Cooper Turley (Coop Records) — no source-attributed image reference
+- Jos van der Westhuizen (Coplay) — no source-attributed image reference
+- Joned Sarwar (Coplay) — no source-attributed image reference
+- Marcus Sanatan (Coplay) — no source-attributed image reference
+- Jon Lee (Copper (CRM)) — no source-attributed image reference
+- Ashesh Jain (Coram AI) — no source-attributed image reference
+- Peter Ondruska (Coram AI) — no source-attributed image reference
+- Nimrod Priell (Cord (collaboration platform)) — no source-attributed image reference
+- Jackson Gabbard (Cord (collaboration platform)) — no source-attributed image reference
+- Thomas Gayno (Cord Project) — no source-attributed image reference
+- Jeff Baxter (Cord Project) — no source-attributed image reference
+- Robert Ziegler (Corduro) — no source-attributed image reference
+- Vincenzo Alagna (Core Loop) — no source-attributed image reference
+- Dan Chao (Core Loop) — no source-attributed image reference
+- Alex Polvi (CoreOS) — no source-attributed image reference
+- Brandon Philips (CoreOS) — no source-attributed image reference
+- Andrej Zukov-Gregoric (Corrily) — no source-attributed image reference
+- Alex David (Corrily) — no source-attributed image reference
+- Praveen Maloo (Corrily) — no source-attributed image reference
+- Valentin Neumann (Cortea) — no source-attributed image reference
+- Philipp Hövelmann (Cortea) — no source-attributed image reference
+- Glen Harris (Cortisonic) — no source-attributed image reference
+- Christopher Baker (Cortisonic) — no source-attributed image reference
+- Alvin Kumarga (Cosmart) — no source-attributed image reference
+- Robert Tan (Cosmart) — no source-attributed image reference
+- Andy McCune (Cosmos (visual discovery platform)) — no source-attributed image reference
+- Luca Marra (Cosmos (visual discovery platform)) — no source-attributed image reference
+- Ethan Buchman (Cosmos (blockchain network)) — no source-attributed image reference
+- Jae Kwon (Cosmos (blockchain network)) — no source-attributed image reference
+- Kildo Alias (Cota Robotics) — no source-attributed image reference
+- Teo Rizvanovic (Cota Robotics) — no source-attributed image reference
+- Eddie Conk (Cotool) — no source-attributed image reference
+- Logan Carmody (Cotool) — no source-attributed image reference
+- Max Pollard (Cotool) — no source-attributed image reference
+- Davis Smith (Cotopaxi) — no source-attributed image reference
+- Stephan Jacob (Cotopaxi) — no source-attributed image reference
+- Muthu Alagappan (Counsel Health) — no source-attributed image reference
+- Oleg Kostour (Couple) — no source-attributed image reference
+- Ted Rosén (Coupleness) — no source-attributed image reference
+- Jenny Holmström (Coupleness) — no source-attributed image reference
+- Troy Goode (Courier) — no source-attributed image reference
+- Ganesh Swami (Covalent) — no source-attributed image reference
+- Levi Aul (Covalent) — no source-attributed image reference
+- Pieter Abbeel (Covariant) — no source-attributed image reference
+- Peter Chen (Covariant) — no source-attributed image reference
+- Rocky Duan (Covariant) — no source-attributed image reference
+- Tianhao Zhang (Covariant) — no source-attributed image reference
+- Michael Kaufman (Covenant) — no source-attributed image reference
+- Ofir Dayan (Covenant) — no source-attributed image reference
+- Mark Egerman (Cover) — no source-attributed image reference
+- Andrew Cove (Cover) — no source-attributed image reference
+- Angus McDonald (Cover Genius) — no source-attributed image reference
+- Chris Bayley (Cover Genius) — no source-attributed image reference
+- Raz Winiarsky (Covera Health) — no source-attributed image reference
+- Ron Vianu (Covera Health) — no source-attributed image reference
+- Clarence Chio (Coverbase) — no source-attributed image reference
+- Zi Chong Kao (Coverbase) — no source-attributed image reference
+- Peter Moser (Coverstar) — no source-attributed image reference
+- Ryan So (Coverstar) — no source-attributed image reference
+- Inaki Berenguer (CoverWallet) — no source-attributed image reference
+- Rashmi Melgiri (CoverWallet) — no source-attributed image reference
+- Perry Blacher (Covestor) — no source-attributed image reference
+- Rikki Tahta (Covestor) — no source-attributed image reference
+- Simon Veingard (Covestor) — no source-attributed image reference
+- Silvia Pfeiffer (Coviu) — no source-attributed image reference
+- Nathan Oehlman (Coviu) — no source-attributed image reference
+- Adrien Roose (Cowboy) — no source-attributed image reference
+- Karim Slaoui (Cowboy) — no source-attributed image reference
+- Tanguy Goretti (Cowboy) — no source-attributed image reference
+- Baiju Bhatt (Cowboy Space Corporation) — no source-attributed image reference
+- Gino Zahnd (Cozy (property management)) — no source-attributed image reference
+- Tony Sheng (Cozy Finance) — no source-attributed image reference
+- Payom Dousti (Cozy Finance) — no source-attributed image reference
+- Javier Orozco (Crabi) — no source-attributed image reference
+- Cristina Carvallo (Crabi) — no source-attributed image reference
+- Daniel Bernardez (Crabi) — no source-attributed image reference
+- Stef van Grieken (Cradle) — no source-attributed image reference
+- Jelle Prins (Cradle) — no source-attributed image reference
+- Elise de Reus (Cradle) — no source-attributed image reference
+- Eli Bixby (Cradle) — no source-attributed image reference
+- Harmen van Rossum (Cradle) — no source-attributed image reference
+- Manoj Gupta (Craftsvilla) — no source-attributed image reference
+- Monica Gupta (Craftsvilla) — no source-attributed image reference
+- John Viega (Crash Override) — no source-attributed image reference
+- Mark Curphey (Crash Override) — no source-attributed image reference
+- Noni Amnon Israel (Crater Studios) — no source-attributed image reference
+- Daniel Getts (CREATE Medicines) — no source-attributed image reference
+- Ronald Vale (CREATE Medicines) — no source-attributed image reference
+- Siddhartha Mukherjee (CREATE Medicines) — no source-attributed image reference
+- Thomas Cahill (CREATE Medicines) — no source-attributed image reference
+- Jon Wagbi (Createra) — no source-attributed image reference
+- Katherine Kostereva (Creatio) — no source-attributed image reference
+- Sima Gandhi (Creative Juice) — no source-attributed image reference
+- Ezra Cooperstein (Creative Juice) — no source-attributed image reference
+- Chase Jarvis (CreativeLive) — no source-attributed image reference
+- Craig Swanson (CreativeLive) — no source-attributed image reference
+- Michael Ma (CreatorDAO) — no source-attributed image reference
+- Jonathan Wald (CreatorDAO) — no source-attributed image reference
+- Drey Kenfack (Crediflow AI) — no source-attributed image reference
+- Mark Faulkner (Credit Benchmark) — no source-attributed image reference
+- Donal Smith (Credit Benchmark) — no source-attributed image reference
+- Kenneth Lin (Credit Karma) — no source-attributed image reference
+- Ryan Graciano (Credit Karma) — no source-attributed image reference
+- Nichole Mustard (Credit Karma) — no source-attributed image reference
+- Hasib Malik (CreditBook) — no source-attributed image reference
+- Iman Jamall (CreditBook) — no source-attributed image reference
+- Hisham Adamjee (CreditBook) — no source-attributed image reference
+- Daniel Garzón (Creditop) — no source-attributed image reference
+- Laura Ramos (Creditop) — no source-attributed image reference
+- Darshan Vaidya (Credora) — no source-attributed image reference
+- Matt Ficke (Credora) — no source-attributed image reference
+- Ben Foster (Credyt) — no source-attributed image reference
+- Zayd Enam (Cresta) — no source-attributed image reference
+- Tim Shi (Cresta) — no source-attributed image reference
+- Sebastian Thrun (Cresta) — no source-attributed image reference
+- Andre Esteva (Cresta) — no source-attributed image reference
+- Amine Skalli (Crew (recruiting CRM)) — no source-attributed image reference
+- Mohamed Labouardy (Crew (recruiting CRM)) — no source-attributed image reference
+- Ruben Gueunoun (Crew (recruiting CRM)) — no source-attributed image reference
+- Marko Saul (Crewpoint) — no source-attributed image reference
+- Di-Ann Eisnor (Crews by CORE) — no source-attributed image reference
+- Mike DeGiorgio (Crexi) — no source-attributed image reference
+- Erek Benz (Crexi) — no source-attributed image reference
+- Clint Sharp (Cribl) — no source-attributed image reference
+- Dritan Bitincka (Cribl) — no source-attributed image reference
+- Ledion Bitincka (Cribl) — no source-attributed image reference
+- Jean-Baptiste Rudelle (Criteo) — no source-attributed image reference
+- Franck Le Ouay (Criteo) — no source-attributed image reference
+- Romain Niccoli (Criteo) — no source-attributed image reference
+- Gilles Gade (Cross River Bank) — no source-attributed image reference
+- Bob Moore (Crossbeam) — no source-attributed image reference
+- Buck Ryan (Crossbeam) — no source-attributed image reference
+- Alexandre Robicquet (Crossing Minds) — no source-attributed image reference
+- Emile Contal (Crossing Minds) — no source-attributed image reference
+- Sebastian Thrun (Crossing Minds) — no source-attributed image reference
+- Rodrigo Fernández Touza (Crossmint) — no source-attributed image reference
+- Alfonso Gómez-Jordana (Crossmint) — no source-attributed image reference
+- Alexandra Botez (CrowdAmp) — no source-attributed image reference
+- Ruben Mayer-Hirshfeld (CrowdAmp) — no source-attributed image reference
+- Joe Heitzeberg (Crowd Cow) — no source-attributed image reference
+- Ethan Lowry (Crowd Cow) — no source-attributed image reference
+- Maran Nelson (Crowdery) — no source-attributed image reference
+- Aditya Viswanathan (Crowdery) — no source-attributed image reference
+- Jared Heyman (CrowdMed) — no source-attributed image reference
+- Axel Setyanto (CrowdMed) — no source-attributed image reference
+- Jessica Greenwalt (CrowdMed) — no source-attributed image reference
+- Damon Grow (CrowdMob) — no source-attributed image reference
+- Alex Han (CrowdMob) — no source-attributed image reference
+- Matthew Moore (CrowdMob) — no source-attributed image reference
+- Edward Norton (CrowdRise) — no source-attributed image reference
+- Shauna Robertson (CrowdRise) — no source-attributed image reference
+- Robert Wolfe (CrowdRise) — no source-attributed image reference
+- Jeffrey Wolfe (CrowdRise) — no source-attributed image reference
+- Brandon Silverman (CrowdTangle) — no source-attributed image reference
+- Matt Garmur (CrowdTangle) — no source-attributed image reference
+- Kyle Vogt (Cruise (self-driving)) — no source-attributed image reference
+- Daniel Kan (Cruise (self-driving)) — no source-attributed image reference
+- Chase Lochmiller (Crusoe Energy) — no source-attributed image reference
+- Cully Cavness (Crusoe Energy) — no source-attributed image reference
+- Alfred Johnson (Crux (clean energy capital platform)) — no source-attributed image reference
+- Allen Kramer (Crux (clean energy capital platform)) — no source-attributed image reference
+- Christian Byza (Cryptohunt (crypto education platform)) — no source-attributed image reference
+- Arndt Voges (Cryptohunt (crypto education platform)) — no source-attributed image reference
+- Ki Young Ju (CryptoQuant) — no source-attributed image reference
+- Shane Brunette (Crypto Tax Calculator (Australian crypto tax software)) — no source-attributed image reference
+- Tim Brunette (Crypto Tax Calculator (Australian crypto tax software)) — no source-attributed image reference
+- Will Weinraub (Cryptoys) — no source-attributed image reference
+- Emilio Cueto (Cryptoys) — no source-attributed image reference
+- Alfonso Martinez (Cryptoys) — no source-attributed image reference
+- Freddy Oropeza (Cryptoys) — no source-attributed image reference
+- Jhonathan Torres (Cryptoys) — no source-attributed image reference
+- Jack Davis (Crypt TV) — no source-attributed image reference
+- Eli Roth (Crypt TV) — no source-attributed image reference
+- Thomas Reardon (CTRL-labs) — no source-attributed image reference
+- Patrick Kaifosh (CTRL-labs) — no source-attributed image reference
+- Tim Machado (CTRL-labs) — no source-attributed image reference
+- Daniel Gross (Cue (formerly Greplin)) — no source-attributed image reference
+- Robby Walker (Cue (formerly Greplin)) — no source-attributed image reference
+- Shai Magzimof (Cue (formerly Greplin)) — no source-attributed image reference
+- Mayukh Bhaowal (CueIn) — no source-attributed image reference
+- Vignesh Ganapathy (CueIn) — no source-attributed image reference
+- Matin Tamizi (Cuenca) — no source-attributed image reference
+- Adam Schaub (Cult of the North) — no source-attributed image reference
+- Marcus Jacobs (Cult of the North) — no source-attributed image reference
+- Al Adjahoe (Culture Wireless) — no source-attributed image reference
+- Jerome Howard (Culture Wireless) — no source-attributed image reference
+- William Sparks (Culture Wireless) — no source-attributed image reference
+- JR Rivers (Cumulus Networks) — no source-attributed image reference
+- Nolan Leake (Cumulus Networks) — no source-attributed image reference
+- Marta Krupinska (CUR8) — no source-attributed image reference
+- Gabrielle Walker (CUR8) — no source-attributed image reference
+- Mark Stevenson (CUR8) — no source-attributed image reference
+- Zach Weinberg (Curie.Bio) — no source-attributed image reference
+- Alexis Borisy (Curie.Bio) — no source-attributed image reference
+- Christoph Lengauer (Curie.Bio) — no source-attributed image reference
+- Chrys Bader (Curio (NFT analytics)) — no source-attributed image reference
+- Sean Dadashi (Curio (NFT analytics)) — no source-attributed image reference
+- Nigel Verdon (Currencycloud) — no source-attributed image reference
+- Steve Lemon (Currencycloud) — no source-attributed image reference
+- Rich Arundel (Currencycloud) — no source-attributed image reference
+- Dave Mason (Currencycloud) — no source-attributed image reference
+- Nick Bourner (Currencycloud) — no source-attributed image reference
+- Stuart Sopp (Current (fintech)) — no source-attributed image reference
+- Trevor Marshall (Current (fintech)) — no source-attributed image reference
+- Michael Truell (Cursor) — no source-attributed image reference
+- Sualeh Asif (Cursor) — no source-attributed image reference
+- Aman Sanger (Cursor) — no source-attributed image reference
+- Arvid Lunnemark (Cursor) — no source-attributed image reference
+- David Oates (Curtsy) — no source-attributed image reference
+- William Ault (Curtsy) — no source-attributed image reference
+- Clara Agnes Ault (Curtsy) — no source-attributed image reference
+- Eli Allen (Curtsy) — no source-attributed image reference
+- Itay Malinger (Curv) — no source-attributed image reference
+- Dan Yadlin (Curv) — no source-attributed image reference
+- Timothy Peck (Curve Health) — no source-attributed image reference
+- Caitlin Long (Custodia Bank) — no source-attributed image reference
+- Bryan Bishop (Custodia Bank) — no source-attributed image reference
+- Britney Reddy (Custodia Bank) — no source-attributed image reference
+- Zev Shimko (Custodia Bank) — no source-attributed image reference
+- Chuck Thompson (Custodia Bank) — no source-attributed image reference
+- Mani Kulasooriya (Cut+Dry) — no source-attributed image reference
+- Jim O'Connor (Cut+Dry) — no source-attributed image reference
+- Ky Nichol (Cutover) — no source-attributed image reference
+- Marcus Wildsmith (Cutover) — no source-attributed image reference
+- Oscar Peppitt (Cutr) — no source-attributed image reference
+- Rodny Heemskerk (Cutr) — no source-attributed image reference
+- Jasper Mittelmeijer (Cutr) — no source-attributed image reference
+- Nathan Mintz (CX2) — no source-attributed image reference
+- Porter Smith (CX2) — no source-attributed image reference
+- Lee Thompson (CX2) — no source-attributed image reference
+- Mark Trefgarne (CX2) — no source-attributed image reference
+- Wilson Wei (Cyber (formerly CyberConnect)) — no source-attributed image reference
+- Ryan Li (Cyber (formerly CyberConnect)) — no source-attributed image reference
+- Zhimao Liu (Cyber (formerly CyberConnect)) — no source-attributed image reference
+- Shiyu Zhang (Cyber (formerly CyberConnect)) — no source-attributed image reference
+- Fred Kneip (CyberGRX) — no source-attributed image reference
+- Yotam Segev (Cyera) — no source-attributed image reference
+- Tamar Bar-Ilan (Cyera) — no source-attributed image reference
+- Yonatan Itay (Cyera) — no source-attributed image reference
+- Arvind Parthasarathi (CYGNVS) — no source-attributed image reference
+- Eric Feng (Cymbal (blockchain explorer)) — no source-attributed image reference
+- James Jerlecki (Cymbal (blockchain explorer)) — no source-attributed image reference
+- Nick Chang (Cymbal (blockchain explorer)) — no source-attributed image reference
+- Steve Kondik (Cyngn) — no source-attributed image reference
+- Kirt McMaster (Cyngn) — no source-attributed image reference
+- Kuberan Marimuthu (Cypher (crypto neobank)) — no source-attributed image reference
+- Rohan Agarwal (Cypherock) — no source-attributed image reference
+- Vipul Saini (Cypherock) — no source-attributed image reference
+- Ali Golshan (Cyphort) — no source-attributed image reference
+- Nick Bilogorskiy (Cyphort) — no source-attributed image reference
+- Brian Mann (Cypress (Cypress.io)) — no source-attributed image reference
+- Philip Nordenfelt (Cytely) — no source-attributed image reference
+- Pontus Nordenfelt (Cytely) — no source-attributed image reference
+- Johannes Kumra Ahnlide (Cytely) — no source-attributed image reference
+- Monte Winslow (D2G Oncology) — no source-attributed image reference
+- Dmitri Petrov (D2G Oncology) — no source-attributed image reference
+- Ian Winters (D2G Oncology) — no source-attributed image reference
+- Florian Leibert (D2iQ) — no source-attributed image reference
+- Tobias Knaup (D2iQ) — no source-attributed image reference
+- Benjamin Hindman (D2iQ) — no source-attributed image reference
+- Fred Hsu (D3 Global) — no source-attributed image reference
+- Shayan Rostam (D3 Global) — no source-attributed image reference
+- Adam Nash (Daffy) — no source-attributed image reference
+- Alejandro Crosa (Daffy) — no source-attributed image reference
+- Kwindla Hultman Kramer (Daily (Daily.co)) — no source-attributed image reference
+- Nina Kuruvilla (Daily (Daily.co)) — no source-attributed image reference
+- Kathy Hannun (Dandelion Energy) — no source-attributed image reference
+- James Quazi (Dandelion Energy) — no source-attributed image reference
+- Dieter Shirley (Dapper Labs) — no source-attributed image reference
+- Sang Lee (DarcMatter) — no source-attributed image reference
+- Natasha Bansgopaul (DarcMatter) — no source-attributed image reference
+- Paul Traficanti (Dare Drop) — no source-attributed image reference
+- Ryan Broderick (Darwin Homes) — no source-attributed image reference
+- Zach Kinloch (Darwin Homes) — no source-attributed image reference
+- Jayant Paleti (Darwinbox) — no source-attributed image reference
+- Scott Keeney (Dash Radio) — no source-attributed image reference
+- Taavi Rehemägi (Dashbird) — no source-attributed image reference
+- Mikk Kirštein (Dashbird) — no source-attributed image reference
+- Annika Helendi (Dashbird) — no source-attributed image reference
+- Neil Daswani (Dasient) — no source-attributed image reference
+- Ameet Ranadive (Dasient) — no source-attributed image reference
+- Shariq Rizvi (Dasient) — no source-attributed image reference
+- Tasso Argyros (Data Elite Services) — no source-attributed image reference
+- Stamos Venios (Data Elite Services) — no source-attributed image reference
+- Ali Ghodsi (Databricks) — no source-attributed image reference
+- Andy Konwinski (Databricks) — no source-attributed image reference
+- Ion Stoica (Databricks) — no source-attributed image reference
+- Patrick Wendell (Databricks) — no source-attributed image reference
+- Reynold Xin (Databricks) — no source-attributed image reference
+- Matei Zaharia (Databricks) — no source-attributed image reference
+- Arsalan Tavakoli-Shiraji (Databricks) — no source-attributed image reference
+- Raghotham Murthy (Datacoral) — no source-attributed image reference
+- David Gilmore (DataFleets) — no source-attributed image reference
+- Nick Elledge (DataFleets) — no source-attributed image reference
+- Paula Long (DataGravity) — no source-attributed image reference
+- John Joseph (DataGravity) — no source-attributed image reference
+- Thomas Cabrol (Dataiku) — no source-attributed image reference
+- Jan-Hendrik Damm (Dataleap) — no source-attributed image reference
+- Jan-Hendrik Rüttinger (Dataleap) — no source-attributed image reference
+- Evan Shapiro (Dataline Labs) — no source-attributed image reference
+- Chris Lawson (Dataline Labs) — no source-attributed image reference
+- Sergio Fogel (Datanomik) — no source-attributed image reference
+- Gonzalo Strauss (Datanomik) — no source-attributed image reference
+- Ilya Semin (Datanyze) — no source-attributed image reference
+- Wes McKinney (DataPad) — no source-attributed image reference
+- Chang She (DataPad) — no source-attributed image reference
+- Jeremy Achin (DataRobot) — no source-attributed image reference
+- Tom de Godoy (DataRobot) — no source-attributed image reference
+- Maarten Alblas (DataSnipper) — no source-attributed image reference
+- Jonas Ruyter (DataSnipper) — no source-attributed image reference
+- Kai Bakker (DataSnipper) — no source-attributed image reference
+- Jonathan Ellis (DataStax) — no source-attributed image reference
+- Matt Pfeil (DataStax) — no source-attributed image reference
+- Ran Sarig (Datorama) — no source-attributed image reference
+- Efi Cohen (Datorama) — no source-attributed image reference
+- Katrin Ribant (Datorama) — no source-attributed image reference
+- Tarun Thakur (Datos IO) — no source-attributed image reference
+- Prasenjit Sarkar (Datos IO) — no source-attributed image reference
+- Brian Biles (Datrium) — no source-attributed image reference
+- Hugo Patterson (Datrium) — no source-attributed image reference
+- Boris Weissman (Datrium) — no source-attributed image reference
+- Sazzala Reddy (Datrium) — no source-attributed image reference
+- Ganesh Venkitachalam (Datrium) — no source-attributed image reference
+- Rob Pakalski (Datum Source) — no source-attributed image reference
+- Thomas Cobbs (Datum Source) — no source-attributed image reference
+- Ryan Nagle (Datum Source) — no source-attributed image reference
+- Julie Bornstein (Daydream) — no source-attributed image reference
+- Matt Fisher (Daydream) — no source-attributed image reference
+- Dan Cary (Daydream) — no source-attributed image reference
+- Lisa Green (Daydream) — no source-attributed image reference
+- Richard Kim (Daydream) — no source-attributed image reference
+- Willem Simons (Daze (messaging app)) — no source-attributed image reference
+- Tristan Handy (dbt Labs) — no source-attributed image reference
+- Drew Banin (dbt Labs) — no source-attributed image reference
+- Connor McArthur (dbt Labs) — no source-attributed image reference
+- Spyri Karasavva (Dealops) — no source-attributed image reference
+- Tang Hongbo (DeBank) — no source-attributed image reference
+- Jesse Zhang (Decagon) — no source-attributed image reference
+- Ashwin Sreenivas (Decagon) — no source-attributed image reference
+- Ariel Meilich (Decentraland) — no source-attributed image reference
+- Esteban Ordano (Decentraland) — no source-attributed image reference
+- M. Charles Liberman (Decibel Therapeutics) — no source-attributed image reference
+- Gabriel Corfas (Decibel Therapeutics) — no source-attributed image reference
+- Ulrich Müller (Decibel Therapeutics) — no source-attributed image reference
+- Albert Edge (Decibel Therapeutics) — no source-attributed image reference
+- Brian Ma (Decide (shopping research service)) — no source-attributed image reference
+- Ian Ma (Decide (shopping research service)) — no source-attributed image reference
+- Han Hsu (Decide (shopping research service)) — no source-attributed image reference
+- Ken Hsu (Decide (shopping research service)) — no source-attributed image reference
+- Oren Etzioni (Decide (shopping research service)) — no source-attributed image reference
+- Alexis Monks (Decima2) — no source-attributed image reference
+- Torty Sivill (Decima2) — no source-attributed image reference
+- Pallavi Kuppa-Apte (Decisionly) — no source-attributed image reference
+- Yves-Gabriel Leboeuf (Deck) — no source-attributed image reference
+- Frederick Lavoie (Deck) — no source-attributed image reference
+- Bruno Lambert (Deck) — no source-attributed image reference
+- Eric Sammer (Decodable) — no source-attributed image reference
+- Alex Bouaziz (Deel) — no source-attributed image reference
+- Shuo Wang (Deel) — no source-attributed image reference
+- David Selinger (Deep Sentinel) — no source-attributed image reference
+- Winston Chen (Deep Sentinel) — no source-attributed image reference
+- Maddison Masaeli (Deepcell) — no source-attributed image reference
+- Mahyar Salek (Deepcell) — no source-attributed image reference
+- Euan Ashley (Deepcell) — no source-attributed image reference
+- Nima Vali Rajabi (deepdots) — no source-attributed image reference
+- Francisco Arias (deepdots) — no source-attributed image reference
+- Jonathan Gilmore (DeepFlow (human-AI orchestration)) — no source-attributed image reference
+- Alastair Moore (DeepFlow (human-AI orchestration)) — no source-attributed image reference
+- Scott Stephenson (Deepgram) — no source-attributed image reference
+- Adam Sypniewski (Deepgram) — no source-attributed image reference
+- Noah Shutty (Deepgram) — no source-attributed image reference
+- Jaroslaw Kutylowski (DeepL) — no source-attributed image reference
+- Jan Löwer (Deeplify) — no source-attributed image reference
+- Christoph Siemer (Deeplify) — no source-attributed image reference
+- Felix Asanger (Deeplify) — no source-attributed image reference
+- James Wu (DeepMap) — no source-attributed image reference
+- Mark Wheeler (DeepMap) — no source-attributed image reference
+- Jakub Jurovych (Deepnote) — no source-attributed image reference
+- Jan Matas (Deepnote) — no source-attributed image reference
+- Filip Stollar (Deepnote) — no source-attributed image reference
+- Akilesh Bapu (DeepScribe) — no source-attributed image reference
+- Matthew Ko (DeepScribe) — no source-attributed image reference
+- Kairui Zeng (DeepScribe) — no source-attributed image reference
+- Milos Rusic (deepset) — no source-attributed image reference
+- Malte Pietsch (deepset) — no source-attributed image reference
+- Timo Möller (deepset) — no source-attributed image reference
+- Aman Ibrahim (DeepTrust) — no source-attributed image reference
+- Noah Kjos (DeepTrust) — no source-attributed image reference
+- Tim Lupo (Deeptune) — no source-attributed image reference
+- Austin Webster (Deepr) — no source-attributed image reference
+- Darrell Thompson (Deepr) — no source-attributed image reference
+- Eran Baron (Deeto) — no source-attributed image reference
+- Golan Raz (Deeto) — no source-attributed image reference
+- Yossi Gelman (Deeto) — no source-attributed image reference
+- Rob Slaughter (Defense Unicorns) — no source-attributed image reference
+- Jeff McCoy (Defense Unicorns) — no source-attributed image reference
+- Andrew Greene (Defense Unicorns) — no source-attributed image reference
+- Judd Schoenholtz (Deferred) — no source-attributed image reference
+- Alex Farrill (Deferred) — no source-attributed image reference
+- Aaron LaRue (Deferred) — no source-attributed image reference
+- Ryan Huber (Defined Networking) — no source-attributed image reference
+- Nate Brown (Defined Networking) — no source-attributed image reference
+- Dennis Qian (Definitive) — no source-attributed image reference
+- Jai Prasad (Definitive) — no source-attributed image reference
+- Blake Arnold (Definitive) — no source-attributed image reference
+- Shinhee Lee (Deft Robotics) — no source-attributed image reference
+- Jung Won Shin (Deft Robotics) — no source-attributed image reference
+- David Blake (Degreed) — no source-attributed image reference
+- Eric Sharp (Degreed) — no source-attributed image reference
+- Joshua Schachter (Delicious) — no source-attributed image reference
+- Joonmo Kwon (Delabs Games) — no source-attributed image reference
+- Caleb Elston (Delighted) — no source-attributed image reference
+- Mark Dodwell (Delighted) — no source-attributed image reference
+- Mike Gowen (Delighted) — no source-attributed image reference
+- William Shu (Deliveroo) — no source-attributed image reference
+- Greg Orlowski (Deliveroo) — no source-attributed image reference
+- Harish Abbott (Deliverr) — no source-attributed image reference
+- Michael Krakaris (Deliverr) — no source-attributed image reference
+- Kim Yong-jae (Delivus) — no source-attributed image reference
+- Kevin Marks (Delphia Therapeutics) — no source-attributed image reference
+- Bill Sellers (Delphia Therapeutics) — no source-attributed image reference
+- Mike Dillon (Delphia Therapeutics) — no source-attributed image reference
+- Jedidiah Yueh (Delphix) — no source-attributed image reference
+- Charles Chiu (Delve Bio) — no source-attributed image reference
+- Joe DeRisi (Delve Bio) — no source-attributed image reference
+- Michael Wilson (Delve Bio) — no source-attributed image reference
+- Pardis Sabeti (Delve Bio) — no source-attributed image reference
+- Matthew Meyerson (Delve Bio) — no source-attributed image reference
+- Brad Murray (Delve Bio) — no source-attributed image reference
+- Tom Rudnai (Demand-Genius) — no source-attributed image reference
+- Barron Caster (Demox Labs) — no source-attributed image reference
+- Ryan J. Watts (Denali Therapeutics) — no source-attributed image reference
+- Marc Tessier-Lavigne (Denali Therapeutics) — no source-attributed image reference
+- Alexander Schuth (Denali Therapeutics) — no source-attributed image reference
+- Elias Afrasiabi (Dentio) — no source-attributed image reference
+- Anton Li (Dentio) — no source-attributed image reference
+- Lukas Sjögren (Dentio) — no source-attributed image reference
+- Oliver Edholm (Depict) — no source-attributed image reference
+- Anton Osika (Depict) — no source-attributed image reference
+- Steve Shelley (Deputy) — no source-attributed image reference
+- Ashik Ahmed (Deputy) — no source-attributed image reference
+- Aditya Palepu (DerivaDEX) — no source-attributed image reference
+- Frédéric Fortier (DerivaDEX) — no source-attributed image reference
+- Florian Legris (DermaScan) — no source-attributed image reference
+- Hadrien Lepage (DermaScan) — no source-attributed image reference
+- Slavik Markovich (Descope) — no source-attributed image reference
+- Rishi Bhargava (Descope) — no source-attributed image reference
+- Dan Sarel (Descope) — no source-attributed image reference
+- Guy Rinat (Descope) — no source-attributed image reference
+- Aviad Lichtenstadt (Descope) — no source-attributed image reference
+- Doron Sharon (Descope) — no source-attributed image reference
+- Meir Wahnon (Descope) — no source-attributed image reference
+- Gilad Shriki (Descope) — no source-attributed image reference
+- Andrew Mason (Descript) — no source-attributed image reference
+- Alec Lynch (Design.com) — no source-attributed image reference
+- Ric Fulop (Desktop Metal) — no source-attributed image reference
+- Jonah Myerberg (Desktop Metal) — no source-attributed image reference
+- Ely Sachs (Desktop Metal) — no source-attributed image reference
+- Rick Chin (Desktop Metal) — no source-attributed image reference
+- Christopher Schuh (Desktop Metal) — no source-attributed image reference
+- A. John Hart (Desktop Metal) — no source-attributed image reference
+- Yet-Ming Chiang (Desktop Metal) — no source-attributed image reference
+- Eli Luberoff (Desmos) — no source-attributed image reference
+- Nader Al-Naji (DeSo) — no source-attributed image reference
+- Taylor Morgan (Destruction Labz) — no source-attributed image reference
+- Tyler Morgan (Destruction Labz) — no source-attributed image reference
+- Jim Rabeau (Deteqt) — no source-attributed image reference
+- Omid Kavehei (Deteqt) — no source-attributed image reference
+- Neil Conway (Determined AI) — no source-attributed image reference
+- Evan Sparks (Determined AI) — no source-attributed image reference
+- Ameet Talwalkar (Determined AI) — no source-attributed image reference
+- David Singleton (/dev/agents) — no source-attributed image reference
+- Hugo Barra (/dev/agents) — no source-attributed image reference
+- Ficus Kirkpatrick (/dev/agents) — no source-attributed image reference
+- Nicholas Jitkoff (/dev/agents) — no source-attributed image reference
+- Susie Wee (DevAI) — no source-attributed image reference
+- Edwin Zhang (DevAI) — no source-attributed image reference
+- Ed Park (Devoted Health) — no source-attributed image reference
+- Todd Park (Devoted Health) — no source-attributed image reference
+- Debo Ray (DevZero) — no source-attributed image reference
+- Rob Fletcher (DevZero) — no source-attributed image reference
+- Samir Menon (Dexterity) — no source-attributed image reference
+- Dominic Williams (DFINITY Foundation) — no source-attributed image reference
+- Nitesh Nath (DFlow) — no source-attributed image reference
+- Clarisse Hagège (DFNS) — no source-attributed image reference
+- Christopher Grilhault des Fontaines (DFNS) — no source-attributed image reference
+- Manish Jain (Dgraph Labs) — no source-attributed image reference
+- Samson Oh (Decentralised Gaming Ventures) — no source-attributed image reference
+- Nadav Hollander (Dharma) — no source-attributed image reference
+- Brendan Forster (Dharma) — no source-attributed image reference
+- Nadia Boujarwah (Dia&Co) — no source-attributed image reference
+- Lydia Gilbert (Dia&Co) — no source-attributed image reference
+- Antoine Grimal (Dialog) — no source-attributed image reference
+- Louis Pinsard (Dialog) — no source-attributed image reference
+- Omri Katz (Dialogue) — no source-attributed image reference
+- Craig Walker (Dialpad) — no source-attributed image reference
+- Brian Peterson (Dialpad) — no source-attributed image reference
+- Morgan Beller (Diem) — no source-attributed image reference
+- David Marcus (Diem) — no source-attributed image reference
+- Kevin Weil (Diem) — no source-attributed image reference
+- Mina Radhakrishnan (:Different) — no source-attributed image reference
+- Ruwin Perera (:Different) — no source-attributed image reference
+- Kevin Rose (Digg) — no source-attributed image reference
+- Ethan Bloch (Digit) — no source-attributed image reference
+- Michael Abramoff (Digital Diagnostics) — no source-attributed image reference
+- John Bertrand (Digital Diagnostics) — no source-attributed image reference
+- Seth Rainford (Digital Diagnostics) — no source-attributed image reference
+- Connor Kapoor (Digital Metal, Inc.) — no source-attributed image reference
+- Andre Chow (Digital Surgery) — no source-attributed image reference
+- Jean Nehme (Digital Surgery) — no source-attributed image reference
+- Ben Uretsky (DigitalOcean) — no source-attributed image reference
+- Moisey Uretsky (DigitalOcean) — no source-attributed image reference
+- Jeff Carr (DigitalOcean) — no source-attributed image reference
+- Alec Hartman (DigitalOcean) — no source-attributed image reference
+- Mitch Wainer (DigitalOcean) — no source-attributed image reference
+- Jeff Seibert (Digits) — no source-attributed image reference
+- Wayne Chang (Digits) — no source-attributed image reference
+- Stash Pomichter (DimensionalOS) — no source-attributed image reference
+- Andy Chatham (DIMO) — no source-attributed image reference
+- Alex Rawitz (DIMO) — no source-attributed image reference
+- Rob Solomon (DIMO) — no source-attributed image reference
+- Yevgeny Khessin (DIMO) — no source-attributed image reference
+- Davide Asnaghi (Diode (Diode Computers)) — no source-attributed image reference
+- Lenny Khazan (Diode (Diode Computers)) — no source-attributed image reference
+- Conner Sherline (Disco (commerce media network)) — no source-attributed image reference
+- Jason Citron (Discord) — no source-attributed image reference
+- Stanislav Vishnevskiy (Discord) — no source-attributed image reference
+- Peter Butler (Dishpatch) — no source-attributed image reference
+- James Terry (Dishpatch) — no source-attributed image reference
+- Stav Braun (Dispatch (robotics)) — no source-attributed image reference
+- Uriah Baalke (Dispatch (robotics)) — no source-attributed image reference
+- Sonia Jin (Dispatch (robotics)) — no source-attributed image reference
+- Urho Konttori (Distance Technologies) — no source-attributed image reference
+- Jussi Mäkinen (Distance Technologies) — no source-attributed image reference
+- Joonas Itäranta (Distance Technologies) — no source-attributed image reference
+- Thomas M. Carlsson (Distance Technologies) — no source-attributed image reference
+- Rahul Singh (Distelli) — no source-attributed image reference
+- Scott Clark (Distributional) — no source-attributed image reference
+- Eddie Koai (District) — no source-attributed image reference
+- Patrick Mandia (District) — no source-attributed image reference
+- Khoi Tran (District) — no source-attributed image reference
+- Binoy Bhansali (Diverge Health) — no source-attributed image reference
+- Manmeet Kaur (Diverge Health) — no source-attributed image reference
+- Patrick Girouard (District Cover) — no source-attributed image reference
+- Arjun Prakash (Distyl AI) — no source-attributed image reference
+- Derek Ho (Distyl AI) — no source-attributed image reference
+- Jaime Taboada (Divibank) — no source-attributed image reference
+- Rebecca Fischer (Divibank) — no source-attributed image reference
+- Andrew Toy (Divide) — no source-attributed image reference
+- Alexander Trewby (Divide) — no source-attributed image reference
+- David Zhu (Divide) — no source-attributed image reference
+- Adena Hefets (Divvy Homes) — no source-attributed image reference
+- Brian Ma (Divvy Homes) — no source-attributed image reference
+- Nick Clark (Divvy Homes) — no source-attributed image reference
+- Alex Klarfeld (Divvy Homes) — no source-attributed image reference
+- Zach Klein (DIY.org) — no source-attributed image reference
+- Andrew Sliwinski (DIY.org) — no source-attributed image reference
+- Isaiah Saxon (DIY.org) — no source-attributed image reference
+- Kasper Kerem (DLDB) — no source-attributed image reference
+- Andreas Sundquist (DNAnexus) — no source-attributed image reference
+- Arend Sidow (DNAnexus) — no source-attributed image reference
+- Serafim Batzoglou (DNAnexus) — no source-attributed image reference
+- Jason Shah (Do (meeting productivity platform)) — no source-attributed image reference
+- Solomon Hykes (Docker, Inc.) — no source-attributed image reference
+- Kamel Founadi (Docker, Inc.) — no source-attributed image reference
+- Sebastien Pahl (Docker, Inc.) — no source-attributed image reference
+- Adam Jackson (Doctor On Demand) — no source-attributed image reference
+- Jay McGraw (Doctor On Demand) — no source-attributed image reference
+- Phil McGraw (Doctor On Demand) — no source-attributed image reference
+- Pat Basu (Doctor On Demand) — no source-attributed image reference
+- Matt Pavelle (Doctronic) — no source-attributed image reference
+- Adam Oskowitz (Doctronic) — no source-attributed image reference
+- Mingda Lei (DODO Exchange) — no source-attributed image reference
+- Diane Dai (DODO Exchange) — no source-attributed image reference
+- Qi Wang (DODO Exchange) — no source-attributed image reference
+- Ian Yunseok Lee (Doeat) — no source-attributed image reference
+- Kirok Kwon (Doeat) — no source-attributed image reference
+- Aaron Hirschhorn (DogVacay) — no source-attributed image reference
+- Karine Nissim (DogVacay) — no source-attributed image reference
+- Michael Dubin (Dollar Shave Club) — no source-attributed image reference
+- Mark Levine (Dollar Shave Club) — no source-attributed image reference
+- Corey Caplan (Dolomite) — no source-attributed image reference
+- Adam Knuckey (Dolomite) — no source-attributed image reference
+- Nick Elprin (Domino Data Lab) — no source-attributed image reference
+- Chris Yang (Domino Data Lab) — no source-attributed image reference
+- Matthew Granade (Domino Data Lab) — no source-attributed image reference
+- Josh James (Domo) — no source-attributed image reference
+- Liat Zakay (Donde Search) — no source-attributed image reference
+- Joshua Browder (DoNotPay) — no source-attributed image reference
+- Tony Xu (DoorDash) — no source-attributed image reference
+- Stanley Tang (DoorDash) — no source-attributed image reference
+- Andy Fang (DoorDash) — no source-attributed image reference
+- Evan Moore (DoorDash) — no source-attributed image reference
+- Brian Vallelunga (Doppler (secrets management)) — no source-attributed image reference
+- Thomas Piccirello (Doppler (secrets management)) — no source-attributed image reference
+- Ryan Waliany (Doorstead) — no source-attributed image reference
+- Jennifer Bronzo (Doorstead) — no source-attributed image reference
+- Kunal Agarwal (dope.security) — no source-attributed image reference
+- Kevin Tian (Doppel) — no source-attributed image reference
+- Rahul Madduluri (Doppel) — no source-attributed image reference
+- Erez Frank (Dorado Motorsports) — no source-attributed image reference
+- Nick Kluger (Dorado Motorsports) — no source-attributed image reference
+- Marc Lotenberg (Dorsia) — no source-attributed image reference
+- Joshua Stern (Dorsia) — no source-attributed image reference
+- Gabriella Shteiman (Dorsia) — no source-attributed image reference
+- Wiley Jones (DOSS) — no source-attributed image reference
+- Arnav Mishra (DOSS) — no source-attributed image reference
+- Brian Ahern (DotProduct) — no source-attributed image reference
+- Mark Klusza (DotProduct) — no source-attributed image reference
+- Rafael Spring (DotProduct) — no source-attributed image reference
+- Vasco Alexandre (Dotfile) — no source-attributed image reference
+- Titouan Benoit (Dotfile) — no source-attributed image reference
+- Paul Murphy (Dots (Playdots)) — no source-attributed image reference
+- Patrick Moberg (Dots (Playdots)) — no source-attributed image reference
+- Ketly Freirik (Dotty (Dottyland)) — no source-attributed image reference
+- Kärri Brewster-Palts (Dotty (Dottyland)) — no source-attributed image reference
+- Ben Stein (Double (formerly Keeper)) — no source-attributed image reference
+- Kenny Song (Double (formerly Keeper)) — no source-attributed image reference
+- Kevin O'Connor (DoubleClick) — no source-attributed image reference
+- Dwight Merriman (DoubleClick) — no source-attributed image reference
+- David Cann (Double Robotics) — no source-attributed image reference
+- Marc DeVidts (Double Robotics) — no source-attributed image reference
+- Meryem Arik (Doubleword) — no source-attributed image reference
+- Jamie Dborin (Doubleword) — no source-attributed image reference
+- Fergus Finn (Doubleword) — no source-attributed image reference
+- Benjamin Humphrey (Dovetail) — no source-attributed image reference
+- Bradley Ayers (Dovetail) — no source-attributed image reference
+- Saurabh Ladha (Doxel) — no source-attributed image reference
+- Robin Singh (Doxel) — no source-attributed image reference
+- Rajat Dhanda (DPanda) — no source-attributed image reference
+- Gaurav Gupta (DPanda) — no source-attributed image reference
+- Anuj Vohra (DPanda) — no source-attributed image reference
+- Zach Roseman (Draftboard) — no source-attributed image reference
+- James Ding (DraftWise) — no source-attributed image reference
+- Emre Ozen (DraftWise) — no source-attributed image reference
+- Ozan Yalti (DraftWise) — no source-attributed image reference
+- Alex Masmej (Drakula) — no source-attributed image reference
+- Adam Markowitz (Drata) — no source-attributed image reference
+- Daniel Marashlian (Drata) — no source-attributed image reference
+- Troy Markowitz (Drata) — no source-attributed image reference
+- Soner Aydemir (Dream Games) — no source-attributed image reference
+- Ikbal Namli (Dream Games) — no source-attributed image reference
+- Hakan Saglam (Dream Games) — no source-attributed image reference
+- Eren Sengul (Dream Games) — no source-attributed image reference
+- Serdar Yilmaz (Dream Games) — no source-attributed image reference
+- Andy Elder (Dream Technologies) — no source-attributed image reference
+- Arjun Mathur (Dream Technologies) — no source-attributed image reference
+- Coco Chen (Dream Voyage Inc.) — no source-attributed image reference
+- Athena Kan (Dreambound) — no source-attributed image reference
+- Shiroy Aspandiar (Dreambound) — no source-attributed image reference
+- Brandon Wang (Dreambound) — no source-attributed image reference
+- John Krajewski (DreamForge (AI game platform)) — no source-attributed image reference
+- Amar Shivdasani (DreamForge (AI game platform)) — no source-attributed image reference
+- Aidan Wolf (DreamPark) — no source-attributed image reference
+- Kevin Habich (DreamPark) — no source-attributed image reference
+- Brent Bushnell (DreamPark) — no source-attributed image reference
+- Tomer Shiran (Dremio) — no source-attributed image reference
+- Jacques Nadeau (Dremio) — no source-attributed image reference
+- Nenad Tomasevic (Dren Bio) — no source-attributed image reference
+- John Wesley (Dren Bio) — no source-attributed image reference
+- Vibhu Norby (DRiP (Drip Labs)) — no source-attributed image reference
+- Prasad Akella (Drishti) — no source-attributed image reference
+- Krishnendu Chaudhury (Drishti) — no source-attributed image reference
+- Ashish Gupta (Drishti) — no source-attributed image reference
+- Adam Tilton (Driver AI) — no source-attributed image reference
+- Daniel Hensley (Driver AI) — no source-attributed image reference
+- Jimmy Hugill (Driver AI) — no source-attributed image reference
+- Jang Ji-ho (Doctor Now) — no source-attributed image reference
+- Mike Winn (DroneDeploy) — no source-attributed image reference
+- Jono Millin (DroneDeploy) — no source-attributed image reference
+- Nicholas Pilkington (DroneDeploy) — no source-attributed image reference
+- Edward Wu (Dropzone AI) — no source-attributed image reference
+- Jiyun Kim (DSRV) — no source-attributed image reference
+- Hyung-Kyu Choi (DSRV) — no source-attributed image reference
+- Santiago Nestares (DualEntry) — no source-attributed image reference
+- Benedict Dohmen (DualEntry) — no source-attributed image reference
+- Gabriel Weinberg (DuckDuckGo) — no source-attributed image reference
+- Othman Kabbaj (DueDeal) — no source-attributed image reference
+- Stefan Idriceanu (DueDeal) — no source-attributed image reference
+- Steve Domin (Duffel) — no source-attributed image reference
+- Tom Bates (Duffel) — no source-attributed image reference
+- Vincent Pastor (Duffel) — no source-attributed image reference
+- Ted Chalouhi (Antidote (formerly Duku AI)) — no source-attributed image reference
+- Will Lewis (Antidote (formerly Duku AI)) — no source-attributed image reference
+- Duco van Lanschot (Duna) — no source-attributed image reference
+- David Schreiber (Duna) — no source-attributed image reference
+- Fredrik Haga (Dune Analytics) — no source-attributed image reference
+- Mats Olsen (Dune Analytics) — no source-attributed image reference
+- Dug Song (Duo Security) — no source-attributed image reference
+- Jon Oberheide (Duo Security) — no source-attributed image reference
+- Luis von Ahn (Duolingo) — no source-attributed image reference
+- Severin Hacker (Duolingo) — no source-attributed image reference
+- Bobby Ghoshal (Dupe) — no source-attributed image reference
+- Ramin Bozorgzadeh (Dupe) — no source-attributed image reference
+- Tomas Čupr (Duvo AI) — no source-attributed image reference
+- Marek Paris (Duvo AI) — no source-attributed image reference
+- Martin Pecha (Duvo AI) — no source-attributed image reference
+- Lara Hedberg Deam (Dwell) — no source-attributed image reference
+- Ben Milne (Dwolla) — no source-attributed image reference
+- Shane Neuerburg (Dwolla) — no source-attributed image reference
+- Antonio Juliano (dYdX) — no source-attributed image reference
+- Itai Turbahn (Dynamic Labs) — no source-attributed image reference
+- Yoni Goldberg (Dynamic Labs) — no source-attributed image reference
+- Eric Kelsic (Dyno Therapeutics) — no source-attributed image reference
+- George Church (Dyno Therapeutics) — no source-attributed image reference
+- Alan Crane (Dyno Therapeutics) — no source-attributed image reference
+- Sam Sinai (Dyno Therapeutics) — no source-attributed image reference
+- Adrian Veres (Dyno Therapeutics) — no source-attributed image reference
+- Tomas Bjorklund (Dyno Therapeutics) — no source-attributed image reference
+- Rudy Adolf (E-3 Tech) — no source-attributed image reference
+- Brian Xiong (E-Pal) — no source-attributed image reference
+- Yuzhe Norris Wang (E-Pal) — no source-attributed image reference
+- Yuanzhe Li (E-Pal) — no source-attributed image reference
+- Armin Ronacher (Earendil) — no source-attributed image reference
+- Colin Daymond Hanna (Earendil) — no source-attributed image reference
+- Cyriac Roeding (Earli) — no source-attributed image reference
+- David Suhy (Earli) — no source-attributed image reference
+- Sanjiv Gambhir (Earli) — no source-attributed image reference
+- Dan Brockwell (Earlywork) — no source-attributed image reference
+- Marina Wu (Earlywork) — no source-attributed image reference
+- Jono Herman (Earlywork) — no source-attributed image reference
+- Balaji Srinivasan (Earn.com) — no source-attributed image reference
+- Matthew Pauker (Earn.com) — no source-attributed image reference
+- Nigel Drego (Earn.com) — no source-attributed image reference
+- Veerbhan Kheterpal (Earn.com) — no source-attributed image reference
+- Daniel Firu (Earn.com) — no source-attributed image reference
+- Tuck Hauptfuhrer (EarnBetter) — no source-attributed image reference
+- Louis Beryl (Earnest) — no source-attributed image reference
+- Benjamin Hutchinson (Earnest) — no source-attributed image reference
+- Ram Palaniappan (EarnIn) — no source-attributed image reference
+- Roman Teslyuk (Earth AI) — no source-attributed image reference
+- Igor Gerechko (Earth AI) — no source-attributed image reference
+- Gege Wen (Earthflow AI) — no source-attributed image reference
+- Isaac Ju (Earthflow AI) — no source-attributed image reference
+- Rajan Vaish (Easel AI) — no source-attributed image reference
+- Sven Kratz (Easel AI) — no source-attributed image reference
+- Ben Simpson (Easol) — no source-attributed image reference
+- Lisa Simpson (Easol) — no source-attributed image reference
+- Elijah Bucher (Easy Expense) — no source-attributed image reference
+- Jarrett Streebin (EasyPost) — no source-attributed image reference
+- Keith McCarty (Eaze) — no source-attributed image reference
+- Robin Bade (eBrands) — no source-attributed image reference
+- Erika Ottela (eBrands) — no source-attributed image reference
+- Jonne Välilä (eBrands) — no source-attributed image reference
+- Eben Frankenberg (Echodyne) — no source-attributed image reference
+- Tom Driscoll (Echodyne) — no source-attributed image reference
+- Yuriy Bulygin (Eclypsium) — no source-attributed image reference
+- Alex Bazhaniuk (Eclypsium) — no source-attributed image reference
+- Andy Bromberg (Eco) — no source-attributed image reference
+- Ryne Saxe (Eco) — no source-attributed image reference
+- Itamar Perlov (ecton) — no source-attributed image reference
+- Gil Mahler (ecton) — no source-attributed image reference
+- Joe Du Bey (Eden Workplace) — no source-attributed image reference
+- Kyle Wilkinson (Eden Workplace) — no source-attributed image reference
+- Guy Morita (Eden Workplace) — no source-attributed image reference
+- Jim Fader (Eden Brew) — no source-attributed image reference
+- Yury Selivanov (Gel) — no source-attributed image reference
+- Elvis Pranskevichus (Gel) — no source-attributed image reference
+- Vijay Chakravarthy (EdgeSpring) — no source-attributed image reference
+- Feng Zhang (Editas Medicine) — no source-attributed image reference
+- George Church (Editas Medicine) — no source-attributed image reference
+- Jennifer Doudna (Editas Medicine) — no source-attributed image reference
+- J. Keith Joung (Editas Medicine) — no source-attributed image reference
+- David R. Liu (Editas Medicine) — no source-attributed image reference
+- Nic Borg (Edmodo) — no source-attributed image reference
+- Jeff O'Hara (Edmodo) — no source-attributed image reference
+- Eugen Alpeza (Edra) — no source-attributed image reference
+- Yannis Karamanlakis (Edra) — no source-attributed image reference
+- Ben Sze (Edrolo) — no source-attributed image reference
+- Duncan Anderson (Edrolo) — no source-attributed image reference
+- Jeremy Cox (Edrolo) — no source-attributed image reference
+- Amogh Sarda (eesel AI) — no source-attributed image reference
+- Anupam Tarsauliya (Effectiv) — no source-attributed image reference
+- Jonathan Doering (Effectiv) — no source-attributed image reference
+- Ravi Sandepudi (Effectiv) — no source-attributed image reference
+- Ritesh Arora (Effectiv) — no source-attributed image reference
+- Alex Hawkinson (Efficient Computer) — no source-attributed image reference
+- Brandon Lucia (Efficient Computer) — no source-attributed image reference
+- Graham Gobieski (Efficient Computer) — no source-attributed image reference
+- Nathan Beckmann (Efficient Computer) — no source-attributed image reference
+- Vip Patel (eHealth) — no source-attributed image reference
+- Lewis Z. Liu (Eigen Technologies) — no source-attributed image reference
+- Jonathan Feuer (Eigen Technologies) — no source-attributed image reference
+- Sreeram Kannan (EigenLayer) — no source-attributed image reference
+- Ashutosh Garg (Eightfold AI) — no source-attributed image reference
+- Varun Kacholia (Eightfold AI) — no source-attributed image reference
+- Allen Osgood (Eisen) — no source-attributed image reference
+- Stephanie Mertz (Eisen) — no source-attributed image reference
+- Pulkit Agrawal (Eka Robotics) — no source-attributed image reference
+- Tuomas Haarnoja (Eka Robotics) — no source-attributed image reference
+- Guillermo Goncalvez (El Dorado) — no source-attributed image reference
+- Juan Carlos Andreu (El Dorado) — no source-attributed image reference
+- Shay Banon (Elastic) — no source-attributed image reference
+- Steven Schuurman (Elastic) — no source-attributed image reference
+- Uri Boness (Elastic) — no source-attributed image reference
+- Simon Willnauer (Elastic) — no source-attributed image reference
+- Ravi Srivatsav (ElasticBox) — no source-attributed image reference
+- Alberto Arias Maestro (ElasticBox) — no source-attributed image reference
+- Amir Aharoni (Elastifile) — no source-attributed image reference
+- Shahar Frank (Elastifile) — no source-attributed image reference
+- Roni Luxenburg (Elastifile) — no source-attributed image reference
+- Théo Rouer (Elba) — no source-attributed image reference
+- Antoine Berton (Elba) — no source-attributed image reference
+- Grégoire Ostian (Elba) — no source-attributed image reference
+- Huanting Wang (ElectraLith) — no source-attributed image reference
+- Eric McShane (Electroflow) — no source-attributed image reference
+- Evan Gardner (Electroflow) — no source-attributed image reference
+- Matthew Hill (Elegen) — no source-attributed image reference
+- Will Villanueva (DELV (formerly Element Finance)) — no source-attributed image reference
+- Jonny Rhea (DELV (formerly Element Finance)) — no source-attributed image reference
+- Arye Barnehama (Elementary) — no source-attributed image reference
+- Bill Gross (Elementary) — no source-attributed image reference
+- Nick Schrock (Dagster Labs) — no source-attributed image reference
+- Scott Weavers-Wright (Elevaate) — no source-attributed image reference
+- Yoni Luksenberg (Elementor) — no source-attributed image reference
+- Ariel Klikstein (Elementor) — no source-attributed image reference
+- Yakir Sitbon (Elementor) — no source-attributed image reference
+- Nader Mikhail (Elementum) — no source-attributed image reference
+- Yury Yakubchyk (Tilly Therapy) — no source-attributed image reference
+- Michael Ragheb (Tilly Therapy) — no source-attributed image reference
+- Jesse Pickard (Elevate Labs) — no source-attributed image reference
+- Mati Staniszewski (ElevenLabs) — no source-attributed image reference
+- Piotr Dąbkowski (ElevenLabs) — no source-attributed image reference
+- Rangel Garcia Barbosa (Elevify) — no source-attributed image reference
+- César Dick da Silva (Elevify) — no source-attributed image reference
+- Chris Duell (Elevio) — no source-attributed image reference
+- Matt Trimarchi (Elevio) — no source-attributed image reference
+- Katelyn Gleason (Eligible) — no source-attributed image reference
+- Nadav Grossinger (Elio Labs) — no source-attributed image reference
+- Nitay Romano (Elio Labs) — no source-attributed image reference
+- Minna Song (EliseAI) — no source-attributed image reference
+- Tony Stoyanov (EliseAI) — no source-attributed image reference
+- Amin Bahari (Elite Sweets) — no source-attributed image reference
+- Amir Bahari (Elite Sweets) — no source-attributed image reference
+- Caleb Bluiett (Elite Sweets) — no source-attributed image reference
+- Timothy Cole Jr. (Elite Sweets) — no source-attributed image reference
+- David Banks (Elodie Games) — no source-attributed image reference
+- Christina Norman (Elodie Games) — no source-attributed image reference
+- Ritik Malhotra (Elph) — no source-attributed image reference
+- Tanooj Luthra (Elph) — no source-attributed image reference
+- Vamsi Chitters (Elph) — no source-attributed image reference
+- Sarat Ravi (Elph) — no source-attributed image reference
+- David Merrill (Elroy Air) — no source-attributed image reference
+- Clint Cope (Elroy Air) — no source-attributed image reference
+- Dhawal Shah (Elsa AI) — no source-attributed image reference
+- Paul Sawaya (Elsewhere) — no source-attributed image reference
+- Ned Dwyer (Elto) — no source-attributed image reference
+- P.J. Murray (Elto) — no source-attributed image reference
+- Alan Howard (Elwood Technologies) — no source-attributed image reference
+- Philippa Brown (Elyos) — no source-attributed image reference
+- Adrian Johnston (Elyos) — no source-attributed image reference
+- Panos Stravopodis (Elyos) — no source-attributed image reference
+- Adam Boyko (Embark Veterinary) — no source-attributed image reference
+- Ryan Boyko (Embark Veterinary) — no source-attributed image reference
+- Matt Salzberg (Embark Veterinary) — no source-attributed image reference
+- Spencer Wells (Embark Veterinary) — no source-attributed image reference
+- Peter Lai (Emburse) — no source-attributed image reference
+- Roger Gu (Emburse) — no source-attributed image reference
+- Gustavo Vaz (EmCasa) — no source-attributed image reference
+- Lucas Cardozo (EmCasa) — no source-attributed image reference
+- Ron Gura (Empathy) — no source-attributed image reference
+- Yonatan Bergman (Empathy) — no source-attributed image reference
+- Ben Thompson (Employment Hero) — no source-attributed image reference
+- Dave Tong (Employment Hero) — no source-attributed image reference
+- Andrew Butt (Enable) — no source-attributed image reference
+- Denys Shortt (Enable) — no source-attributed image reference
+- Zayd Enam (Enam Inc) — no source-attributed image reference
+- Tal Hoffman (Enclave) — no source-attributed image reference
+- Dvir Segev (Enclave) — no source-attributed image reference
+- Yanir Tsarimi (Enclave) — no source-attributed image reference
+- Robbie Heeger (Endaoment) — no source-attributed image reference
+- Steve Papa (Endeca) — no source-attributed image reference
+- Varun Badhwar (Endor Labs) — no source-attributed image reference
+- Dimitri Stiliadis (Endor Labs) — no source-attributed image reference
+- Samuel Rhee (Endowus) — no source-attributed image reference
+- Gregory Van (Endowus) — no source-attributed image reference
+- You Ning Sun (Endowus) — no source-attributed image reference
+- Niklas Lindgren (Endra) — no source-attributed image reference
+- Anton Juric (Endra) — no source-attributed image reference
+- David Rydberg (Endra) — no source-attributed image reference
+- Gustav Hammarlund (Endra) — no source-attributed image reference
+- Tim Hawkey (EnergyBank) — no source-attributed image reference
+- Rhys Foster (EnergyBank) — no source-attributed image reference
+- Jordan Hooper (EnergyBank) — no source-attributed image reference
+- Helen Altshuler (EngFlow) — no source-attributed image reference
+- Ulf Adams (EngFlow) — no source-attributed image reference
+- Haziq Nordin (Enhance Labs) — no source-attributed image reference
+- Mike Keating (Enhance Labs) — no source-attributed image reference
+- Jesse Head (Enhance Labs) — no source-attributed image reference
+- Facundo Migoya (Enigma.art) — no source-attributed image reference
+- Manuel Migoya (Enigma.art) — no source-attributed image reference
+- Matías Loizaga (Enigma.art) — no source-attributed image reference
+- Jonathan Jacobi (Enigma AI Labs) — no source-attributed image reference
+- Gal Niv (Enigma AI Labs) — no source-attributed image reference
+- Rayan Mubarak (Enjamb Labs) — no source-attributed image reference
+- Maadhav Deekshitha (Enjamb Labs) — no source-attributed image reference
+- Ron Johnson (Enjoy) — no source-attributed image reference
+- Sergio Duron (Enlaza Therapeutics) — no source-attributed image reference
+- Sanford Madigan (Enlaza Therapeutics) — no source-attributed image reference
+- Gauthier Rodaro (Eno) — no source-attributed image reference
+- Basile Cassiers (Eno) — no source-attributed image reference
+- Jordana Stein (Enrich) — no source-attributed image reference
+- Iqram Magdon-Ismail (Ense) — no source-attributed image reference
+- Roy Katmor (enSilo) — no source-attributed image reference
+- Udi Yavo (enSilo) — no source-attributed image reference
+- Tomer Bitton (enSilo) — no source-attributed image reference
+- Ido Kelson (enSilo) — no source-attributed image reference
+- Milad Riazifar (Entelexo Biotherapeutics) — no source-attributed image reference
+- Cameron Taylor (Entelexo Biotherapeutics) — no source-attributed image reference
+- Todd Schurr (Entelexo Biotherapeutics) — no source-attributed image reference
+- Aulay Macaulay (Ento) — no source-attributed image reference
+- Maciej Maselko (EntoZyme) — no source-attributed image reference
+- Chandran Pfitzner (EntoZyme) — no source-attributed image reference
+- Kate Tepper (EntoZyme) — no source-attributed image reference
+- Tux Pacific (Entropy (crypto custody)) — no source-attributed image reference
+- Ajay Prakash (EntryLevel) — no source-attributed image reference
+- Larry Gadea (Envoy) — no source-attributed image reference
+- Ofir Ehrlich (Eon (cloud backup)) — no source-attributed image reference
+- Gonen Stein (Eon (cloud backup)) — no source-attributed image reference
+- Ron Kimchi (Eon (cloud backup)) — no source-attributed image reference
+- Charlie Horowitz (Endeavor Optical Networks) — no source-attributed image reference
+- Tyler Presser (Endeavor Optical Networks) — no source-attributed image reference
+- Olof Heggemann (Eperoto) — no source-attributed image reference
+- Manos Karystinos (Eperoto) — no source-attributed image reference
+- Dimitrios Zarkadas (Eperoto) — no source-attributed image reference
+- Shane Mac (Ephemera) — no source-attributed image reference
+- Matt Galligan (Ephemera) — no source-attributed image reference
+- Seung Shin (Ephemeral Tattoo) — no source-attributed image reference
+- Vandan Shah (Ephemeral Tattoo) — no source-attributed image reference
+- Joshua Sakhai (Ephemeral Tattoo) — no source-attributed image reference
+- Brennal Pierre (Ephemeral Tattoo) — no source-attributed image reference
+- Anthony Lam (Ephemeral Tattoo) — no source-attributed image reference
+- Tim Sweeney (Epic Games) — no source-attributed image reference
+- Elias Malm (Epiminds) — no source-attributed image reference
+- Mo Elkhidir (Epiminds) — no source-attributed image reference
+- Joe Lonsdale (Epirus) — no source-attributed image reference
+- Nathan Mintz (Epirus) — no source-attributed image reference
+- Bo Marr (Epirus) — no source-attributed image reference
+- Max Mednik (Epirus) — no source-attributed image reference
+- Grant Verstandig (Epirus) — no source-attributed image reference
+- John Tenet (Epirus) — no source-attributed image reference
+- Danny Tao (ePropulsion) — no source-attributed image reference
+- Nitzan Shapira (Epsagon) — no source-attributed image reference
+- Ran Ribenzaft (Epsagon) — no source-attributed image reference
+- Andrew Lipp (EQL) — no source-attributed image reference
+- Patrick Donelan (EQL) — no source-attributed image reference
+- James Boysons (EQL) — no source-attributed image reference
+- Alexis Borisy (EQRx) — no source-attributed image reference
+- Sandra Horning (EQRx) — no source-attributed image reference
+- Mayowa Arogundade (Equal IQ) — no source-attributed image reference
+- Bobby Pinero (Equals) — no source-attributed image reference
+- Ben McRedmond (Equals) — no source-attributed image reference
+- Alex Norcliffe (Era) — no source-attributed image reference
+- Lindsay Brady (Era) — no source-attributed image reference
+- Jonathan E. Lim (Erasca) — no source-attributed image reference
+- Kevan Shokat (Erasca) — no source-attributed image reference
+- Palmer Luckey (Erebor Bank) — no source-attributed image reference
+- Joe Lonsdale (Erebor Bank) — no source-attributed image reference
+- Owen Rapaport (Erebor Bank) — no source-attributed image reference
+- Jacob Hirshman (Erebor Bank) — no source-attributed image reference
+- Maleka Momand (Esper (policy management)) — no source-attributed image reference
+- Lilli Oetting (Esper (policy management)) — no source-attributed image reference
+- Joe Lonsdale (Esper (policy management)) — no source-attributed image reference
+- Ben Fisch (Espresso Systems) — no source-attributed image reference
+- Jill Gunter (Espresso Systems) — no source-attributed image reference
+- Charles Lu (Espresso Systems) — no source-attributed image reference
+- Benedikt Bünz (Espresso Systems) — no source-attributed image reference
+- Jakub Krzych (Estimote) — no source-attributed image reference
+- Łukasz Kostka (Estimote) — no source-attributed image reference
+- Steve Cheney (Estimote) — no source-attributed image reference
+- Jeffrey Tong (Eternal (NFT marketplace)) — no source-attributed image reference
+- Derek Chiang (Eternal (NFT marketplace)) — no source-attributed image reference
+- Guy Young (Ethena (synthetic dollar protocol)) — no source-attributed image reference
+- Matthew Tan (Etherscan) — no source-attributed image reference
+- Doug Scott (Ethic) — no source-attributed image reference
+- Jay Lipman (Ethic) — no source-attributed image reference
+- Johny Mair (Ethic) — no source-attributed image reference
+- Julian Senoner (EthonAI) — no source-attributed image reference
+- Bernhard Kratzwald (EthonAI) — no source-attributed image reference
+- Peter Colis (Ethos Technologies) — no source-attributed image reference
+- Lingke Wang (Ethos Technologies) — no source-attributed image reference
+- James Lo (Begun (formerly Ethos)) — no source-attributed image reference
+- Daniel Mankowitz (Begun (formerly Ethos)) — no source-attributed image reference
+- Christian Romming (Etleap) — no source-attributed image reference
+- Robert Kalin (Etsy) — no source-attributed image reference
+- Chris Maguire (Etsy) — no source-attributed image reference
+- Haim Schoppik (Etsy) — no source-attributed image reference
+- Jared Tarbell (Etsy) — no source-attributed image reference
+- Jacob Sandry (Euclid Power) — no source-attributed image reference
+- Ryan Guay (Euclid Power) — no source-attributed image reference
+- Brian DeMaio (Euclid Power) — no source-attributed image reference
+- Michael Bentley (Euler Finance) — no source-attributed image reference
+- Jack Prior (Euler Finance) — no source-attributed image reference
+- Doug Hoyte (Euler Finance) — no source-attributed image reference
+- Bill Moschella (Evariant) — no source-attributed image reference
+- Rob Grant (Evariant) — no source-attributed image reference
+- Jay Madheswaran (Eve) — no source-attributed image reference
+- Matt Noe (Eve) — no source-attributed image reference
+- David Zeng (Eve) — no source-attributed image reference
+- Mariam Naficy (Eve.com) — no source-attributed image reference
+- Varsha Rao (Eve.com) — no source-attributed image reference
+- Jon Schlossberg (Even (earned wage access)) — no source-attributed image reference
+- Quinten Farmer (Even (earned wage access)) — no source-attributed image reference
+- Cem Kent (Even (earned wage access)) — no source-attributed image reference
+- Ryan Gomba (Even (earned wage access)) — no source-attributed image reference
+- Julia Hartz (Eventbrite) — no source-attributed image reference
+- Kevin Hartz (Eventbrite) — no source-attributed image reference
+- Renaud Visage (Eventbrite) — no source-attributed image reference
+- Travis Schwab (Eventus) — no source-attributed image reference
+- Rami Karabibar (EvenUp) — no source-attributed image reference
+- Raymond Mieszaniec (EvenUp) — no source-attributed image reference
+- Saam Mashhad (EvenUp) — no source-attributed image reference
+- Cris Eugster (Ever.green) — no source-attributed image reference
+- Michael Leggett (Ever.green) — no source-attributed image reference
+- Marton Peter Price (Everesteer) — no source-attributed image reference
+- Marc Hermann (Everlab) — no source-attributed image reference
+- Steven Lu (Everlab) — no source-attributed image reference
+- Sam Kothari (Everlab) — no source-attributed image reference
+- Anshul Jain (Everlab) — no source-attributed image reference
+- Michael Preysman (Everlane) — no source-attributed image reference
+- Jesse Farmer (Everlane) — no source-attributed image reference
+- AJ Shankar (Everlaw) — no source-attributed image reference
+- Jeff Friedman (Everlaw) — no source-attributed image reference
+- Stepan Pachikov (Evernote) — no source-attributed image reference
+- Vincent Yang (EverString) — no source-attributed image reference
+- J.J. Kardwell (EverString) — no source-attributed image reference
+- Chao Wang (EverString) — no source-attributed image reference
+- Shane Curran (Evervault) — no source-attributed image reference
+- Michael Markman (Everyday Devices) — no source-attributed image reference
+- Ming Lin (Everyday Devices) — no source-attributed image reference
+- Oliver Cameron (Everyme) — no source-attributed image reference
+- Vibhu Norby (Everyme) — no source-attributed image reference
+- Janine Yorio (Everyrealm) — no source-attributed image reference
+- Jesse Stein (Everyrealm) — no source-attributed image reference
+- TJ Kawamura (Everyrealm) — no source-attributed image reference
+- Julia Schwartz (Everyrealm) — no source-attributed image reference
+- Kostas Ketikidis (Everyrealm) — no source-attributed image reference
+- Federico Kunze Küllmer (Tharsis Labs) — no source-attributed image reference
+- Akash Khosla (Tharsis Labs) — no source-attributed image reference
+- Dale Everett Ng (Evokoa) — no source-attributed image reference
+- Dalton Prescott Ng (Evokoa) — no source-attributed image reference
+- Max Simkoff (Evolv (talent intelligence)) — no source-attributed image reference
+- Jim Meyerle (Evolv (talent intelligence)) — no source-attributed image reference
+- Artem Rodichev (Ex-Human) — no source-attributed image reference
+- Jeff Wang (Exa) — no source-attributed image reference
+- Nir Polak (Exabeam) — no source-attributed image reference
+- Domingo Mihovilovic (Exabeam) — no source-attributed image reference
+- Sylvain Gil (Exabeam) — no source-attributed image reference
+- Scott Dorsey (ExactTarget) — no source-attributed image reference
+- Chris Baggott (ExactTarget) — no source-attributed image reference
+- Peter McCormick (ExactTarget) — no source-attributed image reference
+- Samantha Gadd (Excellent) — no source-attributed image reference
+- Jenny Busing (Excellent) — no source-attributed image reference
+- Hannan Parvizian (Exowatt) — no source-attributed image reference
+- Jack Abraham (Exowatt) — no source-attributed image reference
+- King Alandy Dy (Expedock) — no source-attributed image reference
+- Rui Aguiar (Expedock) — no source-attributed image reference
+- Jeff Tan (Expedock) — no source-attributed image reference
+- Justin Bajko (Expel) — no source-attributed image reference
+- Yanek Korff (Expel) — no source-attributed image reference
+- Denny Luan (Experiment) — no source-attributed image reference
+- Cindy Wu (Experiment) — no source-attributed image reference
+- Skander Mzali (Experiment) — no source-attributed image reference
+- Bridget Loudon (Expert360) — no source-attributed image reference
+- Emily Yue (Expert360) — no source-attributed image reference
+- Florian Scherl (explaino) — no source-attributed image reference
+- Philipp Gabriel (explaino) — no source-attributed image reference
+- Arun Vinayak (Exponent Energy) — no source-attributed image reference
+- Sanjay Byalal Jagannath (Exponent Energy) — no source-attributed image reference
+- Luke Beard (Exposure) — no source-attributed image reference
+- Kyle Bragger (Exposure) — no source-attributed image reference
+- Sharam Sasson (Extensity) — no source-attributed image reference
+- Cyrus Summerlin (Extra (credit-building debit card)) — no source-attributed image reference
+- Anson Parker (Extraordinary Money) — no source-attributed image reference
+- Sam Mendelsohn (Extraordinary Money) — no source-attributed image reference
+- Alqama Shaikh (Eyecandy Robotics) — no source-attributed image reference
+- Mankaran Singh (Eyecandy Robotics) — no source-attributed image reference
+- Raghuvamsi Velagala (Eyecandy Robotics) — no source-attributed image reference
+- Carolina Bañales (Eyecue Insights) — no source-attributed image reference
+- Oren Harnevo (Eyeview) — no source-attributed image reference
+- Tal Riesenfeld (Eyeview) — no source-attributed image reference
+- Gal Barnea (Eyeview) — no source-attributed image reference
+- Stefania Mallett (ezCater) — no source-attributed image reference
+- Briscoe Rodgers (ezCater) — no source-attributed image reference
+- Dan Rosen (Ezra Climate) — no source-attributed image reference
+- Dori Rutkevitz (Ezra Climate) — no source-attributed image reference
+- Ophir Samson (Ezra AI Labs) — no source-attributed image reference
+- Jason Goldberg (Fab.com) — no source-attributed image reference
+- Bradford Shellhammer (Fab.com) — no source-attributed image reference
+- Michael Fox (Fable Food) — no source-attributed image reference
+- Jim Fuller (Fable Food) — no source-attributed image reference
+- Chris McLoghlin (Fable Food) — no source-attributed image reference
+- Roy Ng (Fabrion) — no source-attributed image reference
+- Christian Jordan (Fabrion) — no source-attributed image reference
+- Kunal Bhasin (Fabrion) — no source-attributed image reference
+- Guo Lie (FaceU) — no source-attributed image reference
+- Mark Zuckerberg (Meta Platforms) — no source-attributed image reference
+- Eduardo Saverin (Meta Platforms) — no source-attributed image reference
+- Andrew McCollum (Meta Platforms) — no source-attributed image reference
+- Dustin Moskovitz (Meta Platforms) — no source-attributed image reference
+- Chris Hughes (Meta Platforms) — no source-attributed image reference
+- Ben Cera (Facefeed) — no source-attributed image reference
+- Anders Jones (Facet (financial planning)) — no source-attributed image reference
+- Patrick McKenna (Facet (financial planning)) — no source-attributed image reference
+- Brent Weiss (Facet (financial planning)) — no source-attributed image reference
+- Peter Richardson (Facet Amtech) — no source-attributed image reference
+- James Bradley (Facet Amtech) — no source-attributed image reference
+- Jessica Venning-Bryan (Factor (energy pricing)) — no source-attributed image reference
+- Simon Pohlen (Factor (energy pricing)) — no source-attributed image reference
+- Derek Troy-West (Factor House) — no source-attributed image reference
+- Kylie Troy-West (Factor House) — no source-attributed image reference
+- Arjun Subramaniam (Factory Intelligence) — no source-attributed image reference
+- Gil Elbaz (Factual) — no source-attributed image reference
+- Kimberly Randle (Fair Supply) — no source-attributed image reference
+- Arne Geschke (Fair Supply) — no source-attributed image reference
+- Stephen Kane (FairClaims) — no source-attributed image reference
+- Max Rhodes (Faire) — no source-attributed image reference
+- Marcelo Cortes (Faire) — no source-attributed image reference
+- Daniele Perito (Faire) — no source-attributed image reference
+- Jeff Kolovson (Faire) — no source-attributed image reference
+- Riley Soward (Fairground) — no source-attributed image reference
+- Ani Kunaparaju (Fairground) — no source-attributed image reference
+- Burkay Gur (fal) — no source-attributed image reference
+- Gorkem Yurtseven (fal) — no source-attributed image reference
+- Raghu Yarlagadda (FalconX) — no source-attributed image reference
+- Prabhakar Reddy (FalconX) — no source-attributed image reference
+- Boaz Valkin (Falkin) — no source-attributed image reference
+- Joel Frisch (Falkin) — no source-attributed image reference
+- Sohrob Farudi (Fan Controlled Football) — no source-attributed image reference
+- Ray Austin (Fan Controlled Football) — no source-attributed image reference
+- Grant Cohen (Fan Controlled Football) — no source-attributed image reference
+- Patrick Dees (Fan Controlled Football) — no source-attributed image reference
+- Michael Rubin (Fanatics) — no source-attributed image reference
+- Anshum Bhambri (FanCraze) — no source-attributed image reference
+- Sundar Raman (FanCraze) — no source-attributed image reference
+- Kushagra Kohli (FanCraze) — no source-attributed image reference
+- Rosie Nguyen (Fanhouse) — no source-attributed image reference
+- Khoi Le (Fanhouse) — no source-attributed image reference
+- Jerry Meng (Fanhouse) — no source-attributed image reference
+- Amy Shen (Fanhouse) — no source-attributed image reference
+- Ahn Byung Ik (Fantom Foundation) — no source-attributed image reference
+- Anurag Mundhada (Faraday Loop) — no source-attributed image reference
+- Alex Paley (Faraway) — no source-attributed image reference
+- Dennis Zdonov (Faraway) — no source-attributed image reference
+- Dan Romero (Farcaster (Merkle Manufactory)) — no source-attributed image reference
+- Varun Srinivasan (Farcaster (Merkle Manufactory)) — no source-attributed image reference
+- Jayce Hafner (FarmRaise) — no source-attributed image reference
+- Sami Tellatin (FarmRaise) — no source-attributed image reference
+- Albert Abedi (FarmRaise) — no source-attributed image reference
+- Taylor Matthews (Farther) — no source-attributed image reference
+- Brad Genser (Farther) — no source-attributed image reference
+- Arun Sirdeshmukh (Fashionara) — no source-attributed image reference
+- Darpan Munjal (Fashionara) — no source-attributed image reference
+- Ashlyn Greer (Fashivly) — no source-attributed image reference
+- Mollye Rivera (Fashivly) — no source-attributed image reference
+- Taylor Coil (Fashivly) — no source-attributed image reference
+- Andrew Lockhart (Fathom (medical coding)) — no source-attributed image reference
+- Christopher Bockman (Fathom (medical coding)) — no source-attributed image reference
+- Richard White (Fathom (AI meeting notetaker)) — no source-attributed image reference
+- David Tesler (Favorited) — no source-attributed image reference
+- Zach Ferraro (Favorited) — no source-attributed image reference
+- Han Kim (Fearn) — no source-attributed image reference
+- Angela Gao (Fearn) — no source-attributed image reference
+- Peter Dun (Feathery) — no source-attributed image reference
+- Zack Khan (Feathery) — no source-attributed image reference
+- Will Ross (Federato) — no source-attributed image reference
+- William Steenbergen (Federato) — no source-attributed image reference
+- Dick Costolo (FeedBurner) — no source-attributed image reference
+- Eric Lunt (FeedBurner) — no source-attributed image reference
+- Steve Olechowski (FeedBurner) — no source-attributed image reference
+- Matt Shobe (FeedBurner) — no source-attributed image reference
+- Win Feigle (Feedplan) — no source-attributed image reference
+- Nuno Sebastião (Feedzai) — no source-attributed image reference
+- Pedro Bizarro (Feedzai) — no source-attributed image reference
+- Paulo Marques (Feedzai) — no source-attributed image reference
+- Dimo Trifonov (Feeld) — no source-attributed image reference
+- Joey Santoro (Fei Labs) — no source-attributed image reference
+- Sebastian Delgado (Fei Labs) — no source-attributed image reference
+- Brianna Montgomery (Fei Labs) — no source-attributed image reference
+- Manuel Godoy (Félix Pago) — no source-attributed image reference
+- Bernardo García (Félix Pago) — no source-attributed image reference
+- Sam Hashemi (Felt) — no source-attributed image reference
+- Can Duruk (Felt) — no source-attributed image reference
+- Reynir Harðarson (Fenris Creations) — no source-attributed image reference
+- Þórólfur Beck Kristjónsson (Fenris Creations) — no source-attributed image reference
+- Ívar Kristjánsson (Fenris Creations) — no source-attributed image reference
+- Mehul Mehta (Ferry Health) — no source-attributed image reference
+- Keyur Mehta (Ferry Health) — no source-attributed image reference
+- Andrew Buie (Ferry Health) — no source-attributed image reference
+- Phil Wilson-Brown (Fetch (pet insurance)) — no source-attributed image reference
+- George Lewis (Fetch (pet insurance)) — no source-attributed image reference
+- Foo Shen Xin (Fetch (pet insurance)) — no source-attributed image reference
+- Andres Blank (Fetcher) — no source-attributed image reference
+- Chris Calmeyn (Fetcher) — no source-attributed image reference
+- Jonathan Bensamoun (Fi) — no source-attributed image reference
+- Loren Kirkby (Fi) — no source-attributed image reference
+- Krishna Gade (Fiddler AI) — no source-attributed image reference
+- Amit Paka (Fiddler AI) — no source-attributed image reference
+- Manoj Cheenath (Fiddler AI) — no source-attributed image reference
+- Christina Lopes (FidoCure) — no source-attributed image reference
+- Benjamin Lewis (FidoCure) — no source-attributed image reference
+- Nicolás Giménez (Fidu) — no source-attributed image reference
+- Caterina Carreño (Fidu) — no source-attributed image reference
+- Ariel Manduca (Fidu) — no source-attributed image reference
+- Jason Crawford (Fieldbook) — no source-attributed image reference
+- Ben Bernard (Fieldbook) — no source-attributed image reference
+- Jin Chang (Fieldguide) — no source-attributed image reference
+- Chris Szymansky (Fieldguide) — no source-attributed image reference
+- Georg Petschnigg (FiftyThree) — no source-attributed image reference
+- Jonathan Harris (FiftyThree) — no source-attributed image reference
+- Julian Walker (FiftyThree) — no source-attributed image reference
+- Andrew S. Allen (FiftyThree) — no source-attributed image reference
+- Brendan Falk (Fig) — no source-attributed image reference
+- Matt Schrage (Fig) — no source-attributed image reference
+- Courtney Rubin (Fig.1 Beauty) — no source-attributed image reference
+- Kimmy Scotti (Fig.1 Beauty) — no source-attributed image reference
+- Lizzy Trelstad (Fig.1 Beauty) — no source-attributed image reference
+- Dylan Field (Figma) — no source-attributed image reference
+- Evan Wallace (Figma) — no source-attributed image reference
+- Joshua Landy (Figure 1) — no source-attributed image reference
+- Gregory Levey (Figure 1) — no source-attributed image reference
+- Richard Penner (Figure 1) — no source-attributed image reference
+- Maxime Jacquet (Filiz) — no source-attributed image reference
+- Aurélia Jacquet (Filiz) — no source-attributed image reference
+- Klaus Badelt (Filmhub) — no source-attributed image reference
+- Alan d'Escragnolle (Filmhub) — no source-attributed image reference
+- Sam Lessin (Fin Analytics) — no source-attributed image reference
+- Andrew Kortina (Fin Analytics) — no source-attributed image reference
+- Lioran Pinchevski (Finaloop) — no source-attributed image reference
+- Richie Serna (Finix) — no source-attributed image reference
+- Sean Donovan (Finix) — no source-attributed image reference
+- Prateek Singh (Finnadvance) — no source-attributed image reference
+- Shaofeng Gu (FinVolution Group) — no source-attributed image reference
+- Tiezheng Li (FinVolution Group) — no source-attributed image reference
+- Honghui Hu (FinVolution Group) — no source-attributed image reference
+- Jun Zhang (FinVolution Group) — no source-attributed image reference
+- David Williams (FIOR) — no source-attributed image reference
+- James Tamplin (Firebase) — no source-attributed image reference
+- Andrew Lee (Firebase) — no source-attributed image reference
+- Michael Shaulov (Fireblocks) — no source-attributed image reference
+- Pavel Berengoltz (Fireblocks) — no source-attributed image reference
+- Idan Ofrat (Fireblocks) — no source-attributed image reference
+- Eldad Farkash (Firebolt) — no source-attributed image reference
+- Saar Bitner (Firebolt) — no source-attributed image reference
+- Ariel Yaroshevich (Firebolt) — no source-attributed image reference
+- Andy Ellner (Firefly Health) — no source-attributed image reference
+- Jeff Greenberg (Firefly Health) — no source-attributed image reference
+- Guy Guzner (Fireglass) — no source-attributed image reference
+- Dan Amiga (Fireglass) — no source-attributed image reference
+- Lin Qiao (Fireworks AI) — no source-attributed image reference
+- Dmytro Dzhulgakov (Fireworks AI) — no source-attributed image reference
+- Benny Chen (Fireworks AI) — no source-attributed image reference
+- Chenyu Zhao (Fireworks AI) — no source-attributed image reference
+- Dmytro Ivchenko (Fireworks AI) — no source-attributed image reference
+- James Reed (Fireworks AI) — no source-attributed image reference
+- Pawel Garbacki (Fireworks AI) — no source-attributed image reference
+- Leigh Jasper (Firmable) — no source-attributed image reference
+- Paul Perrett (Firmable) — no source-attributed image reference
+- Karthik Venkatasubramanian (Firmable) — no source-attributed image reference
+- Milan Cooper (First AML) — no source-attributed image reference
+- Bion Behdin (First AML) — no source-attributed image reference
+- Chris Caigou (First AML) — no source-attributed image reference
+- Ken Liu (First Person Labs) — no source-attributed image reference
+- Erik Chi (First Person Labs) — no source-attributed image reference
+- Karan Talati (First Resonance) — no source-attributed image reference
+- Neal Sarraf (First Resonance) — no source-attributed image reference
+- Mark Milastsivy (Firstbase) — no source-attributed image reference
+- Marc Held (Fishtail) — no source-attributed image reference
+- Min Tan (Fishtail) — no source-attributed image reference
+- James Park (Fitbit) — no source-attributed image reference
+- Eric Friedman (Fitbit) — no source-attributed image reference
+- Allen Chen (Fitbod) — no source-attributed image reference
+- Jesse Venticinque (Fitbod) — no source-attributed image reference
+- Jinsung Yoon (Fitogether) — no source-attributed image reference
+- Gus Laredo (Five9) — no source-attributed image reference
+- Ray Soto (Five9) — no source-attributed image reference
+- Amanda DoAmaral (Fiveable) — no source-attributed image reference
+- Tán Ho (Fiveable) — no source-attributed image reference
+- Brenton Cooper (Fivecast) — no source-attributed image reference
+- Duane Rivett (Fivecast) — no source-attributed image reference
+- David Blockow (Fivecast) — no source-attributed image reference
+- Ross Buglak (Fivecast) — no source-attributed image reference
+- Micha Kaufman (Fiverr) — no source-attributed image reference
+- Shai Wininger (Fiverr) — no source-attributed image reference
+- Victor Ho (Fivestars) — no source-attributed image reference
+- Matt Doka (Fivestars) — no source-attributed image reference
+- George Fraser (Fivetran) — no source-attributed image reference
+- Taylor Brown (Fivetran) — no source-attributed image reference
+- Joel Mansnerus (Fixably) — no source-attributed image reference
+- Janne Lumijärvi (Fixably) — no source-attributed image reference
+- David Hegarty (Fixed (parking ticket app)) — no source-attributed image reference
+- DJ Burdick (Fixed (parking ticket app)) — no source-attributed image reference
+- David Sanghera (Fixed (parking ticket app)) — no source-attributed image reference
+- Teddy Solomon (Fizz (college social app)) — no source-attributed image reference
+- Ashton Cofer (Fizz (college social app)) — no source-attributed image reference
+- Dale Brett (FL0) — no source-attributed image reference
+- Rani Adam (FL0) — no source-attributed image reference
+- Youssef Ahres (Flagship (creator commerce)) — no source-attributed image reference
+- Phil Daian (Flashbots) — no source-attributed image reference
+- Stephane Gosselin (Flashbots) — no source-attributed image reference
+- Alex Obadia (Flashbots) — no source-attributed image reference
+- Scott Bigelow (Flashbots) — no source-attributed image reference
+- Tina Zhen (Flashbots) — no source-attributed image reference
+- Franz Doerr (flatfair) — no source-attributed image reference
+- Daniel Jeczmien (flatfair) — no source-attributed image reference
+- Bartosz Alksnin (flatfair) — no source-attributed image reference
+- David Boskovic (Flatfile) — no source-attributed image reference
+- Eric Crane (Flatfile) — no source-attributed image reference
+- Nat Turner (Flatiron Health) — no source-attributed image reference
+- Zach Weinberg (Flatiron Health) — no source-attributed image reference
+- Sander Janca-Jensen (Flatpay) — no source-attributed image reference
+- Rasmus Busk (Flatpay) — no source-attributed image reference
+- Peter Lüth (Flatpay) — no source-attributed image reference
+- Rasmus Hellmund Carlsen (Flatpay) — no source-attributed image reference
+- Alejandro Oropeza (flavrs) — no source-attributed image reference
+- François Chu (flavrs) — no source-attributed image reference
+- Trent Hazy (Flax Health) — no source-attributed image reference
+- David Kartchner (Flax Health) — no source-attributed image reference
+- Abhi Arora (Fleek (fashion marketplace)) — no source-attributed image reference
+- Sanket Agarwal (Fleek (fashion marketplace)) — no source-attributed image reference
+- Flavia Tata Nardini (Fleet Space Technologies) — no source-attributed image reference
+- Matt Pearson (Fleet Space Technologies) — no source-attributed image reference
+- Matthew Tetlow (Fleet Space Technologies) — no source-attributed image reference
+- Noémie El-Baz (Fleex) — no source-attributed image reference
+- William Genis (Fleex) — no source-attributed image reference
+- Ryan Petersen (Flexport) — no source-attributed image reference
+- Pierina Merino Alaimo (FlickPlay) — no source-attributed image reference
+- Rujul Zaparde (FlightCar) — no source-attributed image reference
+- Kevin Petrovic (FlightCar) — no source-attributed image reference
+- Shri Ganeshram (FlightCar) — no source-attributed image reference
+- Todd Sullivan (Flightfox) — no source-attributed image reference
+- Lauren McLeod (Flightfox) — no source-attributed image reference
+- Sergio Jiménez (Flink (Mexican fintech)) — no source-attributed image reference
+- Ricardo Rafael (Flink (Mexican fintech)) — no source-attributed image reference
+- Kemar Newell (Flip (sneaker marketplace)) — no source-attributed image reference
+- Mike McCue (Flipboard) — no source-attributed image reference
+- Evan Doll (Flipboard) — no source-attributed image reference
+- Ted Livingston (Flipcash) — no source-attributed image reference
+- Dave Balter (Flipside Crypto) — no source-attributed image reference
+- Jim Myers (Flipside Crypto) — no source-attributed image reference
+- Eric Stone (Flipside Crypto) — no source-attributed image reference
+- Joe Greenstein (Flixster) — no source-attributed image reference
+- Saran Chari (Flixster) — no source-attributed image reference
+- Garrett Langley (Flock Safety) — no source-attributed image reference
+- Matt Feury (Flock Safety) — no source-attributed image reference
+- Paige Todd (Flock Safety) — no source-attributed image reference
+- Ari Rubin (Flock Homes) — no source-attributed image reference
+- Shaan Hathiramani (Flockjay) — no source-attributed image reference
+- Matt Kaniaris (Floobits) — no source-attributed image reference
+- Geoff Greer (Floobits) — no source-attributed image reference
+- Mike Whitmire (FloQast) — no source-attributed image reference
+- Chris Sluty (FloQast) — no source-attributed image reference
+- Cullen Zandstra (FloQast) — no source-attributed image reference
+- Weber Wong (FLORA) — no source-attributed image reference
+- Alex Li (FLORA) — no source-attributed image reference
+- Miles Beckett (Flossy) — no source-attributed image reference
+- Steve Seigel (Flossy) — no source-attributed image reference
+- Adam Neumann (Flow) — no source-attributed image reference
+- Sivan Iram (Flow Specialty) — no source-attributed image reference
+- Naor Rosenberg (Flow Specialty) — no source-attributed image reference
+- Amit Ben-Nathan (Flow Specialty) — no source-attributed image reference
+- Sam Ireland (Flow.bio) — no source-attributed image reference
+- Alex Harston (Flow.bio) — no source-attributed image reference
+- Dana Gibber (Flowcarbon) — no source-attributed image reference
+- Caroline Klatt (Flowcarbon) — no source-attributed image reference
+- Ilan Stern (Flowcarbon) — no source-attributed image reference
+- Adam Neumann (Flowcarbon) — no source-attributed image reference
+- Rebekah Neumann (Flowcarbon) — no source-attributed image reference
+- Phil Fogel (Flowcarbon) — no source-attributed image reference
+- Sowmay Jain (Fluid (Instadapp)) — no source-attributed image reference
+- Samyak Jain (Fluid (Instadapp)) — no source-attributed image reference
+- Kalle Törmä (Flowhaven) — no source-attributed image reference
+- Timo Olkkola (Flowhaven) — no source-attributed image reference
+- Oliver Beach (Flowstate (Joana Technologies)) — no source-attributed image reference
+- Will Hackett (Flowstate (Joana Technologies)) — no source-attributed image reference
+- Ioan Iacob (FlowX.AI) — no source-attributed image reference
+- Radu Cautis (FlowX.AI) — no source-attributed image reference
+- Serban Chiricescu (FlowX.AI) — no source-attributed image reference
+- Sean Byrnes (Flurry) — no source-attributed image reference
+- Dan Scholnick (Flurry) — no source-attributed image reference
+- Gabriel Vanrenen (Flurry) — no source-attributed image reference
+- Navneet Dalal (Flutter (gesture recognition)) — no source-attributed image reference
+- Mehul Nariyawala (Flutter (gesture recognition)) — no source-attributed image reference
+- Christian Blank (Flux (PCB design)) — no source-attributed image reference
+- Lance Cassidy (Flux (PCB design)) — no source-attributed image reference
+- Matthias Wagner (Flux (PCB design)) — no source-attributed image reference
+- Jerome Gravel-Niquet (Fly.io) — no source-attributed image reference
+- Kurt Mackey (Fly.io) — no source-attributed image reference
+- Michael Dwan (Fly.io) — no source-attributed image reference
+- Thomas Ptacek (Fly.io) — no source-attributed image reference
+- Stephen Lane (Flyhomes) — no source-attributed image reference
+- Tushar Garg (Flyhomes) — no source-attributed image reference
+- Andre Biehl (Flyway Health) — no source-attributed image reference
+- Brian Wandell (Flywheel (Flywheel.io)) — no source-attributed image reference
+- Gunnar Schaefer (Flywheel (Flywheel.io)) — no source-attributed image reference
+- Kate Adamson (Folio (folio.co)) — no source-attributed image reference
+- Al Hertz (Folio (folio.co)) — no source-attributed image reference
+- Benedetto Biondi (Folks Finance) — no source-attributed image reference
+- Paul Erlanger (Fomo (fomo.family)) — no source-attributed image reference
+- Se Yong Park (Fomo (fomo.family)) — no source-attributed image reference
+- Prashan Dharmasena (Fomo (fomo.family)) — no source-attributed image reference
+- Taro Fukuyama (Fond (formerly AnyPerk)) — no source-attributed image reference
+- Sunny Tsang (Fond (formerly AnyPerk)) — no source-attributed image reference
+- Jarmo Valli (Fondion) — no source-attributed image reference
+- Mauno Valli (Fondion) — no source-attributed image reference
+- Davor Tremac (Fonoa) — no source-attributed image reference
+- Filip Sturman (Fonoa) — no source-attributed image reference
+- Ivan Ivankovic (Fonoa) — no source-attributed image reference
+- Consuelo Chasseing (For Me Tips) — no source-attributed image reference
+- Denise Henry (For Me Tips) — no source-attributed image reference
+- Romina Mahboub (For Me Tips) — no source-attributed image reference
+- Thomas Brunskill (Forage (formerly InsideSherpa)) — no source-attributed image reference
+- Pasha Rayan (Forage (formerly InsideSherpa)) — no source-attributed image reference
+- Josh Schwartz (Fordefi) — no source-attributed image reference
+- Dima Kogan (Fordefi) — no source-attributed image reference
+- Michael Volfman (Fordefi) — no source-attributed image reference
+- Viren Shetty (Foremark Legal) — no source-attributed image reference
+- Chia Jeng Yang (Foremark Legal) — no source-attributed image reference
+- JT White (Forerunner) — no source-attributed image reference
+- Susanna Pho (Forerunner) — no source-attributed image reference
+- Jake Chabon (Foresight Diagnostics) — no source-attributed image reference
+- Ash Alizadeh (Foresight Diagnostics) — no source-attributed image reference
+- David Kurtz (Foresight Diagnostics) — no source-attributed image reference
+- Max Diehn (Foresight Diagnostics) — no source-attributed image reference
+- Deon Nicholas (Forethought) — no source-attributed image reference
+- Sami Ghoche (Forethought) — no source-attributed image reference
+- Colm Doyle (Forethought) — no source-attributed image reference
+- Jason Fan (Forma (joinforma.com)) — no source-attributed image reference
+- Max Hsieh (Forma (joinforma.com)) — no source-attributed image reference
+- Mokhtar Bacha (Formal) — no source-attributed image reference
+- Sophie Novati (Formation (formation.dev)) — no source-attributed image reference
+- Michael Novati (Formation (formation.dev)) — no source-attributed image reference
+- Benjamine Liu (Formation Bio) — no source-attributed image reference
+- Linhao Zhang (Formation Bio) — no source-attributed image reference
+- Kit Dobyns (Formation Bio) — no source-attributed image reference
+- Craig Jones (Formative) — no source-attributed image reference
+- Kevin McFarland (Formative) — no source-attributed image reference
+- Nat Ware (Forte Global) — no source-attributed image reference
+- Josh Williams (Forte Labs, Inc.) — no source-attributed image reference
+- Kevin Chou (Forte Labs, Inc.) — no source-attributed image reference
+- Irv Weissman (Forty Seven, Inc.) — no source-attributed image reference
+- Ravi Majeti (Forty Seven, Inc.) — no source-attributed image reference
+- Sahir Jaggi (Forus (formerly Tandem)) — no source-attributed image reference
+- Shin Inoue (ForUsAll) — no source-attributed image reference
+- David Ramirez (ForUsAll) — no source-attributed image reference
+- Dave Boudreau (ForUsAll) — no source-attributed image reference
+- Sergey Zelvenskiy (ForUsAll) — no source-attributed image reference
+- Cindy Bloch (ForUsAll) — no source-attributed image reference
+- Raghav Poddar (Superorder (formerly Forward Kitchens)) — no source-attributed image reference
+- Lauren Myrick (Found (banking)) — no source-attributed image reference
+- Connor Dunn (Found (banking)) — no source-attributed image reference
+- Jack Abraham (Found (weight care)) — no source-attributed image reference
+- Emily Yudofsky (Found (weight care)) — no source-attributed image reference
+- Swathy Prithivi (Found (weight care)) — no source-attributed image reference
+- Kayvon Tehranian (Foundation (foundation.app)) — no source-attributed image reference
+- Matthew Vernon (Foundation (foundation.app)) — no source-attributed image reference
+- Jared Quincy Davis (Mithril (formerly Foundry)) — no source-attributed image reference
+- David Moodie (Foundry Lab) — no source-attributed image reference
+- Keith Ryu (Fountain) — no source-attributed image reference
+- Jeremy Cai (Fountain) — no source-attributed image reference
+- Dennis Crowley (Foursquare) — no source-attributed image reference
+- Naveen Selvadurai (Foursquare) — no source-attributed image reference
+- Will Baumann (Fourthwall) — no source-attributed image reference
+- Walker Williams (Fourthwall) — no source-attributed image reference
+- Kartik Sheth (Foxy (foxy.in)) — no source-attributed image reference
+- Chandranshu Sinha (Foxy (foxy.in)) — no source-attributed image reference
+- Nate Baker (Fractal Software) — no source-attributed image reference
+- Michael Furlong (Fractal Software) — no source-attributed image reference
+- Justin Kan (Fractal (fractal.is)) — no source-attributed image reference
+- Robin Chan (Fractal (fractal.is)) — no source-attributed image reference
+- Dan Borstelmann (Fractal (fractal.is)) — no source-attributed image reference
+- Pranav Mulgund (Fragment (fragment.ai)) — no source-attributed image reference
+- Naveen Kashyap (Fragment (fragment.ai)) — no source-attributed image reference
+- Tal Shlomo (Frame Security) — no source-attributed image reference
+- Sharon Shmueli (Frame Security) — no source-attributed image reference
+- Koen Bok (Framer) — no source-attributed image reference
+- Jorn van Dijk (Framer) — no source-attributed image reference
+- Charlie Javice (Frank (withfrank.org)) — no source-attributed image reference
+- Simon Costello (FrankieOne) — no source-attributed image reference
+- Aaron Chipper (FrankieOne) — no source-attributed image reference
+- Niclaus Mewes (FREE NOW) — no source-attributed image reference
+- Sven Külper (FREE NOW) — no source-attributed image reference
+- Jason Christiansen (Freeflow (freeflow.ai)) — no source-attributed image reference
+- David Stasie (Freeflow (freeflow.ai)) — no source-attributed image reference
+- Anders Due Schwartz (Freeflow (freeflow.ai)) — no source-attributed image reference
+- Ahmed Nawash (Freely Payments) — no source-attributed image reference
+- Gabriel Otte (Freenome) — no source-attributed image reference
+- Riley Ennis (Freenome) — no source-attributed image reference
+- Charles Roberts (Freenome) — no source-attributed image reference
+- Beth Siegelman (Freespira) — no source-attributed image reference
+- Patrick Schmitt (FreeWill) — no source-attributed image reference
+- Jennifer Xia Spradling (FreeWill) — no source-attributed image reference
+- Swapnil Shah (Freight Tiger) — no source-attributed image reference
+- Craig Fuller (FreightWaves) — no source-attributed image reference
+- James Kuk (FreshCut) — no source-attributed image reference
+- Ernie Le (FreshCut) — no source-attributed image reference
+- Ben Stueck (FreshCut) — no source-attributed image reference
+- Rashmi Daga (FreshMenu) — no source-attributed image reference
+- Trevor McFedries (Friends With Benefits) — no source-attributed image reference
+- Mathilde Collin (Front) — no source-attributed image reference
+- Laurent Perrin (Front) — no source-attributed image reference
+- Amol Deshpande (Frontera Health) — no source-attributed image reference
+- Fabián Gómez Gutiérrez (Frubana) — no source-attributed image reference
+- Ross McCarthy (Fruga) — no source-attributed image reference
+- Juan Manuel Cuello (Fudo) — no source-attributed image reference
+- Bala Balabaskaran (Fullcast) — no source-attributed image reference
+- Dharmesh Singh (Fullcast) — no source-attributed image reference
+- Bart Lorang (FullContact) — no source-attributed image reference
+- Travis Todd (FullContact) — no source-attributed image reference
+- Dan Lynn (FullContact) — no source-attributed image reference
+- Daniel Bakh (Fullview) — no source-attributed image reference
+- Dorin Tarau (Fullview) — no source-attributed image reference
+- Jonathan Swerdlin (Function Health) — no source-attributed image reference
+- Mark Hyman (Function Health) — no source-attributed image reference
+- Daniel Swerdlin (Function Health) — no source-attributed image reference
+- Pranitha Patil (Function Health) — no source-attributed image reference
+- Mike Nemke (Function Health) — no source-attributed image reference
+- Seth Weisfeld (Function Health) — no source-attributed image reference
+- Srinath Sampath (Function Oncology) — no source-attributed image reference
+- Srihari Sampath (Function Oncology) — no source-attributed image reference
+- Christian Schmedt (Function Oncology) — no source-attributed image reference
+- Robert Yang (Fundamental Research Labs) — no source-attributed image reference
+- Andrew Ahn (Fundamental Research Labs) — no source-attributed image reference
+- Shuying Luo (Fundamental Research Labs) — no source-attributed image reference
+- Nico Christie (Fundamental Research Labs) — no source-attributed image reference
+- Alex Mittal (FundersClub) — no source-attributed image reference
+- Boris Silver (FundersClub) — no source-attributed image reference
+- Samir Desai (Funding Circle) — no source-attributed image reference
+- James Meekings (Funding Circle) — no source-attributed image reference
+- Andrew Mullinger (Funding Circle) — no source-attributed image reference
+- Erick Mathelier (FURI Sport) — no source-attributed image reference
+- Michelle Spiro (FURI Sport) — no source-attributed image reference
+- Aman Gour (FurtherAI) — no source-attributed image reference
+- Sashank Gondala (FurtherAI) — no source-attributed image reference
+- David Flynn (Fusion-io) — no source-attributed image reference
+- Rick White (Fusion-io) — no source-attributed image reference
+- Benny Giang (Future Primitive) — no source-attributed image reference
+- Jayden Windle (Future Primitive) — no source-attributed image reference
+- Steve Jang (Future Primitive) — no source-attributed image reference
+- Javier Laval (Futurestream.tv) — no source-attributed image reference
+- Aaron McDonald (Futureverse) — no source-attributed image reference
+- Shara Senderoff (Futureverse) — no source-attributed image reference
+- Marco Brondani (Futureverse) — no source-attributed image reference
+- Daniel Gillespie (Futureverse) — no source-attributed image reference
+- Jason Prapas (Fyto) — no source-attributed image reference
+- Harrison Leggio (g8keep) — no source-attributed image reference
+- Jack Dwyer (Gabber) — no source-attributed image reference
+- Neil Dwyer (Gabber) — no source-attributed image reference
+- Kony Kwong (GAIB) — no source-attributed image reference
+- Alex Yeh (GAIB) — no source-attributed image reference
+- Jun Liu (GAIB) — no source-attributed image reference
+- Jim Eberlin (Gainsight) — no source-attributed image reference
+- Sreedhar Peddineni (Gainsight) — no source-attributed image reference
+- Shlomo Rakib (Gainspeed) — no source-attributed image reference
+- Jeff White (Gainspeed) — no source-attributed image reference
+- Drew Perkins (Gainspeed) — no source-attributed image reference
+- Chandler Luzsicza (Galadyne) — no source-attributed image reference
+- Tom X. Lee (Galileo Health) — no source-attributed image reference
+- Avigdor Willenz (Galileo Technology) — no source-attributed image reference
+- Manuel Alba (Galileo Technology) — no source-attributed image reference
+- Eyal Waldman (Galileo Technology) — no source-attributed image reference
+- Aaron Hirschhorn (Gallant) — no source-attributed image reference
+- Woody Glier (Gallatin AI) — no source-attributed image reference
+- Daniel Buchmueller (Gallatin AI) — no source-attributed image reference
+- Brian Ballard (Gallatin AI) — no source-attributed image reference
+- Adhitya Raghavan (Galvant) — no source-attributed image reference
+- William Zunker (Galvant) — no source-attributed image reference
+- Harry Zhang (Galxe) — no source-attributed image reference
+- Charles Wayn (Galxe) — no source-attributed image reference
+- Osman Rashid (Galxyz) — no source-attributed image reference
+- Andrew Nutter (Gama Space) — no source-attributed image reference
+- Thibaud Elziere (Gama Space) — no source-attributed image reference
+- Louis de Gouyon Matignon (Gama Space) — no source-attributed image reference
+- Zander Brumbaugh (Gamebeast) — no source-attributed image reference
+- Jeff Ivory (GamerXSociety) — no source-attributed image reference
+- Grant Lee (Gamma) — no source-attributed image reference
+- Jon Noronha (Gamma) — no source-attributed image reference
+- James Fox (Gamma) — no source-attributed image reference
+- Chris Bell (Gardens Interactive) — no source-attributed image reference
+- Stephen Bell (Gardens Interactive) — no source-attributed image reference
+- Lexie Dostal (Gardens Interactive) — no source-attributed image reference
+- Nick Reber (Garner Health) — no source-attributed image reference
+- David Garfield (Garrison) — no source-attributed image reference
+- Henry Harrison (Garrison) — no source-attributed image reference
+- Jordi Mata-Fink (Gate Bioscience) — no source-attributed image reference
+- Pat Sharp (Gate Bioscience) — no source-attributed image reference
+- Raman Talwar (Gate Bioscience) — no source-attributed image reference
+- Phillip Wang (Gather Town) — no source-attributed image reference
+- Kumail Jaffer (Gather Town) — no source-attributed image reference
+- Alex Chen (Gather Town) — no source-attributed image reference
+- Nathan Foss (Gather Town) — no source-attributed image reference
+- Mayank Mehta (GatherHQ) — no source-attributed image reference
+- Anand Thaker (GatherHQ) — no source-attributed image reference
+- Jay Flaherty (GatherHQ) — no source-attributed image reference
+- Zach Rivkin (Gatsby Labs) — no source-attributed image reference
+- Michael Zuccarino (Gatsby Labs) — no source-attributed image reference
+- Chris Zelazo (Gatsby Labs) — no source-attributed image reference
+- Kyle Mathews (Gatsby, Inc.) — no source-attributed image reference
+- Sam Bhagwat (Gatsby, Inc.) — no source-attributed image reference
+- Tarun Chitra (Gauntlet) — no source-attributed image reference
+- Rei Chiang (Gauntlet) — no source-attributed image reference
+- John Morrow (Gauntlet) — no source-attributed image reference
+- Carl Ziadé (Gaya) — no source-attributed image reference
+- Jean-Pierre Vertil (Gaya) — no source-attributed image reference
+- Parastoo Khoshakhlagh (GC Therapeutics) — no source-attributed image reference
+- Alex Ng (GC Therapeutics) — no source-attributed image reference
+- Cory Smith (GC Therapeutics) — no source-attributed image reference
+- George Church (GC Therapeutics) — no source-attributed image reference
+- Paul Joyce (Geckoboard) — no source-attributed image reference
+- Henrik Müller-Hansen (Gelato) — no source-attributed image reference
+- Steve Bartel (Gem) — no source-attributed image reference
+- Nick Bushak (Gem) — no source-attributed image reference
+- Arie Zilberstein (Gem Security) — no source-attributed image reference
+- Ron Konigsberg (Gem Security) — no source-attributed image reference
+- Ofir Brukner (Gem Security) — no source-attributed image reference
+- Finn Puklowski (General Compute Inc) — no source-attributed image reference
+- Jason Goodison (General Compute Inc) — no source-attributed image reference
+- Archie McKenzie (General Translation) — no source-attributed image reference
+- Pete Florence (Generalist AI) — no source-attributed image reference
+- Andy Zeng (Generalist AI) — no source-attributed image reference
+- Andrew Barry (Generalist AI) — no source-attributed image reference
+- Zhou Xian (Genesis AI) — no source-attributed image reference
+- Théophile Gervet (Genesis AI) — no source-attributed image reference
+- Stephen Murphy (Genesis Global) — no source-attributed image reference
+- James Harrison (Genesis Global) — no source-attributed image reference
+- Evan Feinberg (Genesis Molecular AI) — no source-attributed image reference
+- Ben Sklaroff (Genesis Molecular AI) — no source-attributed image reference
+- Scott Gray (Genie) — no source-attributed image reference
+- Rafie Faruq (Genie AI) — no source-attributed image reference
+- Nitish Mutha (Genie AI) — no source-attributed image reference
+- Andrew Hughes (Genie Mobility) — no source-attributed image reference
+- Neo Zhizhong (Geniebook) — no source-attributed image reference
+- Alicia Cheong (Geniebook) — no source-attributed image reference
+- Akash Nigam (Genies) — no source-attributed image reference
+- Evan Rosenbaum (Genies) — no source-attributed image reference
+- Jake Adams (Genies) — no source-attributed image reference
+- Tom Lehman (Genius) — no source-attributed image reference
+- Ilan Zechory (Genius) — no source-attributed image reference
+- Mahbod Moghadam (Genius) — no source-attributed image reference
+- Andy Rubin (Genki Robotics) — no source-attributed image reference
+- Lisa Alderson (Genome Medical) — no source-attributed image reference
+- Randy Scott (Genome Medical) — no source-attributed image reference
+- Robert Green (Genome Medical) — no source-attributed image reference
+- Daniel Crowley (Genomics Medicine Ireland) — no source-attributed image reference
+- Sean Ennis (Genomics Medicine Ireland) — no source-attributed image reference
+- Maurice Treacy (Genomics Medicine Ireland) — no source-attributed image reference
+- Paul Thurk (Genomics Medicine Ireland) — no source-attributed image reference
+- Amir Trabelsi (Genoox) — no source-attributed image reference
+- Moshe Einhorn (Genoox) — no source-attributed image reference
+- PJ Accetturo (Genre.ai) — no source-attributed image reference
+- Ben Fielding (Gensyn) — no source-attributed image reference
+- Harry Grieve (Gensyn) — no source-attributed image reference
+- Nick Allen (Geologie) — no source-attributed image reference
+- Dave Skaff (Geologie) — no source-attributed image reference
+- Tim Hyer (Getable) — no source-attributed image reference
+- Kevin Halter (Getable) — no source-attributed image reference
+- Diego Antista (GetGloby) — no source-attributed image reference
+- Juan Fusoni (GetGloby) — no source-attributed image reference
+- Alex Iskold (GetGlue) — no source-attributed image reference
+- Alek Vernitsky (GetGoing) — no source-attributed image reference
+- Alek Strygin (GetGoing) — no source-attributed image reference
+- Ilya Gluhovsky (GetGoing) — no source-attributed image reference
+- Charmaine Chow (GetHarley) — no source-attributed image reference
+- Mayank Kumar (GetMega) — no source-attributed image reference
+- Lokesh Jangid (GetMega) — no source-attributed image reference
+- Richard Rabbat (Gfycat) — no source-attributed image reference
+- Dan McEleney (Gfycat) — no source-attributed image reference
+- Jeff Harris (Gfycat) — no source-attributed image reference
+- Josh Kaplan (Ghost (inventory marketplace)) — no source-attributed image reference
+- Dee Murthy (Ghost (inventory marketplace)) — no source-attributed image reference
+- Zain Javaid (Ghost (personal AI computer)) — no source-attributed image reference
+- Nicholas Chua (Ghost (personal AI computer)) — no source-attributed image reference
+- Yifei Chen (Ghost (personal AI computer)) — no source-attributed image reference
+- Gautam Sharda (Ghost (personal AI computer)) — no source-attributed image reference
+- Micha Berkuz (Gifted) — no source-attributed image reference
+- Shai Darin (Gifted) — no source-attributed image reference
+- Tal Zuri (Gifted) — no source-attributed image reference
+- Roger Dickey (Gigster) — no source-attributed image reference
+- Debo Olaosebikan (Gigster) — no source-attributed image reference
+- Zain Asgar (Gimlet Labs) — no source-attributed image reference
+- Michelle Nguyen (Gimlet Labs) — no source-attributed image reference
+- Omid Azizi (Gimlet Labs) — no source-attributed image reference
+- Natalie Serrino (Gimlet Labs) — no source-attributed image reference
+- James Bartlett (Gimlet Labs) — no source-attributed image reference
+- Alex Chung (Giphy) — no source-attributed image reference
+- Jace Cooke (Giphy) — no source-attributed image reference
+- Sophia Amoruso (Girlboss) — no source-attributed image reference
+- Scott Chacon (GitButler) — no source-attributed image reference
+- Kiril Videlov (GitButler) — no source-attributed image reference
+- Eric Fourrier (GitGuardian) — no source-attributed image reference
+- Jérémy Thomas (GitGuardian) — no source-attributed image reference
+- Chris Wanstrath (GitHub) — no source-attributed image reference
+- P. J. Hyett (GitHub) — no source-attributed image reference
+- Scott Chacon (GitHub) — no source-attributed image reference
+- Tom Preston-Werner (GitHub) — no source-attributed image reference
+- Dmitriy Zaporozhets (GitLab) — no source-attributed image reference
+- Sid Sijbrandij (GitLab) — no source-attributed image reference
+- Cem Dagdelen (Giza) — no source-attributed image reference
+- Fran Algaba (Giza) — no source-attributed image reference
+- Renç Korzay (Giza) — no source-attributed image reference
+- Kadri Parikas (Glafos) — no source-attributed image reference
+- Triin Uustalu (Glafos) — no source-attributed image reference
+- Dean Jones (GlamCorner) — no source-attributed image reference
+- Audrey Khaing-Jones (GlamCorner) — no source-attributed image reference
+- Paola Santana (Glass (G-Commerce)) — no source-attributed image reference
+- Ziv Attar (Glass Imaging) — no source-attributed image reference
+- Tom Bishop (Glass Imaging) — no source-attributed image reference
+- Arvind Jain (Glean) — no source-attributed image reference
+- Piyush Prahladka (Glean) — no source-attributed image reference
+- Tony Gentilcore (Glean) — no source-attributed image reference
+- T.R. Vishwanath (Glean) — no source-attributed image reference
+- Gautam Ajjarapu (Glide (Financial Software)) — no source-attributed image reference
+- Sameer Kapur (Glide (Financial Software)) — no source-attributed image reference
+- Vishnu Chakroborty (Glide (Financial Software)) — no source-attributed image reference
+- Brian Huang (Glider) — no source-attributed image reference
+- John Johnson (Glider) — no source-attributed image reference
+- Ashish Dua (Glidian) — no source-attributed image reference
+- Robert Romano (Glidian) — no source-attributed image reference
+- Fabian Stelzer (Glif) — no source-attributed image reference
+- Jamie Wilkinson (Glif) — no source-attributed image reference
+- Alex Robbio (Glim) — no source-attributed image reference
+- Tomás González Ruiz (Glim) — no source-attributed image reference
+- Akash Raju (Glimpse) — no source-attributed image reference
+- Anuj Mehta (Glimpse) — no source-attributed image reference
+- Kushal Negi (Glimpse) — no source-attributed image reference
+- Scott Glenn (GLO Pharma) — no source-attributed image reference
+- Lauren Otsuki (GLO Pharma) — no source-attributed image reference
+- Owen Zhang (Global Citizens) — no source-attributed image reference
+- Nitin Agarwal (GlobalBees) — no source-attributed image reference
+- Supam Maheshwari (GlobalBees) — no source-attributed image reference
+- Shaily Garg (GlobalFair) — no source-attributed image reference
+- Ashish Chandra (GlobalFair) — no source-attributed image reference
+- Ed Beccle (Glorify (Christian devotional app)) — no source-attributed image reference
+- Henry Costa (Glorify (Christian devotional app)) — no source-attributed image reference
+- Alina Matson (Glossbird) — no source-attributed image reference
+- Samara Fantie (Glossbird) — no source-attributed image reference
+- Emily Weiss (Glossier) — no source-attributed image reference
+- Roi Tiger (Glow Security) — no source-attributed image reference
+- Omer Singer (Glow Security) — no source-attributed image reference
+- Ophir Arie (Glow Security) — no source-attributed image reference
+- Arnon Joseph (Glow Security) — no source-attributed image reference
+- David Vorick (Glow Protocol) — no source-attributed image reference
+- Max Levchin (Glow (women's health)) — no source-attributed image reference
+- Michael Huang (Glow (women's health)) — no source-attributed image reference
+- Kevin Ho (Glow (women's health)) — no source-attributed image reference
+- Ryan Ye (Glow (women's health)) — no source-attributed image reference
+- Chris Martinez (Glow (women's health)) — no source-attributed image reference
+- Eddy Lu (GOAT Group) — no source-attributed image reference
+- Daishin Sugano (GOAT Group) — no source-attributed image reference
+- Ooshma Garg (Gobble) — no source-attributed image reference
+- Hiroki Takeuchi (GoCardless) — no source-attributed image reference
+- Tom Blomfield (GoCardless) — no source-attributed image reference
+- Matt Robinson (GoCardless) — no source-attributed image reference
+- Charlie Maynard (Going Merry) — no source-attributed image reference
+- Raymond Murthi (Going Merry) — no source-attributed image reference
+- Joe Ariel (Goldbelly) — no source-attributed image reference
+- Joel Gillman (Goldbelly) — no source-attributed image reference
+- Vanessa Torrivilla (Goldbelly) — no source-attributed image reference
+- Trevor Stow (Goldbelly) — no source-attributed image reference
+- Jude Gomila (Golden) — no source-attributed image reference
+- Mike Sall (Goldfinch) — no source-attributed image reference
+- Blake West (Goldfinch) — no source-attributed image reference
+- Max Yuan (Goliath Data) — no source-attributed image reference
+- Austin Beveridge (Goliath Data) — no source-attributed image reference
+- Jihoon Byun (Gomble Games) — no source-attributed image reference
+- Josh Wais (Good Dog) — no source-attributed image reference
+- Lauren McDevitt (Good Dog) — no source-attributed image reference
+- Rob Spiro (Good Eggs) — no source-attributed image reference
+- Alon Salant (Good Eggs) — no source-attributed image reference
+- Roman Stanek (GoodData.AI) — no source-attributed image reference
+- Eric Ho (Goodfire) — no source-attributed image reference
+- Dan Balsam (Goodfire) — no source-attributed image reference
+- Tom McGrath (Goodfire) — no source-attributed image reference
+- Edward Lando (Goody) — no source-attributed image reference
+- Mark Bao (Goody) — no source-attributed image reference
+- Larry Page (Google) — no source-attributed image reference
+- Sergey Brin (Google) — no source-attributed image reference
+- Gwyneth Paltrow (goop) — no source-attributed image reference
+- Romain Lapeyre (Gorgias) — no source-attributed image reference
+- Alex Plugaru (Gorgias) — no source-attributed image reference
+- Daniela Perdomo (goTenna) — no source-attributed image reference
+- Jorge Perdomo (goTenna) — no source-attributed image reference
+- Josh Williams (Gowalla) — no source-attributed image reference
+- Scott Raymond (Gowalla) — no source-attributed image reference
+- Anthony Tan (Grab) — no source-attributed image reference
+- Tan Hooi Ling (Grab) — no source-attributed image reference
+- Abubakar Abid (Gradio) — no source-attributed image reference
+- Ali Abdalla (Gradio) — no source-attributed image reference
+- Ali Abid (Gradio) — no source-attributed image reference
+- Dawood Khan (Gradio) — no source-attributed image reference
+- Oleg Bolotnov (Gradual) — no source-attributed image reference
+- Mykyta Filipchuk (Gradual) — no source-attributed image reference
+- Charalambos Antoniades (Caristo Diagnostics) — no source-attributed image reference
+- Keith Channon (Caristo Diagnostics) — no source-attributed image reference
+- Stefan Neubauer (Caristo Diagnostics) — no source-attributed image reference
+- Cheerag Shirodaria (Caristo Diagnostics) — no source-attributed image reference
+- Alan Trounson (Cartherics) — no source-attributed image reference
+- Richard Boyd (Cartherics) — no source-attributed image reference
+- Ian Nisbet (Cartherics) — no source-attributed image reference
+- Bob Moses (Cartherics) — no source-attributed image reference
+- Peter Hudson (Cartherics) — no source-attributed image reference
+- Jeremy Keeshin (CodeHS) — no source-attributed image reference
+- Zach Galant (CodeHS) — no source-attributed image reference
+- Justin Coombs (Carina Biotech) — no source-attributed image reference
+- Simon Barry (Carina Biotech) — no source-attributed image reference
+- Jamie Grant (Carv) — no source-attributed image reference
+- Pruthvikar Reddy (Carv) — no source-attributed image reference
+- Harjot Gill (CodeRabbit) — no source-attributed image reference
+- Guritfaq Singh (CodeRabbit) — no source-attributed image reference
+- Solomon Hykes (Dagger) — no source-attributed image reference
+- Sam Alba (Dagger) — no source-attributed image reference
+- Andrea Luzzardi (Dagger) — no source-attributed image reference
+- Joseph Glesta (ClimaSens) — no source-attributed image reference
+- Shaun Burris (ClimaSens) — no source-attributed image reference
+- Daniel Sauter (ClimaSens) — no source-attributed image reference
+- Timon McPhearson (ClimaSens) — no source-attributed image reference
+- Alex Hawkinson (BrightAI) — no source-attributed image reference
+- Luca Cartechini (Circeus) — no source-attributed image reference
+- Gian Maria Gramondi (Circeus) — no source-attributed image reference
+- Raj Dutt (Grafana Labs) — no source-attributed image reference
+- Torkel Ödegaard (Grafana Labs) — no source-attributed image reference
+- Anthony Woods (Grafana Labs) — no source-attributed image reference
+- Adam Oliner (Graft) — no source-attributed image reference
+- Eric Schkufza (Graft) — no source-attributed image reference
+- Brian Calvert (Graft) — no source-attributed image reference
+- Irina Calciu (Graft) — no source-attributed image reference
+- Anthony Ko (Graft Concepts) — no source-attributed image reference
+- Peter Szucs (Graft Concepts) — no source-attributed image reference
+- Arun Gupta (Grailed) — no source-attributed image reference
+- Jake Metzger (Grailed) — no source-attributed image reference
+- Julian Connor (Grailed) — no source-attributed image reference
+- Chris Pedregal (Granola) — no source-attributed image reference
+- Sam Stephenson (Granola) — no source-attributed image reference
+- Sid Gorham (Granular) — no source-attributed image reference
+- Mike Preiner (Granular) — no source-attributed image reference
+- Yaniv Tal (The Graph) — no source-attributed image reference
+- Brandon Ramirez (The Graph) — no source-attributed image reference
+- Jannis Pohlmann (The Graph) — no source-attributed image reference
+- Merrill Lutsky (Graphite) — no source-attributed image reference
+- Greg Foster (Graphite) — no source-attributed image reference
+- Tomas Reimers (Graphite) — no source-attributed image reference
+- Kirk Marple (Graphlit) — no source-attributed image reference
+- Ryan Luke Johns (Gravis Robotics) — no source-attributed image reference
+- Dominic Jud (Gravis Robotics) — no source-attributed image reference
+- Marco Hutter (Gravis Robotics) — no source-attributed image reference
+- Chip Stine (Greatly Health) — no source-attributed image reference
+- Jun Mao (Greatly Health) — no source-attributed image reference
+- Robert Daly (Greatly Health) — no source-attributed image reference
+- Sanghoon Shin (Green Labs) — no source-attributed image reference
+- Sungwoo Choi (Green Labs) — no source-attributed image reference
+- Donghyun Ahn (Green Labs) — no source-attributed image reference
+- Tim Sheehan (Greenlight) — no source-attributed image reference
+- Johnson Cook (Greenlight) — no source-attributed image reference
+- Vanessa Karel (Greether) — no source-attributed image reference
+- Alex Ross (Greg (Gregarious)) — no source-attributed image reference
+- Justus Hanna (Grego AI) — no source-attributed image reference
+- Gregorio Maspero (Grego AI) — no source-attributed image reference
+- Kolton Andrus (Gremlin) — no source-attributed image reference
+- Matthew Fornaciari (Gremlin) — no source-attributed image reference
+- Ritik Malhotra (Greply (Streem)) — no source-attributed image reference
+- Tanooj Luthra (Greply (Streem)) — no source-attributed image reference
+- Jad Naous (Grepr) — no source-attributed image reference
+- Georg Rute (Gridraven) — no source-attributed image reference
+- Henri Manninen (Gridraven) — no source-attributed image reference
+- Markus Lippus (Gridraven) — no source-attributed image reference
+- Brendan Banfield (Gridsight) — no source-attributed image reference
+- Kurt Walkom (Gridsight) — no source-attributed image reference
+- Hugh Chan (Gridsight) — no source-attributed image reference
+- Puneet Puri (Gritt) — no source-attributed image reference
+- Vishal Dugar (Gritt) — no source-attributed image reference
+- Seth Priebatsch (Groma) — no source-attributed image reference
+- Katie Dailey (Groove Health) — no source-attributed image reference
+- Danuelle Doswell (Grounded Plants) — no source-attributed image reference
+- Mignon Hemsley (Grounded Plants) — no source-attributed image reference
+- Andrew Mason (Groupon) — no source-attributed image reference
+- Eric Lefkofsky (Groupon) — no source-attributed image reference
+- Brad Keywell (Groupon) — no source-attributed image reference
+- Tran Le (Grove AI) — no source-attributed image reference
+- Sohit Gatiganti (Grove AI) — no source-attributed image reference
+- Mathew Keeley (Grow Inc) — no source-attributed image reference
+- Joshua Wilson (Grow Inc) — no source-attributed image reference
+- Simon Hannigan (Grow Inc) — no source-attributed image reference
+- Duncan Shrimpton (Grow Inc) — no source-attributed image reference
+- Jonathan S. Turner (Growth Networks) — no source-attributed image reference
+- Jerome Cox (Growth Networks) — no source-attributed image reference
+- Guru Parulkar (Growth Networks) — no source-attributed image reference
+- Matt Maloney (Grubhub) — no source-attributed image reference
+- Mike Evans (Grubhub) — no source-attributed image reference
+- Dareen Salama (Gryps) — no source-attributed image reference
+- Amir Tasbihi (Gryps) — no source-attributed image reference
+- Narek Kajikian (Guard Owl) — no source-attributed image reference
+- Edrees Tabibzada (Guard Owl) — no source-attributed image reference
+- Sam Abelyan (Guard Owl) — no source-attributed image reference
+- Helmy Eltoukhy (Guardant Health) — no source-attributed image reference
+- AmirAli Talasaz (Guardant Health) — no source-attributed image reference
+- Samridh Saluja (Guardrail) — no source-attributed image reference
+- Kevin Busque (Guideline) — no source-attributed image reference
+- Jeremy Caballero (Guideline) — no source-attributed image reference
+- Mike Nelson (Guideline) — no source-attributed image reference
+- Schuyler Brown (Guilde) — no source-attributed image reference
+- Jarindr Thitadilaka (Zentry) — no source-attributed image reference
+- Gazinpoj Techahuasingh (Zentry) — no source-attributed image reference
+- Hoang Hiep (Gunstar Metaverse) — no source-attributed image reference
+- Nayrhit Bhattacharya (Gushwork) — no source-attributed image reference
+- Adithya Venkatesh (Gushwork) — no source-attributed image reference
+- Joshua Reeves (Gusto) — no source-attributed image reference
+- Edward Kim (Gusto) — no source-attributed image reference
+- Tomer London (Gusto) — no source-attributed image reference
+- Matthew Harris (Gym Class) — no source-attributed image reference
+- Justin Hubert (Gym Class) — no source-attributed image reference
+- Paul Katsen (Gym Class) — no source-attributed image reference
+- Lucas Baker (Hackermeter) — no source-attributed image reference
+- Frost Li (Hackermeter) — no source-attributed image reference
+- Igor Kofman (Hackpad) — no source-attributed image reference
+- Alex Graveley (Hackpad) — no source-attributed image reference
+- Chris Power (Hadrian) — no source-attributed image reference
+- Luke Shi (Haedal Protocol) — no source-attributed image reference
+
+</details>
+
+<details><summary>Downloaded but not manifest-approved (14)</summary>
+
+- Rachel Drori (Daily Harvest) — no public asset manifest
+- Roham Gharegozlou (Dapper Labs) — no public asset manifest
+- Chaitanya Peddi (Darwinbox) — no public asset manifest
+- Rohit Chennamaneni (Darwinbox) — no public asset manifest
+- Shirshanka Das (DataHub (Acryl Data)) — no public asset manifest
+- Swaroop Jagadish (DataHub (Acryl Data)) — no public asset manifest
+- Florian Douetteau (Dataiku) — no public asset manifest
+- Clément Stenac (Dataiku) — no public asset manifest
+- Marc Batty (Dataiku) — no public asset manifest
+- Mike Sroka (Dealpath) — no public asset manifest
+- Kenter Wu (Dealpath) — no public asset manifest
+- Andy Lee (Dealpath) — no public asset manifest
+- Will Bryk (Exa) — no public asset manifest
+- Dave Merkel (Expel) — no public asset manifest
 
 </details>

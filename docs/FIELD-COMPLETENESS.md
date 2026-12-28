@@ -1,52 +1,52 @@
 # Field completeness and freshness
 
-Generated 2026-12-05 from revision 56f0089a by `npm run report:field-completeness` (scripts/field-completeness-report.mjs). Do not edit by hand.
+Generated 2026-12-28 from revision 25515e24 by `npm run report:field-completeness` (scripts/field-completeness-report.mjs). Do not edit by hand.
 
 Field-level completeness for #89 (OPS-01): per reviewed entity kind, the share of records carrying each field, counted against the records in the reviewed files (observed denominators). Freshness buckets each record's review stamp by age at the report date: fresh ≤ 7 days, recent 8–30 days, stale > 30 days.
 
 ## Startups (startup-research.json)
 
-Records: 248
+Records: 2687
 
-Freshness: 215 fresh, 33 recent, 0 stale, 0 undated.
+Freshness: 360 fresh, 2294 recent, 33 stale, 0 undated.
 
 | Field | Present | Total | % |
 | --- | ---: | ---: | ---: |
-| description | 248 | 248 | 100 |
-| website | 236 | 248 | 95.2 |
-| founded_year | 178 | 248 | 71.8 |
-| hq_city | 150 | 248 | 60.5 |
-| hq_country | 153 | 248 | 61.7 |
-| source | 248 | 248 | 100 |
-| founders (≥1) | 239 | 248 | 96.4 |
-| funding_rounds (≥1) | 98 | 248 | 39.5 |
-| profile_facts (≥1) | 108 | 248 | 43.5 |
-| articles (≥1) | 70 | 248 | 28.2 |
+| description | 2687 | 2687 | 100 |
+| website | 2161 | 2687 | 80.4 |
+| founded_year | 2092 | 2687 | 77.9 |
+| hq_city | 2101 | 2687 | 78.2 |
+| hq_country | 2364 | 2687 | 88 |
+| source | 2687 | 2687 | 100 |
+| founders (≥1) | 2554 | 2687 | 95.1 |
+| funding_rounds (≥1) | 1514 | 2687 | 56.3 |
+| profile_facts (≥1) | 1688 | 2687 | 62.8 |
+| articles (≥1) | 81 | 2687 | 3 |
 
 ## Founders (across startups)
 
-Records: 539
+Records: 5623
 
 | Field | Present | Total | % |
 | --- | ---: | ---: | ---: |
-| linkedin | 298 | 539 | 55.3 |
-| photo_url | 313 | 539 | 58.1 |
-| blurb | 166 | 539 | 30.8 |
-| socials (≥1) | 342 | 539 | 63.5 |
-| source | 539 | 539 | 100 |
+| linkedin | 1400 | 5623 | 24.9 |
+| photo_url | 1744 | 5623 | 31 |
+| blurb | 170 | 5623 | 3 |
+| socials (≥1) | 1452 | 5623 | 25.8 |
+| source | 5623 | 5623 | 100 |
 
 ## Partners (partners-reviewed.json)
 
-Records: 211
+Records: 213
 
-Freshness: 211 fresh, 0 recent, 0 stale, 0 undated.
+Freshness: 213 fresh, 0 recent, 0 stale, 0 undated.
 
 | Field | Present | Total | % |
 | --- | ---: | ---: | ---: |
-| description | 211 | 211 | 100 |
-| website | 209 | 211 | 99.1 |
-| source | 211 | 211 | 100 |
-| aliases (≥1) | 55 | 211 | 26.1 |
+| description | 213 | 213 | 100 |
+| website | 211 | 213 | 99.1 |
+| source | 213 | 213 | 100 |
+| aliases (≥1) | 59 | 213 | 27.7 |
 
 ## Partner-profile people (partner-profiles.json)
 
@@ -73,7 +73,7 @@ Records: 202
 
 Records: 16
 
-Freshness: 5 fresh, 11 recent, 0 stale, 0 undated.
+Freshness: 0 fresh, 5 recent, 11 stale, 0 undated.
 
 | Field | Present | Total | % |
 | --- | ---: | ---: | ---: |
