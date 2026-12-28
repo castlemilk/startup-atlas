@@ -4437,6 +4437,36 @@ ADDED_NEWSROOMS = [
     {'id': 'glorify-news',
      'name': 'Glorify',
      'url': 'https://glorify-app.com/blog'},
+    # Slice 181 (#82), verified live on 2026-12-28 (UTC) on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Good Eggs' press index on its blog subdomain is
+    # titled "Good Eggs Press: News Coverage and Media Mentions"
+    # and leads with dated entries (18 Dec and 11 Dec 2026);
+    # Granola's blog is titled "Blog - News and product insights
+    # from Granola HQ", leads with a 1 Dec 2026 entry and carries
+    # its own funding announcements, including "Granola raises
+    # $125M to put your company's context to work" (25 Mar 2026).
+    # Checked and not added this slice: GoCardless and Gobble
+    # (press/updates listings undated in fetched text), Goldbelly
+    # (press page lists coverage without dates; its blog is food
+    # content), Goldfinch (no first-party blog or news index
+    # found), Goodfire (blog index renders no entries in fetched
+    # text), Gorgias (only an undated product changelog on its
+    # updates subdomain), goTenna (news now published by its
+    # acquirer Forterra; no first-party index on gotenna.com),
+    # Goterra (in liquidation since Jul 2026; its news archive
+    # sits on an alternate domain and is stale since 2021), Grab
+    # (press split across country press centres, no single
+    # global listing) and Graphite (blog serves on graphite.com
+    # while its recorded website is graphite.dev). Candidates
+    # from these sources stay review-only and unattributed until
+    # article evidence matches, per the existing frontier tests.
+    {'id': 'good-eggs-news',
+     'name': 'Good Eggs',
+     'url': 'https://blog.goodeggs.com/press'},
+    {'id': 'granola-news',
+     'name': 'Granola',
+     'url': 'https://www.granola.ai/blog'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
