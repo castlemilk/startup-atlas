@@ -223374,6 +223374,40 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:crediflow-ai:unknown:1500000",
+      "kind": "fact",
+      "subject": "startup:crediflow-ai",
+      "subject_key": "crediflow-ai:unknown:1500000",
+      "candidates": [],
+      "evidence": [
+        "https://www.crediflow.ai/blog",
+        "https://www.crediflow.ai/blog/crediflow-ai-in-the-press-funding-round"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-28T21:21:50Z",
+      "run": "74",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "edc516aa1049f6f8349d886df7138cd9ec10d9a98faf5c2536c0d8e1391f0725",
+      "draft_round": {
+        "startup": "Crediflow AI",
+        "amount": 1500000.0,
+        "currency": "GBP",
+        "stage": null,
+        "date": "2026-11-04",
+        "date_basis": "article-publication",
+        "source_url": "https://www.crediflow.ai/blog/crediflow-ai-in-the-press-funding-round",
+        "lead_investor": "NPIF II – PXN Equity Finance",
+        "participants": [
+          "Haatch",
+          "Angel investors"
+        ],
+        "investors_source": "crawl-extracted (unverified)"
+      }
     }
   ]
 }
