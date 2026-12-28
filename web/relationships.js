@@ -5,7 +5,7 @@ const data={};
 function add(names, relationship) {
   for (const name of names) (data[name] ??= []).push(Object.freeze(relationship));
 }
-add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bain Capital Ventures','8VC','Menlo Ventures','Lux Capital','Thrive Capital','USV','Paradigm','CRV','Madrona','Kaszek'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-01'});
+add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bain Capital Ventures','8VC','Menlo Ventures','Lux Capital','Thrive Capital','USV','Paradigm','CRV','Madrona','Kaszek'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-28'});
 // Change detection, 2026-11-30: re-reading https://vercel.com/startups showed
 // all 15 partners recorded above still listed, plus two new wordmarks —
 // Matrix and Emergence Capital Partners. Matrix is already an Atlas partner,
@@ -17,8 +17,8 @@ add(['Founders Fund','Greylock','Index Ventures','Bessemer','Spark Capital','Bai
 // recorded below with the same re-check date (wordmark still present on the
 // page when re-read later on 2026-11-30). A third new wordmark ("GP") could
 // not be attributed to a named firm from the page alone and is not recorded.
-add(['Matrix'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-01'});
-add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-01'});
+add(['Matrix'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-28'});
+add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'Listed startup partner',evidence:'provider_listing',source:'https://vercel.com/startups',checked:'2026-12-28'});
 // Change detection, 2026-12-01: re-reading https://vercel.com/startups showed
 // the same 18 wordmarks as the 2026-11-30 read — the 15 partners in the first
 // group above, Matrix, Emergence Capital Partners and the still-unattributed
@@ -27,6 +27,11 @@ add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'
 // group's stamp had stayed at its original 2026-11-12 recording date through
 // the 2026-11-30 re-check; it now moves too). "GP" remains unattributed from
 // the page alone and is still not recorded.
+// Change detection, 2026-12-28: re-reading https://vercel.com/startups showed
+// the same 18 wordmarks again — no additions, no removals — and the programme
+// offer text still reads up to $30,000 in Flexible Commitment Amount, so every
+// Vercel relation recorded from that page is re-stamped 2026-12-28. "GP"
+// remains unattributed from the page alone and is still not recorded.
 // Change detection, 2026-11-30: re-reading https://aws.amazon.com/startups/credits/
 // showed all three partners recorded below still named in the page text as
 // examples of the AWS Activate Provider network ("Andreessen Horowitz, Brex,
@@ -39,7 +44,7 @@ add(['emcap'], {provider:'Vercel',programme:'Vercel for Startups',relationship:'
 // featured provider in its static text, so those five relations could NOT be
 // re-verified against their recorded source on 2026-11-30 and keep their
 // 2026-11-12 stamp.
-add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activate',relationship:'Listed Activate Provider',evidence:'provider_listing',source:'https://aws.amazon.com/startups/credits/',checked:'2026-12-01'});
+add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activate',relationship:'Listed Activate Provider',evidence:'provider_listing',source:'https://aws.amazon.com/startups/credits/',checked:'2026-12-28'});
 // Change detection, 2026-12-01: re-reading https://aws.amazon.com/startups/credits/
 // showed the same Activate Provider example text ("Andreessen Horowitz, Brex,
 // Carta, Greylock Partners, Sequoia, and Y Combinator"), so the three
@@ -48,8 +53,20 @@ add(['a16z','Greylock','Sequoia Capital'], {provider:'AWS',programme:'AWS Activa
 // names no featured provider in its static text, so those five relations
 // again could NOT be re-verified against their recorded source and keep
 // their 2026-11-12 stamp.
+// Change detection, 2026-12-28: re-reading https://aws.amazon.com/startups/credits/
+// showed the same Activate Provider example text and the same five logos
+// (Andreessen Horowitz, Sequoia, Greylock, NVIDIA, Y Combinator), so the
+// three relations recorded from that page are re-stamped 2026-12-28. The
+// featured-provider landing page below was re-read the same day: its static
+// fetch now exposes logo images for NVIDIA, Carta and Y Combinator (plus
+// Andreessen Horowitz, which is not in the featured set), so those three
+// featured relations are re-verified against their recorded source and
+// re-stamped 2026-12-28. No Accel or Brex logo appears in the fetch, so
+// those two relations still could NOT be re-verified and keep their
+// 2026-11-12 stamp.
 // AWS identifies these organisations as featured Activate Providers.
-add(['Accel','NVIDIA','Carta','Brex','Y Combinator'], {provider:'AWS',programme:'AWS Activate',relationship:'Featured Activate Provider',evidence:'provider_listing',source:'https://startups.aws.com/lp/aws-activate-provider',checked:'2026-11-12'});
+add(['NVIDIA','Carta','Y Combinator'], {provider:'AWS',programme:'AWS Activate',relationship:'Featured Activate Provider',evidence:'provider_listing',source:'https://startups.aws.com/lp/aws-activate-provider',checked:'2026-12-28'});
+add(['Accel','Brex'], {provider:'AWS',programme:'AWS Activate',relationship:'Featured Activate Provider',evidence:'provider_listing',source:'https://startups.aws.com/lp/aws-activate-provider',checked:'2026-11-12'});
 // The firm itself reports membership; Microsoft does not publish its network roster.
 // Change detection, 2026-11-30: re-reading the firm's announcement showed it
 // still live and still asserting acceptance into the Microsoft for Startups
@@ -75,6 +92,13 @@ add(['Tenity'], {provider:'Microsoft',programme:'Microsoft for Startups Investor
 add(['Arvo Venture Capital'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.arvo.vc/',checked:'2026-12-01'});
 add(['Maxis'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.maxisgs.com/en/news/we-are-pleased-to-announce-that-maxis-has-joined-the-microsoft-for-startups-investor-network',checked:'2026-12-01'});
 add(['LEAP Investment'], {provider:'Microsoft',programme:'Microsoft for Startups Investor Network',relationship:'Self-reported investor network member',evidence:'self_report',source:'https://www.instagram.com/p/DYe0tj-DF90/',checked:'2026-12-01'});
+// Change detection, 2026-12-28: Microsoft's benefits page (learn.microsoft.com/
+// en-us/startups/standard-benefits/unlock-more-benefits) was re-read and still
+// confirms the Investor Network exists — startups backed by a network partner
+// may unlock up to $150,000 in total Startup credits plus Azure Standard
+// Support — and still names no network members. The five Microsoft relations
+// above rest on the firms' own publications, which were not re-read this
+// pass, so their stamps do not move.
 // The funding award describes programme support, not a cloud-credit entitlement.
 add(['Boab AI','Boson Ventures','Cicada Innovations','CoLabs Australia','HEX','Illume Ventures','Jumpstart Studio','MedTech Actuator','RMIT DiscoveryHUB'], {provider:'LaunchVic',programme:'Victorian AI and deeptech pre-accelerators',relationship:'Funded programme recipient',evidence:'provider_listing',country:'Australia',source:'https://djsir.vic.gov.au/news-and-articles/victoria-backs-the-next-generation-of-ai-and-deeptech-startups',checked:'2026-12-01'});
 // Names transcribed from three user-supplied screenshots. The owner identified the
