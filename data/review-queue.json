@@ -223408,6 +223408,58 @@
         ],
         "website": null
       }
+    },
+    {
+      "id": "fact:gridraven:unknown:4000000",
+      "kind": "fact",
+      "subject": "startup:gridraven",
+      "subject_key": "gridraven:unknown:4000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.gridraven.com/resources/news",
+        "https://www.gridraven.com/resources/news/press/gridraven-expands-to-the-united-states-and-secures-eu4-million-funding"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-29T21:25:03Z",
+      "run": "75",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "dc112040fbaea18ee38698824300ae4ad507c27d8d8ce82a9dd61b74242ffe1a",
+      "draft_round": {
+        "startup": "Gridraven",
+        "amount": 4000000.0,
+        "currency": "EUR",
+        "stage": null,
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.gridraven.com/resources/news/press/gridraven-expands-to-the-united-states-and-secures-eu4-million-funding"
+      }
+    },
+    {
+      "id": "merge:person:william-frist",
+      "kind": "merge",
+      "subject": "person:william-frist",
+      "subject_key": "linkedin.com/in/billfristmd",
+      "candidates": [
+        {
+          "id": "person:bill-frist",
+          "score": 1.0,
+          "basis": "identity-key: linkedin-url"
+        }
+      ],
+      "evidence": [
+        "https://linkedin.com/in/billfristmd"
+      ],
+      "confidence": 1.0,
+      "created_at": "2026-12-29T21:24:51Z",
+      "run": "75",
+      "status": "approved",
+      "decided_by": "auto-gate",
+      "decided_at": "2026-12-29T21:25:05Z",
+      "decision_note": "Auto-approved by review gating: confidence 1.00 >= merge threshold 0.88; candidate basis carries a shared identity key. Reversible from the admin panel (Auto-applied view).",
+      "evidence_fingerprint": "86cff399006b84d3722d2485adcd4e0ff8ad89cce25718d391e33e9c369259e4"
     }
   ]
 }
