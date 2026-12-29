@@ -30,7 +30,7 @@ test('closed programmes remain explicitly historical, never still actionable',()
   assert.match(raii.status,/closed 23 November 2026/i);
 });
 test('new programme metadata is searchable and geography stays explicit',()=>{
- assert.ok(filterOpportunities(data.opportunities,{...state,query:'excluded for new entrants'},new Set()).some(x=>x.id==='cloudflare-founders'));
+ assert.ok(filterOpportunities(data.opportunities,{...state,query:'not covered by credits from 1 December 2026'},new Set()).some(x=>x.id==='cloudflare-founders'));
  assert.ok(filterOpportunities(data.opportunities,{...state,country:'CA'},new Set()).some(x=>x.id==='canada-irap'));
  assert.ok(filterOpportunities(data.opportunities,{...state,kind:'Data & analytics'},new Set()).some(x=>x.id==='neon-self-funded'));
  assert.equal(data.opportunities.find(x=>x.id==='digitalocean-startups').status,'Applications paused');
@@ -132,7 +132,7 @@ test('new South Australian and Queensland funding listings preserve geography an
  const qld=data.opportunities.find(x=>x.id==='first-nations-innovation-acceleration-qld');
  assert.ok(sa && qld);
  assert.deepEqual(sa.scope,['AU']);
- assert.equal(sa.checked,'2026-11-25');
+ assert.equal(sa.checked,'2026-12-29');
  assert.match(sa.eligibility,/South Australia/);
  assert.match(sa.limits,/2:1/);
  assert.match(sa.limits,/1:1/);
@@ -170,7 +170,7 @@ test('British Columbia AI funding records co-funding, repayability and project e
 test('West of England START programme does not imply a confirmed next cohort or guaranteed placement',()=>{
  const item=data.opportunities.find(x=>x.id==='start-west-england');
  assert.deepEqual(item.scope,['GB']);
- assert.equal(item.checked,'2026-11-25');
+ assert.equal(item.checked,'2026-12-29');
  assert.match(item.eligibility,/Bristol, South Gloucestershire or Bath/);
  assert.match(item.status,/dates unconfirmed/);
  assert.match(item.limits,/not a guaranteed/);
@@ -205,7 +205,7 @@ test('Innovative Solutions Canada AI challenge records Canadian thresholds and P
 test('Queensland Female Founders fund preserves co-investment and founder eligibility',()=>{
  const item=data.opportunities.find(x=>x.id==='female-founders-coinvestment-qld');
  assert.deepEqual(item.scope,['AU']);
- assert.equal(item.checked,'2026-11-25');
+ assert.equal(item.checked,'2026-12-29');
  assert.match(item.eligibility,/headquartered and operating in Queensland/);
  assert.match(item.eligibility,/51%/);
  assert.match(item.eligibility,/50 full-time-equivalent employees/);
@@ -214,7 +214,7 @@ test('Queensland Female Founders fund preserves co-investment and founder eligib
 });
 
 
-test('Ignite Program NT separates year-round planning vouchers from competitive MVP funding',()=>{const item=data.opportunities.find(x=>x.id==='ignite-program-nt');assert.ok(item);assert.deepEqual(item.scope,['AU']);assert.equal(item.checked,'2026-11-25');assert.match(item.status,/30 November 2026/);assert.match(item.eligibility,/Territory Enterprise/);assert.match(item.value,/A\$2,000/);assert.match(item.value,/A\$15,000/);assert.match(item.limits,/first-come-first-served/);assert.match(item.limits,/competitive/);assert.match(item.limits,/schools\/universities/);assert.ok(item.extra.includes('https://nt.gov.au/__data/assets/pdf_file/0007/1622527/ignite-program-guidelines.pdf'));});
+test('Ignite Program NT separates year-round planning vouchers from competitive MVP funding',()=>{const item=data.opportunities.find(x=>x.id==='ignite-program-nt');assert.ok(item);assert.deepEqual(item.scope,['AU']);assert.equal(item.checked,'2026-12-29');assert.match(item.status,/30 June 2027/);assert.equal(item.deadline,'2027-06-30');assert.match(item.eligibility,/Territory Enterprise/);assert.match(item.value,/A\$2,000/);assert.match(item.value,/A\$15,000/);assert.match(item.limits,/first-come-first-served/);assert.match(item.limits,/competitive/);assert.match(item.limits,/schools\/universities/);assert.ok(item.extra.includes('https://nt.gov.au/__data/assets/pdf_file/0007/1622527/ignite-program-guidelines.pdf'));});
 
 
 test('WA Carbon Innovation Grants Round 3 preserves location, partner and exclusions',()=>{
