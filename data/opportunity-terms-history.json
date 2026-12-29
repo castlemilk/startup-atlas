@@ -1,7 +1,7 @@
 {
  "version": 1,
  "source": "data/catalogue.json opportunity terms (see scripts/opportunity_terms_history.py)",
- "updated": "2026-12-09",
+ "updated": "2026-12-29",
  "opportunities": {
   "ai-grant": {
    "name": "AI Grant startup programme",
@@ -172,6 +172,28 @@
       "status_controlled": "Apply / verify",
       "deadline": null,
       "value": "12 months of selected products",
+      "eligibility": "Not an existing paid Atlassian customer; VC-funded or associated with a partner accelerator or incubator; no more than US$10 million raised.",
+      "limits": "Up to 50 users for some products; service products and Jira Product Discovery have lower limits. Marketplace apps are excluded and usage-based charges can apply.",
+      "scope": [
+       "UNKNOWN"
+      ],
+      "access": "Direct",
+      "facts": {
+       "Duration": "12 months",
+       "Access": "VC funding or partner programme",
+       "Seat limits": "Product-specific"
+      },
+      "extra": []
+     }
+    },
+    {
+     "recorded_on": "2026-12-29",
+     "terms_hash": "024be379830d902d8d9cdceb8ebeb6344f0fb40aa6f796f3e7af33181642ff05",
+     "terms": {
+      "status": "Apply / verify",
+      "status_controlled": "Apply / verify",
+      "deadline": null,
+      "value": "$0 Premium edition for 12 months, up to 50 users",
       "eligibility": "Not an existing paid Atlassian customer; VC-funded or associated with a partner accelerator or incubator; no more than US$10 million raised.",
       "limits": "Up to 50 users for some products; service products and Jira Product Discovery have lower limits. Marketplace apps are excluded and usage-based charges can apply.",
       "scope": [
@@ -651,6 +673,28 @@
        "Credit term": "12 months",
        "Funding": "Under US$1 million",
        "Workers AI": "Excluded for new entrants"
+      },
+      "extra": []
+     }
+    },
+    {
+     "recorded_on": "2026-12-29",
+     "terms_hash": "c4e53998822818db78a9d262f108461790e19088a041a25169fe4d80d8163100",
+     "terms": {
+      "status": "Apply / verify",
+      "status_controlled": "Apply / verify",
+      "deadline": null,
+      "value": "Up to US$10,000",
+      "eligibility": "Self-funded, under US$1 million raised, incorporated within the last ten years and programme approval.",
+      "limits": "Workers AI is not covered by credits from 1 December 2026; AI Gateway and domain registration are excluded. R2 is capped at US$2,500 for Tier 3 (self-funded); PlanetScale is also capped at US$2,500 for Tier 3. Check location and billing terms.",
+      "scope": [
+       "UNKNOWN"
+      ],
+      "access": "Direct",
+      "facts": {
+       "Credit term": "12 months",
+       "Funding": "Under US$1 million",
+       "Workers AI": "Not covered by credits from 1 December 2026"
       },
       "extra": []
      }
@@ -1566,6 +1610,30 @@
       },
       "extra": []
      }
+    },
+    {
+     "recorded_on": "2026-12-29",
+     "terms_hash": "3b198e310eb7c98113beb4c94a67c1702075ce7a394191272e597240629d9aa6",
+     "terms": {
+      "status": "Open",
+      "status_controlled": "Open",
+      "deadline": null,
+      "value": "Nine months of structured support and 24 hours of mentoring",
+      "eligibility": "Established South Australian small and medium businesses with an ABN and GST registration; actively trading in Australia with business activity statements showing at least 3 consecutive years of trading; demonstrated revenue or operating expenditure in one of the last three financial years of $1.5 million to $100 million for metropolitan businesses, or $750,000 to $100 million for regional and remote businesses; and intent and opportunity to increase trade in Australian or international markets.",
+      "limits": "Participant contribution of $1,200 applies; programme is intended for established South Australian SMEs.",
+      "scope": [
+       "AU"
+      ],
+      "access": "Direct",
+      "facts": {
+       "Location": "South Australia",
+       "Duration": "9 months",
+       "Participant contribution": "$1,200",
+       "Trading history": "At least 3 consecutive years (BAS evidence)",
+       "Revenue/opex threshold": "$1.5M-$100M metro; $750,000-$100M regional/remote"
+      },
+      "extra": []
+     }
     }
    ]
   },
@@ -1701,6 +1769,33 @@
        "Stream B": "Up to A$15,000 ex GST, competitive",
        "Round 2 close": "30 November 2026",
        "Guidelines version": "18 June 2026"
+      },
+      "extra": [
+       "https://nt.gov.au/industry/business-grants-funding/ignite-program",
+       "https://nt.gov.au/__data/assets/pdf_file/0007/1622527/ignite-program-guidelines.pdf"
+      ]
+     }
+    },
+    {
+     "recorded_on": "2026-12-29",
+     "terms_hash": "dd8d0fe6abfd6c8d6a7837c71c317d175845413a31e32c4d2be48267a43c6f95",
+     "terms": {
+      "status": "Open until 30 June 2027",
+      "status_controlled": "Open",
+      "deadline": "2027-06-30",
+      "value": "A$2,000 planning voucher or up to A$15,000 for MVP/commercialisation",
+      "eligibility": "Legal entity with a valid ABN that qualifies as a Territory Enterprise and is not an excluded applicant. Stream A is for an innovative idea addressing a market need with commercial potential. Stream B requires an Innovation Project Plan or equivalent, an eligible project budget and demonstrated delivery capacity.",
+      "limits": "Stream A: up to A$2,000 ex GST, paid to an approved Innovation Partner, first-come-first-served from a A$100,000 pool while funds remain; complete the plan within 3 months. Stream B: up to A$15,000 ex GST, competitive and subject to available funding, with up to 6 months to deliver. Excludes government agencies and controlled bodies, statutory corporations, schools/universities/other educational institutions, and applicants failing grant terms. Stream B cannot cover retrospective costs, ordinary operating costs, unrelated work, debt, land/buildings, expenses before approval or activities already funded by another government programme.",
+      "scope": [
+       "AU"
+      ],
+      "access": "Investment",
+      "facts": {
+       "Location": "Northern Territory",
+       "Stream A": "Up to A$2,000 voucher paid to approved Innovation Partner",
+       "Stream B": "Up to A$15,000 ex GST, competitive",
+       "Guidelines version": "18 June 2026",
+       "Closing date": "30 June 2027"
       },
       "extra": [
        "https://nt.gov.au/industry/business-grants-funding/ignite-program",
