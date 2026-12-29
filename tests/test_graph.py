@@ -134,6 +134,24 @@ class GraphTests(unittest.TestCase):
         result=graph.build_graph({},[],{},{'opportunities':[]},research)
         pairs=[edge for edge in result['edges'] if edge['kind']=='co_founder']
         self.assertEqual(sorted(edge['startup_id'] for edge in pairs),['startup:first','startup:second'])
+    def test_registry_merged_founder_names_build_one_person_node(self):
+        registry={'merges':[{'from':'person:william-frist','to':'person:bill-frist'}],
+                  'entities':{'person:bill-frist':{'name':'Bill Frist','kind':'person',
+                              'aliases':['William Frist'],'merged_from':['person:william-frist']}}}
+        research={'startups':[{'name':'Example','source':'https://example.com/about',
+            'founders':[{'name':'William Frist','source':'https://example.com/team'},
+                        {'name':'Bill Frist','source':'https://example.com/team'}]}]}
+        result=graph.build_graph({},[],{},{'opportunities':[]},research,identity=registry)
+        people=[entity for entity in result['entities'] if entity['kind']=='person']
+        self.assertEqual(len(people),1)
+        self.assertEqual(people[0]['id'],'person:bill-frist')
+        self.assertIn('William Frist',people[0]['aliases'])
+    def test_unregistered_same_slug_founder_names_still_raise(self):
+        research={'startups':[{'name':'Example','source':'https://example.com/about',
+            'founders':[{'name':'Ann-Marie Lee','source':'https://example.com/team'},
+                        {'name':'Ann Marie Lee','source':'https://example.com/team'}]}]}
+        with self.assertRaises(ValueError):
+            graph.build_graph({},[],{},{'opportunities':[]},research)
     def test_relationship_validity_declared_bounds_become_historical(self):
         research={'startups':[{'name':'Example','source':'https://example.com/about',
             'relationships':[{'target_id':'partner:acme','kind':'supports',

@@ -386,7 +386,14 @@ def build_graph(profiles, leads, reviewed, catalogue, research, identity=None,
         merged = identity != raw_identity
         existing = nodes.get(identity)
         if existing and existing['name'].casefold() != name.casefold() and not merged:
-            raise ValueError(f'Ambiguous entity slug: {existing["name"]!r}, {name!r}')
+            # A registry merge can put the merged-from name on the node
+            # first (its add resolves to the canonical ID), after which the
+            # canonical name itself arrives unmerged. That is the same
+            # entity, not an ambiguity — the registry records one of the
+            # two names as an alias of the canonical record.
+            known_aliases = {a.casefold() for a in registry_aliases.get(identity, [])}
+            if name.casefold() not in known_aliases and existing['name'].casefold() not in known_aliases:
+                raise ValueError(f'Ambiguous entity slug: {existing["name"]!r}, {name!r}')
         aliases = set(registry_aliases.get(identity, []))
         if merged:
             aliases.add(raw_identity)
