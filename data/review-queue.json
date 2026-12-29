@@ -2975,6 +2975,34 @@
       }
     },
     {
+      "id": "fact:gridraven:unknown:4000000",
+      "kind": "fact",
+      "subject": "startup:gridraven",
+      "subject_key": "gridraven:unknown:4000000",
+      "candidates": [],
+      "evidence": [
+        "https://www.gridraven.com/resources/news",
+        "https://www.gridraven.com/resources/news/press/gridraven-expands-to-the-united-states-and-secures-eu4-million-funding"
+      ],
+      "confidence": 0.4,
+      "created_at": "2026-12-29T21:25:03Z",
+      "run": "75",
+      "status": "pending",
+      "decided_by": null,
+      "decided_at": null,
+      "decision_note": null,
+      "evidence_fingerprint": "dc112040fbaea18ee38698824300ae4ad507c27d8d8ce82a9dd61b74242ffe1a",
+      "draft_round": {
+        "startup": "Gridraven",
+        "amount": 4000000,
+        "currency": "EUR",
+        "stage": null,
+        "date": null,
+        "date_basis": null,
+        "source_url": "https://www.gridraven.com/resources/news/press/gridraven-expands-to-the-united-states-and-secures-eu4-million-funding"
+      }
+    },
+    {
       "id": "fact:jigspace:series-a:6000000",
       "kind": "fact",
       "subject": "startup:jigspace",
@@ -4726,6 +4754,30 @@
       "decided_at": "2026-11-23T10:45:38Z",
       "decision_note": "Same firm: 'Ycombinator' is the unspaced form of Y Combinator (candidate identity key ycombinator.com).",
       "evidence_fingerprint": "4b58181095ed939664b284e53fcf1c3a37f745dda57511fb5d3584b2d0910663"
+    },
+    {
+      "id": "merge:person:william-frist",
+      "kind": "merge",
+      "subject": "person:william-frist",
+      "subject_key": "linkedin.com/in/billfristmd",
+      "candidates": [
+        {
+          "id": "person:bill-frist",
+          "score": 1,
+          "basis": "identity-key: linkedin-url"
+        }
+      ],
+      "evidence": [
+        "https://linkedin.com/in/billfristmd"
+      ],
+      "confidence": 1,
+      "created_at": "2026-12-29T21:24:51Z",
+      "run": "75",
+      "status": "approved",
+      "decided_by": "auto-gate",
+      "decided_at": "2026-12-29T21:25:05Z",
+      "decision_note": "Auto-approved by review gating: confidence 1.00 >= merge threshold 0.88; candidate basis carries a shared identity key. Reversible from the admin panel (Auto-applied view).",
+      "evidence_fingerprint": "86cff399006b84d3722d2485adcd4e0ff8ad89cce25718d391e33e9c369259e4"
     },
     {
       "id": "merge:startup:ai-intelligent-apps",
@@ -180208,10 +180260,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-29T21:39:16Z",
+      "decision_note": "Checked evidence: Artesian Builders page lists Seoul Robotics; Wikipedia infobox gives website www.seoulrobotics.org matching the lead website exactly, LiDAR software co founded Seoul 2017. Absent from corpus.",
       "evidence_fingerprint": "5bc58e2c84e8f0cf8f8d1b07abc0d02c18ba308c0b8c6f9ea722d464d1c77982",
       "mentions": {
         "partners": [
@@ -180328,10 +180380,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-india-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-29T21:39:16Z",
+      "decision_note": "Checked evidence: Failory India list names Serentica Renewables linking www.serenticaglobal.com; own site serenticaglobal.com opened live and branded Serentica Renewables throughout. Absent from corpus.",
       "evidence_fingerprint": "f1fc06992b22e673b3ac57cef0ce6f440d5b7bbc4758a6b84cd01a90398639d8",
       "mentions": {
         "partners": [],
@@ -180789,10 +180841,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-france-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-29T21:39:16Z",
+      "decision_note": "Checked evidence: SalesDorado French Tech 120 page lists Seyna among laureates; own site seyna.eu opened live and branded Seyna, insurer for brokers. Absent from corpus.",
       "evidence_fingerprint": "4d8e4560b887c9873adec32e9eca6f1d1104e8f42742f5cda49b8a22d7706007",
       "mentions": {
         "partners": [],
@@ -180835,10 +180887,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-03T11:02:43Z",
       "run": "country-sweep-india-2026-12-03",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-29T21:39:16Z",
+      "decision_note": "Checked evidence: Failory India list names Shadowfax linking shadowfax.in (Logistics, 2015, $222.2M); own site shadowfax.in opened live and branded Shadowfax. Absent from corpus.",
       "evidence_fingerprint": "f1fc06992b22e673b3ac57cef0ce6f440d5b7bbc4758a6b84cd01a90398639d8",
       "mentions": {
         "partners": [],
@@ -180927,10 +180979,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "approved",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-29T21:39:16Z",
+      "decision_note": "Checked evidence: StartX companies page lists ShaperTools linking shapertools.com; own site shapertools.com opened live and branded Shaper Tools/Shaper. Absent from corpus.",
       "evidence_fingerprint": "e9ece2de2894932d649e1fd610eb764124658cd2f44985957f1335e249395f8a",
       "mentions": {
         "partners": [
@@ -223408,58 +223460,6 @@
         ],
         "website": null
       }
-    },
-    {
-      "id": "fact:gridraven:unknown:4000000",
-      "kind": "fact",
-      "subject": "startup:gridraven",
-      "subject_key": "gridraven:unknown:4000000",
-      "candidates": [],
-      "evidence": [
-        "https://www.gridraven.com/resources/news",
-        "https://www.gridraven.com/resources/news/press/gridraven-expands-to-the-united-states-and-secures-eu4-million-funding"
-      ],
-      "confidence": 0.4,
-      "created_at": "2026-12-29T21:25:03Z",
-      "run": "75",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
-      "evidence_fingerprint": "dc112040fbaea18ee38698824300ae4ad507c27d8d8ce82a9dd61b74242ffe1a",
-      "draft_round": {
-        "startup": "Gridraven",
-        "amount": 4000000.0,
-        "currency": "EUR",
-        "stage": null,
-        "date": null,
-        "date_basis": null,
-        "source_url": "https://www.gridraven.com/resources/news/press/gridraven-expands-to-the-united-states-and-secures-eu4-million-funding"
-      }
-    },
-    {
-      "id": "merge:person:william-frist",
-      "kind": "merge",
-      "subject": "person:william-frist",
-      "subject_key": "linkedin.com/in/billfristmd",
-      "candidates": [
-        {
-          "id": "person:bill-frist",
-          "score": 1.0,
-          "basis": "identity-key: linkedin-url"
-        }
-      ],
-      "evidence": [
-        "https://linkedin.com/in/billfristmd"
-      ],
-      "confidence": 1.0,
-      "created_at": "2026-12-29T21:24:51Z",
-      "run": "75",
-      "status": "approved",
-      "decided_by": "auto-gate",
-      "decided_at": "2026-12-29T21:25:05Z",
-      "decision_note": "Auto-approved by review gating: confidence 1.00 >= merge threshold 0.88; candidate basis carries a shared identity key. Reversible from the admin panel (Auto-applied view).",
-      "evidence_fingerprint": "86cff399006b84d3722d2485adcd4e0ff8ad89cce25718d391e33e9c369259e4"
     }
   ]
 }
