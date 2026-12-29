@@ -926,6 +926,13 @@ class SeedTests(unittest.TestCase):
             entities['startup:elastic']['former_names'],
             ['Elasticsearch'])
         self.assertNotIn('website_history', entities['startup:elastic'])
+        # Exa's former name (#68): the company's own 'Announcing Exa'
+        # post states 'we're renaming Metaphor to Exa' (January 2024)
+        # — no former website is asserted.
+        self.assertEqual(
+            entities['startup:exa']['former_names'],
+            ['Metaphor'])
+        self.assertNotIn('website_history', entities['startup:exa'])
         # UiPath's former name (#68): the Széchenyi Funds history of
         # Romania's first unicorn states DeskOver was renamed UiPath
         # in 2015 — no former website is asserted.
