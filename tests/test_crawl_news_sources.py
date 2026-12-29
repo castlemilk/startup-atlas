@@ -4551,6 +4551,25 @@ ADDED_NEWSROOMS = [
     {'id': 'hadrian-news',
      'name': 'Hadrian',
      'url': 'https://www.hadrian.co/press'},
+    # Slice 185 (#82) — the one-hundred-eighty-fifth #82
+    # expansion, verified live on 2026-12-29 UTC on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Anthropic's news listing carries its own
+    # funding announcements including its Series G post; Chime's
+    # newsroom page is titled 'Chime Newsroom: Company News,
+    # Announcements & Product Launches' and lists its company
+    # announcements. GitLab was checked and deliberately not
+    # added: no single press-release listing on its own domain
+    # was verified (releases surface via Business Wire/IR
+    # syndication). Candidates from these sources stay
+    # review-only and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'anthropic-news',
+     'name': 'Anthropic',
+     'url': 'https://www.anthropic.com/news'},
+    {'id': 'chime-news',
+     'name': 'Chime',
+     'url': 'https://www.chime.com/newsroom/company-news/'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
