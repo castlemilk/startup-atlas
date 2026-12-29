@@ -171055,10 +171055,10 @@
       "confidence": 0.4,
       "created_at": "2026-12-01T10:02:02Z",
       "run": "portfolio-harvest-2026-12-01",
-      "status": "pending",
-      "decided_by": null,
-      "decided_at": null,
-      "decision_note": null,
+      "status": "rejected",
+      "decided_by": "agent-review",
+      "decided_at": "2026-12-29T06:40:39Z",
+      "decision_note": "Evidence checked: Wing VC companies page (the item's only evidence) is a filterable portfolio list whose UI text includes 'Filters' and '0 Companies'; 'Reset filters' is page UI text, not a company — no such portfolio company appears in the list. Harvest artifact.",
       "evidence_fingerprint": "9db00aabf4ac10b143f0bb8663962c1daadc1a122a8cd6bc752346be116f1ef4",
       "mentions": {
         "partners": [
