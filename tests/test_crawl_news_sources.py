@@ -4488,6 +4488,33 @@ ADDED_NEWSROOMS = [
     {'id': 'gravis-robotics-news',
      'name': 'Gravis Robotics',
      'url': 'https://gravisrobotics.com/news'},
+    # Slice 183 (#82), verified live on 2026-12-28 (UTC) on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Greatly Health's blog is titled "Blog — Greatly
+    # Health" and leads with dated entries (18 Sep 2025, 15 Sep
+    # 2025, 1 Aug 2025); Green Labs' English newsroom at
+    # greenlabs.co.kr/en/news is titled "뉴스룸 | GREEN LABS"
+    # (Newsroom) and carries dated entries (latest extractable
+    # 12 Mar 2024) — /news on the same host 404s, so the /en/news
+    # index is the canonical listing. Checked and not added this
+    # slice: Gremlin (blog index fetched but its entries render
+    # as undated template placeholders in fetched text — not
+    # verified, not asserted absent). Candidates from these
+    # sources stay review-only and unattributed until article
+    # evidence matches, per the existing frontier tests.
+    {'id': 'greatly-health-news',
+     'name': 'Greatly Health',
+     'url': 'https://www.greatlyhealth.com/blog'},
+    {'id': 'green-labs-news',
+     'name': 'Green Labs',
+     'url': 'https://greenlabs.co.kr/en/news'},
+    # Slice 183 (#82) continued, verified live on 2026-12-28
+    # (UTC): Greenlight's press index is titled "In the News |
+    # Greenlight", headed "Newsroom", and leads with dated
+    # entries (9 Dec 2026, 8 Dec 2026, 25 Nov 2026).
+    {'id': 'greenlight-news',
+     'name': 'Greenlight',
+     'url': 'https://greenlight.com/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
