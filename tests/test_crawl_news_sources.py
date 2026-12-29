@@ -4515,6 +4515,42 @@ ADDED_NEWSROOMS = [
     {'id': 'greenlight-news',
      'name': 'Greenlight',
      'url': 'https://greenlight.com/press'},
+    # Slice 184 (#82), verified live on 2026-12-29 (UTC) on the
+    # companies' own domains (matching data/startup-research.json
+    # websites): Grepr's blog is titled "Blog & Resources | Grepr"
+    # and leads with dated entries (18 Dec 2026), with an
+    # Announcements category carrying its own launches (3 Nov
+    # 2026); Gridraven's resources index is titled "Resources -
+    # Gridraven" and carries Press-tagged entries including its
+    # own "Gridraven Expands to the United States and Secures
+    # €4 Million Funding" announcement; Gushwork's announcements
+    # index is titled "Announcements" and leads with dated
+    # entries including its own $9M seed announcement (26 Feb
+    # 2026); Hadrian's press index is titled "Press" and leads
+    # with its own "Hadrian Raises $260M to Build AI-Powered
+    # Factories for America" release (17 Jul 2025) above dated
+    # third-party coverage. Checked and not added this slice:
+    # Gremlin (blog index still renders as undated template
+    # placeholders in fetched text, as in slice 183 — not
+    # verified, not asserted absent), Groma (its blog is hosted
+    # on groma.substack.com, not on its recorded groma.com
+    # domain), Guideline (no newsroom found on its domain; the
+    # company joined Gusto in Nov 2025 and its announcements now
+    # run through Gusto). Candidates from these sources stay
+    # review-only and unattributed until article evidence
+    # matches, per the existing frontier tests.
+    {'id': 'grepr-news',
+     'name': 'Grepr',
+     'url': 'https://www.grepr.ai/blog'},
+    {'id': 'gridraven-news',
+     'name': 'Gridraven',
+     'url': 'https://www.gridraven.com/resources/news'},
+    {'id': 'gushwork-news',
+     'name': 'Gushwork',
+     'url': 'https://www.gushwork.ai/announcement'},
+    {'id': 'hadrian-news',
+     'name': 'Hadrian',
+     'url': 'https://www.hadrian.co/press'},
 ]
 TRADE_PRESS = [
     {'id': 'startup-daily-funding', 'name': 'Startup Daily',
