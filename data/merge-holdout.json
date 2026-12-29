@@ -1301,6 +1301,28 @@
    "decided_at": "2026-11-23T10:45:38Z"
   },
   {
+   "queue_id": "merge:person:william-frist",
+   "label": "same",
+   "subject": {
+    "id": "person:william-frist",
+    "kind": "person",
+    "name": "William Frist",
+    "identity_key": "linkedin.com/in/billfristmd",
+    "name_source": "identity-registry"
+   },
+   "candidate": {
+    "id": "person:bill-frist",
+    "kind": "person",
+    "name": "Bill Frist",
+    "identity_key": "linkedin.com/in/billfristmd",
+    "name_source": "identity-registry"
+   },
+   "proposed_score": 1,
+   "proposed_basis": "identity-key: linkedin-url",
+   "decided_by": "auto-gate",
+   "decided_at": "2026-12-29T21:25:05Z"
+  },
+  {
    "queue_id": "merge:startup:ai-intelligent-apps",
    "label": "distinct",
    "subject": {
