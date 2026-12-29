@@ -13075,9 +13075,12 @@
     {
       "id": "person:bill-frist",
       "canonical_id": "person:bill-frist",
-      "aliases": [],
+      "aliases": [
+        "William Frist",
+        "person:william-frist"
+      ],
       "kind": "person",
-      "name": "Bill Frist",
+      "name": "William Frist",
       "source": "https://www.hmenews.com/article/carelon-sees-carebridge-as-foundation-for-home-health-business",
       "website": "",
       "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/bill-frist.png",
@@ -76621,25 +76624,6 @@
         ],
         "verified_at": "2026-11-29"
       }
-    },
-    {
-      "id": "person:william-frist",
-      "canonical_id": "person:william-frist",
-      "aliases": [],
-      "kind": "person",
-      "name": "William Frist",
-      "source": "https://www.elevancehealth.com/newsroom/anthem-inc-to-acquire-aspire-health",
-      "website": "",
-      "logo": "https://castlemilk.github.io/startup-atlas/assets/portraits/william-frist.png",
-      "logo_source": "https://www.aspenideas.org/speakers/bill-frist",
-      "socials": [
-        {
-          "label": "LinkedIn (Aspire Health)",
-          "url": "https://www.linkedin.com/in/billfristmd/",
-          "source": "https://www.aspenideas.org/speakers/bill-frist",
-          "reviewed_at": "2026-12-16"
-        }
-      ]
     },
     {
       "id": "person:william-fry",
@@ -325641,9 +325625,60 @@
       "from": "person:bill-frist",
       "to": "person:brad-smith",
       "kind": "co_founder",
+      "description": "Co-founder of Aspire Health",
+      "source": "https://www.elevancehealth.com/newsroom/anthem-inc-to-acquire-aspire-health",
+      "startup_id": "startup:aspire-health",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bill-frist",
+      "to": "person:brad-smith",
+      "kind": "co_founder",
       "description": "Co-founder of CareBridge",
       "source": "https://www.hmenews.com/article/carelon-sees-carebridge-as-foundation-for-home-health-business",
       "startup_id": "startup:carebridge",
+      "first_seen": "2026-11-23",
+      "last_verified": "2026-11-23",
+      "confidence": 0.5,
+      "confidence_basis": {
+        "sources": 1,
+        "source_types": [
+          "secondary"
+        ],
+        "agreement": false,
+        "inferred": false
+      },
+      "stale": false,
+      "validity": {
+        "valid_from": null,
+        "valid_to": null,
+        "status": "historical",
+        "superseded_by": null
+      }
+    },
+    {
+      "from": "person:bill-frist",
+      "to": "startup:aspire-health",
+      "kind": "founded",
+      "description": "Founder",
+      "source": "https://www.elevancehealth.com/newsroom/anthem-inc-to-acquire-aspire-health",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
@@ -329191,32 +329226,6 @@
         "valid_from": null,
         "valid_to": null,
         "status": "unknown",
-        "superseded_by": null
-      }
-    },
-    {
-      "from": "person:brad-smith",
-      "to": "person:william-frist",
-      "kind": "co_founder",
-      "description": "Co-founder of Aspire Health",
-      "source": "https://www.elevancehealth.com/newsroom/anthem-inc-to-acquire-aspire-health",
-      "startup_id": "startup:aspire-health",
-      "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "confidence": 0.5,
-      "confidence_basis": {
-        "sources": 1,
-        "source_types": [
-          "secondary"
-        ],
-        "agreement": false,
-        "inferred": false
-      },
-      "stale": false,
-      "validity": {
-        "valid_from": null,
-        "valid_to": null,
-        "status": "historical",
         "superseded_by": null
       }
     },
@@ -535508,31 +535517,6 @@
       "kind": "founded",
       "description": "Founder",
       "source": "https://www.startupdaily.net/partner-content/antler-australia/antler-investor-memo-series-unseen-is-making-sophisticated-data-intelligence-accessible-in-real-estate/",
-      "first_seen": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "confidence": 0.5,
-      "confidence_basis": {
-        "sources": 1,
-        "source_types": [
-          "secondary"
-        ],
-        "agreement": false,
-        "inferred": false
-      },
-      "stale": false,
-      "validity": {
-        "valid_from": null,
-        "valid_to": null,
-        "status": "historical",
-        "superseded_by": null
-      }
-    },
-    {
-      "from": "person:william-frist",
-      "to": "startup:aspire-health",
-      "kind": "founded",
-      "description": "Founder",
-      "source": "https://www.elevancehealth.com/newsroom/anthem-inc-to-acquire-aspire-health",
       "first_seen": "2026-11-23",
       "last_verified": "2026-11-23",
       "confidence": 0.5,
