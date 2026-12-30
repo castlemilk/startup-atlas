@@ -1,0 +1,40 @@
+name: tmp-ee-generate
+
+on:
+  push:
+    branches:
+      - data/c10-slice-ee
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: "!contains(github.event.head_commit.message, 'regenerate graph files for slice EE')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: data/c10-slice-ee
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - run: python3 scripts/entity_resolution.py
+      - run: npm run data:generate
+      - name: Print sizes and hashes
+        run: |
+          wc -c data/graph.json backend/internal/graph/snapshot.json
+          sha256sum data/graph.json backend/internal/graph/snapshot.json
+      - name: Commit graph files only
+        run: |
+          git checkout -- data/crawl-source-state.json || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/graph.json backend/internal/graph/snapshot.json
+          if git diff --cached --quiet; then
+            echo "No graph changes to commit"
+          else
+            git commit -m "chore: regenerate graph files for slice EE (temporary)"
+            git push origin HEAD:data/c10-slice-ee
+          fi
