@@ -18349,7 +18349,90 @@
         }
       ],
       "founded_year": 2014,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-30",
+      "funding_rounds": [
+        {
+          "id": "ava-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-12-10",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/12/10/ava-expands-its-ai-captioning-to-desktop-and-web-apps-and-raises-4-5m-to-scale/",
+          "note": "TechCrunch, 10 Dec 2020: Ava 'just announced two new products and a $4.5 million seed round… led by Initialized Capital and Khosla Ventures; Day One Ventures also participated'. Investor Partech confirms Ava 'raised $4.5 Million in a funding round co-led by Initialized Capital and Khosla Ventures'.",
+          "lead_investors": [
+            "Initialized Capital",
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Day One Ventures"
+          ]
+        },
+        {
+          "id": "ava-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-05-06",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/05/06/ava-sets-the-example-for-universal-live-captioning-and-raises-10m-to-keep-building/",
+          "note": "TechCrunch, 6 May 2022: 'The funding, a $10 million A round, was led by Khosla Ventures… Initialized Capital, Lerer Hippeau Ventures, LeFonds VC and Ring Capital all participated in the round.' Enable Ventures is added from Ava's own Series A post: 'Led by Khosla Ventures with participation from Initialized Capital, Lerer Hippeau Ventures, LeFonds VC, Ring Capital, and Sorenson's Enable Ventures'. TechCrunch's 'new strategic investor Jim Sorenson' is the same Sorenson interest, not an additional investor.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "Initialized Capital",
+            "Lerer Hippeau Ventures",
+            "LeFonds VC",
+            "Ring Capital",
+            "Enable Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://tech.eu/2020/12/10/ava-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Thibault Duchemin, Pieter Doevendans and Skinner Cheng",
+          "source": "https://blog.initialized.com/2020/12/transcribing-the-online-and-offline-world-for-the-deaf-hard-of-hearing-community-and-beyond-with-ava/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, USA (product and development team; AI team in Paris — no fetched source uses the word 'headquarters', so the value carries this qualification)",
+          "source": "https://tech.eu/2020/12/10/ava-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Ava live captions — AI live captioning/transcription for in-person and online conversations, including Ava Closed Captions and Ava Scribe",
+          "source": "https://partechpartners.com/news/ava-announces-new-innovations-and-fresh-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private, venture-backed accessibility technology company",
+          "source": "https://techcrunch.com/2022/05/06/ava-sets-the-example-for-universal-live-captioning-and-raises-10m-to-keep-building/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total funding stood at $6.5 million after the December 2020 seed round (Tech.eu); the May 2022 $10M Series A followed. Higher cumulative totals in aggregator profiles are not encoded as rounds.",
+          "source": "https://tech.eu/2020/12/10/ava-funding/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Avarni",
@@ -97320,9 +97403,134 @@
       "hq_city": "Düsseldorf",
       "hq_country": "Germany",
       "name": "auxmoney",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.usv.com/writing/auxmoney",
-      "website": "https://auxmoney.com"
+      "website": "https://auxmoney.com",
+      "funding_rounds": [
+        {
+          "id": "auxmoney-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-03-01",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/09/04/auxmoney-accepts-178m/",
+          "note": "GlobalVenturing: 'Index Ventures and Union Square Ventures provided $12m in series A funding for Auxmoney in 2013'. No 'led by' wording appears in any fetched source (GrowthBusiness says the firms 'teamed up'), so both investors are encoded as participants. TechCrunch's Series B report says the pair 'invested $13 million in the company last year' — the $12M figure named by both the 2013 report and GlobalVenturing is encoded. Month precision (the 2013 report was published 12 Mar 2013), encoded as the 1st.",
+          "participants": [
+            "Index Ventures",
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "auxmoney-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-05-13",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/05/13/auxmoney-series-b/",
+          "note": "TechCrunch, 13 May 2014: auxmoney 'has closed a $16 million Series B funding round, led by Foundation Capital. Partech Ventures and Scott Bommer also participated, alongside existing backers Index Ventures and Union Square Ventures.'",
+          "lead_investors": [
+            "Foundation Capital"
+          ],
+          "participants": [
+            "Partech Ventures",
+            "Scott Bommer",
+            "Index Ventures",
+            "Union Square Ventures"
+          ]
+        },
+        {
+          "id": "auxmoney-series-d-2016",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2016-03-01",
+          "amount_text": "Undisclosed",
+          "source": "https://globalventuring.com/blog/2020/09/04/auxmoney-accepts-178m/",
+          "note": "GlobalVenturing: 'SevenVentures … led an eight-digit series D round in March 2016, that also featured Index Ventures, Union Square Ventures and Foundation Capital.' The amount is described only as eight-digit, so no amount is encoded. Month precision, encoded as the 1st.",
+          "lead_investors": [
+            "SevenVentures"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Union Square Ventures",
+            "Foundation Capital"
+          ]
+        },
+        {
+          "id": "auxmoney-series-e-2017",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2017-01-01",
+          "amount": 15000000,
+          "currency": "EUR",
+          "source": "https://www.aegon.com/newsroom/news/2017/auxmoney",
+          "note": "Aegon (primary release, 2017): 'Aegon will spearhead auxmoney's Serie E financing round with a EUR 15 million investment'. GlobalVenturing describes the same round as '$16m series E' — the USD rendering of the same EUR 15M round, not a separate round; its unnamed existing backers are not listed. Month precision ('early 2017'), encoded as the 1st. Aegon's separate commitment to fund auxmoney loans over three years is platform loan funding, not part of this equity round.",
+          "lead_investors": [
+            "Aegon"
+          ]
+        },
+        {
+          "id": "auxmoney-growth-2020",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2020-09-02",
+          "amount": 150000000,
+          "currency": "EUR",
+          "source": "https://www.auxmoney.com/en/press/150-million-euro-growth-capital-for-auxmoney/",
+          "note": "auxmoney release, 2 Sep 2020: 'With an equity raise of 150 million Euro, auxmoney, the largest credit marketplace in Continental Europe… The round is financed by investment firm Centerbridge'. Lead attribution follows GlobalVenturing's fetched coverage ('Centerbridge has led a $178m round'; the EUR figure is encoded). Foundation Capital's Charles Moldow is quoted in the release as one 'who participated in this funding round'. Centerbridge also acquired further shares from certain existing investors to become majority shareholder — those secondary purchases are not part of the round amount.",
+          "lead_investors": [
+            "Centerbridge Partners"
+          ],
+          "participants": [
+            "Foundation Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2007",
+          "source": "https://globalventuring.com/blog/2020/09/04/auxmoney-accepts-178m/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Raffael Johnen, Philipp Kriependorf and Philip Kamp",
+          "source": "https://growthbusiness.co.uk/peertopeer-lending-service-auxmoney-attracts-funding-from-index-ventures-9411/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Düsseldorf, Germany",
+          "source": "https://growthbusiness.co.uk/peertopeer-lending-service-auxmoney-attracts-funding-from-index-ventures-9411/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Digital credit marketplace / peer-to-peer lending platform for consumer credit, matching borrowers with private and institutional investors",
+          "source": "https://www.auxmoney.com/en/press/150-million-euro-growth-capital-for-auxmoney/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; Centerbridge Partners became majority shareholder in September 2020",
+          "source": "https://www.auxmoney.com/en/press/150-million-euro-growth-capital-for-auxmoney/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "auxmoney's large reported EUR150M–EUR1.5B figures are platform loan-funding, warehouse/ABS and securitisation volumes, not equity: Aegon committed to fund auxmoney's loans over three years alongside its EUR15M Series E equity stake, and later EUR250M/EUR500M facilities funded marketplace loans. These volumes are not encoded as rounds. Equity rounds verified here total $12M (2013) + $16M (2014) + an undisclosed Series D (2016) + EUR15M (2017) + EUR150M (2020).",
+          "source": "https://www.aegon.com/newsroom/news/2017/auxmoney",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avails Medical develops rapid, automated antibiotic susceptibility testing (AST) technology for clinical laboratories. Its eQUANT System, cleared by the FDA in 2024, prepares a standardized inoculum directly from positive blood cultures, cutting routine AST turnaround time by up to a day.",
@@ -97362,9 +97570,88 @@
       "hq_city": "Menlo Park",
       "hq_country": "United States",
       "name": "Avails Medical",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://startx.com/companies",
-      "website": "https://availsmedical.com"
+      "website": "https://availsmedical.com",
+      "funding_rounds": [
+        {
+          "id": "avails-medical-grant-2022",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2022-09-01",
+          "amount": 1700000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/avails-medical-awarded-additional-1-7m-in-carb-x-funding-for-the-development-of-its-rapid-antibiotic-susceptibility-testing-device-to-identify-the-most-effective-antibiotic-therapy?keywords=boston+scientific+",
+          "note": "Avails Medical release via PR Newswire / BioSpace, 1 Sep 2022 (datelined Menlo Park, Calif.): 'Avails was awarded an additional $1.7 million in non-dilutive funding from CARB-X'. Non-dilutive grant funding, hence stage Grant; CARB-X is the funder, not a lead investor, so it is encoded as a participant.",
+          "participants": [
+            "CARB-X"
+          ]
+        },
+        {
+          "id": "avails-medical-grant-2023",
+          "stage": "Grant",
+          "stage_normalised": "Grant",
+          "announced_on": "2023-06-12",
+          "amount": 5400000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/avails-medicals-equant-system-submitted-to-fda-for-510k-clearance-301847739.html",
+          "note": "Avails Medical release via PR Newswire, 12 Jun 2023: 'Avails Medical also announced today an additional $5.4M million in non-dilutive funding from CARB-X for its rapid eAST system, after successfully achieving additional gating milestones.'",
+          "participants": [
+            "CARB-X"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013",
+          "source": "https://carb-x.org/carb-x-news/carb-x-is-funding-the-development-of-avails-medicals-rapid-antibiotic-susceptibility-testing-technology-to-identify-the-most-effective-antibiotic-therapy-for-serious-blood-infections/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Oren Knopfmacher (co-founder & CEO) and Meike Herget (co-founder & CTO), per the company's own team page",
+          "source": "https://availsmedical.com/company/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Menlo Park, California, USA",
+          "source": "https://carb-x.org/carb-x-news/carb-x-is-funding-the-development-of-avails-medicals-rapid-antibiotic-susceptibility-testing-technology-to-identify-the-most-effective-antibiotic-therapy-for-serious-blood-infections/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "eQUANT System — FDA 510(k)-cleared automated system providing a 0.5 McFarland-equivalent inoculum directly from positive blood cultures for antibiotic susceptibility testing",
+          "source": "https://www.prnewswire.com/news-releases/avails-medical-announces-fda-clearance-of-its-equant-system-to-accelerate-workflow-for-antibiotic-susceptibility-testing-302064611.html?tc=eml_cleartime",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Privately held; the eQUANT System received FDA 510(k) clearance in February 2024",
+          "source": "https://www.prnewswire.com/news-releases/avails-medical-announces-fda-clearance-of-its-equant-system-to-accelerate-workflow-for-antibiotic-susceptibility-testing-302064611.html?tc=eml_cleartime",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Avails Medical, Inc.",
+          "source": "https://www.prnewswire.com/news-releases/avails-medical-announces-fda-clearance-of-its-equant-system-to-accelerate-workflow-for-antibiotic-susceptibility-testing-302064611.html?tc=eml_cleartime",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "CARB-X's February 2021 base award was 'up to $2.5 million, plus up to $14.7 million more if the Avails project progresses successfully' — a contingent ceiling, not an amount received, so it is recorded here only. The discrete non-dilutive amounts actually announced as awarded are $1.7M (Sep 2022) and $5.4M (Jun 2023), encoded as Grant rounds. No verifiable discrete equity round was found in fetched primary or reputable sources.",
+          "source": "https://carb-x.org/carb-x-news/carb-x-is-funding-the-development-of-avails-medicals-rapid-antibiotic-susceptibility-testing-technology-to-identify-the-most-effective-antibiotic-therapy-for-serious-blood-infections/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Ava Labs is the company behind Avalanche, a public proof-of-stake blockchain platform for smart contracts, custom blockchains and tokenized assets, whose native token is AVAX. Ava Labs develops the network's core technology, tools and infrastructure, including AvaCloud for launching custom Avalanche blockchains; the Avalanche mainnet launched in September 2020.",
@@ -97418,9 +97705,82 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Avalanche (Ava Labs)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.avalabs.org/"
+      "website": "https://www.avalabs.org/",
+      "funding_rounds": [
+        {
+          "id": "avalanche-ava-labs-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-02-01",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/tech/2020/06/25/base-layer-wars-heat-up-with-another-12m-committed-to-ava-labs-avalanche-blockchain",
+          "note": "CoinDesk: 'AVA Labs completed a $6 million Series A in February 2019… The Series A was joined by Andreessen Horowitz (a16z), Initialized Capital and Polychain Capital, in addition to angel investments from Balaji Srinivasan and Naval Ravikant.' No 'led by' wording, so all investors are participants. Month precision, encoded as the 1st. This is the equity round.",
+          "participants": [
+            "Andreessen Horowitz (a16z)",
+            "Initialized Capital",
+            "Polychain Capital",
+            "Balaji Srinivasan",
+            "Naval Ravikant"
+          ]
+        },
+        {
+          "id": "avalanche-ava-labs-private-token-sale-2020",
+          "stage": "Private token sale",
+          "stage_normalised": "Token sale",
+          "announced_on": "2020-06-25",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/tech/2020/06/25/base-layer-wars-heat-up-with-another-12m-committed-to-ava-labs-avalanche-blockchain",
+          "note": "CoinDesk, 25 Jun 2020: 'Avalanche blockchain developer AVA Labs has closed a $12 million private sale of its AVAX token. The funding round was co-led by Galaxy Digital, Bitmain, Initialized Capital, NGC Ventures and Dragonfly Capital, and included other undisclosed individual investors.' The undisclosed individuals are not listed. Date is the CoinDesk publication date; the sale is described as closed by that date. Encoded as a round because it was a priced private sale by Ava Labs itself to named VC funds; labelled 'Private token sale' (stage_normalised 'Token sale', the controlled-vocabulary value for token sales) so it is never mistaken for an equity Series round — see the research file.",
+          "lead_investors": [
+            "Galaxy Digital",
+            "Bitmain",
+            "Initialized Capital",
+            "NGC Ventures",
+            "Dragonfly Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018 — Cornell Chronicle dates the company's formation to the 2018 Avalanche whitepaper period; some profiles say 2019 (the year of the Series A / public unveiling), conflict flagged in the research file.",
+          "source": "https://news.cornell.edu/stories/2020/08/blockchain-startup-raises-quick-42m-first-sale",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Emin Gün Sirer, Kevin Sekniqi and Maofan \"Ted\" Yin",
+          "source": "https://news.cornell.edu/stories/2020/08/blockchain-startup-raises-quick-42m-first-sale",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Avalanche blockchain (AVAX) — smart-contracts blockchain platform developed by Ava Labs",
+          "source": "https://www.coindesk.com/tech/2020/06/25/base-layer-wars-heat-up-with-another-12m-committed-to-ava-labs-avalanche-blockchain",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private company; developer of the Avalanche blockchain. No headquarters fact is encoded: Brooklyn/New York appears only in database profiles among fetched material, and no fetched primary or reputable article states an HQ.",
+          "source": "https://www.coindesk.com/tech/2020/06/25/base-layer-wars-heat-up-with-another-12m-committed-to-ava-labs-avalanche-blockchain",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Token financings: Ava Labs closed a $12M private AVAX token sale in June 2020 (encoded as a round — see the research file). Excluded from rounds: the $42M first public AVAX token sale of 15 July 2020 (a public token sale / token generation event, not a round) and the $230M private AVAX token sale completed June 2021 by the Avalanche Foundation, led by Polychain and Three Arrows Capital — the 2021 sale was by the Foundation, with proceeds for the Avalanche ecosystem, not an Ava Labs financing. A reported April 2022 $350M raise at a $5.25B valuation was a report of a raise in progress; no fetched source confirms it closed, and the $5.25B figure is a valuation, not a round size.",
+          "source": "https://techcrunch.com/2021/09/16/avalanche-raises-230-million-from-private-sale-of-avax-tokens/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avalanche Energy develops compact, modular fusion machines called Orbitrons, which use electrostatic confinement to accelerate ions toward fusion conditions. The company aims to commercialize fusion for distributed and mobile power, and also operates FusionWERX, a commercial neutron-testing and fusion development facility in Richland, Washington.",
@@ -97460,9 +97820,116 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Avalanche Energy",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://vcinfo.io/investors/founders-fund",
-      "website": "https://www.avalanchefusion.com"
+      "website": "https://www.avalanchefusion.com",
+      "funding_rounds": [
+        {
+          "id": "avalanche-energy-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/avalanche-energy-achieves-record-200kv-electrostatic-fusion-milestone-and-closes-40-million-series-a-funding-round-301805697.html",
+          "note": "Avalanche Energy release via PR Newswire (Apr 2023) refers to 'the company's 2021 $5 million seed round led by Prime Impact Fund'; GeekWire corroborates: 'Avalanche Energy's $5 million first round was led by Prime Impact Fund (now Azolla Ventures) and included Congruent Ventures, Chris Sacca's Lowercarbon Capital, and nearly a dozen smaller investors' — the unnamed smaller investors are not listed. Only the year 2021 is attested in fetched non-database sources, so no announced date is encoded.",
+          "lead_investors": [
+            "Prime Impact Fund"
+          ],
+          "participants": [
+            "Congruent Ventures",
+            "Lowercarbon Capital"
+          ]
+        },
+        {
+          "id": "avalanche-energy-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-04-24",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/avalanche-energy-achieves-record-200kv-electrostatic-fusion-milestone-and-closes-40-million-series-a-funding-round-301805697.html",
+          "note": "Avalanche Energy release via PR Newswire, 24 Apr 2023: the company 'closed a $40M Series A round led by Lowercarbon Capital, with major participation from Founders Fund and Toyota Ventures. Also following on their Seed round investment are Congruent Ventures, Grantham Foundation and Clear Path. New participants also included Autodesk, MCJ Collective and the Climate Capital Syndicate.' Azolla Ventures is added from GeekWire's fetched investor list for the same round (Azolla is Prime Impact Fund renamed).",
+          "lead_investors": [
+            "Lowercarbon Capital"
+          ],
+          "participants": [
+            "Founders Fund",
+            "Toyota Ventures",
+            "Azolla Ventures",
+            "Congruent Ventures",
+            "Grantham Foundation",
+            "Clear Path",
+            "Autodesk",
+            "MCJ Collective",
+            "Climate Capital Syndicate"
+          ]
+        },
+        {
+          "id": "avalanche-energy-funding-round-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-02-03",
+          "amount": 29000000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2026/soviet-secrets-and-star-wars-prototypes-avalanche-raises-29m-for-its-desktop-sized-power-quest/",
+          "note": "GeekWire, 3 Feb 2026: 'Seattle startup Avalanche Energy on Tuesday announced $29 million in funding… The private investment was led by RA Capital Management… The round included all of the startup's existing backers: Congruent Ventures, Founders Fund, Lowercarbon Capital and Toyota Ventures. New investors 8090 Industries, Overlay Capital and others also joined.' No stage is named in the source, so stage-undisclosed is encoded.",
+          "lead_investors": [
+            "RA Capital Management"
+          ],
+          "participants": [
+            "8090 Industries",
+            "Overlay Capital",
+            "Congruent Ventures",
+            "Founders Fund",
+            "Lowercarbon Capital",
+            "Toyota Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018",
+          "source": "https://www.geekwire.com/2023/desktop-fusion-startup-avalanche-energy-lands-40m-and-logs-new-tech-achievement/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Robin Langtry and Brian Riordan",
+          "source": "https://www.geekwire.com/2023/desktop-fusion-startup-avalanche-energy-lands-40m-and-logs-new-tech-achievement/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Seattle, Washington, USA — fetched sources put headquarters in Seattle; Richland, Washington is the FusionWERX test-facility location, not the HQ.",
+          "source": "https://www.prnewswire.com/news-releases/avalanche-energy-achieves-record-200kv-electrostatic-fusion-milestone-and-closes-40-million-series-a-funding-round-301805697.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Orbitron — compact electrostatic micro-fusion reactor / modular fusion micro-reactors small enough to fit on a desk",
+          "source": "https://www.prnewswire.com/news-releases/avalanche-energy-achieves-record-200kv-electrostatic-fusion-milestone-and-closes-40-million-series-a-funding-round-301805697.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private, venture-backed; emerged from stealth in January 2022; operates FusionWERX, a commercial-scale fusion test facility in Richland, Washington",
+          "source": "https://www.geekwire.com/2026/soviet-secrets-and-star-wars-prototypes-avalanche-raises-29m-for-its-desktop-sized-power-quest/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total funding reached $105 million across investors and government grants as of February 2026 (GeekWire) — a cumulative figure, not a round. The February 2026 $29M private round provides matching funds for a $10M Washington state grant supporting the FusionWERX facility in Richland, WA; the grant itself is not encoded as a separate round because no fetched source gives it a discrete award date and amount as a standalone announcement.",
+          "source": "https://www.geekwire.com/2026/soviet-secrets-and-star-wars-prototypes-avalanche-raises-29m-for-its-desktop-sized-power-quest/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avalon Corp is a Web3 game studio building AVALON, an interoperable, creator-driven massively multiplayer online game universe built with Unreal Engine 5. Players explore official and player-created worlds with a persistent character and can own, trade and sell in-game items, skins and worlds.",
@@ -97487,9 +97954,99 @@
       "hq_city": "Orlando",
       "hq_country": "United States",
       "name": "Avalon Corp",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://avalon.online"
+      "website": "https://avalon.online",
+      "funding_rounds": [
+        {
+          "id": "avalon-corp-funding-round-2023",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-02-28",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://gamesbeat.com/avalon-raises-13m-to-build-an-interoperable-digital-universe/",
+          "note": "GamesBeat, 28 Feb 2023: 'Avalon Corp. has raised $13 million in funding to build a new interoperable digital universe' and 'Bitkraft Ventures, Hashed, Delphi Digital, and Mechanism Capital led the round, with participation from Coinbase Ventures, Yield Guild Games, Merit Circle, Avocado Guild and Morningstar Ventures.' No stage is named in the fetched source, so stage-undisclosed is encoded (database 'seed' labels excluded). Named individual angel participants in the GamesBeat report (Kevin Lin, Charlie Songhurst, Dennis Fong, Robin Jung) are omitted; only institutional participants are encoded. Date is the GamesBeat publication date.",
+          "lead_investors": [
+            "Bitkraft Ventures",
+            "Hashed",
+            "Delphi Digital",
+            "Mechanism Capital"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Yield Guild Games",
+            "Merit Circle",
+            "Avocado Guild",
+            "Morningstar Ventures"
+          ]
+        },
+        {
+          "id": "avalon-corp-funding-round-2024",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-04-15",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://gamesbeat.com/avalon-raises-10m-to-launch-hybrid-web3-mmo/",
+          "note": "GamesBeat, 15 Apr 2024: Avalon 'said it raised $10 million in a funding round' and 'Bitkraft Ventures and Hashed co-led the round, with participation from Coinbase Ventures, Spartan Capital, Foresight Ventures, LiquidX, and Momentum6.' Corroborated by The Block: 'Bitkraft Ventures and Hashed have co-led a $10 million funding round for crypto gaming studio Avalon'. No stage is named in either fetched source, so stage-undisclosed is encoded (database 'Series A' labels excluded). Date is the GamesBeat publication date.",
+          "lead_investors": [
+            "Bitkraft Ventures",
+            "Hashed"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Spartan Capital",
+            "Foresight Ventures",
+            "LiquidX",
+            "Momentum6"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021 — 'The Orlando, Florida-based studio was founded in 2021' (GamesBeat). An aggregator claim of 2022 conflicts with this primary reporting and is not used.",
+          "source": "https://gamesbeat.com/avalon-raises-10m-to-launch-hybrid-web3-mmo/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sean Pinnock — 'Avalon CEO and founder Sean Pinnock' (The Block)",
+          "source": "https://www.theblock.co/news/web3/2024-04-15-bitkraft-and-hashed-lead-10-million-round-for-crypto-gaming-studio-avalon-288349",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Orlando, Florida, United States",
+          "source": "https://gamesbeat.com/avalon-raises-13m-to-build-an-interoperable-digital-universe/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AVALON, an interoperable massively multiplayer online game / digital universe built with Unreal Engine 5, with asset and progression interoperability between worlds",
+          "source": "https://gamesbeat.com/avalon-raises-10m-to-launch-hybrid-web3-mmo/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Create Avalon Corp. (footer of the company's own site: '© 2026 CREATE AVALON CORP.')",
+          "source": "https://playavalon.com/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "GamesBeat reported in April 2024 that, with the $10M round, 'To date, the company has raised $23 million' ($13M in Feb 2023 + $10M in Apr 2024). Cumulative total is carried here only, not as a round.",
+          "source": "https://gamesbeat.com/avalon-raises-10m-to-launch-hybrid-web3-mmo/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avalow made self-watering raised garden beds using sub-irrigation, with a built-in reservoir that lets plants draw up water by capillary action, using far less water than top-down watering. The Santa Rosa company paired the beds with a subscription garden-coaching and concierge service that helped home gardeners plan, plant and maintain their gardens.",
@@ -97502,8 +98059,52 @@
       "hq_city": "Santa Rosa",
       "hq_country": "United States",
       "name": "Avalow",
-      "reviewed_at": "2026-12-07",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-30",
+      "source": "https://slow.co/portfolio",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016 — 'Avalow was founded in 2016, with a single raised bed located on public land' (Edible Marin & Wine Country)",
+          "source": "https://ediblemarinandwinecountry.ediblecommunities.com/things-do/things-do-avalow/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Amanda Dunker (CEO) and Jeremy Nusser (COO) — the corpus named only Nusser; the fetched Edible Marin profile names both founders with these roles.",
+          "source": "https://ediblemarinandwinecountry.ediblecommunities.com/things-do/things-do-avalow/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Santa Rosa, California, United States",
+          "source": "https://patentimages.storage.googleapis.com/de/2e/4c/56b534e1603567/US11006591.pdf",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Self-watering, sub-irrigation raised planter bed (fill a reservoir about once a week; plants pull water up by capillary action), sold with a subscription garden-coaching service at around $120 per season",
+          "source": "https://techcrunch.com/2019/10/03/avalow-wants-to-be-your-gardening-coach/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Avalow, Inc. (US Patent 11,006,591 B2, assignee 'Avalow, Inc., Santa Rosa, CA')",
+          "source": "https://patentimages.storage.googleapis.com/de/2e/4c/56b534e1603567/US11006591.pdf",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Facts-only record: no verifiable discrete funding round was found in any fetched non-database source. TechCrunch's 3 Oct 2019 Disrupt Startup Battlefield coverage and the Feb 2018 Edible Marin profile describe the product, a pre-launch pilot (~400 units shipped, per TechCrunch) and the founders, but neither mentions any funding round; no fetched source attests a Slow Ventures round with an amount, stage or date, and no priced crowdfunding campaign was attested. No fetched source states the company has shut down, so no defunct status is asserted.",
+          "source": "https://techcrunch.com/2019/10/03/avalow-wants-to-be-your-gardening-coach/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avamar Technologies developed enterprise data protection software built on data de-duplication technology for backup and recovery. EMC acquired the company in November 2006 for approximately $165 million in cash, and its technology continues as part of Dell's data protection portfolio.",
@@ -97528,8 +98129,73 @@
       "hq_city": "Irvine",
       "hq_country": "United States",
       "name": "Avamar",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "avamar-funding-round-2004",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2004-09-23",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.internetnews.com/storage/avamar-reinvents-backup/",
+          "note": "InternetNews / Enterprise Storage Forum, 23 Sep 2004: 'Avamar announced this week that it has closed on a $15 million funding round' and 'The oversubscribed funding round was led by a new investor, Morgan Stanley Venture Partners. All existing investors, including Lightspeed Venture Partners, Goldman Sachs, Benchmark Capital and CMGI@Ventures, participated in the round.' No stage is named in the source, so stage-undisclosed is encoded. The date is the article's publication date in the announcement week.",
+          "lead_investors": [
+            "Morgan Stanley Venture Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Goldman Sachs",
+            "Benchmark Capital",
+            "CMGI@Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "1999 — 'Avamar, a privately held startup founded in 1999' (InfoWorld)",
+          "source": "https://www.infoworld.com/article/2322193/emc-to-buy-avamar-for-165-million.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jedidiah Yueh — 'acquisition of data deduplication provider Avamar, founded by young Harvard graduate Jedidiah Yueh seven years ago' (eWeek, 2006)",
+          "source": "https://www.eweek.com/storage/how-avamar-s-jed-yueh-caught-the-ultimate-fullback/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Irvine, California, United States",
+          "source": "https://www.infoworld.com/article/2322193/emc-to-buy-avamar-for-165-million.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Axion — data-protection / backup software using data de-duplication, backing up each data segment only once (Axion 3.5 was the latest version at acquisition)",
+          "source": "https://www.infoworld.com/article/2322193/emc-to-buy-avamar-for-165-million.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by EMC in November 2006 for $165 million in cash; integrated into EMC's Storage Product Operations group",
+          "source": "https://www.networkworld.com/article/834292/data-center-emc-acquires-data-deduplication-vendor-avamar.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Contemporaneous trade press put Avamar's cumulative funding at more than $50 million over five rounds as of September 2004, and Network World reported 'The company has $51 million in funding' at the November 2006 acquisition. Cumulative figures are carried here only, not as rounds; the other four rounds could not be individually verified from fetched non-database sources. Database round tables (including a '$12M Series C, Apr 2002' and a '$15M Series U, Sep 2004') are excluded in full — the 'Series U' label is attested nowhere contemporaneous and the database $27M total contradicts the contemporaneous reporting.",
+          "source": "https://www.internetnews.com/storage/avamar-reinvents-backup/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avant-garde Health provides healthcare data analytics software that gives hospitals, ambulatory surgery centers and physicians detailed visibility into the clinical, financial and operational drivers of surgical care. Its platform is used to identify cost-reduction and quality-improvement opportunities and to benchmark performance across providers.",
@@ -97554,9 +98220,67 @@
       "hq_city": "Boston",
       "hq_country": "United States",
       "name": "Avant-garde Health",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://avantgardehealth.com"
+      "website": "https://avantgardehealth.com",
+      "funding_rounds": [
+        {
+          "id": "avant-garde-health-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-10",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.prweb.com/releases/avant_garde_health_launches_comprehensive_surgical_care_improvement_analytics_platform_and_announces_12_million_of_series_a_funding_led_by_fulcrum_equity_partners/prweb18545075.htm",
+          "note": "Company / Fulcrum release via PRWeb, 10 Mar 2022: Avant-garde Health 'announces the release of its CareMeasurement analytics platform across all surgical and procedure-based care areas, and $12M in Series A funding' and 'The Series A funding is led by Fulcrum Equity Partners. Prior investors General Catalyst, Founder Collective, and Tectonic Ventures also participated, as did Sparta Group, and former health system and physician group CEOs.' The unnamed former CEOs are not encoded as participants. Corroborated by Fierce Healthcare. Amount is the primary release's $12M, not the $12.5M/$12.55M figures in secondary/database sources.",
+          "lead_investors": [
+            "Fulcrum Equity Partners"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Founder Collective",
+            "Tectonic Ventures",
+            "Sparta Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014 — 'Haas started the company in 2014 based on value-based care research at Harvard Business School' (Fierce Healthcare)",
+          "source": "https://www.fiercehealthcare.com/health-tech/avant-garde-health-lands-12m-rolls-out-surgical-care-analytics-platform",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Derek Haas — founded the business based on his work with Professors Michael Porter and Robert Kaplan at Harvard Business School",
+          "source": "https://www.prweb.com/releases/avant_garde_health_launches_comprehensive_surgical_care_improvement_analytics_platform_and_announces_12_million_of_series_a_funding_led_by_fulcrum_equity_partners/prweb18545075.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Boston, Massachusetts, United States — encoded per Fierce Healthcare ('The Boston-based company'); the PRWeb release is datelined Cambridge, Mass. and PitchBook lists Cambridge, conflict flagged in the research file.",
+          "source": "https://www.fiercehealthcare.com/health-tech/avant-garde-health-lands-12m-rolls-out-surgical-care-analytics-platform",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "CareMeasurement — analytics platform measuring the true costs and clinical outcomes of surgical and procedure-based care for hospitals, surgery centres and physicians",
+          "source": "https://www.prweb.com/releases/avant_garde_health_launches_comprehensive_surgical_care_improvement_analytics_platform_and_announces_12_million_of_series_a_funding_led_by_fulcrum_equity_partners/prweb18545075.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The March 2022 Series A was the company's first disclosed priced round in the fetched press sources; General Catalyst, Founder Collective and Tectonic Ventures are described in the release as 'prior investors', indicating earlier undisclosed investment whose size and stage no fetched non-database source states. Database entries (a '$4M Seed, Jan 2018' and a '$13M Series A') conflict with the company's own $12M release and are excluded.",
+          "source": "https://www.prweb.com/releases/avant_garde_health_launches_comprehensive_surgical_care_improvement_analytics_platform_and_announces_12_million_of_series_a_funding_led_by_fulcrum_equity_partners/prweb18545075.htm",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avantis is a decentralized derivatives exchange built on Base, Coinbase's Ethereum layer-2 network, offering leveraged perpetual trading on cryptocurrencies and real-world assets such as forex, metals, commodities and indices. The protocol is developed by Avantis Labs and is backed by Pantera Capital, Founders Fund, Galaxy and Coinbase's Base Ecosystem Fund.",
@@ -97570,9 +98294,93 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Avantis",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.avantisfi.com"
+      "website": "https://www.avantisfi.com",
+      "funding_rounds": [
+        {
+          "id": "avantis-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-09-26",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/09/26/onchain-leverage-trading-platform-avantis-labs-raises-4m-seed-round-led-by-pantera-capital/",
+          "note": "TechCrunch, 26 Sep 2023: 'Avantis Labs, a decentralized finance (DeFi) derivatives ecosystem, has raised $4 million in a seed funding round led by Pantera Capital' and 'Founders Fund, Galaxy, Coinbase's Base Ecosystem Fund and Modular Capital also invested in the round.' The Block corroborates that the seed closed in September 2023. 'Galaxy' is spelled as in TechCrunch (the pass's reprint source used 'Galaxy Digital').",
+          "lead_investors": [
+            "Pantera Capital"
+          ],
+          "participants": [
+            "Founders Fund",
+            "Galaxy",
+            "Base Ecosystem Fund",
+            "Modular Capital"
+          ]
+        },
+        {
+          "id": "avantis-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-06-03",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2025-06-03-peter-thiel-founders-fund-base-avantis-crypto-funding-356775",
+          "note": "The Block, 3 Jun 2025: 'Avantis, a Base-based decentralized exchange for leverage trading, has raised $8 million in a Series A funding round co-led by Peter Thiel's Founders Fund and Pantera Capital' and 'Other investors in the round include Symbolic Capital, SALT Fund and Flowdesk' and 'While the round closed in mid-2024, Avantis chose to announce it now'. The announced date is encoded (not the mid-2024 close). The round was structured as equity with token warrants; the post-money valuation was expressly not disclosed and is not encoded.",
+          "lead_investors": [
+            "Founders Fund",
+            "Pantera Capital"
+          ],
+          "participants": [
+            "Symbolic Capital",
+            "SALT Fund",
+            "Flowdesk"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023 — the weakest fact in this record: no fetched source states an incorporation date explicitly; 2023 is inferred from the September 2023 seed close and February 2024 mainnet launch, and matches the corpus record's founded year.",
+          "source": "https://www.binance.com/en/square/post/29791121519385",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Harsehaj Singh, co-founder and CEO of Lumena Labs, the core contributor to Avantis (The Block). TechCrunch and the corpus use the short form 'Sehaj Singh' for the same person.",
+          "source": "https://www.theblock.co/news/deals/2025-06-03-peter-thiel-founders-fund-base-avantis-crypto-funding-356775",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Avantis — a decentralised derivatives / perpetual-trading exchange on Base (Coinbase's L2) for crypto and real-world assets including forex and commodities",
+          "source": "https://www.theblock.co/news/deals/2025-06-03-peter-thiel-founders-fund-base-avantis-crypto-funding-356775",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Lumena Labs (core contributor / developer of Avantis)",
+          "source": "https://www.theblock.co/news/deals/2025-06-03-peter-thiel-founders-fund-base-avantis-crypto-funding-356775",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; described by its CEO in June 2025 as the largest derivatives protocol on Base, with over $7.5 billion in cumulative volume and over 60,000 users at that date. No headquarters fact is encoded — no fetched source states an HQ location for Avantis/Lumena Labs.",
+          "source": "https://www.theblock.co/news/deals/2025-06-03-peter-thiel-founders-fund-base-avantis-crypto-funding-356775",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total funding of $12 million across the $4M seed (Sep 2023) and $8M Series A (closed mid-2024, announced Jun 2025), per The Block: 'It brings Avantis' total funding to $12 million, including a $4 million seed round closed in September 2023'. Cumulative total carried here only, not as a round. The September 2025 AVNT token launch and airdrop are token events, not funding rounds, and are not encoded.",
+          "source": "https://www.theblock.co/news/deals/2025-06-03-peter-thiel-founders-fund-base-avantis-crypto-funding-356775",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avarra builds an AI avatar platform for go-to-market teams, turning a company's sales expertise, playbooks and meeting transcripts into interactive simulations and avatars for sales training, coaching and customer conversations. Sales reps use the platform to practice customer scenarios, receive coaching feedback and get certified before live calls.",
@@ -97634,9 +98442,93 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "Avarra",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://avarra.ai/"
+      "website": "https://avarra.ai/",
+      "funding_rounds": [
+        {
+          "id": "avarra-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-10-03",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/avarra-exits-stealth-announces-8m-seed-funding-and-general-availability-of-industrys-first-ai-avatar-based-enterprise-application-302266650.html",
+          "note": "Avarra release via PR Newswire, 3 Oct 2024: the company 'announced an $8 million seed round of funding' and 'The round was led by Lightspeed Venture Partners, with participation from GTM Fund, Firsthand Alliance and industry leaders including John W. Thompson.'",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "GTM Fund",
+            "Firsthand Alliance",
+            "John W. Thompson"
+          ]
+        },
+        {
+          "id": "avarra-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-10-06",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://avarra.ai/blog/seriesa",
+          "note": "Avarra company release, 6 Oct 2026 (datelined San Mateo): 'Avarra today announced a $17 million Series A' and 'The round is led by Duration Ventures, with participation from Lightspeed Venture Partners, Draper Associates, the GTMfund, Alumni Ventures, and strategic investment from Zoom.' Zoom is encoded as a participant (strategic investment), not a lead. 'GTMfund' is spelled as in this release (the 2024 release wrote 'GTM Fund' for the same investor).",
+          "lead_investors": [
+            "Duration Ventures"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Draper Associates",
+            "GTMfund",
+            "Alumni Ventures",
+            "Zoom"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023 — 'Founded in 2023, Avarra is an enterprise avatar and AI-simulation company' (PR Newswire release)",
+          "source": "https://www.prnewswire.com/news-releases/avarra-exits-stealth-announces-8m-seed-funding-and-general-availability-of-industrys-first-ai-avatar-based-enterprise-application-302266650.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David Knight (Co-Founder & CEO), Matt Huang (Co-Founder, Head of Product), Scot McIntosh (Co-founder, Head of Engineering) and Chris Iezzoni (Co-founder, Head of AI) — the company's own About page lists all four co-founders; the corpus listed only the first three.",
+          "source": "https://avarra.ai/about",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Mateo, California, USA",
+          "source": "https://www.prnewswire.com/news-releases/avarra-exits-stealth-announces-8m-seed-funding-and-general-availability-of-industrys-first-ai-avatar-based-enterprise-application-302266650.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AI avatar platform for go-to-market teams: interactive 3D AI-avatar simulations trained on web-meeting transcripts and playbooks that simulate customer sales calls for training, coaching and readiness, running natively on Zoom",
+          "source": "https://www.prnewswire.com/news-releases/avarra-exits-stealth-announces-8m-seed-funding-and-general-availability-of-industrys-first-ai-avatar-based-enterprise-application-302266650.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private / operating; exited stealth with general availability on 3 Oct 2024 and expanded from sales-training simulations into a full avatar platform for GTM teams in Oct 2026",
+          "source": "https://avarra.ai/blog/seriesa",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Disclosed funding totals $25 million across the two fetched, attested rounds: $8M seed (Oct 2024) and $17M Series A (Oct 2026). No other rounds were attested by fetched non-database sources; database '$25M total raised' labels agree arithmetically but are not the basis for this note.",
+          "source": "https://avarra.ai/blog/seriesa",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Aven is a consumer fintech company whose flagship Aven Home Card is a credit card backed by a home equity line of credit, giving homeowners lower-cost access to capital than unsecured credit cards. The company, legally Aven Financial / Aven Holdings, has since expanded into other asset-backed credit products, and its Series D was led by Khosla Ventures and General Catalyst.",
@@ -97659,9 +98551,95 @@
       ],
       "hq_country": "United States",
       "name": "Aven",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://aven.com/"
+      "website": "https://aven.com/",
+      "funding_rounds": [
+        {
+          "id": "aven-series-d-2024",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2024-07-17",
+          "amount": 142000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20240717039124/en/Aven-Reaches-Unicorn-Status-with-$142-Million-Series-D-Investment-to-Bring-the-Worlds-First-Home-Equity-backed-Credit-Card-to-Homeowners-in-All-50-States",
+          "note": "Aven release via BusinessWire, 17 Jul 2024: the company 'today announced a $142 million series D round of funding led by Khosla Ventures and General Catalyst, with participation from existing investors including Caffeinated Capital, Electric Capital, Founders Fund, and The General Partnership.' The release's 'unicorn status' refers to a ~$1B valuation — a valuation, not encoded as a round amount.",
+          "lead_investors": [
+            "Khosla Ventures",
+            "General Catalyst"
+          ],
+          "participants": [
+            "Caffeinated Capital",
+            "Electric Capital",
+            "Founders Fund",
+            "The General Partnership"
+          ]
+        },
+        {
+          "id": "aven-series-e-2025",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2025-09-09",
+          "amount": 110000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250909640903/en/Aven-Raises-%24110M-Series-E-at-a-%242.2B-Valuation-to-Build-Americas-First-Machine-Banking-Platform-for-Homeowners",
+          "note": "Aven release via BusinessWire, 9 Sep 2025: the company 'today announced a $110 million Series E financing at a $2.2 billion post-money valuation… The round was led by Khosla Ventures, with participation from existing investors General Catalyst, Caffeinated Capital, GIC, Electric Capital, and Founders Fund.' The $2.2B is a post-money valuation, not a round amount.",
+          "lead_investors": [
+            "Khosla Ventures"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Caffeinated Capital",
+            "GIC",
+            "Electric Capital",
+            "Founders Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019 — 'Aven was founded in 2019' (BusinessWire Series D release)",
+          "source": "https://www.businesswire.com/news/home/20240717039124/en/Aven-Reaches-Unicorn-Status-with-$142-Million-Series-D-Investment-to-Bring-the-Worlds-First-Home-Equity-backed-Credit-Card-to-Homeowners-in-All-50-States",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sadi Khan, Collin Wikman and Murtada Shah — former product, design and engineering executives at Facebook and Square",
+          "source": "https://www.businesswire.com/news/home/20240717039124/en/Aven-Reaches-Unicorn-Status-with-$142-Million-Series-D-Investment-to-Bring-the-Worlds-First-Home-Equity-backed-Credit-Card-to-Homeowners-in-All-50-States",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, USA (BusinessWire dateline on both fetched releases)",
+          "source": "https://www.businesswire.com/news/home/20250909640903/en/Aven-Raises-%24110M-Series-E-at-a-%242.2B-Valuation-to-Build-Americas-First-Machine-Banking-Platform-for-Homeowners",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Aven Home Card — a credit card backed by a home-equity line of credit (HELOC), first launched in California in 2022; over $1.5B in credit lines issued by Jul 2024 and over $3B by Sep 2025",
+          "source": "https://www.businesswire.com/news/home/20240717039124/en/Aven-Reaches-Unicorn-Status-with-$142-Million-Series-D-Investment-to-Bring-the-Worlds-First-Home-Equity-backed-Credit-Card-to-Homeowners-in-All-50-States",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private / operating; reached unicorn status at the Series D (Jul 2024) and a $2.2B post-money valuation at the Series E (Sep 2025); expanding into mortgage refinancing. No legal-name fact is encoded: the corpus's 'Aven Financial / Aven Holdings' was not stated by any fetched source in this pass.",
+          "source": "https://www.businesswire.com/news/home/20250909640903/en/Aven-Raises-%24110M-Series-E-at-a-%242.2B-Valuation-to-Build-Americas-First-Machine-Banking-Platform-for-Homeowners",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only two rounds are attested by fetched non-database sources: the $142M Series D (Jul 2024) and the $110M Series E (Sep 2025), totalling $252M in disclosed equity from those releases. Khosla Ventures states it first invested in Aven in 2020, evidencing earlier rounds (the company was in stealth until its 2022 product launch) whose stage and amount appear only in database/cap-table aggregators with conflicting figures and are therefore not encoded. Aven Visa cards are issued by Coastal Community Bank (Member FDIC, NMLS #462289). An Oct 2026 $304.2M HELOC-backed securities offering is a securitisation/debt capital-markets transaction, not an equity round, and is not encoded.",
+          "source": "https://www.businesswire.com/news/home/20250909640903/en/Aven-Raises-%24110M-Series-E-at-a-%242.2B-Valuation-to-Build-Americas-First-Machine-Banking-Platform-for-Homeowners",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Aveni is a University of Edinburgh spinout building AI purpose-built for UK financial services, using natural language processing to analyse customer interactions in real time. Its products help banks, wealth managers and financial advice firms monitor compliance and conduct risk and automate adviser workflows, and it has since extended the same assurance approach to AI agents. It is headquartered in Edinburgh.",
@@ -97707,9 +98685,146 @@
       "hq_city": "Edinburgh",
       "hq_country": "United Kingdom",
       "name": "Aveni",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
-      "website": "https://aveni.ai"
+      "website": "https://aveni.ai",
+      "funding_rounds": [
+        {
+          "id": "aveni-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-06-12",
+          "amount": 520000,
+          "currency": "GBP",
+          "source": "https://aveni.ai/blog/aveni-secures-500k-funding-led-by-tricapital/",
+          "note": "Aveni company release, 12 Jun 2020: 'Scottish fintech AVENI has secured seed investment of £520,000' and 'The investment, led by the TRICAPITAL angel syndicate', supported by the Scottish Investment Bank, Old College Capital and Wallace Equity. The Scottish Investment Bank is Scottish Enterprise's investment arm — a different entity from the Scottish National Investment Bank, which no fetched source shows investing in Aveni.",
+          "lead_investors": [
+            "TRICAPITAL"
+          ],
+          "participants": [
+            "Scottish Investment Bank",
+            "Old College Capital",
+            "Wallace Equity"
+          ]
+        },
+        {
+          "id": "aveni-funding-round-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-06-21",
+          "amount": 1100000,
+          "currency": "GBP",
+          "source": "https://aveni.ai/blog/aveni-seals-funding/",
+          "note": "Aveni company release, 21 Jun 2021: 'Aveni has secured an investment of £1.1 million' and 'The investment, led by the TRICAPITAL Angel syndicate', with Scottish Enterprise's Growth Investments, Old College Capital and Wallace Equity. The release names no stage (TRICAPITAL calls it 'the second round of investment in Aveni that we have led'), so stage-undisclosed is encoded; it is not labelled a seed extension.",
+          "lead_investors": [
+            "TRICAPITAL Angel"
+          ],
+          "participants": [
+            "Scottish Enterprise's Growth Investments",
+            "Old College Capital",
+            "Wallace Equity"
+          ]
+        },
+        {
+          "id": "aveni-funding-round-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-06-21",
+          "amount": 2750000,
+          "currency": "GBP",
+          "source": "https://aveni.ai/blog/aveni-secures-investment/",
+          "note": "Aveni company release, 21 Jun 2022: 'we've secured an investment of £2.75 million to deliver the expansion of our Aveni Detect platform' and 'The funding round was led by The TRICAPITAL Syndicate LLP and Par Equity supported by Scottish Enterprise.' No stage is named; TRICAPITAL's remark about having nurtured the business 'from seed to pre-Series A' describes the company's journey, not this round's stage, so no Pre-Seed stage is encoded.",
+          "lead_investors": [
+            "The TRICAPITAL Syndicate LLP",
+            "Par Equity"
+          ],
+          "participants": [
+            "Scottish Enterprise"
+          ]
+        },
+        {
+          "id": "aveni-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-07-29",
+          "amount": 11000000,
+          "currency": "GBP",
+          "source": "https://aveni.ai/blog/aveni-secures-11m-investment-to-drive-ai-revolution-in-financial-services/",
+          "note": "Aveni company release (announcement dated Edinburgh, 29 Jul 2024; blog posted 3 Aug 2024): Aveni 'has announced one of the largest Series A investments in a Scottish business this year, amounting to £11 million. The investment is led by Puma Private Equity', with Lloyds Banking Group and Nationwide joining and 'Existing investors ParEquity and Scottish Enterprise also participated in the round.' The announcement date inside the release is encoded.",
+          "lead_investors": [
+            "Puma Private Equity"
+          ],
+          "participants": [
+            "Lloyds Banking Group",
+            "Nationwide",
+            "Par Equity",
+            "Scottish Enterprise"
+          ]
+        },
+        {
+          "id": "aveni-funding-round-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-06-04",
+          "amount": 12000000,
+          "currency": "GBP",
+          "source": "https://aveni.ai/blog/aveni-extends-market-leading-wealth-and-compliance-platform-into-consumer-agentic-ai-for-financial-services/",
+          "note": "Aveni company release, 4 Jun 2026 (datelined Edinburgh): the company 'today announced a £12 million funding round led by PXN Ventures… and supported by existing investors Puma Growth Partners, Lloyds Banking Group, Nationwide and Scottish Enterprise.' The release names no stage, so stage-undisclosed is encoded; a secondary 'Series B' label is excluded. PXN Ventures was formed from Praetura and Par Equity; 'Puma Growth Partners' is spelled as in this release (the 2024 lead was 'Puma Private Equity').",
+          "lead_investors": [
+            "PXN Ventures"
+          ],
+          "participants": [
+            "Puma Growth Partners",
+            "Lloyds Banking Group",
+            "Nationwide",
+            "Scottish Enterprise"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018 (founded as Hatch AI, supported by Edinburgh Innovations, the University of Edinburgh's commercialisation service)",
+          "source": "https://aveni.ai/blog/aveni-secures-500k-funding-led-by-tricapital/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Joseph Twigg (CEO) and Jamie Hunter (COO & Co-Founder); co-founder and Chief Scientist Prof. Alexandra (Lexi) Birch, Professor of Natural Language Processing, University of Edinburgh",
+          "source": "https://aveni.ai/blog/aveni-extends-market-leading-wealth-and-compliance-platform-into-consumer-agentic-ai-for-financial-services/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Edinburgh, Scotland, UK (post-Series A FinLLM team based at the Edinburgh Futures Institute)",
+          "source": "https://aveni.ai/blog/aveni-secures-11m-investment-to-drive-ai-revolution-in-financial-services/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AI platform purpose-built for regulated UK financial services: Aveni Detect (AI compliance/quality-assurance monitoring of customer interactions), Aveni Assist (adviser productivity) and FinLLM, a financial-services-specific large language model developed with Lloyds Banking Group and Nationwide; extended in 2026 to the Unified Assurance Platform with Agent Assure/Agent Approve",
+          "source": "https://aveni.ai/blog/aveni-extends-market-leading-wealth-and-compliance-platform-into-consumer-agentic-ai-for-financial-services/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private / operating; University of Edinburgh spinout; participant in the FCA Supercharged Sandbox programme",
+          "source": "https://aveni.ai/blog/aveni-extends-market-leading-wealth-and-compliance-platform-into-consumer-agentic-ai-for-financial-services/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested rounds total £27.37 million (£0.52M seed 2020 + £1.1M 2021 + £2.75M 2022 + £11M Series A 2024 + £12M 2026), all GBP. Lloyds Banking Group first invested at the 2024 Series A — it is not an investor in the earlier rounds. No fetched source shows the Scottish National Investment Bank investing in Aveni; the 2020 seed was supported by the Scottish Investment Bank (Scottish Enterprise's arm), a different entity.",
+          "source": "https://aveni.ai/blog/aveni-secures-11m-investment-to-drive-ai-revolution-in-financial-services/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Aventus is a London-based B2B insurtech company whose modular Insurance Operating System lets insurers, MGAs and brokers build, distribute and administer insurance products through APIs, with low-code product building and automated quote-and-bind. The platform was originally created for the MGA Homelyfe before being sold B2B under the Aventus brand. Outward VC and Notion Capital co-led its £2.6m seed round in 2020.",
@@ -97733,9 +98848,73 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Aventus (Aventus Platform)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://outwardvc.com/portfolio/",
-      "website": "https://www.aventusplatform.com"
+      "website": "https://www.aventusplatform.com",
+      "funding_rounds": [
+        {
+          "id": "aventus-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-02-27",
+          "amount": 2600000,
+          "currency": "GBP",
+          "source": "https://www.business-money.com/announcements/aventus-receives-2-6m-funding/",
+          "note": "Business Money, 27 Feb 2020: Aventus 'has closed a £2.6m investment led by Outward VC and Notion Capital with participation from TriplePoint and Downing Ventures.' The article itself does not use the word 'seed'; the stage comes from lead investor Outward VC's own fetched release: 'Outward VC co-led the £2.6m seed investment round alongside Notion Capital'. 'TriplePoint' is spelled as in the source.",
+          "lead_investors": [
+            "Outward VC",
+            "Notion Capital"
+          ],
+          "participants": [
+            "TriplePoint",
+            "Downing Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018 — a launch-year inference from a single fetched quote (Sam White 'has been involved with Aventus since its launch in 2018'), flagged as such; the remaining facts stand without it.",
+          "source": "https://www.business-money.com/announcements/aventus-receives-2-6m-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Peter Goodman, co-founder and CEO of both Homelyfe and Aventus",
+          "source": "https://www.business-money.com/announcements/aventus-receives-2-6m-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom ('the London-based B2B insurtech business')",
+          "source": "https://www.business-money.com/announcements/aventus-receives-2-6m-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Modular Insurance Operating System for insurers, MGAs and brokers — originally created for MGA Homelyfe — letting insurers create policies and automatically quote and bind in under a minute, combining policy administration and CRM",
+          "source": "https://www.business-money.com/announcements/aventus-receives-2-6m-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private / operating B2B insurtech as at the Feb 2020 seed announcement",
+          "source": "https://www.business-money.com/announcements/aventus-receives-2-6m-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only one round is attested by fetched non-database sources: the £2.6M seed (Feb 2020). No later equity round was verified from a fetched primary/trade source. In Mar 2020 Homelyfe (the B2C brand built on Aventus) was sold to Freedom Services Group for an undisclosed sum, leaving Goodman to focus on Aventus — that was a sale of Homelyfe, not an acquisition of Aventus; database entries conflating the two (and an unrelated Australian ASX 'Aventus' property entity) are excluded.",
+          "source": "https://www.business-money.com/announcements/aventus-receives-2-6m-funding/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avere Systems was a Pittsburgh-based data storage and data management company whose FXT filers and file-system caching technology accelerated access to data across cloud, hybrid and on-premises environments. Backed by investors including Menlo Ventures, Norwest, Tenaya Capital and Lightspeed Venture Partners, it was acquired by Microsoft in January 2018 and folded into the Azure business.",
@@ -97761,8 +98940,140 @@
       "hq_city": "Pittsburgh",
       "hq_country": "United States",
       "name": "Avere Systems",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "avere-series-a-2009",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2009-09-14",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://tollbit.theregister.com/2009/09/14/avere_funding/",
+          "note": "The Register, 14 Sep 2009: 'Avere… has gained $15m in Series A funding' and 'The funding comes from Menlo Ventures and Norwest Venture Partners.' VentureBeat corroborates the leads: 'The funding was led by Norwest and Menlo Ventures', calling it a 'first round of funding'. No participants beyond the two leads are named in fetched sources. The publication date is encoded as the announcement date; Wikipedia's 'December 2008' dating is contradicted by this contemporaneous coverage and is not used.",
+          "lead_investors": [
+            "Menlo Ventures",
+            "Norwest Venture Partners"
+          ]
+        },
+        {
+          "id": "avere-series-b-2010",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2010-08-06",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/avere-closes-17-million-series-b-funding-round-100110414.html",
+          "note": "Avere release via PR Newswire, 6 Aug 2010 (datelined Pittsburgh): 'investors have contributed an additional $17 million in funding bringing total investment in the company to $32 million… Led by Tenaya Capital, the Series B funding round also includes original investors Menlo Ventures and Norwest Venture Partners.'",
+          "lead_investors": [
+            "Tenaya Capital"
+          ],
+          "participants": [
+            "Menlo Ventures",
+            "Norwest Venture Partners"
+          ]
+        },
+        {
+          "id": "avere-series-c-2012",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-07-01",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.storagenewsletter.com/2012/07/12/20-million-in-series-c-funding-avere/",
+          "note": "Avere release via StorageNewsletter, Jul 2012: 'Avere Systems, Inc. has received an additional $20 million in funding bringing the total amount invested in the company to $52 million. The Series C funding round was led by Lightspeed Venture Partners and also includes previous investors Menlo Ventures, Norwest Venture Partners and Tenaya Capital.' Month precision (release copy dated 12 Jul 2012; TechCrunch reported it 13 Jul 2012, but no single announcement day is attested in the release text), encoded as the 1st.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Menlo Ventures",
+            "Norwest Venture Partners",
+            "Tenaya Capital"
+          ]
+        },
+        {
+          "id": "avere-series-d-2014",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2014-07-10",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2014/07/10/1229608/0/en/Avere-Systems-Cracks-the-Code-for-Hybrid-Cloud-Storage-Raises-20-Million-to-Accelerate-Growth.html",
+          "note": "Avere release via GlobeNewswire (Marketwired), 10 Jul 2014: the company 'announced that it raised an additional $20 million in venture financing, bringing the total amount invested in the company to $72 million. The Series D funding round was led by Western Digital Capital, with participation from previous investors Lightspeed Venture Partners, Menlo Ventures, Norwest Venture Partners and Tenaya Capital.'",
+          "lead_investors": [
+            "Western Digital Capital"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Menlo Ventures",
+            "Norwest Venture Partners",
+            "Tenaya Capital"
+          ]
+        },
+        {
+          "id": "avere-series-e-2017",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2017-03-21",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://neuralytix.com/archives/avere-systems-closes-14-million-series-e-to-expand-cloud-offerings/",
+          "note": "Avere release, 21 Mar 2017 (datelined Pittsburgh): 'Avere Systems today announced the close of a $14 million Series E funding with participation from existing investors Menlo Ventures, Norwest Venture Partners, Lightspeed Venture Partners, Tenaya Capital and Western Digital Capital and new investor Google Inc. The new investment brings Avere's total funds raised to $97 million.' No lead is named in any fetched source, so all investors are participants; Google's participation was a direct investment by Google Inc., not via GV/CapitalG. The Register's later $27M figure for this round is rejected — see the funding-note fact.",
+          "participants": [
+            "Google Inc.",
+            "Menlo Ventures",
+            "Norwest Venture Partners",
+            "Lightspeed Venture Partners",
+            "Tenaya Capital",
+            "Western Digital Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2008 (Pittsburgh)",
+          "source": "https://venturebeat.com/technology/hybrid-cloud-storage-company-avere-systems-raises-14-million-from-google-western-digital-others",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ronald Bianchini Jr. (co-founder, president & CEO), Michael L. Kazar (CTO) and Dan Nydick (VP Engineering) — previously founders of Spinnaker Networks",
+          "source": "https://venturebeat.com/business/avere-systems-raises-15m-to-build-cheaper-more-powerful-enterprise-storage",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Pittsburgh, Pennsylvania, USA",
+          "source": "https://www.prnewswire.com/news-releases/avere-closes-17-million-series-b-funding-round-100110414.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "FXT Series Edge filers / Demand-Driven Storage: high-performance NFS and SMB file-based storage using file-system and caching technologies to accelerate NAS and hybrid-cloud workloads",
+          "source": "https://blogs.microsoft.com/blog/2018/01/03/microsoft-to-acquire-avere-systems-accelerating-high-performance-computing-innovation-for-media-and-entertainment-industry-and-beyond/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Microsoft: agreement signed 3 Jan 2018 and acquisition completed 1 Feb 2018 (per Microsoft's update to its announcement); financial terms not disclosed",
+          "source": "https://blogs.microsoft.com/blog/2018/01/03/microsoft-to-acquire-avere-systems-accelerating-high-performance-computing-innovation-for-media-and-entertainment-industry-and-beyond/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested rounds A–E total $86 million ($15M + $17M + $20M + $20M + $14M). The company's own Series E release states 'total funds raised to $97 million', which does not reconcile with the $86M sum of the five attested rounds (or with the $72M cumulative stated at Series D plus $14M); the $97M cumulative is carried here as a company-stated figure only, not as a round. The Register's 28 Mar 2017 claim that the Series E grew to $27M is rejected: it is a single-source follow-up, arithmetically inconsistent with the stated totals, and later fetched acquisition coverage (TechCrunch/GeekWire, Jan 2018) still describes the round as a '$14 million Series E'.",
+          "source": "https://neuralytix.com/archives/avere-systems-closes-14-million-series-e-to-expand-cloud-offerings/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "AVES Reality is a German deep-tech company that uses AI and computer-graphics algorithms to automatically reconstruct satellite and aerial imagery into simulation-ready 3D digital twins of cities, road networks and terrain. Its georeferenced 3D worlds are used for simulation, training and validation, including for automated driving and autonomous systems. Bayern Kapital is an investor.",
@@ -97784,9 +99095,98 @@
       "hq_city": "Garmisch-Partenkirchen",
       "hq_country": "Germany",
       "name": "AVES Reality",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.bayernkapital.de/en/portfolio/portfolio-overview/aves-reality/",
-      "website": "https://avesreality.com"
+      "website": "https://avesreality.com",
+      "funding_rounds": [
+        {
+          "id": "aves-reality-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-04-25",
+          "amount_text": "Undisclosed",
+          "source": "https://avesreality.com/aves-reality-secures-pre-seed-funding-round/",
+          "note": "AVES Reality company release, 25 Apr 2024: the company announced 'the successful closure of our pre-seed funding round. The funding round was led by esteemed investors including FTTF, Bayern Kapital, and CADFEM International AG'. The amount is undisclosed, so no amount is encoded. Lead attribution is narrowed to FTTF only on the corroborating Startbase report: 'The funds from the pre-seed financing round led by the Fraunhofer Technology Transfer Fund (FTTF)'; Startbase (2 May 2024) also identifies this round as the first investment of the new Bayern Kapital Innovation Fund ERDF II. Bayern Kapital and CADFEM are therefore participants, not co-leads.",
+          "lead_investors": [
+            "Fraunhofer Technologie-Transfer Fonds (FTTF)"
+          ],
+          "participants": [
+            "Bayern Kapital",
+            "CADFEM International AG"
+          ]
+        },
+        {
+          "id": "aves-reality-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-01-14",
+          "amount": 2700000,
+          "currency": "EUR",
+          "source": "https://avesreality.com/aves-reality-raises-oversubscribed-seed-round/",
+          "note": "AVES Reality company release, 14 Jan 2026: the company 'has raised an oversubscribed €2.7 million seed round… The round was led by Matterwave Ventures with participation from new investors XISTA Science Ventures, xdeck, and Lightfield Equity, plus continued support from existing shareholders Bayern Kapital and Fraunhofer Technologie-Transfer Fonds (FTTF).'",
+          "lead_investors": [
+            "Matterwave Ventures"
+          ],
+          "participants": [
+            "XISTA Science Ventures",
+            "xdeck",
+            "Lightfield Equity",
+            "Bayern Kapital",
+            "Fraunhofer Technologie-Transfer Fonds (FTTF)"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022",
+          "source": "https://avesreality.com/aves-reality-raises-oversubscribed-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Florian Albert, Severin Knebel and Matthias Heger",
+          "source": "https://www.startbase.com/news/bayern-kapital-innovationsfonds-efre-ii-neue-investition-fuer-aves-reality-in-garmisch-partenkirchen/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Garmisch-Partenkirchen, Germany",
+          "source": "https://avesreality.com/aves-reality-raises-oversubscribed-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "AVES Reality GmbH",
+          "source": "https://www.startbase.com/news/bayern-kapital-innovationsfonds-efre-ii-neue-investition-fuer-aves-reality-in-garmisch-partenkirchen/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AVES Launcher — platform that automatically transforms satellite and aerial data into accurate, physics-aware, simulation-ready 3D digital twins ('enables their customers to generate simulation-ready maps of any desired operational area in minutes instead of months')",
+          "source": "https://avesreality.com/aves-reality-raises-oversubscribed-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating private deep-tech company; the seed release states it works with major automotive OEMs and with NVIDIA on a Cosmos Reason reference workflow",
+          "source": "https://avesreality.com/aves-reality-raises-oversubscribed-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Before the Jan 2026 seed round the company had raised only €700,000 in total — the 2024 pre-seed and any other early capital together totalled ~€700k; this cumulative figure is NOT the pre-seed round amount, which remains undisclosed: 'they've built a functional platform and secured substantial contracts with only €700,000 raised to date' (Matterwave, seed lead investor, 16 Jan 2026). Database totals (CB Insights '$3.15M total raised', Tracxn) are excluded.",
+          "source": "https://www.matterwave.vc/blog/the-world-reimagined-the-foundation-for-physical-ai---why-we-invested-in-aves-reality",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avi Medical is a Munich-based primary-care provider that runs a network of modern general practices across Germany, combining in-person care with a patient app for booking, video consultations, prescriptions and health records. Its hybrid model aims to digitise the general practice while keeping personal doctor-patient contact central. Balderton Capital led its €50m Series B in 2022.",
@@ -97841,9 +99241,107 @@
       "hq_city": "Munich",
       "hq_country": "Germany",
       "name": "Avi Medical",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.balderton.com/companies/",
-      "website": "https://avimedical.com"
+      "website": "https://avimedical.com",
+      "funding_rounds": [
+        {
+          "id": "avi-medical-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-06-07",
+          "amount": 28500000,
+          "currency": "EUR",
+          "source": "https://tech.eu/2021/06/07/munichs-digital-healthcare-startup-avi-medical-raises-e28-5-million-in-series-a-financing",
+          "note": "Tech.eu, 7 Jun 2021: Avi Medical 'has raised €28.5 million in a Series A round led by Heal Capital and Addition. The round also saw participation from existing investor Picus Capital, Vorwerk Ventures, ID Invest, 3VC, and Claret Capital Partners, as well as numerous business angels, including Daniel Dines (UiPath)'. Corroborated verbatim by the company's own press release (via Life-Sciences-Europe). Other unnamed angels named in the source only by their companies are not encoded as investors.",
+          "lead_investors": [
+            "Heal Capital",
+            "Addition"
+          ],
+          "participants": [
+            "Picus Capital",
+            "Vorwerk Ventures",
+            "ID Invest",
+            "3VC",
+            "Claret Capital Partners",
+            "Daniel Dines"
+          ]
+        },
+        {
+          "id": "avi-medical-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-04-06",
+          "amount": 50000000,
+          "currency": "EUR",
+          "source": "https://tech.eu/2022/04/06/rewriting-the-rulebook-of-doctor-appointments-munich-startup-gets-eur50-million-shot",
+          "note": "Tech.eu, 6 Apr 2022: Avi Medical 'has now wrapped up €50 million in a Series B funding. The round was led by Balderton Capital and saw the participation of existing investors, including… Heal Capital and… Addition, alongside Picus Capital, Vorwerk Ventures, Eurazeo and 3VC. UiPath founder Daniel Dines and Forward founder Adrian Auon also participated.' Corroborated by Balderton's own release of the same date. 'Adrian Auon' is spelled as in both fetched sources.",
+          "lead_investors": [
+            "Balderton Capital"
+          ],
+          "participants": [
+            "Heal Capital",
+            "Addition",
+            "Picus Capital",
+            "Vorwerk Ventures",
+            "Eurazeo",
+            "3VC",
+            "Daniel Dines",
+            "Adrian Auon"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020 (launched January 2020 in Munich)",
+          "source": "https://www.life-sciences-europe.com/news/avi-medical-series-led-gmbh-group-2021-germany-2001-119970.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vlad Lata, Christoph Baumeister and Julian Kley — the corpus listed only Lata and Baumeister; every fetched source names all three.",
+          "source": "https://tech.eu/2021/06/07/munichs-digital-healthcare-startup-avi-medical-raises-e28-5-million-in-series-a-financing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Munich, Germany",
+          "source": "https://tech.eu/2021/06/07/munichs-digital-healthcare-startup-avi-medical-raises-e28-5-million-in-series-a-financing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Avi Medical GmbH",
+          "source": "https://www.life-sciences-europe.com/news/avi-medical-series-led-gmbh-group-2021-germany-2001-119970.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Network of technology-enabled primary-care (GP) practices in Germany combined with telemedicine and a patient app — 'uses data-driven medicine to provide patients and healthcare workers with a streamlined, more modern experience'",
+          "source": "https://tech.eu/2021/06/07/munichs-digital-healthcare-startup-avi-medical-raises-e28-5-million-in-series-a-financing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; at the Series B it served 20,000 patients across four German cities and planned expansion from eight to at least 100 clinics across Germany by 2024",
+          "source": "https://www.balderton.com/news/avi-medical-raises-e50m-to-put-preventative-healthcare-and-digital-integration-at-heart-of-its-service/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Cumulative totals are not rounds: Tech.eu reported 'To date, the firm has raised €38.5 million' at the Series A (implying ~€10M of earlier capital for which no fetched non-database source names a discrete round — database seed entries are excluded) and 'The new round brings the total raised by Avi Medical to over €80 million' at the Series B. Tech.eu's Series B article says the Series A was 'in March last year', contradicted by its own dated Series A article and the company press release (7 Jun 2021); June 2021 is used.",
+          "source": "https://tech.eu/2022/04/06/rewriting-the-rulebook-of-doctor-appointments-munich-startup-gets-eur50-million-shot",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Avi Networks provided software-defined application delivery services for data centres and clouds, including load balancing, application analytics, security and a web application firewall through its Avi Vantage Platform. VMware acquired the company in 2019, folding its technology into VMware's networking and security portfolio including NSX.",
@@ -97902,8 +99400,112 @@
       "hq_city": "Santa Clara",
       "hq_country": "United States",
       "name": "Avi Networks",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "avi-networks-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 12200000,
+          "currency": "USD",
+          "source": "https://www.sdxcentral.com/news/avi-networks-emerges-with-a-virtual-adc-and-a-33m-war-chest/",
+          "note": "SDxCentral (Dec 2014 stealth-exit report): 'Greylock Partners and Lightspeed Venture Partners joined the latest funding round after co-leading a previously undisclosed $12.2 million Series A in 2012.' Corroborated by Global Venturing: 'disclosing a $12.2m series A round obtained in 2012 from Greylock Partners and Lightspeed'. Only the year 2012 is attested in fetched non-database sources, so no announced date is encoded.",
+          "lead_investors": [
+            "Greylock Partners",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "avi-networks-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-08-01",
+          "amount": 20800000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2019/06/14/avi-networks-its-way-to-vmware-acquisition/",
+          "note": "Global Venturing: 'It also secured $20.8m in a series B round led by Menlo, with participation from Greylock and Lightspeed, in 2014.' SDxCentral corroborates that the Series B 'closed in August of this year [2014] and brought Avi's total funding to $33 million'. Month precision, encoded as the 1st.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "Greylock Partners",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "avi-networks-series-c-2016",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount_text": "Undisclosed",
+          "source": "https://www.lightreading.com/it-infrastructure/avi-bridges-the-enterprise-multi-cloud",
+          "note": "Light Reading, 28 Sep 2016: 'Founded in 2012, Avi raised about $50 million from three rounds of funding, with investors including Greylock Partners, Lightspeed Venture Partners, Menlo Ventures and DAG Ventures Management' — attesting a third round (adding DAG Ventures, which was in neither the Series A nor B) by Sep 2016. Global Venturing confirms only: 'Avi Networks has not revealed details about its series C round.' No fetched non-database source attests the amount or an exact date, so the amount is undisclosed and only the year 2016 is attested (no announced date encoded). The arithmetic inference $115M − $60M − $33M = $22M is NOT encoded: it is derived, not attested, and conflicts with Light Reading's contemporaneous 'about $50 million from three rounds' (which implies ~$17M).",
+          "participants": [
+            "DAG Ventures"
+          ]
+        },
+        {
+          "id": "avi-networks-series-d-2018",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2018-06-06",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://www.lightreading.com/network-technology/avi-lands-60-million-funding",
+          "note": "Avi Networks release via Light Reading, 6 Jun 2018: the company 'today announced an investment from Cisco Investments along with DAG Ventures, Greylock Partners, Lightspeed Venture Partners, and Menlo Ventures for its oversubscribed $60 million round. This brings Avi's total funding to $115 million.' The release does not itself say 'Series D' or 'led by' — the Series D label comes from contemporaneous trade coverage (Global Venturing: 'contributed to a $60m series D round… alongside DAG Ventures, Lightspeed Venture Partners and Menlo Ventures'), and no lead is encoded because no fetched source says 'led by'. Global Venturing's statement that the round occurred 'in January 2018' is rejected against the release's own 6 Jun 2018 date.",
+          "participants": [
+            "Cisco Investments",
+            "DAG Ventures",
+            "Greylock Partners",
+            "Lightspeed Venture Partners",
+            "Menlo Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://www.lightreading.com/it-infrastructure/avi-bridges-the-enterprise-multi-cloud",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Umesh Mahajan, Ranga Rajagopalan and Murali Basavaiah (all former Cisco executives) — a fourth founder, Guru Chahal, appears in Wikipedia/database profiles but in none of the fetched trade sources, which name only these three, as does the corpus.",
+          "source": "https://www.crn.com/news/networking/300079301/former-cisco-execs-startup-avi-networks-aims-to-disrupt-app-delivery-market-with-game-changer-tech",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Santa Clara, California, USA (CRN: 'The Santa Clara, Calif.-based software startup'; SDxCentral places ~50 staff in Sunnyvale at launch)",
+          "source": "https://www.crn.com/news/networking/300079301/former-cisco-execs-startup-avi-networks-aims-to-disrupt-app-delivery-market-with-game-changer-tech",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Avi Vantage Platform — software-defined application delivery / load balancing: 'delivers automated application services with a Software Load Balancer, an Intelligent Web Application Firewall, and an Elastic Service Mesh for container-based applications' (launched as the Cloud Application Delivery Platform, CADP)",
+          "source": "https://www.lightreading.com/network-technology/avi-lands-60-million-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by VMware — intent announced 13 Jun 2019, acquisition closed in July 2019 ('VMware has closed the acquisition of Avi Networks and they are now officially part of the VMware family'); the product continued as VMware's standalone ADC / NSX Advanced Load Balancer. No acquisition price is encoded: no fetched primary source states one and VMware/TechCrunch reported terms undisclosed (a database $326M figure is excluded).",
+          "source": "https://blogs.vmware.com/networkvirtualization/2019/07/avi-networks-now-part-of-vmware.html/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total venture funding was $115 million across four rounds, per the company's own Series D release ('This brings Avi's total funding to $115 million'); the Series C amount was never disclosed in non-database sources, so the $115M total cannot be reconciled round-by-round from primary sources (12.2 + 20.8 + undisclosed + 60).",
+          "source": "https://www.lightreading.com/network-technology/avi-lands-60-million-funding",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Aviary Health, operated by Recora, Inc. and formerly known as Recora Health, helps health systems launch and scale virtual cardiac and pulmonary rehabilitation and care management programmes. Its platform combines AI-powered workflows and automation with expert clinical teams to deliver care to patients at home.",
@@ -97947,9 +99549,79 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Aviary Health",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://pear.vc/companies/",
-      "website": "https://www.aviaryhealth.com"
+      "website": "https://www.aviaryhealth.com",
+      "funding_rounds": [
+        {
+          "id": "aviary-health-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-03-21",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://rss.globenewswire.com/news-release/2022/03/21/2406753/0/en/Recora-Announces-20M-in-Series-A-Funding-and-Unveils-Cardiac-Recovery-Program-for-Health-Systems-Medical-Groups-and-Health-Plans.html",
+          "note": "Recora release via GlobeNewswire, 21 Mar 2022: 'NEW YORK, March 21, 2022 (GLOBE NEWSWIRE) -- Recora today emerged from stealth to announce $20M in Series A funding… The heavily oversubscribed round was led by SignalFire with participation from Valor Equity Partners and existing investor Pear VC.' Announced under the company's then-name Recora — the same legal entity (Recora, Inc.) that now operates the Aviary Health brand; the company's own current Aviary Health-branded version of the same release is at aviaryhealth.com/resources/series-a. PitchBook's 4 Jan 2022 date for this round is database-only and contradicted by this release.",
+          "lead_investors": [
+            "SignalFire"
+          ],
+          "participants": [
+            "Valor Equity Partners",
+            "Pear VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://f4.fund/startups/recora",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Abhishek Chandra (CEO and co-founder) — the only founder named in the fetched primary releases. Corpus co-founder Ed Wu could not be verified from any fetched primary or reputable source in this pass and is not encoded here; a third co-founder in aggregator profiles (Vivek Vishwanath) is likewise unattested.",
+          "source": "https://rss.globenewswire.com/news-release/2022/03/21/2406753/0/en/Recora-Announces-20M-in-Series-A-Funding-and-Unveils-Cardiac-Recovery-Program-for-Health-Systems-Medical-Groups-and-Health-Plans.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, USA",
+          "source": "https://f4.fund/startups/recora",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Recora, Inc. (operates the Aviary Health brand; formerly Recora Health)",
+          "source": "https://aviaryhealth.com/resources/series-a",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Cardiac Recovery Program — virtual cardiac rehabilitation and comprehensive care management for health systems, medical groups and health plans, including a Recora Recovery Kit, personalised program and multidisciplinary care team",
+          "source": "https://rss.globenewswire.com/news-release/2022/03/21/2406753/0/en/Recora-Announces-20M-in-Series-A-Funding-and-Unveils-Cardiac-Recovery-Program-for-Health-Systems-Medical-Groups-and-Health-Plans.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; since 7 Apr 2026 the care-services business has operated as Aviary Health, with Recora, Inc. as the corporate entity operating the brand, expanded into intensive cardiac rehab, pulmonary rehab and care management",
+          "source": "https://f4.fund/startups/recora",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total raised at the Series A announcement was $25 million (i.e. ~$5M of earlier capital, consistent with Pear VC being an 'existing investor' in the Series A); no discrete seed/pre-seed round is attested in any fetched primary or trade-press source, so none is encoded. The $25M cumulative rests on a secondary research profile (F4) rather than the release itself, which states no total — flagged in the research file. Database claims (Crunchbase '3 funding rounds', CB Insights investor lists) are excluded.",
+          "source": "https://f4.fund/startups/recora",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Aviate, built by ThumbsUp Labs, was an intelligent homescreen launcher for Android that reorganised a user's apps and surfaced information contextually based on time, location and activity. Yahoo acquired Aviate in January 2014, and Yahoo discontinued the launcher in 2018.",
@@ -97992,8 +99664,79 @@
       ],
       "hq_country": "United States",
       "name": "Aviate",
-      "reviewed_at": "2026-12-07",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "aviate-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-05-10",
+          "amount": 1800000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/05/10/market-for-apperating-systems-heats-up-as-highland-capital-andreesen-horowitz-others-put-1-8m-into-aviate-an-intelligent-homescreen-for-android/",
+          "note": "TechCrunch, 10 May 2013: 'Highland Capital, Andreessen Horowitz and others have invested $1.8 million into Aviate… The round also included participation from Freestyle Capital, Draper Associates, and other angels, most notably Dan Rose… and Keval Desai. The company actually closed on the funding in December, but is only announcing now.' The announced date (10 May 2013) is encoded, with the December 2012 close disclosed here. Stage conflict, disclosed: TechCrunch's July 2013 follow-up calls the same round 'seed funding' ('closed on $1.8 million in seed funding last December'), while its January 2014 acquisition coverage calls it a 'Series A'; Seed is encoded as the better-attested contemporaneous label. No source says 'led by', so no leads are encoded. Aviate also went through Stanford's StartX accelerator, but no fetched source attests an accelerator cheque, so no Accelerator round is encoded.",
+          "participants": [
+            "Highland Capital Partners",
+            "Andreessen Horowitz",
+            "Freestyle Capital",
+            "Draper Associates",
+            "Dan Rose",
+            "Keval Desai"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011 (ThumbsUp Labs founded November 2011)",
+          "source": "https://techcrunch.com/2013/05/10/market-for-apperating-systems-heats-up-as-highland-capital-andreesen-horowitz-others-put-1-8m-into-aviate-an-intelligent-homescreen-for-android/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Paul Montoy-Wilson, William Choi and Mark Daiss (TechCrunch names co-founder Mark Daiss, 'Will Choi' and Paul Montoy-Wilson, all ex-Google)",
+          "source": "https://techcrunch.com/2013/05/10/market-for-apperating-systems-heats-up-as-highland-capital-andreesen-horowitz-others-put-1-8m-into-aviate-an-intelligent-homescreen-for-android/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Palo Alto, California, USA ('Palo Alto-based ThumbsUp Labs')",
+          "source": "https://techcrunch.com/2013/05/10/market-for-apperating-systems-heats-up-as-highland-capital-andreesen-horowitz-others-put-1-8m-into-aviate-an-intelligent-homescreen-for-android/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "ThumbsUp Labs (the company behind Aviate)",
+          "source": "https://techcrunch.com/2013/05/10/market-for-apperating-systems-heats-up-as-highland-capital-andreesen-horowitz-others-put-1-8m-into-aviate-an-intelligent-homescreen-for-android/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Aviate — an intelligent homescreen/launcher for Android that auto-categorises apps into 'spaces' and surfaces information based on context (WiFi, GPS, accelerometer, time)",
+          "source": "https://techcrunch.com/2014/01/07/yahoo-announces-that-it-has-acquired-intelligent-homescreen-startup-aviate/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Yahoo, announced 7 Jan 2014 at CES; Yahoo discontinued the launcher ('After March 8, Aviate will not be updated, supported, or receive new updates to its Smart Stream', 2018), so the product is defunct",
+          "source": "https://www.androidauthority.com/yahoo-aviate-launcher-no-support-march-8-835138/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The $1.8M round was Aviate's only verified discrete round. TechCrunch reported from sources that Yahoo paid $80 million for Aviate — an acquisition price, not a funding round, and never officially disclosed; Yahoo's own announcement gave no financials. The $20M alternative acquisition-price rumour was noted and rejected within TechCrunch's own $80M article and is not encoded. Database claims of a second round and a seventh investor (InterWest Partners) are excluded.",
+          "source": "https://techcrunch.com/2014/01/09/aviate-80-million/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Aviatrix provides cloud networking and cloud network security software for enterprises operating across multiple public clouds. Its platform delivers advanced networking, security and operational visibility with the simplicity and automation of cloud.",
