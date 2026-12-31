@@ -19579,7 +19579,106 @@
       "hq_city": "Stockholm",
       "hq_country": "Sweden",
       "founded_year": 2011,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-30",
+      "funding_rounds": [
+        {
+          "id": "billogram-funding-2020",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-06-17",
+          "amount": 45000000,
+          "currency": "SEK",
+          "source": "https://www.billogram.com/news/fintechbolaget-billogram-tar-in-45-miljoner-i-ny-kapitalrunda",
+          "note": "Evidence note: Billogram's own news post (17 Jun 2020, fetched) announces it 'has raised 45 million SEK in new share issues', with investors 'current shareholders such as Wilgot AB (the Wilkne family), Inbox Capital and CNI' — no lead and no stage label are named, so none are encoded. Amount is kept in SEK as announced (45,000,000 SEK); no USD conversion is asserted. Database tables that attach stage labels or USD figures to Billogram's early rounds are excluded.",
+          "participants": [
+            "Wilgot AB",
+            "Inbox Capital",
+            "CNI"
+          ]
+        },
+        {
+          "id": "billogram-funding-2021",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-09-13",
+          "amount": 45000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/09/13/billogram-provider-of-a-payments-platform-specifically-for-recurring-billing-raises-45m/",
+          "note": "Evidence note: TechCrunch (13 Sep 2021, fetched) reports Billogram 'has closed a round of $45 million' and that 'the funding is coming from a single investor, Partech'; Partech's own post (fetched, 13 Sep 2021) confirms Billogram 'just closed a $45M round of funding' from Partech. JUDGEMENT CALL: no stage label is attested in either fetched source — the round is encoded stage-undisclosed/Unknown; database labels for this round (e.g. Tracxn/Dealroom 'Series B'/'Late VC') are database-only and are NOT used. Partech is encoded as lead as the round's sole investor.",
+          "lead_investors": [
+            "Partech"
+          ]
+        },
+        {
+          "id": "billogram-funding-2022",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-08-31",
+          "amount": 15000000,
+          "currency": "EUR",
+          "source": "https://tech.eu/2022/08/31/stockholm-based-billogram-scores-eur15-million-to-streamline-payment-and-invoicing-for-businesses",
+          "note": "Evidence note: Tech.eu (31 Aug 2022, fetched) reports Billogram 'has raised EUR 15 million in funding. The round was led by Swisscom Ventures, with participation from Partech, CNI Nordic and Inbox Capital'; Partech's post on the round (fetched) corroborates that Swisscom Ventures invested EUR 10M as part of the larger round and that existing owners Partech, CNI Nordic and Inbox Capital also backed it, and styles the company 'Billogram AB'. Amount is kept in EUR as announced; no stage label is attested in any fetched source, so the round is encoded stage-undisclosed/Unknown and database stage labels are not used.",
+          "lead_investors": [
+            "Swisscom Ventures"
+          ],
+          "participants": [
+            "Partech",
+            "CNI Nordic",
+            "Inbox Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011",
+          "source": "https://tech.eu/2022/08/31/stockholm-based-billogram-scores-eur15-million-to-streamline-payment-and-invoicing-for-businesses",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jonas Suijkerbuijk (co-founder and CEO) and Cesar Sangchi (co-founder)",
+          "source": "https://siliconcanals.com/billogram-raises-38-1m/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Stockholm, Sweden",
+          "source": "https://partechpartners.com/news/swisscom-ventures-joins-15-meur-investment-round-swedish-payment-platform-billogram",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Billogram — SaaS invoicing and recurring-payments platform for businesses with recurring revenue: invoice distribution, payments and reconciliation that automates payment processes and strengthens end-customer relationships (formerly Atlas Invoice)",
+          "source": "https://partechpartners.com/news/swisscom-ventures-joins-15-meur-investment-round-swedish-payment-platform-billogram",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Billogram AB",
+          "source": "https://partechpartners.com/news/swisscom-ventures-joins-15-meur-investment-round-swedish-payment-platform-billogram",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private; Stockholm-based, 150+ employees at the August 2022 round per Partech, expanding across Europe (DACH focus) after the 2021-2022 raises",
+          "source": "https://partechpartners.com/news/swisscom-ventures-joins-15-meur-investment-round-swedish-payment-platform-billogram",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Three verified rounds in three currencies, as announced: SEK 45M in new share issues (17 Jun 2020, existing shareholders Wilgot AB, Inbox Capital and CNI), $45M (13 Sep 2021, sole investor Partech) and EUR 15M (31 Aug 2022, led by Swisscom Ventures, which put in EUR 10M, with Partech, CNI Nordic and Inbox Capital participating). No fetched primary or trade source attaches a stage label (seed/Series A/B) to any of these rounds, so all three are encoded stage-undisclosed. EXCLUDED as database-only: Tracxn's $68.6M total over 8 rounds and its Series A/Series B round table, CB Insights' $72.74M total, and Dealroom's round/valuation table — none is relied on; earlier pre-2020 rounds attested only in those tables are not encoded.",
+          "source": "https://techcrunch.com/2021/09/13/billogram-provider-of-a-payments-platform-specifically-for-recurring-billing-raises-45m/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Biographer",
@@ -116338,17 +116437,193 @@
         }
       ],
       "name": "Biconomy",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://biconomy.io"
+      "website": "https://biconomy.io",
+      "funding_rounds": [
+        {
+          "id": "biconomy-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://yourstory.com/the-decrypting-story/blockchain-startup-biconomy-stripe-daaps",
+          "note": "Evidence note: YourStory profile (fetched) — Biconomy bootstrapped its early years, then 'raised a seed funding of $1.5 million led by research-led European VC Eden Block', with Fenbushi Capital, Binance, DACM, Outlier Ventures, Zee Prime Capital, Woodstock Capital, MiH Ventures and more participating. The Block (fetched, Jul 2021) confirms the $1.5M seed was an EQUITY round, distinguishing it from the later SAFT round. JUDGEMENT CALL: the seed date is OMITTED because fetched sources conflict — YourStory says late 2019/early 2020, Blockworks quotes the CEO placing it in Q4 2020, and The Block calls it raised 'earlier this year' (2021); no single date is attested consistently, so none is asserted.",
+          "lead_investors": [
+            "Eden Block"
+          ],
+          "participants": [
+            "Fenbushi Capital",
+            "Binance",
+            "DACM",
+            "Outlier Ventures",
+            "Zee Prime Capital",
+            "Woodstock Fund",
+            "MiH Ventures"
+          ]
+        },
+        {
+          "id": "biconomy-saft-private-2021",
+          "stage": "Private round (SAFT)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-07-28",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2021-07-28-blockchain-infrastructure-provider-biconomy-raises-9-million-saft-112770",
+          "note": "Evidence note: The Block (28 Jul 2021, fetched) — Biconomy 'has raised $9 million in a funding round. The funding was secured via a Simple Agreement for Future Tokens (SAFT) sale, Biconomy CEO Ahmed Al-Balaghi told The Block', co-led by DACM and Mechanism Capital; the SAFT funding brought total funding to $10.5M. Blockworks (fetched) reports the same $9M as a private funding round led by Mechanism Capital and DACM. JUDGEMENT CALLS (material, token-sale check as briefed): (1) this round IS a token-linked financing — a SAFT sale — but every fetched source frames Biconomy the COMPANY itself as the raiser/seller raising capital for its own team and roadmap, not a foundation selling treasury tokens, so under the pass standard it is encoded once as stage-undisclosed with the SAFT instrument flagged here (EH Beside-SAFE precedent), for the parent to confirm or drop; (2) database tables labelling this round 'Series A' are NOT followed — no fetched reputable source uses a series label.",
+          "lead_investors": [
+            "DACM",
+            "Mechanism Capital"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "CoinFund",
+            "True Ventures",
+            "Bain Capital Ventures",
+            "NFX",
+            "Proof Group",
+            "Ledgerprime",
+            "Huobi Innovation Labs",
+            "Primitive Ventures",
+            "GenBlock Capital",
+            "Rarestone Capital",
+            "Woodstock Fund",
+            "Eden Block",
+            "Zee Prime Capital"
+          ]
+        },
+        {
+          "id": "biconomy-strategic-2024",
+          "stage": "Funding round (strategic, stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-03-28",
+          "amount_text": "Undisclosed",
+          "source": "https://decrypt.co/223907/web3s-largest-account-abstraction-provider-biconomy-receives-strategic-investment-from-major-investors?amp=1",
+          "note": "Evidence note: Company release via Chainwire (Dubai, 28 Mar 2024, fetched on Decrypt) — Account Abstraction provider Biconomy 'has received strategic funding from leading web3 VCs Jump Capital, Borderless Capital, Consensys Ventures, Taisu Ventures, Manifold Trading, Side Door Ventures, and Blockchain Founders Fund', with angels Balaji Srinivasan and Jordi Alexander. JUDGEMENT CALLS: the release names no lead investor and discloses no amount, so none is recorded and all investors are participants; database labels of 'Series B' for this round are database-only and excluded.",
+          "participants": [
+            "Jump Capital",
+            "Borderless Capital",
+            "Consensys Ventures",
+            "Taisu Ventures",
+            "Manifold Trading",
+            "Side Door Ventures",
+            "Blockchain Founders Fund",
+            "Balaji Srinivasan",
+            "Jordi Alexander"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://yourstory.com/the-decrypting-story/blockchain-startup-biconomy-stripe-daaps",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aniket Jindal, Ahmed Al-Balaghi (CEO) and Sachin Tomar, who started Biconomy together in March 2019",
+          "source": "https://yourstory.com/the-decrypting-story/blockchain-startup-biconomy-stripe-daaps",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Singapore (YourStory describes Biconomy as Singapore-headquartered; its March 2024 company release is datelined Dubai, UAE, and database profiles split between the two — flagged in the research notes)",
+          "source": "https://yourstory.com/the-decrypting-story/blockchain-startup-biconomy-stripe-daaps",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Biconomy Web3 transaction and Account Abstraction infrastructure for developers — plug-and-play APIs/SDKs for gasless transactions (Gasless), paying gas in ERC-20 tokens (Forward), cross-chain transfers (Hyphen) and, later, its Account Abstraction SDK with Smart Accounts, Paymaster and Bundler services",
+          "source": "https://www.theblock.co/news/deals/2021-07-28-blockchain-infrastructure-provider-biconomy-raises-9-million-saft-112770",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — operating Web3 infrastructure company; its March 2024 release reported integration across 20 chains and more than 400 dApps, over 5 million users onboarded and partners including J.P. Morgan, Trust Wallet and Mercedes-Benz",
+          "source": "https://decrypt.co/223907/web3s-largest-account-abstraction-provider-biconomy-receives-strategic-investment-from-major-investors?amp=1",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified financing: a $1.5M equity Seed led by Eden Block (date unattested consistently in fetched sources) and a $9M private round on 28 Jul 2021 co-led by DACM and Mechanism Capital that was secured via a SAFT (Simple Agreement for Future Tokens) sale per the CEO's own account to The Block — $10.5M total at that point; plus an undisclosed strategic round on 28 Mar 2024 (Jump Capital, Borderless Capital, Consensys Ventures and others). EXCLUDED as a round: the $11.5M public sale of the BICO token on CoinList (14 Oct 2021, 12,500+ new token holders, per CoinTelegraph) — a public token sale whose selling entity (company vs foundation) is not attested in fetched sources; it takes cumulative reported proceeds to about $22M. Database 'Series A'/'Series B' labels for the 2021 and 2024 rounds are not followed. No legal name is recorded: it appears only in database profiles.",
+          "source": "https://cointelegraph.com/news/biconomy-raises-11-5m-through-coinlist-token-sale",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Big Distraction Co. (styled Big Distraction) is an independent game studio founded by former Fortnite and other AAA game developers. Its debut game is LORT, a one-to-eight-player cooperative fantasy action roguelite released in early access on Steam.",
       "founded_year": 2023,
       "founders": [],
       "name": "Big Distraction Co.",
-      "reviewed_at": "2026-12-07",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "big-distraction-seed-undisclosed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://nstartup.me/startups/318a75f7-4c30-4d3d-a178-043ae40c35ed",
+          "note": "Evidence note: The studio's nstartup profile (fetched) records under 2023: 'Big Distraction raised seed financing backed by 1Up Ventures; the amount was not disclosed.' Corroboration: GameDiscoverCo's newsletter (fetched) describes Big Distraction as a studio in 1UP Ventures' portfolio and notes VC funding enabled the studio's paid launch marketing. JUDGEMENT CALLS (material): (1) this is the weakest attestation in the pass — no company release, investor announcement or trade-press funding report was found despite specific searches; the round is encoded once as an undisclosed Seed on this attestation (EH BetterBank precedent) and flagged for the parent to confirm or drop; (2) 1Up Ventures is recorded as a participant, not a lead — the profile says only 'backed by', and 1Up states it does not act as lead investor; (3) no date is recorded — the profile places the financing under its 2023 heading with no announcement date attested.",
+          "participants": [
+            "1Up Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.digitaltrends.com/gaming/big-distraction-studio-announcement-lort/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Shak Khavarian and Zack Estep, who left Epic Games after roughly nine years each, where they led marketing and production on Fortnite",
+          "source": "https://nstartup.me/startups/318a75f7-4c30-4d3d-a178-043ae40c35ed",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Raleigh, North Carolina, United States (attested in the studio's nstartup profile; no fetched trade-press source states the city — flagged in the research notes)",
+          "source": "https://nstartup.me/startups/318a75f7-4c30-4d3d-a178-043ae40c35ed",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "LORT — a 1-8 player cooperative fantasy action roguelite in which players fight through procedurally generated runs against goblins and large bosses, stacking over a hundred power-ups; announced 27 May 2025 and launched into Steam Early Access on 21 Jan 2026",
+          "source": "https://www.digitaltrends.com/gaming/big-distraction-studio-announcement-lort/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — independent game studio of about ten people (veterans of DICE, Blizzard and MachineGames); LORT is in Steam Early Access — 281,000 units sold in its first days per GameDiscoverCo's founder interview — with a 1.0 release in development",
+          "source": "https://newsletter.gamediscover.co/p/how-lort-rode-the-chaos-to-a-top",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One attested financing: seed financing backed by 1Up Ventures, amount undisclosed, placed under 2023 in the studio's nstartup profile and corroborated by GameDiscoverCo's description of Big Distraction as a 1UP Ventures portfolio studio whose launch marketing was VC-funded. No company release, investor announcement or trade-press funding report attests this or any other round, and no amount or date is attested anywhere fetched — flagged as the pass's weakest attestation in the research notes. No legal name is recorded: no fetched non-database source attests one.",
+          "source": "https://nstartup.me/startups/318a75f7-4c30-4d3d-a178-043ae40c35ed",
+          "reviewed_at": "2026-12-30"
+        }
+      ],
+      "hq_city": "North Carolina",
+      "hq_country": "United States"
     },
     {
       "description": "Big Health is a digital therapeutics company that develops fully digital cognitive behavioural therapy (CBT) programmes for common mental health conditions. Its products include Sleepio for insomnia and Daylight for anxiety and worry, including FDA-cleared prescription versions SleepioRx and DaylightRx.",
@@ -116388,9 +116663,162 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Big Health",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.bighealth.com"
+      "website": "https://www.bighealth.com",
+      "funding_rounds": [
+        {
+          "id": "big-health-angel-2012",
+          "stage": "Angel round",
+          "stage_normalised": "Angel",
+          "amount": 515000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2020/06/23/big-health-to-grow-with-39m/",
+          "note": "Evidence note: Global Venturing (23 Jun 2020, fetched), reporting the Series B, records Big Health's earlier financing: 'The company had previously raised $515,000 from Sean Duffy, Peter Read and Gi Fernando in 2012'. JUDGEMENT CALLS: (1) the round is attested only inside this later fetched report, with a year (2012) but no date, so announced is omitted; (2) it is recorded as an angel round normalised to Seed; (3) Global Venturing's own 2016 report (search-indexed, not fetched) names a slightly different angel set — the fetched 2020 version is followed and the variance flagged in the research notes.",
+          "participants": [
+            "Sean Duffy",
+            "Peter Read",
+            "Gi Fernando"
+          ]
+        },
+        {
+          "id": "big-health-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-04-29",
+          "amount": 3300000,
+          "currency": "USD",
+          "source": "https://medcitynews.com/2014/04/big-health-gets-3-3m-bring-digital-sleep-coach-across-pond/",
+          "note": "Evidence note: MedCity News (29 Apr 2014, fetched) — Oxford sleep researcher Colin Espie and entrepreneur Peter Hames 'just closed a $3.3 million Series A round led by Index Ventures and Forward Partners'; Global Venturing (fetched) likewise calls it '$3.3m in series A capital in 2014 from Index Ventures and Forward Partners'. JUDGEMENT CALLS: (1) the MedCity publication date is recorded as the announced date (the round had just closed); (2) both investors are recorded as leads because the fetched source uses plural lead language.",
+          "lead_investors": [
+            "Index Ventures",
+            "Forward Partners"
+          ]
+        },
+        {
+          "id": "big-health-venture-round-2016",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2016-07-27",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2016/07/27/big-healthy-round/",
+          "note": "Evidence note: TechCrunch (27 Jul 2016, fetched) — Big Health 'has raised $12 million (GBP 9.15m) in new funding led by Octopus Ventures', with Kaiser Permanente Ventures, Index, Sean Duffy and JamJar Investments participating; the company's own announcement uses the same $12M figure and no series label. JUDGEMENT CALLS (material): (1) stage is recorded as undisclosed because neither the company announcement nor TechCrunch applies a series label (some secondary sources call it a Series B — not followed); (2) Crunchbase News' 2020 report (fetched) describes this raise as 'a $15 million Series A round' — a figure and label no contemporaneous fetched source supports; the contemporaneous $12M is recorded and the conflict flagged here and in the funding-note.",
+          "lead_investors": [
+            "Octopus Ventures"
+          ],
+          "participants": [
+            "Kaiser Permanente Ventures",
+            "Index Ventures",
+            "Sean Duffy",
+            "JamJar Investments"
+          ]
+        },
+        {
+          "id": "big-health-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-06-18",
+          "amount": 39000000,
+          "currency": "USD",
+          "source": "https://www.mobihealthnews.com/news/sleep-stress-app-maker-big-health-locks-39m-series-b-raise",
+          "note": "Evidence note: MobiHealthNews (18 Jun 2020, fetched) — 'Big Health, maker of digital health apps targeting poor sleep, worry and anxiety, has announced a $39 million Series B raise. Gilde Health and Morningside Ventures headlined the funding. Samsung NEXT also participated in the raise, as did prior backers Kaiser Permanente Ventures and Octopus Ventures.' Crunchbase News (fetched, same day) confirms Gilde Healthcare led with Morningside Ventures as co-lead and puts total raised at $54.3M (a cumulative figure, funding-note only).",
+          "lead_investors": [
+            "Gilde Healthcare",
+            "Morningside Ventures"
+          ],
+          "participants": [
+            "Samsung NEXT",
+            "Kaiser Permanente Ventures",
+            "Octopus Ventures"
+          ]
+        },
+        {
+          "id": "big-health-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-01-19",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.bighealth.com/news/big-health-raises-75-million-in-series-c-funding-led-by-softbank-vision-fund-2",
+          "note": "Evidence note: Company release (San Francisco, 19 Jan 2022, fetched) — Big Health 'has raised $75 million in a Series C funding round, led by new investor SoftBank Vision Fund 2, with participation from ArrowMark Partners and existing investors Octopus Ventures, Gilde Healthcare, Kaiser Permanente Ventures (KPV), and Morningside Ventures', to accelerate its commercial reimbursement model and product platform, including six new digital therapeutics by 2024.",
+          "lead_investors": [
+            "SoftBank Vision Fund 2"
+          ],
+          "participants": [
+            "ArrowMark Partners",
+            "Octopus Ventures",
+            "Gilde Healthcare",
+            "Kaiser Permanente Ventures",
+            "Morningside Ventures"
+          ]
+        },
+        {
+          "id": "big-health-strategic-2026",
+          "stage": "Funding round (strategic, stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-02-12",
+          "amount": 23700000,
+          "currency": "USD",
+          "source": "https://www.bighealth.com/news/big-health-secures-funding-to-accelerate-adoption-of-digital-mental-health-treatments",
+          "note": "Evidence note: Company release (fetched) — Big Health 'announced a new round of strategic funding of $23.7M to accelerate access to its FDA-cleared, reimbursable solutions (SleepioRx for insomnia disorder and DaylightRx Treatment for generalized anxiety disorder)'; 'The new round of funding was co-led by .406 Ventures and AlleyCorp, with participation from CVS Health Ventures, Blue Venture Fund, Sandbox Clinical Ventures, Gilde Healthcare, and Supermoon Capital.' Lowenstein Sandler's firm news (fetched) dates its representation in the round 12 Feb 2026. JUDGEMENT CALL: the company calls the round only 'strategic funding' with no series label, so it is recorded as stage-undisclosed; database tables labelling it a second 'Series C' are excluded.",
+          "lead_investors": [
+            ".406 Ventures",
+            "AlleyCorp"
+          ],
+          "participants": [
+            "CVS Health Ventures",
+            "Blue Venture Fund",
+            "Sandbox Clinical Ventures",
+            "Gilde Healthcare",
+            "Supermoon Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2010",
+          "source": "https://techcrunch.com/2016/07/27/big-healthy-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Peter Hames (co-founder and CEO) and Professor Colin Espie (University of Oxford sleep professor and co-founder)",
+          "source": "https://techcrunch.com/2016/07/27/big-healthy-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (founded in London, United Kingdom, with UK operations retained; the Series B and C releases are San Francisco-dateline — flagged in the research notes)",
+          "source": "https://www.bighealth.com/news/big-health-raises-75-million-in-series-c-funding-led-by-softbank-vision-fund-2",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Sleepio — a digital cognitive behavioural therapy (CBT) programme for insomnia, now FDA-cleared as the prescription digital therapeutic SleepioRx, alongside Daylight for worry and anxiety, FDA-cleared as DaylightRx Treatment for generalized anxiety disorder",
+          "source": "https://www.bighealth.com/news/big-health-secures-funding-to-accelerate-adoption-of-digital-mental-health-treatments",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private digital therapeutics company; SleepioRx and DaylightRx Treatment are FDA-cleared, Medicare-reimbursable digital mental health treatments, and the company reported supporting more than 750,000 individuals in its February 2026 release",
+          "source": "https://www.bighealth.com/news/big-health-secures-funding-to-accelerate-adoption-of-digital-mental-health-treatments",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $515K angel funding (2012, Sean Duffy, Peter Read and Gi Fernando), $3.3M Series A (Apr 2014, Index Ventures and Forward Partners), $12M stage-undisclosed round (Jul 2016, Octopus Ventures-led), $39M Series B (Jun 2020, Gilde Healthcare and Morningside Ventures co-led), $75M Series C (Jan 2022, SoftBank Vision Fund 2-led) and $23.7M strategic funding (Feb 2026, .406 Ventures and AlleyCorp co-led) — $153.515M in total, consistent with the roughly $153M cumulative figure in secondary coverage (a note only, never a round). CONFLICT FLAGGED: Crunchbase News described the 2016 round as a '$15 million Series A' — neither figure nor label is supported by the contemporaneous fetched sources, which report $12M with no series label. EXCLUDED as database-only: round tables labelling the 2026 strategic round a second Series C and the 2016 round a Series B. No legal name is recorded: it appears only in database profiles.",
+          "source": "https://news.crunchbase.com/venture/big-health-hones-digital-mental-health-therapy-with-39m-series-b/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Big Sur AI is an AI platform for e-commerce merchants whose flagship AI Sales Agent offers conversational product discovery and assisted shopping on merchant websites. Founded by former Google executives, the company announced a $6.9 million seed round led by Lightspeed Venture Partners alongside the product's launch in March 2024.",
@@ -116417,9 +116845,64 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Big Sur AI",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://bigsur.ai"
+      "website": "https://bigsur.ai",
+      "funding_rounds": [
+        {
+          "id": "big-sur-ai-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-03-13",
+          "amount": 6900000,
+          "currency": "USD",
+          "source": "https://www.wsgr.com/en/insights/index.html?at=1476",
+          "note": "Evidence note: Wilson Sonsini client highlight (20 Mar 2024, fetched) — 'On March 13, 2024, Big Sur AI, an AI platform for e-commerce, announced a $6.9 million seed round to democratize and simplify access to AI for retailers and brands. The round, which was led by Lightspeed Venture Partners and included participation from Capital F and several angel investors, comes as part of the launch of the company's flagship product, an AI Sales Agent.' Pulse2 (fetched, 14 Mar 2024) reports the same round, lead and participants. JUDGEMENT CALL: the unnamed angel investors are not recorded; no later round is attested in any fetched reputable source (see funding-note).",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Capital F"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://pulse2.com/big-sur-ai-e-commerce-ai-platform-company-raises-6-9-million/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vinod Ramachandran (co-founder and CEO) and Arnaud Weber (co-founder), both former Google executives who helped build products across Chrome, Android, Ads and Google Shopping",
+          "source": "https://pulse2.com/big-sur-ai-e-commerce-ai-platform-company-raises-6-9-million/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AI Sales Agent — an AI platform for e-commerce that offers enhanced product discovery and an assisted shopping experience to online shoppers at merchant websites, tailored per merchant and distributed via Shopify",
+          "source": "https://www.wsgr.com/en/insights/index.html?at=1476",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired — Google acquired Big Sur AI at the end of 2025, per GeekWire (Feb 2026), reporting a former Big Sur AI head of product now working on commerce AI at Google; acquisition terms were not disclosed in any fetched source (a database profile's differing January 2025 date is excluded and flagged in the research notes)",
+          "source": "https://www.geekwire.com/2026/tech-moves-smartsheet-cto-departs-overland-ai-taps-legal-lead-zillow-comcast-promote-execs/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: a $6.9M Seed announced 13 Mar 2024, led by Lightspeed Venture Partners with Capital F and unnamed angels participating, launched alongside the AI Sales Agent. EXCLUDED: an aggregator page's claim of a $30M 'Series A' dated Jun 2025 — not fetched as evidence, unverified, and attested in no primary or reputable trade source; database totals of $6.9M are consistent with the single encoded seed. The company's acquisition by Google (late 2025) is a status event, not a round. JUDGEMENT CALLS: the 2023 founded year rests on Pulse2's statement that the company 'was launched last year' (Mar 2024 report); no headquarters or legal-name fact is recorded — both appear only in LinkedIn/database profiles, not in any fetched non-database source.",
+          "source": "https://pulse2.com/big-sur-ai-e-commerce-ai-platform-company-raises-6-9-million/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BigCommerce is a NASDAQ-listed software-as-a-service e-commerce platform providing online store creation, hosting, search engine optimisation, marketing and security tools to retailers from small businesses to enterprises. In 2025 its listed parent, BigCommerce Holdings, Inc., renamed itself Commerce.com, Inc., with BigCommerce continuing as its e-commerce platform brand alongside Feedonomics and Makeswift.",
@@ -116448,9 +116931,163 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "BigCommerce",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://www.bigcommerce.com"
+      "website": "https://www.bigcommerce.com",
+      "funding_rounds": [
+        {
+          "id": "bigcommerce-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-07-31",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://en.wikipedia.org/wiki/BigCommerce",
+          "note": "Evidence note: Wikipedia (fetched) — 'The company raised $15 million in Series A funding from General Catalyst in July 2011', citing TechCrunch's 31 Jul 2011 report; the company had been bootstrapped until this first institutional round. JUDGEMENT CALL: the 31 Jul 2011 date is the date of the TechCrunch report Wikipedia cites, recorded following the EH Betable precedent for Wikipedia-cited contemporaneous reporting; the fetched Wikipedia copy was crawled Aug 2026 and is flagged in the research notes.",
+          "lead_investors": [
+            "General Catalyst Partners"
+          ]
+        },
+        {
+          "id": "bigcommerce-series-b-2012",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2012-09-05",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/09/05/bigcommerce-raises-20m-to-help-smbs-manage-e-commerce/",
+          "note": "Evidence note: TechCrunch (5 Sep 2012, fetched) — BigCommerce 'has raised an additional $20 million in new funding from General Catalyst Partners and Mike Maples' FLOODGATE. This brings the company's total funding to $35 million.' The company's release (reproduced in contemporaneous coverage) frames it as '$20 million in Series B funding led by existing investors General Catalyst Partners and joined by new strategic investor Mike Maples of FLOODGATE' — General Catalyst is recorded as lead and FLOODGATE as participant on that framing.",
+          "lead_investors": [
+            "General Catalyst Partners"
+          ],
+          "participants": [
+            "FLOODGATE"
+          ]
+        },
+        {
+          "id": "bigcommerce-series-c-2013",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2013-07-25",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/entrepreneur/bigcommerce-raises-40m-to-help-small-businesses-sell-more-online",
+          "note": "Evidence note: VentureBeat (Jul 2013, fetched) — in 'this third round of funding', 'Revolution Growth, an investment firm founded in 2011 by former AOL execs Steve Case, Ted Leonsis, and Donn Davis, led the investment', and the company 'has raised $75 million to date' — implying $40M for this round (75 minus the $35M attested after Series B), matching the report's $40M headline and the New York Times' $40M report of 25 Jul 2013 cited by Wikipedia (fetched). JUDGEMENT CALLS: (1) no participants are named for this round in the fetched VentureBeat text, so none are recorded; (2) the 25 Jul 2013 date rests on the NYT report as cited by the fetched Wikipedia page (EH Betable precedent), flagged in the research notes.",
+          "lead_investors": [
+            "Revolution Growth"
+          ]
+        },
+        {
+          "id": "bigcommerce-series-d-2014",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2014-11-19",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/11/19/bigcommerce-raises-50m-series-d-from-softbank-telstra-and-american-express/",
+          "note": "Evidence note: TechCrunch (19 Nov 2014, fetched) — 'E-commerce platform Bigcommerce announced today that it has raised $50 million in Series D funding, led by SoftBank Capital, with participation from Telstra Ventures, American Express, and returning investors General Catalyst and Revolution Growth... Its latest round of funding brings Bigcommerce's total raised so far to $125 million.' JUDGEMENT CALL: database tables giving this round as $55M are excluded — the company's own announcement figure of $50M reconciles exactly with the attested cumulative total (15+20+40+50 = 125).",
+          "lead_investors": [
+            "SoftBank Capital"
+          ],
+          "participants": [
+            "Telstra Ventures",
+            "American Express",
+            "General Catalyst",
+            "Revolution Growth"
+          ]
+        },
+        {
+          "id": "bigcommerce-series-e-2016",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2016-05-10",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/bigcommerce/venture-capital-funding/gwsnymhftd",
+          "note": "Evidence note: Company release (reproduced by VC News Daily, fetched) — 'BigCommerce, the leading ecommerce platform for fast-growing brands, today announced that it closed a $30 million round of funding led by GGV Capital with participation from existing investors including General Catalyst, Revolution Growth, SoftBank Capital, Tenaya, Split Rock, Telstra Ventures and American Express Ventures', with GGV managing partner Jeff Richards joining the board. JUDGEMENT CALLS: (1) the release does not use a series label — 'Series E' follows the attested A-D sequence and universal secondary usage, flagged here; (2) the release reproduction carries no date in its fetched text — 10 May 2016 is the announcement date in contemporaneous coverage, flagged in the research notes as the one date in this company resting partly on a search-indexed publication stamp.",
+          "lead_investors": [
+            "GGV Capital"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Revolution Growth",
+            "SoftBank Capital",
+            "Tenaya Capital",
+            "Split Rock Partners",
+            "Telstra Ventures",
+            "American Express Ventures"
+          ]
+        },
+        {
+          "id": "bigcommerce-series-f-2018",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2018-04-25",
+          "amount": 64000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/04/25/bigcommerce-raises-64-million-to-build-e-commerce-sites/",
+          "note": "Evidence note: TechCrunch (25 Apr 2018, fetched) — BigCommerce 'has raised $64 million to accelerate its business. The investment was led by Goldman Sachs, with participation from General Catalyst, GGV Capital and Tenaya Capital. And it brings BigCommerce's total raised to more than $200 million since it was founded in 2009.' The company's own announcement frames the round as '$64 million in growth equity funding' led by Goldman Sachs. JUDGEMENT CALLS: (1) the 'Series F' label follows the attested sequence and secondary usage — the company itself framed the round as growth equity, flagged here; (2) the roughly $450M pre-money valuation in secondary coverage is a valuation, never encoded.",
+          "lead_investors": [
+            "Goldman Sachs"
+          ],
+          "participants": [
+            "General Catalyst",
+            "GGV Capital",
+            "Tenaya Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2009",
+          "source": "https://en.wikipedia.org/wiki/BigCommerce",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Eddie Machaalani and Mitchell Harper, who founded the company in Sydney, Australia in 2009",
+          "source": "https://en.wikipedia.org/wiki/BigCommerce",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Austin, Texas, United States (founded in Sydney, Australia, with offices in San Francisco and Sydney)",
+          "source": "https://en.wikipedia.org/wiki/BigCommerce",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BigCommerce SaaS ecommerce platform — a multi-tenant software-as-a-service platform for launching and scaling online stores, including store design, catalog management, hosting, checkout, order management, reporting and pre-integrations for payments, shipping and accounting, serving about 60,000 stores in some 120 countries at IPO",
+          "source": "https://www.sec.gov/Archives/edgar/data/1626450/000119312520210804/d844671d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BigCommerce Holdings, Inc. (the issuer named in the SEC IPO prospectus; renamed Commerce.com, Inc. in 2025 — see status)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1626450/000119312520210804/d844671d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Public — completed its initial public offering on 5 August 2020, listing its Series 1 common stock on the Nasdaq Global Market under the symbol BIGC at $24.00 per share; in 2025 the listed parent rebranded to Commerce.com, Inc. (Nasdaq: CMRC), with BigCommerce continuing as its ecommerce platform brand",
+          "source": "https://www.sec.gov/Archives/edgar/data/1626450/000119312520210804/d844671d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified pre-IPO rounds: $15M Series A (Jul 2011, General Catalyst), $20M Series B (Sep 2012, General Catalyst-led, FLOODGATE participating), $40M Series C (Jul 2013, Revolution Growth-led), $50M Series D (Nov 2014, SoftBank Capital-led), $30M Series E (May 2016, GGV Capital-led) and $64M Series F growth equity (Apr 2018, Goldman Sachs-led) — $219M in total, consistent with the company's 'more than $200 million' statement after the Series F. NOT ROUNDS: the August 2020 IPO (SEC Form 424B4: $216,469,560 gross at $24.00/share, $152,892,000 to the company and $48,424,691 to selling stockholders) is a listing event recorded in the status fact only, as are post-IPO follow-ons and convertible notes. EXCLUDED as database-only: the $55M Series D variant (the announced figure is $50M) and a $204K 2015 convertible note (also debt). Higher database totals ($224.2M-$228.5M) appear to fold in those excluded items.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1626450/000119312520210804/d844671d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bigger Games is an Istanbul-based mobile games studio that designs, develops and publishes free-to-play casual and puzzle games for iOS and Android, including Mergedom and Kitchen Masters. It was founded by former Peak Games colleagues and is backed by Index Ventures.",
@@ -116472,9 +117109,91 @@
       "hq_city": "Istanbul",
       "hq_country": "Turkey",
       "name": "Bigger Games",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://biggergames.com"
+      "website": "https://biggergames.com",
+      "funding_rounds": [
+        {
+          "id": "bigger-games-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-12-02",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.pocketgamer.biz/bigger-games-secures-6-million-in-seed-funding/",
+          "note": "Evidence note: PocketGamer.biz (trade press, fetched, published 2 Dec 2020): 'Istanbul-based mobile studio Bigger Games has raised $6 million in seed funding. Index Ventures led the investment. Further participation came from pre-seed backer Play Ventures, Unity founder David Helgason, and former King COO Stephane Kurgan.' The article attests the three founders (former Peak Games members Hakan Ulvan, Yagiz Akpek and Erkan Gurel), 75M+ downloads and Index's Sofia Dolfe joining the board. JUDGEMENT CALL: Play Ventures is described as a pre-seed backer, attesting an earlier pre-seed financing, but no fetched source gives its amount or date, so no pre-seed round is encoded (funding-note only). No valuation was disclosed.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Play Ventures",
+            "David Helgason",
+            "Stephane Kurgan"
+          ]
+        },
+        {
+          "id": "bigger-games-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-06-16",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.biggergames.com/bigger-games-raises-25m-to-bring-joy-to-millions-more-players",
+          "note": "Evidence note: Company's own announcement (biggergames.com blog, fetched): 'Bigger Games has raised $25 million in Series A funding... The round was led by Goodwater Capital, joined by Arcadia Gaming Partners, and supported by our long-time backers Index Ventures and Play Ventures.' The funding scales the breakout hit Kitchen Masters to new markets and grows the team across all functions. JUDGEMENT CALL on date: the fetched company post carries no date; 2025-06-16 is the publication date of Index Ventures' fetched announcement post on the same raise (trade coverage followed 17 Jun 2025), and is recorded on that basis. GameDeveloper's coverage misspells the lead as 'Goldwater Capital'; the company's own 'Goodwater Capital' is followed. No valuation was disclosed.",
+          "lead_investors": [
+            "Goodwater Capital"
+          ],
+          "participants": [
+            "Arcadia Gaming Partners",
+            "Index Ventures",
+            "Play Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://www.indexventures.com/perspectives/fun-is-a-feeling-building-emotion-engines-for-the-next-wave-of-mobile-gaming/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Hakan Ulvan (co-founder and CEO), Yagiz Akpek and Erkan Gurel - all formerly of Peak Games (Toy Blast / Toon Blast)",
+          "source": "https://www.pocketgamer.biz/bigger-games-secures-6-million-in-seed-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Istanbul, Türkiye",
+          "source": "https://www.indexventures.com/perspectives/fun-is-a-feeling-building-emotion-engines-for-the-next-wave-of-mobile-gaming/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Kitchen Masters - a match-3 cooking puzzle mobile game; Bigger Games is an Istanbul mobile studio building emotionally resonant casual puzzle games",
+          "source": "https://www.biggergames.com/bigger-games-raises-25m-to-bring-joy-to-millions-more-players",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; Istanbul-based studio hiring across all functions following its June 2025 Series A (company blog, fetched)",
+          "source": "https://www.biggergames.com/bigger-games-raises-25m-to-bring-joy-to-millions-more-players",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $6M Seed (2 Dec 2020, Index Ventures-led) and $25M Series A (Jun 2025, Goodwater Capital-led) - $31M in total, matching the ~$31M cumulative totals reported by database profiles (a cumulative figure, note only, never a round). An earlier pre-seed financing is attested only by Play Ventures being described as a 'pre-seed backer' in the seed coverage - no amount or date is attested in any fetched source, so no pre-seed round is encoded. Legal name not recorded: the Turkish legal entity name appears only in database/aggregator profiles, not in any fetched non-database source. Database claims excluded: Tracxn's 3-round table (incl. a Mar 2019 seed entry) and Dealroom/CB Insights round tables and valuation ranges were not relied on.",
+          "source": "https://www.pocketgamer.biz/bigger-games-secures-6-million-in-seed-funding/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BigHat Biosciences is a biotechnology company that designs antibody and protein therapeutics using machine learning coupled with a high-throughput synthetic-biology wet lab (its Milliner platform). Its iterative design-build-test cycles aim to optimise antibodies across multiple properties such as affinity, stability and developability.",
@@ -116514,9 +117233,143 @@
       "hq_city": "San Mateo",
       "hq_country": "United States",
       "name": "BigHat Biosciences",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.bighatbio.com"
+      "website": "https://www.bighatbio.com",
+      "funding_rounds": [
+        {
+          "id": "bighat-biosciences-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20220720005177/en/BigHat-Biosciences-Raises-%2475-Million-in-Series-B-Funding-to-Design-Safer-More-Effective-Antibodies",
+          "note": "Evidence note: The company's Series B release via Business Wire (fetched, 20 Jul 2022) states: 'in addition to its $5 million seed and $19 million Series A rounds, BigHat was awarded a Small Business Innovation Research (SBIR) grant from the National Institute of Standards and Technology (NIST)' - the NIST grant is NOT a round and is excluded (funding-note only). JUDGEMENT CALLS: (1) the seed amount is the company's own rounded $5M; the $5.3M figure in Crunchbase News is attributed there to Crunchbase data and Forge/PitchBook $5.3M tables are database-only, so they are excluded. (2) No announced date and no lead are recorded: no fetched primary source dates the seed or names its lead (Oct 2019 timing and an 8VC lead appear only in secondary/database sources); the three participants are the investors the company's Series A release (fetched) names as 'prior investors' 8VC, AME Cloud Ventures and Innovation Endeavors."
+        },
+        {
+          "id": "bighat-biosciences-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-02-10",
+          "amount": 19000000,
+          "currency": "USD",
+          "source": "https://www.bighatbio.com/news/bighat-biosciences-raises-19-million-in-series-a-funding-to-advance-antibody-design-and-development-for-safer-more-effective-treatments",
+          "note": "Evidence note: Company release (bighatbio.com, fetched), San Carlos, CA, 10 Feb 2021: BigHat 'announced it has raised $19 million in an oversubscribed Series A funding round, led by Andreessen Horowitz, with participation from prior investors 8VC, AME Cloud Ventures, and Innovation Endeavors'; Andreessen Horowitz General Partner Vineeta Agarwala joined the board. The release attests founders Mark DePristo (CEO) and Peyton Greenside (CSO) and the AI-guided antibody design platform integrating a high-speed wet lab with machine learning. No valuation was disclosed.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "8VC",
+            "AME Cloud Ventures",
+            "Innovation Endeavors"
+          ]
+        },
+        {
+          "id": "bighat-biosciences-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-07-20",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20220720005177/en/BigHat-Biosciences-Raises-%2475-Million-in-Series-B-Funding-to-Design-Safer-More-Effective-Antibodies",
+          "note": "Evidence note: Company release via Business Wire (fetched), San Mateo, 20 Jul 2022: BigHat 'announced it has raised a $75 million Series B funding round, led by Section 32, with participation from new investors Amgen Ventures, Bristol Myers Squibb, Quadrille Capital, Gaingels, GRIDS Capital, among others. The investment brings BigHat's total funding to date to $100 million. Prior investors Andreessen Horowitz, 8VC, and AME Cloud Ventures also contributed.' JUDGEMENT CALL / CONFLICT FLAG: the announced $75M is encoded, but the same release's About section says BigHat had raised '$105 million' to date, and the company's 2026 Series C release retrospectively calls this 'the company's $80 million Series B financing in 2022' (consistent with an ~$80M Form D amount in secondary reporting) - flagged, not resolved; the $100M/$105M cumulative figures are funding-note only, never rounds.",
+          "lead_investors": [
+            "Section 32"
+          ],
+          "participants": [
+            "Amgen Ventures",
+            "Bristol Myers Squibb",
+            "Quadrille Capital",
+            "Gaingels",
+            "GRIDS Capital",
+            "Andreessen Horowitz",
+            "8VC",
+            "AME Cloud Ventures"
+          ]
+        },
+        {
+          "id": "bighat-biosciences-series-b-extension-2025",
+          "stage": "Series B extension",
+          "stage_normalised": "Series B",
+          "amount": 44000000,
+          "currency": "USD",
+          "source": "https://www.lgtechventures.com/news/bighat-biosciences-announces-75-million-series-c-financing-to-advance-ai-designed-therapeutics-and-leading-agentic-data-platform-for-rapid-protein-design",
+          "note": "Evidence note: The company's Series C release (fetched via LG Technology Ventures, 24 Sep 2026) lists among its achievements since the 2022 Series B: 'Raised additional funds: Closed a $44 million Series B extension in 2025, led by pharma and strategic investors.' JUDGEMENT CALLS: the extension is encoded on this single company attestation as a discrete closed financing; no exact date (2025 only), no named lead and no participants are attested, so all are omitted. It reconciles the Series C release's $223M cumulative total only if the 2022 Series B is counted at $80M rather than the announced $75M (5 + 19 + 80 + 44 + 75 = 223) - see the Series B round note. Database claims of a ~$124M April 2025 'Series B' (Forge) appear to conflate the original round with this extension and are excluded."
+        },
+        {
+          "id": "bighat-biosciences-series-c-2026",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-09-24",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://www.lgtechventures.com/news/bighat-biosciences-announces-75-million-series-c-financing-to-advance-ai-designed-therapeutics-and-leading-agentic-data-platform-for-rapid-protein-design",
+          "note": "Evidence note: Company release (fetched via LG Technology Ventures), San Mateo, 24 Sep 2026: BigHat 'announced the completion of a $75 million Series C financing, bringing its total funding raised to date to $223 million. The round was co-led by DFJ Growth & Premji Invest with participation from Catalio Capital Management, LG Technology Ventures, Sigmas Group, and existing investors including 8VC, Alexandria Venture Investments, Amgen Ventures, Andreessen Horowitz (a16z), Discovery Ventures, GRIDS Capital, Intermountain Ventures, Eli Lilly and Company, Merck Global Health Innovation Fund, Quadrille Capital, and Section 32.' The release attests Peyton Greenside as co-founder and CEO, the first patient dosed in the Phase 1 trial of lead program BHB810, and the $223M cumulative total (a cumulative figure, note only, never a round - see the Series B extension note for its arithmetic).",
+          "lead_investors": [
+            "DFJ Growth",
+            "Premji Invest"
+          ],
+          "participants": [
+            "Catalio Capital Management",
+            "LG Technology Ventures",
+            "Sigmas Group",
+            "8VC",
+            "Alexandria Venture Investments",
+            "Amgen Ventures",
+            "Andreessen Horowitz",
+            "Discovery Ventures",
+            "GRIDS Capital",
+            "Intermountain Ventures",
+            "Eli Lilly and Company",
+            "Merck Global Health Innovation Fund",
+            "Quadrille Capital",
+            "Section 32"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://www.bighatbio.com/news/bighat-biosciences-raises-19-million-in-series-a-funding-to-advance-antibody-design-and-development-for-safer-more-effective-treatments",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Mark DePristo (co-founder; CEO at founding) and Peyton Greenside (co-founder and CSO; CEO by the September 2026 Series C release), with founding advisor Theresa Tribble",
+          "source": "https://www.bighatbio.com/news/bighat-biosciences-raises-19-million-in-series-a-funding-to-advance-antibody-design-and-development-for-safer-more-effective-treatments",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Mateo, California, United States (San Carlos, California at the February 2021 Series A; San Mateo from the July 2022 Series B onward, per the company's own releases)",
+          "source": "https://www.businesswire.com/news/home/20220720005177/en/BigHat-Biosciences-Raises-%2475-Million-in-Series-B-Funding-to-Design-Safer-More-Effective-Antibodies",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Milliner - BigHat's integrated AI/ML and synthetic-biology wet-lab platform that designs, builds and tests antibody and protein therapeutics in rapid design-build-test cycles; lead clinical program BHB810, a CDH17-directed antibody-drug conjugate",
+          "source": "https://www.businesswire.com/news/home/20220720005177/en/BigHat-Biosciences-Raises-%2475-Million-in-Series-B-Funding-to-Design-Safer-More-Effective-Antibodies",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private, clinical-stage; first patient dosed in a Phase 1 trial of BHB810 and second candidate BHB299 nominated (company Series C release, Sep 2026)",
+          "source": "https://www.lgtechventures.com/news/bighat-biosciences-announces-75-million-series-c-financing-to-advance-ai-designed-therapeutics-and-leading-agentic-data-platform-for-rapid-protein-design",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $5M Seed (undated in fetched primary sources), $19M Series A (10 Feb 2021, Andreessen Horowitz-led), $75M Series B (20 Jul 2022, Section 32-led), $44M Series B extension (2025, led by unnamed pharma/strategic investors) and $75M Series C (24 Sep 2026, DFJ Growth and Premji Invest co-led). CONFLICTS FLAGGED, not resolved: the Series B was announced at $75M with a $100M cumulative total, the same release's About section says $105M raised, and the 2026 Series C release calls the 2022 round an '$80 million Series B' and gives a $223M cumulative total that reconciles only at the $80M figure. The NIST SBIR grant attested in the Series B release (amount undisclosed; a $100K figure in PitchBook's table is database-only) is a grant, not encoded as a round. Legal name not recorded: no fetched company release attests an 'Inc.' legal name. Database claims excluded: Forge/CB Insights/PitchBook/Dealroom round tables and valuations, incl. Forge's $124.11M Apr 2025 'Series B'.",
+          "source": "https://www.lgtechventures.com/news/bighat-biosciences-announces-75-million-series-c-financing-to-advance-ai-designed-therapeutics-and-leading-agentic-data-platform-for-rapid-protein-design",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bigscreen (Bigscreen, Inc.) is a virtual reality company that began with a social VR platform for watching movies, sharing a computer desktop and socialising in shared virtual rooms. Since 2023 it has also made hardware, the Bigscreen Beyond and Beyond 2 ultralight PC VR headsets.",
@@ -116530,9 +117383,98 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Bigscreen",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://bigscreenvr.com"
+      "website": "https://bigscreenvr.com",
+      "funding_rounds": [
+        {
+          "id": "bigscreen-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-02-24",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/02/24/vr-social-productivity-app-bigscreen-raises-3m-in-round-led-by-andreessen-horowitz/",
+          "note": "Evidence note: TechCrunch (fetched, 24 Feb 2017): 'The startup announced today that it has raised $3 million in funding led by Andreessen Horowitz. Other investors in this round include True Ventures, Presence Capital, Ludlow Ventures, David Bettner and SV Angel.' JUDGEMENT CALLS: (1) TechCrunch does not use the word 'seed'; Road to VR's account of the same announcement (fetched, and summarised in the checked VR/AR Wiki entry) explicitly calls it the '$3 million seed round', so it is recorded as Seed. (2) A March 2016 report said the company had already closed a seed round and Road to VR described the Feb 2017 announcement as the seed 'closed last year' - read as the same $3M round (closed 2016, announced Feb 2017), NOT a separate financing, so no second seed is encoded. The app then had ~150,000 users. No valuation was disclosed.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "True Ventures",
+            "Presence Capital",
+            "Ludlow Ventures",
+            "David Bettner",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "bigscreen-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-10-10",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://roadtovr.com/bigscreen-raises-11-million-series-funding-grow-improve-expand-services-arvr-headsets/",
+          "note": "Evidence note: Road to VR (trade press, fetched, 10 Oct 2017): 'The team behind Bigscreen... today announced they've raised $11 million in Series A financing. The funding round, which comes only a year after their initial $3 million seed round, was led by True Ventures with participation from Andreessen Horowitz.' As part of the financing Bigscreen, Inc. brought True Ventures Partner Toni Schneider onto its board; CEO Darshan Shankar reported more than a quarter million users. The $14M cumulative total reported at the time ($3M + $11M) is a funding-note figure only, never a round.",
+          "lead_investors": [
+            "True Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://vrarwiki.com/wiki/Bigscreen",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Darshan Shankar (founder and CEO, working on Bigscreen since 2014); Hayden Lee, creator of the earlier social VR app Convrge, joined as a co-founder in 2016",
+          "source": "https://vrarwiki.com/wiki/Bigscreen",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Angeles, California, United States (current headquarters per the VR/AR Wiki entry checked against the company's own about page; the team is remote-first and distributed - database profiles variously give Berkeley or Walnut, California, and were not followed)",
+          "source": "https://vrarwiki.com/wiki/Bigscreen",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bigscreen - a social VR application for watching video, sharing a computer desktop and meeting others in shared virtual rooms (6M+ users), and since 2023 the Bigscreen Beyond and Beyond 2 ultralight PC VR headsets using SteamVR Tracking",
+          "source": "https://vrarwiki.com/wiki/Bigscreen",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bigscreen, Inc. (per Road to VR's Series A report: 'Bigscreen Inc. will also bring on True Ventures Partner Toni Schneider as a board member')",
+          "source": "https://roadtovr.com/bigscreen-raises-11-million-series-funding-grow-improve-expand-services-arvr-headsets/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; the Bigscreen app remains free on Steam and the Meta Horizon Store with updates into 2026, alongside the Beyond 2 hardware line",
+          "source": "https://vrarwiki.com/wiki/Bigscreen",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $3M Seed (announced 24 Feb 2017, Andreessen Horowitz-led; reportedly closed in 2016 - treated as the same round, see round note) and $11M Series A (10 Oct 2017, True Ventures-led) - $14M in total, matching the cumulative total reported by trade press at the Series A (note only, never a round). No later priced round is attested in any fetched non-database source. Database claims excluded: Tracxn/PitchBook/CB Insights/Dealroom round tables, incl. PitchBook's garbled '$14M Series A, Jan 2022' entry and $16.8M-$17M alternative totals, were not relied on.",
+          "source": "https://roadtovr.com/bigscreen-raises-11-million-series-funding-grow-improve-expand-services-arvr-headsets/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bikky is a customer data platform for large, multi-unit restaurant brands that consolidates guest data from point-of-sale, ordering, payments and loyalty systems. It provides guest profiles, lifecycle and menu analysis, and marketing automation tools to help restaurants understand and reach their guests.",
@@ -116572,9 +117514,78 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Bikky",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://bikky.com"
+      "website": "https://bikky.com",
+      "funding_rounds": [
+        {
+          "id": "bikky-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-09-12",
+          "amount": 5250000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2022/09/12/2513971/0/en/Bikky-Announces-5-25-Million-Seed-Round.html",
+          "note": "Evidence note: Company release via GlobeNewswire (fetched), New York, 12 Sep 2022: 'Bikky, a customer data platform that empowers multi-unit restaurants to access, analyze, and act on their customer data, today announced its $5.25 Million Seed Round led by Equal Ventures, Gutter Capital, and Version One Ventures.' The release attests founder Abhinav Kapur (inspired by his mother-in-law's New York restaurant Amma) and customers incl. Eggs Up Grill, 16 Handles, Westville, Boqueria and 5 Napkin Burger. Food On Demand (fetched) adds that restaurant operators and ex-delivery-platform employees also took part, described narratively rather than as a formal participant list, so no participants are encoded beyond the three leads. No valuation was disclosed.",
+          "lead_investors": [
+            "Equal Ventures",
+            "Gutter Capital",
+            "Version One Ventures"
+          ]
+        },
+        {
+          "id": "bikky-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount_text": "Undisclosed",
+          "source": "https://jobs.human.vc/companies/bikky/jobs/59461093-data-analyst",
+          "note": "Evidence note: Bikky's own company boilerplate on its job postings (Human Ventures job board, fetched): 'Bikky is based in New York City and has raised over $15 million in funding to date, most recently with a Series A in Q4 2023.' Investor Portfolia's own portfolio page (fetched) independently lists its Bikky investment as Funding Round 'Series A', 'Funded in 2023', and is recorded as the one attested participant. JUDGEMENT CALL: the round is encoded with amount, exact date and lead OMITTED - the ~$8M-$8.3M size and a Fika Ventures lead appear only in database/aggregator profiles (PitchBook, Dealroom, akta) and are excluded as database-only; the 'over $15 million' boilerplate figure is a cumulative total, recorded in the funding-note only, never as a round."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://foodondemand.com/09152022/bikky-founder-details-data-driven-mission-after-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Abhinav Kapur (co-founder and CEO), John Lucas (co-founder and CTO) and Chris Thompson (co-founder, Head of Revenue)",
+          "source": "https://www.portfolia.co/portfolio/bikky",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States",
+          "source": "https://jobs.human.vc/companies/bikky/jobs/59461093-data-analyst",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bikky - a customer data platform (CDP) built exclusively for multi-unit restaurant brands, aggregating guest data from point-of-sale, payments, online ordering, loyalty and reservation systems into a single source of truth for guest behaviour and revenue",
+          "source": "https://www.globenewswire.com/news-release/2022/09/12/2513971/0/en/Bikky-Announces-5-25-Million-Seed-Round.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; serving thousands of US restaurant locations including Bojangles, MOD Pizza, Dave's Hot Chicken and Long John Silver's (company job-board boilerplate, fetched)",
+          "source": "https://jobs.human.vc/companies/bikky/jobs/59461093-data-analyst",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $5.25M Seed (12 Sep 2022, led by Equal Ventures, Gutter Capital and Version One Ventures) and a Series A (Q4 2023, amount and lead undisclosed in any fetched non-database source; the company's own boilerplate puts cumulative funding at 'over $15 million' - a cumulative figure, note only, never a round). Database claims excluded: PitchBook's $17.8M total and 1 Dec 2023 Series A date, Dealroom/akta's ~$8.25M Fika Ventures-led round, CB Insights' $5.35M total, and PitchBook's 2018-2021 accelerator/angel/seed entries - no fetched primary or trade source attests any financing other than the two rounds recorded here. Legal name not recorded: 'Bikky, Inc.' appears only in an image caption in the seed release and in database profiles.",
+          "source": "https://jobs.human.vc/companies/bikky/jobs/59461093-data-analyst",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Billie is a Berlin-based fintech providing buy-now-pay-later payment solutions for business customers, enabling online stores to offer payment by invoice, instalments and trade accounts to businesses and public institutions. The company was founded by former founders of the SME lender Zencap.",
@@ -116616,9 +117627,128 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "Billie (B2B BNPL)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://www.billie.io"
+      "website": "https://www.billie.io",
+      "funding_rounds": [
+        {
+          "id": "billie-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 4100000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2017/12/15/billie-fills-up-series-a-round/",
+          "note": "Evidence note: Global Corporate Venturing (trade press, fetched, Dec 2017), in its report of the Series A close: 'The startup had previously raised $4.1m in seed financing from Rocket Internet, Speedinvest, Avala Capital and Picus Capital in February 2017.' JUDGEMENT CALLS: (1) no lead is named for the seed in the fetched source, so none is recorded, and no exact day is attested, so the announced date is omitted (February 2017 per GCV). (2) A separate interview put the seed at $3.7M from angel investors (Verdict, search-indexed only, not fetched in this pass) - it conflicts with GCV's $4.1M institutional account and was not followed. This is the Berlin B2B BNPL company, not the US razor brand of the same name.",
+          "participants": [
+            "Rocket Internet",
+            "Speedinvest",
+            "Avala Capital",
+            "Picus Capital"
+          ]
+        },
+        {
+          "id": "billie-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 10000000,
+          "currency": "EUR",
+          "source": "https://globalventuring.com/blog/2017/12/15/billie-fills-up-series-a-round/",
+          "note": "Evidence note: Global Corporate Venturing (fetched): 'Germany-based online lending platform Billie has closed a EUR10m ($11.8m) series A round that included e-commerce holding group Rocket Internet... Venture capital firm Creandum led the round with participation from Avala Capital, Picus Capital and Speedinvest. The round also featured Global Founders Capital, according to AltFi News.' GCV's later Series C report (fetched) confirms Creandum led the $11.8m Series A in December 2017. JUDGEMENT CALLS: the amount is encoded in EUR as announced (EUR10M; the $11.8M conversion is GCV's own); no exact day in December 2017 is attested in a fetched source, so the announced date is omitted. The EUR amount is the same round secondary sources quote as $11.8M - not two different sizes.",
+          "lead_investors": [
+            "Creandum"
+          ],
+          "participants": [
+            "Rocket Internet",
+            "Avala Capital",
+            "Picus Capital",
+            "Speedinvest",
+            "Global Founders Capital"
+          ]
+        },
+        {
+          "id": "billie-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-07-16",
+          "amount": 30000000,
+          "currency": "EUR",
+          "source": "https://techcrunch.com/2019/07/16/billie/",
+          "note": "Evidence note: TechCrunch (fetched, 16 Jul 2019): 'Billie, the Berlin-based fintech startup that offers a B2B invoicing and payments platform, has raised EUR30 million in Series B funding. Leading the round is Creandum, alongside SpeedInvest, Rocket Internet's GFC and Picus.' JUDGEMENT CALL on currency: the round is encoded in EUR as announced; TechCrunch's October 2021 Series C article converts the same round to '$35 million (EUR30 million)', which is why secondary sources quote the Series B as $35M - the same round, not a different size. The article attests co-founder Dr Matthias Knecht and the two core products (checkout financing and SME invoice factoring). No valuation was disclosed.",
+          "lead_investors": [
+            "Creandum"
+          ],
+          "participants": [
+            "Speedinvest",
+            "Global Founders Capital",
+            "Picus Capital"
+          ]
+        },
+        {
+          "id": "billie-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-10-25",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/10/25/billie-a-buy-now-pay-later-specialist-for-the-b2b-market-raises-100m-on-a-640m-valuation/",
+          "note": "Evidence note: TechCrunch (fetched, 25 Oct 2021): 'The company has raised $100 million in a Series C round of funding... London's Dawn Capital, a specialist in B2B startups, led the round, with internet giant Tencent and Klarna also participating; previous backers Creandum, Speedinvest, Picus and GFC are also in the round.' The $640M figure in the headline is the round's VALUATION, confirmed by the company - it is NOT a round size and is not recorded as an amount. EXCLUDED as debt: the same article's 'hefty debt refinancing of $200 million per month' from a German bank consortium led by VVRB (with Raisin Bank and Varengold Bank) is a debt facility funding BNPL receivables, not an equity round. Billie said the round was the largest yet in B2B BNPL and that it had passed 100,000 customers earlier in 2021.",
+          "lead_investors": [
+            "Dawn Capital"
+          ],
+          "participants": [
+            "Tencent",
+            "Klarna",
+            "Creandum",
+            "Speedinvest",
+            "Picus Capital",
+            "Global Founders Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016 (per the company's own press page; TechCrunch's 2019 Series B report says 'founded in 2017' - conflict flagged, the company's own statement is followed)",
+          "source": "https://www.billie.io/en/press/aiga-senftleben-billie-management",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aiga Senftleben, Dr Christian Grobe and Dr Matthias Knecht (co-founders; Grobe and Knecht are co-CEOs, Senftleben Managing Director) - all formerly of Zencap (exited to Funding Circle)",
+          "source": "https://www.billie.io/en/press/aiga-senftleben-billie-management",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Berlin, Germany",
+          "source": "https://www.billie.io/en/press/aiga-senftleben-billie-management",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Billie - B2B Buy Now, Pay Later and digital payment services for businesses: checkout financing (pay on invoice and instalments) for B2B sellers, marketplaces and platforms using machine-learning risk models, plus SME invoice factoring / invoice management",
+          "source": "https://www.billie.io/en/press/aiga-senftleben-billie-management",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; Berlin-based with over 130 employees from over 35 countries (company press page); last priced round was the October 2021 Series C - no later priced round is attested in any fetched source",
+          "source": "https://www.billie.io/en/press/aiga-senftleben-billie-management",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified equity rounds: $4.1M Seed (Feb 2017), EUR10M Series A (Dec 2017, Creandum-led; reported as $11.8M), EUR30M Series B (16 Jul 2019, Creandum-led; also quoted as $35M in USD conversion) and $100M Series C (25 Oct 2021, Dawn Capital-led, at a $640M valuation - a valuation, never a round size). EXCLUDED as debt, not rounds: the $200M-per-month bank debt refinancing facility (VVRB-led consortium with Raisin Bank and Varengold Bank) announced alongside the Series C, and an earlier Series A-era bank refinancing facility. Database claims excluded: PitchBook's $299M Series C / $348M total (appears to bundle debt lines), Tracxn's $149M table and CB Insights' $149.07M total were not relied on. NOTE: this is the Berlin B2B BNPL company (billie.io), NOT the US razor brand Billie, Inc. acquired by Edgewell in 2021 - its figures were discarded. Legal name not recorded: 'Billie GmbH' appears only in registry/database profiles.",
+          "source": "https://techcrunch.com/2021/10/25/billie-a-buy-now-pay-later-specialist-for-the-b2b-market-raises-100m-on-a-640m-valuation/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Billion Hearts (Billion Hearts Software Technologies) is a Bengaluru consumer-technology company founded by former Koo co-founder Mayank Bidawatka to build simple digital consumer products for a global audience. Its AI photo-sharing product PicSee, launched in 2025, was shut down in 2026 after failing to scale, and the company said it would return most of its seed capital to investors.",
@@ -116643,8 +117773,80 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "Billion Hearts",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.generalcatalyst.com/portfolio"
+      "reviewed_at": "2026-12-30",
+      "source": "https://www.generalcatalyst.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "billion-hearts-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 250000,
+          "currency": "USD",
+          "source": "https://entrackr.com/snippets/billion-hearts-raises-4-mn-in-new-round-7594400",
+          "note": "Evidence note: Entrackr (20 Nov 2024, fetched) reports Billion Hearts 'had closed a ~$250K pre-seed round from the founders of redBus, Ola, InMobi, and Myntra, among others in September this year'; YourStory (fetched) corroborates 'an earlier angel round of ~$250K from prominent startup builders, including those who have built startups such as redBus, Ola, InMobi, Flipkart, and Myntra'. JUDGEMENT CALLS: (1) stage — Entrackr labels the $250K round 'pre-seed' while YourStory/Outlook call it an 'angel round'; Pre-Seed is encoded following Entrackr, with the angel framing flagged here. (2) Date — both fetched sources give only September 2024, with no day, so announced is omitted and the month is recorded in this note only. (3) No individual angel names are encoded: the fetched Entrackr/YourStory text names the angels only by the companies they built; individual names appearing in other coverage were not attested in a fetched source."
+        },
+        {
+          "id": "billion-hearts-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-11-20",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://yourstory.com/2024/11/mayank-bidawatka-billion-hearts-raises-seed-funding-blume-ventures",
+          "note": "Evidence note: YourStory (20 Nov 2024, fetched) reports Billion Hearts Software Technologies Pvt Ltd 'has secured ~$4 million in a seed funding round led by Blume Ventures', with participation from General Catalyst and Athera Venture Partners, the investment spearheaded by Karthik Reddy (Blume), Neeraj Arora (General Catalyst) and Rutvik Doshi (Athera); Entrackr (fetched, same date) corroborates the $4M size, Blume lead and both participants. The $4M is a round size, not a valuation. Cumulative raised including the earlier $250K pre-seed is ~$4.25M (funding-note only).",
+          "lead_investors": [
+            "Blume Ventures"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Athera Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024 (founded by Mayank Bidawatka in August 2024; the company's own release, reported by Outlook Business, gives 29 August 2024)",
+          "source": "https://www.outlookbusiness.com/start-up/mayank-bidawatkas-venture-billion-hearts-secures-4-million-seed-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Mayank Bidawatka (founder; co-founder of Koo)",
+          "source": "https://yourstory.com/2024/11/mayank-bidawatka-billion-hearts-raises-seed-funding-blume-ventures",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "PicSee — AI-enabled mutual photo-sharing app launched in October 2025, using AI photo-finding and face recognition so users receive photos of themselves from friends' phones under a photo-barter model (share your friends' photos to get yours)",
+          "source": "https://inc42.com/buzz/koo-cofounder-mayank-bidawatka-shuts-new-startup-picsee/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Billion Hearts Software Technologies Pvt Ltd",
+          "source": "https://yourstory.com/2024/11/mayank-bidawatka-billion-hearts-raises-seed-funding-blume-ventures",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "PicSee shut down — in July 2026 founder Mayank Bidawatka decided to shut the pre-revenue PicSee app, launched October 2025, after it failed to scale (distribution: acquiring entire friend networks, not individual users); Billion Hearts Software Technologies said it would return nearly 65% of the about Rs 33 crore raised to investors including Blume Ventures, General Catalyst and Athera Venture Partners. Fetched sources attest the PicSee shutdown and capital return; they do not state that the legal entity itself has been dissolved, so no dissolution is asserted",
+          "source": "https://inc42.com/buzz/koo-cofounder-mayank-bidawatka-shuts-new-startup-picsee/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Two verified rounds totalling ~$4.25M: ~$250K Pre-Seed (September 2024, from founders of redBus, Ola, InMobi, Flipkart and Myntra among others; labelled pre-seed by Entrackr, 'angel round' by YourStory) and $4M Seed (20 Nov 2024, led by Blume Ventures, General Catalyst and Athera Venture Partners participating). VERIFIED SHUTDOWN/CAPITAL-RETURN point (per the brief's warning): Inc42 (7 Jul 2026, fetched) reports PicSee was shut after failing to scale and that Billion Hearts Software Technologies 'will return nearly 65% of the about Rs 33 Cr raised' — Rs 33 crore is approximately the $4M seed alone, so the return figure is stated against the seed-sized total in that report, not against the $4.25M two-round total; the return is a stated intention in the fetched report, not a confirmed completed distribution. No headquarters fact is recorded: a Bengaluru base appears only in database/aggregator profiles, not in any fetched non-database source.",
+          "source": "https://inc42.com/buzz/koo-cofounder-mayank-bidawatka-shuts-new-startup-picsee/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Billy Bets is an AI-powered platform for sports prediction markets whose autonomous agent analyses prediction markets and betting exchanges such as Polymarket and Kalshi in real time using machine-learning models and real-time data. Built on Base, it surfaces betting opportunities and routes wagers to available prices through the Billy Terminal.",
@@ -116682,9 +117884,60 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Billy Bets",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://billybets.ai"
+      "website": "https://billybets.ai",
+      "funding_rounds": [
+        {
+          "id": "billy-bets-pre-seed-2025",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2025-09-04",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/billy-bets-raises-financing-from-coinbase-ventures-to-disrupt-250-billion-market-with-ai-for-sports-prediction-markets-302546782.html",
+          "note": "Evidence note: Company release via PR Newswire (4 Sep 2025, fetched) states Billy Bets 'closed a $1 million pre-seed round with Coinbase Ventures, and participation from Virtuals Ventures, Contango Digital, CMS Holdings, and a roster of athlete and crypto-native angels' and that Billy 'recently closed a $1m pre-seed round led by Coinbase Ventures'. TOKEN-SALE CHECK (explicit, per brief): the round is framed by the company as a pre-seed financing round led by a venture investor — NOT as a token sale; no fetched source frames the company or any foundation as selling $BILLY tokens to raise this $1M. The $BILLY token pre-dates the round (Decrypt, fetched, May 2025, already describes Billy's Solana token, then at a ~$7.4M market cap) and the release says the capital accelerates 'expanded $BILLY token utility' — a use of proceeds, not the instrument sold. JUDGEMENT CALL (material): Decrypt (14 May 2025, fetched) had already reported Billy Bets 'just closed a $1 million pre-seed funding round with participation from Coinbase Ventures, basketball player Serge Ibaka, and CMS Holdings' — the same size, stage and lead investor as the September company release. The two reports are treated as ONE round (re-announced / more fully disclosed in September), encoded once with the company release's 4 Sep 2025 date and investor list, plus Serge Ibaka from Decrypt's report of the same round; encoding both reports as separate rounds would double-count the same $1M.",
+          "lead_investors": [
+            "Coinbase Ventures"
+          ],
+          "participants": [
+            "Virtuals Ventures",
+            "Contango Digital",
+            "CMS Holdings",
+            "Serge Ibaka"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jared Augustine (co-founder and Executive Chairman) and Joe O'Rourke (co-founder and CEO)",
+          "source": "https://www.prnewswire.com/news-releases/billy-bets-raises-financing-from-coinbase-ventures-to-disrupt-250-billion-market-with-ai-for-sports-prediction-markets-302546782.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Billy Bets — AI agent for sports prediction markets built on Base (Coinbase's Layer 2): analyses prediction markets and betting exchanges in real time, surfaces edges, routes wagers to the best price and executes automated strategies via the Billy Terminal (launched June 2025); the ecosystem is powered by the $BILLY utility token (staking rewards, loyalty incentives, exclusive access)",
+          "source": "https://www.prnewswire.com/news-releases/billy-bets-raises-financing-from-coinbase-ventures-to-disrupt-250-billion-market-with-ai-for-sports-prediction-markets-302546782.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private; Billy Terminal launched June 2025 and had routed over $1M in betting volume, growing 23% per week, at the September 2025 pre-seed announcement",
+          "source": "https://www.prnewswire.com/news-releases/billy-bets-raises-financing-from-coinbase-ventures-to-disrupt-250-billion-market-with-ai-for-sports-prediction-markets-302546782.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: $1M Pre-Seed (announced by the company 4 Sep 2025, led by Coinbase Ventures, with Virtuals Ventures, Contango Digital, CMS Holdings and athlete/crypto-native angels participating). TOKEN FLAG: this financing is NOT a token sale in any fetched source — it is framed as a venture pre-seed round in the company; the pre-existing $BILLY utility token (a Solana token in Decrypt's May 2025 reporting, later associated with Base) is the product's utility token, and 'expanded $BILLY token utility' is listed as a use of the capital. No foundation-as-seller framing arises. JUDGEMENT CALL: Decrypt's May 2025 report of a closed $1M pre-seed (Coinbase Ventures, CMS Holdings, Serge Ibaka) is treated as the same round as the September 2025 company release, not a second round (see round note). OMITTED: founded-year, headquarters and legal name are not attested in a fetched non-database source (a New York base and 'Billy Bets Inc' appear only in database profiles).",
+          "source": "https://decrypt.Co/319598/ai-sports-betting-agent-billy-bets-crypto?amp=1",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bilt Rewards is a loyalty and payments platform that lets renters earn points on rent payments, and members earn rewards on mortgage payments and neighbourhood spending. Points can be redeemed for travel, rent payments and other benefits, including towards a down payment on a home.",
@@ -116708,9 +117961,163 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Bilt Rewards",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://www.bilt.com"
+      "website": "https://www.bilt.com",
+      "funding_rounds": [
+        {
+          "id": "bilt-rewards-growth-2021",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2021-09-21",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://newsroom.biltrewards.com/bilt-rewards-raises-60-million",
+          "note": "Evidence note: Bilt's own newsroom release (fetched) 'announces a growth funding round of $60 million, with investment from Wells Fargo, Mastercard, and a group of the nation's largest real estate owners including Blackstone, AvalonBay Communities, Douglas Elliman, New Valley Ventures, Equity Residential, GID, LENx, The Moinian Group, Morgan Properties, Related Group, and Starwood Capital Group'; TechCrunch (21 Sep 2021, fetched) corroborates '$60 million in growth funding' at a $350M valuation (a valuation, not encoded) and calls it the company's first major external financing round. JUDGEMENT CALLS: (1) stage — the company and TechCrunch frame this as 'growth funding', so Growth is encoded; database 'Series A' labels for this round are not used (see the series-label call in the funding-note). (2) No lead is named in either fetched source, so no lead is encoded; Wells Fargo and Mastercard are participants, not asserted leads. (3) Announced date is TechCrunch's 21 Sep 2021 publication date for the same announcement.",
+          "participants": [
+            "Wells Fargo",
+            "Mastercard",
+            "Blackstone",
+            "AvalonBay Communities",
+            "Douglas Elliman",
+            "New Valley Ventures",
+            "Equity Residential",
+            "GID",
+            "LENx",
+            "The Moinian Group",
+            "Morgan Properties",
+            "Related Group",
+            "Starwood Capital Group"
+          ]
+        },
+        {
+          "id": "bilt-rewards-growth-2022",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2022-10-25",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2022/10/25/bilt-rewards-valuation-1-5b-renter-credit-card/",
+          "note": "Evidence note: TechCrunch (25 Oct 2022, fetched) reports Bilt 'entered unicorn status after securing $150 million in a growth round led by Left Lane Capital', with Wells Fargo, Greystar, Invitation Homes, Camber Creek, Fifth Wall, Smash Capital, Prosus Ventures and Kairos joining; the $1.5B figure in the headline is a valuation and is not encoded. TechCrunch also states the round took total funding to 'about $213 million' — a cumulative figure (note only) that exceeds the $210M sum of the two announced rounds by ~$3M, an unexplained gap flagged in the funding-note; no additional round is encoded to fill it.",
+          "lead_investors": [
+            "Left Lane Capital"
+          ],
+          "participants": [
+            "Wells Fargo",
+            "Greystar",
+            "Invitation Homes",
+            "Camber Creek",
+            "Fifth Wall",
+            "Smash Capital",
+            "Prosus Ventures",
+            "Kairos"
+          ]
+        },
+        {
+          "id": "bilt-rewards-growth-2024",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-01-24",
+          "amount": 200000000,
+          "currency": "USD",
+          "source": "https://newsroom.biltrewards.com/bilt-rewards-announces-200-million-raise-valuing-company-at-3-1-billion",
+          "note": "Evidence note: Bilt's own newsroom release (New York, 24 Jan 2024, fetched) announces 'a $200 million equity investment, led by General Catalyst, with significant contributions by Eldridge, alongside existing investors Left Lane Capital, Camber Creek and Prosus Ventures'; the $3.1B figure is a valuation and is not encoded. Stage encoded as Growth following the company's growth-funding framing across its rounds; no series label is used in the release (see funding-note). Eldridge is encoded as a participant, not a co-lead: the release says 'led by General Catalyst, with significant contributions by Eldridge' (Ontario Teachers' later release phrases it 'led by General Catalyst and Eldridge' — the company's own release wording is followed, conflict flagged here).",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Eldridge",
+            "Left Lane Capital",
+            "Camber Creek",
+            "Prosus Ventures"
+          ]
+        },
+        {
+          "id": "bilt-rewards-growth-2024-aug",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2024-08-01",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://www.OTPP.com/en-ca/about-us/news-and-insights/2024/bilt-rewards-secures-150-million-in-additional-funding-led-by-teachers-venture-growth/",
+          "note": "Evidence note: Ontario Teachers' own release (1 Aug 2024, fetched) announces Bilt 'has raised an additional $150 million in funding. The investment round was led by Teachers' Venture Growth (TVG), the late-stage venture and growth investment arm of Ontario Teachers' Pension Plan, with participation from existing investors and new endowments including Vanderbilt University and the University of Illinois.' JUDGEMENT CALL: database tables label this round a 'Series C extension' — no fetched primary source uses a series label, so Growth is encoded per the investor's own 'late-stage venture and growth' framing; the round is a discrete new $150M raise, not merged into the January 2024 round. No valuation was stated in this release (secondary $3.25B figures are not encoded).",
+          "lead_investors": [
+            "Teachers' Venture Growth"
+          ],
+          "participants": [
+            "Vanderbilt University Endowment",
+            "University of Illinois Foundation"
+          ]
+        },
+        {
+          "id": "bilt-rewards-growth-2025",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2025-07-10",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://www.housingwire.com/articles/bilt-raises-250m-to-expand-into-mortgages-with-backing-from-uwm/",
+          "note": "Evidence note: HousingWire (10 Jul 2025, fetched) reports Bilt 'has secured a $250 million funding round led by General Catalyst and GID, with participation from United Wholesale Mortgage (UWM)' and that UWM made 'a $100 million investment' within the round; FinTech Futures (fetched) corroborates the $250M co-led by General Catalyst and GID with UWM investing $100M. The $10.75B figure is a valuation and is not encoded. The round is described by the company (via FT Partners' transaction note, search-indexed) as 'new primary funding' — primary capital, not a secondary or listing event. Database 'Series D' labels are not used (see funding-note).",
+          "lead_investors": [
+            "General Catalyst",
+            "GID"
+          ],
+          "participants": [
+            "United Wholesale Mortgage"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019 (founded by Ankur Jain in 2019 and officially launched in June 2021 out of Kairos HQ)",
+          "source": "https://en.wikipedia.org/wiki/Bilt_Rewards",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ankur Jain (founder and CEO)",
+          "source": "https://en.wikipedia.org/wiki/Bilt_Rewards",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, New York, United States",
+          "source": "https://en.wikipedia.org/wiki/Bilt_Rewards",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bilt Rewards — loyalty and payments platform for home and neighborhood: members earn Bilt Points on rent and mortgage payments and neighborhood spend, redeemable for travel (1:1 transfers to airline/hotel programs), rent, or a home down payment; includes the Bilt Mastercard / Bilt Card 2.0",
+          "source": "https://newsroom.biltrewards.com/bilt-rewards-announces-200-million-raise-valuing-company-at-3-1-billion",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bilt Technologies, Inc.",
+          "source": "https://www.bilt.com/terms",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private; last announced round July 2025 ($250M at a $10.75B valuation, a valuation not a round size); in January-February 2026 it relaunched its card program as Bilt Card 2.0 (issued by Column N.A. via Cardless), ending the Wells Fargo card partnership",
+          "source": "https://en.wikipedia.org/wiki/Bilt_Rewards",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Five verified rounds totalling $810M, all framed by the company/trade press as growth or equity funding: $60M (Sep 2021), $150M (Oct 2022, Left Lane Capital), $200M (Jan 2024, General Catalyst), $150M additional (Aug 2024, Teachers' Venture Growth) and $250M (Jul 2025, General Catalyst and GID, incl. $100M from United Wholesale Mortgage). SERIES-LABEL JUDGEMENT CALL: database/filing-derived tables (Caplight, Forge, Tracxn) variously label these Series A/B/C/C-extension/D — the labels conflict between tables and no fetched company release or trade article uses them, so all five are encoded as Growth and the database series labels are excluded. Cumulative check: TechCrunch put total funding at 'about $213M' after Oct 2022 versus $210M as the sum of the two announced rounds — the ~$3M gap is unexplained and no round is encoded for it. EXCLUDED: reported Nov 2026 talks of a possible ~$500M raise at an ~$18B valuation — talks, not a round; valuations are notes only, never amounts.",
+          "source": "https://techcrunch.com/2022/10/25/bilt-rewards-valuation-1-5b-renter-credit-card/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Binaris built an application-optimised serverless platform offering low-latency functions as a service for web-scale and enterprise applications. Lightspeed lists Binaris as acquired by Twitter, but no independent corroboration of that acquisition was found and the company appears defunct.",
@@ -116724,8 +118131,45 @@
         }
       ],
       "name": "Binaris",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://lsvp.com/portfolio/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (per API Evangelist's provider profile, fetched; CONFLICT FLAGGED: CB Insights' database profile of the successor company Reshuffle says the company, formerly Binaris, was founded in 2016 — the conflict is not resolved by any fetched primary source)",
+          "source": "https://providers.apievangelist.com/providers/binaris/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Avner Braverman (co-founder and CEO) and Amir Shevat (co-founder)",
+          "source": "https://techcrunch.com/2021/03/23/twitter-acquihires-team-from-reshuffle-to-work-on-its-api-platform/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Binaris — fast, low-latency Function-as-a-Service (serverless) platform for running production Node.js workloads, with the 'bn' command-line tool and Node.js SDK; the company later pivoted/rebranded as Reshuffle, an API-integration / live-template app platform",
+          "source": "https://providers.apievangelist.com/providers/binaris/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Defunct / acqui-hired — Binaris pivoted and rebranded as Reshuffle; on 23 March 2021 Twitter announced a 'strategic acquihire' of Reshuffle: its entire seven-person team, including co-founders Avner Braverman and Amir Shevat, joined Twitter and Reshuffle's commercial product was wound down (terms not disclosed). The Binaris hosted platform (binaris.io / binaris.com) is no longer in service",
+          "source": "https://techcrunch.com/2021/03/23/twitter-acquihires-team-from-reshuffle-to-work-on-its-api-platform/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY outcome — no discrete funding round is attested in any fetched primary or reputable trade source, so no round is encoded. What fetched sources attest: (1) Dell Technologies Capital's own release (11 Oct 2017) lists Binaris among its new investments, but gives no Binaris-specific amount or stage (its 'Series A and B' wording covers the whole cohort), so no round is encoded from it. (2) VentureBeat (Oct 2019) says successor company Reshuffle 'has raised $9.6 million in seed funding to date, led by Lightspeed Ventures' — a CUMULATIVE total, note only, never a round. (3) TechCrunch's acquihire report cites PitchBook putting Reshuffle's backing at $6.35M — database-only and in conflict with the $9.6M figure; excluded. Crunchbase's Binaris round table (seed and convertible note, amounts obfuscated) is likewise database-only and excluded. Headquarters and legal name are omitted: Sunnyvale (Crunchbase) and Tel Aviv (CB Insights) appear only in database profiles and conflict.",
+          "source": "https://venturebeat.com/business/reshuffle-aims-to-speed-app-development-by-handling-the-frontend-backend-and-data",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Binary Korea (listed as 'Binary' in Hashed's portfolio) was a wholly-owned HYBE subsidiary and platform company using blockchain technology to enhance fandom platforms in entertainment, launching the creator fandom platform THEUS. HYBE announced in March 2025 that it would absorb and merge Binary Korea after it proved highly unprofitable.",
@@ -116734,8 +118178,38 @@
       "hq_city": "Seoul",
       "hq_country": "South Korea",
       "name": "Binary Korea",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.hashed.com/portfolio"
+      "reviewed_at": "2026-12-30",
+      "source": "https://www.hashed.com/portfolio",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022",
+          "source": "https://nft.eu/news/no-bts-no-nfts-hybe-to-shut-down-binary-korea-after-web3-failure",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "THEUS — creator fandom platform launched 22 June 2024 with Sandbox Network (Binary Korea developed the app; Sandbox handled creator onboarding and operations), giving creators dedicated spaces for content, comments, live streams and fan interaction; Binary Korea later agreed with Coinbase to build an Onchain Engagement Protocol for integration into THEUS",
+          "source": "https://www.musicbusinessworldwide.com/hybe-eyes-creator-economy-expansion-with-new-theus-superfan-platform1/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Absorbed into parent HYBE by merger in 2025 — HYBE announced the absorption in March 2025 and the merger was effected in April 2025, after Binary Korea accumulated heavy losses (2023 revenue of just KRW 468,441 against a KRW 4.28 billion net loss, per News1 reporting); CEO at the time was Sungmin Kim",
+          "source": "https://en.topdaily.kr/articles/9686",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "No funding rounds are recorded: Binary Korea was a wholly-owned HYBE subsidiary from its establishment in 2022 until HYBE absorbed it by merger in 2025, and no fetched source frames any discrete external financing round — capital provided by the parent HYBE to its own subsidiary is not a startup round. The September 2024 Coinbase MOU (Onchain Engagement Protocol for THEUS) was a partnership, not a financing. Founders, headquarters and legal name are OMITTED: no fetched non-database source attests them (Sungmin Kim is attested as CEO only, by Music Business Worldwide and HYBE's PR Newswire release).",
+          "source": "https://nft.eu/news/no-bts-no-nfts-hybe-to-shut-down-binary-korea-after-web3-failure",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bindwell applies AI techniques pioneered in drug discovery to agriculture, designing new, more targeted pesticide molecules in-house and testing them in its laboratory for licensing. It is a Y Combinator Winter 2025 company that raised a $6 million seed round co-led by General Catalyst and A Capital in November 2025.",
@@ -116764,9 +118238,84 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bindwell",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://bindwell.ai/"
+      "website": "https://bindwell.ai/",
+      "funding_rounds": [
+        {
+          "id": "bindwell-pre-seed-undisclosed",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "note": "Evidence note: Bindwell's own seed announcement via Business Wire (13 Nov 2025, fetched) states the company 'previously raised a pre-seed from Character Capital before entering Y Combinator's Winter 2025 batch'. JUDGEMENT CALLS: (1) the pre-seed is recorded as a discrete undisclosed round on the primary source's own attestation (cf. slice-EH BetterBank precedents), but no amount, date or lead is attested in any fetched source, so none is encoded; (2) Character Capital is recorded as a participant, not a lead, because the release uses no lead language; (3) Y Combinator Winter 2025 batch membership is attested in the same release but no YC investment terms are stated, so no YC round is encoded.",
+          "participants": [
+            "Character Capital"
+          ]
+        },
+        {
+          "id": "bindwell-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-11-13",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "note": "Evidence note: Company release via Business Wire (San Francisco, 13 Nov 2025, fetched) — Bindwell 'today announced a $6M seed round co-led by General Catalyst and A Capital, with participation from SV Angel and Y Combinator founder Paul Graham'. The funding accelerates development of Bindwell's first proprietary pesticide, expands its AI/biochemistry team and scales laboratory capabilities in San Carlos, California. The same release attests the 2024 founding by Tyler Rose and Navvye Anand and the earlier Character Capital pre-seed. Aggregator claims of additional seed participants (e.g. Liquid 2 Ventures, Basis Set) appear only in database-style profiles and are NOT encoded.",
+          "lead_investors": [
+            "General Catalyst",
+            "A Capital"
+          ],
+          "participants": [
+            "SV Angel",
+            "Paul Graham"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tyler Rose and Navvye Anand — met at the Wolfram Summer Research Program and began the work as a research project in December 2023; Rose left high school in his senior year and Anand left Caltech in his freshman year to build Bindwell",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (biological-validation laboratory in San Carlos, California)",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bindwell AI pesticide-discovery platform — applies drug-discovery AI to agriculture: Foldwell, a protein-folding model 4x faster than DeepMind's AlphaFold, plus PLAPT (scans every known synthesised compound in six hours) and APPT protein-interaction models with uncertainty quantification; Bindwell designs proprietary, targeted pesticide molecules in-house and licenses them to agrochemical companies rather than selling software",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private company; a Y Combinator Winter 2025 batch company; at its November 2025 seed announcement it was in talks with major global agrochemical players and expected to close its first licensing deal soon",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: an undisclosed pre-seed from Character Capital (before the YC Winter 2025 batch; no amount or date attested in a fetched source) and a $6M Seed announced 13 Nov 2025, co-led by General Catalyst and A Capital with SV Angel and Paul Graham participating. Y Combinator batch membership is not encoded as a round (no terms attested). Database/aggregator round tables were not relied on.",
+          "source": "https://www.businesswire.com/news/home/20251103558856/en/Bindwell-Raises-$6M-to-Discover-New-Safer-Pesticides-with-AI",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BioAge Labs is a clinical-stage biotechnology company developing therapeutic candidates for metabolic diseases such as obesity by targeting the biology of human aging, using a discovery platform based on longitudinal human samples and health records. It went public on Nasdaq (BIOA) in 2024.",
@@ -116806,9 +118355,157 @@
       "hq_city": "Emeryville",
       "hq_country": "United States",
       "name": "BioAge Labs",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://bioagelabs.com/"
+      "website": "https://bioagelabs.com/",
+      "funding_rounds": [
+        {
+          "id": "bioage-labs-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://pear.vc/pear-portfolio-company-bioage-labs-announces-oversubscribed-170m-series-d-financing-to-drive-development-of-obesity-and-metabolic-disease-therapeutics/",
+          "note": "Evidence note: Pear VC's own post (fetched) states: 'That year [2015], Pear invested in BioAge's initial seed financing, and we have gone on to successively back BioAge at every subsequent round, including the Series D.' JUDGEMENT CALL: the seed is recorded as a discrete undisclosed round on the investor's own attestation, but no amount or exact date is attested in any fetched source, so none is encoded (a $3M seed figure in a University of Tartu presentation was seen only in search results, was not fetched, and is not relied on).",
+          "participants": [
+            "Pear VC"
+          ]
+        },
+        {
+          "id": "bioage-labs-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-07-28",
+          "amount": 10900000,
+          "currency": "USD",
+          "source": "https://a16z.com/announcement/bioage/",
+          "note": "Evidence note: Andreessen Horowitz's announcement post (28 Jul 2017, fetched) announces the firm's investment in BioAge and names Kristen Fortney as CEO co-founder; the $10.9M amount rests on GenomeWeb's report 'BioAge Labs Raises $10.9M, Partners with Estonian Genome Center to Develop Anti-Aging Drugs' (14 Sep 2017 — headline fetched; article body paywalled). JUDGEMENT CALLS: (1) the announced date encoded is the a16z announcement date, 2017-07-28; (2) Andreessen Horowitz is encoded as lead on the consistent secondary record that the round was led by the Andreessen Horowitz Bio Fund — the a16z post itself does not use the word 'lead' and no participants are encoded from it; (3) CONFLICT FLAGGED: the SEC 424B4 prospectus (fetched) shows the 2017 Series A comprised A-1 to A-4 tranches including outstanding SAFEs converted into Series A stock, with aggregate liquidation preference of about $13.9M (A-1 alone $11.82M); the announced $10.9M press figure is encoded and the filing structure flagged rather than substituted.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "bioage-labs-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 23000000,
+          "currency": "USD",
+          "source": "https://www.fenwick.com/insights/experience/fenwick-represents-bioage-in-23-million-series-b-financing",
+          "note": "Evidence note: Fenwick's deal note (fetched) states it represented BioAge Labs, Inc. in its $23 million Series B financing, led by Felicis Ventures with participation from existing investors Andreessen Horowitz, Caffeinated Capital, PEAR Ventures and AME Cloud Ventures, and new investors Khosla Ventures (spelled 'Kholsa' in the Fenwick note; normalised here) and Redpoint Ventures. JUDGEMENT CALLS: (1) the announced date is OMITTED — the fetched Fenwick page carries no date; the SEC 424B4 prospectus (fetched) records the Series B shares as sold in 2018 for gross proceeds of $22.9M, while secondary coverage dates the company announcement to January 2019, so no date is asserted from an unfetched source; (2) the announced $23M figure is encoded over the filing's $22.9M gross-proceeds figure, with the discrepancy flagged.",
+          "lead_investors": [
+            "Felicis Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Caffeinated Capital",
+            "PEAR Ventures",
+            "AME Cloud Ventures",
+            "Khosla Ventures",
+            "Redpoint Ventures"
+          ]
+        },
+        {
+          "id": "bioage-labs-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-12-03",
+          "amount": 90000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2020/12/03/2139079/0/en/BioAge-Raises-90M-to-Treat-Aging-and-Age-related-Diseases.html",
+          "note": "Evidence note: Company release via GlobeNewswire (Richmond, Calif., 3 Dec 2020, fetched) — BioAge Labs, Inc. 'has raised $90 million in an oversubscribed Series C financing. The raise was co-led by Andreessen Horowitz and serial entrepreneur, Elad Gil, and included new investors Kaiser Foundation Hospitals, AARP Foundation (through the RockCreek Impact Fund) and Phi-X Capital… Current investors including Caffeinated Capital, Redpoint Ventures, PEAR Ventures, AME Cloud Ventures, Felicis Ventures, and others also participated.' The release's statement that the company had raised $127 million in venture capital since its 2015 founding is a CUMULATIVE total — a funding-note figure only, never a round.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Elad Gil"
+          ],
+          "participants": [
+            "Kaiser Foundation Hospitals",
+            "AARP Foundation",
+            "Phi-X Capital",
+            "Caffeinated Capital",
+            "Redpoint Ventures",
+            "PEAR Ventures",
+            "AME Cloud Ventures",
+            "Felicis Ventures"
+          ]
+        },
+        {
+          "id": "bioage-labs-series-d-2024",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2024-02-13",
+          "amount": 170000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20240213546755/en/BioAge-Announces-%24170-Million-Oversubscribed-Series-D-Financing-to-Accelerate-Development-of-Obesity-and-Metabolic-Disease-Therapeutics",
+          "note": "Evidence note: Company release via Business Wire (Richmond, Calif., 13 Feb 2024, fetched) — BioAge announced 'the completion of an oversubscribed Series D financing round of $170 million led by Sofinnova Investments', with new investors Longitude Capital, RA Capital, Cormorant Asset Management, RTW Investments, SV Health Investors, OrbiMed Advisors, Sands Capital, Pivotal bioVenture Partners, Osage University Partners, Lilly Ventures and Amgen Ventures participating alongside existing investor Andreessen Horowitz (a16z) Bio + Health. The funding supported Phase 2 development of azelaprag in combination with Lilly's Zepbound (tirzepatide).",
+          "lead_investors": [
+            "Sofinnova Investments"
+          ],
+          "participants": [
+            "Longitude Capital",
+            "RA Capital",
+            "Cormorant Asset Management",
+            "RTW Investments",
+            "SV Health Investors",
+            "OrbiMed Advisors",
+            "Sands Capital",
+            "Pivotal bioVenture Partners",
+            "Osage University Partners",
+            "Lilly Ventures",
+            "Amgen Ventures",
+            "Andreessen Horowitz (a16z) Bio + Health"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015",
+          "source": "https://www.globenewswire.com/news-release/2020/12/03/2139079/0/en/BioAge-Raises-90M-to-Treat-Aging-and-Age-related-Diseases.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Kristen Fortney (co-founder and CEO) and Eric Morgen (co-founder and COO)",
+          "source": "https://pear.vc/pear-portfolio-company-bioage-labs-announces-oversubscribed-170m-series-d-financing-to-drive-development-of-obesity-and-metabolic-disease-therapeutics/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Richmond, California, United States",
+          "source": "https://www.sec.gov/Archives/edgar/data/1709941/000119312524226927/d835745d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BioAge human-aging discovery platform (longitudinal human cohorts and multi-omic profiling) and therapeutic pipeline for metabolic diseases — lead candidate azelaprag, an oral apelin receptor (APJ) agonist for obesity (development terminated in December 2024 after liver-enzyme elevations in the Phase 2 STRIDES trial), succeeded as lead candidate by BGE-102, an oral brain-penetrant NLRP3 inhibitor",
+          "source": "https://www.sec.gov/Archives/edgar/data/1709941/000119312524226927/d835745d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BioAge Labs, Inc. (Delaware corporation, incorporated 1 April 2015)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1709941/000119312524226927/d835745d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Public — listed on the Nasdaq Global Select Market under the ticker BIOA following its initial public offering in September 2024 (11,000,000 shares at $18.00 per share); clinical-stage company with no product revenue to date",
+          "source": "https://www.sec.gov/Archives/edgar/data/1709941/000119312524226927/d835745d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified pre-IPO ladder: an undisclosed Pear VC seed (2015), $10.9M Series A (2017, Andreessen Horowitz), $23M Series B (announced figure; SEC filing records $22.9M gross proceeds on shares sold in 2018), $90M Series C (3 Dec 2020, a16z/Elad Gil) and $170M Series D (13 Feb 2024, Sofinnova Investments) — $293.9M in announced priced rounds. The company's $127M cumulative figure at the Series C is a note only. NOT ROUNDS: the September 2024 IPO, its overallotment and the concurrent ~$10.6M private placement to Sofinnova at the IPO price (listing events, incl. a PIPE-style concurrent placement), the 2026 follow-on public offering, the 2021 Series C share issuance to Amgen under a collaboration agreement, and all loan facilities. Database/Form D-derived tables (Forge, Dealroom) were not relied on.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1709941/000119312524226927/d835745d424b4.htm",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "University of Edinburgh spinout developing liquid-biopsy technology, including the BioCaptis/BioCollector device, that captures cell-free DNA from patients' blood in greater quantities than a standard blood draw to improve early cancer diagnosis and monitoring.",
@@ -116830,9 +118527,111 @@
       "hq_city": "Edinburgh",
       "hq_country": "United Kingdom",
       "name": "BioCaptiva",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
-      "website": "https://www.biocaptiva.com"
+      "website": "https://www.biocaptiva.com",
+      "funding_rounds": [
+        {
+          "id": "biocaptiva-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "More than £1 million",
+          "source": "https://edinburgh-innovations.ed.ac.uk/expertise/spinout-biocaptiva-aims-to-unlock-blood-based-biopsies",
+          "note": "Evidence note: Edinburgh Innovations' spinout profile (fetched) states: 'With Edinburgh Innovations' support BioCaptiva has attracted more than £1 million in seed investment from Edinburgh-based investment syndicate Archangels and Scottish Enterprise', to fund first trials of the BioCollector/BioCaptis cfDNA-capture device. JUDGEMENT CALLS: (1) no exact amount is attested in any fetched source — the amount is recorded as the reported wording 'more than £1 million' (amount_text) with no numeric amount; (2) no announcement date is attested, so the date is OMITTED (the 2021 spin-out year is attested by the company's June 2022 release); (3) no lead is asserted — the profile uses no lead language, so both investors are participants.",
+          "participants": [
+            "Archangels",
+            "Scottish Enterprise"
+          ]
+        },
+        {
+          "id": "biocaptiva-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-06-01",
+          "amount": 2100000,
+          "currency": "GBP",
+          "source": "https://www.prnewswire.co.uk/news-releases/biocaptiva-announces-oversubscribed-ps2-1-million-additional-seed-financing-to-complete-first-in-human-trial-with-the-biocaptis-895513675.html",
+          "note": "Evidence note: Company release via PR Newswire (Edinburgh, 1 Jun 2022, fetched) — BIOCAPTIVA Ltd 'announces an oversubscribed £2.1 million additional seed funding round', led by existing investor Archangels and joined by Scottish Enterprise, Cancer Research Horizons (the release also prints the singular 'Cancer Research Horizon') and new investor Old College Capital, the University of Edinburgh's in-house venture investment fund; proceeds funded the first in-human trials of the BioCaptis cfDNA-capture device. JUDGEMENT CALL: the round is encoded as a second, discrete Seed round following the company's own 'additional seed' framing, rather than merged into the 2021 seed.",
+          "lead_investors": [
+            "Archangels"
+          ],
+          "participants": [
+            "Scottish Enterprise",
+            "Cancer Research Horizons",
+            "Old College Capital"
+          ]
+        },
+        {
+          "id": "biocaptiva-funding-round-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-03-11",
+          "amount": 1580000,
+          "currency": "GBP",
+          "source": "https://edinburgh-innovations.ed.ac.uk/news/spinout-biocaptiva-raises-1-58-million-and-launches-its-first-product-in-the-us",
+          "note": "Evidence note: Edinburgh Innovations news (University of Edinburgh, page dated 11 Mar 2026, fetched) — 'University of Edinburgh biotech spinout BIOCAPTIVA has raised £1.58 million for its liquid biopsy technology. The raise was led by existing investor Archangels, with support from Old College Capital — the University's in-house venture investment fund, BBI, Scottish Enterprise, and new investor EverQuest Capital Partners', alongside the US research-use launch of its msX kits in Boston. JUDGEMENT CALLS: (1) the fetched announcement gives no stage label, so the round is stage-undisclosed; (2) the announced date encoded is the fetched announcement page's date (11 Mar 2026) — some trade coverage dates the announcement 9–10 Mar 2026, flagged not resolved; (3) 'BBI' is recorded exactly as printed in the University release (trade coverage expands it inconsistently).",
+          "lead_investors": [
+            "Archangels"
+          ],
+          "participants": [
+            "Old College Capital",
+            "BBI",
+            "Scottish Enterprise",
+            "EverQuest Capital Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.prnewswire.co.uk/news-releases/biocaptiva-announces-oversubscribed-ps2-1-million-additional-seed-financing-to-complete-first-in-human-trial-with-the-biocaptis-895513675.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Professor Tim Aitman (then Director of the Centre for Genomic and Experimental Medicine, now the Institute for Genetics and Cancer) and Professor Mark Bradley (School of Chemistry), University of Edinburgh",
+          "source": "https://edinburgh-innovations.ed.ac.uk/news/spinout-biocaptiva-raises-1-58-million-and-launches-its-first-product-in-the-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Edinburgh, Scotland, United Kingdom (based in Edinburgh; tenant at the Roslin Innovation Centre on the University of Edinburgh's Easter Bush Campus)",
+          "source": "https://www.prnewswire.co.uk/news-releases/biocaptiva-announces-oversubscribed-ps2-1-million-additional-seed-financing-to-complete-first-in-human-trial-with-the-biocaptis-895513675.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Liquid-biopsy cell-free DNA (cfDNA) technology — the BioCaptis/BioCollector device, which works alongside a standard apheresis machine to capture up to 100x more cfDNA than a conventional blood draw, and the msX magnetic-bead platform/kits, which extract cfDNA directly from whole blood without centrifugation or plasma separation for cancer research and diagnostics (US research-use launch, March 2026)",
+          "source": "https://edinburgh-innovations.ed.ac.uk/news/spinout-biocaptiva-raises-1-58-million-and-launches-its-first-product-in-the-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BIOCAPTIVA Ltd",
+          "source": "https://www.prnewswire.co.uk/news-releases/biocaptiva-announces-oversubscribed-ps2-1-million-additional-seed-financing-to-complete-first-in-human-trial-with-the-biocaptis-895513675.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private University of Edinburgh spinout; launched its first commercial product (msX kits for research use) in the United States in March 2026 alongside a £1.58M raise, with CEO Jeremy Wheeler leading the commercial push",
+          "source": "https://edinburgh-innovations.ed.ac.uk/news/spinout-biocaptiva-raises-1-58-million-and-launches-its-first-product-in-the-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: seed investment of more than £1M from Archangels and Scottish Enterprise at the 2021 spin-out (exact figure and date not disclosed in a fetched source), an oversubscribed £2.1M additional seed round (1 Jun 2022, Archangels-led, with Scottish Enterprise, Cancer Research Horizons and Old College Capital) and a £1.58M stage-undisclosed raise (Mar 2026, Archangels-led). Aggregator cumulative totals (~£3.7M across two rounds, omitting the initial seed; ~£4.68M across three) are database/aggregator figures and are notes only, never rounds.",
+          "source": "https://edinburgh-innovations.ed.ac.uk/news/spinout-biocaptiva-raises-1-58-million-and-launches-its-first-product-in-the-us",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BioCatch is a behavioural biometrics company that analyses how users interact with devices and online sessions to detect fraud and verify legitimate users for banks and financial institutions. Sapphire Ventures lists BioCatch as acquired by Visa (2026), under a definitive agreement announced in August 2026.",
@@ -116878,9 +118677,126 @@
       "hq_city": "Tel Aviv",
       "hq_country": "Israel",
       "name": "BioCatch",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.biocatch.com"
+      "website": "https://www.biocatch.com",
+      "funding_rounds": [
+        {
+          "id": "biocatch-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-06-17",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.co.uk/news-releases/biocatch-raises-10-million-led-by-ourcrowd-and-blumberg-capital-to-fuel-rapid-growth-263437671.html",
+          "note": "Evidence note: Company release via PR Newswire (Boston, 17 Jun 2014, fetched) — BioCatch 'has completed a $10 million financing round… led by venture capital firm Blumberg Capital and equity crowdfunding firm OurCrowd. Existing investors also participated' (unnamed). The release attests the 2011 founding. JUDGEMENT CALL: the release itself does not use a stage label; the Series A label follows contemporaneous trade coverage (Finovate's 'initial Series A funding round') and the consistent later record — flagged here (cf. slice-EH BETA Data precedent). Participants beyond the two leads are not named in the fetched release, so none are encoded.",
+          "lead_investors": [
+            "Blumberg Capital",
+            "OurCrowd"
+          ]
+        },
+        {
+          "id": "biocatch-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-03-12",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.biocatch.com/press-release/behavioral-biometrics-leader-biocatch-closes-30m-new-investment",
+          "note": "Evidence note: Company release (New York / Tel Aviv, 12 Mar 2018, fetched from BioCatch's own press archive) — BioCatch 'has closed a $30 million financing round… led by Maverick Ventures, with additional participation from American Express Ventures, NexStar Partners, Kreos Capital, CreditEase, OurCrowd, JANVEST Capital and other existing investors'. JUDGEMENT CALLS: (1) the company's release does not use a stage label; the Series B label follows contemporaneous Calcalist/CTech reporting of the same announcement as a 'Series B financing round' — flagged here; (2) Kreos Capital is a venture-debt firm but is framed by the company as a participant in this financing round, so it is encoded as a participant as framed (any separate Kreos debt facility is NOT a round and is not encoded).",
+          "lead_investors": [
+            "Maverick Ventures"
+          ],
+          "participants": [
+            "American Express Ventures",
+            "NexStar Partners",
+            "Kreos Capital",
+            "CreditEase",
+            "OurCrowd",
+            "JANVEST Capital"
+          ]
+        },
+        {
+          "id": "biocatch-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-04-15",
+          "amount": 145000000,
+          "currency": "USD",
+          "source": "https://www.baincapital.com/news/biocatch-closes-145-million-investment-led-bain-capital-tech-opportunities",
+          "note": "Evidence note: Bain Capital release (New York / Tel Aviv, 15 Apr 2020, fetched) — BioCatch 'today announced it has completed a $145 million Series C investment led by Bain Capital Tech Opportunities. Also joining the round are new investors including Industry Ventures as well as existing shareholders American Express Ventures, CreditEase, Maverick Ventures and OurCrowd, among others.'",
+          "lead_investors": [
+            "Bain Capital Tech Opportunities"
+          ],
+          "participants": [
+            "Industry Ventures",
+            "American Express Ventures",
+            "CreditEase",
+            "Maverick Ventures",
+            "OurCrowd"
+          ]
+        },
+        {
+          "id": "biocatch-series-c-extension-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-09-30",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20200930005258/en/Major-Global-Banks-Invest-20-Million-in-BioCatch-and-Join-American-Express-Ventures-on-New-Client-Innovation-Board",
+          "note": "Evidence note: Company release via Business Wire (New York / Tel Aviv, 30 Sep 2020, fetched) — 'four major global banks — Barclays, Citi, HSBC and National Australia Bank (NAB) — have invested $20 million in the company, extending the company's recent Series C fundraising round to a total of $168 million raised', alongside the creation of the BioCatch Client Innovation Board. JUDGEMENT CALLS: (1) the extension is encoded as a discrete Series C round following the slice-EH BibliU tranche precedent, since the company announced it as a separate investment by four new investors five months after the first close; no single lead is named, so the four banks are participants; (2) ARITHMETIC DISCREPANCY FLAGGED: $145M + $20M = $165M, not the $168M total the release states — the attested tranche amounts are encoded as announced and the $168M figure is a funding-note total only.",
+          "participants": [
+            "Barclays",
+            "Citi",
+            "HSBC",
+            "National Australia Bank"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011",
+          "source": "https://www.businesswire.com/news/home/20200930005258/en/Major-Global-Banks-Invest-20-Million-in-BioCatch-and-Join-American-Express-Ventures-on-New-Client-Innovation-Board",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Avi Turgeman and Benny Rosenbaum — JUDGEMENT CALL: Uri Rivner is named as a third co-founder in secondary profiles only (not in a fetched primary source in this pass) and is flagged rather than asserted",
+          "source": "https://kr-asia.com/israeli-behavioral-biometrics-firm-biocatch-nabs-usd-20-million-from-four-major-banks",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Tel Aviv, Israel (company announcements also datelined New York, United States)",
+          "source": "https://www.baincapital.com/news/biocatch-closes-145-million-investment-led-bain-capital-tech-opportunities",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BioCatch behavioral biometrics / behavioral-first fraud intelligence platform — continuously analyses thousands of application, behavioral, device and network signals (keystrokes, touch gestures, device handling) to distinguish legitimate users from fraudsters in real time, detecting account takeovers, scams, application fraud and mule accounts for more than 400 financial institutions (20 billion sessions a month, 760 million users, 1.8 billion devices at completion of the Visa acquisition)",
+          "source": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.23081.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired — Visa completed its $2.4 billion cash acquisition of BioCatch on 1 December 2026, under the definitive agreement signed 3 August 2026 with funds advised by Permira and other shareholders; BioCatch now sits within Visa's Value-Added Services portfolio. Before the sale, Permira funds held a majority stake (taken in 2024, after a minority position in early 2023)",
+          "source": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.23081.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $10M Series A (17 Jun 2014, Blumberg Capital / OurCrowd), $30M Series B (12 Mar 2018, Maverick Ventures), $145M Series C (15 Apr 2020, Bain Capital Tech Opportunities) and a $20M Series C extension (30 Sep 2020, Barclays / Citi / HSBC / NAB) — $205M total. The company's stated $168M Series C total does not reconcile with its own $145M + $20M tranches (flagged in the extension note). NOT ROUNDS: Permira's 2023 minority and 2024 majority purchases (secondaries at a reported $1.3B enterprise valuation — a valuation, not capital raised), the reported Sapphire (~$70M, 2023) and Macquarie (~$32M, 2024) secondaries, and Visa's $2.4B acquisition (transaction value). EXCLUDED as database-only: a 2016 ~$7M round, a Feb 2018 ~$4.3M round and pre-2014 angel amounts — no fetched primary source attests them. Legal name OMITTED: 'BioCatch Ltd.' appears only in coverage not fetched as a primary source in this pass.",
+          "source": "https://www.permira.com/news-and-insights/announcements/permira-agrees-sale-of-biocatch-to-visa",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Cloud-based AI platform, born out of research at Stanford and backed by Andreessen Horowitz and Y Combinator, that automates microscopy and biological image analysis for life-sciences researchers and pharmaceutical companies.",
