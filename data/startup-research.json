@@ -113923,9 +113923,88 @@
         }
       ],
       "name": "Beside",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.beside.com"
+      "website": "https://www.beside.com",
+      "funding_rounds": [
+        {
+          "id": "beside-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://www.indexbox.io/blog/beside-raises-32-million-for-ai-receptionist-service/",
+          "note": "Evidence note: Fortune report of 11 Nov 2025 (fetched via IndexBox's full summary of the Fortune article) — Beside 'recently closed a $20 million Series A... The funding follows a $10.5 million Seed round led by Index and $1.4 million in extra SAFE.' The seed is recorded at $10.5M led by Index Ventures. JUDGEMENT CALLS: (1) no fetched source dates the seed, so announced is omitted (Dealroom's Jan 2024 date is database-only and excluded); (2) NextView Ventures' own post (fetched) attests it joined a 'small initial pre-seed round' pre-launch — no amount or date attested, so no pre-seed round is recorded (see funding-note).",
+          "lead_investors": [
+            "Index Ventures"
+          ]
+        },
+        {
+          "id": "beside-safe-note",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount": 1400000,
+          "currency": "USD",
+          "source": "https://www.indexbox.io/blog/beside-raises-32-million-for-ai-receptionist-service/",
+          "note": "Evidence note: Fortune report (fetched via IndexBox summary) states Beside raised '$1.4 million in extra SAFE' alongside its seed; VentureBurn (fetched) likewise reports 'an additional $1.4 million raised through a SAFE note'. JUDGEMENT CALL: a SAFE is a convertible instrument, not a priced stage round — recorded once as stage-undisclosed with the instrument flagged here, rather than dropped, because two fetched sources attest it as a discrete financing component; flagged for the assembly pass to confirm or drop. No date is attested in any fetched source, so announced is omitted."
+        },
+        {
+          "id": "beside-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-11-11",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.indexbox.io/blog/beside-raises-32-million-for-ai-receptionist-service/",
+          "note": "Evidence note: Fortune report of 11 Nov 2025 (fetched via IndexBox's full summary) — Beside 'recently closed a $20 million Series A led by EQT Ventures, with participation from Index Ventures, and angels including Slack founder Stewart Butterfield'; NextView Ventures' post (fetched, 11 Nov 2025) confirms the public launch that day and a '$32M series A from EQT and Index' in headline terms. JUDGEMENT CALL (material): the '$32M Series A' framing in Beside's own blog headline, investor posts, Pulse2 and VentureBurn (all fetched) conflates the cumulative total with the round — per Fortune's breakdown the Series A itself is $20M, and $10.5M seed + $1.4M SAFE + $20M Series A = $31.9M (~$32M total, a funding-note figure only). Other angels named in investor social posts (Clement Delangue, Jean-Charles Samuelian-Werve) were not in the fetched Fortune summary and are not recorded.",
+          "lead_investors": [
+            "EQT Ventures"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Stewart Butterfield"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Maxime Germain (CEO), Bobby Giangeruso (Product), Aymeric Beaumet (CTO), Justin Bureau (Product), Helene Blonz (Growth)",
+          "source": "https://pulse2.com/beside-32-million-raised-for-bringing-ai-to-the-real-economy/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Paris, France (founder and CEO Maxime Germain is Paris-based per Fortune; the company operates in the United States — a Paris HQ is otherwise attested only in database profiles, flagged in the research notes)",
+          "source": "https://www.indexbox.io/blog/beside-raises-32-million-for-ai-receptionist-service/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Beside — AI telephony and messaging assistant for small businesses that rebuilds the phone stack around AI: an AI receptionist/'chief of staff' that answers calls and texts, remembers customer details, books appointments, sends reminders and follows up with leads, via an app connected to the business's existing phone number",
+          "source": "https://ventureburn.com/beside-ai-funding-32m/?utm_source=distillintelligence.com&utm_medium=referral&utm_campaign=news_directory",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — emerged from stealth and launched publicly on 11 November 2025 after 18 months operating in stealth under the name M1, reaching over 20,000 paying customers and about $4 million in annual recurring revenue at launch",
+          "source": "https://ventureburn.com/beside-ai-funding-32m/?utm_source=distillintelligence.com&utm_medium=referral&utm_campaign=news_directory",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified financing stack per Fortune (fetched via IndexBox): $10.5M Seed led by Index Ventures, $1.4M raised via SAFE notes, and a $20M Series A led by EQT Ventures announced 11 Nov 2025 — $31.9M in total, reported in headlines as 'raised $32 million'. JUDGEMENT CALL: the $32M is a cumulative total, NOT the Series A size; the Series A is recorded at $20M. NextView Ventures (fetched) attests participation in a 'small initial pre-seed round' with no amount or date attested, so no pre-seed round is recorded. EXCLUDED as database-only: Dealroom's round table (a $32M 'Series A' and an $11M seed dated Jan 2024) and its $100-250M valuation range — valuations are never rounds. No fetched non-database source attests a founding year or legal name, so neither fact is recorded.",
+          "source": "https://www.indexbox.io/blog/beside-raises-32-million-for-ai-receptionist-service/",
+          "reviewed_at": "2026-12-30"
+        }
+      ],
+      "hq_city": "Paris",
+      "hq_country": "France"
     },
     {
       "description": "Bestow is an enterprise software platform for life insurance and annuity carriers, covering digital application and quoting, underwriting, policy issuance, administration and in-force management. It began as a direct-to-consumer digital life insurer before selling its carrier to Sammons Financial Group in 2024 to focus on its platform business.",
@@ -113956,9 +114035,150 @@
       "hq_city": "Dallas",
       "hq_country": "United States",
       "name": "Bestow",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://valar.com/",
-      "website": "https://www.bestow.com"
+      "website": "https://www.bestow.com",
+      "funding_rounds": [
+        {
+          "id": "bestow-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-08-29",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://www.prweb.com/releases/bestow_raises_2_5_million_in_seed_round_financing/prweb14639850.htm",
+          "note": "Evidence note: Company release via PRWeb (Dallas, 29 Aug 2017, fetched) — Bestow Inc. 'closed a $2.5 million seed round led by New Enterprise Associates (NEA), with participation from Core Innovation Capital, Morpheus Ventures, and 8VC. This is Bestow's first institutional round, bringing its total financing raised since inception in 2016 to $3.1 million.' The release attests founders Melbourne O'Banion and Jonathan Abelmann. The $3.1M is a cumulative total (implying ~$0.6M earlier unattested money) — a funding-note figure only, never a round.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ],
+          "participants": [
+            "Core Innovation Capital",
+            "Morpheus Ventures",
+            "8VC"
+          ]
+        },
+        {
+          "id": "bestow-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-05-21",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/bestow-raises-15-million-in-series-a-financing-300651762.html",
+          "note": "Evidence note: Company release via PR Newswire (Dallas, 21 May 2018, fetched) — Bestow Inc. 'closed $15 million in Series A funding, led by Valar Ventures, with participation from existing investors New Enterprise Associates (NEA), Core Innovation Capital, 8VC, and Morpheus Ventures. This closing brings Bestow's total financing to more than $18 million to-date.' The cumulative $18M+ figure is a funding-note figure only.",
+          "lead_investors": [
+            "Valar Ventures"
+          ],
+          "participants": [
+            "New Enterprise Associates",
+            "Core Innovation Capital",
+            "8VC",
+            "Morpheus Ventures"
+          ]
+        },
+        {
+          "id": "bestow-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-04-24",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/startups/bestow-closes-50m-series-b-for-digital-life-insurance-sees-800-yoy-revenue-growth/",
+          "note": "Evidence note: Crunchbase News (editorial press report, 24 Apr 2020, fetched) — Dallas-based Bestow 'has raised $50 million in a Series B round led by Peter Thiel's Valar Ventures'; existing backers NEA, Morpheus Ventures and Core Innovation Capital participated, along with new investor Sammons Financial. JUDGEMENT CALLS: (1) the company told Crunchbase News it actually completed the financing in February 2020 and announced it in April alongside the Bestow Foundation launch — the 24 Apr 2020 announcement date is recorded, the February close flagged here; (2) Crunchbase News is press coverage, not the Crunchbase database round table, which was not relied on; its '$67.5 million total raised' line is itself attributed to Crunchbase data and is treated as a funding-note figure only.",
+          "lead_investors": [
+            "Valar Ventures"
+          ],
+          "participants": [
+            "New Enterprise Associates",
+            "Morpheus Ventures",
+            "Core Innovation Capital",
+            "Sammons Financial"
+          ]
+        },
+        {
+          "id": "bestow-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-12-16",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/bestow-announces-70-million-in-series-c-funding-301193431.html?ref=ai-360.online",
+          "note": "Evidence note: Company release via PR Newswire (Dallas, 16 Dec 2020, fetched) — Bestow 'announced today a $70 million Series C funding round... This funding round came from new and existing investors, including Breyer Capital, Valar Ventures, New Enterprise Associates, Core Innovation Ventures, Morpheus Ventures and Sammons Financial.' JUDGEMENT CALL: the release names no lead investor, so none is recorded. The release's '$145 million in total funding secured to date' is a cumulative figure that does not reconcile exactly with the sum of announced rounds (see funding-note) — recorded as a note only, never a round.",
+          "participants": [
+            "Breyer Capital",
+            "Valar Ventures",
+            "New Enterprise Associates",
+            "Core Innovation Ventures",
+            "Morpheus Ventures",
+            "Sammons Financial"
+          ]
+        },
+        {
+          "id": "bestow-series-d-2025",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2025-05-13",
+          "amount": 120000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/bestow-closes-120-million-oversubscribed-series-d-funding-co-led-by-growth-equity-at-goldman-sachs-alternatives-and-smith-point-capital-302453102.html",
+          "note": "Evidence note: Company release via PR Newswire (Dallas, 13 May 2025, fetched) — Bestow Inc. 'announced the close of a $120 million oversubscribed Series D funding round, including primary and secondary investments. The round was co-led by Growth Equity at Goldman Sachs Alternatives and Smith Point Capital.' TechCrunch (fetched, same day) adds the split: $75M primary and $45M secondary. JUDGEMENT CALLS: (1) the full $120M is recorded as the round size per both fetched sources, with the primary/secondary split flagged here; (2) the $50M credit facility from TriplePoint Capital announced alongside is a CREDIT FACILITY (debt), not a round — EXCLUDED from rounds and noted in the funding-note only; (3) the release attests the 2024 divestiture of Bestow Life Insurance Company to Sammons Financial Group.",
+          "lead_investors": [
+            "Growth Equity at Goldman Sachs Alternatives",
+            "Smith Point Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://www.prweb.com/releases/bestow_raises_2_5_million_in_seed_round_financing/prweb14639850.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Melbourne O'Banion (co-founder and CEO) and Jonathan Abelmann (co-founder and President)",
+          "source": "https://www.prweb.com/releases/bestow_raises_2_5_million_in_seed_round_financing/prweb14639850.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Dallas, Texas, United States",
+          "source": "https://www.prnewswire.com/news-releases/bestow-announces-70-million-in-series-c-funding-301193431.html?ref=ai-360.online",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bestow platform — end-to-end insurance technology platform for life insurance and annuity carriers, covering product development, advanced underwriting and policy administration across the entire life insurance value chain",
+          "source": "https://www.prnewswire.com/news-releases/bestow-closes-120-million-oversubscribed-series-d-funding-co-led-by-growth-equity-at-goldman-sachs-alternatives-and-smith-point-capital-302453102.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bestow Inc.",
+          "source": "https://www.prnewswire.com/news-releases/bestow-closes-120-million-oversubscribed-series-d-funding-co-led-by-growth-equity-at-goldman-sachs-alternatives-and-smith-point-capital-302453102.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private insurance technology company; in 2024 it divested Bestow Life Insurance Company, its direct-to-consumer carrier, to Sammons Financial Group and now focuses exclusively on its enterprise vertical software platform for life insurance and annuity providers",
+          "source": "https://www.prnewswire.com/news-releases/bestow-closes-120-million-oversubscribed-series-d-funding-co-led-by-growth-equity-at-goldman-sachs-alternatives-and-smith-point-capital-302453102.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $2.5M Seed (Aug 2017, NEA-led), $15M Series A (May 2018, Valar-led), $50M Series B (announced Apr 2020, closed Feb 2020, Valar-led), $70M Series C (Dec 2020, no lead named) and $120M Series D (May 2025, co-led by Goldman Sachs Alternatives' Growth Equity and Smith Point Capital; $75M primary / $45M secondary per TechCrunch). CUMULATIVE CONFLICTS (notes only, never rounds): company releases cite $3.1M total after the seed, 'more than $18M' after the Series A and $145M after the Series C — none reconciles exactly with the announced rounds — and TechCrunch put total equity at 'more than $300 million' after the Series D. EXCLUDED: the $50M TriplePoint credit facility (May 2025) is debt, not a round; PitchBook's $125M Series D and $3.11M seed figures are database-only. Founded-year: company releases say inception in 2016; TechCrunch says co-founded in 2017 — 2016 recorded.",
+          "source": "https://techcrunch.com/2025/05/13/insurtech-bestow-lands-120m-series-d-from-goldman-sachs-smith-point-capital/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BETA Data is a Shanghai-based B2B SaaS platform for financial institutions, providing data- and algorithm-driven digital marketing, investment-advisory and client-management tools for the digital transformation of wealth management. Its own site describes a financial-product database and AI applications used by banks, brokerages, insurers and fund companies.",
@@ -113971,9 +114191,84 @@
       "hq_city": "Shanghai",
       "hq_country": "China",
       "name": "BETA Data",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://betawm.com/"
+      "website": "https://betawm.com/",
+      "funding_rounds": [
+        {
+          "id": "beta-data-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-01-11",
+          "amount_text": "Tens of millions of USD (exact amount undisclosed)",
+          "source": "https://www.ebrun.com/ebrungo/zb/418255.shtml",
+          "note": "Evidence note: Ebrun (Chinese trade press, fetched) reported on 11 January that wealth digital-technology platform BETA (Beta Data) had completed a new round of financing of tens of millions of US dollars (exact amount undisclosed), jointly invested by SIG Asia Investments (Susquehanna) and Lightspeed China Partners, with Yuan Yi Capital as exclusive financial adviser. JUDGEMENT CALLS: (1) stage — the fetched article text calls it only a 'new round'; the Series B label comes from Ebrun's own companion headline for the same announcement (indexed, not in a fetched page body) and is consistent with Pandaily's February 2022 'B+' round, which presupposes a B — recorded as Series B with this flag, following the slice-EG precedent for a publisher's own labelling; (2) date — the article is dated 11 January and its year (2021) is taken from the page's January 2021 context, matching database dating of the Series B to 11 Jan 2021; (3) amount — 'tens of millions of USD' is recorded as amount_text only; Dealroom's $20M figure is database-only, appears to conflate this round with the B+, and is excluded.",
+          "lead_investors": [
+            "SIG Asia Investments",
+            "Lightspeed China Partners"
+          ]
+        },
+        {
+          "id": "beta-data-series-b-plus-2022",
+          "stage": "Series B+",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-02-10",
+          "amount_text": "Undisclosed",
+          "source": "https://pandaily.com/financial-saas-service-platform-beta-datasecures-b-round-financing",
+          "note": "Evidence note: Pandaily (10 Feb 2022, fetched) — 'Beta Data, a SaaS service platform for financial institutions, announced the completion of a round B+ of financing. This round of financing was led by Soft Bank Ventures Asia and followed by existing shareholders SIG Capital and Lightspeed China Partners.' No amount was disclosed in the fetched report, so none is recorded. JUDGEMENT CALL: stage is recorded as 'Series B+' exactly as Pandaily reports it, normalised to 'Series B'; Pandaily names SIG 'Capital' where the 2021 round's investor is SIG Asia Investments (Susquehanna) — the same SIG Asia entity is recorded. Pandaily also attests the 2012 founding and Shanghai headquarters.",
+          "lead_investors": [
+            "SoftBank Ventures Asia"
+          ],
+          "participants": [
+            "SIG Asia Investments",
+            "Lightspeed China Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://pandaily.com/financial-saas-service-platform-beta-datasecures-b-round-financing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Li Shouguo (founder)",
+          "source": "https://uniqueresearch.substack.com/p/unique-research-2025-11-09-04",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Shanghai, China",
+          "source": "https://pandaily.com/financial-saas-service-platform-beta-datasecures-b-round-financing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BETA wealth-management digital technology service platform — a data-and-algorithm-driven SaaS platform that helps financial institutions (banks, securities firms, funds, trusts) digitise wealth management across marketing, investment consulting and ongoing management, built on a large financial product database",
+          "source": "https://pandaily.com/financial-saas-service-platform-beta-datasecures-b-round-financing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — operating; founder Li Shouguo said in a November 2025 interview that the company had about 160 employees and roughly RMB 100 million in revenue the previous year, and was shifting from customised projects to standardised products and overseas AI products (AI Sales Coach, Digital Avatar)",
+          "source": "https://uniqueresearch.substack.com/p/unique-research-2025-11-09-04",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a Series B completed in January 2021 (tens of millions of USD, exact amount undisclosed; jointly invested by SIG Asia Investments and Lightspeed China Partners, Yuan Yi Capital as exclusive financial adviser — Ebrun) and a Series B+ announced 10 Feb 2022 (amount undisclosed; led by SoftBank Ventures Asia with SIG and Lightspeed China following on — Pandaily). EXCLUDED as database-only: PitchBook/CB Insights round tables listing 2015-2020 Seed/Series A rounds (with investors such as Minxiang Investment, Haier Capital and Detong Capital) and Dealroom's $20M February 2022 'Series B' — no fetched non-database source attests them as discrete rounds. Founded-year conflict: Pandaily says 2012; database profiles say 2010 or 2011 — 2012 is recorded following the fetched source. No legal name is recorded: the Chinese legal name appears only in database profiles, not in any fetched non-database source.",
+          "source": "https://pandaily.com/financial-saas-service-platform-beta-datasecures-b-round-financing",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Betable is a real-money gaming company that built a platform providing the licence, infrastructure and compliance allowing developers to legally integrate real-money gaming into mobile and social games. It was licensed by the UK Gambling Commission and later operated and supplied iGaming platforms for casino and sportsbook operators.",
@@ -113984,9 +114279,109 @@
         }
       ],
       "name": "Betable",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://slow.co/portfolio",
-      "website": "https://betable.com/"
+      "website": "https://betable.com/",
+      "funding_rounds": [
+        {
+          "id": "betable-seed-2010",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2010-07-22",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/07/22/betable-secures-3-million-to-become-the-twitter-for-betting/",
+          "note": "Evidence note: TechCrunch (22 Jul 2010, fetched) — Betable, 'where users can literally place a bet on anything and have their friends bet with them, has secured a $3 million first time funding led by Atomico', the fund of Skype founders Niklas Zennstrom and Janus Friis; CEO/founder Christopher Griffin based and launched the company in the UK. JUDGEMENT CALL: this round funded the ORIGINAL social-betting site; in 2012 Griffin bought out the old investors, recapped the company and relaunched it as a real-money gaming platform (Wikipedia, fetched), so this seed and the July 2012 seed are recorded as two distinct Seed rounds for the pre- and post-recap company.",
+          "lead_investors": [
+            "Atomico"
+          ]
+        },
+        {
+          "id": "betable-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-07-09",
+          "amount_text": "Undisclosed",
+          "source": "https://gamesbeat.com/betable-could-disrupt-social-casino-games-by-cleverly-fusing-them-with-legal-real-money-gambling/",
+          "note": "Evidence note: GamesBeat (9 Jul 2012, fetched) — at its platform launch Betable 'has received an undisclosed amount of money from 25 investors including Greylock Discovery Fund, FF Angel LLC, True Ventures, Dave Morin (ex-Facebook, founder of Path) and Yuri Milner', plus CrunchFund, Marc Abramowitz, Scott Belsky, Auren Hoffman, Sean Knapp, Howard Lindzon, Matt Ocko, Joshua Schachter and Arjun Sethi. JUDGEMENT CALLS: (1) the amount was explicitly undisclosed, so none is recorded and no database figure is imported; (2) the fetched source lists investors without lead language, so all are recorded as participants and no leads are asserted (contemporary coverage describing the same five names as 'leading' the round was search-indexed only, not fetched). This seed funded the relaunched real-money gaming platform after the 2012 recap (see the 2010 seed note).",
+          "participants": [
+            "Greylock Discovery Fund",
+            "FF Angel LLC",
+            "True Ventures",
+            "CrunchFund",
+            "Dave Morin",
+            "Yuri Milner"
+          ]
+        },
+        {
+          "id": "betable-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-11-05",
+          "amount": 18500000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/betable/venture-capital-funding/qkpvvdnqgw",
+          "note": "Evidence note: Company release (reproduced by VC News Daily, fetched) — Betable announced new venture capital funding: 'Venture51 led the investment, Betable's second round of equity financing, with additional funding from existing investors including Greylock and Founders Fund'; the release attests the UK Gambling Commission licence and headquarters in London with a San Francisco office. JUDGEMENT CALLS: (1) the $18.5M amount and the 5 Nov 2013 date rest on Wikipedia (fetched), which cites the contemporaneous VentureBeat and All Things Digital reports of this same announcement — the release reproduction's body does not restate the amount; (2) July 2013 reports (PandoDaily) of a new Venture51-led round expected at $15-20M are treated as the in-progress form of this same Series A, not a separate round.",
+          "lead_investors": [
+            "Venture51"
+          ],
+          "participants": [
+            "Greylock",
+            "Founders Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2008",
+          "source": "https://en.wikipedia.org/wiki/Betable",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Christopher E. Griffin (founder and CEO)",
+          "source": "https://en.wikipedia.org/wiki/Betable",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (with an office in San Francisco, California, United States)",
+          "source": "https://vcnewsdaily.com/betable/venture-capital-funding/qkpvvdnqgw",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Betable real-money gaming platform — an API/game engine that lets game developers and operators legally offer real-money play (identity verification, anti-fraud, regulatory compliance, transactions and auditing) under Betable's UK Gambling Commission licence; today presented as a casino-first B2B iGaming platform with sportsbook, player account management, wallet, CRM and compliance modules",
+          "source": "https://www.betable.com",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Betable Ltd.",
+          "source": "https://en.wikipedia.org/wiki/Betable",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — operating at betable.com as a B2B iGaming platform provider for operators; the current site names Warren Jacobs as CEO and does not mention founder Christopher Griffin, a leadership change not attested in any fetched narrative source (flagged in the research notes)",
+          "source": "https://www.betable.com",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $3M Seed (Jul 2010, Atomico-led, for the original social-betting site), an undisclosed Seed (Jul 2012, 25 investors including Greylock Discovery Fund, FF Angel, True Ventures, CrunchFund, Dave Morin and Yuri Milner, for the relaunched platform after Griffin recapped the company and bought out the old investors), and an $18.5M Series A (Nov 2013, Venture51-led, Greylock and Founders Fund participating). Wikipedia's '$23 million total venture funding' is a cumulative figure — a note only, never a round. EXCLUDED: aggregator claims of an '$18.5M Series B led by Hinge Capital' (database-only, conflicts with the fetched Series A record) and all database round tables. Founded-year conflict: Wikipedia says 2008; some 2012 trade coverage says 'founded in 2011' (the relaunch year) — 2008 is recorded.",
+          "source": "https://en.wikipedia.org/wiki/Betable",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BetDEX is a decentralised sports betting protocol and exchange built on the Solana blockchain, allowing users to bet against other users rather than a house and enabling third parties to build applications on its permissionless protocol. It was founded by former FanDuel executives.",
@@ -114028,9 +114423,84 @@
         }
       ],
       "name": "BetDEX",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://betdex.com/"
+      "website": "https://betdex.com/",
+      "funding_rounds": [
+        {
+          "id": "betdex-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-11-17",
+          "amount": 21000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211117005643/en/Former-FanDuel-Executives-Launch-BetDEX-the-World%E2%80%99s-First-Decentralized-Sports-Betting-Protocol-and-Secure-Largest-Ever-Seed-Round-by-a-UK-Startup",
+          "note": "Evidence note: Company release via Business Wire (Edinburgh, 17 Nov 2021, fetched) — former FanDuel executives launched BetDEX, 'positioned to be the world's first decentralized sports betting protocol, while securing the largest ever seed investment round by a UK startup. The $21 million investment round is led by San Francisco-based crypto investment firm Paradigm and Bahamas-based cryptocurrency exchange FTX', with Multicoin Capital, Hack VC, Lightspeed Venture Partners, Sino Global Capital, Solana Ventures and Everblue Management participating; the protocol is built on Solana. JUDGEMENT CALLS: (1) token-sale check — the primary source frames the $21M purely as a seed investment round in the company; no token sale, SAFT or foundation-as-seller framing appears in any fetched source, so no token-sale caveat applies; (2) FTX is recorded as co-lead exactly as the primary source states — no fetched source attests any post-collapse (Nov 2022) change to this round; (3) the release attests the founders: Nigel Eccles (co-founder, Non-executive Chair), Varun Sudhakar (co-founder, CEO) and Stuart Tonner (co-founder, CTO).",
+          "lead_investors": [
+            "Paradigm",
+            "FTX"
+          ],
+          "participants": [
+            "Multicoin Capital",
+            "Hack VC",
+            "Lightspeed Venture Partners",
+            "Sino Global Capital",
+            "Solana Ventures",
+            "Everblue Management"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.businesswire.com/news/home/20211117005643/en/Former-FanDuel-Executives-Launch-BetDEX-the-World%E2%80%99s-First-Decentralized-Sports-Betting-Protocol-and-Secure-Largest-Ever-Seed-Round-by-a-UK-Startup",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Varun Sudhakar (co-founder and CEO), Nigel Eccles (co-founder and Non-executive Chair) and Stuart Tonner (co-founder and CTO), all former FanDuel executives",
+          "source": "https://www.businesswire.com/news/home/20211117005643/en/Former-FanDuel-Executives-Launch-BetDEX-the-World%E2%80%99s-First-Decentralized-Sports-Betting-Protocol-and-Secure-Largest-Ever-Seed-Round-by-a-UK-Startup",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Edinburgh, Scotland, United Kingdom",
+          "source": "https://www.businesswire.com/news/home/20211117005643/en/Former-FanDuel-Executives-Launch-BetDEX-the-World%E2%80%99s-First-Decentralized-Sports-Betting-Protocol-and-Secure-Largest-Ever-Seed-Round-by-a-UK-Startup",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BetDEX Exchange — a decentralised sports betting exchange built on the Solana blockchain: a fully decentralised, open-sourced protocol for fast, low-cost sports wagering with no counterparty risk, launched as a licensed exchange charging a flat 3% of net winnings",
+          "source": "https://www.businesswire.com/news/home/20240530304658/en/BetDEX-Aims-to-Disrupt-Sports-Betting-Industry-With-Launch-of-BetDEX-Exchange-With-Industry-Low-Fees",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BetDEX Labs",
+          "source": "https://www.businesswire.com/news/home/20240530304658/en/BetDEX-Aims-to-Disrupt-Sports-Betting-Industry-With-Launch-of-BetDEX-Exchange-With-Industry-Low-Fees",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — the BetDEX Exchange launched after a beta running from the 2022 FIFA World Cup period, with the full launch announced 30 May 2024; the exchange is licensed and regulated in Ireland",
+          "source": "https://www.businesswire.com/news/home/20240530304658/en/BetDEX-Aims-to-Disrupt-Sports-Betting-Industry-With-Launch-of-BetDEX-Exchange-With-Industry-Low-Fees",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: $21M Seed (17 Nov 2021, co-led by Paradigm and FTX, with Multicoin Capital, Hack VC, Lightspeed Venture Partners, Sino Global Capital, Solana Ventures and Everblue Management participating), reported at the time as the largest ever seed round by a UK startup. No later round is attested in any fetched non-database source. EXCLUDED as database-only: CB Insights' 'Seed VC - II' entry dated 1 Jan 2022 (305 Ventures) — a database table entry with a placeholder-style 1 January date. Token-sale check: no fetched source frames any BetDEX financing as a token sale or names a foundation as seller.",
+          "source": "https://www.businesswire.com/news/home/20211117005643/en/Former-FanDuel-Executives-Launch-BetDEX-the-World%E2%80%99s-First-Decentralized-Sports-Betting-Protocol-and-Secure-Largest-Ever-Seed-Round-by-a-UK-Startup",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Better Health is a healthcare provider and medical supplier offering an end-to-end chronic-condition care solution that bundles peer support, education, telehealth and home delivery of medical supplies for conditions including ostomy, urology, diabetes, incontinence and chronic wounds. Its services are covered by Medicare, Medicaid and other major US payers.",
@@ -114070,9 +114540,124 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Better Health (medical supplies)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://joinbetter.com/"
+      "website": "https://joinbetter.com/",
+      "funding_rounds": [
+        {
+          "id": "better-health-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-03-25",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.homecaremag.com/better-health-launches-following-35m-seed-round/",
+          "note": "Evidence note: HomeCare Magazine (fetched), reproducing the company announcement dated San Francisco, 25 Mar 2021: Better Health announced its official launch 'with the close of a $3.5 million seed round'; '8VC led the round with participation from Caffeinated Capital and Anorak Ventures. They were joined by leading digital health executives Robert Hurley and Scott Flanders of eHealth.' Healthcare Tech Outlook (fetched) reports the same $3.5M seed, 8VC-led, with the same participants. No valuation was disclosed in any fetched source.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "Caffeinated Capital",
+            "Anorak Ventures",
+            "Robert Hurley",
+            "Scott Flanders"
+          ]
+        },
+        {
+          "id": "better-health-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-10-14",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://joinbetter.com/community/blog/inside-better-health/better-health-series-a-funding/",
+          "note": "Evidence note: Company's own announcement (joinbetter.com blog, published 14 Oct 2021, fetched): 'a $10 million Series A funding round led by Caffeinated Capital and General Catalyst with participation from Bill Ackman's family office, Table Management, 8VC, Anorak Ventures, Tank Hill Venture Partners, Motive Science, Modern Ventures and Unpopular VC' (investor names as printed in the company post; 'Modern Ventures' is the post's spelling). The post attests co-founders Naama Stauber Breckler (CEO) and Adam Breckler and the bundled peer-support, education, telehealth and home-delivery-of-medical-supplies model. Caffeinated's Raymond Tonsing notes it had also invested in the seed round.",
+          "lead_investors": [
+            "Caffeinated Capital",
+            "General Catalyst"
+          ],
+          "participants": [
+            "Table Management",
+            "8VC",
+            "Anorak Ventures",
+            "Tank Hill Venture Partners",
+            "Motive Science",
+            "Modern Ventures",
+            "Unpopular VC"
+          ]
+        },
+        {
+          "id": "better-health-strategic-2024",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-06-13",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://www.healthcareittoday.com/2024/07/01/better-health-secures-14-million-in-strategic-funding-supported-by-healthworx-university-of-miami-health-system-and-mosaic-general-partnership-to-bring-its-medical-supply-and-support-solution-to-mo/",
+          "note": "Evidence note: Company release reproduced by Healthcare IT Today (fetched; release originally announced 13 Jun 2024): Better Health 'announces $14 million in strategic funding, which includes investments from Healthworx, the innovation and investment arm of CareFirst Inc., UHealth - University of Miami Health System, and Mosaic General Partnership', with participation from new investor Samsung Next and existing investors Caffeinated Capital, General Catalyst, Table Management and at.inc/. JUDGEMENT CALL: the release calls the round 'strategic funding' and names no stage and no lead investor, so it is recorded as stage-undisclosed with all named investors as participants and no lead. The release's $27.5M total-funding figure is a cumulative total, recorded in the funding-note only, never as a round.",
+          "participants": [
+            "Healthworx",
+            "UHealth - University of Miami Health System",
+            "Mosaic General Partnership",
+            "Samsung Next",
+            "Caffeinated Capital",
+            "General Catalyst",
+            "Table Management",
+            "at.inc/"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://www.healthcareittoday.com/2024/07/01/better-health-secures-14-million-in-strategic-funding-supported-by-healthworx-university-of-miami-health-system-and-mosaic-general-partnership-to-bring-its-medical-supply-and-support-solution-to-mo/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Naama Stauber Breckler (co-founder and CEO) and Adam Breckler (co-founder, Head of Product)",
+          "source": "https://joinbetter.com/community/blog/inside-better-health/better-health-series-a-funding/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (680 8th St, Unit 240 G, per the company's own About page)",
+          "source": "https://joinbetter.com/pages/about-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Better Health - an end-to-end chronic-condition care and medical-supply platform bundling home delivery of medical supplies (ostomy, urology, diabetes, incontinence and wound care), peer coaching, education, clinical consultation and insurance management/billing, as a licensed Medicare provider",
+          "source": "https://joinbetter.com/pages/about-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Better Health Technologies, Inc. (parent company); its Medicare-enrolled medical supplier is Better Health Supplies, Inc. (both per the company's own About page)",
+          "source": "https://joinbetter.com/pages/about-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; operating in 48 states and serving members of 150+ health plans and health systems (per its June 2024 release)",
+          "source": "https://www.healthcareittoday.com/2024/07/01/better-health-secures-14-million-in-strategic-funding-supported-by-healthworx-university-of-miami-health-system-and-mosaic-general-partnership-to-bring-its-medical-supply-and-support-solution-to-mo/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $3.5M Seed (25 Mar 2021, 8VC-led), $10M Series A (14 Oct 2021, Caffeinated Capital and General Catalyst co-led) and $14M strategic funding (13 Jun 2024, stage undisclosed, no lead named) - $27.5M in total, matching the cumulative $27.5M total the company itself stated in June 2024 (a cumulative figure, note only, never a round). Database claims excluded: Crunchbase/Preqin/PitchBook round tables and totals were not relied on; Preqin's description of the Series A as also co-led by Motive Science and Table Management conflicts with the company's own post (which lists them as participants) and was not followed.",
+          "source": "https://www.healthcareittoday.com/2024/07/01/better-health-secures-14-million-in-strategic-funding-supported-by-healthworx-university-of-miami-health-system-and-mosaic-general-partnership-to-bring-its-medical-supply-and-support-solution-to-mo/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BetterBank, which later traded as Better Financial, is a digital banking company built to cushion everyday Americans against financial shocks such as medical debt. It offered a no-fee checking account and debit card, initially with an emergency-fund/insurance benefit and later payroll-linked emergency loans and cash advances for workers including gig workers.",
@@ -114111,8 +114696,56 @@
       ],
       "hq_country": "United States",
       "name": "BetterBank",
-      "reviewed_at": "2026-12-07",
-      "source": "https://slow.co/portfolio"
+      "reviewed_at": "2026-12-30",
+      "source": "https://slow.co/portfolio",
+      "funding_rounds": [
+        {
+          "id": "betterbank-pre-seed-undisclosed",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.bankingdive.com/news/neobank-better-financial-aims-to-cushion-financial-shocks-for-gig-workers/602001/",
+          "note": "Evidence note: Banking Dive (trade press, fetched, published 17 Jun 2021) reports of Better Financial (the company that began as Betterbank): 'The company raised a pre-seed round from Slow Ventures last summer.' JUDGEMENT CALLS: (1) recorded as an undisclosed Pre-Seed with Slow Ventures as sole participant on this trade-press attestation alone - no amount and no exact date are stated ('last summer' relative to June 2021 is not converted into a date); (2) this may overlap with the Dorm Room Fund investment recorded separately below - no fetched source says whether they are the same capital, so both attestations are recorded and the possible overlap is flagged here and in the funding-note rather than resolved."
+        },
+        {
+          "id": "betterbank-funding-round-undisclosed",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://wp.dormroomfund.com/fighting-medical-debt-why-we-funded-betterbank/",
+          "note": "Evidence note: Dorm Room Fund's own investment post (fetched), 'Fighting Medical Debt: Why We Funded Betterbank': 'Dorm Room Fund is proud to announce our investment in Betterbank, a company building a checking account that provides a free emergency fund for the everyday American.' The post names co-founders Saumik Tiwari and Kaushik Tiwari and the FDIC-insured no-fee checking account with a free insurance policy covering up to $5,000 of emergency costs. JUDGEMENT CALL: the post gives no amount, stage or date, so the investment is recorded as one stage-undisclosed round with Dorm Room Fund as sole participant and amount/date omitted; it may overlap with the Slow Ventures pre-seed attested by Banking Dive (see that round's note)."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Kaushik Tiwari (co-founder and CEO) and Saumik Tiwari (co-founder) - brothers",
+          "source": "https://www.bankingdive.com/news/neobank-better-financial-aims-to-cushion-financial-shocks-for-gig-workers/602001/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Better Financial (began as Betterbank) - a digital checking account backed by Blue Ridge Bank and Unit, with a consumer debit card, an AIG-underwritten accident-insurance group policy, and payroll-linked low-interest emergency loans aimed at cushioning financial shocks, initially for gig workers",
+          "source": "https://www.bankingdive.com/news/neobank-better-financial-aims-to-cushion-financial-shocks-for-gig-workers/602001/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; launched publicly as Better Financial in June 2021 with 66 customers on the platform and a goal of 10,000 within a year (Banking Dive, fetched). No later fetched non-database source attests its current operating status.",
+          "source": "https://www.bankingdive.com/news/neobank-better-financial-aims-to-cushion-financial-shocks-for-gig-workers/602001/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified attestations: a pre-seed round from Slow Ventures (Banking Dive, Jun 2021, amount/date undisclosed) and an investment by Dorm Room Fund (Dorm Room Fund's own 'why we funded' post, amount/stage/date undisclosed) - JUDGEMENT CALL: the two may be the same capital or overlapping checks; no fetched source resolves this, so both are recorded as separate attested rounds and flagged. NOT attested in any fetched non-database source, so omitted from facts: founded year, headquarters and legal name (database profiles give 2019, Brooklyn NY and 'Better Financial Corporation' - database-only, excluded). The corpus lead of Y Combinator backing was NOT verified: a site search of ycombinator.com returned no BetterBank/Better Financial profile, so YC is not recorded as an investor anywhere. Database claims excluded: The Company Check's Feb 2020 'Seed / Dorm Room Fund' round table is database-only and was not used for stage or date.",
+          "source": "https://wp.dormroomfund.com/fighting-medical-debt-why-we-funded-betterbank/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BetterBrain AI is an AI copilot for company data. It delivers production AI for businesses — data connectivity, workflow automation and custom AI implementations — using pre-built accelerators, and builds searchable knowledge from company data sources such as drives, documents, CRM systems and databases.",
@@ -114132,9 +114765,46 @@
         }
       ],
       "name": "BetterBrain AI",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://f.inc/portfolio",
-      "website": "https://betterbrain.ai/"
+      "website": "https://betterbrain.ai/",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Abhishek Bhargava (founder; also the company's Data Protection Officer contact, abhishek@betterbrain.ai, per its privacy policy)",
+          "source": "https://f.inc/founders",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BetterBrain - an AI copilot for company data: AI-powered data connectivity and workflow automation that connects to company data sources (including Gmail, Google Drive, Docs, Sheets, Slides and Calendar) and answers questions and drafts in chat",
+          "source": "https://www.betterbrain.ai/privacy",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Covalent Connect, Inc. (BetterBrain is operated by Covalent Connect, Inc., per its own privacy policy and terms of use)",
+          "source": "https://www.betterbrain.ai/privacy",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; live product site with case studies, partners and a privacy policy last updated 2 Nov 2026 stating SOC 2 Type 2 certification; listed in the Founders, Inc. (F.inc) portfolio",
+          "source": "https://www.betterbrain.ai/privacy",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "No announced priced funding round was found in any fetched non-database source - facts-only outcome. BetterBrain appears in the Founders, Inc. (F.inc) portfolio listing (fetched) as 'Betterbrain - AI copilot for company data - Abhishek Bhargava', but that listing discloses no investment amount, stage or date, so no round is encoded. NOT attested in any fetched non-database source, so omitted from facts: founded year and headquarters. No database round tables (Crunchbase/PitchBook/Tracxn) were relied on.",
+          "source": "https://f.inc/founders",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Betterleap is an AI-powered recruiting platform that helps recruiters discover, engage and hire candidates, automating sourcing and outreach. It now focuses on healthcare recruiting, searching a large pool of healthcare professionals, verifying licensing data and running personalised outreach.",
@@ -114172,9 +114842,76 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Betterleap",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://betterleap.com/"
+      "website": "https://betterleap.com/",
+      "funding_rounds": [
+        {
+          "id": "betterleap-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-09-19",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=311277",
+          "note": "Evidence note: Company release via WebWire (fetched), San Francisco, Tuesday 19 Sep 2023: 'Betterleap, the AI-powered candidate sourcing platform, officially launches today with $13 million in seed funding... The seed round was led by a16z and Peak State Ventures, with participation from Streamlined Ventures, Shrug.vc, Active Capital, Air Angels, and Stipple Capital.' The release attests the San Francisco headquarters, the 2020 founding by CEO Khaled Hussein and CPO Anna Melano, and a16z general partner Connie Chan's comment that 'since 2020 Betterleap has been investing in data' for recruiter sourcing. No valuation was disclosed.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Peak State Ventures"
+          ],
+          "participants": [
+            "Streamlined Ventures",
+            "Shrug Capital",
+            "Active Capital",
+            "Air Angels",
+            "Stipple Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=311277",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Khaled Hussein (co-founder and CEO) and Anna Melano (co-founder and CPO)",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=311277",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=311277",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Betterleap - an AI-powered candidate sourcing platform (now marketed as an AI recruiting agent, focused on healthcare recruiting) that searches a large candidate database, integrates with applicant tracking systems, and automates sourcing and personalised outreach with GPT-4 integration",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=311277",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; officially launched publicly on 19 Sep 2023 with its $13M seed and 1,000+ companies signed to the platform (WebWire release, fetched)",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=311277",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: $13M Seed (19 Sep 2023, led by Andreessen Horowitz and Peak State Ventures). Database claims excluded: CB Insights' table of 4 rounds totalling $25M (including Seed VC tranches dated Feb 2020, Mar 2021 and Nov 2021) and Dealroom's investor/valuation extras are database-only and were not encoded - no fetched primary or trade source attests any round other than the September 2023 seed. A conflicting database founding year of 2017 (The Company Check) was not followed; the company's own release states it was co-founded in 2020. Legal name not recorded: no fetched non-database source attests one.",
+          "source": "https://www.webwire.com/ViewPressRel.asp?aId=311277",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BetterUp is a digital coaching and workforce development platform for enterprises. It combines human coaching, AI coaching and behavioural science to develop leaders and employees and improve organisational performance.",
@@ -114214,9 +114951,163 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "BetterUp",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://betterup.com/"
+      "website": "https://betterup.com/",
+      "funding_rounds": [
+        {
+          "id": "betterup-seed-2016",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2016-11-16",
+          "amount": 2900000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/betterup-12-9-million-coaching",
+          "note": "Evidence note: VentureBeat (fetched, 16 Nov 2016) reports BetterUp officially launched and 'announced $12.9 million in funding from Draper Fisher Jurvetson (DFJ), Social Capital, Freestyle, Crosslink, SV Angel, and Vista Venture Partners. The overall funding constitutes a $2.9 million seed round and $10 million Series A round.' JUDGEMENT CALLS: (1) the $12.9M combined announcement is split into its two attested components - $2.9M Seed here and $10M Series A in the next round - following VentureBeat's explicit breakdown (also carried as a note on Wikipedia, fetched); the company's own release headlines the whole $12.9M as 'a Series A led by DFJ', a conflicting framing flagged here and not followed for the split. (2) VentureBeat does not attribute the listed investors between the seed and the Series A, so no investors are recorded on the seed; DFJ's lead and SV Angel/Freestyle participation are recorded on the Series A per the company release."
+        },
+        {
+          "id": "betterup-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-11-16",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.betterup.com/press/betterup-raises-12-9-million-to-increase-happiness-at-work-by-bringing-executive-coaching-to-everyone",
+          "note": "Evidence note: Company release (fetched), San Francisco, 16 Nov 2016: BetterUp 'announced its official launch and $12.9 million in funding with a Series A led by DFJ with participation from SVAngel, Freestyle and others'. VentureBeat (fetched) breaks the $12.9M into a $2.9M seed and a $10M Series A, so $10M is recorded here as the Series A amount - JUDGEMENT CALL flagged in the seed round's note (the release itself does not split the amount). The release attests the 2013 founding and founders Alexi Robichaux and Eddie Medina.",
+          "lead_investors": [
+            "DFJ"
+          ],
+          "participants": [
+            "SV Angel",
+            "Freestyle Capital"
+          ]
+        },
+        {
+          "id": "betterup-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 26000000,
+          "currency": "USD",
+          "source": "https://www.betterup.com/blog/betterup-raises-26-million-to-democratize-professional-coaching",
+          "note": "Evidence note: Company announcement by co-founder/CEO Alexi Robichaux (betterup.com blog, fetched): 'we've raised an additional $26M in Series B financing, bringing our total to $39M raised... Will Kohler and Lightspeed Ventures led the round with existing investors DFJ, Freestyle Capital, and Crosslink Capital participating.' JUDGEMENT CALL on date: the announced date is OMITTED - the fetched blog page carries a migrated publication stamp (2 Sep 2019) that post-dates the round, and the contemporaneous dated company release (28 Mar 2018) could not be fetched in this pass (fetch failed with HTTP 429 and was not retried), so no date is asserted from a search snippet. The $39M total in the post is a cumulative figure, consistent with $12.9M + $26M, and is a funding-note figure only.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "DFJ",
+            "Freestyle Capital",
+            "Crosslink Capital"
+          ]
+        },
+        {
+          "id": "betterup-series-c-2019",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2019-06-12",
+          "amount": 103000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/betterup-a-career-and-life-coaching-platform-for-employees-raises-103-million",
+          "note": "Evidence note: VentureBeat (fetched, Jun 2019) reports BetterUp 'has raised $103 million in a series C round of funding led by Lightspeed Venture Partners, with participation from Threshold Ventures, Crosslink Capital, Tenaya Capital, Freestyle Capital, and Silicon Valley Bank'; TechCrunch (fetched, 12 Jun 2019) reports the same $103M Series C from the same investor list. JUDGEMENT CALL: TechCrunch's aside that BetterUp 'reached a valuation of $125 million with a $30 million Series B in March 2018, according to PitchBook' is a database-sourced claim that conflicts with the company's own $26M Series B figure - it is EXCLUDED and the company's $26M is used for the Series B. No Series C valuation was disclosed (TechCrunch: BetterUp declined to disclose it).",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Threshold Ventures",
+            "Crosslink Capital",
+            "Tenaya Capital",
+            "Freestyle Capital",
+            "Silicon Valley Bank"
+          ]
+        },
+        {
+          "id": "betterup-series-d-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-02-25",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://www.betterup.com/press/betterup-raises-125-million-series-d-achieves-173-billion-valuation-and-expands-coaching-platform-with-betterup-care",
+          "note": "Evidence note: Company release via Business Wire (fetched), San Francisco, 25 Feb 2021: BetterUp 'announced today a $125 million Series D fundraise, bringing the company's valuation to $1.73 billion... led by ICONIQ Growth with participation by existing investors, Lightspeed Venture Partners, Threshold Ventures, and Plus Capital, and by new investors, Salesforce Ventures, Sapphire Ventures, and Mubadala Capital.' The $1.73B is a valuation, NOT a round size, and is not recorded as an amount. JUDGEMENT CALL / CONFLICT FLAG: the same release claims 'a total of $300 million in venture financing' to date, which does not match the $266.9M sum of the announced rounds through Series D ($2.9M + $10M + $26M + $103M + $125M) - flagged, not resolved. Database/Form D figures differing from the announced $125M are excluded (see funding-note).",
+          "lead_investors": [
+            "ICONIQ Growth"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Threshold Ventures",
+            "Plus Capital",
+            "Salesforce Ventures",
+            "Sapphire Ventures",
+            "Mubadala Capital"
+          ]
+        },
+        {
+          "id": "betterup-series-e-2021",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2021-10-08",
+          "amount": 300000000,
+          "currency": "USD",
+          "source": "https://www.betterup.com/press/series-e",
+          "note": "Evidence note: Company release (fetched), San Francisco, 8 Oct 2021: BetterUp 'announced today the close of its $300 million Series E fundraise. This round brings the company's valuation to $4.7 billion and total funding to $600 million... Wellington Management, ICONIQ Growth, and Lightspeed Venture Partners led the round with participation from existing investors Salesforce Ventures and Mubadala Investment Company, also customers of BetterUp, along with Sapphire Ventures, Morningside Group, SV Angel, and PLUS Capital.' The $4.7B is a valuation, NOT a round size. CONFLICT FLAG: the claimed $600M cumulative total exceeds the $566.9M sum of the six announced rounds recorded here - flagged, not resolved (Wikipedia, fetched, gives a $570M total). No later priced round is attested in any fetched source.",
+          "lead_investors": [
+            "Wellington Management",
+            "ICONIQ Growth",
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Salesforce Ventures",
+            "Mubadala Investment Company",
+            "Sapphire Ventures",
+            "Morningside Group",
+            "SV Angel",
+            "PLUS Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013",
+          "source": "https://www.betterup.com/press/betterup-raises-125-million-series-d-achieves-173-billion-valuation-and-expands-coaching-platform-with-betterup-care",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Alexi Robichaux (co-founder and CEO) and Eddie Medina (Eduardo Medina; co-founder and COO)",
+          "source": "https://www.betterup.com/press/betterup-raises-12-9-million-to-increase-happiness-at-work-by-bringing-executive-coaching-to-everyone",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Austin, Texas, United States (Wikipedia, fetched; the company's 2016-2021 releases were San Francisco-dateline and described it as San Francisco-based - the Austin headquarters is the current one)",
+          "source": "https://en.wikipedia.org/wiki/BetterUp",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BetterUp - a digital coaching and human-transformation platform combining 1:1 and group coaching, counseling and mentorship with AI technology and behavioral science, sold to enterprises as a subscription service (including BetterUp Care)",
+          "source": "https://www.betterup.com/press/series-e",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; last priced round was the October 2021 Series E - no later priced round is attested in any fetched source",
+          "source": "https://en.wikipedia.org/wiki/BetterUp",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified announced rounds: $2.9M Seed and $10M Series A (16 Nov 2016), $26M Series B (date omitted - see round note), $103M Series C (12 Jun 2019), $125M Series D (25 Feb 2021) and $300M Series E (8 Oct 2021) - $566.9M total. CONFLICTS FLAGGED, not resolved: the company claimed $300M total at Series D and $600M at Series E, neither matching the sum of announced rounds; Wikipedia gives $570M. Valuations ($1.73B Series D, $4.7B Series E) are NOT round sizes. EXCLUDED as database-only: Forge/Caplight tables showing Series D at $146.75M and Series E at $339M (SEC Form D amounts sold, differing from announced sizes) and PitchBook's $30M Series B figure - announced company figures are used throughout. Legal name not recorded: no fetched non-database source attests one.",
+          "source": "https://www.betterup.com/press/series-e",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Betty Labs created interactive live sports experiences, best known for Locker Room, a live audio app where sports insiders and fans talk about sports. Spotify acquired Betty Labs in March 2021 and built its live audio offering on Locker Room.",
@@ -114241,8 +115132,78 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Betty Labs",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "betty-labs-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 9300000,
+          "currency": "USD",
+          "source": "https://dot.la/spotify-live-chat-2651263607.html",
+          "note": "Evidence note: dot.LA (fetched, Spotify acquisition coverage, Mar 2021) reports Betty Labs 'raised a $9.3 million seed round last October, with backing from Precursor Ventures, Chapter One Ventures, Maveron, Amazon Alexa Fund, Lightspeed Venture Partners, MaC Venture Capital, and M13. NBA stars Kevin Durant, Andre Iguodala, Baron Davis also participated in the round.' Reuters (fetched via Gadgets 360) corroborates: 'Last October, Betty Labs raised $9.3 million in seed funding led by GV.' JUDGEMENT CALLS: (1) lead — Reuters names GV as lead, dot.LA lists backers without a lead, so GV is encoded as lead on Reuters' attestation and the dot.LA-named backers as participants; (2) date — both fetched sources give only 'last October' (October 2020, the month Locker Room launched, per Spotify's own announcement, fetched), with no day, so announced is omitted and the round id carries the year only; PitchBook's 27-Oct-2020 date is database-only and excluded. Spotify's March 2021 acquisition of Betty Labs is an ACQUISITION, not a round, and is recorded only in the status/funding-note facts; Spotify said terms were not disclosed.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Precursor Ventures",
+            "Chapter One Ventures",
+            "Maveron",
+            "Amazon Alexa Fund",
+            "Lightspeed Venture Partners",
+            "MaC Venture Capital",
+            "M13",
+            "Kevin Durant",
+            "Andre Iguodala",
+            "Baron Davis"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018",
+          "source": "https://dot.la/spotify-live-chat-2651263607.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Howard Akumiah (co-founder and CEO)",
+          "source": "https://newsroom.spotify.com/tag/lockerroom/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Angeles, California, United States (founded in San Francisco in 2018; Akumiah moved the company to Los Angeles)",
+          "source": "https://dot.la/spotify-live-chat-2651263607.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Locker Room — live audio app for sports fans to talk before, during and after games, first introduced in October 2020; later evolved by Spotify into its live audio experience (Spotify Greenroom)",
+          "source": "https://newsroom.spotify.com/tag/lockerroom/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Spotify — acquisition announced 30 March 2021; terms not disclosed. Locker Room was to be evolved and expanded by Spotify into an enhanced live audio experience",
+          "source": "https://newsroom.spotify.com/tag/lockerroom/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: $9.3M Seed (October 2020, led by GV per Reuters, with Precursor Ventures, Chapter One Ventures, Maveron, Amazon Alexa Fund, Lightspeed Venture Partners, MaC Venture Capital, M13 and NBA players Kevin Durant, Andre Iguodala and Baron Davis participating per dot.LA). EXCLUDED: Spotify's March 2021 acquisition of Betty Labs is an acquisition, NOT a round — Spotify disclosed no terms; the ~$50M figure circulating in secondary coverage is a reported acquisition valuation, not a funding round, and PitchBook's $67.9M acquisition figure is database-only — neither is recorded as a round. No legal name was attested in a fetched non-database source, so no legal-name fact is recorded.",
+          "source": "https://www.gadgets360.com/apps/news/spotify-betty-labs-buy-purchase-deal-locker-room-clubhouse-live-audio-2402765",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Beu is a platform that helps creators and freelancers monetise their content and connect with brands, companies and organisations. It provides tools to sell exclusive products, receive tips and run fundraising campaigns, with personalised pages to showcase work and instant access to earnings in dollars.",
@@ -114250,8 +115211,45 @@
       "hq_city": "Bogotá",
       "hq_country": "Colombia",
       "name": "Beu",
-      "reviewed_at": "2026-12-07",
-      "source": "https://newtopia.vc/portfolio/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://newtopia.vc/portfolio/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.descubre.vc/en/newtopia",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Colombia",
+          "source": "https://www.descubre.vc/en/newtopia",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Beu (beu.is) — platform for creators, freelancers and brands that centralises and monetises digital offers, unifying creators' income sources (subscriptions, courses, downloads, services) on one platform with Web3/blockchain-based ownership and monetisation; Newtopia's current portfolio page describes a dual-brand model, with BEU as the creator content platform and Tikin emerging as a B2B payments orchestration platform",
+          "source": "https://wefunder.com/beu",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating — Newtopia VC portfolio company; Newtopia's portfolio page (fetched) reports Beu/Tikin at over $22.8M GMT (gross merchandise/transaction volume) to Q3 2025 and $1.81M revenue, figures reported as shown on that page",
+          "source": "https://newtopia.vc/portfolio/beu/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "No announced priced funding round was found in any fetched non-database source — FACTS-ONLY outcome. Newtopia VC's portfolio listing (via Descubre.vc, fetched) labels Beu 'Pre-seed' (2021, Colombia) but discloses no amount, date or discrete round announcement, so no round is encoded; Newtopia's own October 2022 portfolio update (fetched, diegonoriega.co) still described Beu as seeking introductions to angels, family offices, creators and funds ('buscando Smart Capital'), i.e. fundraising, not a closed round. Wefunder hosts a Beu community-round page (fetched) but it discloses no closed amount in the fetched text, so no crowdfunding round is encoded either. No founders or legal name were attested in a fetched source, so those facts are omitted. JUDGEMENT CALL: headquarters is recorded at country level (Colombia) because no fetched source attests the corpus lead's Bogotá city; the city is not asserted.",
+          "source": "https://diegonoriega.co/portfolio-y-newtopia-vc-updates-de-octubre-2022/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bevel is a software-only AI health companion that unifies data from wearables, continuous glucose monitors and daily habits across sleep, fitness and nutrition into personalised insights. It works with the wearables users already own rather than requiring proprietary hardware.",
@@ -114301,9 +115299,81 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Bevel (health app)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://www.bevel.health"
+      "website": "https://www.bevel.health",
+      "funding_rounds": [
+        {
+          "id": "bevel-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/10/30/bevel-raises-10m-series-a-from-general-catalyst-for-its-ai-health-companion/",
+          "note": "Evidence note: TechCrunch (30 Oct 2025, fetched) reports, in co-founder Aditya Agarwal's account: 'The venture capital firm [South Park Commons], alongside General Catalyst, invested $4 million into Bevel earlier this year in a seed round.' JUDGEMENT CALLS: (1) both firms are encoded as participants because TechCrunch names no lead for the seed; (2) no announcement date is encoded — TechCrunch gives only 'earlier this year' (2025); Athletech News (fetched, 31 Oct 2025) says General Catalyst 'also participated in Bevel's seed raise in February', which is consistent with a February 2025 seed but is a secondary paraphrase, so the month is noted here and not encoded as an announced date. The seed amount is a round size attested in a fetched reputable source, not a cumulative total.",
+          "participants": [
+            "South Park Commons",
+            "General Catalyst"
+          ]
+        },
+        {
+          "id": "bevel-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-10-30",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/10/30/bevel-raises-10m-series-a-from-general-catalyst-for-its-ai-health-companion/",
+          "note": "Evidence note: TechCrunch (30 Oct 2025, fetched) reports Bevel 'has raised a $10 million Series A from General Catalyst to scale its AI health companion'; the company's own Series A post (fetched, bevel.health) and its press release via Fitt Insider (fetched, New York, 30 Oct 2025) both confirm a $10M Series A led by General Catalyst. TechCrunch attests the New York base, co-founders Grey Nguyen (CEO), Ben Yang (CTO) and Aditya Agarwal, 100,000+ daily active users and $6/month or $50/year pricing. No other participants are named in the fetched TechCrunch or company sources, so none are encoded (secondary roundups naming additional participants were not relied on).",
+          "lead_investors": [
+            "General Catalyst"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://insider.fitt.co/press-release/bevel-raises-10m-series-a-from-general-catalyst-to-build-the-future-of-personalized-health/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Grey Nguyen (co-founder and CEO), Ben Yang (co-founder and CTO) and Aditya Agarwal (co-founder and board member)",
+          "source": "https://insider.fitt.co/press-release/bevel-raises-10m-series-a-from-general-catalyst-to-build-the-future-of-personalized-health/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States",
+          "source": "https://techcrunch.com/2025/10/30/bevel-raises-10m-series-a-from-general-catalyst-for-its-ai-health-companion/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bevel — AI health companion app (bevel.health) that unifies data from wearables (via Apple Health/Apple Watch) and continuous glucose monitors (Dexcom, Libre) plus daily habits across sleep, fitness and nutrition into personalised insights via Bevel Intelligence; software-only, no own hardware",
+          "source": "https://techcrunch.com/2025/10/30/bevel-raises-10m-series-a-from-general-catalyst-for-its-ai-health-companion/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private; over 100,000 daily active users and 8x growth in the year to October 2025 per TechCrunch and its Series A release",
+          "source": "https://insider.fitt.co/press-release/bevel-raises-10m-series-a-from-general-catalyst-to-build-the-future-of-personalized-health/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds total $14M: $4M Seed (2025, South Park Commons and General Catalyst; no lead or exact date attested in the fetched primary reporting) and $10M Series A (30 Oct 2025, led by General Catalyst). EXCLUDED as database-only: the legal name 'Finerpoint, Inc.' and a reported $4.7M August 2026 filing/round appear only in database/aggregator profiles (The Company Check, Fundraising Fox) that were not fetched as reputable primary sources, so neither a legal-name fact nor any 2026 round is recorded; cumulative database totals above $14M are likewise not relied on.",
+          "source": "https://techcrunch.com/2025/10/30/bevel-raises-10m-series-a-from-general-catalyst-for-its-ai-health-companion/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Beyond Odds Technologies is an employability-led training, certification and recruitment platform for grey-collar roles in sectors such as healthcare, education, hospitality and construction. It operates Emversity, a higher-education brand that embeds industry-relevant skills and training into university degree programmes.",
@@ -114328,9 +115398,122 @@
       "hq_city": "Bengaluru",
       "hq_country": "India",
       "name": "Beyond Odds Technologies",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://emversity.com/"
+      "website": "https://emversity.com/",
+      "funding_rounds": [
+        {
+          "id": "beyond-odds-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-04-18",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.emversity.com/blog/press/beyond-odds-technologies-funding-emversity-launch",
+          "note": "Evidence note: Company press page (Emversity, fetched, dated 18 April 2024, Bangalore) announces the launch of Beyond Odds Technologies 'with a seed investment of $11 million led by Matrix Partners India and Lightspeed', backed by angel investors Ritesh Agarwal, Gaurav Munjal, Sameer Brij Verma, Ramakant Sharma, Abhishek Goyal, Rohit MA, Sumer Juneja, Puneet Kumar and Sarthak. JUDGEMENT CALLS: (1) Matrix Partners India is the former name of Z47 — the same firm is named 'Z47' in the company's later rounds; the name as printed in the 2024 announcement is used here. (2) Dealroom (database, search-indexed only, not relied on as evidence) describes the $11M as a mix of equity and debt; the company's own announcement frames the full $11M as a seed investment with no equity/debt split, so the full announced $11M is encoded as the Seed and the unverified split is flagged here rather than carving out a debt portion that no fetched source quantifies.",
+          "lead_investors": [
+            "Matrix Partners India",
+            "Lightspeed"
+          ],
+          "participants": [
+            "Ritesh Agarwal",
+            "Gaurav Munjal",
+            "Sameer Brij Verma",
+            "Ramakant Sharma",
+            "Abhishek Goyal",
+            "Rohit MA",
+            "Sumer Juneja",
+            "Puneet Kumar",
+            "Sarthak"
+          ]
+        },
+        {
+          "id": "beyond-odds-pre-series-a-2025",
+          "stage": "Pre-Series A",
+          "stage_normalised": "Pre-Series A",
+          "announced_on": "2025-04-23",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://inc42.com/buzz/ex-unacademy-coos-startup-emversity-nets-5-mn-to-offer-skill-based-courses/",
+          "note": "Evidence note: Inc42 (23 Apr 2025, fetched) reports Emversity 'has raised $5 Mn (around INR 42.6 Cr) in its pre-Series A round led by existing investors Z47 and Lightspeed Venture Partners', with participation from Alteria Capital and InnoVen Capital; YourStory (fetched, 22-23 Apr 2025) corroborates the $5M pre-Series A led by Z47 and Lightspeed with Alteria Capital and Innoven Capital participating, and notes the company had by then raised more than $16M in total (cumulative figure, note only). JUDGEMENT CALLS: (1) announced date — Inc42's publication date 2025-04-23 is used; a secondary education magazine (search-indexed) dated the announcement 24 April, a one-day conflict flagged here, not resolved. (2) Alteria Capital and InnoVen Capital are venture-debt firms, but both fetched reports frame their participation as part of this announced pre-Series A round with no separate debt facility or split disclosed, so the full announced $5M is encoded as the round and no debt carve-out is made.",
+          "lead_investors": [
+            "Z47",
+            "Lightspeed"
+          ],
+          "participants": [
+            "Alteria Capital",
+            "InnoVen Capital"
+          ]
+        },
+        {
+          "id": "beyond-odds-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-01-15",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.emversity.com/blog/press/emversity-raises-30-million-series-a-funding",
+          "note": "Evidence note: Company press page (Emversity, fetched) states: 'Emversity, a higher-education embedded training and employability platform operated by Beyond Odds Technologies Pvt. Ltd., has raised $30 million (Rs 271 crore) in a Series A round led by Premji Invest, with participation from Lightspeed and Z47, taking total funding raised to $46 million.' FinSMEs (fetched, published 15 Jan 2026) corroborates the $30M Series A, Premji Invest lead, Lightspeed and Z47 participation and the Bengaluru base, and supplies the announced date used here. JUDGEMENT CALL: the ~$120M post-money valuation reported by TechCrunch (search-indexed; direct TechCrunch fetch failed with a 429 in this pass) is a VALUATION, not a round size, and is not recorded. The $46M total is a cumulative figure recorded in the funding-note only.",
+          "lead_investors": [
+            "Premji Invest"
+          ],
+          "participants": [
+            "Lightspeed",
+            "Z47"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://inc42.com/buzz/ex-unacademy-coos-startup-emversity-nets-5-mn-to-offer-skill-based-courses/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vivek Sinha (founder and CEO, former COO of Unacademy and former OYO/Unacademy senior executive)",
+          "source": "https://www.emversity.com/blog/press/beyond-odds-technologies-funding-emversity-launch",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Bengaluru, Karnataka, India",
+          "source": "https://www.finsmes.com/2026/01/emversity-raises-30m-in-series-a-funding.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Emversity — higher-education embedded training and employability platform operated by Beyond Odds Technologies, partnering with universities to offer industry-aligned degree and certification programmes (allied health sciences, hospitality and other grey-collar sectors) with work-integrated training and employer pipelines",
+          "source": "https://www.emversity.com/blog/press/emversity-raises-30-million-series-a-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Beyond Odds Technologies Pvt. Ltd.",
+          "source": "https://www.emversity.com/blog/press/emversity-raises-30-million-series-a-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private; 4,500+ learners across 40+ campuses at its January 2026 Series A, with plans to expand to over 200 campuses",
+          "source": "https://www.emversity.com/blog/press/emversity-raises-30-million-series-a-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds total $46M, matching the company's own cumulative figure: $11M Seed (18 Apr 2024, led by Matrix Partners India — now Z47 — and Lightspeed), $5M Pre-Series A (Apr 2025, led by Z47 and Lightspeed, Alteria Capital and InnoVen Capital participating) and $30M Series A (15 Jan 2026, led by Premji Invest, Lightspeed and Z47 participating). Cumulative totals ($16M+ after the pre-Series A; $46M after the Series A) are notes only, never rounds. EXCLUDED: the ~$120M Series A post-money valuation (a valuation, not a round size) and database round tables/dates that conflict with the announced dates (e.g. Dealroom's December 2023 seed dating and equity/debt-mix description — the split is flagged in the seed evidence note, not encoded).",
+          "source": "https://www.emversity.com/blog/press/emversity-raises-30-million-series-a-funding",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BeyondTrucks is a cloud transportation management system for trucking fleets, providing workflow automation, dispatch and operations tools, and finance and analytics, with a focus on specialty, bulk and private fleets.",
@@ -114360,9 +115543,72 @@
       ],
       "hq_country": "United States",
       "name": "BeyondTrucks",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://pear.vc/companies/",
-      "website": "https://www.beyondtrucks.com"
+      "website": "https://www.beyondtrucks.com",
+      "funding_rounds": [
+        {
+          "id": "beyondtrucks-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-09-30",
+          "amount": 10354182,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/2040287/000204028724000002/primary_doc.xml",
+          "note": "Evidence note: SEC Form D filed by BeyondTrucks Inc. (filed 7 Oct 2024, fetched from SEC EDGAR) for the sale and issuance of Series A-1, Series A-2 and Series A-3 Preferred Stock: total amount sold $10,354,182 of an $11,399,982 offering, date of first sale 2024-09-30, 27 investors already invested, issuer incorporated in Delaware with its address at 1 Ferry Building, San Francisco, and Hans Galland signing as CEO. JUDGEMENT CALLS: (1) following the slice-EG Bell Biosystems precedent for filing-based rounds, the round amount is the filing's final total amount sold and the announced date is the filing's date of first sale, since no press announcement of this round was found in a fetched source; (2) the filing names no investors, so leads/participants are left empty rather than importing names from database profiles. The same filing attests the legal name BeyondTrucks Inc. and a previous name, Haulistix Inc."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://techcrunch.com/2022/05/26/a-look-at-the-nine-teams-that-just-presented-at-pears-latest-demo-day/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Hans Galland (co-founder and CEO) and Paul Xie (co-founder and COO); Dr John Carlsson teamed up with them in 2020 on ML/AI dispatch optimisation and serves as Chief Data Scientist",
+          "source": "https://www.fleetowner.com/technology/article/21265383/beyond-tms-jp-noonan-tabs-beyondtrucks-to-optimize-operations",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Mateo, California, United States at founding (TechCrunch, May 2022; FleetOwner, 2023); the company's October 2024 SEC Form D gives a San Francisco address (1 Ferry Building, Suite 201)",
+          "source": "https://www.sec.gov/Archives/edgar/data/2040287/000204028724000002/primary_doc.xml",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BeyondTrucks — cloud transportation management system (TMS) / vertical SaaS platform for trucking fleets, combining workflow automation from order to invoice, smart data, embedded financial services and AI dispatch optimisation for private and specialty fleets",
+          "source": "https://techcrunch.com/2022/05/26/a-look-at-the-nine-teams-that-just-presented-at-pears-latest-demo-day/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BeyondTrucks Inc. (Delaware corporation; previously named Haulistix Inc., per its SEC Form D)",
+          "source": "https://www.sec.gov/Archives/edgar/data/2040287/000204028724000002/primary_doc.xml",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private company; its cloud TMS is live with large private and specialty fleets (the company site lists current leadership and fleet customers, and FleetOwner profiled customer J.P. Noonan's adoption)",
+          "source": "https://www.beyondtrucks.com/about-us/about-beyondtrucks-and-our-origin",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: a Series A preferred-stock offering with $10,354,182 sold per the company's SEC Form D (first sale 30 Sep 2024, filed 7 Oct 2024). NOT ENCODED: a 2022 seed round in which Newtown Partners, Pear VC, Index Ventures, Alumni Ventures, Clear Ventures, I2BF Global Ventures and TenOneTen Ventures took part is described in secondary summaries of Newtown Partners' July 2022 'why we invested' post, but that post itself could not be fetched in this pass and the summaries disclose no amount, so no seed round is recorded (the corpus lead's expectation of an attested seed was not met from fetched sources). EXCLUDED as database-only: the $4M seed figure and the additional dated seed entries in PitchBook/Tracxn/The Company Check tables, and PitchBook's $12.4M cumulative total.",
+          "source": "https://www.sec.gov/Archives/edgar/data/2040287/000204028724000002/primary_doc.xml",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bezi is a project-aware AI assistant for Unity game developers that indexes a project's assets, scenes, packages and code to help debug errors, write and implement scripts, iterate mechanics and speed prototyping. It began as a collaborative 3D design and prototyping tool for spatial experiences.",
@@ -114404,9 +115650,85 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bezi",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://designerfund.com/companies",
-      "website": "https://www.bezi.com"
+      "website": "https://www.bezi.com",
+      "funding_rounds": [
+        {
+          "id": "bezi-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://uncorkcapital.com/blog/a-delayed-welcome-to-bezi-and-congrats-on-the-series-a-28cf2cbda10c",
+          "note": "Evidence note: Uncork Capital's own post (fetched) states: 'We led Bezi's $3m Seed round in Dec 2021.' No exact announcement day is given in the fetched source, so the announced date is OMITTED (December 2021 is attested). The same post attests founders Julian Park, Cecilia Uhr and Denys Bastov, who left Oculus to establish Bezi. Bezi's own November 2023 announcement (fetched) confirms Uncork 'led our seed round'. No other seed participants are named in a fetched source, so none are encoded.",
+          "lead_investors": [
+            "Uncork Capital"
+          ]
+        },
+        {
+          "id": "bezi-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-11-15",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://gamesbeat.com/bezi-raises-13m-to-enable-user-generated-and-collaborative-3d-design/",
+          "note": "Evidence note: GamesBeat (16 Nov 2023, fetched) reports Bezi 'has raised $13 million', with Benchmark leading the round, Benchmark partner Chetan Puttagunta joining the board, and Uncork Capital, Designer Fund and angels Arash Ferdowsi, Akshay Kothari, Ryan Hoover, Siqi Chen, Suhail Doshi, Soleio, Dantley Davis and Lenny Rachitsky participating; Bezi's own announcement is dated 15 Nov 2023 (fetched), which is the announced date encoded. JUDGEMENT CALL (material): the $13M headline is the COMBINED Seed + Series A total — Uncork Capital's post (fetched) states Bezi 'recently announced their combined $13m Seed + Series A raise' and that the seed was $3M — so the Series A itself is encoded at $13M minus $3M = $10M, NOT $13M; Fenwick's deal note (fetched) likewise frames it as 'the $13 million it has raised' cumulatively. A Form D summary in secondary coverage shows $9.1M sold in November 2023, broadly consistent with a ~$10M Series A, but that filing was not itself fetched in this pass and is not relied on. The task lead's suggestion of a ~$15M Series A was NOT verified in any fetched source and is not recorded.",
+          "lead_investors": [
+            "Benchmark"
+          ],
+          "participants": [
+            "Uncork Capital",
+            "Designer Fund",
+            "Arash Ferdowsi",
+            "Akshay Kothari",
+            "Ryan Hoover",
+            "Siqi Chen",
+            "Suhail Doshi",
+            "Soleio",
+            "Dantley Davis",
+            "Lenny Rachitsky"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://uncorkcapital.com/blog/a-delayed-welcome-to-bezi-and-congrats-on-the-series-a-28cf2cbda10c",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Julian Park, Cecilia Uhr and Denys Bastov — former Oculus colleagues who left Oculus to establish Bezi after experiencing the difficulty of 3D collaboration firsthand",
+          "source": "https://uncorkcapital.com/blog/a-delayed-welcome-to-bezi-and-congrats-on-the-series-a-28cf2cbda10c",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bezi — originally a browser-based collaborative, no-code 3D design and prototyping tool (launched with the November 2023 Series A); since pivoted to an AI development assistant/agent for Unity game developers that indexes a project's code, assets and scenes to write and edit scripts, generate shaders and documentation, debug, and execute tasks in Agent Mode inside the Unity editor",
+          "source": "https://jobs.uncorkcapital.com/companies",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private company; listed with a live Unity developer-tool role on Uncork Capital's job board, shipping the Unity AI assistant product",
+          "source": "https://jobs.uncorkcapital.com/companies",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $3M Seed (Dec 2021, led by Uncork Capital) and a Series A led by Benchmark announced 15 Nov 2023. JUDGEMENT CALL: the Series A is encoded at $10M, derived from the fetched sources' combined $13M Seed + Series A total (Uncork) less the $3M seed; press headlines calling the Series A itself '$13M' (GamesBeat, Fenwick) use the cumulative figure, which is a funding-note total only, never a round. Founded year 2021 is encoded on the basis that Uncork led the seed in Dec 2021 after the founders left Oculus to establish Bezi (flagged inference; no fetched non-database source states the year outright). Headquarters and legal name are OMITTED: San Francisco / Oakland and 'Bezi, Inc.' appear only in database/aggregator profiles (PitchBook, CB Insights, LinkedIn-derived summaries), which conflict on the city and were not fetched as primary sources.",
+          "source": "https://uncorkcapital.com/blog/a-delayed-welcome-to-bezi-and-congrats-on-the-series-a-28cf2cbda10c",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bhanzu, legally Exploring Infinities Edtech Pvt. Ltd., is an online maths-learning platform offering experiential, concept-based courses for children aged about 5 to 16. Founded by mental-calculation champion Neelakantha Bhanu Prakash, it aims to build maths speed and confidence and to reduce maths phobia.",
@@ -114466,9 +115788,111 @@
       ],
       "hq_country": "India",
       "name": "Bhanzu",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://bhanzu.com/"
+      "website": "https://bhanzu.com/",
+      "funding_rounds": [
+        {
+          "id": "bhanzu-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-02-24",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://yourstory.com/2022/02/funding-roundup-bitscrunch-bhanzu-kalvi-aastey-24-02-2022",
+          "note": "Evidence note: YourStory funding roundup (24 Feb 2022, fetched) reports Bhanzu raised $2 million in seed funding led by Lightspeed, with angel investors Nitin Gupta (Uni CEO), Maninder Gulati (OYO), Ashish Gupta (ex-Helion MD), Gaurav Munjal (Unacademy CEO), Kunal Shah (CRED CEO) and Biswa Kalyan Rath participating; the article attests the 2020 founding by Neelakantha Bhanu Prakash and the experiential maths curriculum for students. The company's own release of the same date (reproduced in full by multiple Indian outlets) gives the same $2M figure and lead.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Nitin Gupta",
+            "Maninder Gulati",
+            "Ashish Gupta",
+            "Gaurav Munjal",
+            "Kunal Shah",
+            "Biswa Kalyan Rath"
+          ]
+        },
+        {
+          "id": "bhanzu-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-09-21",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://entrackr.com/2022/09/exclusive-bhanzu-raises-15-mn-series-a-led-by-eight-roads/",
+          "note": "Evidence note: Entrackr (21 Sep 2022, fetched) reports Bhanzu raised Rs 119.8 crore (stated as $15 million) in a Series A round: the board passed a special resolution to issue 25,634 Series A CCPS at Rs 46,717 each; Eight Roads Ventures spearheaded the round with Rs 87.82 crore (~$11M), with B Capital and existing investor Lightspeed investing $2M each. Entrackr's ~$105M post-money valuation estimate is a VALUATION, not the round size, and is not encoded. The article also attests the Hyderabad base and that the seed had taken cumulative funding to $17M.",
+          "lead_investors": [
+            "Eight Roads Ventures"
+          ],
+          "participants": [
+            "B Capital",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "bhanzu-series-b-2024",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2024-11-11",
+          "amount": 16500000,
+          "currency": "USD",
+          "source": "https://inc42.com/buzz/edtech-startup-bhanzu-raises-16-5-mn-from-epiq-capital/",
+          "note": "Evidence note: Inc42 (11 Nov 2024, fetched) reports Bhanzu raised $16.5M (around INR 139 crore) in a Series B round led by Epiq Capital, with participation from Z3Partners and existing investors Lightspeed Ventures and Eight Roads, to expand its US presence. JUDGEMENT CALL on the lead: Entrepreneur India's report of the same round (fetched) frames it as 'led by Epiq Capital and Z3 Partners', while Inc42 names Epiq Capital as the sole lead with Z3Partners participating — Inc42's framing is encoded (Epiq as lead, Z3Partners as participant) and the discrepancy is flagged here. The ~$120-122M valuation in some coverage is a valuation, not the round size, and is not encoded.",
+          "lead_investors": [
+            "Epiq Capital"
+          ],
+          "participants": [
+            "Z3Partners",
+            "Lightspeed Venture Partners",
+            "Eight Roads Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://inc42.com/buzz/edtech-startup-bhanzu-raises-16-5-mn-from-epiq-capital/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Neelakantha Bhanu Prakash (founder and CEO, 'world's fastest human calculator'), with co-founders Prachotan DL, Uday Kiran, Krishnakanth JSS and Srinivas Jonnalagadda — JUDGEMENT CALL: fetched sources name Prakash as founder/CEO and Entrackr's Series A shareholding report names J. Srinivas, Alluru Uday Kiran, Devulapalli Lakshmi Prachotan and J. Sai Srinivas Krishnakanth each holding 3.75% post-Series A, consistent with the four being co-founders as described in company profiles",
+          "source": "https://entrackr.com/2022/09/exclusive-bhanzu-raises-15-mn-series-a-led-by-eight-roads/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Hyderabad, Telangana, India",
+          "source": "https://entrackr.com/2022/09/exclusive-bhanzu-raises-15-mn-series-a-led-by-eight-roads/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bhanzu — live online maths-learning platform for children aged 5 to 16, built on Neelakantha Bhanu Prakash's experiential, first-principles curriculum designed to build cognitive ability and remove maths phobia, delivered across India, the US, the UK and the Middle East",
+          "source": "https://india.entrepreneur.com/news-and-trends/bhanzu-secures-usd-165-mn-series-b-funding-led-by-epiq/482664",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private edtech company; at its November 2024 Series B it reported 8x growth since the Series A, positive cash flow and a 5x increase in renewals, and was expanding in the US market",
+          "source": "https://india.entrepreneur.com/news-and-trends/bhanzu-secures-usd-165-mn-series-b-funding-led-by-epiq/482664",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $2M Seed (24 Feb 2022, Lightspeed-led), $15M Series A (21 Sep 2022, Eight Roads Ventures-led; Rs 119.8 crore as resolved by the board per Entrackr) and $16.5M Series B (11 Nov 2024, Epiq Capital-led) — $33.5M in total, consistent with Entrepreneur India's 'over USD 33 million' cumulative figure at the Series B (cumulative totals are notes only, never rounds). Legal name is OMITTED: 'Exploring Infinities Edtech Private Limited' appears in the research leads and in database profiles (Preqin), but no fetched non-database source in this pass attests it. EXCLUDED as database-only: Inc42/Tracxn/FSOME round tables beyond these three rounds and all valuation figures (~$105M at Series A; ~$120-122M at Series B).",
+          "source": "https://inc42.com/buzz/edtech-startup-bhanzu-raises-16-5-mn-from-epiq-capital/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BharatPe is an Indian fintech company that provides digital payment and financial services to small merchants and kirana stores. It launched India's first interoperable UPI QR code with zero merchant discount rate, and also offers point-of-sale devices and merchant credit facilities.",
@@ -114522,9 +115946,168 @@
       ],
       "hq_country": "India",
       "name": "BharatPe",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.failory.com/startups/india",
-      "website": "https://bharatpe.com"
+      "website": "https://bharatpe.com",
+      "funding_rounds": [
+        {
+          "id": "bharatpe-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://yourstory.com/2019/04/insight-partners-bharatpe-investment-sequoia-beenext",
+          "note": "Evidence note: YourStory (4 Apr 2019, fetched) states BharatPe 'had earlier raised a seed round of $2 million in October from BEENEXT, and Sequoia Capital India.' JUDGEMENT CALLS: no exact announcement day is given in the fetched source, so the announced date is OMITTED (October 2018 is attested); neither investor is singled out as lead in the fetched source, so both are encoded as participants. Database variants of the seed (e.g. $2.96M dated July 2018 in Tracxn-derived tables) are database-only and EXCLUDED.",
+          "participants": [
+            "BEENEXT",
+            "Sequoia Capital India"
+          ]
+        },
+        {
+          "id": "bharatpe-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-04-04",
+          "amount": 15500000,
+          "currency": "USD",
+          "source": "https://yourstory.com/2019/04/insight-partners-bharatpe-investment-sequoia-beenext",
+          "note": "Evidence note: YourStory (4 Apr 2019, fetched) reports BharatPe raised $15.5 million in Series A funding led by US-based Insight Partners, with participation from existing investors Sequoia and BEENEXT; the article attests the New Delhi base and the 2018 co-founding by Ashneer Grover and Shashvat Nakrani.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Sequoia Capital India",
+            "BEENEXT"
+          ]
+        },
+        {
+          "id": "bharatpe-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-08-26",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/08/26/india-bharatpe/",
+          "note": "Evidence note: TechCrunch (26 Aug 2019, fetched) reports BharatPe raised $50 million in a Series B round led by Ribbit Capital and Steadview Capital, with existing investors Sequoia Capital, Beenext Capital and Insight Partners participating, pushing its all-time raise to $65M. The $225M figure in the article is the round's VALUATION, not its size, and is not encoded.",
+          "lead_investors": [
+            "Ribbit Capital",
+            "Steadview Capital"
+          ],
+          "participants": [
+            "Sequoia Capital India",
+            "BEENEXT",
+            "Insight Partners"
+          ]
+        },
+        {
+          "id": "bharatpe-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-02-24",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/02/23/bharatpe-raises-75m-to-help-indian-merchants-accept-digital-payments-and-secure-working-capital/",
+          "note": "Evidence note: TechCrunch (24 Feb 2020, fetched) reports BharatPe raised $75 million in a Series C round led by Coatue Management and existing investor Ribbit Capital, with Amplo and existing investors Steadview Capital and Insight Partners participating, taking total raised to $140M. The 'over $400 million' figure is the round's VALUATION, not its size, and is not encoded.",
+          "lead_investors": [
+            "Coatue Management",
+            "Ribbit Capital"
+          ],
+          "participants": [
+            "Amplo",
+            "Steadview Capital",
+            "Insight Partners"
+          ]
+        },
+        {
+          "id": "bharatpe-series-d-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-02-11",
+          "amount": 108000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/02/10/india-fintech-bharatpe-valued-at-900-million-in-new-108-million-fundraise/",
+          "note": "Evidence note: TechCrunch (11 Feb 2021, fetched) reports BharatPe raised $108 million in a Series D round led by Coatue Management, with Ribbit Capital, Insight Partners, Steadview Capital, Beenext, Amplo and Sequoia Capital participating, taking its to-date raise to $233M in equity and $35M in debt (the debt is EXCLUDED from rounds; see funding-note). JUDGEMENT CALL: the $108M headline includes a secondary component — the company stated ~$90M was primary and ~$18M provided secondary exit to angel investors and ESOP holders (TechCrunch notes $17.17M was returned to angels and employees); the full announced $108M round size is encoded with the split flagged here. The $900M figure is the round's VALUATION, not its size, and is not encoded.",
+          "lead_investors": [
+            "Coatue Management"
+          ],
+          "participants": [
+            "Ribbit Capital",
+            "Insight Partners",
+            "Steadview Capital",
+            "BEENEXT",
+            "Amplo",
+            "Sequoia Capital India"
+          ]
+        },
+        {
+          "id": "bharatpe-series-e-2021",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2021-08-03",
+          "amount": 370000000,
+          "currency": "USD",
+          "source": "https://founderverse.weglobalstudios.com/news/72781",
+          "note": "Evidence note: TechCrunch report (3 Aug 2021, fetched in full via the Founderverse reproduction, which reproduces the TechCrunch article including its statement sourcing) — BharatPe raised $370 million in a Series E round led by Tiger Global, with Dragoneer Investment Group and Steadfast Capital participating, valuing the New Delhi startup at $2.85 billion post-money (a VALUATION, not the round size, and not encoded as an amount). JUDGEMENT CALLS: (1) the $370M includes 'some secondary transactions ($20 million)' per co-founder Ashneer Grover via TechCrunch, so primary capital was ~$350M; the full announced round size is encoded with the split flagged; (2) JUDGEMENT CALL on sourcing: the direct TechCrunch URL was not itself fetched in this pass, so the round is cited to the fetched full-text reproduction, following the slice-EG Begun precedent; (3) the task lead's framing of a ~$370M 'Series D' is corrected here — the $370M Tiger Global round was the Series E; the Series D was the $108M Coatue round of Feb 2021. No Series F round is attested in any fetched reputable source.",
+          "lead_investors": [
+            "Tiger Global Management"
+          ],
+          "participants": [
+            "Dragoneer Investment Group",
+            "Steadfast Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018",
+          "source": "https://techcrunch.com/2021/02/10/india-fintech-bharatpe-valued-at-900-million-in-new-108-million-fundraise/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ashneer Grover, Shashvat Nakrani and Bhavik Koladiya — JUDGEMENT CALL: contemporaneous funding coverage (YourStory, TechCrunch, TechCircle, all fetched) names only Grover and Nakrani as co-founders; Koladiya is listed as a third founder by Wikipedia (fetched), and all three are encoded on that basis",
+          "source": "https://en.wikipedia.org/wiki/BharatPe",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New Delhi, India",
+          "source": "https://techcrunch.com/2020/02/23/bharatpe-raises-75m-to-help-indian-merchants-accept-digital-payments-and-secure-working-capital/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BharatPe — merchant fintech platform built on a single interoperable UPI QR code letting offline merchants accept payments from any UPI app for free, plus BharatSwipe point-of-sale machines and merchant working-capital lending",
+          "source": "https://techcrunch.com/2019/08/26/india-bharatpe/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Resilient Innovations Private Limited",
+          "source": "https://www.techcircle.in/2021/01/18/alteria-capital-writes-big-venture-debt-cheque-for-bharatpe",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private merchant-fintech company (operated by Resilient Innovations Pvt Ltd). Co-founder Ashneer Grover resigned in 2022 after an internal governance review into alleged financial irregularities; the ensuing legal dispute was resolved by a mutual settlement in September 2024, and Nalin Negi was elevated to CEO in April 2024 (Wikipedia, fetched)",
+          "source": "https://en.wikipedia.org/wiki/BharatPe",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified equity ladder: $2M Seed (Oct 2018), $15.5M Series A (Apr 2019, Insight Partners), $50M Series B (Aug 2019, Ribbit/Steadview), $75M Series C (Feb 2020, Coatue/Ribbit), $108M Series D (Feb 2021, Coatue; ~$90M primary + ~$18M secondary) and $370M Series E (Aug 2021, Tiger Global; incl. ~$20M secondary) — $620.5M announced, ~$582.5M primary-only, reconciling with TechCrunch's 'over $580 million' equity figure at the Series E. The $2.85B Series E valuation is NOT a round size. EXCLUDED — debt is not a round: the Rs 250 crore (~$35M) Jan 2021 venture-debt raise from Alteria, InnoVen and Trifecta (TechCircle, fetched) and all later debt. EXCLUDED: post-2021 secondary/ESOP events and any 'Series F' — none is attested in a fetched reputable source; Dec 2026 reports of a ~$100M round are talks only. Database tables (Tracxn, Caplight, Clay) were not relied on.",
+          "source": "https://www.techcircle.in/2021/01/18/alteria-capital-writes-big-venture-debt-cheque-for-bharatpe",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BibliU is an education technology company that provides digital textbook and monograph access for universities, libraries and other higher education institutions. Its learning enablement platform gives students day-one access to e-textbooks and course materials through publisher partnerships, and it also operates a campus-store division following its acquisition of Texas Book Company.",
@@ -114584,9 +116167,136 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "BibliU",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.oxfordscienceenterprises.com/portfolio",
-      "website": "https://bibliu.com"
+      "website": "https://bibliu.com",
+      "funding_rounds": [
+        {
+          "id": "bibliu-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 4200000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/university/bibliu-keeps-10m/",
+          "note": "Evidence note: Global University Venturing (fetched, April 2020 Series A report) states BibliU 'received $4.2m in seed funding in 2018 backed by OSI and its co-investment vehicle University of Oxford Innovation Fund (UOIF). Paul Forster's family office led the round, which also included private investor Fritz Demopoulos.' JUDGEMENT CALLS: (1) amount — Wikipedia (fetched) describes the 2018 funding as '$4 million from the University of Oxford Innovation Fund III'; the $4.2M Global University Venturing figure, from the specialist university-venturing press, is encoded and the conflict flagged; (2) no exact announcement date is given in the fetched source, so the announced date is OMITTED (2018 is attested); (3) an earlier OSI/UOIF round of undisclosed size in 2017 and GBP 290,000 raised from unnamed backers, both mentioned by the same source, have no discrete round attestation and are NOT recorded (see funding-note).",
+          "lead_investors": [
+            "Paul Forster family office"
+          ],
+          "participants": [
+            "Oxford Sciences Innovation",
+            "University of Oxford Innovation Fund",
+            "Fritz Demopoulos"
+          ]
+        },
+        {
+          "id": "bibliu-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-04-17",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.co.uk/news-releases/bibliu-raises-10-million-to-empower-remote-learning-for-students-in-the-u-k-and-the-u-s--808597026.html",
+          "note": "Evidence note: Company release via PR Newswire (London, 17 Apr 2020, fetched) — BibliU 'has secured $10 million in a Series A equity round. The investment was led by Nesta Impact Investments and included Guinness Asset Management, direct investment clients of Stonehage Fleming and ClearlySo.' The release attests CEO Dave Sherwood, the Oxford/Imperial/40%-of-UK-universities footprint, and $15M of venture capital raised to date.",
+          "lead_investors": [
+            "Nesta Impact Investments"
+          ],
+          "participants": [
+            "Guinness Asset Management",
+            "Stonehage Fleming",
+            "ClearlySo"
+          ]
+        },
+        {
+          "id": "bibliu-series-a-extension-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-09-15",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/university/daily-deal-net-september-15-2020/",
+          "note": "Evidence note: Global University Venturing deal net (15 Sep 2020, fetched) reports BibliU 'has increased its series A funding to $12m following a third tranche supplied by Spartech Ventures', after Angel Investment Network 'contributed $650,000 in a series A extension last month' (August 2020), on top of the initial $10M of April 2020. JUDGEMENT CALL: the two extension tranches are encoded together as one Series A extension round of $2M — the difference between the $12M increased Series A total and the $10M initial tranche — of which $650K is directly attested (Angel Investment Network) and the remaining ~$1.35M (Spartech Ventures tranche) is derived by subtraction and flagged as such; the announced date encoded is the 15 Sep 2020 report date.",
+          "participants": [
+            "Spartech Ventures",
+            "Angel Investment Network"
+          ]
+        },
+        {
+          "id": "bibliu-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://bibliu.co/in-the-news/bibliu-raises-15m-in-series-b-funding",
+          "note": "Evidence note: Company release (BibliU newsroom, fetched) announces the Series B: board chair Mark Whitby states 'Tranche 1 of Series B will enable the company to further fuel and accelerate this growth', CEO Dave Sherwood confirms 'our successful Series B', and all existing institutional Series A investors — Stonehage Fleming, Oxford Science Enterprises, Guinness Ventures and Nesta Impact Investments — participated. The company's follow-on release (fetched) fixes the first tranche as 'an initial GBP 12M ($15M) investment in June 2022', which is the amount encoded. JUDGEMENT CALLS: (1) no lead investor is named for tranche 1 in any fetched source (the release says it was led by its current investors collectively), so no lead is encoded; (2) no exact announcement day appears in the fetched company releases, so the announced date is OMITTED (June 2022 is attested).",
+          "participants": [
+            "Stonehage Fleming",
+            "Oxford Science Enterprises",
+            "Guinness Ventures",
+            "Nesta Impact Investments"
+          ]
+        },
+        {
+          "id": "bibliu-series-b-tranches-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 4700000,
+          "currency": "GBP",
+          "source": "https://bibliu.com/in-the-news/edtech-innovator-bibliu-secures-investment",
+          "note": "Evidence note: Company release (BibliU newsroom, fetched) — 'The company has raised the second and third tranches of Series B funding, following an initial GBP 12M ($15M) investment in June 2022', the new GBP 4.7M injection coming 'from both current and new private investors including Sparkmind, Stonehage Fleming, Crowdcube Private Angels, Wealth Club, OIC and Oxin' (Wealth Club's CEO adds its clients invested GBP 1.2 million of it). JUDGEMENT CALL: the amount is encoded in GBP as attested (GBP 4.7M) rather than converted; no publication date appears in the fetched release, so the announced date is OMITTED (the tranches followed the June 2022 first tranche; secondary coverage dates the announcement to September 2022).",
+          "participants": [
+            "Sparkmind",
+            "Stonehage Fleming",
+            "Crowdcube Private Angels",
+            "Wealth Club",
+            "OIC",
+            "Oxin"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013",
+          "source": "https://en.wikipedia.org/wiki/BibliU",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David Sherwood (co-founder and CEO, a former Rhodes Scholar), Daniel Engelke (co-founder and CTO), Tao Mantaras, Ryan White and Ellis Gecan — founded at the Oxford University startup incubator (Wikipedia, fetched). JUDGEMENT CALL: some fetched trade coverage (GlobalVenturing, EdSurge) gives a 2014 founding year; Wikipedia's 2013, tied to Sherwood's time at Oxford, is encoded and the conflict flagged",
+          "source": "https://en.wikipedia.org/wiki/BibliU",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom",
+          "source": "https://en.wikipedia.org/wiki/BibliU",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BibliU learning enablement platform — digital textbook and course-content platform (Universal Learning) giving students first-day, equitable access to e-textbooks and monographs from 2,000+ publishers through their university, with content management, workflow automation and analytics for institutions, libraries and publishers",
+          "source": "https://bibliu.co/in-the-news/bibliu-raises-15m-in-series-b-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private edtech company; on 24 October 2023 BibliU announced the acquisition of Texas Book Company, the US campus-store services provider, expanding Universal Learning into Universal Learning Plus (combined campus store management and digital content delivery) — an acquisition, NOT a funding round",
+          "source": "https://bibliu.com/in-the-news/bibliu-acquires-texas-book-company-to-deliver-and-innovate-for-higher-education-students-faculty-and-administrators-across-the-u-s",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $4.2M Seed (2018, Paul Forster family office-led, OSI/UOIF-backed; Wikipedia gives the same funding as $4M — conflict flagged in the round note), $10M Series A (17 Apr 2020, Nesta-led), a $2M Series A extension (Aug-Sep 2020 tranches taking the Series A to $12M; Angel Investment Network $650K attested, Spartech tranche derived), $15M Series B first tranche (June 2022) and GBP 4.7M of Series B second/third tranches — over $30M total per 2022 company coverage (note only). NOT A ROUND: the Oct 2023 Texas Book Company acquisition. NOT RECORDED: the undisclosed 2017 OSI/UOIF round and GBP 290,000 from unnamed backers (Global University Venturing) — no discrete round attestation. Legal name OMITTED: no fetched non-database source attests one. EXCLUDED as database-only: aggregator tables fragmenting these tranches (e.g. startupintros' '$650K Series A' and '$1.4M Series B extension' entries).",
+          "source": "https://globalventuring.com/university/daily-deal-net-september-15-2020/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Biconomy is a Web3 infrastructure company that provides account-abstraction and transaction-execution tools for decentralised applications, wallets and other on-chain platforms. Its products include smart accounts, a modular execution environment, and infrastructure for gasless and cross-chain transactions via APIs and SDKs.",
@@ -196595,9 +198305,71 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Bevado",
-      "reviewed_at": "2026-12-08",
+      "reviewed_at": "2026-12-30",
       "source": "https://pear.vc/companies/",
-      "website": "https://bevado.com"
+      "website": "https://bevado.com",
+      "funding_rounds": [
+        {
+          "id": "bevado-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-11-16",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+          "note": "Evidence note: Company release via Business Wire (New York, 16 Nov 2026, fetched) announces 'a $10 million seed funding round led by RET Ventures, with participation from Pear VC'. The release attests Bevado was formerly known as Frontdesk, is based in New York City, and was founded by Ruchir Baronia in March 2025. AlleyWatch's founder interview (fetched, Dec 2026) corroborates the $10M Seed, RET Ventures lead and Pear VC participation in Baronia's own words. No earlier Frontdesk-era funding is attested in any fetched source, so this is the only round encoded.",
+          "lead_investors": [
+            "RET Ventures"
+          ],
+          "participants": [
+            "Pear VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025",
+          "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ruchir Baronia (founder and CEO, former Meta engineer)",
+          "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, New York, United States",
+          "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bevado (formerly Frontdesk) — AI platform for property management with a shared AI brain that remembers every resident and prospect and autonomously manages leasing and resident-service workflows (tours, maintenance coordination, rent collection, renewals) across voice, text, email and chat",
+          "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private; formerly known as Frontdesk; supports property management customers with portfolios exceeding 30,000 units per its November 2026 release",
+          "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: $10M Seed (16 Nov 2026, led by RET Ventures, Pear VC participating), per the company's Business Wire release, corroborated by AlleyWatch's founder interview. No earlier Frontdesk-era funding round is attested in any fetched source — the release presents the seed as the company's announced raise and no pre-seed under either name was found in fetched reporting, so none is encoded. No valuation was disclosed. No legal name was attested in a fetched non-database source, so no legal-name fact is recorded.",
+          "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Frontera Health is an AI-enabled autism and behavioral health company whose platform helps clinicians and board certified behavior analysts diagnose and treat children with autism and related developmental disorders, using multimodal AI digital phenotyping of therapy sessions to cut documentation and administrative work and expand access in rural and underserved communities; it also operates its own ABA clinics. The Denver-based company launched in February 2025 with a $32 million seed round co-led by Lux Capital and Lightspeed Venture Partners.",
