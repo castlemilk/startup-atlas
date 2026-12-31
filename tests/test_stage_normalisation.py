@@ -73,6 +73,10 @@ backfill = load('atlas_backfill_stage_guard',
 STAGE_LESS_SPELLINGS = {
     'Funding round',
     'Funding round (stage not stated)',
+    # Bizible round added by C10 slice EK (31 Dec 2026): the source
+    # reports a funding round without naming a stage, the same
+    # situation as "Funding round (stage not stated)".
+    'Funding round (stage not named in source)',
     'Funding round (stage undisclosed)',
     # Biconomy and Big Health rounds added by C10 slice EI (31 Dec 2026):
     # the sources describe strategic rounds whose stage was not disclosed;
@@ -180,6 +184,9 @@ STAGE_LESS_SPELLINGS = {
     'Equity and venture debt financing',
     'Equity financing',
     'Equity funding',
+    # Bitwise Asset Management round added by C10 slice EK (31 Dec
+    # 2026): the source reports an equity raise without naming a stage.
+    'Equity raise (stage not named in source)',
     'Equity investment',
     'Equity offering (SEC Form D)',
     'Extension / strategic raise (unlabelled as reported)',
@@ -245,6 +252,10 @@ STAGE_LESS_SPELLINGS = {
     # token-forward instrument sold by the company, not a priced equity
     # stage.
     'Private round (SAFT)',
+    # bitsCrunch round added by C10 slice EK (31 Dec 2026): the
+    # company's own announcement frames a private token round sold by
+    # the company itself; a token round is not a priced equity stage.
+    'Private token round',
     'Recapitalisation financing',
     'Recapitalisation round',
     # BioSerenity and Birchbox rounds added by C10 slice EJ (31 Dec
