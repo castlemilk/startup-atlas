@@ -74,6 +74,11 @@ STAGE_LESS_SPELLINGS = {
     'Funding round',
     'Funding round (stage not stated)',
     'Funding round (stage undisclosed)',
+    # Biconomy and Big Health rounds added by C10 slice EI (31 Dec 2026):
+    # the sources describe strategic rounds whose stage was not disclosed;
+    # the spelling itself states no stage was disclosed, exactly like
+    # "Funding round (stage undisclosed)".
+    'Funding round (strategic, stage undisclosed)',
         'Capital raise',
     'Early investment',
         'Strategic investment (stage undisclosed)',
@@ -160,6 +165,10 @@ STAGE_LESS_SPELLINGS = {
     'Combined Series A and Series B',
     'Convertible note',
     'Corporate round (SF Express)',
+    # Birchal rounds added by C10 slice EJ (31 Dec 2026): Australian
+    # crowd-sourced funding offers are a regulated retail instrument,
+    # not a priced equity stage.
+    'Crowd-sourced funding (CSF) offer',
     'Current round (amount undisclosed)',
     'Down round (cramdown, no stage announced)',
     'Down round (reported)',
@@ -207,6 +216,9 @@ STAGE_LESS_SPELLINGS = {
     'Internal round',
     'Investment',
     'Investment (SoftBank Vision Fund)',
+    # Biophoundry round added by C10 slice EJ (31 Dec 2026): the source
+    # names the investing fund and no round stage.
+    'Investment (Tulane Ventures)',
     'Investment (no stage label announced)',
     'Investment (no stage label announced, undisclosed)',
     'Investment round',
@@ -229,8 +241,17 @@ STAGE_LESS_SPELLINGS = {
     'Private investment (tranche of open round)',
     'Private placement',
     'Private placement / PIPE',
+    # Biconomy round added by C10 slice EI (31 Dec 2026): a SAFT is a
+    # token-forward instrument sold by the company, not a priced equity
+    # stage.
+    'Private round (SAFT)',
     'Recapitalisation financing',
     'Recapitalisation round',
+    # BioSerenity and Birchbox rounds added by C10 slice EJ (31 Dec
+    # 2026): recapitalisations change the ownership structure; neither
+    # source names a priced equity stage.
+    'Recapitalisation (majority stake)',
+    'Recapitalisation (takeover investment)',
     'Round (unlabelled)',
     'Second round',
     'Second strategic investment (MEXC Ventures)',
