@@ -243,6 +243,12 @@ STAGE_LESS_SPELLINGS = {
     'New funding (no series label announced)',
     'New funding (unlabelled)',
     'Predecessor (Linguee) pre-seed + seed (undisclosed)',
+    # Bluepha round added by C10 slice EO (31 Dec 2026): "Pre-A" is the
+    # source's own stage label for the 2018 round (a Chinese Pre-A
+    # round); the normaliser maps Pre-Seed and Pre-Series A/B but has
+    # no mapping for the bare Pre-A label, so the round sits at Unknown
+    # with the faithful spelling approved here.
+    'Pre-A',
     'Private equity majority recapitalisation',
     'Private financing',
     'Private investment (tranche of open round)',
