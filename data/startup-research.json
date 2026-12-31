@@ -19684,7 +19684,44 @@
       "name": "Biographer",
       "description": "Seed-stage company in Union Square Ventures' 2025 portfolio; its product, website and founders could not be verified from public sources at review time.",
       "source": "https://www.usv.com/portfolio/company/biographer",
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-30",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025 (judgement call: co-founder Jared Hecht, in a post published 2026-04-21, said 'last year Averyan Turetsky and I built an AI biographer for our parents'; no incorporation or founding date was attested in any fetched source)",
+          "source": "https://www.linkedin.com/posts/jaredhecht_last-year-averyan-turetsky-and-i-built-an-activity-7452442584641298432-D-a4",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jared Hecht and Averyan Turetsky (Avi Turetsky)",
+          "source": "https://www.linkedin.com/posts/jaredhecht_last-year-averyan-turetsky-and-i-built-an-activity-7452442584641298432-D-a4",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Biographer (thebiographer.com) - an AI interviewer/writer web application that asks life-story questions by voice or text and turns conversations into written chapters and a printed hardcover book",
+          "source": "https://thebiographer.com/write-your-biography",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating as a public web application; free to use, with printed hardcovers from $39 (product page fetched; the co-founder post described it as early and still being tested)",
+          "source": "https://thebiographer.com/write-your-biography",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no discrete funding round was attested in any fetched primary or reputable source, so no round is encoded. The corpus description of a seed-stage company in Union Square Ventures' 2025 portfolio could NOT be verified: no USV portfolio page for Biographer was found or fetched, and no USV investment announcement was found. The only fetched USV link is personal - co-founder Jared Hecht is a venture partner at Union Square Ventures (per his own post/site biography in search results) - which does not attest a USV investment in Biographer. Headquarters and legal name were not attested in a fetched non-database source and are omitted.",
+          "source": "https://thebiographer.com/write-your-biography",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "BioticsAI",
@@ -19745,7 +19782,68 @@
         }
       ],
       "founded_year": 2021,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-30",
+      "funding_rounds": [
+        {
+          "id": "bioticsai-pre-seed-2023",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2023-09-19",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "note": "Evidence note: TechCrunch, 19 Sep 2023 (fetched), reports BioticsAI raised a pre-seed round from Techstars Boston and Blackbird Ventures' pre-seed program Startmate; no lead named and the amount was never disclosed, so amount is Undisclosed. Conflicting database figures ($20K-$300K) are excluded, and the 2023 TechCrunch Startup Battlefield win is a competition prize, not a round.",
+          "participants": [
+            "Techstars Boston",
+            "Startmate"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.startmate.com/writing/ai-powered-ultrasound-bioticsai-is-tackling-misdiagnosis-of-unborn-babies",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Robhy Bustami, Salman Khan, Chaskin Saroff and Dr. Hisham Elgammal",
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.startmate.com/writing/ai-powered-ultrasound-bioticsai-is-tackling-misdiagnosis-of-unborn-babies",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AI-based platform that plugs into an ultrasound machine to localise fetal malformations, validate the quality and completeness of prenatal screenings and automatically generate reports",
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active; received FDA clearance for its AI fetal-ultrasound software, announced 19 January 2026, and is scaling deployment across US health systems",
+          "source": "https://techcrunch.com/2026/01/19/biotics-ai-battlefield-2023-gains-fda-approval-for-its-ai-powered-fetal-ultrasound-product/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only one discrete round is attested in a reputable source: an undisclosed-amount pre-seed from Techstars Boston and Startmate (Blackbird Ventures), reported September 2023. No Series A or later round is attested. Database totals ($240K-$300K) conflict and are excluded, as is the 2023 Startup Battlefield prize. Some secondary profiles give a 2020 founding year and an Oakland base, neither attested in a fetched primary source; legal name is likewise unattested and omitted.",
+          "source": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/",
+          "reviewed_at": "2026-12-30"
+        }
+      ],
+      "hq_city": "San Francisco",
+      "hq_country": "United States"
     },
     {
       "name": "Bitrise",
@@ -118825,9 +118923,74 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Biodock",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.biodock.ai"
+      "website": "https://www.biodock.ai",
+      "funding_rounds": [
+        {
+          "id": "biodock-pre-seed-2021",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2021-03-30",
+          "amount": 2100000,
+          "currency": "USD",
+          "source": "https://blog.biodock.ai/announcing-pre-seed-round/",
+          "note": "Evidence note: Company blog (published 2021-03-30) says Biodock raised $2.1 million in pre-seed funding led by Andreessen Horowitz, with participation from TQ Ventures, Soma Capital and angels John Curtius and Zach Weinberg, shortly after Y Combinator Winter 21 investment. Y Combinator accelerator investment itself is NOT encoded as a separate round. PitchBook/Crunchbase-style claims of later seed rounds and a $6.03M total are database-only and EXCLUDED. A later $3.8M cumulative total attributed to a founder interview was not fetched as a primary source and is not encoded as a round.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "TQ Ventures",
+            "Soma Capital",
+            "John Curtius",
+            "Zach Weinberg"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://blog.biodock.ai/announcing-pre-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Michael Lee and Nurlybek Mursaliyev",
+          "source": "https://blog.biodock.ai/announcing-pre-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Austin, Texas, United States",
+          "source": "https://www.ycombinator.com/companies/industry/saas/austin",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Biodock cloud AI platform for microscopy image analysis (end-to-end AI analysis platform for biological/microscopy images)",
+          "source": "https://blog.biodock.ai/announcing-pre-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active (Y Combinator listing, Winter 2021 batch)",
+          "source": "https://www.ycombinator.com/companies/industry/saas/austin",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $2.1M Pre-Seed (2021, led by Andreessen Horowitz). Excluded: Y Combinator accelerator investment (mentioned in the company post, not encoded as a round); database-only later seed/accelerator entries and cumulative totals (PitchBook $6.03M) with no fetched primary or trade-press source; an unfetched $3.8M cumulative figure attributed to a founder interview is a cumulative total, not a round.",
+          "source": "https://blog.biodock.ai/announcing-pre-seed-round/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "University of Edinburgh startup developing soft robotic wearables and AI-assisted therapy tools for clinical rehabilitation. Its flagship Lifeglov is a soft robotic glove supporting recovery of hand motor function after stroke and other neurological conditions.",
@@ -118856,9 +119019,118 @@
       "hq_city": "Edinburgh",
       "hq_country": "United Kingdom",
       "name": "Bioliberty",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
-      "website": "https://bioliberty.com"
+      "website": "https://bioliberty.com",
+      "funding_rounds": [
+        {
+          "id": "bioliberty-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-04-04",
+          "amount": 2200000,
+          "currency": "GBP",
+          "source": "https://archangelsonline.com/calcivis-targets-us-expansion-after-securing-fda-pma-approval-2/",
+          "note": "Evidence note: Archangels (lead investor, published 2023-04-04) says Bioliberty secured GBP 2.2 million in funding led by Archangels with Eos Advisory, Old College Capital and Hanna Capital SEZC, to develop the Lifeglov soft robotic glove. The source does not itself label the round 'seed'; the seed label rests on Bioliberty's March 2026 GlobeNewswire release, which refers to 'its seed round in 2023' - judgement call flagged. Amount kept in GBP as reported in the UK source; do not convert.",
+          "lead_investors": [
+            "Archangels"
+          ],
+          "participants": [
+            "Eos Advisory",
+            "Old College Capital",
+            "Hanna Capital SEZC"
+          ]
+        },
+        {
+          "id": "bioliberty-pre-series-a-2025",
+          "stage": "Pre-Series A",
+          "stage_normalised": "Pre-Series A",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2026/03/19/3258693/0/en/Bioliberty-Raises-10-2-million-to-Build-Functional-Intelligence-Capabilities-for-Post-Acute-Care.html",
+          "note": "Evidence note: Company GlobeNewswire release dated 18 Mar 2026 states the $8.2M Series A 'follows a $2m pre-Series A round in mid-2025 from the existing investor group'. No exact date, no named lead and no participant list beyond 'existing investor group' are attested, so announced date and investors are omitted - judgement call: encoded as a discrete round because the company release frames it as a round, not a cumulative total. Normalised value 'Pre-Series A' is my mapping; if normalise_stage() collapses pre-Series A, this is the row affected. Edinburgh's GBP reporting gives the same round as GBP 1.5M - the USD figure from the company release is used and the two are NOT separate rounds."
+        },
+        {
+          "id": "bioliberty-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-03-18",
+          "amount": 8200000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2026/03/19/3258693/0/en/Bioliberty-Raises-10-2-million-to-Build-Functional-Intelligence-Capabilities-for-Post-Acute-Care.html",
+          "note": "Evidence note: Company GlobeNewswire release (datelined Edinburgh/Boston, March 18, 2026) announced $10.2M of financing including 'a recent $8.2m Series A investment led by a $4m investment from the Scottish National Investment Bank', with Archangels, Eos Advisory, Old College Capital, Hanna Capital SEZC and new investor Conduit Connect. Only the $8.2M Series A tranche is encoded here; the $10.2M headline is a cumulative figure for the Series A plus the earlier pre-Series A and is NOT a round amount. SNIB is treated as lead on the release's 'led by' wording - judgement call. GBP cross-check (University of Edinburgh, fetched): GBP 6.2M Series A led by a GBP 3M SNIB commitment, within GBP 7.7M raised over ten months - same rounds in GBP, not additional rounds.",
+          "lead_investors": [
+            "Scottish National Investment Bank"
+          ],
+          "participants": [
+            "Archangels",
+            "Eos Advisory",
+            "Old College Capital",
+            "Hanna Capital SEZC",
+            "Conduit Connect"
+          ]
+        },
+        {
+          "id": "bioliberty-series-a-extension-2026",
+          "stage": "Series A extension",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-11-02",
+          "amount": 3300000,
+          "currency": "USD",
+          "source": "https://www.finsmes.com/2026/11/bioliberty-raises-additional-3-3m-in-series-a-funding.html",
+          "note": "Evidence note: FinSMEs (published 2026-11-02) reports Bioliberty raised an additional $3.3M for its Series A, bringing the total round to $13.5M, backed by new investors TGH Ventures, Ballad Ventures, 25M Health and Whiterock, with no lead named. Bioliberty's own 17 Nov 2026 post (fetched) confirms it 'closed a further $3.3 million Series A extension' in October with the same four investors - so the close was October 2026 and 2026-11-02 is the reporting/announcement date used here, flagged as a judgement call. The $13.5M total-round figure is cumulative and is not encoded as an amount.",
+          "participants": [
+            "TGH Ventures",
+            "Ballad Ventures",
+            "25M Health",
+            "Whiterock"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020 (Archangels, 2023; note: a University of Edinburgh page fetched for this pass says co-founded in 2019 - discrepancy flagged, 2020 used as the earlier and more widely reported year)",
+          "source": "https://archangelsonline.com/calcivis-targets-us-expansion-after-securing-fda-pma-approval-2/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rowan Armstrong, Conan Bradley, Ross O'Hanlon and Shea Quinn",
+          "source": "https://archangelsonline.com/calcivis-targets-us-expansion-after-securing-fda-pma-approval-2/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Edinburgh, United Kingdom (headquartered at the National Robotarium, Edinburgh; U.S. headquarters in Boston opened in 2025)",
+          "source": "https://eng.ed.ac.uk/about/news/20260323/bioliberty-secures-ps77m-to-accelerate-product-development-and-international",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Lifehub Clinic platform (incorporating Lifeglov, a soft-robotic glove for hand/upper-limb rehabilitation, and Lifemind clinician software)",
+          "source": "https://www.globenewswire.com/news-release/2026/03/19/3258693/0/en/Bioliberty-Raises-10-2-million-to-Build-Functional-Intelligence-Capabilities-for-Post-Acute-Care.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; product commercialised in May 2025 and introduced across 26 U.S. inpatient rehabilitation facilities (company post, Nov 2026)",
+          "source": "https://www.bioliberty.com/news/investment-to-extend-the-reach-of-rehabilitation-technology",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: GBP 2.2M Seed (2023, Archangels-led), $2M Pre-Series A (mid-2025, existing investors), $8.2M Series A (Mar 2026, Scottish National Investment Bank-led) and $3.3M Series A extension (closed Oct 2026, reported 2 Nov 2026). Excluded/not rounds: the $10.2M (Mar 2026) and $13.5M (Nov 2026) cumulative headlines, the GBP 7.7M ten-month cumulative figure, the $17.5M 'since its seed round in 2023' cumulative total in the GlobeNewswire release, and a GBP 435K Innovate UK Biomedical Catalyst grant seen only in database-style profiles (grant, not an equity round, and not fetched from a primary source). Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://www.globenewswire.com/news-release/2026/03/19/3258693/0/en/Bioliberty-Raises-10-2-million-to-Build-Functional-Intelligence-Capabilities-for-Post-Acute-Care.html",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Life-sciences tools company, formerly Cambridge Epigenetix, developing the duet multiomics solution that reads genetic and epigenetic information simultaneously from a single low-volume DNA sample in one sequencing workflow.",
@@ -118888,9 +119160,137 @@
       "hq_city": "Cambridge",
       "hq_country": "United Kingdom",
       "name": "biomodal",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://biomodal.com"
+      "website": "https://biomodal.com",
+      "funding_rounds": [
+        {
+          "id": "biomodal-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-10-29",
+          "amount": 5500000,
+          "currency": "USD",
+          "source": "https://www.cambridgenetwork.co.uk/news/cambridge-epigenetix-raises-55m-series-funding",
+          "note": "Evidence note: Cambridge Network (dated 29 October 2014) reports Cambridge Epigenetix (CEGX) announced 'the recent completion of a $5.5M Series A financing led by New Science Ventures', joined by founding investors Syncona Partners and Cambridge Enterprise. Company was then named Cambridge Epigenetix; it rebranded to biomodal in 2023.",
+          "lead_investors": [
+            "New Science Ventures"
+          ],
+          "participants": [
+            "Syncona Partners",
+            "Cambridge Enterprise"
+          ]
+        },
+        {
+          "id": "biomodal-series-b-2016",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2016-03-14",
+          "amount": 21000000,
+          "currency": "USD",
+          "source": "https://www.finsmes.com/2016/03/cambridge-epigenetix-closes-21m-series-b-financing.html",
+          "note": "Evidence note: FinSMEs (14 Mar 2016) reports Cambridge Epigenetix closed a $21M Series B led by GV (formerly Google Ventures) with Sequoia Capital and existing backers New Science Ventures, Syncona Partners and Cambridge University; corroborated by the Cambridge Enterprise announcement fetched on this pass (same amount, lead and participants, and naming co-founder Bobby Yerramilli-Rao). Cambridge University is listed as reported; Cambridge Enterprise was the vehicle named in the Series A - flagged.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Sequoia Capital",
+            "New Science Ventures",
+            "Syncona Partners",
+            "Cambridge University"
+          ]
+        },
+        {
+          "id": "biomodal-series-c-2019",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2019-01-08",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.novumpr.nl/2019/01/08/cambridge-epigenetix-announces-programme-for-routine-screening-and-detection-of-colorectal-cancer-and-other-common-tumours/",
+          "note": "Evidence note: Company Business Wire release dated 8 Jan 2019 (fetched via NovumPR mirror of the release) says this 'follows completion of a c. $30 million funding round' led by Ahren Innovation Capital (UK) with GV, New Science Ventures and Sequoia Capital, plus new investors including DNA Capital, bringing total raised since founding to $56.5M (the $56.5M is cumulative and is not encoded). DATE JUDGEMENT CALL: GlobalVenturing (fetched) reported the same $30M Ahren-led Series C, with the same $56.5M cumulative total, in 2018, and database tables split it into a 2018 Series C and a 2019 'Series C-II' - only ONE $30M Series C is encoded, dated to the company's own 8 Jan 2019 release, and the database-only Series C-II is EXCLUDED. Amount is 'c. $30 million' in the release; 30000000 is the reported approximate figure.",
+          "lead_investors": [
+            "Ahren Innovation Capital"
+          ],
+          "participants": [
+            "GV",
+            "New Science Ventures",
+            "Sequoia Capital",
+            "DNA Capital"
+          ]
+        },
+        {
+          "id": "biomodal-series-d-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-11-02",
+          "amount": 88000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2021/11/02/2325233/0/en/Cambridge-Epigenetix-Raises-88-Million-Series-D-Financing-to-Advance-Best-in-Class-DNA-Sequencing-Technology-Platform.html",
+          "note": "Evidence note: Company GlobeNewswire release (2 Nov 2021): Cambridge Epigenetix 'announced the signing of an $88 million Series D financing, bringing the total funds raised to date to $146 million. Temasek led the Series D round with participation from new investors including Third Point and existing investors such as GV, New Science Ventures, Ahren Innovation Capital and Sequoia.' Only the $88M is encoded; the $146M is a cumulative total, not a round amount. 'Sequoia' is as named in the release (Sequoia Capital elsewhere).",
+          "lead_investors": [
+            "Temasek"
+          ],
+          "participants": [
+            "Third Point",
+            "GV",
+            "New Science Ventures",
+            "Ahren Innovation Capital",
+            "Sequoia"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012 (as Cambridge Epigenetix)",
+          "source": "https://biomodal.com/news/new-beginnings-becoming-biomodal/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Shankar Balasubramanian and Bobby Yerramilli-Rao",
+          "source": "https://biomodal.com/news/new-beginnings-becoming-biomodal/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Cambridge, United Kingdom",
+          "source": "https://www.globenewswire.com/news-release/2021/11/02/2325233/0/en/Cambridge-Epigenetix-Raises-88-Million-Series-D-Financing-to-Advance-Best-in-Class-DNA-Sequencing-Technology-Platform.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "duet multiomics solution +modC (single-base-resolution sequencing of genetic and epigenetic information from a single low-volume sample)",
+          "source": "https://biomodal.com/news/new-beginnings-becoming-biomodal/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Cambridge Epigenetix Ltd (former legal/company name; rebranded to biomodal in 2023 - current legal name was not attested in a fetched source)",
+          "source": "https://www.novumpr.nl/2019/01/08/cambridge-epigenetix-announces-programme-for-routine-screening-and-detection-of-colorectal-cancer-and-other-common-tumours/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; rebranded from Cambridge Epigenetix to biomodal in April 2023 alongside the launch of its first commercial product",
+          "source": "https://biomodal.com/news/new-beginnings-becoming-biomodal/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds (all as Cambridge Epigenetix): $5.5M Series A (2014), $21M Series B (2016), c.$30M Series C (company release 8 Jan 2019; trade press reported it in 2018 - one round only encoded) and $88M Series D (2021), i.e. $146M cumulative per the Series D release. Excluded: database-only round-table entries (CB Insights/Dealroom), including a 2019 'Series C-II' and an August 2025 $16M 'late VC' entry seen only on Dealroom, neither attested in a fetched primary or trade-press source; cumulative totals ($56.5M, $146M) are notes, not rounds.",
+          "source": "https://www.globenewswire.com/news-release/2021/11/02/2325233/0/en/Cambridge-Epigenetix-Raises-88-Million-Series-D-Financing-to-Advance-Best-in-Class-DNA-Sequencing-Technology-Platform.html",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Engineering-biology company developing the Phax platform to engineer and produce targeted bacteriophages faster and more affordably, aiming to create precision antibiotics for antimicrobial-resistant infections.",
@@ -118927,9 +119327,70 @@
         }
       ],
       "name": "Biophoundry",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
-      "website": "https://biophoundry.com"
+      "website": "https://biophoundry.com",
+      "funding_rounds": [
+        {
+          "id": "biophoundry-investment-2026",
+          "stage": "Investment (Tulane Ventures)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-10-06",
+          "amount": 250000,
+          "currency": "USD",
+          "source": "https://innovation.tulane.edu/tulane-ventures-invests-biophoundry",
+          "note": "Evidence note: Tulane University Innovation Institute (page dated October 6, 2026) says 'Tulane Ventures has invested $250,000 in Biophoundry, a Tulane University spinout', alongside other angel and investor funding (amounts for the others not stated). The source names NO stage, so stage is left as an unlabelled investment and normalised to Unknown - judgement call: Tulane Ventures runs a seed fund, but no fetched source calls this cheque a seed round, so it is not encoded as Seed. No lead/participant split is attested beyond Tulane Ventures as the investor; it is listed as lead as the sole named investor.",
+          "lead_investors": [
+            "Tulane Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rani Brooks and Sahan Liyanagedera",
+          "source": "https://innovation.tulane.edu/tulane-ventures-invests-biophoundry",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Chapel Hill, North Carolina, United States (Halo company page; the company's own site records moving into lab spaces in Biolabs Chapel Hill in April 2025; it originated as a Tulane University spinout in New Orleans)",
+          "source": "https://www.halo.science/company/biophoundry-solutions",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Phax platform - cell-free, computationally designed engineered bacteriophages for antibiotic-resistant infections",
+          "source": "https://innovation.tulane.edu/tulane-ventures-invests-biophoundry",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BioPhoundry, LLC",
+          "source": "https://innovation.tulane.edu/our-team/tuii-team-member/rani-brooks",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, preclinical Tulane University spinout; preparing preclinical work toward an FDA Investigational New Drug application and a hospital partnership pilot in the Gulf South",
+          "source": "https://innovation.tulane.edu/tulane-ventures-invests-biophoundry",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified funding: one $250,000 investment by Tulane Ventures (announced Oct 2026, no stage named in the source, normalised Unknown). Not encoded: unspecified 'other angel and investor funding' mentioned in the same Tulane article (no amount or stage); an earlier pre-seed raise referred to without amount in a founder profile (not fetched as a primary source); a c.$1.2M funding figure on the Halo platform page (platform/database-style claim, not a fetched primary or trade-press round report); and grant/proof-of-concept support (Provost's Proof of Concept Fund, Innovate UK feasibility study) - grants, not equity rounds. Founded year was not attested in a fetched non-database source (the company was being built at Tulane after Brooks's 2023 PhD and was in Chapel Hill lab space by April 2025) and is omitted.",
+          "source": "https://innovation.tulane.edu/tulane-ventures-invests-biophoundry",
+          "reviewed_at": "2026-12-30"
+        }
+      ],
+      "hq_city": "North Carolina",
+      "hq_country": "United States"
     },
     {
       "description": "Paris-based company building foundation models for biology, including the H-Optimus pathology model and M-Optimus, which integrate histology, spatial transcriptomics and genomics to predict biological and treatment responses. It was incubated by Owkin and emerged from stealth in February 2024.",
@@ -119113,9 +119574,117 @@
       "hq_city": "Paris",
       "hq_country": "France",
       "name": "BioSerenity",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://startx.com/companies",
-      "website": "https://www.bioserenity.ai"
+      "website": "https://www.bioserenity.ai",
+      "funding_rounds": [
+        {
+          "id": "bioserenity-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2015-06-08",
+          "amount": 3000000,
+          "currency": "EUR",
+          "source": "https://kurma-partners-website-backend.cdn.prismic.io/kurma-partners-website-backend%2F283e2b75-0733-4ea1-8fd2-5a7bc264a21c_pr_kdx_bioserenity_8__june_2015.pdf",
+          "note": "Evidence note: Kurma Partners press release (fetched PDF, dated Paris, Monday June 8th - 2015) states BioSerenity raised 3 million Euros of VC funding from Kurma Diagnostics and IdInvest Partners in a Seed round; no lead investor designated, so both are participants.",
+          "participants": [
+            "Kurma Diagnostics",
+            "Idinvest Partners"
+          ]
+        },
+        {
+          "id": "bioserenity-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-09-20",
+          "amount": 15000000,
+          "currency": "EUR",
+          "source": "https://www.bpifrance.fr/content/download/65653/713692/file/CP%20BioSerenity%20l%C3%A8ve%2015M%E2%82%AC%20-%2020092017%20-%20VDEF.pdf",
+          "note": "Evidence note: Bpifrance/LBO France press release dated Paris, 20 September 2017 (fetched PDF) states BioSerenity closed a 15M EUR Series A led by LBO France alongside the Fonds PSIM managed by Bpifrance and existing shareholder Idinvest Partners.",
+          "lead_investors": [
+            "LBO France"
+          ],
+          "participants": [
+            "Bpifrance",
+            "Idinvest Partners"
+          ]
+        },
+        {
+          "id": "bioserenity-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-06-18",
+          "amount": 50000000,
+          "currency": "EUR",
+          "source": "https://www.3ds.com/newsroom/press-releases/dassault-systemes-continues-demonstrate-its-commitment-life-sciences-patient-experience-investing-bioserenity",
+          "note": "Evidence note: Dassault Systemes press release, 18 June 2019 (fetched), headlines a 65M EUR Series B financing led by Dassault Systemes with BPI, Idinvest and LBO participating. Judgement call: recorded at 50M EUR equity only - GlobalVenturing (fetched) breaks the package into 50M EUR of Series B equity plus $17.5M of debt financing, and debt is excluded; the WebWire version of the release likewise says 65M EUR including 50M EUR in Series B equity financing.",
+          "lead_investors": [
+            "Dassault Systèmes"
+          ],
+          "participants": [
+            "Bpifrance",
+            "Idinvest Partners",
+            "LBO France"
+          ]
+        },
+        {
+          "id": "bioserenity-recapitalisation-2023",
+          "stage": "Recapitalisation (takeover investment)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-11-13",
+          "amount": 24000000,
+          "currency": "EUR",
+          "source": "https://techfundingnews.com/french-medtech-bioserenity-bags-e24m-to-help-doctors-use-ai-for-diagnoses/",
+          "note": "Evidence note: TechFundingNews, 13 Nov 2023 (fetched), reports Jolt Capital invested 24M EUR; founder Pierre-Yves Frouin called it Jolt Capital's recapitalisation. Judgement calls: recorded as a round because the 24M EUR is new investment into the company, not a purchase price - McDermott Will & Emery (fetched) confirms the takeover was via a disposal plan approved by the Paris Commercial Court on 10 Nov 2023 after judicial reorganisation, with Jolt announcing a 24M EUR investment; normalised to Unknown, as the stage itself was undisclosed (Jolt Capital is a growth private-equity firm, but no stage label is attested).",
+          "lead_investors": [
+            "Jolt Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://www.3ds.com/newsroom/press-releases/dassault-systemes-continues-demonstrate-its-commitment-life-sciences-patient-experience-investing-bioserenity",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Pierre-Yves Frouin",
+          "source": "https://techfundingnews.com/french-medtech-bioserenity-bags-e24m-to-help-doctors-use-ai-for-diagnoses/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Paris, France",
+          "source": "https://www.3ds.com/newsroom/press-releases/dassault-systemes-continues-demonstrate-its-commitment-life-sciences-patient-experience-investing-bioserenity",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Wearable medical devices and digital point-of-care solutions using sensor-equipped textiles and artificial intelligence to diagnose and monitor cardiology, neurology and sleep disorders, with associated telehealth services",
+          "source": "https://www.3ds.com/newsroom/press-releases/dassault-systemes-continues-demonstrate-its-commitment-life-sciences-patient-experience-investing-bioserenity",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating under Jolt Capital's stewardship following the November 2023 court-approved takeover; founder and former CEO Pierre-Yves Frouin concluded his tenure in January 2026",
+          "source": "https://www.jolt-capital.com/news/former-ceo-concludes-his-tenure-after-11-years",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested rounds total EUR 92 million (EUR 3M seed 2015, EUR 15M Series A 2017, EUR 50M Series B equity 2019, EUR 24M Jolt Capital recapitalisation 2023). The 2019 financing was headlined at EUR 65 million including about EUR 15 million of debt, which is excluded here. Database totals (e.g. CB Insights $119.87M, Caplight $94.1M) blend debt and converted figures and are excluded. Legal name is not attested in any fetched primary source and is omitted.",
+          "source": "https://globalventuring.com/blog/2019/06/20/bioserenity-eases-its-way-to-series-b-stage/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Operator of an AI search engine for life-science experimentation, using natural language processing and machine learning on scientific articles to help researchers in academia and biopharma choose products and plan experiments. Bioz is a Stanford-StartX accelerator company and launched its search engine in July 2016.",
@@ -119152,9 +119721,90 @@
       ],
       "hq_country": "United States",
       "name": "Bioz",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://startx.com/companies",
-      "website": "https://www.bioz.com"
+      "website": "https://www.bioz.com",
+      "funding_rounds": [
+        {
+          "id": "bioz-seed-2016",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2016-07-20",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://www.bioz.com/press-details/Bioz-Accelerates-Scientific-Research-and-Drug-Discovery-with-First-Search-Engine-Built-for-Life-Science-Experimentation.html",
+          "note": "Evidence note: Bioz, Inc. press release, Palo Alto, 20 July 2016 (fetched): Bioz disclosed $3 million in seed funding led by 5AM Ventures, with Stanford-StartX Fund, Astia Angels and other institutional and individual investors including Esther Dyson also investing.",
+          "lead_investors": [
+            "5AM Ventures"
+          ],
+          "participants": [
+            "Stanford-StartX Fund",
+            "Astia Angels",
+            "Esther Dyson"
+          ]
+        },
+        {
+          "id": "bioz-equity-offering-2019",
+          "stage": "Equity offering (SEC Form D)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2019-11-21",
+          "amount": 14480396,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1773970/0001773970-19-000001.txt",
+          "note": "Evidence note: SEC Form D filed by Bioz, Inc. on 21 Nov 2019 (fetched): equity offering with first sale 2019-04-04, total offering amount $16,952,000 and total amount sold $14,480,396 from 51 investors; the filing names no stage and no investors. Judgement calls: amount recorded is the amount SOLD, not the total offering amount; announced date is the filing date; stage is Unknown. Database tables labelling 2019-2020 Bioz deals Series A, and a wiki claim of a $12.5M Series A led by Intel Capital, have no primary-source support and are excluded, as is PitchBook's database-only Oct 2022 $14.5M entry."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013",
+          "source": "https://www.bioz.com/press-details/Bioz-Inc-Continues-Momentum-with-One-Million-User-Milestone.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Karin Lachmi and Daniel Levitt",
+          "source": "https://www.bioz.com/press-details/Bioz-Inc-Continues-Momentum-with-One-Million-User-Milestone.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bioz, Inc.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1773970/0001773970-19-000001.txt",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Altos, California, United States",
+          "source": "https://www.sec.gov/Archives/edgar/data/1773970/0001773970-19-000001.txt",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bioz search engine for life science experimentation, with Bioz Stars objective ratings for life science products, reagents, tools and instruments",
+          "source": "https://www.bioz.com/press-details/Bioz-Accelerates-Scientific-Research-and-Drug-Discovery-with-First-Search-Engine-Built-for-Life-Science-Experimentation.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active and private; bioz.com is live and marketing Bioz Badges and related supplier products, with no acquisition or shutdown attested",
+          "source": "https://www.bioz.com/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested funding is the $3 million seed (2016) plus $14,480,396 of equity sold under the 2019 SEC Form D offering, $17,480,396 in total. Database totals conflict widely (Tracxn $17.5M, PitchBook $38.1M) and are excluded. Headquarters uses the SEC filing address (316 State Street, Los Altos, CA); company press releases are datelined Palo Alto.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1773970/0001773970-19-000001.txt",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Australian equity crowdfunding platform, licensed by the Australian Securities & Investments Commission, that lets retail and wholesale investors invest in eligible unlisted companies under the crowd-sourced funding regime. It was founded as a sister platform to the Pozible rewards-crowdfunding platform.",
@@ -119185,9 +119835,108 @@
       "hq_city": "Melbourne",
       "hq_country": "Australia",
       "name": "Birchal",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.failory.com/startups/victoria",
-      "website": "https://www.birchal.com"
+      "website": "https://www.birchal.com",
+      "funding_rounds": [
+        {
+          "id": "birchal-csf-2022",
+          "stage": "Crowd-sourced funding (CSF) offer",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-04-12",
+          "amount": 3000000,
+          "currency": "AUD",
+          "source": "https://storage.googleapis.com/birchal-uploads/8561a3d2-273b-4c5a-a779-f155dfe11bba/8561a3d2-273b-4c5a-a779-f155dfe11bba.pdf",
+          "note": "Evidence note: Birchal Pty Ltd CSF Offer Document dated 12 Dec 2023 (fetched), section 3.5: on 12 April 2022 Birchal made a CSF offer of up to 3 million ordinary shares at $1.00, which completed successfully with the maximum subscription raised - i.e. AUD 3,000,000 of Birchal's OWN shares on its own platform. Campaign Brief WA (fetched) adds it closed in just over an hour with 595 investors, led by Dom Pym. This is Birchal's own corporate raise, not client capital.",
+          "lead_investors": [
+            "Dom Pym"
+          ]
+        },
+        {
+          "id": "birchal-csf-2023",
+          "stage": "Crowd-sourced funding (CSF) offer",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-12-22",
+          "amount": 2397824,
+          "currency": "AUD",
+          "source": "https://aapnews.aap.com.au/news/equity-crowdfunding-site-attracts-capital-for-start-ups",
+          "note": "Evidence note: AAP, 22 Dec 2023 (fetched): Birchal closed its own offering at $2.39 million after nine days, from over 1,100 backers, with long-term backer Dom Pym's Euphemia adding $1 million. Precise figure AUD 2,397,824 from 1,149 investments is from Birchal's own Funded! FY2024 report (fetched). The Dec 2023 offer document's $2,500,000 maximum was a target, not the amount raised."
+        },
+        {
+          "id": "birchal-csf-2024",
+          "stage": "Crowd-sourced funding (CSF) offer",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-12-11",
+          "amount": 1972029,
+          "currency": "AUD",
+          "source": "https://www.crowdfundinsider.com/2024/12/234051-australia-birchal-reports-2-million-raised-in-29-hours/",
+          "note": "Evidence note: Crowdfund Insider, 11 Dec 2024 (fetched): Birchal raised $2 million in 29 hours in its self-crowdfunding round, backed by more than 800 investors, expected to close 19 December. Judgement call: amount recorded is the final closed figure AUD 1,972,029 from Birchal's own Top 10 crowd raises of FY2025 list (fetched via birchal.com/blog), preferred over the interim $2M report; the $26.28M figure in coverage is a pre-money valuation, not an amount."
+        },
+        {
+          "id": "birchal-csf-2026",
+          "stage": "Crowd-sourced funding (CSF) offer",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-05-27",
+          "amount_text": "Undisclosed",
+          "source": "https://www.fintechaustralia.org.au/community-news/blue-chip-infrastructure-at-a-startup-price-birchal-cuts-valuation-to-5m-in-push-for-more-honest-startup-pricing",
+          "note": "Evidence note: FinTech Australia, 27 May 2026 (fetched): Birchal opened its own equity crowdfunding round, with Triple Bubble and Australia Venture Capital Partners having invested ahead of the retail opening. Judgement calls: the $5M figure in the announcement is a pre-money VALUATION, not an amount; a closing total of about A$853K appears only in the crowd-atlas aggregator (database-only) and is excluded, so the amount is Undisclosed.",
+          "lead_investors": [
+            "Triple Bubble",
+            "Australia Venture Capital Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (Birchal Pty Ltd incorporated 16 December 2016; platform licensed and launched in 2018)",
+          "source": "https://storage.googleapis.com/birchal-uploads/8561a3d2-273b-4c5a-a779-f155dfe11bba/8561a3d2-273b-4c5a-a779-f155dfe11bba.pdf",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Matt Vitale and Alan Crabbe",
+          "source": "https://www.fintechaustralia.org.au/community-news/blue-chip-infrastructure-at-a-startup-price-birchal-cuts-valuation-to-5m-in-push-for-more-honest-startup-pricing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Birchal Pty Ltd (ACN 616 478 767)",
+          "source": "https://storage.googleapis.com/birchal-uploads/8561a3d2-273b-4c5a-a779-f155dfe11bba/8561a3d2-273b-4c5a-a779-f155dfe11bba.pdf",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Victoria, Australia (registered office Level 2, 525 Collins Street, Melbourne; principal place of business Suite 2.04, 1 Gordon Street, Cremorne)",
+          "source": "https://storage.googleapis.com/birchal-uploads/8561a3d2-273b-4c5a-a779-f155dfe11bba/8561a3d2-273b-4c5a-a779-f155dfe11bba.pdf",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Birchal crowd-sourced funding (CSF) platform - an ASIC-licensed intermediary (through Birchal Financial Services Pty Ltd, AFSL 502618) hosting regulated equity crowdfunding offers for Australian companies",
+          "source": "https://storage.googleapis.com/birchal-uploads/8561a3d2-273b-4c5a-a779-f155dfe11bba/8561a3d2-273b-4c5a-a779-f155dfe11bba.pdf",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active; Australia's leading CSF platform, led by CEO Kirstin Hunter since March 2025 after co-founder Matt Vitale stepped down, and opened a further own raise in May 2026",
+          "source": "https://www.fintechaustralia.org.au/community-news/blue-chip-infrastructure-at-a-startup-price-birchal-cuts-valuation-to-5m-in-push-for-more-honest-startup-pricing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Birchal's OWN attested raises total AUD 7,369,853 across its 2022 (AUD 3,000,000), 2023 (AUD 2,397,824) and 2024 (AUD 1,972,029) CSF offers of its own shares, plus a further own CSF round opened in May 2026 with an undisclosed amount. The AUD 241 million-plus Birchal has facilitated for CLIENT companies on its platform is not Birchal's own funding and is excluded. A AUD 300,000 LaunchVic grant backing the Birchal First Syndicate is a grant for a syndicate program, not a Birchal funding round, and is excluded.",
+          "source": "https://www.crowdfundinsider.com/2024/12/234051-australia-birchal-reports-2-million-raised-in-29-hours/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "New York City-based online monthly subscription service that sends subscribers a box of selected samples of makeup and other beauty products, with a related e-commerce shop. Birchbox was acquired by FemTec Health in 2021; after FemTec considered Chapter 11 proceedings and shipping halted in late 2022, Birchbox's assets were acquired by Retention Brands in 2023 through an assignment for the benefit of creditors, and the service was relaunched.",
@@ -119227,9 +119976,145 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Birchbox",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lererhippeau.com/portfolio",
-      "website": "https://birchbox.com"
+      "website": "https://birchbox.com",
+      "funding_rounds": [
+        {
+          "id": "birchbox-seed-2010",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2010-10-27",
+          "amount": 1400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/10/27/makeup-discovery-service-birchbox-raises-1-4-million-seed-round/",
+          "note": "Evidence note: TechCrunch, 27 Oct 2010 (fetched): Birchbox raised a $1.4 million seed round led by First Round Capital and Accel Partners, with several individual investors participating.",
+          "lead_investors": [
+            "First Round Capital",
+            "Accel Partners"
+          ],
+          "participants": [
+            "Sam Lessin",
+            "Dave Morin",
+            "Michael Dearing",
+            "Kirsten Green",
+            "Gary Vaynerchuk"
+          ]
+        },
+        {
+          "id": "birchbox-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-08-17",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/08/17/accel-leads-10-5m-round-in-cosmetics-discovery-platform-birchbox/",
+          "note": "Evidence note: TechCrunch (fetched; published 2011-08-18T03:58 UTC, 17 Aug US): Birchbox raised $10.5 million in a Series A led by Accel Partners with the listed participants.",
+          "lead_investors": [
+            "Accel Partners"
+          ],
+          "participants": [
+            "First Round Capital",
+            "Harrison Metal",
+            "Forerunner Ventures",
+            "Lerer Ventures",
+            "Sam Lessin",
+            "Consigliere",
+            "Gary Vaynerchuk",
+            "Dave Morin",
+            "Stanford University Endowment",
+            "Andy Dunn"
+          ]
+        },
+        {
+          "id": "birchbox-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-04-21",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/04/21/birchbox-raises-60-million/",
+          "note": "Evidence note: TechCrunch, 21 Apr 2014 (fetched): Birchbox raised $60 million in Series B funding led by Viking Global Investors, with First Round Capital, Accel Partners, Aspect Partners and Consigliere Brand Capital participating. Judgement call: the $485 million figure in the same article is the company's valuation, not the round size, and is not recorded as an amount.",
+          "lead_investors": [
+            "Viking Global Investors"
+          ],
+          "participants": [
+            "First Round Capital",
+            "Accel Partners",
+            "Aspect Partners",
+            "Consigliere Brand Capital"
+          ]
+        },
+        {
+          "id": "birchbox-recapitalisation-2018",
+          "stage": "Recapitalisation (majority stake)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-05-01",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/05/01/birchbox-ownership-changes-hands-after-beauty-business-does-recap/",
+          "note": "Evidence note: TechCrunch, 1 May 2018 (fetched), headlined 'Birchbox ownership changes hands after beauty business does recap': Viking Global was expected to take a majority stake after investing about $15 million of new cash, first reported by Recode. Judgement calls: recorded as a recapitalisation round (stage normalised Unknown) because the reporting frames it as new cash invested into the business for a majority interest (wiping out the other early investors), not a pure secondary purchase; amount is approximate ('about $15 million') and details were still being finalised when reported. The 2016 $15M convertible note from existing investors is debt and is excluded.",
+          "lead_investors": [
+            "Viking Global Investors"
+          ]
+        },
+        {
+          "id": "birchbox-strategic-2018",
+          "stage": "Strategic minority investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-10-04",
+          "amount_text": "Undisclosed",
+          "source": "https://corporate.walgreens.com/news-and-stories/press-releases/2020/walgreens-and-birchbox-offer-customers-innovative-beauty-experience/",
+          "note": "Evidence note: Walgreens press release, 4 Oct 2018 (fetched): as part of a retail partnership, Walgreens would acquire a minority equity interest in Birchbox; no financial terms were disclosed. Judgement call: recorded as a round on the primary source's own framing; the release does not state whether Walgreens bought newly issued or existing shares, and no amount was disclosed.",
+          "participants": [
+            "Walgreens"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2010",
+          "source": "https://corporate.walgreens.com/news-and-stories/press-releases/2020/walgreens-and-birchbox-offer-customers-innovative-beauty-experience/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Hayley Barna and Katia Beauchamp",
+          "source": "https://techcrunch.com/2018/05/01/birchbox-ownership-changes-hands-after-beauty-business-does-recap/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States",
+          "source": "https://techcrunch.com/2014/04/21/birchbox-raises-60-million/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Monthly subscription box of personalised beauty samples, paired with relevant content and a curated e-commerce shop for full-size products",
+          "source": "https://techcrunch.com/2010/10/27/makeup-discovery-service-birchbox-raises-1-4-million-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Owned by Retention Brands, which acquired Birchbox's assets from FemTec Health in May 2023 through an assignment for the benefit of creditors at an undisclosed price; FemTec Health had acquired Birchbox in 2021 for about $45 million. Both are status events, not funding rounds; fetched reporting describes an assignment for the benefit of creditors rather than a Birchbox Chapter 11 filing.",
+          "source": "https://www.retaildive.com/news/birchbox-assets-acquired-retention-brands-femtec-health/650249/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested equity rounds total USD 86.9 million (USD 1.4M seed 2010, USD 10.5M Series A 2011, USD 60M Series B 2014 and about USD 15M Viking Global recapitalisation 2018), plus Walgreens' undisclosed minority investment in 2018 - consistent with TechCrunch's 'almost $90 million in funding'. The 2016 USD 15M convertible note is debt and is excluded; database totals (USD 97.2M-101.67M) blend that debt and are excluded. Legal name is not attested in any fetched primary source and is omitted.",
+          "source": "https://techcrunch.com/2018/05/01/birchbox-ownership-changes-hands-after-beauty-business-does-recap/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "US telehealth company providing virtual, insurance-covered treatment for gambling disorder and other behavioral and process addictions, including sports betting, video gaming, day trading and internet addiction, across all 50 states.",
@@ -119254,9 +120139,84 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Birches Health",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://bircheshealth.com"
+      "website": "https://bircheshealth.com",
+      "funding_rounds": [
+        {
+          "id": "birches-health-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-09-16",
+          "amount_text": "Undisclosed",
+          "source": "https://biotech-365.com/birches-health-announces-20m-investment-from-alleycorp-general-catalyst-and-will-ventures-to-lead-fight-against-gambling-addiction/",
+          "note": "Evidence note: Globe Newswire release (republished verbatim) dated 2025-09-16 says $20M combined Seed and Series A, Seed led by General Catalyst; Behavioral Health Business (fetched tag page) says the seed closed in December 2023. Judgement call: announced date is the 2025-09-16 combined public announcement, not the December 2023 closing; per-round seed amount is not directly attested in a fetched reputable source (only the $20M combined total and AlleyCorp's $10M Series A), so amount is omitted as Undisclosed rather than inferred by subtraction. Participants named in the release (Will Ventures, defy.vc, Haystack, Operator Partners) are described as ongoing participants across the combined financing and are not allocated to this round.",
+          "lead_investors": [
+            "General Catalyst"
+          ]
+        },
+        {
+          "id": "birches-health-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-09-16",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://alleycorp.com/companies/birches-health/",
+          "note": "Evidence note: Lead investor AlleyCorp states it led the company's $10M Series A along with General Catalyst and Will Ventures, bringing total funding to $20M; Globe Newswire release dated 2025-09-16 confirms Series A led by AlleyCorp; Behavioral Health Business says the Series A closed in August 2025. Judgement call: announced date is the 2025-09-16 public announcement, not the August 2025 closing.",
+          "lead_investors": [
+            "AlleyCorp"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Will Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.mobihealthnews.com/news/calm-health-birches-health-launch-gambling-support-program",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Elliott Rapaport (founder and CEO)",
+          "source": "https://www.mobihealthnews.com/news/calm-health-birches-health-launch-gambling-support-program",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States",
+          "source": "https://bhbusiness.com/tag/birches-health/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Virtual, insurance-covered treatment platform for gambling disorder and other behavioral addictions (including gaming, sex, pornography and internet addiction), delivered online in all 50 US states",
+          "source": "https://biotech-365.com/birches-health-announces-20m-investment-from-alleycorp-general-catalyst-and-will-ventures-to-lead-fight-against-gambling-addiction/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; operating - delivering virtual treatment across all 50 US states and named to the 2026 CB Insights Digital Health 50",
+          "source": "https://www.prnewswire.com/news-releases/birches-health-named-to-the-2026-cb-insights-50-most-promising-digital-health-startups-302941487.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Announced 2025-09-16 that it had raised $20 million in combined Seed and Series A funding: a Seed led by General Catalyst (closed December 2023) and a $10 million Series A led by AlleyCorp (closed August 2025), with ongoing participation from Will Ventures, defy.vc, Haystack and Operator Partners. The $20M figure is a combined total, not a single round.",
+          "source": "https://biotech-365.com/birches-health-announces-20m-investment-from-alleycorp-general-catalyst-and-will-ventures-to-lead-fight-against-gambling-addiction/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Micromobility company offering shared electric scooters and e-bikes for short-term rental via a mobile app in cities worldwide. Founded in Santa Monica in 2017, it later moved its headquarters to Miami and was acquired by Third Lane Mobility in April 2024 after a Chapter 11 filing.",
@@ -119281,9 +120241,165 @@
       "hq_city": "Miami",
       "hq_country": "United States",
       "name": "Bird Global",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.bird.co"
+      "website": "https://www.bird.co",
+      "funding_rounds": [
+        {
+          "id": "bird-global-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://www.inc.com/will-yakowicz/the-bird-electric-scooter-phenomenon.html",
+          "note": "Evidence note: Inc. (published 2018-03-23) reports 'last summer's $3 million seed round from friends and family' preceding the February 2018 Series A. Judgement calls: single reputable-press source; no exact announcement date attested, so announced is omitted; friends-and-family investors are not named, so no leads or participants are listed."
+        },
+        {
+          "id": "bird-global-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-02-13",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/02/13/this-former-uber-and-lyft-exec-just-raised-15-million-for-his-controversial-e-scooter-startup-bird/",
+          "note": "Evidence note: TechCrunch, published 2018-02-13: Bird closed $15M Series A led by Craft Ventures, with Tusk Ventures, Valor, Lead Edge Capital and Goldcrest Capital participating.",
+          "lead_investors": [
+            "Craft Ventures"
+          ],
+          "participants": [
+            "Tusk Ventures",
+            "Valor Equity Partners",
+            "Lead Edge Capital",
+            "Goldcrest Capital"
+          ]
+        },
+        {
+          "id": "bird-global-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-03-23",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://www.inc.com/will-yakowicz/the-bird-electric-scooter-phenomenon.html",
+          "note": "Evidence note: Inc., published 2018-03-23, reports Bird announced a $100M Series B led by Valor Equity Partners and Index Ventures, with previous investors Craft Ventures and Goldcrest participating. Judgement call: announced date is the Inc. publication date; TechCrunch's 2018-03-09 report described the raise as in process, so the later Inc. report of the announced round is used.",
+          "lead_investors": [
+            "Valor Equity Partners",
+            "Index Ventures"
+          ],
+          "participants": [
+            "Craft Ventures",
+            "Goldcrest Capital"
+          ]
+        },
+        {
+          "id": "bird-global-series-c-2018",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2018-06-28",
+          "amount": 300000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/bird/venture-capital-funding/yqmpmsrtgf",
+          "note": "Evidence note: Company announcement (republished by VC News Daily): Series C closed at $300M, led by Sequoia, with new investors Accel, B Capital, CRV, Sound Ventures, Greycroft and e.ventures and previous investors Craft Ventures, Index Ventures, Valor, Goldcrest, Tusk Ventures and Upfront Ventures; Built In reports the announcement on 2018-06-28/29. Judgement calls: a reported May 2018 $150M Sequoia raise is treated as a tranche/reporting of this Series C effort and is NOT recorded as a separate round, to avoid double counting; the $2B figure in press coverage is a valuation, not the round size.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Accel",
+            "B Capital",
+            "CRV",
+            "Sound Ventures",
+            "Greycroft",
+            "e.ventures",
+            "Craft Ventures",
+            "Index Ventures",
+            "Valor Equity Partners",
+            "Goldcrest Capital",
+            "Tusk Ventures",
+            "Upfront Ventures"
+          ]
+        },
+        {
+          "id": "bird-global-series-d-2019",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2019-10-03",
+          "amount": 275000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/10/03/bird-raises-275-million-series-d-round-at-2-5-billion-valuation/",
+          "note": "Evidence note: TechCrunch, 2019-10-03: Bird closed a $275M Series D led by CDPQ and Sequoia Capital, announced by CEO Travis VanderZanden at TechCrunch Disrupt. The $2.5B pre-money figure in the article is a valuation, not the round size.",
+          "lead_investors": [
+            "CDPQ",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "id": "bird-global-series-d-2020",
+          "stage": "Series D extension",
+          "stage_normalised": "Series D",
+          "announced_on": "2020-01-27",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/transportation/bird-raises-75-million-more-and-acquires-escooter-startup-circ",
+          "note": "Evidence note: VentureBeat (January 2020) reports a $75M extension to Bird's Series D, bringing that round to $350M, coinciding with the acquisition of Circ. Judgement call: Target Global, Team Europe, Idinvest Partners and Signals Venture Capital are listed as participants because VentureBeat names them as investors joining Bird's existing investors as part of the combined company; the source does not name a lead for the extension, so no lead is listed. The extension is recorded as its own round entry so the $275M Series D is not restated.",
+          "participants": [
+            "Target Global",
+            "Team Europe",
+            "Idinvest Partners",
+            "Signals Venture Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://www.sec.gov/Archives/edgar/data/1861449/000119312521324663/d250471dex991.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Travis VanderZanden",
+          "source": "https://www.sec.gov/Archives/edgar/data/1861449/000119312521324663/d250471dex991.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Venice, California, United States",
+          "source": "https://vcnewsdaily.com/bird/venture-capital-funding/yqmpmsrtgf",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Shared dockless electric scooters (and later e-bikes) rented via the Bird app",
+          "source": "https://techcrunch.com/2018/02/13/this-former-uber-and-lyft-exec-just-raised-15-million-for-his-controversial-e-scooter-startup-bird/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bird Global, Inc. (combined company formed on the Switchback II closing; operating predecessor Bird Rides, Inc.)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1861449/000119312521324663/d250471dex991.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Went public via SPAC merger with Switchback II (closed November 2021, NYSE: BRDS - a listing event, not a funding round); filed for Chapter 11 in December 2023; emerged in April 2024 under newly organised private parent Third Lane Mobility Inc., which acquired Bird's assets and operates the Bird and Spin brands",
+          "source": "https://www.businesswire.com/news/home/20240404133792/en/Bird-Successfully-Emerges-from-Bankruptcy-as-a-Stronger-Company-and-Will-Operate-as-the-Global-Anchor-Brand-of-Newly-Established-Third-Lane-Mobility-Inc.",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Pre-SPAC venture rounds attested in reputable press total $768M across the 2017 seed, Series A, B, C, D and D extension recorded here. Excluded: the November 2021 SPAC merger/PIPE and associated credit facility (about $414M incremental liquidity per the SEC-filed closing release) are listing/credit events, not rounds; Bird's vehicle-financing and other debt facilities are debt, not rounds; database-only round-table entries (e.g. an August 2021 undisclosed 'Series D' in Tracxn/FSOME tables) are excluded.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1861449/000119312521324663/d250471dex991.htm",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Slovenian company making a smart bird feeder with a built-in camera and companion app that notifies users when birds visit, captures photos and video, and identifies species, aiming to reconnect people with nature.",
@@ -119329,9 +120445,89 @@
       "hq_city": "Ljubljana",
       "hq_country": "Slovenia",
       "name": "Bird Buddy",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://mybirdbuddy.com"
+      "website": "https://mybirdbuddy.com",
+      "funding_rounds": [
+        {
+          "id": "bird-buddy-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-12-09",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://blog.mybirdbuddy.com/post/bird-buddy-raises-8-5m-to-reconnect-people-with-nature",
+          "note": "Evidence note: Company announcement dated 2021-12-09: closure of $8.5M seed investment led by BACKED with General Catalyst (described as lead co-investors Andre de Haes of BACKED and Niko Bonatsos of General Catalyst); Emblem55 named as another investor. Judgement call: the $5M Kickstarter raise in January 2021 mentioned in the same post is product crowdfunding, NOT a venture round, and is excluded from rounds (see funding-note).",
+          "lead_investors": [
+            "BACKED",
+            "General Catalyst"
+          ],
+          "participants": [
+            "Emblem55"
+          ]
+        },
+        {
+          "id": "bird-buddy-unknown-2024",
+          "stage": "Equity offering (SEC Form D)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-11-07",
+          "amount": 28126236,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1890733/000189073326000002/primary_doc.xml",
+          "note": "Evidence note: SEC Form D/A for Bird Buddy, Inc. (amendment filed 2026-03-11 to accession 0001890733-24-000001) attests an equity offering with total offering amount and total amount sold of $28,126,236, date of first sale 2024-11-07, 32 investors already invested. Judgement calls: (1) the filing names no stage - database sources (PitchBook/CB Insights) calling this a 'Series A' are EXCLUDED as database-only stage claims, so stage and normalised stage are Unknown; (2) announced date is the Form D date of first sale, not a press announcement; (3) no lead or participant investors are named in the filing, so none are listed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://blog.mybirdbuddy.com/post/bird-buddy-raises-8-5m-to-reconnect-people-with-nature",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Franci Zidar, Ziga Vrtacic and Kyle Buzzard",
+          "source": "https://blog.mybirdbuddy.com/post/bird-buddy-raises-8-5m-to-reconnect-people-with-nature",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Ljubljana, Slovenia",
+          "source": "https://www.sec.gov/Archives/edgar/data/1890733/000189073326000002/0001890733-26-000002-index-headers.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bird Buddy smart bird feeder - a camera-equipped feeder that notifies users via app when a bird visits, captures photos/video and identifies species",
+          "source": "https://blog.mybirdbuddy.com/post/bird-buddy-raises-8-5m-to-reconnect-people-with-nature",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bird Buddy, Inc. (Delaware corporation, per SEC Form D/A)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1890733/000189073326000002/primary_doc.xml",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; operating - Slovenian-based 'Tech for Nature' startup with a team split between Slovenia and the US",
+          "source": "https://blog.mybirdbuddy.com/post/bird-buddy-raises-8-5m-to-reconnect-people-with-nature",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Raised an $8.5M seed round in December 2021 and a $28,126,236 equity offering first sold 2024-11-07 per SEC Form D/A. Its January 2021 Kickstarter campaign raised over $5M from nearly 24,000 backers and a 2023 Kickstarter campaign followed - both are product crowdfunding, NOT venture rounds, and are excluded from rounds; no combined total-raised figure is asserted because the sources mix crowdfunding and equity.",
+          "source": "https://blog.mybirdbuddy.com/post/bird-buddy-raises-8-5m-to-reconnect-people-with-nature",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "UK technology platform for homecare agencies, providing care management, rostering, finance and related tools to help providers deliver personalised care to older adults in their own homes.",
@@ -119399,9 +120595,101 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Birdie",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://www.birdie.care"
+      "website": "https://www.birdie.care",
+      "funding_rounds": [
+        {
+          "id": "birdie-seed-2018",
+          "stage": "Seed extension (announced in 2018 under a series label, later reclassified)",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-11-08",
+          "amount": 7000000,
+          "currency": "EUR",
+          "source": "https://pressreleases.responsesource.com/news/96563/agetech-startup-birdie-raises-m-series-a-funding-round-led/",
+          "note": "Evidence note: Company press release dated 2018-11-08: Birdie closed a EUR 7M round led by AXA, bringing total raised since its 2017 launch to EUR 9.5M. Judgement calls: (1) the 2018 release calls the round a 'Series A', but TechCrunch's 2021 Series A coverage states the 2018 raise 'is now being classed as a seed expansion' - the later reclassification is followed for the normalised stage and the slug, with the reclassification recorded in the stage field; (2) currency is kept as announced (EUR), not converted; (3) Kamet Ventures is not listed as a participant because the 2018 release quotes its CEO as Birdie's incubator/supporter without naming it a cash participant in this round; (4) the EUR 9.5M cumulative total implies earlier seed money, but no fetched reputable source attests a discrete earlier round, so none is recorded.",
+          "lead_investors": [
+            "AXA"
+          ]
+        },
+        {
+          "id": "birdie-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-12",
+          "amount": 11500000,
+          "currency": "USD",
+          "source": "https://www.birdie.care/blog/birdie-raises-11-5million-index-ventures",
+          "note": "Evidence note: Company announcement dated London, 12 May 2021: Birdie raised $11.5 million (GBP 8.2m) led by Index Ventures with participation from Kamet Ventures. Judgement call: amount and currency are kept as announced in USD (the release's headline figure), with the GBP 8.2m equivalent noted here rather than substituted.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Kamet Ventures"
+          ]
+        },
+        {
+          "id": "birdie-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-06-29",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.co.uk/news-releases/birdie-raises-30m-series-b-to-transform-elderly-care-at-home-864971599.html",
+          "note": "Evidence note: PR Newswire release published 2022-06-29: $30M Series B led by Sofina, with OMERS Ventures and follow-on investment from Index Ventures; release states the round took total investment to $52M (recorded as a funding-note fact, not a round).",
+          "lead_investors": [
+            "Sofina"
+          ],
+          "participants": [
+            "OMERS Ventures",
+            "Index Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://www.birdie.care/about-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Max Parmentier, Rajiv Tanna, Abeed Mohamed and Gwen Le Calvez",
+          "source": "https://www.birdie.care/about-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom",
+          "source": "https://www.prnewswire.co.uk/news-releases/birdie-raises-30m-series-b-to-transform-elderly-care-at-home-864971599.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Birdie all-in-one homecare platform - care management, rostering, medication, finance and compliance software for homecare agencies",
+          "source": "https://www.prnewswire.co.uk/news-releases/birdie-raises-30m-series-b-to-transform-elderly-care-at-home-864971599.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; B Corp certified; operating - headquartered in London with over 120 staff",
+          "source": "https://www.birdie.care/about-us",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total investment reached $52 million after the June 2022 Series B (company/PR Newswire figure, recorded as a note only, not a round). Earlier cumulative markers: EUR 9.5M total at November 2018 and $22.9M total at May 2021 per TechCrunch coverage of the Series A.",
+          "source": "https://www.prnewswire.co.uk/news-releases/birdie-raises-30m-series-b-to-transform-elderly-care-at-home-864971599.html",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "San Francisco women's footwear brand selling flats and other shoes designed to combine the style of a flat with the comfort of a slipper, primarily direct-to-consumer online and through its own stores.",
@@ -119432,9 +120720,84 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Birdies",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://slow.co/portfolio",
-      "website": "https://www.birdies.com"
+      "website": "https://www.birdies.com",
+      "funding_rounds": [
+        {
+          "id": "birdies-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/01/17/a-look-at-birdies-the-popular-slipper-shoe-startup-that-just-raised-8-million-more-from-investors/",
+          "note": "Evidence note: TechCrunch (2019-01-17) states Birdies 'has now raised roughly $10 million altogether, including $2 million in seed funding led by Forerunner in the fall of 2017'. Judgement calls: no exact announcement date is attested (only fall 2017), so announced is omitted; no seed participants are named in the fetched source, so none are listed.",
+          "lead_investors": [
+            "Forerunner Ventures"
+          ]
+        },
+        {
+          "id": "birdies-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-01-17",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2019/01/17/a-look-at-birdies-the-popular-slipper-shoe-startup-that-just-raised-8-million-more-from-investors/",
+          "note": "Evidence note: TechCrunch, published 2019-01-17: Birdies raised $8M in Series A funding led by Norwest Venture Partners, with participation from Slow Ventures and earlier investor Forerunner Ventures.",
+          "lead_investors": [
+            "Norwest Venture Partners"
+          ],
+          "participants": [
+            "Slow Ventures",
+            "Forerunner Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015",
+          "source": "https://www.prnewswire.com/news-releases/kns-international-to-partner-with-birdies-expanding-its-portfolio-of-fashion-footwear-brands-302397552.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Bianca Gates and Marisa Sharkey",
+          "source": "https://www.prnewswire.com/news-releases/kns-international-to-partner-with-birdies-expanding-its-portfolio-of-fashion-footwear-brands-302397552.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://techcrunch.com/2019/01/17/a-look-at-birdies-the-popular-slipper-shoe-startup-that-just-raised-8-million-more-from-investors/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Women's footwear combining the style of a designer flat with the comfort of a sneaker and the softness of a slipper, sold direct-to-consumer",
+          "source": "https://www.prnewswire.com/news-releases/kns-international-to-partner-with-birdies-expanding-its-portfolio-of-fashion-footwear-brands-302397552.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by KNS International (announced 11 March 2025); Birdies continues as a flagship brand in the KNS portfolio and co-founder Bianca Gates joined KNS as Brand President",
+          "source": "https://www.prnewswire.com/news-releases/kns-international-to-partner-with-birdies-expanding-its-portfolio-of-fashion-footwear-brands-302397552.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Raised roughly $10 million in venture funding in total: a $2M seed round led by Forerunner Ventures in fall 2017 and an $8M Series A led by Norwest Venture Partners in January 2019 (TechCrunch). A later $690K SEC Form D amount seen only in database/aggregator summaries was not fetched from a primary or reputable source and is not recorded as a round.",
+          "source": "https://techcrunch.com/2019/01/17/a-look-at-birdies-the-popular-slipper-shoe-startup-that-just-raised-8-million-more-from-investors/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Birdstop is a remote sensing company that operates autonomous beyond-visual-line-of-sight drones to inspect and monitor critical infrastructure such as power grids and telecom networks without dispatching crews into the field. Its current product, Fealty, is an autonomous drone system providing 24/7 aerial security monitoring for sites.",
@@ -119449,9 +120812,97 @@
       ],
       "hq_country": "United States",
       "name": "Birdstop",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lererhippeau.com/portfolio",
-      "website": "https://birdstop.io/"
+      "website": "https://birdstop.io/",
+      "funding_rounds": [
+        {
+          "id": "birdstop-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-08-08",
+          "amount": 2300000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/california-based-birdstop-raises-funding-to-expand-network-of-bvlos-drones-across-america-and-protect-critical-infrastructure-301895985.html",
+          "note": "Evidence note: Company release via PR Newswire (San Francisco Bay Area, 8 Aug 2023, fetched) — Birdstop, Inc. 'raised $2.3M in funding to expand its constellation of BVLOS drones across the nation's critical infrastructure... The round was led by Lerer Hippeau and included Anorak Ventures, Correlation Ventures, Data Tech Fund, Graph Ventures, Techstars, Timberline Holdings, as well as strategic investors in energy and telecommunications'; The Robot Report's version of the announcement (fetched) names Talon Aerolytics as the strategic investor. JUDGEMENT CALLS: (1) the release itself uses no stage label — the Seed label follows the consistent secondary record (the June 2023 SEC Form D deal is recorded as a Seed round) and is flagged here (cf. slice-EI BioCatch precedent); (2) Birdstop filed an SEC Form D on 8 Jun 2023 for the same $2.3M amount — treated as the same raise as this announced round, not a separate round.",
+          "lead_investors": [
+            "Lerer Hippeau"
+          ],
+          "participants": [
+            "Anorak Ventures",
+            "Correlation Ventures",
+            "Data Tech Fund",
+            "Graph Ventures",
+            "Techstars",
+            "Timberline Holdings",
+            "Talon Aerolytics"
+          ]
+        },
+        {
+          "id": "birdstop-funding-round-2025",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-08-15",
+          "amount": 4600000,
+          "currency": "USD",
+          "source": "https://robosignal.ai/news/birdstop-equity-offering-2025",
+          "note": "Evidence note: SEC Form D record (fetched via RoboSignal's filing summary) — Birdstop, Inc. filed a Form D notice on 15 Aug 2025 reporting the entire $4.6 million equity offering sold to sixteen investors, with the first sale dated 1 Aug 2025 and CEO Keith Miao and director Andrea Hippeau listed on the filing. JUDGEMENT CALLS: (1) no press announcement of this raise was found — the round is encoded as a discrete stage-undisclosed equity round on the regulatory filing alone; the announced date encoded is the filing date (15 Aug 2025), with the first-sale date flagged here; (2) a Form D names no stage, lead or participants, so none is encoded — aggregator claims naming Alumni Ventures or Detroit Venture Partners as lead appear only in database profiles and are NOT encoded."
+        },
+        {
+          "id": "birdstop-funding-round-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-12-07",
+          "amount": 4750000,
+          "currency": "USD",
+          "source": "https://assets.disclosurequest.com/Archives/edgar/data/1980743/000198074326000004/xslFormDX01/primary_doc.html",
+          "note": "Evidence note: Birdstop, Inc.'s SEC Form D (full filing text fetched; new notice signed by CEO Keith Miao on 7 Dec 2026) — total offering amount $4,750,000, total amount sold $4,750,000, total remaining $0, eleven investors, securities type Equity, exemption Rule 506(b), date of first sale 2026-11-20, principal place of business 200 Walker Street, Detroit, Michigan, issuer a Delaware corporation. JUDGEMENT CALLS: (1) no press announcement of this raise was found — the round is encoded as a discrete stage-undisclosed equity round on the regulatory filing alone; the announced date encoded is the filing/signature date (7 Dec 2026), with the first-sale date flagged here; (2) the filing names no stage, lead or participants, so none is encoded — aggregator 'Seed' labels for this filing are not in the filing and are not followed."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Keith Miao — founder and CEO; former Google data scientist and Earth Institute satellite imagery analyst",
+          "source": "https://www.prnewswire.com/news-releases/california-based-birdstop-raises-funding-to-expand-network-of-bvlos-drones-across-america-and-protect-critical-infrastructure-301895985.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Detroit, Michigan, United States (principal place of business at 200 Walker Street per its December 2026 SEC Form D; relocated from the San Francisco Bay Area, California in 2025)",
+          "source": "https://assets.disclosurequest.com/Archives/edgar/data/1980743/000198074326000004/xslFormDX01/primary_doc.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Fealty — autonomous, weatherproof security drone system: a drone held on a self-charging perch launches in under three seconds and streams live AI-driven aerial intelligence for 24/7 site coverage of critical infrastructure, public safety, utilities, transportation, construction and data-centre sites; manufactured and tested in Detroit",
+          "source": "https://birdstop.io/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Birdstop, Inc. (Delaware corporation)",
+          "source": "https://assets.disclosurequest.com/Archives/edgar/data/1980743/000198074326000004/xslFormDX01/primary_doc.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private company; relocated headquarters and production to Detroit in late 2025 (former UAW-GM training centre campus); Fealty announced in January 2026 with deliveries beginning in June 2026",
+          "source": "https://www.military.com/how-detroits-auto-industry-could-help-us-close-drone-manufacturing-gap-with-china",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a $2.3M Seed announced 8 Aug 2023 (Lerer Hippeau-led; an SEC Form D for the same amount was filed 8 Jun 2023 and is treated as the same raise), a $4.6M stage-undisclosed equity offering sold per an SEC Form D filed 15 Aug 2025 (first sale 1 Aug 2025, 16 unnamed investors), and a $4.75M stage-undisclosed equity offering sold per an SEC Form D filed 7 Dec 2026 (first sale 20 Nov 2026, 11 unnamed investors) — $11.65M in total. Database-only claims (CB Insights 'Series A' labels and totals, PitchBook accelerator rows, aggregator lead attributions for the 2025 round) were not relied on. Founded year is OMITTED: no fetched primary source attests it and secondary sources conflict (2018, 2019 and 2021 all appear).",
+          "source": "https://www.prnewswire.com/news-releases/california-based-birdstop-raises-funding-to-expand-network-of-bvlos-drones-across-america-and-protect-critical-infrastructure-301895985.html",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BIT ODD is a Helsinki mobile game studio founded by former Supercell creative leads behind the Clash franchise. It hand-crafts gameplay-focused mobile games intended to bring back a sense of wonder and weirdness, rather than relying on advertising or manipulative monetisation mechanics.",
@@ -119484,9 +120935,96 @@
       "hq_city": "Helsinki",
       "hq_country": "Finland",
       "name": "BIT ODD",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://bit-odd.com/"
+      "website": "https://bit-odd.com/",
+      "funding_rounds": [
+        {
+          "id": "bit-odd-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-06-28",
+          "amount": 5000000,
+          "currency": "EUR",
+          "source": "https://www.gamedeveloper.com/business/clash-of-clans-creative-leads-net-5-million-to-launch-new-studio-bit-odd",
+          "note": "Evidence note: Game Developer (28 Jun 2022, fetched) — three Clash of Clans/Clash Royale creative leads 'formed a new studio called Bit Odd... Bit Odd broke cover today after raising €5 million ($5.3 million) in seed funding... The investment round was led by Index Ventures.' Participants are from the company's launch release reprinted by ArcticStartup (fetched): Eric Seufert investing via his Heracles Capital fund and Stephane Kurgan as an angel investor (PocketGamer.biz misspells the angel as 'Stephanie Kurgan'; the release spelling is followed). The amount is encoded in EUR as announced; the $5.3M figure in coverage is a press conversion.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Heracles Capital",
+            "Stephane Kurgan"
+          ]
+        },
+        {
+          "id": "bit-odd-seed-extension-2024",
+          "stage": "Seed Extension",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-11-14",
+          "amount": 17000000,
+          "currency": "EUR",
+          "source": "https://www.businesswire.com/news/home/20241108704497/en/5746969/Griffin-Gaming-Partners-Leads-%E2%82%AC17M-Investment-in-Finnish-Gaming-Studio-BIT-ODD-to-Redefine-Mobile-Gaming-with-Heart-and-Creativity",
+          "note": "Evidence note: Griffin Gaming Partners / BIT ODD release via Business Wire (Los Angeles, 14 Nov 2024, fetched) — 'Leading a €17 million round with participation from Makers Fund, Index Ventures, and others, Griffin Gaming Partners is committed to empowering BIT ODD...' JUDGEMENT CALL: the release itself uses no stage label; the Seed Extension stage follows BIT ODD's own framing in founder Lasse Louhento's November 2024 company blog post (fetched): 'We got our start with a generous €5 million seed investment from Index Ventures. We've now added Griffin Gaming Partners, who are leading a €17 million seed extension round along with Makers Fund and Index.' Database/aggregator 'Series A' labels (Dealroom, Startuply) are EXCLUDED per the brief. The amount is encoded in EUR as announced; the ~$18.2M figure in trade coverage is a press conversion.",
+          "lead_investors": [
+            "Griffin Gaming Partners"
+          ],
+          "participants": [
+            "Makers Fund",
+            "Index Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://Www.pocketgamer.biz/former-supercell-devs-at-bit-odd-raise-18m/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Lasse Louhento (co-founder and CEO; former Clash of Clans game lead and art director at Supercell), Jani Lintunen (Clash universe game developer and artist) and Taneli Oksama (Clash lead artist) — the three worked together for over six years at Supercell on the Clash franchise",
+          "source": "https://www.gamedeveloper.com/business/clash-of-clans-creative-leads-net-5-million-to-launch-new-studio-bit-odd",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Helsinki, Finland",
+          "source": "https://bit-odd.com/article/captains-b-log-a-day-in-the-life-of-a-game-developer/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Field Day — free-to-play mobile multiplayer action / extraction-shooter game: players take the role of 'candidates' moving through streets roamed by beasts, collect energy cores and try to extract with as many as possible; soft-launched in Canada in March 2026 and launched worldwide on Android and iOS on 27 November 2026",
+          "source": "https://mobilegamer.biz/what-the-minds-behind-clash-of-clans-did-next/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BIT ODD Oy (Finnish business ID 3093224-7, registered 11 October 2019, Helsinki) — as listed in the Finnish Trade Register (PRH), via a fetched register summary; flagged as register-derived from a secondary summary rather than the register itself",
+          "source": "https://www.jouinvest.com/bit-odd-mobile-games-helsinki/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private Helsinki game studio; its debut game Field Day launched worldwide on Android and iOS in November 2026",
+          "source": "https://www.jouinvest.com/bit-odd-mobile-games-helsinki/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a €5M Seed announced 28 Jun 2022 (Index Ventures-led, with Heracles Capital and angel Stephane Kurgan) and a €17M Seed Extension announced 14 Nov 2024 (Griffin Gaming Partners-led, with Makers Fund and Index Ventures) — €22M in announced funding in total (a cumulative figure; mobilegamer.biz's 'at least $23m' is the same total in dollars). No valuation has been disclosed. Database round tables (Dealroom 'Early VC'/'Series A' labels and valuation columns) were not relied on.",
+          "source": "https://www.businesswire.com/news/home/20241108704497/en/5746969/Griffin-Gaming-Partners-Leads-%E2%82%AC17M-Investment-in-Finnish-Gaming-Studio-BIT-ODD-to-Redefine-Mobile-Gaming-with-Heart-and-Creativity",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BitBull Capital is a San Francisco-based cryptocurrency investment management firm that manages crypto hedge fund strategies, including the BitBull Fund, a fund of crypto hedge funds, and a direct fund investing in crypto assets. It also provides crypto market research and analysis for investors.",
@@ -119509,9 +121047,53 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "BitBull Capital",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://startx.com/companies",
-      "website": "https://bitbullcapital.com/"
+      "website": "https://bitbullcapital.com/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://www.einpresswire.com/article-print/561571866/bitbull-capital-launches-two-new-innovative-crypto-hedge-funds",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Joe DiPasquale (CEO) and Sarah Bergstrand (COO)",
+          "source": "https://www.einpresswire.com/article-print/561571866/bitbull-capital-launches-two-new-innovative-crypto-hedge-funds",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.einpresswire.com/article-print/561571866/bitbull-capital-launches-two-new-innovative-crypto-hedge-funds",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BitBull Fund — launched in 2017 as the world's first crypto hedge fund of funds (per SEC records, per the company), allocating across a curated bundle of crypto hedge funds; the range later added the BitBull Opportunistic Fund and, in January 2022, the BitBull Alpha Fund (direct early-stage crypto access) and BitBull Yield Fund (market-neutral DeFi yield on stablecoins)",
+          "source": "https://www.einpresswire.com/article-print/561571866/bitbull-capital-launches-two-new-innovative-crypto-hedge-funds",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private crypto investment management firm offering its hedge funds to institutional, family office and accredited investors (as at its January 2022 release; the company's own website was firewall-blocked to this research pass, so no later primary source was fetchable)",
+          "source": "https://www.einpresswire.com/article-print/561571866/bitbull-capital-launches-two-new-innovative-crypto-hedge-funds",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no discrete corporate equity raise of the BitBull Capital management company is attested in any fetched primary or reputable source, so no rounds are recorded. BitBull is a fund manager: capital subscribed into its vehicles (BitBull Fund, Opportunistic Fund, Alpha Fund, Yield Fund) and any assets under management are client capital in fund vehicles, NOT startup funding rounds for the management company. EXCLUDED as database-only: Crunchbase 'Seed'/'Venture' round rows, LinkedIn's 'Seed Round 2019 / 2 total rounds' summary and PitchBook's deal table (angel, 2017 accelerator/incubator, July 2020 early-stage VC, April 2026 secondary) — none rests on a fetched primary source. Legal name is OMITTED: entity names (e.g. BitBull GP, LLC) appear only in aggregator profiles, not in a fetched primary source.",
+          "source": "https://www.einpresswire.com/article-print/561571866/bitbull-capital-launches-two-new-innovative-crypto-hedge-funds",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitcasa was an American cloud storage company whose Infinite Drive offered effectively unlimited, client-side-encrypted cloud storage across a user's devices. It discontinued its consumer cloud storage service in May 2016 and shut down in 2017.",
@@ -119546,8 +121128,116 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Bitcasa",
-      "reviewed_at": "2026-12-07",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "bitcasa-seed-2011",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2011-09-18",
+          "amount": 1300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/09/18/bitcasa-explains-encryption/",
+          "note": "Evidence note: TechCrunch (18 Sep 2011, fetched) — 'VC firm Andreessen Horowitz, along with First Round Capital, Pelion Venture Partners, and TechCrunch founder Michael Arrington's CrunchFund have invested $1.3 million in the technology.' JUDGEMENT CALLS: (1) AMOUNT CONFLICT FLAGGED: The Register's 2017 retrospective (fetched) puts the seed at $1.5M, and TechCrunch's 2012 Series A report implies ~$2M raised before the Series A (a $7M round bringing the total 'to $9 million'); the contemporaneous $1.3M figure is encoded and the discrepancy flagged rather than resolved; (2) TechCrunch does not use a stage label — the Seed label follows The Register's 'seed funding' characterisation and the consistent later record; (3) the announced date encoded is the date of the TechCrunch report, the first public attestation found; no discrete announcement date or lead investor is attested, so no lead is encoded.",
+          "participants": [
+            "Andreessen Horowitz",
+            "First Round Capital",
+            "Pelion Venture Partners",
+            "CrunchFund"
+          ]
+        },
+        {
+          "id": "bitcasa-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-06-20",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/06/20/bitcasas-unlimited-cloud-storage-service-is-now-in-open-beta-raises-7-million-series-a-round/",
+          "note": "Evidence note: TechCrunch (20 Jun 2012, fetched) — Bitcasa 'announced that it has raised a $7 million Series A round led by existing investor Pelion Venture Partners and new investor Horizons Ventures. Andreessen Horowitz, First Round Capital, CrunchFund, and Samsung Ventures also participated in this round. This brings Bitcasa's total funding to $9 million.' The $9M cumulative figure is a funding-note total only, never a round (and does not reconcile exactly with the $1.3M seed figure — see the seed round's note).",
+          "lead_investors": [
+            "Pelion Venture Partners",
+            "Horizons Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "First Round Capital",
+            "CrunchFund",
+            "Samsung Ventures"
+          ]
+        },
+        {
+          "id": "bitcasa-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-11-11",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/11/11/bitcasa-raises-11m-to-fuel-international-expansion-of-its-cloud-storage-service/",
+          "note": "Evidence note: TechCrunch (11 Nov 2013, fetched) — Bitcasa 'has raised $11 million as a follow-on to its previously announced $7 million Series A round. The round was led by Horizons Ventures and Pelion Venture Partners.' VentureBeat's report of the same announcement (fetched) calls it a Series A led by Horizons Ventures 'with participation from Pelion Venture Partners, Samsung Ventures America, Andreessen Horowitz, and First Round Capital' and puts cumulative funding at $20M (a note-only total). JUDGEMENT CALLS: (1) the round is encoded as a second, discrete Series A following TechCrunch's 'follow-on' framing; (2) both firms are encoded as leads per TechCrunch, although VentureBeat frames Pelion as a participant — flagged; (3) CONFLICT FLAGGED: The Register's 2017 retrospective characterises this raise as a '$13m B-round' — not followed, as it conflicts with two contemporaneous reports on both size and stage.",
+          "lead_investors": [
+            "Horizons Ventures",
+            "Pelion Venture Partners"
+          ],
+          "participants": [
+            "Samsung Ventures America",
+            "Andreessen Horowitz",
+            "First Round Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011",
+          "source": "https://venturebeat.com/business/bitcasa-grabs-11m-for-its-infinite-cloud-storage",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tony Gauda (CEO; built MasterCard's anti-fraud protection systems), Kevin Blackham (built, scaled and managed servers for Xmission and Mozy) and Joel Andren (managed the customer loyalty programme at VeriSign)",
+          "source": "https://www.storagenewsletter.com/2011/10/03/bitcasa-online-infinite-backup/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Mountain View, California, United States",
+          "source": "https://venturebeat.com/business/bitcasa-grabs-11m-for-its-infinite-cloud-storage",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bitcasa Infinite Drive — effectively unlimited ('infinite') cloud storage at $10/month across a user's devices, using client-side convergent encryption, de-duplication, compression and predictive streaming/caching to integrate sync, backup and sharing into the desktop",
+          "source": "https://techcrunch.com/2012/06/20/bitcasas-unlimited-cloud-storage-service-is-now-in-open-beta-raises-7-million-series-a-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bitcasa, Inc.",
+          "source": "https://www.storagenewsletter.com/2011/10/03/bitcasa-online-infinite-backup/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Shut down — discontinued its consumer cloud storage service in May 2016 to focus on business products; in January 2017 CEO Brian Taptich announced 'Bitcasa is no more'; a reported acquisition by Intel at the time was denied by Intel",
+          "source": "https://tollbit.theregister.com/2017/01/06/bitcasa_crashes_out/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a $1.3M Seed reported 18 Sep 2011 (Andreessen Horowitz, First Round Capital, Pelion Venture Partners, CrunchFund — amount conflicts with The Register's $1.5M and an implied ~$2M; see the round note), a $7M Series A (20 Jun 2012, Pelion Venture Partners / Horizons Ventures) and an $11M Series A follow-on (11 Nov 2013, Horizons Ventures / Pelion Venture Partners) — $19.3M in announced rounds. Press cumulative totals ($9M in 2012; $20M in 2013) are rounded totals, notes only. The Register's '$13m B-round' characterisation of the 2013 raise is not followed (see the round note). Database round tables (Dealroom/Tracxn) were not relied on.",
+          "source": "https://tollbit.theregister.com/2017/01/06/bitcasa_crashes_out/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BitClout was an open-source blockchain-based social media platform that let users post short-form content, tip posts, and buy and sell creator coins tied to individual profiles. Launched publicly in March 2021, it ran on a custom blockchain and was later revealed to be a prototype application built on the DeSo (Decentralized Social) blockchain.",
@@ -119568,9 +121258,46 @@
         }
       ],
       "name": "BitClout",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://bitclout.com"
+      "website": "https://bitclout.com",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.coindesk.com/tech/2021/03/22/what-is-bitclout-the-social-media-experiment-sparking-controversy-on-twitter?_gl=1",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nader Al-Naji — creator and founder, formerly pseudonymous as 'Diamondhands'; former Google software engineer and founder of the Basis stablecoin project",
+          "source": "https://decrypt.co/81380/bitclout-deso-blockchain-diamondhands?amp=1",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BitClout — blockchain-based social media platform letting users post content and buy and sell 'creator coins' tied to individual profiles; BitClout runs as an application (described by its founder as an early prototype/beta app) on the DeSo (Decentralized Social) blockchain, whose native token is $DESO (formerly $CLOUT / BTCLT)",
+          "source": "https://decrypt.co/81380/bitclout-deso-blockchain-diamondhands?amp=1",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "BitClout continues as an application on the DeSo blockchain. Its founder's US cases ended without adjudication of the SEC's allegations: the DOJ wire-fraud complaint was dismissed without prejudice on 28 February 2025 and the SEC case was dismissed with prejudice by joint stipulation filed 12 March 2026",
+          "source": "https://crypted.io/cases/bitclout-sec-case/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY — TOKEN SALE EXCLUDED (case (b) of the brief). BitClout's 2021 financing was a sale of its native token BTCLT (buyers paid bitcoin into the project treasury) and is NOT a round: no fetched source frames a BitClout/DeSo company as the seller. CoinDesk (22 Mar 2021): 'BitClout is not a company... Backers only hold its token, BTCLT.' The SEC (Litigation Release 26063) charged founder Nader Al-Naji personally with raising 'more than $257 million' from BTCLT sales while portraying BitClout as having 'no company behind it … just coins and code', and named the DeSo Foundation only as a relief defendant (a recipient, not the seller). The 'over $200 million' announced at the Sep 2021 DeSo rebrand is the same proceeds, destined for the DeSo Foundation treasury — note only. TechCrunch's reported ~$7M 'seed' (Sequoia $1M, a16z $3M, unnamed sources) was likewise token purchases. Headquarters and legal name OMITTED: no company existed by design; no HQ is attested.",
+          "source": "https://WWW.SEC.GOV/enforcement-litigation/litigation-releases/lr-26063",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitmain Technologies Ltd. is a privately held company that designs application-specific integrated circuit (ASIC) chips for bitcoin mining, sold under its Antminer brand. It also operates bitcoin mining pools including Antpool and BTC.com.",
