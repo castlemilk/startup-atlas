@@ -20109,7 +20109,116 @@
         }
       ],
       "founded_year": 2022,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-31",
+      "funding_rounds": [
+        {
+          "id": "blackbird-labs-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-10-06",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2022/10/06/restaurant-industry-veteran-ben-leventhal-raises-11m-for-web3-startup-blackbird?s=09",
+          "note": "Evidence note: CoinDesk (6 Oct 2022, fetched): Blackbird 'has raised $11 million in a seed funding round that was co-led by Union Square Ventures, Shine Capital and Multicoin Capital, a company representative confirmed to CoinDesk in an email'; other investors in the round included Variant, Circle Ventures (the venture arm of USDC issuer Circle) and IAC. Union Square Ventures partner Fred Wilson joined the board. The $FLY rewards token described in later company material is a product/loyalty token earned by diners, NOT a foundation token sale, and no part of this seed is a token sale.",
+          "lead_investors": [
+            "Union Square Ventures",
+            "Shine Capital",
+            "Multicoin Capital"
+          ],
+          "participants": [
+            "Variant",
+            "Circle Ventures",
+            "IAC"
+          ]
+        },
+        {
+          "id": "blackbird-labs-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-10-04",
+          "amount": 24000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/blackbird-labs-raises-24-million-series-a-round-from-a16z-amex-ventures-and-more-to-help-transform-the-way-restaurants-approach-diner-loyalty-301946664.html",
+          "note": "Evidence note: Company release via PR Newswire (4 Oct 2023, fetched): Blackbird Labs 'announced it has raised a $24 Million Series A round. The round was led by a16z, with participation from Amex Ventures and Bolt by QED, as well as the company's previous seed investors like Union Square Ventures, Shine, Variant, plus leading restaurant groups: Quality Branded, Rustic Canyon Family, Souvla and Brooks Reitz.' TechCrunch's same-day report (fetched) confirms the $24M a16z-led Series A and that proceeds brought total raised to $35M - that $35M is cumulative and is not a round amount.",
+          "lead_investors": [
+            "a16z"
+          ],
+          "participants": [
+            "Amex Ventures",
+            "Bolt by QED",
+            "Union Square Ventures",
+            "Shine Capital",
+            "Variant",
+            "Quality Branded",
+            "Rustic Canyon Family",
+            "Souvla",
+            "Brooks Reitz"
+          ]
+        },
+        {
+          "id": "blackbird-labs-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-04-08",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.fintechfutures.com/venture-capital-funding/blackbird-secures-50m-series-b-for-us-expansion",
+          "note": "Evidence note: FinTech Futures (11 Apr 2025, fetched), reporting TechCrunch/Fortune coverage of the 8 Apr 2025 announcement: Blackbird Labs 'has raised $50 million in a Series B funding round led by new investor Spark Capital', with existing backers Andreessen Horowitz, Coinbase Ventures, Union Square Ventures and Amex Ventures also participating. JUDGEMENT CALLS FLAGGED: (1) Fortune reported the $50M includes both equity and token warrants for rights to a future Blackbird cryptocurrency - the round is still encoded as one company Series B equity round because Blackbird itself is the issuer/seller of the securities; it is NOT a foundation token sale and no separate token-sale round is encoded. (2) Fortune (via secondary reporting) said the money was raised in Q4 2024 and only disclosed in April 2025; the announcement date 2025-04-08 is encoded. (3) The $85M total raised in the coverage is cumulative ($11M + $24M + $50M) and is not a round amount; the c.$124M PitchBook figure is a prior-round valuation, not a round size.",
+          "lead_investors": [
+            "Spark Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Coinbase Ventures",
+            "Union Square Ventures",
+            "Amex Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022",
+          "source": "https://www.prnewswire.com/news-releases/blackbird-labs-raises-24-million-series-a-round-from-a16z-amex-ventures-and-more-to-help-transform-the-way-restaurants-approach-diner-loyalty-301946664.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ben Leventhal (founder and CEO; co-founder of Eater and Resy)",
+          "source": "https://www.prnewswire.com/news-releases/blackbird-labs-raises-24-million-series-a-round-from-a16z-amex-ventures-and-more-to-help-transform-the-way-restaurants-approach-diner-loyalty-301946664.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States (TechCrunch described Blackbird as New York City-based in Oct 2023; the Series B coverage names New York as its headquarters market, with restaurants also in San Francisco and Charleston)",
+          "source": "https://techcrunch.com/2023/10/04/resy-and-eater-co-founder-raises-24m-for-blackbird-a-restaurant-loyalty-platform/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blackbird - a loyalty, membership and payments platform for restaurants: diners tap in via NFC, earn the $FLY rewards token and build regular status; payments run on Flynet, its layer-3 protocol on Coinbase's Base, and the Blackbird Club cross-restaurant loyalty programme launched with the Series B",
+          "source": "https://www.prnewswire.com/news-releases/blackbird-labs-raises-24-million-series-a-round-from-a16z-amex-ventures-and-more-to-help-transform-the-way-restaurants-approach-diner-loyalty-301946664.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; around 1,000 restaurants signed up at the April 2025 Series B announcement (FinTech Futures, fetched)",
+          "source": "https://www.fintechfutures.com/venture-capital-funding/blackbird-secures-50m-series-b-for-us-expansion",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $11M Seed (Oct 2022, co-led by Union Square Ventures, Shine Capital and Multicoin Capital), $24M Series A (Oct 2023, a16z-led) and $50M Series B (announced 8 Apr 2025, Spark Capital-led; raised in Q4 2024 per Fortune) - $85M in total, which is a cumulative figure, not a round. FLAGGED: the Series B reportedly includes token warrants for a future Blackbird cryptocurrency alongside equity (Fortune, via FinTech Futures) - encoded as one company equity round, not a token sale. Excluded/not rounds: the $FLY loyalty token itself (a product rewards currency, not a financing). Legal name was not attested in a fetched non-database source (a 'Blackbird Labs, Inc.' styling appears only in secondary profile summaries) and is omitted.",
+          "source": "https://www.fintechfutures.com/venture-capital-funding/blackbird-secures-50m-series-b-for-us-expansion",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "name": "Blendid",
@@ -20142,7 +20251,130 @@
         }
       ],
       "founded_year": 2015,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-31",
+      "funding_rounds": [
+        {
+          "id": "blendid-series-seed-1-2017",
+          "stage": "Series Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-06-13",
+          "amount": 2177000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "note": "Evidence note: SEC Form 1-K annual report for FY2023 of 6d bytes inc. dba Blendid (fetched in full), Note 7 - Equity: 'On June 13, 2017, the Company raised $2,177,000 in exchange for 3,929,000 shares of Series Seed 1 Preferred stock'. No investors are named in the filing, so none are encoded. DISCREPANCY FLAGGED: PitchBook's database seed row ($1.95M, 28 Jun 2017) is database-only and excluded; the SEC filing governs."
+        },
+        {
+          "id": "blendid-series-seed-2-2017",
+          "stage": "Series Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-11-20",
+          "amount": 1560000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "note": "Evidence note: SEC Form 1-K FY2023 (fetched), Note 7: 'on November 20, 2017, the Company raised an additional $1,560,000 in exchange for 2,028,781 shares of Series Seed 2 Preferred stock'. JUDGEMENT CALL: Series Seed 1 and Series Seed 2 are separate closings and classes in the filing, so they are encoded as two rounds rather than merged into one seed round. No investors named, so none encoded."
+        },
+        {
+          "id": "blendid-safe-notes-2021",
+          "stage": "SAFE",
+          "stage_normalised": "SAFE",
+          "announced_on": "2021-08-31",
+          "amount": 3050000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "note": "Evidence note: SEC Form 1-K FY2023 (fetched), Note 7: 'Between June and August 2021, the Company raised $3,050,000 from a group of accredited investors in exchange for SAFE Notes... These SAFE notes were converted into 2,069,309 Series B-2 Preferred Stock at a per share price of $1.47392.' JUDGEMENT CALL: the filing gives only a June-August 2021 window, so the encoded announced date (31 Aug 2021) is the end of that window and is month-precision only. No investors named, so none encoded."
+        },
+        {
+          "id": "blendid-crowdfunding-startengine-2021",
+          "stage": "Crowdfunding",
+          "stage_normalised": "Crowdfunding",
+          "announced_on": "2021-09-09",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.fsrmagazine.com/industry-news/blendid-closes-another-oversubscribed-crowdfunding-campaign/",
+          "note": "Evidence note: Company release via FSR Magazine (9 Sep 2021, fetched) - Blendid 'announced the close of its latest oversubscribed round of crowdfunding. Hitting its $2 million target via 1,475 individual investors during a four-month campaign on StartEngine, Blendid has now raised a total of $20 million in investment through a combination of traditional venture capital, strategic investors and crowdfunding.' The $20M is a cumulative figure and is note only; the release's $50M pre-money valuation is not encoded. The release also notes an unnamed foodservice operator made a strategic investment during the campaign; it is not named, so no participant is encoded."
+        },
+        {
+          "id": "blendid-series-b-regulation-a-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-10-14",
+          "amount": 4691000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "note": "Evidence note: SEC Form 1-K FY2023 (fetched), Note 7: 'The Company completed a raise of $4,691,000 through a campaign that closed on October 14, 2022, under Regulation A, through Dealmaker, in exchange for 12,387,387 and 2,176,263 authorized and issued Series B Preferred Stock.' The Series B stage is the share class stated in the filing; the Regulation A route is recorded here rather than in the stage. No individual investors named, so none encoded."
+        },
+        {
+          "id": "blendid-series-b-regulation-cf-2023",
+          "stage": "Series B (Regulation CF crowdfunding)",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-04-20",
+          "amount": 533260,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "note": "Evidence note: SEC Form 1-K FY2023 (fetched), Note 7: 'The Company completed a raise of raised an additional $533,260 for 256,756 shares of Series B Preferred stock under Regulation CF through StartEngine that closed on April 20, 2023.' JUDGEMENT CALL: this is a distinct closing from the September 2021 $2M StartEngine campaign (different date and amount, expressly 'additional'), and because the filing states the shares were Series B Preferred the stage normalises to Series B, with the Regulation CF crowdfunding route carried in the stage label and this note."
+        },
+        {
+          "id": "blendid-series-c-2023",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2023-05-18",
+          "amount": 3407697,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "note": "Evidence note: SEC Form 1-K FY2023 (fetched): 'On May 18, 2023, the Company closed a Series C financing from accredited investors. The total proceeds from this raise were $3,407,697 in exchange for 2,312,027 Series C Preferred Stock and warrants to purchase 2,312,027 shares of Series C Preferred Stock.' At the same closing the Series Seed, Series A and Series A-1 classes converted into Series C and employee notes/deferred compensation converted into Series C shares; those conversions are closing mechanics, not additional proceeds. No investors named, so none encoded. The filing also records a Silicon Valley Bank hardware loan facility (up to $4.2M, debt) - excluded."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015",
+          "source": "https://perishablenews.com/retailfoodservice/blendid-closes-second-oversubscribed-crowdfunding-campaign/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vipin Jain, Venki Ayalur (Venkateswaran Ayalur) and Vijay Dodd — seasoned Silicon Valley entrepreneurs; Jain is CEO, Ayalur CTO (company boilerplate in its September 2021 release; full name and roles per the company's SEC Form 1-K signatures)",
+          "source": "https://perishablenews.com/retailfoodservice/blendid-closes-second-oversubscribed-crowdfunding-campaign/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sunnyvale, California, United States (principal executive offices: 440 N Wolfe RD, Sunnyvale, CA 94085, per the company's SEC Form 1-K; its release boilerplate describes Blendid as Sunnyvale-based)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blendid robotic kiosk — a fully autonomous, contactless robotic kiosk that makes fresh smoothies on demand, run on the company's foodOS platform (robotics, machine vision and AI), sold outright or via Robot-as-a-Service since February 2023 (SEC Form 1-K business section)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "6d bytes inc. (dba Blendid) — incorporated in Delaware on 16 November 2015 (SEC Form 1-K charter name and business section)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private food-robotics company, operating and filing SEC annual reports (its FY2023 Form 1-K, signed 22 December 2023, describes Robot-as-a-Service deployments and plans to scale manufacturing in 2024 and beyond); the filing carries a going-concern note dependent on raising additional funds, and no shutdown or acquisition is attested in any fetched source",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds total $17,418,957, all attested in the company's SEC Form 1-K (FY2023) except the September 2021 crowdfunding close, which is from the company's own release: Series Seed 1 $2,177,000 (Jun 2017), Series Seed 2 $1,560,000 (Nov 2017), SAFE notes $3,050,000 (Jun-Aug 2021, later converted to Series B-2), Regulation CF crowdfunding $2,000,000 (Sep 2021), Series B via Regulation A $4,691,000 (Oct 2022), Series B via Regulation CF $533,260 (Apr 2023) and Series C $3,407,697 (May 2023). EXCLUDED: a Series A / Series A-1 class existed (converted into Series C in May 2023) but no fetched non-database source states its proceeds — PitchBook's $12.9M Series A figure is database-only; the March 2021 $480,695 crowd note, the MicroVentures convertible-note campaign, the SVB hardware loan and a $200,000 promissory note are notes/debt; the $20M cumulative total (Sep 2021) is a note only; a January 2025 $1.5M Series B-II appears only in database profiles.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1830909/000147793223009304/sixdbytes_1k.htm",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "name": "Blink",
@@ -20167,7 +20399,105 @@
         }
       ],
       "founded_year": 2015,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-31",
+      "funding_rounds": [
+        {
+          "id": "blink-funding-round-2020",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2020-05-20",
+          "amount": 8200000,
+          "currency": "GBP",
+          "source": "https://partechpartners.com/news/employee-app-blink-launches-with-82m-funding-to-connect-key-workers-during-covid-19",
+          "note": "Evidence note: Investor (Partech) release of Blink's public launch, London, 20 May 2020 (fetched): 'Blink has already raised GBP 8.2million in capital, led by Paris and San Francisco based venture capital firm Partech, alongside a roster of high profile Angel Investors.' Amount is in pounds sterling as stated in the source, hence currency=GBP. JUDGEMENT CALLS: (1) no stage label is stated in any fetched source, so the stage is undisclosed; (2) the 'has already raised' phrasing is cumulative-flavoured, but the release is the company's launch announcement, headlined as its launch funding, and EU-Startups' same-day report (fetched) frames it as a raise from Partech and angels, so it is encoded once as a discrete launch round; (3) the named angels are not encoded as participants — the release lists them under Blink's Investors without attesting each one's participation in this round; (4) EU-Startups' EUR 7.4 million figure is inconsistent with GBP 8.2M at May 2020 rates and is treated as a conversion error.",
+          "lead_investors": [
+            "Partech"
+          ]
+        },
+        {
+          "id": "blink-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-11-10",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211110005407/en/Blink-Raises-New-Funding-to-Power-Frontline-and-Remote-Workers-Globally",
+          "note": "Evidence note: Company release via Business Wire, London, 10 November 2021 (fetched): 'Blink, the world's first enterprise app designed exclusively for frontline workers, has raised a Series A financing of $20M led by Next47, including participation from early investors Partech and TechStars. Blink is now valued at $100M.' The $100M figure is the post-money VALUATION and is never encoded as an amount. The release also announced the relocation of key executives, including founder and CEO Sean Nolan, from London to New York.",
+          "lead_investors": [
+            "Next47"
+          ],
+          "participants": [
+            "Partech",
+            "TechStars"
+          ]
+        },
+        {
+          "id": "blink-funding-round-2026",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-05-18",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.marketminute.com/article/bizwire-2026-5-18-blink-raises-17-million-from-enlightened-hospitality-investments-and-announces-global-partnership-with-shake-shack",
+          "note": "Evidence note: Company release via Business Wire, 18 May 2026, fetched in full via MarketMinute's reprint: 'Blink, the leading employee experience platform for frontline workforces, today announced it has raised $17 million in funding from Enlightened Hospitality Investments (EHI), the growth equity fund affiliated with Danny Meyer's Union Square Hospitality Group (USHG). Blink also announced a new global partnership with Shake Shack following a successful integration of its workforce management solutions.' No stage label is stated in the release, so the stage is undisclosed; EHI is the sole investor named and is encoded as lead. Founder & CEO Sean Nolan is quoted in the release.",
+          "lead_investors": [
+            "Enlightened Hospitality Investments"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015 (EU-Startups, May 2020: 'The company, founded in 2015 by CEO Sean Nolan'. NOTE: the operating company was incorporated in December 2013 and the Blink app officially launched in January 2019, per secondary profiles; 2015 is the founding year given in the fetched trade press and in Blink's own later boilerplate)",
+          "source": "https://www.eu-startups.com/2020/05/london-based-blink-raises-e7-4-million-funding-for-its-remote-working-app/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sean Nolan — founder and CEO, who designed the app to empower frontline and key workers (Partech launch release, May 2020; Business Wire Series A release, November 2021)",
+          "source": "https://partechpartners.com/news/employee-app-blink-launches-with-82m-funding-to-connect-key-workers-during-covid-19",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (founded in London and based there through the November 2021 Series A, whose release announced that key executives, including founder and CEO Sean Nolan, would relocate from London to New York; a later Boston base is attested only in sources not fetched in this pass)",
+          "source": "https://www.businesswire.com/news/home/20211110005407/en/Blink-Raises-New-Funding-to-Power-Frontline-and-Remote-Workers-Globally",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blink — an all-in-one employee app for frontline workers, a 'digital front door' on the employee's personal smartphone offering one-click access to tools, content, collaboration and workflows via single sign-on, plus the Blink IQ AI workforce-insights platform (Business Wire releases, 2021 and 2026)",
+          "source": "https://www.businesswire.com/news/home/20211110005407/en/Blink-Raises-New-Funding-to-Power-Frontline-and-Remote-Workers-Globally",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Super Smashing (trading as Blink) — UK Tech Investment News' report of the November 2021 Series A is headlined 'Super Smashing (t/a Blink) secures GBP 15 million Series A investment led by Next47'. FLAGGED: the 'Limited' suffix rests on the company's website terms as summarised by secondary profiles, not on a fetched primary source in this pass, so the suffix is omitted here",
+          "source": "https://www.uktechnews.info/2021/11/11/super-smashing-t-a-blink-secures-15-million-series-a-investment-led-by-next47/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private employee-experience platform company; in May 2026 it raised $17 million from Enlightened Hospitality Investments and announced a global partnership with Shake Shack, and its 2026 release cites customers including McDonald's, Domino's, Nokia, easyJet, JD Sports, Carrefour and Stagecoach",
+          "source": "https://www.marketminute.com/article/bizwire-2026-5-18-blink-raises-17-million-from-enlightened-hospitality-investments-and-announces-global-partnership-with-shake-shack",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified funding: GBP 8.2M of capital led by Partech announced at Blink's public launch on 20 May 2020 (stage undisclosed, amount in pounds sterling); a $20M Series A led by Next47 with Partech and TechStars on 10 November 2021 (the release's $100M figure is the valuation, not the round size); and $17M from Enlightened Hospitality Investments announced 18 May 2026 (stage undisclosed). Mixed-currency totals are not summed. Database cumulative totals (around $37M-$48M in various profiles) were not relied on.",
+          "source": "https://www.businesswire.com/news/home/20211110005407/en/Blink-Raises-New-Funding-to-Power-Frontline-and-Remote-Workers-Globally",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "London",
+      "hq_country": "United Kingdom"
     },
     {
       "name": "Blinq",
@@ -124008,9 +124338,76 @@
       "hq_city": "Edinburgh",
       "hq_country": "United Kingdom",
       "name": "Blackford Analysis",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
-      "website": "https://blackfordanalysis.com/"
+      "website": "https://blackfordanalysis.com/",
+      "funding_rounds": [
+        {
+          "id": "blackford-analysis-funding-round-2016",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2016-02-08",
+          "amount": 648000,
+          "currency": "GBP",
+          "source": "https://dailybusinessgroup.co.uk/2016/02/archangels-and-sib-add-to-firms-support/",
+          "note": "Evidence note: Daily Business (8 Feb 2016, fetched): Archangels and the Scottish Investment Bank were 'providing £3.9 million in four further rounds of support' across four companies, and 'Blackford received £648,000 of additional investment and will use the funds to extend its team in commercial and product development'. JUDGEMENT CALLS: (1) no stage is named in the fetched source, so the round is encoded unlabelled and normalised to Unknown; (2) Archangels and the Scottish Investment Bank are recorded as participants, not leads - the article frames the £3.9M as their joint support package across four companies and does not itemise who supplied Blackford's £648,000; (3) this is the ONLY discrete Blackford round that meets this pass's fetched primary/trade-press standard - see the funding note for the excluded 2012 seed and 2019 follow-on claims.",
+          "participants": [
+            "Archangels",
+            "Scottish Investment Bank"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2010 (spun out from the University of Edinburgh in 2010)",
+          "source": "https://highgrowth.scot/blackford-analysis-acquired-by-bayer-following-sustained-growth/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ben Panter (founder; CEO at the time of the Bayer acquisition)",
+          "source": "https://highgrowth.scot/blackford-analysis-acquired-by-bayer-following-sustained-growth/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Edinburgh, United Kingdom (spun out in Edinburgh in 2010 and still headquartered in the city at the Bayer acquisition, with a presence in the UK and US)",
+          "source": "https://highgrowth.scot/blackford-analysis-acquired-by-bayer-following-sustained-growth/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Blackford Platform - a vendor-neutral enterprise AI orchestration platform for medical imaging, offering more than 130 AI applications from over 45 partner vendors through a single platform, integrated into existing imaging workflows",
+          "source": "https://www.prnewswire.com/news-releases/azra-ai-acquires-blackford-analysis-to-close-the-most-dangerous-gap-in-healthcare-what-happens-after-the-scan-302913732.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blackford Analysis Ltd.",
+          "source": "https://www.appliedradiology.com/news/bayer-acquires-ai-technology-company",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "An Azra AI company: Bayer acquired Blackford in Jan-Feb 2023 (terms undisclosed); Sopris Capital acquired it from Bayer on 2 Oct 2026, and Azra AI completed its acquisition of Blackford from Sopris Capital on 20 Oct 2026, with Blackford continuing to serve its OEM partners and health system customers",
+          "source": "https://www.prnewswire.com/news-releases/azra-ai-acquires-blackford-analysis-to-close-the-most-dangerous-gap-in-healthcare-what-happens-after-the-scan-302913732.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only ONE discrete round meets the fetched-source standard: £648,000 of additional investment reported by Daily Business on 8 Feb 2016 (Archangels / Scottish Investment Bank package; no stage named, normalised to Unknown). EXCLUDED: (1) a reported £800,000 seed dated Nov 2012 - attested only in a secondary research profile citing a FinSMEs item that could not itself be fetched, a citation of a citation; (2) a reported £1.6M 2019 follow-on attributed to an Archangels review, likewise not fetched directly; (3) database round tables (PitchBook/Crunchbase, $15.8M total) - database-only. Archangels' £6M of patient capital since 2012 (acquisition release) is a cumulative investor total, a note only. NOT rounds: the 2023 Bayer acquisition and the Oct 2026 Sopris/Azra AI ownership changes (acquisitions, not financings; Bayer terms undisclosed at announcement).",
+          "source": "https://highgrowth.scot/blackford-analysis-acquired-by-bayer-following-sustained-growth/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BlackLake Technology, known in Chinese as Black Lake / Heihu (黑湖科技), is a Shanghai-based smart-manufacturing company providing cloud-based manufacturing execution and collaboration software, now presented as an industrial AI agent platform. Its products digitise factory production data and workflows for manufacturers, from order and material handling to production, quality and delivery.",
@@ -124024,9 +124421,149 @@
       "hq_city": "Shanghai",
       "hq_country": "China",
       "name": "BlackLake Technology",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://blacklake.cn/"
+      "website": "https://blacklake.cn/",
+      "funding_rounds": [
+        {
+          "id": "blacklake-technology-angel-2016",
+          "stage": "Angel",
+          "stage_normalised": "Angel",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2019/05/08/black-lake-pools-series-b-investment/",
+          "note": "Evidence note: Global Venturing (8 May 2019, fetched), in its Series B report, records Black Lake's early history: the company had raised '$1m ... from ZhenFund, VC group IDG Capital and VC firm China Growth Capital in 2016' before its 2017 Series A. Investor ZhenFund's own Series D story (fetched) confirms it 'invested in Black Lake's angel round when the company was founded in 2016' - the Angel stage label rests on ZhenFund's wording; the $1M amount and the three investors rest on Global Venturing. No lead is named (ZhenFund is not called lead in either fetched source), no exact date is attested, so announced is omitted.",
+          "participants": [
+            "ZhenFund",
+            "IDG Capital",
+            "China Growth Capital"
+          ]
+        },
+        {
+          "id": "blacklake-technology-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 1400000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2019/05/08/black-lake-pools-series-b-investment/",
+          "note": "Evidence note: Global Venturing (8 May 2019, fetched): 'Black Lake received $1.4m in a 2017 series A round backed by GGV Capital, according to DealStreetAsia.' JUDGEMENT CALLS: GGV is recorded as a participant, not a lead - the fetched source says 'backed by', not led; no exact announcement date is attested, so announced is omitted. DISCREPANCY FLAGGED: KrASIA's Series C report (fetched) says BAI Capital 'led Black Lake's Series A in 2018' - that 2018 round (RMB 50M, May 2018) is encoded separately below; the two are different amounts in different years, not the same money counted twice, but the sources disagree on which round carries the plain 'Series A' label, and both labels are preserved as reported.",
+          "participants": [
+            "GGV Capital"
+          ]
+        },
+        {
+          "id": "blacklake-technology-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 50000000,
+          "currency": "CNY",
+          "source": "https://www.caixinglobal.com/2019-05-06/chinese-industrial-services-startup-secures-largest-single-funding-in-its-field-101412099.html",
+          "note": "Evidence note: Caixin Global (6 May 2019, fetched) attests the amount and timing: 'Black Lake had a 50 million yuan capital injection during its last funding round in May 2018, after which it was valued at around 250 million yuan' (the c.RMB 250M figure is a valuation, NOT a round size). The Series A stage and the BAI Capital lead rest on KrASIA's Series C report (23 Feb 2021, fetched): 'BAI led Black Lake's Series A in 2018, when the startup had only three clients, as well as its Series B in 2019, becoming the largest institutional shareholder.' Amount kept in CNY as reported by Caixin; no exact May 2018 day is attested, so announced is omitted. See the 2017 Series A row for the stage-label discrepancy between sources.",
+          "lead_investors": [
+            "BAI Capital"
+          ]
+        },
+        {
+          "id": "blacklake-technology-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-05-06",
+          "amount": 150000000,
+          "currency": "CNY",
+          "source": "https://globalventuring.com/blog/2019/05/08/black-lake-pools-series-b-investment/",
+          "note": "Evidence note: Global Venturing (8 May 2019, fetched): 'Black Lake Technologies has secured RMB150m ($22.1m) in a series B round co-led by Bertelsmann Asia Investments ... The round was co-led by GSR Ventures and also featured fellow venture capital firms GGV Capital and Zhenfund.' Caixin Global (6 May 2019, fetched) independently confirms the RMB 150M ($22.1M) raise announced that Monday, 'led by GSR Ventures and Bertelsmann Asia Investments'. Amount kept in CNY as reported (the $22.1M conversion is noted here, not encoded). Announced date is the company's 6 May 2019 announcement per Caixin.",
+          "lead_investors": [
+            "Bertelsmann Asia Investments",
+            "GSR Ventures"
+          ],
+          "participants": [
+            "GGV Capital",
+            "ZhenFund"
+          ]
+        },
+        {
+          "id": "blacklake-technology-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-02-22",
+          "amount": 77000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/02/21/black-lake-fundraise-77-million/",
+          "note": "Evidence note: TechCrunch (published 22 Feb 2021, fetched): Black Lake 'recently closed a Series C round, pocketing nearly 500 million yuan ($77 million) and bringing on new backers including Singapore's sovereign wealth fund Temasek, who led the round, as well as China Renaissance and Lightspeed Venture Partners'; TechCrunch also notes the company had raised over $100M in total since 2016 - cumulative, not a round. Participant list beyond TechCrunch's named new backers is from KrASIA's report of the company's own WeChat announcement (23 Feb 2021, fetched): Huaxing Growth Capital (China Renaissance's growth arm), Lightspeed China Partners, GSR Ventures, Bertelsmann Asia Investments (BAI Capital), GGV Capital and ZhenFund. DISCREPANCY FLAGGED: KrASIA's fetched text transposes the figures as 'RMB 77.4 million (USD 500 million)'; the correct pairing, per TechCrunch and Caixin, is nearly RMB 500M / $77M, and $77M USD is encoded.",
+          "lead_investors": [
+            "Temasek"
+          ],
+          "participants": [
+            "Huaxing Growth Capital",
+            "Lightspeed China Partners",
+            "Lightspeed Venture Partners",
+            "GSR Ventures",
+            "BAI Capital",
+            "GGV Capital",
+            "ZhenFund"
+          ]
+        },
+        {
+          "id": "blacklake-technology-series-d-2026",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2026-04-23",
+          "amount_text": "Nearly RMB 1 billion (exact amount undisclosed)",
+          "source": "https://spatialdaily.com/articles/1776944969602/",
+          "note": "Evidence note: Spatial Daily (23 Apr 2026, fetched): 'Shanghai Black Lake Network Technology Co., Ltd. (Black Lake Technologies) ... announced it has secured nearly 1 billion RMB in a Series D financing round', to accelerate industrial AI deployment and global expansion; the same report puts the post-round valuation past RMB 7 billion - a valuation, NOT a round size, and not encoded as an amount. Investor ZhenFund's own story (fetched) confirms the company 'recently completed a Series D funding round of nearly RMB 1 billion' but names no Series D lead or participants, so none are encoded. JUDGEMENT CALL: the amount is 'nearly' RMB 1 billion - inexact by the sources' own wording - so it is recorded as amount_text only, with no exact amount."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://techcrunch.com/2021/02/21/black-lake-fundraise-77-million/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Zhou Yuxiang (founder and CEO)",
+          "source": "https://spatialdaily.com/articles/1776944969602/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Shanghai, China (established in Shanghai in 2016, per Caixin)",
+          "source": "https://www.caixinglobal.com/2019-05-06/chinese-industrial-services-startup-secures-largest-single-funding-in-its-field-101412099.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Black Lake smart-manufacturing platform - a cloud-based Manufacturing Execution System (MES) plus the lightweight 'Small Work Order' application, now extended with industrial AI agents for design, quotation, scheduling, production and quality inspection",
+          "source": "https://spatialdaily.com/articles/1776944969602/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Shanghai Black Lake Network Technology Co., Ltd.",
+          "source": "https://spatialdaily.com/articles/1776944969602/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; reportedly profitable with annual revenue growth above 60% at the April 2026 Series D (company figures reported by Spatial Daily and ZhenFund, fetched)",
+          "source": "https://www.zhenfund.com/en/story/2109936929029099520",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: c.$1M Angel (2016, ZhenFund, IDG Capital, China Growth Capital), $1.4M Series A (2017, GGV Capital-backed), RMB 50M Series A (May 2018, BAI Capital-led per KrASIA), RMB 150M Series B (May 2019, co-led by GSR Ventures and Bertelsmann Asia Investments), $77M Series C (Feb 2021, Temasek-led) and a Series D of nearly RMB 1B (Apr 2026, no lead/participants disclosed in fetched sources). FLAGGED: the two 'Series A' labels (2017 GGV-backed $1.4M vs 2018 BAI-led RMB 50M) come from different fetched sources that disagree on which round is 'the' Series A - both are encoded as reported because the amounts and years differ. Cumulative figures in coverage (over $100M by Feb 2021 per TechCrunch) are notes, not rounds. Valuations (c.RMB 250M after the 2018 round; over RMB 7B after the Series D) are never encoded as round sizes. Database totals (e.g. $255-258M in PitchBook-style profiles) are excluded as round evidence.",
+          "source": "https://techcrunch.com/2021/02/21/black-lake-fundraise-77-million/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blackletter is a modern, AI-enabled law firm that combines experienced lawyers with its proprietary BlackletterOS platform to handle corporate, commercial, M&A, employment and financing matters. It works on fixed fees rather than billable hours and, since emerging from stealth in June 2026, has served more than 75 companies and investors.",
@@ -124067,9 +124604,79 @@
         }
       ],
       "name": "Blackletter",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lererhippeau.com/portfolio",
-      "website": "https://blackletterfirm.com"
+      "website": "https://blackletterfirm.com",
+      "funding_rounds": [
+        {
+          "id": "blackletter-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-11-09",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://blackletterfirm.com/news/blackletter-raises-6m-to-redesign-the-law-firm-around-clients",
+          "note": "Evidence note: Company announcement on Blackletter's own site (fetched): 'Blackletter raised a US$6 million seed round led by Lerer Hippeau, with participation from Seven Stars, Maple VC, Garage Capital, Ripple Ventures and leading AI founders like Aidan Gomez, Ivan Zhang, and Nick Frosst of Cohere; Jae Lee, CEO of Twelve Labs, and Sara Hooker, CEO of Adaption Labs.' The Global Legal Post (11 Nov 2026, fetched) confirms the $6M seed, the Lerer Hippeau lead and the same participant set. Announcement date 2026-11-09 is the date the firm announced the round per Pulse2's same-day report (fetched); the company's own news page carries no date in its fetched text - flagged.",
+          "lead_investors": [
+            "Lerer Hippeau"
+          ],
+          "participants": [
+            "Seven Stars",
+            "Maple VC",
+            "Garage Capital",
+            "Ripple Ventures",
+            "Aidan Gomez",
+            "Ivan Zhang",
+            "Nick Frosst",
+            "Jae Lee",
+            "Sara Hooker"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2026 (judgement call: the firm emerged from stealth in June 2026 per its own announcement, and its founders describe it in launch posts as founded in 2026; no earlier operating history is attested in any fetched source)",
+          "source": "https://blackletterfirm.com/news/blackletter-raises-6m-to-redesign-the-law-firm-around-clients",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jonathan Rosenbluth (co-founder and CEO), David Stewart and Avi Brudner",
+          "source": "https://www.globallegalpost.com/news/us-canadian-ai-powered-law-firm-start-up-blackletter-raises-6m-in-seed-funding-round-307359082",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, United States and Toronto, Canada (a New York and Toronto-based firm, per The Global Legal Post)",
+          "source": "https://www.globallegalpost.com/news/us-canadian-ai-powered-law-firm-start-up-blackletter-raises-6m-in-seed-funding-round-307359082",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BlackletterOS - the firm's proprietary AI legal operating system, inside which its lawyers deliver fixed-fee (no billable hours) corporate, commercial, financing, M&A and employment work; Blackletter Proactive Intelligence (BPI) is in development on top of it",
+          "source": "https://blackletterfirm.com/news/blackletter-raises-6m-to-redesign-the-law-firm-around-clients",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; since emerging from stealth in June 2026 it has built a client roster of over 100 early-stage and growth-stage companies and investors, including Ada, Antidote, Crux, Fanatics Betting & Gaming and Twelve Labs (company announcement, fetched)",
+          "source": "https://blackletterfirm.com/news/blackletter-raises-6m-to-redesign-the-law-firm-around-clients",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: a US$6M Seed announced 9 Nov 2026, led by Lerer Hippeau with Seven Stars, Maple VC, Garage Capital, Ripple Ventures and AI-founder angels (company announcement; confirmed by The Global Legal Post, 11 Nov 2026). No earlier round is attested: the firm's June 2026 stealth-emergence post said it had 'raised venture capital from prominent investors' without an amount or stage - that is the same seed financing disclosed in November, not a separate round, and nothing else is encoded. NOT a round: the $37M Series B of client WindBorne Systems, on which Blackletter acted as legal adviser (company announcement). Legal name is omitted: the operating entities (a US LLP and an Ontario professional corporation) are named only in secondary profile summaries, not in any fetched primary or trade-press source.",
+          "source": "https://www.globallegalpost.com/news/us-canadian-ai-powered-law-firm-start-up-blackletter-raises-6m-in-seed-funding-round-307359082",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blacksmith provides purpose-built continuous-integration infrastructure that runs GitHub Actions jobs on high-performance bare-metal hardware as a drop-in replacement for GitHub-hosted runners. It also offers CI observability, log search and test analytics, claiming faster builds at lower cost than standard runners.",
@@ -124106,9 +124713,127 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Blacksmith",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://blacksmith.sh"
+      "website": "https://blacksmith.sh",
+      "funding_rounds": [
+        {
+          "id": "blacksmith-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-05-01",
+          "amount": 3500000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-3-5m-led-by-gv-and-y-combinator-to-build-a-high-performance-ci-cloud-for-the-ai-age-302441913.html",
+          "note": "Evidence note: Company release via PR Newswire (1 May 2025, fetched): Blacksmith 'today announced $3.5M in seed funding led by GV (Google Ventures) and Y Combinator, with participation from notable angel investors including Spencer Kimball, CEO of Cockroach Labs; Peter Mattis, CTO of Cockroach Labs; and Rich Aberman, Co-Founder of WePay by J.P. Morgan.' The company's own blog version of the announcement (discovered, consistent) adds angels JJ Fliegelman, Eli Brown and Theo Browne; only the PR Newswire-named angels are encoded, as that is the fetched primary text relied on. Blacksmith was a Y Combinator Winter 2024 batch company; no separate YC accelerator cheque is encoded - YC appears here as a named co-lead of the seed itself.",
+          "lead_investors": [
+            "GV",
+            "Y Combinator"
+          ],
+          "participants": [
+            "Spencer Kimball",
+            "Peter Mattis",
+            "Rich Aberman"
+          ]
+        },
+        {
+          "id": "blacksmith-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-09-17",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/09/17/google-ventures-doubles-down-on-dev-tool-startup-blacksmith-just-4-months-after-its-seed-round/",
+          "note": "Evidence note: TechCrunch (17 Sep 2025, fetched): 'The $10 million Series A closed in just 14 days, with Google Ventures doubling down after first backing Blacksmith's $3.5 million seed in May'; the round 'also saw participation from existing investors and angels, including Spencer Kimball, CEO of Cockroach Labs, and David Cramer, co-founder of Sentry'. At the Series A the company reported $3.5M ARR and more than 700 customers (company figures via TechCrunch). No valuation was disclosed in the fetched announcement coverage; a c.$60M valuation figure that appears in later (2026) reporting is a valuation, not a round size, and is not encoded.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Spencer Kimball",
+            "David Cramer"
+          ]
+        },
+        {
+          "id": "blacksmith-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-08-12",
+          "amount": 45000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-45m-series-b-from-peak-xv-partners-as-ai-generated-code-drives-demand-for-faster-code-validation-302849104.html",
+          "note": "Evidence note: Company release via PR Newswire (12 Aug 2026, fetched): Blacksmith 'has raised a $45 million Series B led by Peak XV Partners, with existing investors Y Combinator and GV also participating. The round values the company at $550 million' - the $550M is a valuation, NOT the round size. JUDGEMENT CALL on dating: the company's own blog announcement (discovered) states 'We raised the round in March 2026, but we never got around to announcing it'; the encoded announced date is the 12 Aug 2026 public announcement, with the March 2026 close flagged here. The release also notes growth from c.800 customers at the Series A announcement to more than 6,000.",
+          "lead_investors": [
+            "Peak XV Partners"
+          ],
+          "participants": [
+            "Y Combinator",
+            "GV"
+          ]
+        },
+        {
+          "id": "blacksmith-series-c-2026",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-10-21",
+          "amount": 66000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-sequoia-led-series-c-at-1-billion-valuation-to-scale-code-validation-302915140.html",
+          "note": "Evidence note: Company release via PR Newswire (21 Oct 2026, fetched): Blacksmith 'today announced a $66M Series C led by Sequoia Capital at a $1 billion valuation, with participation from Premji Invest and existing investors Peak XV Partners, GV and Y Combinator. The round brings Blacksmith's total funding to $125 million' - the $1B is a valuation and the $125M is cumulative (the four encoded rounds sum to $124.5M, which the company rounds to $125M); neither is a round amount.",
+          "lead_investors": [
+            "Sequoia Capital"
+          ],
+          "participants": [
+            "Premji Invest",
+            "Peak XV Partners",
+            "GV",
+            "Y Combinator"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-3-5m-led-by-gv-and-y-combinator-to-build-a-high-performance-ci-cloud-for-the-ai-age-302441913.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aditya (JP) Jayaprakash, Aayush Shah and Aditya Maru",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-sequoia-led-series-c-at-1-billion-valuation-to-scale-code-validation-302915140.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (the company is based in San Francisco per its seed release; it hires engineers in New York and San Francisco)",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-3-5m-led-by-gv-and-y-combinator-to-build-a-high-performance-ci-cloud-for-the-ai-age-302441913.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blacksmith CI cloud - purpose-built infrastructure that runs GitHub Actions workloads on dedicated compute with CI-optimised caching and storage (a one-line workflow change to switch); the company has since added codesmith, a cloud coding agent that diagnoses and autofixes CI failures",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-45m-series-b-from-peak-xv-partners-as-ai-generated-code-drives-demand-for-faster-code-validation-302849104.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; more than 10,000 companies run CI on Blacksmith and the October 2026 Series C valued the company at $1 billion (company release, fetched)",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-sequoia-led-series-c-at-1-billion-valuation-to-scale-code-validation-302915140.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $3.5M Seed (May 2025, GV and Y Combinator co-led), $10M Series A (Sep 2025, GV-led), $45M Series B (closed Mar 2026, announced 12 Aug 2026, Peak XV Partners-led, at a $550M valuation) and $66M Series C (Oct 2026, Sequoia Capital-led, at a $1B valuation) - $124.5M encoded; the company's '$125 million total funding' is the same sum rounded, a cumulative note, not a round. Excluded/not rounds: Y Combinator's Winter 2024 batch participation beyond its named co-lead of the seed (no separate accelerator cheque is attested in a fetched source); valuations ($550M, $1B) are never round sizes. Reports in December 2026 of a possible further large round in talks were not fetched from a primary or reputable source naming a closed round in this pass and nothing is encoded for them. Legal name was not attested in a fetched non-database source (a 'Blacksmith Software Inc.' styling appears in secondary coverage summaries only) and is omitted.",
+          "source": "https://www.prnewswire.com/news-releases/blacksmith-raises-sequoia-led-series-c-at-1-billion-valuation-to-scale-code-validation-302915140.html",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Black SMS is an iPhone app for sending encrypted, password-protected, self-destructing iMessages, with messages disguised inside black chat bubbles or fake replacement texts. It was founded as a company at Stanford University and reached the top 10 social networking apps in over 100 countries.",
@@ -124208,8 +124933,117 @@
       ],
       "hq_country": "United States",
       "name": "BlackThorn Therapeutics",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "blackthorn-therapeutics-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-10-20",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.fiercebiotech.com/biotech/j-j-backs-neuro-startup-blackthorn-40m-series-a",
+          "note": "Evidence note: FierceBiotech (fetched, published 2016-10-20) reports BlackThorn raised $40 million in a Series A financing led by Arch Venture Partners with participation from Johnson & Johnson Innovation-JJDC, Altitude Life Science Ventures, Mercury Fund, Alexandria Real Estate Equities and an undisclosed crossover fund (the unnamed fund is not listed as a participant); Global Venturing (fetched, 2016-10-24) corroborates the $40m close, the ARCH lead and the same participants.",
+          "lead_investors": [
+            "ARCH Venture Partners"
+          ],
+          "participants": [
+            "Johnson & Johnson Innovation – JJDC",
+            "Altitude Life Science Ventures",
+            "Mercury Fund",
+            "Alexandria Real Estate Equities"
+          ]
+        },
+        {
+          "id": "blackthorn-therapeutics-series-a-extension-2017",
+          "stage": "Series A extension",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-01-06",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://www.biospace.com/bay-area-startup-blackthorn-therapeutics-nabs-another-14-million-bringing-its-series-a-total-to-54-million",
+          "note": "Evidence note: BioSpace republication of BlackThorn's Business Wire release (fetched): the company closed a $14 million extension of its Series A financing, joined by new investors GV (formerly Google Ventures) and Biomatics Capital, bringing the total Series A to $54 million; no lead investor is named, so GV and Biomatics are recorded as participants with no lead. Judgement call: republications date the release 5-6 January 2017; announced date uses 2017-01-06. Stage 'Series A extension' normalises to Series A under normalise_stage().",
+          "participants": [
+            "GV",
+            "Biomatics Capital"
+          ]
+        },
+        {
+          "id": "blackthorn-therapeutics-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-06-13",
+          "amount": 76000000,
+          "currency": "USD",
+          "source": "https://www.fiercebiotech.com/biotech/blackthorn-bags-76m-to-push-targeted-treatments-for-brain-disorders",
+          "note": "Evidence note: FierceBiotech (fetched, published 2019-06-13) reports BlackThorn raised $76 million in Series B financing; capital came from newcomers Polaris Partners, Premier Partners, Scripps Research and Vertex Ventures plus existing backers Alexandria Venture Investments, Altitude Life Science Ventures, ARCH Venture Partners, Biomatics Capital, GV, Johnson & Johnson Innovation and Mercury Fund. No single lead investor is named in the fetched source, so all are recorded as participants with no lead.",
+          "participants": [
+            "Polaris Partners",
+            "Premier Partners",
+            "Scripps Research",
+            "Vertex Ventures HC",
+            "Alexandria Venture Investments",
+            "Altitude Life Science Ventures",
+            "ARCH Venture Partners",
+            "Biomatics Capital",
+            "GV",
+            "Johnson & Johnson Innovation – JJDC",
+            "Mercury Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://www.fiercebiotech.com/biotech/blackthorn-bags-76m-to-push-targeted-treatments-for-brain-disorders",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Scientific co-founders Edward Roberts and Hugh Rosen of Scripps Research; the company was founded by ARCH Venture Partners in collaboration with several research institutes. William (Bill) Martin served as president and chief operating officer, not as a founder in the fetched sources.",
+          "source": "https://globalventuring.com/blog/2016/10/24/blackthorn-blooms-with-40m-series-a/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "South San Francisco, California, United States",
+          "source": "https://www.biospace.com/bay-area-startup-blackthorn-therapeutics-nabs-another-14-million-bringing-its-series-a-total-to-54-million",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "PathFinder, a cloud-based computational psychiatry and data platform, and lead drug candidate navacaprant (BTRX-335140), a kappa opioid receptor antagonist licensed from Scripps Research",
+          "source": "https://www.fiercebiotech.com/biotech/blackthorn-bags-76m-to-push-targeted-treatments-for-brain-disorders",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BlackThorn Therapeutics, Inc.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1885522/000095017024027927/R13.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Neumora Therapeutics: merger agreement entered June 2020 and effective September 2020, under which Neumora acquired all equity interests in BlackThorn for its in-process R&D programs including navacaprant; BlackThorn is no longer an independent company (it was acquired, not wound down).",
+          "source": "https://www.sec.gov/Archives/edgar/data/1885522/000095017024027927/R13.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Raised $130 million across three encoded rounds ($40M Series A in 2016, $14M Series A extension in 2017, $76M Series B in 2019). A reported ~$8M NINDS grant (2017) appears only in database tables and is excluded: grants are not rounds. Founded-year discrepancy flagged: FierceBiotech states 'Founded in 2016' (used here), while database profiles list 2015 and the Scripps spin-out origin is sometimes dated 2013.",
+          "source": "https://www.fiercebiotech.com/biotech/blackthorn-bags-76m-to-push-targeted-treatments-for-brain-disorders",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blackwall, formerly BotGuard, is an Estonian web-security company whose GateKeeper reverse proxy inspects web traffic in real time and filters malicious bots and requests, primarily for small and medium-sized businesses via hosting and service providers. It rebranded from BotGuard in March 2025 alongside a €45 million Series B led by Dawn Capital.",
@@ -124231,9 +125065,132 @@
       "hq_city": "Tallinn",
       "hq_country": "Estonia",
       "name": "Blackwall",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://blackwall.com/"
+      "website": "https://blackwall.com/",
+      "funding_rounds": [
+        {
+          "id": "blackwall-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-10-13",
+          "amount": 500000,
+          "currency": "EUR",
+          "source": "https://www.tera.vc/news/tera-ventures-invests-in-botguard/",
+          "note": "Evidence note: Tera Ventures' own release (fetched) states BotGuard raised 0.5 million euros in a seed round led by Tera Ventures, with investments mainly from international business angels including Per Björklund, Stefan Lindeberg and Håkan Saltin; Tech.eu (fetched, published 2020-10-13) corroborates €500,000 in seed funding from Tera Ventures and angel investors. Judgement call: Tech.eu later reported a final close of this same seed round in February 2021 (Tera again, plus Firlej Kastory; the €5 million figure there was the valuation, not an amount raised), so the seed is encoded once at the disclosed €500,000 rather than as two rounds.",
+          "lead_investors": [
+            "Tera Ventures"
+          ],
+          "participants": [
+            "Per Björklund",
+            "Stefan Lindeberg",
+            "Håkan Saltin"
+          ]
+        },
+        {
+          "id": "blackwall-series-a-2024",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-03-13",
+          "amount": 12000000,
+          "currency": "EUR",
+          "source": "https://mmc.vc/mmc-leads-e12-million-series-a-funding-for-cybersecurity-business-botguard/",
+          "note": "Evidence note: MMC Ventures, the lead investor, announced (fetched, published 2024-03-13) that it led Blackwall's (then BotGuard's) €12 million Series A round, with existing investors Tera Ventures and Expeditions Fund participating alongside angel investors including Stefan Lindeberg.",
+          "lead_investors": [
+            "MMC Ventures"
+          ],
+          "participants": [
+            "Tera Ventures",
+            "Expeditions Fund",
+            "Stefan Lindeberg"
+          ]
+        },
+        {
+          "id": "blackwall-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-03-13",
+          "amount": 45000000,
+          "currency": "EUR",
+          "source": "https://www.prnewswire.com/news-releases/botguard-raises-45-million-series-b-led-by-dawn-capital-rebrands-to-blackwall-302399841.html",
+          "note": "Evidence note: Company PR Newswire release (fetched, published 2025-03-13): Blackwall, previously known as Botguard, raised a €45 million Series B round led by Dawn Capital with participation from existing investors MMC; the release also announced the rebrand from BotGuard to Blackwall.",
+          "lead_investors": [
+            "Dawn Capital"
+          ],
+          "participants": [
+            "MMC Ventures"
+          ]
+        },
+        {
+          "id": "blackwall-series-c-2026",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2026-10-20",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://blackwall.com/en/blog/blackwall-raises-100m-series-c/",
+          "note": "Evidence note: Blackwall's own announcement (fetched) states it secured $100 million in a Series C round led by AVP with participation from existing investors Dawn Capital, MMC Ventures and Tera Ventures; lead investor AVP's release (fetched, avpcap.com) dates the announcement October 20, 2026. The $2.2 billion figure in both releases is the company's valuation, not the round size; the round size encoded is $100 million. Counsel Ellex (fetched) corroborates the $100 million Series C led by AVP.",
+          "lead_investors": [
+            "AVP"
+          ],
+          "participants": [
+            "Dawn Capital",
+            "MMC Ventures",
+            "Tera Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://www.prnewswire.com/news-releases/botguard-raises-45-million-series-b-led-by-dawn-capital-rebrands-to-blackwall-302399841.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nikita Rozenberg (CEO) and Denis Prochko (CTO); MMC Ventures' release uses the short form 'Nik Rozenberg' for the same co-founder",
+          "source": "https://www.prnewswire.com/news-releases/botguard-raises-45-million-series-b-led-by-dawn-capital-rebrands-to-blackwall-302399841.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Tallinn, Estonia",
+          "source": "https://ellex.legal/project/blackwall-raises-100-m-newest-unicorn/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "GateKeeper, an advanced reverse proxy fortified with next-generation bot and attack detection, sold through hosting and managed service providers",
+          "source": "https://www.prnewswire.com/news-releases/botguard-raises-45-million-series-b-led-by-dawn-capital-rebrands-to-blackwall-302399841.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Botguard OÜ (Blackwall is the brand adopted in March 2025; the company was formerly known as BotGuard)",
+          "source": "https://ellex.legal/project/blackwall-raises-100-m-newest-unicorn/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating: privately held Estonian cybersecurity company; raised a $100 million Series C in October 2026",
+          "source": "https://blackwall.com/en/blog/blackwall-raises-100m-series-c/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Encoded rounds: €500k Seed (2020), €12M Series A (2024), €45M Series B (2025) and $100M Series C (2026). Counsel Ellex also references a separate '2021 financing round' alongside the 2020-2021 seed rounds, but no fetched primary or trade source names its stage, amount or investors, so it is not encoded as a round.",
+          "source": "https://ellex.legal/project/blackwall-raises-100-m-newest-unicorn/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blackwing was a modular Layer 2 blockchain built on Initia designed for liquidation-free leveraged trading of any asset, using a mechanism called Limitless Pools. It raised a $4.5 million round led by Hashed and Gumi Cryptos in March 2024, and later shut down, leaving a withdrawal page for remaining user funds.",
@@ -124249,9 +125206,55 @@
       ],
       "hq_country": "United States",
       "name": "Blackwing",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://blackwing.fi/"
+      "website": "https://blackwing.fi/",
+      "funding_rounds": [
+        {
+          "id": "blackwing-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-03-07",
+          "amount": 4500000,
+          "currency": "USD",
+          "source": "https://chainwire.org/2024/03/07/new-modular-blockchain-blackwing-raises-4-5-million-to-build-liquidation-free-trading/",
+          "note": "Evidence note: Blackwing's own Chainwire release (fetched, New York, 7 March 2024) states Blackwing 'has completed a $4.5 million funding round led by Hashed and Gumi Cryptos' to develop its modular layer 2 for liquidation-free leveraged trading, with partners of both lead firms quoted as investors. TOKEN-SALE ANALYSIS (explicit judgement call): no fetched source describes this raise as a token sale, a SAFT/token purchase agreement or a sale by a foundation, and no token seller other than Blackwing itself is framed; the release frames the company itself as the raiser with venture investors as leads, so under the Babylon/Biconomy/bitsCrunch inclusion precedents the round is INCLUDED, and the BitClout foundation-token-sale exclusion does not apply. Stage judgement call: the release does not state a stage word; secondary reporting calls the round a seed round, so stage is encoded as Seed and flagged here.",
+          "lead_investors": [
+            "Hashed",
+            "Gumi Cryptos Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Shahmeer Navid and Zorayr Khalapyan, both with backgrounds at Robinhood and Meta",
+          "source": "https://chainwire.org/2024/03/07/new-modular-blockchain-blackwing-raises-4-5-million-to-build-liquidation-free-trading/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "A modular layer 2 blockchain built on Initia for liquidation-free leveraged trading of any asset, using Limitless Pools and an intent-solver architecture",
+          "source": "https://chainwire.org/2024/03/07/new-modular-blockchain-blackwing-raises-4-5-million-to-build-liquidation-free-trading/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Winding down: the closed-services index records blackwing.fi as winding down, with its homepage only offering fund withdrawals",
+          "source": "https://coinwalrus.com/closed/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One encoded round: the $4.5M raise of March 2024 led by Hashed and Gumi Cryptos. It is included as a company Seed round because the company's own release frames Blackwing itself as completing a funding round led by venture investors; no fetched source frames it as a token sale or a foundation sale (see the round's evidence note for the full token-sale analysis). Founded year and headquarters are omitted: a 2022 founding appears only in database profiles that were not fetched, and the release's New York dateline is not an attested headquarters.",
+          "source": "https://chainwire.org/2024/03/07/new-modular-blockchain-blackwing-raises-4-5-million-to-build-liquidation-free-trading/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blade Air Mobility is a technology-powered, asset-light urban air mobility company that arranges short-distance flights by helicopter, seaplane and other aircraft via its app, notably between Manhattan and New York-area airports and leisure destinations. Its passenger business was acquired by Joby Aviation in August 2025 and continues to operate under the BLADE brand.",
@@ -124282,9 +125285,108 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "Blade Air Mobility",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lererhippeau.com/portfolio",
-      "website": "https://blade.com/"
+      "website": "https://blade.com/",
+      "funding_rounds": [
+        {
+          "id": "blade-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://en.wikipedia.org/wiki/Robert_S._Wiesenthal",
+          "note": "Evidence note: The fetched biography of founder Rob Wiesenthal states that in the fall of 2014 Blade raised $5 million in a seed round with principal investors David Zaslav, Barry Diller, Eric Schmidt and Robert Pittman; no lead is named. JUDGEMENT CALL / weakest sourcing in this pass: no company release or trade-press article for the 2014 seed was located, and AlleyWatch's database-derived listing instead shows a $6M BLADE seed including Raine Ventures and Alex von Furstenberg; the $5M figure is encoded with that conflict flagged, and no exact announcement date is attested so announced is omitted.",
+          "participants": [
+            "David Zaslav",
+            "Barry Diller",
+            "Eric Schmidt",
+            "Robert Pittman"
+          ]
+        },
+        {
+          "id": "blade-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-07-14",
+          "amount_text": "Undisclosed",
+          "source": "https://www.blade.com/p/press-release",
+          "note": "Evidence note: Blade's own Series A press release (fetched, dated July 14, 2016, New York) states FlyBlade, Inc. completed its Series A Financing led by Raine Ventures and David Zaslav personally. The release states NO amount, so amount is omitted and the round renders as Undisclosed; no amount from database profiles is used.",
+          "lead_investors": [
+            "Raine Ventures",
+            "David Zaslav"
+          ]
+        },
+        {
+          "id": "blade-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-03-22",
+          "amount": 38000000,
+          "currency": "USD",
+          "source": "https://www.finsmes.com/2018/03/blade-completes-38m-series-b-financing.html",
+          "note": "Evidence note: FinSMEs (fetched, 23 March 2018) reporting the company release: Fly Blade, Inc. raised $38m in Series B funding led by Colony NorthStar and Lerer Hippeau with participation from Airbus Helicopters and LionTree Ventures; the underlying company release is dated 22 March 2018 and says approximately $38 million was raised, so 38000000 is encoded as an approximate figure.",
+          "lead_investors": [
+            "Colony NorthStar",
+            "Lerer Hippeau"
+          ],
+          "participants": [
+            "Airbus Helicopters",
+            "LionTree Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://www.blade.com/p/press-release",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rob Wiesenthal and Steve Martocci (founder of GroupMe)",
+          "source": "https://www.blade.com/p/press-release",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, United States",
+          "source": "https://www.finsmes.com/2018/03/blade-completes-38m-series-b-financing.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BLADE, a digitally powered, asset-light short-distance aviation and urban air mobility platform arranging flights on third-party operators' helicopters, seaplanes, turboprops and jets",
+          "source": "https://www.blade.com/p/press-release",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Fly Blade, Inc. (the operating company behind BLADE; the later listed company traded as Blade Air Mobility, Inc.)",
+          "source": "https://www.finsmes.com/2018/03/blade-completes-38m-series-b-financing.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Passenger business acquired by Joby Aviation: Joby announced on 29 August 2025 that it had completed its acquisition of Blade Air Mobility's passenger business, and Blade's passenger operations continue as a wholly-owned Joby subsidiary led by founder and CEO Rob Wiesenthal",
+          "source": "https://www.jobyaviation.com/news/joby-completes-acquisition-of-blades-passenger-business",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Pre-SPAC private rounds encoded: $5M Seed (2014), Series A of undisclosed amount (2016) and ~$38M Series B (2018). EXCLUDED as a listing event, not a round: the 2021 public listing via merger with Experience Investment Corp. (SPAC), which provided $400 million in gross proceeds including a $125 million PIPE, per the SEC Form 8-K exhibit of 15 December 2020.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1779128/000110465920135523/tm2038448d1_ex99-1.htm",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blaise is an insurance-native AI platform that turns insurance filings, forms, riders, objections and regulation into instant, cited answers for insurance teams. Its platform supports filing search, compliance checks and insurance product research and filing workflows.",
@@ -124293,9 +125395,46 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Blaise",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://btv.vc/partnerships",
-      "website": "https://www.getblaise.com/"
+      "website": "https://www.getblaise.com/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025 (founded in January 2025)",
+          "source": "https://finder.startupnationcentral.org/company_page/blaise",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, United States",
+          "source": "https://www.linkedin.com/company/blaisetechnologies/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blaise, an insurance-native AI platform powering the insurance product development lifecycle, including research, SERFF filing search, objection handling and form drafting with cited answers",
+          "source": "https://www.getblaise.com/product",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating: privately held software company (LinkedIn lists Type: Privately Held)",
+          "source": "https://www.linkedin.com/company/blaisetechnologies/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no discrete round meets the evidence standard. Blaise's own careers page states only a cumulative figure, 'We've raised $30M from leading and strategic investors', and describes 'a pivotal Series A moment', without naming a discrete round's date, amount or investors; a cumulative total is a funding note, never a round. The only discrete round located, a $6.25M Seed dated 1 May 2025, appears solely in PitchBook's database profile and is excluded as database-only round evidence. Founders and legal name are omitted because no fetched source attests them.",
+          "source": "https://www.getblaise.com/careers/senior-backend-engineer-ffca6dfc/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blameless was an end-to-end site reliability engineering (SRE) and incident-management platform that automated incident resolution, retrospectives/postmortems and reliability insights for engineering teams. FireHydrant acquired Blameless in August 2024 and planned to deprecate the Blameless brand as customers moved to FireHydrant.",
@@ -124316,8 +125455,103 @@
       ],
       "hq_country": "United States",
       "name": "Blameless",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-31",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "blameless-seed-2018",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2018-04-01",
+          "amount": 3600000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/venture/enterprise-sre-startup-blameless-emerges-from-stealth-with-20m-from-accel-lightspeed-venture-partners/",
+          "note": "Evidence note: Crunchbase News, 20 Mar 2019 (fetched): 'The company closed a $3.6 million seed round in April 2018 from Lightspeed and Accel (which co-led the deal), First Round Capital, and a handful of other undisclosed investors.' Announced date is month-precision (closed April 2018; no day published).",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Accel"
+          ],
+          "participants": [
+            "First Round Capital"
+          ]
+        },
+        {
+          "id": "blameless-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-03-20",
+          "amount": 16500000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/venture/enterprise-sre-startup-blameless-emerges-from-stealth-with-20m-from-accel-lightspeed-venture-partners/",
+          "note": "Evidence note: Crunchbase News, 20 Mar 2019 (fetched): 'Blameless closed $16.5 million in its Series A round (again co-led by Lightspeed and Accel) within the past couple months. Both rounds were undisclosed until today.' Judgement call: announced date is the 20 Mar 2019 public announcement at stealth emergence; the closing itself was some weeks earlier.",
+          "lead_investors": [
+            "Lightspeed Venture Partners",
+            "Accel"
+          ]
+        },
+        {
+          "id": "blameless-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-07-27",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://WWW.GLOBENEWSWIRE.COM/news-release/2021/07/27/2269514/0/en/Blameless-Secures-30M-Series-B-Funding-to-Fuel-Growth-for-Site-Reliability-Engineering-Solutions.html",
+          "note": "Evidence note: Company press release via GlobeNewswire, 27 Jul 2021 (fetched): 'announced a $30 million Series B funding round led by Third Point Ventures with continued participation from Accel, Decibel and Lightspeed Venture Partners. This brings total funding to over $50M.' The over-$50M figure is a cumulative total, recorded in the funding-note fact only.",
+          "lead_investors": [
+            "Third Point Ventures"
+          ],
+          "participants": [
+            "Accel",
+            "Decibel",
+            "Lightspeed Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017",
+          "source": "https://techcrunch.com/2024/08/21/two-incident-management-startups-join-forces-as-firehydrant-nabs-blameless/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ashar Rizqi and Lyon Wong",
+          "source": "https://news.crunchbase.com/venture/enterprise-sre-startup-blameless-emerges-from-stealth-with-20m-from-accel-lightspeed-venture-partners/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Mateo, California, United States",
+          "source": "https://WWW.GLOBENEWSWIRE.COM/news-release/2021/07/27/2269514/0/en/Blameless-Secures-30M-Series-B-Funding-to-Fuel-Growth-for-Site-Reliability-Engineering-Solutions.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "End-to-end Site Reliability Engineering (SRE) platform covering incident response, post-incident retrospectives, SLO management and reliability analytics",
+          "source": "https://WWW.GLOBENEWSWIRE.COM/news-release/2021/07/27/2269514/0/en/Blameless-Secures-30M-Series-B-Funding-to-Fuel-Growth-for-Site-Reliability-Engineering-Solutions.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by FireHydrant; the transaction closed on 21 August 2024 for an undisclosed price, and the Blameless platform was folded into FireHydrant's incident management offering",
+          "source": "https://www.businesswire.com/news/home/20240821841974/en/FireHydrant-Acquires-Blameless-to-Further-Solidify-Enterprise-Market-Leadership",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Blameless raised over $50 million in total across its seed, Series A and Series B rounds (company release, Jul 2021); the three encoded rounds sum to $50.1 million. Founding-year discrepancy: TechCrunch (Aug 2024) says Blameless was founded in 2017, while Crunchbase News (Mar 2019) said 'founded in early 2018'; 2017 is encoded. FireHydrant's undisclosed additional funding raised alongside the Aug 2024 acquisition was FireHydrant's financing, not a Blameless round, and is excluded.",
+          "source": "https://techcrunch.com/2024/08/21/two-incident-management-startups-join-forces-as-firehydrant-nabs-blameless/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blank Street is a small-format specialty coffee chain that began in 2020 with a battery-powered mobile coffee cart in Williamsburg, Brooklyn, and expanded into micro-storefront cafes in the United States and the United Kingdom. General Catalyst and Tiger Global led its $25 million Series A in 2021.",
@@ -124357,9 +125591,114 @@
       "hq_city": "Brooklyn",
       "hq_country": "United States",
       "name": "Blank Street",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://blankstreet.com/"
+      "website": "https://blankstreet.com/",
+      "funding_rounds": [
+        {
+          "id": "blank-street-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/10/13/general-catalyst-tiger-global-lead-25m-investment-into-blank-streets-micro-specialty-coffee-shops/",
+          "note": "Evidence note: TechCrunch, 13 Oct 2021 (fetched): the $25M Series A 'adds to $7 million the company raised in seed funding earlier this year.' The company's GlobeNewswire Series A release says the same ('Following a $7M Seed raise earlier this year'). No fetched source names the seed investors or a closing month, so announced is left null and no leads/participants are recorded."
+        },
+        {
+          "id": "blank-street-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-10-13",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/10/13/general-catalyst-tiger-global-lead-25m-investment-into-blank-streets-micro-specialty-coffee-shops/",
+          "note": "Evidence note: TechCrunch, 13 Oct 2021 (fetched): 'Today, the company announced a $25 million Series A round, led by General Catalyst and Tiger Global, with additional strategic investors, including Warby Parker founders Neil Blumenthal and Dave Gilboa, Harry's founder Jeff Raider and Allbirds founder Joey Zwillinger.' The company's own GlobeNewswire release of the same date also names Tishman Speyer among the strategic investors.",
+          "lead_investors": [
+            "General Catalyst",
+            "Tiger Global"
+          ],
+          "participants": [
+            "Neil Blumenthal",
+            "Dave Gilboa",
+            "Jeff Raider",
+            "Joey Zwillinger",
+            "Tishman Speyer"
+          ]
+        },
+        {
+          "id": "blank-street-series-b-2023",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2023-03-18",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/04/19/blank-street-venture-backed-coffee/",
+          "note": "Evidence note: TechCrunch, 19 Apr 2023 (fetched): 'They recently closed on a $20 million Series B round' and the pitch 'has landed the company nearly $100 million in venture capital from Tiger Global, Left Lane Capital and General Catalyst, among others'. Fast Company, 18 Mar 2023 (also fetched), reported the closing that week and named the investors as Left Lane Capital, HOF Capital, General Catalyst and Tiger Global; the encoded announced date follows Fast Company's closing-week report. No single lead was named in either fetched source.",
+          "participants": [
+            "Left Lane Capital",
+            "HOF Capital",
+            "General Catalyst",
+            "Tiger Global"
+          ]
+        },
+        {
+          "id": "blank-street-growth-2026",
+          "stage": "Growth",
+          "stage_normalised": "Growth",
+          "announced_on": "2026-08-25",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://dailycoffeenews.com/2026/08/25/blank-street-raises-105-million-expands-to-la/",
+          "note": "Evidence note: Daily Coffee News, 25 Aug 2026 (fetched): Blank Street 'closed an approximately $105 million equity deal, including $75 million in new financing'; an SEC filing dated 24 Aug 2026 lists a total offering of $104,999,981 sold to six investors with first sale 7 Aug 2026; Axios reported General Atlantic led the deal, comprising $75 million in new capital and $30 million in secondary transactions for existing shareholders. Judgement calls: encoded amount is the $75M primary capital only (the ~$30M secondary is existing shareholders selling, not company funding); stage is 'Growth' because no fetched source names a series letter (aggregator sites label it 'Series C' — database labelling, excluded); the ~$650 million figure in coverage is a valuation, not an amount.",
+          "lead_investors": [
+            "General Atlantic"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://techcrunch.com/2021/10/13/general-catalyst-tiger-global-lead-25m-investment-into-blank-streets-micro-specialty-coffee-shops/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vinay Menda and Issam Freiha",
+          "source": "https://techcrunch.com/2021/10/13/general-catalyst-tiger-global-lead-25m-investment-into-blank-streets-micro-specialty-coffee-shops/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Brooklyn, New York, United States",
+          "source": "https://dailycoffeenews.com/2026/08/25/blank-street-raises-105-million-expands-to-la/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Small-format specialty coffee shops and carts serving coffee and matcha, with an order-ahead app and the Regulars subscription programme",
+          "source": "https://techcrunch.com/2023/04/19/blank-street-venture-backed-coffee/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private, operating coffee chain; 106 locations worldwide as of August 2026, expanding into Los Angeles",
+          "source": "https://dailycoffeenews.com/2026/08/25/blank-street-raises-105-million-expands-to-la/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Fast Company (Mar 2023) states Blank Street 'raised $67 million in 2021', but the only 2021 rounds named in fetched trade/company sources are the $7M seed and the $25M Series A ($32M combined); roughly $35M of 2021 capital appears only in database round tables and is NOT encoded as a round. Daily Coffee News also notes a March 2023 SEC filing showing about $26.8M of equity sold 'as part of a larger financing round', suggesting the 2023 raise may have exceeded the reported $20M Series B; no discrete additional round meeting the standard was found.",
+          "source": "https://www.fastcompany.com/90867251/blank-street-coffee-raises-20-million-from-general-catalyst-and-tiger-global",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blanket is a sales-development automation platform that automates prospecting, outreach emails, personalised landing pages and engagement tracking to help B2B sales teams book more demos. Slow Ventures led its $3 million seed round, closed in early January (reported by Refresh Miami).",
@@ -124377,9 +125716,86 @@
       "hq_city": "Miami",
       "hq_country": "United States",
       "name": "Blanket",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://slow.co/portfolio",
-      "website": "https://blanket.ai/"
+      "website": "https://blanket.ai/",
+      "funding_rounds": [
+        {
+          "id": "blanket-pre-seed",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 640000,
+          "currency": "USD",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "note": "Evidence note: Refresh Miami #MiamiTech Startup Spotlight, 21 Mar 2019 (fetched), financing box: '$640k was pre-seed, almost all Miami money; Miami Angels, Mark Kingdon and Martin Claure among them.' The article's narrative describes the pre-seed being assembled in tranches (a $75K founding investment in 2016, a further $75K from Miami angels, then about $300K from Miami Angels members and other angels, plus Miami Angels bridge funding during the 2017-18 pivot); only the stated $640K aggregate pre-seed is encoded, as one round, with no announced date because none is published.",
+          "participants": [
+            "Miami Angels",
+            "Mark Kingdon",
+            "Martin Claure"
+          ]
+        },
+        {
+          "id": "blanket-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-01-01",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "note": "Evidence note: Refresh Miami, 21 Mar 2019 (fetched): 'Slow Ventures … led its round. Revolution's Rise of the Rest … joined as an investor too. Blanket closed a $3 million round in early January.' Financing box: 'Recently closed $3 million seed by Slow Ventures, Rise of the Rest, Jason Calacanis and others.' Judgement call: the year is pinned to 2019 by the article's 21 Mar 2019 publication date and its narrative sequence (fall 2017 pivot, Mar 2018 LAUNCH accelerator, a further ~6 months in San Francisco); announced date is month-precision (early January 2019).",
+          "lead_investors": [
+            "Slow Ventures"
+          ],
+          "participants": [
+            "Revolution's Rise of the Rest",
+            "Jason Calacanis"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Alex Nucci (CEO) and Ricardo Vazquez (CTO)",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Miami, United States",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blanket automated sales-development platform — prospecting, emailing, building landing pages and scheduling calls so sales reps book more demos",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Gramercy Technologies (trading as Blanket)",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Refresh Miami (Mar 2019) reports Blanket had raised $3.64 million in total — the $640K pre-seed plus the $3M Slow Ventures-led seed. The company was founded in 2016 as Gramercy, a marketing-campaign tool, and pivoted to automated sales development in 2017-18. No later round meeting the standard was found, and no fetched source attests Blanket's current operating status, so no status fact is recorded.",
+          "source": "https://refreshmiami.com/news/miamitech-startup-spotlight-for-automated-sales-development-blanket-has-you-covered/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blavity Inc. is an American digital media company serving Black millennials and Gen Z audiences. It operates a portfolio of brands including Blavity, AfroTech, Travel Noire, Shadow and Act and 21Ninety, and says its brands reach 100 million consumers a month.",
@@ -124440,9 +125856,105 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Blavity",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://blavityinc.com"
+      "website": "https://blavityinc.com",
+      "funding_rounds": [
+        {
+          "id": "blavity-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 800000,
+          "currency": "USD",
+          "source": "https://peopleofcolorintech.com/articles/the-rise-and-rise-of-blavity/",
+          "note": "Evidence note: POCIT, 'The Rise and Rise of Blavity' (fetched): 'By November 2015, Blavity had secured roughly $800K seed investment by Charles King's MACRO Ventures among other investors.' The amount is expressly approximate in the source and no closing date is published, so announced is left null. See the funding-note fact for the reconciliation with TechCrunch's pre-Series A total.",
+          "participants": [
+            "MACRO Ventures"
+          ]
+        },
+        {
+          "id": "blavity-seed-2016",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2016-09-12",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://moguldom.com/151896/blavity-raises-6-5m-series-a-plans-new-office-atlanta-focus-engineering-data/",
+          "note": "Evidence note: Moguldom, 20 Jul 2018 (fetched): 'An even earlier seed round led by 500 Startups raised $1 million.' Corroborated by POCIT (fetched: 'in 2016, Blavity secured $1m from 500 Startups') and by TechCrunch, 12 Sep 2016 (fetched), which reported Blavity was 'currently raising $1 million in seed funding' at Disrupt SF; the encoded announced date is that TechCrunch report date. Judgement call: Moguldom's separate description of a '$1.8 million' seed round from MACRO et al. is treated as the cumulative pre-Series A total (see funding-note), not a third seed round.",
+          "lead_investors": [
+            "500 Startups"
+          ]
+        },
+        {
+          "id": "blavity-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-07-20",
+          "amount": 6500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/07/20/blavity-raises-6-5-million-series-a-round-led-by-gv/",
+          "note": "Evidence note: TechCrunch, 20 Jul 2018 (fetched): 'Blavity … recently closed a $6.5 million Series A round led by GV with participation from Comcast Ventures, Plexo Capital and Baron Davis Enterprises.' TechCrunch also records that prior to the Series A Blavity had raised 'a little over $1.8 million' from MACRO, New Media Ventures, Base Ventures, Cross Culture Ventures, Harlem Capital Partners, the Knight Enterprise Fund and others.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Comcast Ventures",
+            "Plexo Capital",
+            "Baron Davis Enterprises"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://blavityinc.com/about/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Morgan DeBaun, Jonathan Jackson, Jeff Nelson and Aaron Samuels",
+          "source": "https://blavityinc.com/about/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Angeles, California, United States",
+          "source": "https://moguldom.com/151896/blavity-raises-6-5m-series-a-plans-new-office-atlanta-focus-engineering-data/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blavity digital media network for Black millennials and the AfroTech conference and professional platform, alongside 21Ninety, Travel Noire, Shadow and Act, Home & Texture and Talent Infusion",
+          "source": "https://blavityinc.com/about/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blavity Inc.",
+          "source": "https://blavityinc.com/about/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating private digital media and technology company; launched Home & Texture and the Talent Infusion SaaS product in 2023",
+          "source": "https://blavityinc.com/about/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "TechCrunch (Jul 2018) put Blavity's pre-Series A funding at 'a little over $1.8 million' from MACRO, New Media Ventures, Base Ventures, Cross Culture Ventures, Harlem Capital Partners, the Knight Enterprise Fund and others; the two encoded seed rounds (roughly $0.8M by Nov 2015 and $1M from 500 Startups in 2016) reconcile to that total. Moguldom's phrasing could be read as a separate $1.8M seed round on top of the $1M 500 Startups round; that reading is rejected as double-counting. No discrete post-2018 round meeting the standard was found.",
+          "source": "https://techcrunch.com/2018/07/20/blavity-raises-6-5-million-series-a-round-led-by-gv/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blend Labs, Inc. (NYSE: BLND), known as Blend, provides a cloud-based digital origination platform that helps banks, credit unions and mortgage lenders streamline mortgage, home equity, consumer lending and deposit account opening. The company went public on the New York Stock Exchange in July 2021.",
@@ -124511,9 +126023,145 @@
       ],
       "hq_country": "United States",
       "name": "Blend Labs",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://blend.com"
+      "website": "https://blend.com",
+      "funding_rounds": [
+        {
+          "id": "blend-labs-series-c-2016",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-01-19",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://joelonsdale.com/why-blend-is-awesome/",
+          "note": "Evidence note: Joe Lonsdale (co-founder of Formation 8/8VC, an early Blend investor), 'Why Blend is Awesome', published 19 Jan 2016 (fetched): 'To celebrate its successful 2015, ~$40 million in new fundraising in the latest round…'. Judgement calls: Lonsdale does not name the stage or a lead; the round is recorded as the Series C in the KPMG/CB Insights Pulse of Fintech Q2 2016 deal table and sits in the S-1's preferred-stock sequence (Series C Preferred Stock) between the early rounds and the Aug 2017 Series D. The amount is expressly approximate in the source, and the announced date is the post's publication date (the round closed around the turn of 2015/16). Database attributions of the lead to Founders Fund were not used as evidence, so no lead is recorded."
+        },
+        {
+          "id": "blend-labs-series-d-2017",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2017-08-24",
+          "amount": 100000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/08/24/blend-100-million/",
+          "note": "Evidence note: TechCrunch, 24 Aug 2017 (fetched): Blend 'raised $100 million in new funding led by Greylock'; 'Existing investors Emergence Capital, 8VC, Lightspeed Venture Partners and Nyca Partners all participated in the round, which brings total financing to $166 million.' The $166M is a cumulative total, recorded in the funding-note fact only.",
+          "lead_investors": [
+            "Greylock Partners"
+          ],
+          "participants": [
+            "Emergence Capital",
+            "8VC",
+            "Lightspeed Venture Partners",
+            "Nyca Partners"
+          ]
+        },
+        {
+          "id": "blend-labs-series-e-2019",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2019-06-24",
+          "amount": 130000000,
+          "currency": "USD",
+          "source": "https://www.generalatlantic.com/media-article/blend-raises-130-million-in-series-e-funding-to-power-one-tap-mortgages-and-consumer-loans/",
+          "note": "Evidence note: Company press release republished by lead investor General Atlantic, 24 Jun 2019 (fetched): 'Blend … today announced it has raised $130 million in Series E funding led by Temasek and General Atlantic. Existing investors 8VC, Founders Fund, Greylock Partners, and Lightspeed Venture Partners also participated in the round, which brings the company's total funding to $310 million.'",
+          "lead_investors": [
+            "Temasek",
+            "General Atlantic"
+          ],
+          "participants": [
+            "8VC",
+            "Founders Fund",
+            "Greylock Partners",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "blend-labs-series-f-2020",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2020-08-12",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://blend.com/blog/blend-momentum/blend-series-f-funding/",
+          "note": "Evidence note: Blend company blog, 12 Aug 2020 (fetched): 'Blend has raised an additional $75 million in our Series F financing, led by Canapi Ventures… existing investors General Atlantic, Temasek Holdings, 8VC, Greylock, and Emergence Capital participate in this round.' The nearly $1.7 billion figure in same-day coverage is the round's valuation, not its size.",
+          "lead_investors": [
+            "Canapi Ventures"
+          ],
+          "participants": [
+            "Temasek",
+            "General Atlantic",
+            "8VC",
+            "Greylock",
+            "Emergence Capital"
+          ]
+        },
+        {
+          "id": "blend-labs-series-g-2021",
+          "stage": "Series G",
+          "stage_normalised": "Series G",
+          "announced_on": "2021-01-13",
+          "amount": 300000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/blend-closes-300m-in-funding-nearly-doubling-valuation-to-3-3b-in-just-five-months-301207008.html",
+          "note": "Evidence note: Company press release via PR Newswire, 13 Jan 2021 (fetched): 'Blend … announced it closed $300 million in Series G funding led by Coatue and Tiger Global, nearly doubling its valuation to $3.3B in just five months.' The $3.3B is the post-money valuation, NOT the round amount; the encoded amount is the $300M raised.",
+          "lead_investors": [
+            "Coatue",
+            "Tiger Global"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://techcrunch.com/2017/08/24/blend-100-million/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nima Ghamsari, Erin Collard, Eugene Marinelli and Rosco Hill",
+          "source": "https://www.forbesindia.com/article/cross-border/how-nima-ghamsaris-blend-labs-prevented-the-us-mortgage-market-meltdown/72291/1",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://techcrunch.com/2021/07/16/digital-lending-platform-blend-valued-at-over-4b-in-its-public-debut/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blend Digital Lending Platform — a cloud-based platform powering end-to-end consumer journeys for mortgage, home equity, vehicle and personal loans, credit cards and deposit accounts",
+          "source": "https://www.prnewswire.com/news-releases/blend-closes-300m-in-funding-nearly-doubling-valuation-to-3-3b-in-just-five-months-301207008.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blend Labs, Inc.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1855747/000185574724000043/blnd-20240423.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Public company; Class A common stock listed on the New York Stock Exchange under the ticker BLND since its July 2021 IPO (a listing event, not a funding round)",
+          "source": "https://techcrunch.com/2021/07/16/digital-lending-platform-blend-valued-at-over-4b-in-its-public-debut/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "TechCrunch reported Blend had raised $665 million over its lifetime before its July 2021 IPO; the five encoded rounds (Series C-G) sum to $645 million. Excluded: the seed/Series A/Series B/Series B-1 rounds (about $26M combined, implied by the $166M total at the Series D) are attested only in totals and database tables, not in any fetched primary or trade source naming them discretely; a roughly $14M Salesforce Ventures investment in May 2019 (the S-1's Series D-1) rests on a single hedged report ('likely to be $14m', Global Venturing) and is not encoded; the Apr 2024 $150M Haveli convertible preferred issuance is a post-IPO public-company financing, outside this pass's pre-IPO venture scope; and Blend's Title365-related term loan is debt, not a round.",
+          "source": "https://techcrunch.com/2021/07/16/digital-lending-platform-blend-valued-at-over-4b-in-its-public-debut/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blendoor was a diversity recruiting and analytics software company founded by Stephanie Lampkin, whose app anonymised job candidates' names, photos, age, gender and race to reduce unconscious bias in hiring. It later pivoted to diversity analytics under its BlendScore product, a scoring system for companies' diversity and corporate social responsibility performance.",
@@ -124529,8 +126177,52 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Blendoor",
-      "reviewed_at": "2026-12-07",
-      "source": "https://startx.com/companies"
+      "reviewed_at": "2026-12-31",
+      "source": "https://startx.com/companies",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015 (first version of the product launched in 2015; TechCrunch described Blendoor as a six-year-old startup in June 2021. Some secondary profiles say 2014, the year founder Stephanie Lampkin first had the idea; 2015 is the launch/founding year in the fetched reputable sources)",
+          "source": "https://www.blackenterprise.com/black-female-owned-job-matching-app-raises-100000/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Stephanie Lampkin — founder and CEO; a Stanford engineering graduate and MIT MBA who spent five years at Microsoft and created Blendoor after being told she was not technical enough for an analytics role (Black Enterprise; TechCrunch)",
+          "source": "https://www.blackenterprise.com/black-female-owned-job-matching-app-raises-100000/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (Inc.'s Female Founders 100 profile describes 'the San Francisco-based Blendoor')",
+          "source": "https://www.inc.com/magazine/201810/inc-staff/morgan-debaun-and-other-problem-solvers-female-founders-100.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BlendScore — a DEI scoring/index product that rates companies on publicly available diversity data (diversity reports, EEO-1 forms, pledges and downstream hiring, retention, promotion and pay-equity outcomes), which Blendoor doubled down on from 2020; the original product was the Blendoor blind-recruiting app, which anonymised candidate profiles (removing name, age, gender and photos) to mitigate unconscious bias in hiring (TechCrunch, June 2021)",
+          "source": "https://techcrunch.com/2021/06/08/blendoor-data-lets-you-know-if-companies-are-living-up-to-diversity-pledges/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Unclear after 2021 — last attested active in June 2021 (TechCrunch: 13 employees, pivoting to BlendScore). Founder Stephanie Lampkin is now described as founder and former CEO of Blendoor and is vice chair of Fair Pay Workplace (her Wikipedia page). A claim in a low-authority blog post that Blendoor 'has since been acquired and is now known as BlendScore' was NOT relied on: no fetched primary or reputable source attests a shutdown, acquisition or current operating state",
+          "source": "https://en.wikipedia.org/wiki/Stephanie_Lampkin",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no discrete named equity round is attested in a fetched primary or reputable source, so no rounds are recorded. Attested funding is cumulative and small: Black Enterprise (March 2016) reported Lampkin had raised $100,000 in startup financing including a $50,000 investment from a Pipeline Angels cohort in 2015 (won through a pitch summit for an equity stake; Lampkin called it the company's first seed investment); TechCrunch (November 2015) reported Blendoor received a $25,000 investment from Kapor Capital as a winner of the People Operations Reinvented pitch competition — a competition cheque, excluded as a prize; TechCrunch (June 2021) reported she had raised about $1.7 million in total. Those cumulative figures are notes only, and database round tables (e.g. CB Insights' Seed VC / $120K claims) are excluded.",
+          "source": "https://techcrunch.com/2021/06/08/blendoor-data-lets-you-know-if-companies-are-living-up-to-diversity-pledges/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blidz is a social shopping app combining gamification and social group buying, letting users leverage their activity and social networks to buy products at a discount. It raised a €6 million seed round in March 2022 co-led by General Catalyst and Peak.",
@@ -124556,9 +126248,86 @@
         }
       ],
       "name": "Blidz",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://blidz.com"
+      "website": "https://blidz.com",
+      "funding_rounds": [
+        {
+          "id": "blidz-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-03-23",
+          "amount": 6000000,
+          "currency": "EUR",
+          "source": "https://paaomasijoittajat.fi/en/ajankohtaista/news/15163/social-shopping-app-blidz-raises-e6m-in-seed-funding-led-by-general-catalyst-and-peak/",
+          "note": "Evidence note: Company release republished by Paaomasijoittajat (the Finnish Private Equity Association, FVCA), dated 23 March 2022 (fetched): 'Helsinki, Finland - March 23rd 2022 - Blidz, the leading social shopping app combining gamification and social group buying, has raised EUR 6m in Seed funding led by General Catalyst and Peak with participation from D4 Ventures, Fabric Ventures, FJ Labs as well as existing investor IPR.VC. A group of angels such as Youngme Moon and Christopher North also participated in the heavily oversubscribed round.' The round currency is EUR as stated in the source (TechCrunch's $6.6M headline is a conversion). JUDGEMENT CALL: TechCrunch's version also names angel Don Hoang, but the fetched FVCA release and Silicon Canals name only Moon and North, so Hoang is not encoded. Corroborated by Silicon Canals (23 March 2022, fetched), which gives the same amount, leads, participants and founders.",
+          "lead_investors": [
+            "General Catalyst",
+            "Peak"
+          ],
+          "participants": [
+            "D4 Ventures",
+            "Fabric Ventures",
+            "FJ Labs",
+            "IPR.VC",
+            "Youngme Moon",
+            "Christopher North"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (Silicon Canals, March 2022: 'Founded in 2017 by Lasse Diercks and Markus Haverinen'. FLAGGED: database profiles conflict — Preqin says 2014 — but database claims were not relied on; IPR.VC, an early backer, says it first backed Blidz in 2017)",
+          "source": "https://siliconcanals.com/blidz-raises-6m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Lasse Diercks (CEO) and Markus Haverinen (CPTO), who founded Blidz to transform Western eCommerce through social and gamified mechanics (company release via the Finnish Private Equity Association, March 2022)",
+          "source": "https://paaomasijoittajat.fi/en/ajankohtaista/news/15163/social-shopping-app-blidz-raises-e6m-in-seed-funding-led-by-general-catalyst-and-peak/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Helsinki, Finland (the March 2022 seed release is datelined Helsinki, Finland, and describes Blidz as Helsinki-based; early investor IPR.VC calls it 'a Helsinki-founded social commerce business')",
+          "source": "https://paaomasijoittajat.fi/en/ajankohtaista/news/15163/social-shopping-app-blidz-raises-e6m-in-seed-funding-led-by-general-catalyst-and-peak/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blidz — a social shopping app combining social group buying (Team Up), gamification and easy-to-use shopping features, letting users leverage their activity and social networks to get value-for-money products at a significant discount; since extended with entertainment (games, short dramas via a Cinema tab), AI companions and a membership model (company release, March 2022; IPR.VC essay, December 2026)",
+          "source": "https://iprvc.substack.com/p/where-content-meets-commerce",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blidz Inc. (per the copyright line of the company's App Store listing, '(c) 2026 Blidz Inc.' — FLAGGED: the same listing names the seller as 'Biddl Inc.', so the two attested names conflict and no registry source was fetched in this pass)",
+          "source": "https://apps.apple.com/au/app/blidz-shop-deals-save-money/id1022341873",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — NOT shut down: the Blidz iOS app was updated to version 6.8.74 on 4 December 2026 (App Store listing), and early investor IPR.VC's 17 December 2026 essay describes the current business in the present tense — a social commerce service that has pivoted through entertainment, games, short dramas and a membership model after around five pivots. The corpus belief that Blidz had shut down is refuted by these fetched sources",
+          "source": "https://apps.apple.com/au/app/blidz-shop-deals-save-money/id1022341873",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: a EUR 6 million Seed round announced 23 March 2022, co-led by General Catalyst and Peak with D4 Ventures, Fabric Ventures, FJ Labs, existing investor IPR.VC and angels Youngme Moon and Christopher North (amount in euros as stated in the source; the $6.6M figure in US coverage is a conversion). IPR.VC backed Blidz from 2017, but no amount or round for that earlier backing is attested in a fetched source, so no earlier round is encoded. No later round is attested in any fetched source.",
+          "source": "https://paaomasijoittajat.fi/en/ajankohtaista/news/15163/social-shopping-app-blidz-raises-e6m-in-seed-funding-led-by-general-catalyst-and-peak/",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "Helsinki",
+      "hq_country": "Finland"
     },
     {
       "description": "Blink Health is a digital pharmacy and prescription-access platform that lets patients buy prescription medications online at transparent, discounted prices and pick them up at participating pharmacies or receive them by delivery. Through BlinkRx it also runs branded-drug and prescription lifecycle programmes for life sciences manufacturers.",
@@ -124587,9 +126356,107 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Blink Health",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.8vc.com/companies",
-      "website": "https://blinkhealth.com/"
+      "website": "https://blinkhealth.com/",
+      "funding_rounds": [
+        {
+          "id": "blink-health-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-04-12",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/blink-health/venture-capital-funding/rznvktkwtw",
+          "note": "Evidence note: Company release of 12 April 2017 (Business Wire, reprinted in full by VC News Daily and corroborated by MedCity News, both fetched): '8VC also led Blink Health's $75 million Series A last year and has been a strong supporter since the company's inception.' JUDGEMENT CALL: the encoded announced date is the round's first public disclosure in a fetched source — the 12 April 2017 Series B release — because no fetched source dates the Series A itself more precisely than 'last year' (2016); the round year is 2016. No participants beyond lead 8VC are named, so none are encoded.",
+          "lead_investors": [
+            "8VC"
+          ]
+        },
+        {
+          "id": "blink-health-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-04-12",
+          "amount": 90000000,
+          "currency": "USD",
+          "source": "https://medcitynews.com/2017/04/blink-health-raises-90m-boost-prescription-drug-price-transparency/",
+          "note": "Evidence note: MedCity News (13 April 2017, fetched), reporting the company's press release: Blink Health 'has landed $90 million in a Series B round... 8VC led this latest round of fundraising for Blink Health, as well as its $75 million Series A round last year.' The company release itself (Business Wire, 12 April 2017, reprinted by VC News Daily, fetched) states: 'Blink Health announced today that it has raised a $90 million Series B led by 8VC, bringing its total financing to $165 million' — the $165M is a cumulative figure, note only. No participants beyond lead 8VC are named, so none are encoded.",
+          "lead_investors": [
+            "8VC"
+          ]
+        },
+        {
+          "id": "blink-health-series-d-2024",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2024-11-01",
+          "amount": 140000000,
+          "currency": "USD",
+          "source": "https://www.fiercepharma.com/marketing/wake-trumps-request-direct-drug-sales-blinkrx-debuts-shelf-dtc-platform-pharmas",
+          "note": "Evidence note: Fierce Pharma (12 August 2025, fetched): 'Trump Jr. joined the BlinkRx board earlier this year, after 1789 Capital — the venture firm that he had joined as a partner shortly before — led a $140 million series D financing in BlinkRx.' Corroborated by two further fetched sources: the US House Energy and Commerce / Ways and Means / Senate Finance oversight letter to CEO Geoffrey Chaiken (23 October 2025): 'Mr. Trump, Jr.'s investment fund, 1789 Capital, led a $140 million Series D financing round for BlinkRx'; and New York Post reporting via TradePoint (6 February 2025): '1789 led the company's most recent $140 million funding round that closed in November and included Joe Lonsdale's 8VC, Fidelity Investments, Paul Allen's family office Cercano Management and Sweetwater Private Equity.' JUDGEMENT CALLS: (1) the announced date is encoded at MONTH precision (November 2024, when Bloomberg first reported the round and when the Post says it closed); no fetched source attests a day and database dates (1 Nov vs 15 Nov) conflict; (2) Bloomberg's reported roughly $2B valuation is not encoded — a valuation is not a round size; (3) the round was reported rather than press-released by the company, and meets the standard via reputable trade press plus a congressional letter.",
+          "lead_investors": [
+            "1789 Capital"
+          ],
+          "participants": [
+            "Fidelity Investments",
+            "8VC",
+            "Cercano Management",
+            "Sweetwater Private Equity"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014 (the company's own April 2017 release boilerplate: 'Founded in 2014, Blink Health is a technology platform that enables consumers to access the medications they need at prices they can afford'. FLAGGED: MedCity News reported the Chaiken brothers 'cofounded and launched Blink Health in February 2016' — that is the product launch; 2014 is the founding year in the company's own boilerplate)",
+          "source": "https://vcnewsdaily.com/blink-health/venture-capital-funding/rznvktkwtw",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Geoffrey Chaiken (CEO and co-founder) and his brother Matthew Chaiken (COO and co-founder) — MedCity News, April 2017, and the company's April 2017 release",
+          "source": "https://medcitynews.com/2017/04/blink-health-raises-90m-boost-prescription-drug-price-transparency/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States (MedCity News describes Blink Health as a New York City-based company; the October 2025 congressional oversight letter is addressed to BlinkRx at 1407 Broadway, Suite 1910, New York, NY 10018)",
+          "source": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/letter-to-blinkrx-10.23.2025.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BlinkRx — the prescription-access platform (now centred on branded medications: transparent pricing, insurance/affordability checks and free home delivery for patients, sold to drugmakers as a direct-to-patient channel); the company began as a consumer platform for buying generic prescriptions online at discounted prices for local pharmacy pickup (Fierce Pharma, August 2025; company release, April 2017)",
+          "source": "https://www.fiercepharma.com/marketing/wake-trumps-request-direct-drug-sales-blinkrx-debuts-shelf-dtc-platform-pharmas",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blink Health Inc. (named as 'Blink Health Inc.' / 'Blink Health, Inc.' in SuRo Capital's SEC-filed portfolio releases, 2020-2021)",
+          "source": "https://www.globenewswire.com/news-release/2021/03/10/2190762/0/en/suro-capital-corp-reports-fourth-quarter-and-fiscal-year-2020-financial-results.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private digital pharmacy company operating as BlinkRx; it launched 'Operation Access Now', a direct-to-patient channel programme for drugmakers, on 7 August 2025 (Fierce Pharma), and was the subject of a US congressional oversight letter in October 2025 concerning its possible involvement with the TrumpRx platform, which the company denied coordinating on",
+          "source": "https://www.fiercepharma.com/marketing/wake-trumps-request-direct-drug-sales-blinkrx-debuts-shelf-dtc-platform-pharmas",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds total $305M: a $75M Series A led by 8VC (2016, disclosed April 2017), a $90M Series B led by 8VC (12 April 2017; the release's $165M figure is the cumulative total at that date, note only) and a $140M Series D led by 1789 Capital (closed November 2024, with Fidelity Investments, 8VC, Cercano Management and Sweetwater Private Equity). EXCLUDED: a Series C class exists — SuRo Capital's SEC-filed releases record it buying $5.0M of Series C Preferred Shares on 27 October 2020 and a further $5.0M follow-on on 28 June 2021 — but those are one investor's participations, not the round size; the $205.25M Series C total in database/private-market profiles is excluded under the standard, as are all conflicting database cumulative totals ($310.74M-$708.61M). SuRo's simultaneous $5.0M Series A share purchase in October 2020 is likewise a participation in an existing class, not a new round. Bloomberg's reported roughly $2B Series D valuation is not a round amount.",
+          "source": "https://www.globenewswire.com/news-release/2021/03/10/2190762/0/en/suro-capital-corp-reports-fourth-quarter-and-fiscal-year-2020-financial-results.html",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blobtown is a creative social VR game in which players draw and shape colourful blobs to create avatars, props and worlds, and play and build together with friends in multiplayer. It is available on Meta Quest, with a hands-first mixed reality mode that lets players build using hand tracking instead of controllers.",
