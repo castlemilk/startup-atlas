@@ -128717,9 +128717,145 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Bloom & Wild",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://www.bloomandwild.com"
+      "website": "https://www.bloomandwild.com",
+      "funding_rounds": [
+        {
+          "id": "bloom-and-wild-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-07-28",
+          "amount": 2500000,
+          "currency": "GBP",
+          "source": "https://elitebusinessmagazine.co.uk/finance/item/bloom-wild-completes-25m-series-a-funding-round",
+          "note": "Evidence note: Elite Business Magazine (28 Jul 2015, fetched): Bloom & Wild 'has raised £2.5m in a Series A funding round led by MMC Ventures', with existing angels Samos, Catamaran Ventures and Scott Sage also participating. Amount kept in GBP as reported (contemporaneous USD conversions c.$3.9M are not encoded).",
+          "lead_investors": [
+            "MMC Ventures"
+          ],
+          "participants": [
+            "Samos Investments",
+            "Catamaran Ventures",
+            "Scott Sage"
+          ]
+        },
+        {
+          "id": "bloom-and-wild-funding-round-2017",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "amount": 3750000,
+          "currency": "GBP",
+          "source": "https://growthbusiness.co.uk/user-experience-first-bloom-wild-made-technology-centre-business-15439/",
+          "note": "Evidence note: Growth Business (6 Mar 2017, fetched): 'Last month, the company raised £3.75 million in a new round of funding, led by Burda and investors from MMC Ventures.' JUDGEMENT CALLS: (1) no stage is named in any fetched non-database source, so the round uses the approved stage-less spelling 'Funding round' (in STAGE_LESS_SPELLINGS; normalise_stage() maps it to Unknown, verified in this pass); database labels for this round conflict (Series A in some tables, Series B in others) and are EXCLUDED; (2) announced date is the Feb 2017 close implied by 'last month' in the 6 Mar 2017 article - no exact day is attested, so announced is omitted; (3) amount kept in GBP (Global Venturing's $4.7M is the same round in USD).",
+          "lead_investors": [
+            "Burda Principal Investments"
+          ],
+          "participants": [
+            "MMC Ventures"
+          ]
+        },
+        {
+          "id": "bloom-and-wild-funding-round-2018",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-10-04",
+          "amount": 15000000,
+          "currency": "GBP",
+          "source": "https://globalventuring.com/blog/2018/10/04/bloom-wild-blossoms-with-new-financing/",
+          "note": "Evidence note: Global Venturing (4 Oct 2018, fetched): 'Consumer-focused private equity firm Piper has led a £15m ($19.5m) round for UK-based floral delivery service Bloom and Wild that included Burda Principal Investments... Piper provided £11m of the funding, with the rest supplied by Burda Principal Investments, MMC Ventures and undisclosed private investors.' JUDGEMENT CALLS: (1) no stage is named in the fetched source, so the approved stage-less spelling 'Funding round' is used (Unknown; verified); database Series B / Series C labels for this round conflict and are EXCLUDED; (2) amount kept in GBP as reported; (3) the c.$28M total raised to date in the same article is cumulative, not a round.",
+          "lead_investors": [
+            "Piper"
+          ],
+          "participants": [
+            "Burda Principal Investments",
+            "MMC Ventures"
+          ]
+        },
+        {
+          "id": "bloom-and-wild-series-d-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-01-18",
+          "amount": 75000000,
+          "currency": "GBP",
+          "source": "https://techcrunch.com/2021/01/17/uks-bloom-wild-raises-102m-to-seed-its-flower-delivery-service-across-europe/",
+          "note": "Evidence note: TechCrunch (18 Jan 2021, fetched): Bloom & Wild 'has raised £75 million ($102 million), a Series D... The funding is being led by General Catalyst, with Index Ventures, Novator, Latitude Ventures, D4 Ventures, and existing investors such as Burda Principal Investments also participating.' JUDGEMENT CALLS: (1) amount kept in GBP as the company reported it; the $102M is TechCrunch's conversion of the same round, not a separate amount; (2) the rumoured c.$500M valuation in the same article is a valuation, NOT a round size; (3) TechCrunch's 'founded in 2014' and PitchBook's c.$35M prior total are not adopted (see facts).",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Novator",
+            "Latitude Ventures",
+            "D4 Ventures",
+            "Burda Principal Investments"
+          ]
+        },
+        {
+          "id": "bloom-and-wild-series-d-extension-2021",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2021-07-28",
+          "amount": 30000000,
+          "currency": "GBP",
+          "source": "https://www.uktech.news/news/uks-bloom-wild-raises-further-50m-funding-and-acquires-french-rival-bergamotte-20210728",
+          "note": "Evidence note: UKTN (28 Jul 2021, fetched), reporting the company's release: Bloom & Wild 'has raised an additional £30 million of new equity in an extension to its initial Series D raise earlier in 2021' from existing investors including General Catalyst, Index Ventures, Burda Principal Investments, D4 Ventures, Novel TMT Ventures, MMC Ventures, Novator and Pecten Capital. JUDGEMENT CALLS: (1) encoded as a separate Series D round because the source expressly calls it an extension / Series D2 equity raise distinct from the Jan 2021 £75M; no single lead is named, so none is encoded; (2) the accompanying £20 million debt facility in a two-bank club deal is NOT encoded - it is debt, not part of the £30M equity round; (3) the Bergamotte acquisition announced the same day is a status fact, not a round.",
+          "participants": [
+            "General Catalyst",
+            "Index Ventures",
+            "Burda Principal Investments",
+            "D4 Ventures",
+            "Novel TMT Ventures",
+            "MMC Ventures",
+            "Novator",
+            "Pecten Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013 (launched in 2013 per Elite Business Magazine's Series A report and Piper's profile; TechCrunch's Jan 2021 'founded in 2014' is not adopted)",
+          "source": "https://elitebusinessmagazine.co.uk/finance/item/bloom-wild-completes-25m-series-a-funding-round",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aron Gelbard (co-founder and CEO) and Ben Stanway (co-founder) - named in UKTN's Jul 2021 report and TechCrunch's Jan 2021 Series D report (fetched)",
+          "source": "https://www.uktech.news/news/uks-bloom-wild-raises-further-50m-funding-and-acquires-french-rival-bergamotte-20210728",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (described as London-based in TechCrunch's Jan 2021 report and UKTN's Jul 2021 report, fetched)",
+          "source": "https://techcrunch.com/2021/01/17/uks-bloom-wild-raises-102m-to-seed-its-flower-delivery-service-across-europe/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Letterbox flower delivery - online bouquets designed in a slim box that fits through a typical UK letterbox, sold via web and app with subscriptions and gifting, plus plants and gifts; the group also runs the bloomon and Bergamotte brands (TechCrunch and Global Venturing, fetched)",
+          "source": "https://globalventuring.com/blog/2018/10/04/bloom-wild-blossoms-with-new-financing/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; in 2021 it acquired Dutch rival bloomon (April 2021) and French rival Bergamotte (July 2021, undisclosed sum), operates across eight European countries and was targeting revenues substantially over £200 million for the year to Mar 2022 (UKTN, fetched)",
+          "source": "https://www.uktech.news/news/uks-bloom-wild-raises-further-50m-funding-and-acquires-french-rival-bergamotte-20210728",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: £2.5M Series A (Jul 2015, MMC-led), a £3.75M unlabelled round (Feb 2017, Burda-led; stage not named in fetched sources), a £15M unlabelled round (Oct 2018, Piper-led; stage not named in fetched sources), £75M Series D (Jan 2021, General Catalyst-led) and a £30M Series D extension (Jul 2021) - £126M of equity in total, a cumulative figure the company itself stated in Jul 2021, not a round. EXCLUDED: the £20M Jul 2021 debt facility (debt, not encoded as an equity round) and database round tables (Tracxn/PitchBook totals of $174M-$238M and conflicting Series B/C labels) as round evidence. Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://www.uktech.news/news/uks-bloom-wild-raises-further-50m-funding-and-acquires-french-rival-bergamotte-20210728",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BloomNation is an American online floral marketplace and commerce platform that connects customers with independent local florists for handcrafted, locally delivered arrangements. It also provides florists with websites, ordering, payment and marketing tools, and now operates as part of Promenade Group, which formed around the BloomNation platform in 2020.",
@@ -128754,9 +128890,103 @@
       "hq_city": "Santa Monica",
       "hq_country": "United States",
       "name": "BloomNation",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.bloomnation.com"
+      "website": "https://www.bloomnation.com",
+      "funding_rounds": [
+        {
+          "id": "bloomnation-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1650000,
+          "currency": "USD",
+          "source": "https://www.entrepreneur.com/starting-a-business/fed-up-with-bad-bouquets-these-friends-created-the-etsy/242520",
+          "note": "Evidence note: Entrepreneur (15 Mar 2015, fetched): 'after raising $1.65 million in seed money, Shoraka and his team fleshed out their Etsy for flowers. By the end of 2012, BloomNation launched a site with 500 florist profiles.' The lead/participant detail rests on the company's Wikipedia summary of the contemporaneous TechCrunch report (fetched): the seed 'was led by Chris Dixon at Andreessen Horowitz and included participation from Spark Capital, Chicago Ventures and CrunchFund'. JUDGEMENT CALLS: (1) no exact announcement date is attested in a fetched source (the round predates the end-2012 site launch), so announced is omitted; (2) the c.$30,000 poker winnings that funded the prototype (same Entrepreneur article) are founder self-funding, NOT a round, and are not encoded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Spark Capital",
+            "Chicago Ventures",
+            "CrunchFund"
+          ]
+        },
+        {
+          "id": "bloomnation-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 5550000,
+          "currency": "USD",
+          "source": "https://www.entrepreneur.com/starting-a-business/fed-up-with-bad-bouquets-these-friends-created-the-etsy/242520",
+          "note": "Evidence note: Entrepreneur (15 Mar 2015, fetched): 'Last October, the Los Angeles-based startup closed a $5.55 million Series A round, led by San Francisco-based A Capital, with contributions from Andreessen Horowitz, Spark Capital, Chicago Ventures and Mucker Capital.' A Capital is Ronny Conway's fund; BloomNation's own careers timeline (fetched) restates the round as 'Series A funding: $5.5M, led by Ronny Conway, Andreessen Horowitz, Spark Capital, and Chicago Ventures'. JUDGEMENT CALLS: (1) the round closed in Oct 2014 but no exact day is attested, so announced is omitted; (2) $5.55M is encoded as reported by Entrepreneur (the company's own timeline rounds it to $5.5M - same round, not two).",
+          "lead_investors": [
+            "A Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Spark Capital",
+            "Chicago Ventures",
+            "Mucker Capital"
+          ]
+        },
+        {
+          "id": "bloomnation-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-02-03",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://builtin.com/articles/promenade-raises-11m-series-b-bloomnation-hiring",
+          "note": "Evidence note: Built In (3 Feb 2021, fetched): 'Promenade announced Wednesday that it raised $11 million in a Series B round led by B. Riley Venture Capital... Promenade got its start as BloomNation, a SaaS platform for small flower businesses.' BloomNation's own careers timeline (fetched) confirms: '2021 - Series B funding: $11M, led by B. Riley Venture Capital'. JUDGEMENT CALLS: (1) the round was raised by the parent, Promenade, into which BloomNation had been grouped in 2020 - it is encoded on BloomNation's record because BloomNation is the founding business and the corpus entity, and the rebrand is flagged here and in the status fact; (2) Built In's $18.2M total raised to date is cumulative, not a round; Crunchbase News' 'just over $20M' cumulative quote conflicts with it and neither is encoded.",
+          "lead_investors": [
+            "B. Riley Venture Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011 (founded in August 2011 in Santa Monica, per the company's summary; its own careers timeline states '2011 - BloomNation was founded')",
+          "source": "https://www.bloomnation.com/join/careers/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Farbod Shoraka, Gregg Weisstein and David Daneshgar (Entrepreneur, fetched: in 2011 Shoraka 'tapped friends David Daneshgar, a professional poker player, and Gregg Weisstein, an MBA student')",
+          "source": "https://www.entrepreneur.com/starting-a-business/fed-up-with-bad-bouquets-these-friends-created-the-etsy/242520",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Santa Monica, California, United States (headquartered in Santa Monica per the company's summary, fetched; Built In describes it as an LA-based startup)",
+          "source": "https://en.wikipedia.org/wiki/BloomNation",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BloomNation marketplace and florist platform - an online marketplace connecting customers with local florists for handcrafted, hand-delivered arrangements, plus florist software (website builder, point-of-sale, email marketing, CRM) under the Promenade SaaS platform (Built In, fetched)",
+          "source": "https://builtin.com/articles/promenade-raises-11m-series-b-bloomnation-hiring",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating as part of Promenade Group: in 2020 the company formed parent company Promenade, with BloomNation powered by the Promenade SaaS Platform alongside newer verticals Dig-In and Swigg; it later launched BloomNation POS 2.0 (company careers timeline and Built In, fetched)",
+          "source": "https://www.bloomnation.com/join/careers/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $1.65M Seed (closed before the end-2012 site launch; Andreessen Horowitz-led), $5.55M Series A (closed Oct 2014, A Capital-led) and $11M Series B (3 Feb 2021, B. Riley Venture Capital-led, raised under the Promenade parent) - $18.2M in total per Built In, a cumulative figure, not a round. NOT rounds: the founders' c.$30,000 poker winnings that funded the prototype, and the non-dilutive revenue-based financing from Lighter Capital used in 2018-2020 (described on Lighter Capital's own client page, fetched in search) - debt/RBF, not an equity round. Database totals (e.g. $19.0M across 3 rounds) are excluded as round evidence. Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://builtin.com/articles/promenade-raises-11m-series-b-bloomnation-hiring",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bloomreach is a cloud-based commerce experience platform that provides AI-driven product discovery and search, content management, and customer data and marketing automation tools for retailers, brands and B2B companies. Its platform grew through the acquisitions of Hippo CMS in 2016 and Exponea in 2021. It is backed by investors including Lightspeed Venture Partners, Bain Capital Ventures and NEA.",
@@ -128794,9 +129024,152 @@
       "hq_city": "Mountain View",
       "hq_country": "United States",
       "name": "Bloomreach",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.bloomreach.com"
+      "website": "https://www.bloomreach.com",
+      "funding_rounds": [
+        {
+          "id": "bloomreach-series-a-2009",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/02/22/bloomreach/",
+          "note": "Evidence note: TechCrunch (22 Feb 2012, fetched), retrospective on the stealth period: 'Bain Capital Ventures and angels including Chris Dixon gave Raj a $5 million Series A in February 2009.' JUDGEMENT CALLS: (1) no exact February day is attested, so announced is omitted; (2) Forge/database figures of $5.28M/$5.25M for this round are database-only and EXCLUDED - the $5M figure from the fetched trade source is encoded; (3) no single lead is distinguished in the source (Bain and the angels are named together), so no lead is encoded and Bain is listed as a participant.",
+          "participants": [
+            "Bain Capital Ventures",
+            "Chris Dixon"
+          ]
+        },
+        {
+          "id": "bloomreach-series-b-2010",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 11000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/02/22/bloomreach/",
+          "note": "Evidence note: TechCrunch (22 Feb 2012, fetched): 'An $11 million series B round was secured from Bain Capital Ventures and Lightspeed Venture Partners in September 2010.' The same article states the company was backed by $16 million in total from Bain and Lightspeed at that point ($5M Series A + $11M Series B, consistent arithmetic, not a separate round). JUDGEMENT CALLS: (1) no exact September day and no lead/participant split are attested, so announced is omitted and both firms are encoded as participants with no lead; (2) Forge's $13.5M figure for this round is database-only and EXCLUDED.",
+          "participants": [
+            "Bain Capital Ventures",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "bloomreach-series-c-2012",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2012-10-18",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/bloomreach/venture-capital-funding/przjgqkrrs",
+          "note": "Evidence note: Company release carried by VC News Daily (Oct 2012, fetched): 'BloomReach, creators of big data marketing applications, today announced $25 million in Series C funding, led by New Enterprise Associates (NEA). Existing investors, including Lightspeed Venture Partners and Bain Capital Ventures, also participated in the third round, bringing BloomReach's total funding to $41 million to date.' The $41M is cumulative ($5M + $11M + $25M), not a round amount. Announced date is the 18 Oct 2012 release date attested in contemporaneous republications of the same release.",
+          "lead_investors": [
+            "New Enterprise Associates"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Bain Capital Ventures"
+          ]
+        },
+        {
+          "id": "bloomreach-series-d-2016",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2016-01-29",
+          "amount": 56000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.co.uk/news-releases/bloomreach-raises-56-million-to-personalize-the-web-566966721.html",
+          "note": "Evidence note: Company release via PR Newswire (29 Jan 2016, fetched): BloomReach 'today announced $56 million in Series D funding from top investors in marketing technology, including Bain Capital Ventures, Battery Ventures, Lightspeed Ventures, New Enterprise Associates and Salesforce Ventures.' JUDGEMENT CALLS: (1) the release names no lead investor, so none is encoded and all five named firms are participants; (2) contemporaneous coverage (CIO, fetched in search) also mentions an unnamed sovereign wealth fund in the round - it is not named in the release and is not encoded; (3) Forge's $65.51M figure for this round is database-only and EXCLUDED.",
+          "participants": [
+            "Bain Capital Ventures",
+            "Battery Ventures",
+            "Lightspeed Venture Partners",
+            "New Enterprise Associates",
+            "Salesforce Ventures"
+          ]
+        },
+        {
+          "id": "bloomreach-investment-2021",
+          "stage": "Investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2021-01-26",
+          "amount": 150000000,
+          "currency": "USD",
+          "source": "https://www.bloomreach.com/en/news/2021/bloomreach-poised-to-be-the-next-e-commerce-saas-unicorn-with-acquisition-of-exponea",
+          "note": "Evidence note: Company announcement on Bloomreach's own site (26 Jan 2021, fetched): 'Bloomreach also announced an investment of $150 million from Sixth Street Growth to fuel the ongoing growth of its digital commerce experience platform (brX)', announced alongside the acquisition of Exponea. TechCrunch's same-day report (fetched in search) confirms the $150M investment and a $900M valuation - a valuation, NOT a round size. JUDGEMENT CALLS FLAGGED: (1) neither the company release nor TechCrunch labels this round 'Series E' - that label appears only in database/secondary tables, so the round is encoded with the approved stage-less spelling 'Investment' (in STAGE_LESS_SPELLINGS; normalise_stage() maps it to Unknown, verified in this pass) rather than adopting a database stage label; (2) the Exponea acquisition announced the same day (price undisclosed) is a status fact, not a round, and no part of the $150M is treated as its price.",
+          "lead_investors": [
+            "Sixth Street Growth"
+          ]
+        },
+        {
+          "id": "bloomreach-investment-2022",
+          "stage": "Investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-02-23",
+          "amount": 175000000,
+          "currency": "USD",
+          "source": "https://www.bloomreach.com/en/news/2022/bloomreach-valuation-soars-to-usd2.2-billion-following-usd175-million-investment-led-by-goldman-sachs-asset-management",
+          "note": "Evidence note: Company announcement on Bloomreach's own site (23 Feb 2022, fetched): Bloomreach 'today announced a new investment of $175 million, more than doubling the Company's valuation in one year to $2.2 billion... led by Goldman Sachs Asset Management with participation from existing Bloomreach investors Bain Capital Ventures and Sixth Street Growth.' TechCrunch's same-day report (fetched in search) confirms the $175M, the lead and participants, and CEO Raj De Datta's $420M total-funding-to-date figure - cumulative, not a round. JUDGEMENT CALLS FLAGGED: (1) as with the 2021 investment, no fetched primary/trade source labels this round 'Series F' (that label is database-only), so the approved stage-less spelling 'Investment' (Unknown, verified) is used; (2) the $2.2B is a valuation, NOT a round size; (3) a c.$75M May 2022 extension at the same valuation reported only in secondary/database summaries was NOT fetched in a primary or trade source and is NOT encoded.",
+          "lead_investors": [
+            "Goldman Sachs Asset Management"
+          ],
+          "participants": [
+            "Bain Capital Ventures",
+            "Sixth Street Growth"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2009 (the company's Jan 2016 Series D release states 'Created in 2009, BloomReach is headquartered in Mountain View, Calif.'; a CIO report giving 2008 is not adopted)",
+          "source": "https://www.prnewswire.co.uk/news-releases/bloomreach-raises-56-million-to-personalize-the-web-566966721.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Raj De Datta (co-founder and CEO) and Ashutosh Garg (co-founder and CTO, formerly a Google chief scientist) - TechCrunch's Feb 2012 launch report and the company's releases (fetched)",
+          "source": "https://techcrunch.com/2012/02/22/bloomreach/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Mountain View, California, United States (all fetched company releases are datelined Mountain View, California)",
+          "source": "https://www.prnewswire.co.uk/news-releases/bloomreach-raises-56-million-to-personalize-the-web-566966721.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bloomreach Commerce Experience Cloud - Discovery (AI-driven search and merchandising), Content (headless CMS, built on the acquired Hippo CMS) and Engagement (CDP and marketing automation, built on the acquired Exponea), unifying customer and product data for personalised commerce experiences (company Feb 2022 release, fetched)",
+          "source": "https://www.bloomreach.com/en/news/2022/bloomreach-valuation-soars-to-usd2.2-billion-following-usd175-million-investment-led-by-goldman-sachs-asset-management",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BloomReach, Inc. (named as 'BloomReach, Inc.' in the company's own Oct 2016 Hippo acquisition announcement, fetched)",
+          "source": "https://www.bloomreach.com/en/news/2016/hippo-joins-bloomreach",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; acquired Hippo, B.V. in Oct 2016 (terms undisclosed) and Exponea in Jan 2021 (price undisclosed), and reported serving over 850 global brands in Feb 2022 (company announcements, fetched)",
+          "source": "https://www.bloomreach.com/en/news/2016/hippo-joins-bloomreach",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $5M Series A (Feb 2009), $11M Series B (Sep 2010), $25M Series C (Oct 2012), $56M Series D (Jan 2016), a $150M investment from Sixth Street Growth (Jan 2021) and a $175M investment led by Goldman Sachs Asset Management (Feb 2022) - $422M of encoded amounts; the company's own $420M total-funding-to-date figure at Feb 2022 is cumulative and close to (but not exactly) the encoded sum, the small difference reflecting rounding in the early rounds. JUDGEMENT CALLS: the 2021 and 2022 investments are encoded stage-less (Unknown) because no fetched primary/trade source calls them Series E/F - those labels are database-only and excluded. NOT encoded: a reported 2017 Georgian Partners recapitalisation and a c.$75M May 2022 extension (secondary/database summaries only, no fetched primary/trade source), a reported Oct 2022 $30M JPMorgan debt facility (database-only in fetched sources; debt in any case), and database totals up to $927M (PitchBook).",
+          "source": "https://www.bloomreach.com/en/news/2022/bloomreach-valuation-soars-to-usd2.2-billion-following-usd175-million-investment-led-by-goldman-sachs-asset-management",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bloomscape is a Detroit-based direct-to-consumer online garden centre that ships healthy, ready-to-go potted houseplants directly from greenhouses to customers' homes across the contiguous United States. It pairs plant delivery with care guidance and expert support through its Grow-How resources. Its Series B in 2020 was led by General Catalyst.",
@@ -128820,9 +129193,98 @@
       "hq_city": "Detroit",
       "hq_country": "United States",
       "name": "Bloomscape",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://bloomscape.com"
+      "website": "https://bloomscape.com",
+      "funding_rounds": [
+        {
+          "id": "bloomscape-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-08-01",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://www.revolution.com/press-release/bloomscape-the-direct-to-consumer-platform-reinventing-plant-ownership-raises-7-5m-in-series-a",
+          "note": "Evidence note: Company release via Revolution Ventures (Detroit, 1 Aug 2019, fetched): Bloomscape 'announced $7.5 million in Series A funding today. Revolution Ventures led the round with participation from Endeavor, existing investors, and category-defining consumer brand founders, including Joey Zwillinger, Jen Rubio, Kevin Hartz, Jeff Raider, Charlie Cheever, Neil Blumenthal and Dave Gilboa.' JUDGEMENT CALL: 'existing investors' are not named in the release, so no earlier discrete round is inferred or encoded from that phrase - database rows for a 2018 early-stage round and a $75K 2018 grant (PitchBook) are database-only / a grant and are EXCLUDED.",
+          "lead_investors": [
+            "Revolution Ventures"
+          ],
+          "participants": [
+            "Endeavor",
+            "Joey Zwillinger",
+            "Jen Rubio",
+            "Kevin Hartz",
+            "Jeff Raider",
+            "Charlie Cheever",
+            "Neil Blumenthal",
+            "Dave Gilboa"
+          ]
+        },
+        {
+          "id": "bloomscape-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-09-30",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/09/30/online-garden-shop-bloomscape-raises-15m-series-b-acquires-plant-care-app-vera/",
+          "note": "Evidence note: TechCrunch (30 Sep 2020, fetched): 'Bloomscape announced it's expanding its business with the addition of $15 million in Series B funding... The new round of financing was led by General Catalyst, and included participation from Annox Capital's Bob Mylod; Jeff Boyd; John Replogle; along with existing investors Revolution Ventures and Ludlow Ventures... To date, Bloomscape has raised $24 million.' The $24M is cumulative ($7.5M + $15M plus c.$1.5M of earlier money the company does not itemise), not a round amount. JUDGEMENT CALL: the Vera plant-care app acquisition announced in the same article (undisclosed sum, technology only) is a status fact, not a round.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Bob Mylod",
+            "Jeff Boyd",
+            "John Replogle",
+            "Revolution Ventures",
+            "Ludlow Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018 (launched in 2018 per TechCrunch's Sep 2020 report; some databases give 2017 - not adopted, as no fetched primary/trade source states it)",
+          "source": "https://techcrunch.com/2020/09/30/online-garden-shop-bloomscape-raises-15m-series-b-acquires-plant-care-app-vera/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Justin Mast (founder and CEO), an entrepreneur from five generations of horticulturalists (company Series A release via Revolution Ventures, fetched)",
+          "source": "https://www.revolution.com/press-release/bloomscape-the-direct-to-consumer-platform-reinventing-plant-ownership-raises-7-5m-in-series-a",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Detroit, Michigan, United States (the company's Aug 2019 release is datelined Detroit, Michigan, and describes shipping from greenhouses near Grand Rapids, Michigan)",
+          "source": "https://www.revolution.com/press-release/bloomscape-the-direct-to-consumer-platform-reinventing-plant-ownership-raises-7-5m-in-series-a",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bloomscape direct-to-consumer online plant shop - fully potted houseplants shipped directly from the greenhouse to customers' doors using proprietary packaging, with care support including the Plant Mom advice platform and the Vera by Bloomscape plant-care app (company release and TechCrunch, fetched)",
+          "source": "https://www.revolution.com/press-release/bloomscape-the-direct-to-consumer-platform-reinventing-plant-ownership-raises-7-5m-in-series-a",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; acquired the Vera plant-care app in Sep 2020 for an undisclosed sum (technology only) and planned expansion into outdoor plants and an Edible Garden Shop (TechCrunch, fetched). No institutional round has been announced since the Sep 2020 Series B in any fetched source",
+          "source": "https://techcrunch.com/2020/09/30/online-garden-shop-bloomscape-raises-15m-series-b-acquires-plant-care-app-vera/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $7.5M Series A (1 Aug 2019, led by Revolution Ventures) and $15M Series B (30 Sep 2020, led by General Catalyst) - $22.5M encoded. The company's $24M total-raised figure at the Series B is cumulative and implies c.$1.5M of earlier money that no fetched primary/trade source itemises as a discrete round, so no seed round is encoded. EXCLUDED: PitchBook database rows for a Sep 2018 early-stage round (amount undisclosed) and a Jun 2018 $75K grant - the first is database-only and the second is a grant, not a round. Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://techcrunch.com/2020/09/30/online-garden-shop-bloomscape-raises-15m-series-b-acquires-plant-care-app-vera/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BloomThat was a San Francisco on-demand flower delivery service, launched through Y Combinator in 2013, that let customers order a small curated selection of bouquets for delivery in about 90 minutes in the San Francisco Bay Area and New York, later adding next-day nationwide shipping. FTD acquired BloomThat in January 2018 and subsequently shut down its on-demand delivery service.",
@@ -128859,8 +129321,93 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "BloomThat",
-      "reviewed_at": "2026-12-07",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-31",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "bloomthat-seed-2014",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2014-02-06",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/02/06/bloomthat-funding/",
+          "note": "Evidence note: TechCrunch (6 Feb 2014, fetched): the Y Combinator-backed startup 'just picked up $2 million in seed funding. Their new backers include SV Angel, Ashton Kutcher and Guy Oseary's A-Grade Investments, Joe Montana, Reddit co-founder Alexis Ohanian and Y Combinator partner Garry Tan, Ron Rofe, Oliver Jung and Baron Davis.' JUDGEMENT CALLS: (1) no lead is named, so none is encoded; SV Angel is listed first among participants as reported; (2) TechCrunch's Jun 2015 article restates the pre-Series A raise as $2.1 million - the contemporaneous Feb 2014 figure of $2M is encoded and the $0.1M difference is treated as rounding/restatement of the same seed, not a second round; (3) Stanford GSB's case summary (fetched) says $3.6M of seed was raised over the year after YC - that aggregate may include bridge/seed extensions that no fetched trade source itemises, so it is NOT encoded as a round (see funding-note).",
+          "participants": [
+            "SV Angel",
+            "A-Grade Investments",
+            "Joe Montana",
+            "Alexis Ohanian",
+            "Garry Tan",
+            "Ron Rofe",
+            "Oliver Jung",
+            "Baron Davis"
+          ]
+        },
+        {
+          "id": "bloomthat-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-06-12",
+          "amount": 5500000,
+          "currency": "USD",
+          "source": "https://www.mediapost.com/publications/article/251858/venture-backed-e-commerce-florist-raises-6-millio.html?edition=83611",
+          "note": "Evidence note: Wall Street Journal report carried by MediaPost (12 Jun 2015, fetched): 'E-commerce florist BloomThat Inc. has raised $5.5 million in Series A funding led by Forerunner Ventures, according to co-founder and President Matthew Schwab. Also joining the round were Sherpa Ventures, Rothenberg Ventures and the company's earlier seed investors First Round Capital and Vaizra Investments.' TechCrunch (16 Jun 2015, fetched) confirms the $5.5M amount and the same investor set (Forerunner, First Round, Vaizra, Rothenberg, Sherpa). JUDGEMENT CALLS FLAGGED - CONFLICT: Stanford GSB's case summary (fetched) states BloomThat 'in December 2014, secured $4 million of Series A financing' - that figure/date conflict with the contemporaneous Jun 2015 WSJ/TechCrunch reporting of a $5.5M Series A; the contemporaneous trade reporting is adopted and the Stanford figure is treated as either a first close or an error, NOT a separate round (encoding both would double-count). Entrepreneur's recap (fetched in search) that the $5.5M brought total funding to $7.6M is consistent with $2.1M seed + $5.5M Series A.",
+          "lead_investors": [
+            "Forerunner Ventures"
+          ],
+          "participants": [
+            "First Round Capital",
+            "Vaizra Investments",
+            "Rothenberg Ventures",
+            "Sherpa Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013 (launched in 2013 out of Y Combinator's Summer 2013 batch, per TechCrunch; Entrepreneur's 'founded in 2012' for the founders' initial work is not adopted as the company founding year)",
+          "source": "https://techcrunch.com/2015/06/16/the-make-someone-happy-button/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David Bladow, Matthew Schwab and Chad Powell (named as BloomThat's founders by TechCrunch, Jun 2015, fetched)",
+          "source": "https://techcrunch.com/2015/06/16/the-make-someone-happy-button/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (described as San Francisco-based / San Francisco Bay Area in TechCrunch's Feb 2014 and Jun 2015 reports, fetched)",
+          "source": "https://techcrunch.com/2014/02/06/bloomthat-funding/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BloomThat on-demand flower delivery - a web and iOS app offering a small curated set of bouquets and gift boxes hand-delivered in about 90 minutes in the San Francisco Bay Area, later extended to same/next-day delivery (TechCrunch, fetched)",
+          "source": "https://techcrunch.com/2014/02/06/bloomthat-funding/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by FTD and shut down: FTD acquired all outstanding BloomThat shares on 15 Dec 2017 for a reported $2.5 million cash purchase price (excluding $0.7M acquired cash) per FTD's 2018 Form 10-K as summarised in the fetched post-mortem, and FTD ceased BloomThat's operations in September 2018. TechCrunch's Jan 2021 Bloom & Wild report (fetched) likewise notes FTD acquired BloomThat in 2018 (announcement timing)",
+          "source": "https://startups.rip/company/bloomthat",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $2M Seed (announced 6 Feb 2014; SV Angel, A-Grade Investments, Joe Montana, Alexis Ohanian, Garry Tan and others) and $5.5M Series A (reported 12 Jun 2015, led by Forerunner Ventures) - $7.5M encoded, consistent with the c.$7.5M-$7.6M totals in fetched coverage (cumulative figures, not rounds). FLAGGED CONFLICTS: Stanford GSB's case summary reports $3.6M of seed over the year after YC and a $4M Series A in Dec 2014 - neither is encoded separately, as both conflict with / appear to aggregate or partially report the two contemporaneously reported rounds above; the late-2015 bridge financing from existing investors mentioned by Stanford is likewise not itemised in any fetched trade source and is not encoded. The FTD acquisition is a status fact, not a round. Database total ($7.52M, CB Insights) is excluded as round evidence. Legal name was not attested in a fetched non-database source (the WSJ report's 'BloomThat Inc.' is a journalistic short form) and is omitted.",
+          "source": "https://www.mediapost.com/publications/article/251858/venture-backed-e-commerce-florist-raises-6-millio.html?edition=83611",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blooper AI is an AI platform for video pre-production and production, built for filmmakers, advertising teams and content creators. It offers tools including AI storyboarding, script breakdown, location scouting and pitch preparation in one workspace, and its current site presents it as an AI video-production tool with creative memory across projects.",
@@ -128882,9 +129429,55 @@
         }
       ],
       "name": "Blooper AI",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.ewor.com/our-startups",
-      "website": "https://blooper.ai/"
+      "website": "https://blooper.ai/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024 (EWOR's fellow bio of founder Arseniy Seroka says he founded Blooper.ai 'at the end of 2023'; directory profiles derived from Crunchbase/PitchBook list 2024 - the conflict is flagged in the research notes)",
+          "source": "https://www.ewor.com/fellows/arseniy-seroka",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Arseniy Seroka, Ivan Markov and Michel Perez (EWOR's fellow page for Seroka names the three Blooper AI founders; Seroka is co-founder and CEO)",
+          "source": "https://www.ewor.com/fellows/arseniy-seroka",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Baar, canton of Zug, Switzerland (Startuply's fetched company profile and article; the company's LinkedIn page lists New York instead - conflict flagged in the research notes)",
+          "source": "https://startuply.vc/article/blooper-wants-the-director-s-pre-production-binder-living-inside-one-browser-tab-18pcih",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blooper - an AI video production and pre-production workspace at blooper.ai: it turns a brief or script into storyboard frames, shots and clips with a persistent 'creative memory' of a team's decisions, covering storyboarding, shot lists and client feedback in one browser-based tool (company site and Startuply profile, fetched)",
+          "source": "https://blooper.ai",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and pre-seed stage; founder Arseniy Seroka is an EWOR fellow and the company also came through the Traction Fellowship; the product is live at blooper.ai in early access with a waitlist (EWOR and Startuply, fetched)",
+          "source": "https://www.ewor.com/fellows/arseniy-seroka",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Facts-only in this pass: NO discrete round is encoded. The only financing claim found is a pre-seed round recorded in 2024 with amount and lead undisclosed, attested solely by database entries (CB Insights, relayed by Startuply's profile: 'A pre-seed financing event is logged in CBInsights, but neither the round size nor a lead investor has been published'). Database-only claims are excluded as round evidence under this pass's standard, and no company release, investor announcement or trade-press report naming a Blooper round was found in fetched sources. EWOR/Traction Fellowship participation is accelerator backing, not an attested priced round. Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://startuply.vc/startup/blooper-1wjegs",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "Zug",
+      "hq_country": "Switzerland"
     },
     {
       "description": "Blox is a financial AI automation platform for real estate and rental property operators. Its software automates receivables and property-management work such as statement audits, refunds, payments, resident messaging, disputes, settlements and bank treasury, and it also offers remote assistant property-manager staffing integrated with major property-management systems.",
@@ -128906,9 +129499,76 @@
       "hq_city": "Miami",
       "hq_country": "United States",
       "name": "Blox (real estate AI)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.fika.vc/portfolio",
-      "website": "https://www.bloxbot.com/"
+      "website": "https://www.bloxbot.com/",
+      "funding_rounds": [
+        {
+          "id": "blox-pre-seed-2023",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2023-10-27",
+          "amount_text": "Undisclosed",
+          "source": "https://venturebeat.com/business/blox-launches-ai-financial-automation-for-property-operators",
+          "note": "Evidence note: Company launch release via Business Wire, carried in full by VentureBeat (27 Oct 2023, fetched): 'Blox closed pre-seed investment from Fika Ventures, Navitas Capital, and Clocktower Technology Ventures.' NO amount is stated anywhere in the fetched release, so the round renders Undisclosed, and NO lead is named - the release lists the three firms as the sources of the pre-seed investment without ranking them, so all three are encoded as participants and none as lead. JUDGEMENT CALLS: (1) PitchBook's database row relabels this deal a 'Seed Round' dated 30 Jun 2023 - database-only and contradicted by the company's own release wording ('pre-seed'), so the release's stage and Oct 2023 announcement date are encoded and the database row is excluded; (2) later backers named elsewhere (TenOneTen Ventures, SaaS Ventures, per the company's LinkedIn profile and PitchBook) are NOT added to this round - no fetched primary or trade source places them in the Oct 2023 pre-seed.",
+          "participants": [
+            "Fika Ventures",
+            "Navitas Capital",
+            "Clocktower Technology Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023 (the company's LinkedIn profile, returned by search and fetched for this pass, lists Founded 2023; the Oct 2023 launch release is consistent with a 2023 founding)",
+          "source": "https://www.linkedin.com/company/bloxbotics",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Derek Merrill (founder and CEO, per the company's Oct 2023 launch release: 'Blox is founded by real estate technology veteran, Derek Merrill, who previously founded LeaseLock'). JUDGEMENT CALL: the corpus hint of a second founder, Aaron Geisler, is NOT attested in any fetched source - no fetched page names him - so he is not encoded",
+          "source": "https://venturebeat.com/business/blox-launches-ai-financial-automation-for-property-operators",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Miami, Florida, United States (the company's LinkedIn profile lists Headquarters Miami, Florida; the Oct 2023 launch release is datelined Los Angeles, which is the wire dateline, not an HQ statement)",
+          "source": "https://www.linkedin.com/company/bloxbotics",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blox AI workforce for property management (bloxbot.com) - launched Oct 2023 as an all-in-one financial AI automation platform for rental operators (statement audit, refunds, payments, messaging, disputes, settlements and bank treasury, pre-integrated with RealPage, Yardi, Entrata, MRI and ResMan); the current site sells the evolved product: remote assistant property managers (APMs) supercharged with AI, handling collections, renewals and resident support inside the operator's existing PMS (company release and site, fetched)",
+          "source": "https://www.bloxbot.com",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blox Platforms Inc. (the operating company named in the contact block of the company's own Oct 2023 Business Wire release, carried by VentureBeat: 'Lindsey Holland, VP, Client Services, Blox Platforms Inc.')",
+          "source": "https://venturebeat.com/business/blox-launches-ai-financial-automation-for-property-operators",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; the product has pivoted from financial receivables automation (Oct 2023 launch) to an 'agentic workforce for property management' - AI computer agents plus remote APM experts working in the operator's existing software (company site, fetched)",
+          "source": "https://www.bloxbot.com",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified discrete round: a pre-seed investment of undisclosed amount closed by Oct 2023 from Fika Ventures, Navitas Capital and Clocktower Technology Ventures (company launch release via Business Wire). No amount for the pre-seed is stated in any fetched source. EXCLUDED as round evidence: PitchBook's database row calling the deal a 'Seed Round' dated 30 Jun 2023 (database-only, and its stage label contradicts the company's own release). No later discrete round (seed or Series A) is attested in any fetched primary or trade-press source; TenOneTen Ventures and SaaS Ventures appear as backers only in profile/database listings with no round, amount or date. NOTE: this is the Miami real-estate AI company at bloxbot.com - the Indian home-buying platform also named Blox (Mumbai, $12M Series A) is a different company and none of its rounds are encoded here.",
+          "source": "https://venturebeat.com/business/blox-launches-ai-financial-automation-for-property-operators",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "bloXroute Labs operates a Blockchain Distribution Network (BDN), a globally distributed relay network that propagates blocks and transactions faster to improve blockchain scalability and give DeFi traders low-latency data and transaction submission. It is backed by investors including Pantera Capital, Coinbase Ventures and SoftBank.",
@@ -128959,9 +129619,79 @@
       ],
       "hq_country": "United States",
       "name": "bloXroute",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://bloxroute.com"
+      "website": "https://bloxroute.com",
+      "funding_rounds": [
+        {
+          "id": "bloxroute-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-04-12",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.crowdfundinsider.com/2022/04/189665-defi-bloxroute-finalizes-70m-series-b-round-led-by-softbank-vision-fund-2/",
+          "note": "Evidence note: Crowdfund Insider (12 Apr 2022, fetched), reporting the company's announcement: bloXroute 'has completed a $70 million Series B funding campaign led by SoftBank Vision Fund 2 with participation from Blindspot, Dragonfly, Flow Traders, Flybridge, GSR, Jane Street, Lightspeed, ParaFi Capital and Rockaway Blockchain Fund'; as part of the round a SoftBank Investment Advisers director joined the board. The company's counsel Morgan Lewis confirmed in its own release (14 Apr 2022, fetched) that it 'represented bloXroute Labs in its recent $70 million Series B financing'. TOKEN-SALE ANALYSIS (explicit, per instructions): this 2022 round is framed by every fetched source as a company equity Series B sold by bloXroute Labs itself to venture investors - no token, SAFT or foundation element - so it IS encoded. The earlier May 2019 SAFT closing is a token financing and is EXCLUDED (see the funding-note). JUDGEMENT CALLS: (1) the announced date encoded is Crowdfund Insider's 12 Apr 2022 publication date (the company's announcement day; Morgan Lewis's release followed on 14 Apr); (2) the $410M post-money valuation in database coverage is a valuation, NOT a round size, and is not encoded; (3) the $90.6M cumulative total in database coverage is not a round.",
+          "lead_investors": [
+            "SoftBank Vision Fund 2"
+          ],
+          "participants": [
+            "Blindspot",
+            "Dragonfly",
+            "Flow Traders",
+            "Flybridge",
+            "GSR",
+            "Jane Street",
+            "Lightspeed Venture Partners",
+            "ParaFi Capital",
+            "Rockaway Blockchain Fund"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (FalconX's Jul 2026 acquisition release and Northwestern's INVO both state 'Founded in 2017'; some secondary sources give 2018, the year of Klarman's dissertation and the BDN's early tests - the conflict is flagged in the research notes and 2017 is encoded on the acquirer/university sources)",
+          "source": "https://www.falconx.io/newsroom/falconx-acquires-bloxroute-to-accelerate-the-future-of-onchain-capital-markets",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Uri Klarman (co-founder and CEO), Aleksandar Kuzmanovic (co-founder and Chief Architect, Northwestern computer science professor) and Eyal Markovich (co-founder and COO) - Northwestern Engineering's company profile (fetched) names all three in those roles",
+          "source": "https://www.mccormick.northwestern.edu/computer-science/news-events/news/articles/2020/blockchain-breakthrough.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Evanston / Chicago, Illinois, United States (Northwestern Engineering, fetched, describes 'the Evanston-based start-up' with offices in Evanston and Tel Aviv; the Series B coverage describes the company as headquartered in Chicago)",
+          "source": "https://www.mccormick.northwestern.edu/computer-science/news-events/news/articles/2020/blockchain-breakthrough.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blockchain Distribution Network (BDN) - a global relay network ('CDN for blockchains') that propagates blocks and transactions faster than native peer-to-peer gossip, giving DeFi traders, validators, builders and exchanges faster mempool data and transaction submission across major chains (company Series B coverage and FalconX release, fetched)",
+          "source": "https://www.falconx.io/newsroom/falconx-acquires-bloxroute-to-accelerate-the-future-of-onchain-capital-markets",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired: FalconX announced on 15 Jul 2026 that it has acquired bloXroute to extend its institutional trading platform into onchain capital markets; terms were not disclosed (FalconX release, fetched). Before the acquisition it was a private, venture-backed company",
+          "source": "https://www.falconx.io/newsroom/falconx-acquires-bloxroute-to-accelerate-the-future-of-onchain-capital-markets",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified discrete EQUITY round: the $70M Series B (Apr 2022, SoftBank Vision Fund 2-led). TOKEN-SALE ANALYSIS (explicit): the earlier financing was a TOKEN raise, not equity - the company's own 9 May 2019 announcement (via Ohio Bitcoin; reported by crypto.news, fetched) announced 'the closing of our Simple Agreement for Future Tokens (SAFT) with participation from Pantera, Coinbase Ventures, Fenbushi, and others... Including seed investments, bloXroute has raised over $10M to date.' The SAFT sold rights to future BLXR tokens, so no 2019 round is encoded (and the $10M is a cumulative total, never a round size); the seed investments inside it are not itemised as a discrete equity round in any fetched primary source, so no seed is encoded either. EXCLUDED as database-only: the Jul 2021 c.$9M round and the $90.6M cumulative total. Legal name not attested beyond 'bloXroute Labs' and omitted.",
+          "source": "https://crypto.news/bloxroute-raises-10-million-in-series-b-round/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blue Bottle Coffee is a specialty coffee roaster and cafe retailer known for freshly roasted, sustainably sourced coffee served in its cafes and sold by subscription. Founded in Oakland, California, it grew from a small roastery into an international cafe chain; Nestlé acquired a majority stake in 2017 and it continues to operate as a standalone brand.",
@@ -128977,9 +129707,122 @@
       "hq_city": "Oakland",
       "hq_country": "United States",
       "name": "Blue Bottle Coffee",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://slow.co/portfolio",
-      "website": "https://bluebottlecoffee.com"
+      "website": "https://bluebottlecoffee.com",
+      "funding_rounds": [
+        {
+          "id": "blue-bottle-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-10-15",
+          "amount_text": "Approximately $20 million",
+          "source": "https://techcrunch.com/2012/10/15/hipster-coffee-lovers-rejoice-blue-bottle-coffee-raises-20m/",
+          "note": "Evidence note: TechCrunch (15 Oct 2012, fetched): 'According to a SEC filing, Blue Bottle Coffee has raised close to $20M. Along with founder James Freeman, people listed in the filing include Index Ventures' Mike Volpi, True Ventures' Tony Conrad, and serial entrepreneur Bryan Meehan... UPDATE: We have confirmed that Index Ventures and True Ventures have both invested, with True Ventures leading the round.' JUDGEMENT CALLS FLAGGED: (1) AMOUNT - the SEC Form D behind the coverage put the equity financing at just under $20M (Venture Capital Journal, via Private Equity International: 'just under $20 million in equity financing, according to a recent SEC filing'; NYT reporting put the Meehan group's price at more than $19.6M), so the amount is encoded as amount_text 'Approximately $20 million' rather than a false-precision figure; database tables give $19.8M (excluded as round evidence). (2) STAGE LABEL - no fetched contemporaneous trade source prints the words 'Series A' for this round; the label is adopted as a JUDGEMENT CALL because database tables uniformly call it Series A and TechCrunch's Jan 2014 report expressly calls the NEXT round the company's 'series B investment', which fixes the sequence. (3) SECONDARY ELEMENT - contemporaneous coverage (Daily Coffee News: 'Blue Bottle Changes Ownership with $20 Million Investment'; NYT via Sprudge) reports the investor group led by Bryan Meehan took a controlling stake and Meehan became president/CEO, with prior backer Kohlberg Ventures exiting - so part of the 2012 transaction was an ownership change, not purely primary capital; the round is nonetheless encoded once, as the SEC-filed equity financing the trade press reported, with this caveat. (4) Kohlberg Ventures' earlier (2008) undisclosed investment, mentioned by TechCrunch, has no amount, stage or filing and is NOT encoded.",
+          "lead_investors": [
+            "True Ventures"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Bryan Meehan"
+          ]
+        },
+        {
+          "id": "blue-bottle-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-01-29",
+          "amount": 25750000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/01/29/coffee/",
+          "note": "Evidence note: TechCrunch (29 Jan 2014, fetched): Blue Bottle 'announced its $25.7 million series B investment... The investment was led by Morgan Stanley Investment Management, according to a source', with former investors Index Ventures, Google Ventures and True Ventures joined by Kevin Systrom, Evan Williams, Chris Sacca, Matt Mullenweg, Caterina Fake, Joanne Wilson and Lars Dalgaard. VentureBeat's same-day report (fetched) gives the exact figure used here: 'a $25.75 million round led by Morgan Stanley Investment Management', and adds Tony Hawk among the angels. JUDGEMENT CALLS: (1) the amount encoded is VentureBeat's precise $25.75M over TechCrunch's rounded $25.7M - the same round, not two; (2) the cumulative 'roughly $45 million altogether' in coverage is a total, not a round amount.",
+          "lead_investors": [
+            "Morgan Stanley Investment Management"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Google Ventures",
+            "True Ventures",
+            "Kevin Systrom",
+            "Evan Williams",
+            "Chris Sacca",
+            "Matt Mullenweg",
+            "Caterina Fake",
+            "Joanne Wilson",
+            "Lars Dalgaard",
+            "Tony Hawk"
+          ]
+        },
+        {
+          "id": "blue-bottle-series-c-2015",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2015-06-04",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.indexventures.com/perspectives/blue-bottle-coffee-raises-70-million/",
+          "note": "Evidence note: Index Ventures' own announcement post (5 Jun 2015, fetched), reporting the Financial Times: 'The Oakland, California-based company revealed Thursday it was raising a new $70 million round of funding, led by Fidelity Management and Research. Previous investors Index Ventures, True Ventures, and Google Ventures also participated in the round.' JUDGEMENT CALLS FLAGGED: (1) AMOUNT CONFLICT - contemporaneous FT/Index reporting says $70M, which is encoded; later coverage (The Street, Sep 2017, fetched: 'a $75 million Series C round led by Fidelity Investments'; TechCrunch, Sep 2016) says $75M, and database tables give $74.96M - the $75M figure appears to fold in a further c.$5M the company planned to raise from independent investors alongside the round, so it is NOT adopted and the database figure is excluded as round evidence. (2) STAGE LABEL - the 'Series C' letter rests on The Street's fetched retrospective and uniform database labels; the contemporaneous FT/Index sources call it only 'a new $70 million round' - flagged as a judgement call, consistent with the attested Series A (2012) / Series B (2014) sequence. (3) Index's post contains an obvious typo ('In total, the company has raised $45.7 million' - the pre-round cumulative) which is not used. (4) The announced date encoded is Thursday 4 Jun 2015, the reveal date in the FT report Index reproduces.",
+          "lead_investors": [
+            "Fidelity Management and Research"
+          ],
+          "participants": [
+            "Index Ventures",
+            "True Ventures",
+            "Google Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2002 (The Street's Sep 2017 report, fetched, describes Blue Bottle's '15-year history' at the Nestlé acquisition; Nestlé's own release likewise says 'Over the last 15 years, Blue Bottle Coffee has achieved iconic status')",
+          "source": "https://www.thestreet.com/markets/nestle-buys-blue-bottle-coffee-14306287",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "James Freeman (founder; a former clarinetist who started Blue Bottle in Oakland in 2002 and remained Chief Product Officer after the Nestlé acquisition, per Nestlé's release)",
+          "source": "https://www.nestle.com/asset-library/Documents/Media/press-release/2017-September/blue-bottle-coffee-en.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Oakland, California, United States (Nestlé's acquisition release, fetched: 'Blue Bottle Coffee, a high-end speciality coffee roaster and retailer based in Oakland, California'; VentureBeat's 2014 report likewise: 'Blue Bottle is based in Oakland, Calif.')",
+          "source": "https://www.nestle.com/asset-library/Documents/Media/press-release/2017-September/blue-bottle-coffee-en.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blue Bottle Coffee specialty coffee roaster and café chain - cafes serving coffee roasted in small batches on vintage machines and sold within 48 hours of roasting, plus packaged beans, ready-to-drink coffee and subscriptions, across the US and Japan (Nestlé release and VentureBeat, fetched)",
+          "source": "https://www.nestle.com/asset-library/Documents/Media/press-release/2017-September/blue-bottle-coffee-en.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blue Bottle Coffee Inc. (The Street's Sep 2017 report, fetched: 'Nestle SA announced Thursday, Sept. 14, that it has acquired a majority stake in coffee chain Blue Bottle Coffee Inc.')",
+          "source": "https://www.thestreet.com/markets/nestle-buys-blue-bottle-coffee-14306287",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Majority-owned by Nestlé since 14 Sep 2017: Nestlé's release (fetched) announced it 'has acquired a majority stake in Blue Bottle Coffee', with Blue Bottle continuing to operate as a stand-alone entity, Bryan Meehan remaining CEO, founder James Freeman as Chief Product Officer, and management and employees retaining a minority stake (reported as 68% / 32%). This is an acquisition/secondary event, NOT a funding round, and no round is encoded for it",
+          "source": "https://www.nestle.com/asset-library/Documents/Media/press-release/2017-September/blue-bottle-coffee-en.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: an approximately $20M Series A (Oct 2012, True Ventures-led, per an SEC Form D reported by TechCrunch - see the round note for the amount, stage-label and controlling-stake caveats), a $25.75M Series B (29 Jan 2014, led by Morgan Stanley Investment Management) and a $70M Series C (Jun 2015, led by Fidelity Management and Research; later $75M retellings not adopted - see the round note). Cumulative venture totals in coverage (c.$45M after the Series B; c.$121M by Sep 2017 per The Street) are totals, not rounds. NOT rounds: Kohlberg Ventures' earlier undisclosed investment (no amount/stage/filing attested) and Nestlé's Sep 2017 majority-stake acquisition (an acquisition/secondary event - status only). Database round tables (e.g. $19.8M / $74.96M figures) are excluded as round evidence.",
+          "source": "https://www.thestreet.com/markets/nestle-buys-blue-bottle-coffee-14306287",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blue J is a generative AI tax research and advisory platform for tax and legal professionals, originally built on predictive analytics over case law. Spun out of the University of Toronto, its platform delivers sourced, verifiable answers to complex tax questions across US federal, state and local, Canadian and UK tax law.",
@@ -129022,9 +129865,171 @@
       "hq_city": "Toronto",
       "hq_country": "Canada",
       "name": "Blue J",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.bluej.com/"
+      "website": "https://www.bluej.com/",
+      "funding_rounds": [
+        {
+          "id": "blue-j-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://utest.to/2018/12/17/blue-j-legal-raises-9-3-million/",
+          "note": "Evidence note: University of Toronto UTEST (17 Dec 2018, fetched), in its Series A report: 'Mistral made an undisclosed investment [in] Blue J Legal in May 2017, though at the time the firm said it would make seed investments of $500,000.' JUDGEMENT CALLS FLAGGED: (1) the amount is undisclosed in the source and renders Undisclosed - the $500,000 figure is Mistral's generic seed-cheque policy as reported at the time, NOT an attested Blue J amount, so no amount is encoded (database rows giving a $380K seed are database-only and excluded); (2) the 'Seed' stage label is an inference from the source's framing of the investment as one of Mistral's seed investments - the source does not print a round name for Blue J itself; (3) no exact announcement day is attested (May 2017 only), so announced is omitted.",
+          "participants": [
+            "Mistral Venture Partners"
+          ]
+        },
+        {
+          "id": "blue-j-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2018-11-29",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.osler.com/en/about-us/representative-work/blue-j-legal/",
+          "note": "Evidence note: Osler, Hoskin & Harcourt LLP (the company's counsel; fetched): 'On November 29, 2018, Blue J Legal Inc. completed a US$7 million Series A financing round led by Relay Ventures, with participation from Silicon Valley-based LDV Partners, Mistral Venture Partners and BDC Capital.' University of Toronto News (29 Nov 2018, fetched) confirms the US$7M raise and the same investor set; UTEST (fetched) gives the Canadian-dollar equivalent, C$9.3 million. JUDGEMENT CALL: the amount is encoded in USD as counsel states it (US$7M), not the C$9.3M equivalent.",
+          "lead_investors": [
+            "Relay Ventures"
+          ],
+          "participants": [
+            "LDV Partners",
+            "Mistral Venture Partners",
+            "BDC Capital"
+          ]
+        },
+        {
+          "id": "blue-j-debt-2020",
+          "stage": "Debt",
+          "stage_normalised": "Debt",
+          "announced_on": "2020-04-14",
+          "amount": 2000000,
+          "currency": "CAD",
+          "source": "https://www.businesswire.com/news/home/20200414005061/en/CIBC-Innovation-Banking-Provides-Blue-J-Legal-with-%242-Million-Growth-Financing",
+          "note": "Evidence note: CIBC Innovation Banking release via Business Wire (14 Apr 2020, fetched): 'CIBC Innovation Banking is pleased to announce a $2 million growth capital financing for Toronto-based Blue J Legal.' JUDGEMENT CALLS FLAGGED: (1) this is a DEBT / growth-capital financing from a bank lender, not an equity round - it is encoded as a discrete Debt financing (stage 'Debt', normalising to Debt) because it is a discrete, dated, amount-attested financing event in a primary source; it is not equity and adds nothing to the equity round sequence (the next equity round is the 2021 Series B). (2) CURRENCY - the release prints '$2 million' without a currency marker; it is encoded in CAD because the lender is a Canadian bank's innovation-banking arm, the borrower is a Toronto company, and secondary records of the same release give C$2 million - flagged as an inference. (3) CIBC Innovation Banking is encoded as lead in its capacity as sole lender.",
+          "lead_investors": [
+            "CIBC Innovation Banking"
+          ]
+        },
+        {
+          "id": "blue-j-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-08-10",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://www.osler.com/en/about-us/representative-work/blue-j-legal-en/",
+          "note": "Evidence note: Osler, Hoskin & Harcourt LLP (the company's counsel; fetched): 'On August 10, 2021, Blue J announced it had completed its US$9 million Series B financing round led by Generation Ventures and including participation from Relay Ventures, Mistral Venture Partners and LDV Partners.' The company's own Business Wire release of the same date (carried in search results) confirms the US$9M Series B, the Generation Ventures lead and the same participants, and notes Geoff Beattie of Generation Ventures joined the board.",
+          "lead_investors": [
+            "Generation Ventures"
+          ],
+          "participants": [
+            "Relay Ventures",
+            "Mistral Venture Partners",
+            "LDV Partners"
+          ]
+        },
+        {
+          "id": "blue-j-series-c-2024",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2024-12-17",
+          "amount_text": "Undisclosed",
+          "source": "https://www.bluej.com/blog/blue-j-secures-series-c-investment-from-ten-coves",
+          "note": "Evidence note: Company release via Business Wire (17 Dec 2024), reproduced on Blue J's own blog (fetched): 'Blue J... announced its Series C funding round led by Ten Coves Capital, a growth equity firm specializing in financial technology', with Ten Coves managing partner Dan Kittredge joining Blue J's board. NO amount is disclosed in the release, so the round renders Undisclosed. JUDGEMENT CALLS: (1) a $6.8M Series C figure in database coverage (Caplight) is database-only and is NOT adopted - the company's own release discloses no size; (2) no other participants are named in the fetched release, so none are encoded.",
+          "lead_investors": [
+            "Ten Coves Capital"
+          ]
+        },
+        {
+          "id": "blue-j-series-d-2025",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2025-08-04",
+          "amount": 122000000,
+          "currency": "USD",
+          "source": "https://www.bluej.com/blog/blue-j-announces-122m-series-d-financing-led-by-oak-hc-ft-and-sapphire-ventures",
+          "note": "Evidence note: Company announcement on Blue J's own site (Toronto, 4 Aug 2025, fetched): 'Blue J... today announced it has raised $122 million in U.S. dollars in a Series D funding round led by Oak HC/FT and Sapphire Ventures, with participation from Intrepid Growth Partners, and previous investors Ten Coves Capital and CPA.com.' The release notes the round came seven months after the Dec 2024 Series C. JUDGEMENT CALL: the >US$300M valuation reported in Globe and Mail coverage of the round is a valuation, NOT a round size, and is not encoded.",
+          "lead_investors": [
+            "Oak HC/FT",
+            "Sapphire Ventures"
+          ],
+          "participants": [
+            "Intrepid Growth Partners",
+            "Ten Coves Capital",
+            "CPA.com"
+          ]
+        },
+        {
+          "id": "blue-j-series-e-2026",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2026-11-10",
+          "amount": 176000000,
+          "currency": "USD",
+          "source": "https://www.bluej.com/blog/blue-j-announces-series-e-funding",
+          "note": "Evidence note: Company announcement on Blue J's own site (Toronto, 10 Nov 2026, fetched): 'Blue J... today announced it has raised US$176 million in Series E capital led by JMI Equity... Existing investors Oak HC/FT and Sapphire Ventures also participated in the round, along with Intrepid Growth Partners. The round values the company at more than US$700 million (more than C$1 billion).' JUDGEMENT CALLS FLAGGED: (1) SECONDARY COMPONENT - the $176M is the company's announced round size and is encoded in full, but it is NOT all primary capital: CEO Benjamin Alarie told BetaKit the round includes a secondary component buying out long-standing holders and some long-term employees (split undisclosed by the company); the Globe and Mail reported (via Canadian Lawyer, fetched in search results) roughly US$80M of new primary capital and nearly US$100M of secondary purchases. The split rests on unnamed-source reporting, so the announced $176M total is encoded once with this caveat rather than split. (2) The >US$700M figure is the round's valuation, NOT a round size.",
+          "lead_investors": [
+            "JMI Equity"
+          ],
+          "participants": [
+            "Oak HC/FT",
+            "Sapphire Ventures",
+            "Intrepid Growth Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2015 (stated in the company's own Series D and Series E announcements and in CIBC Innovation Banking's Apr 2020 release: 'Founded in 2015, Blue J utilizes machine learning algorithms...')",
+          "source": "https://www.businesswire.com/news/home/20200414005061/en/CIBC-Innovation-Banking-Provides-Blue-J-Legal-with-%242-Million-Growth-Financing",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Benjamin Alarie (co-founder and CEO), Anthony Niblett, Albert Yoon and Brett Janssen - University of Toronto News (29 Nov 2018, fetched): 'Alarie co-founded Blue J in 2015 alongside fellow Faculty of Law members Albert Yoon and Anthony Niblett, as well as former IBM enterprise software developer Brett Janssen'",
+          "source": "https://www.utoronto.ca/news/u-t-startup-blue-j-legal-raises-us7-million-plans-cross-border-expansion",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Toronto, Ontario, Canada (the company's releases are datelined Toronto and its counsel describes it as Toronto-based; the Series A release via U of T News calls it 'a University of Toronto legal startup')",
+          "source": "https://www.osler.com/en/about-us/representative-work/blue-j-legal/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blue J generative AI tax research and advisory platform (bluej.com) - conversational, source-cited answers to complex tax questions across US federal, state and local (SALT), Canadian and UK tax law, built on a curated library of authoritative sources (Tax Notes, regulations, caselaw, rulings and commentary); launched as a machine-learning court-outcome prediction tool (Tax Foresight) and relaunched on large language models in Aug 2023, with the agentic 'Workflows' product announced alongside the Series E (company releases, fetched)",
+          "source": "https://www.bluej.com/blog/blue-j-announces-122m-series-d-financing-led-by-oak-hc-ft-and-sapphire-ventures",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blue J Legal Inc. (named in counsel Osler's Series A record, fetched: 'Blue J Legal Inc. completed a US$7 million Series A financing round'; the company formerly traded as Blue J Legal and now brands as Blue J)",
+          "source": "https://www.osler.com/en/about-us/representative-work/blue-j-legal/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; at the Nov 2026 Series E the company reported more than 45,000 tax professionals at over 6,500 organizations using the platform, ARR up 165% in the 15 months after the Series D, and a valuation above US$700M (company announcement, fetched)",
+          "source": "https://www.bluej.com/blog/blue-j-announces-series-e-funding",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified financings: an undisclosed Mistral seed investment (May 2017, per U of T's UTEST - see the round note for the stage-label judgement call), a US$7M Series A (29 Nov 2018, Relay Ventures-led), a $2M CIBC Innovation Banking growth-capital DEBT financing (14 Apr 2020, encoded as Debt in CAD - see the round note), a US$9M Series B (10 Aug 2021, Generation Ventures-led), a Series C of undisclosed amount (17 Dec 2024, Ten Coves Capital-led; a $6.8M database figure is excluded), a US$122M Series D (4 Aug 2025, co-led by Oak HC/FT and Sapphire Ventures) and a US$176M Series E (10 Nov 2026, JMI Equity-led, including an undisclosed secondary component - see the round note). Valuations (>US$300M at the Series D, >US$700M at the Series E) are never round sizes. The Feb 2025 sale of the Blue J Diagramming business to StructureFlow is a divestment, not a round. Disclosed equity rounds total US$314M, a cumulative figure, not a round.",
+          "source": "https://www.bluej.com/blog/blue-j-announces-series-e-funding",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blue Nile is an online jewellery retailer, described as the original online jeweller, selling diamonds, engagement rings and fine jewellery direct to consumers with a build-your-own-ring tool. It went public in 2004, was taken private by Bain Capital Private Equity and Bow Street in 2017, and was acquired by Signet Jewelers in 2022, under which the brand continues to trade.",
@@ -129048,9 +130053,107 @@
       ],
       "hq_country": "United States",
       "name": "Blue Nile",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.bluenile.com"
+      "website": "https://www.bluenile.com",
+      "funding_rounds": [
+        {
+          "id": "blue-nile-series-a",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 5989000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "note": "Evidence note: SEC Form S-1/A filed 19 Apr 2004 (fetched), Note 6 (Mandatorily Redeemable Convertible Preferred Stock): at 31 Dec 2000 Blue Nile had 2,667 thousand Series A shares outstanding with a carrying Amount of $5,989 thousand and a $6,000 thousand liquidation preference; the series was therefore issued before the end of 2000. JUDGEMENT CALLS: (1) the amount encoded is the S-1 carrying Amount ($5,989,000), not the liquidation preference; (2) no exact issuance date is itemised in the fetched filing, so announced is omitted; (3) the 2004 IPO is a listing event, NOT a round, and is not encoded."
+        },
+        {
+          "id": "blue-nile-series-b",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 4508000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "note": "Evidence note: SEC Form S-1/A filed 19 Apr 2004 (fetched), Note 6: at 31 Dec 2000 Blue Nile had 1,326 thousand Series B shares outstanding with a carrying Amount of $4,508 thousand and a $4,510 thousand liquidation preference. JUDGEMENT CALLS: amount is the S-1 carrying Amount; no exact issuance date is itemised, so announced is omitted; warrants to purchase Series B shares issued with 1999 capital leases are not a separate round."
+        },
+        {
+          "id": "blue-nile-series-c",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount": 26023000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "note": "Evidence note: SEC Form S-1/A filed 19 Apr 2004 (fetched), Note 6: at 31 Dec 2000 Blue Nile had 1,560 thousand Series C shares outstanding with a carrying Amount of $26,023 thousand and a $26,045 thousand liquidation preference. JUDGEMENT CALLS: amount is the S-1 carrying Amount; no exact issuance date is itemised, so announced is omitted."
+        },
+        {
+          "id": "blue-nile-series-d",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "amount": 14050000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "note": "Evidence note: SEC Form S-1/A filed 19 Apr 2004 (fetched), Note 6: at 31 Dec 2000 Blue Nile had 772 thousand Series D shares outstanding with a carrying Amount of $14,050 thousand, equal to its $14,050 thousand liquidation preference. JUDGEMENT CALLS: amount is the S-1 carrying Amount; no exact issuance date is itemised, so announced is omitted."
+        },
+        {
+          "id": "blue-nile-series-e-2001",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "amount": 6645000,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "note": "Evidence note: SEC Form S-1/A filed 19 Apr 2004 (fetched): MD&A states net proceeds of $6.6 million from 'the sale of our Series E convertible preferred stock in June 2001', and Note 6's roll-forward shows 'Issuance of Series E mandatorily redeemable convertible preferred stock, net' of 3,534 thousand shares for $6,645 thousand between the 31 Dec 2000 and 31 Dec 2001 balances. JUDGEMENT CALLS: (1) amount encoded is the Note 6 net issuance figure $6,645,000; a further $270 thousand of Series E in 2003 was a conversion of debt, not a cash sale, and is not added; (2) only June 2001 is attested, no exact day, so announced is omitted."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "1999 (incorporated in Delaware on 18 March 1999 as RockShop.com, Inc., per its 2004 SEC S-1/A; the Blue Nile brand was launched in November 1999)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Mark C. Vadon (named Chief Executive Officer in the 2004 S-1/A; the S-1/A fetched in this pass does not use the word founder for any individual, so no broader founder list is encoded)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Seattle, Washington, United States (principal executive offices at 705 Fifth Avenue S, Suite 900, Seattle, WA 98104 in the 2004 S-1/A)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blue Nile online diamond and fine-jewellery retail - the bluenile.com website showcasing over 30,000 independently certified diamonds and more than 1,000 styles of fine jewellery including rings, wedding bands, earrings, necklaces, pendants, bracelets and watches (2004 S-1/A)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blue Nile, Inc. (Delaware corporation; exact registrant name in the 2004 S-1/A)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired: a wholly-owned Signet Jewelers subsidiary since 2022 - Signet's SEC Form 8-K (5 Aug 2022 agreement, fetched) provides for Sterling Jewelers to purchase all outstanding Blue Nile shares for $360 million Closing Cash Proceeds in cash, following the 2017 take-private by Bain Capital Private Equity and Bow Street (status events, not rounds)",
+          "source": "https://www.sec.gov/Archives/edgar/data/832988/000083298822000175/sig-20220805.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified pre-IPO rounds are the five preferred-stock series itemised in the 2004 S-1/A Note 6: Series A $5,989,000, Series B $4,508,000, Series C $26,023,000 and Series D $14,050,000 (all outstanding at 31 Dec 2000) and Series E $6,645,000 net (sold June 2001) - $57,215,000 in total carrying amount at 31 Dec 2002, a cumulative figure, not a round. NOT rounds: the 2004 IPO (listing event; c.$32.4M estimated net proceeds to the company per the S-1/A), the 2017 Bain Capital/Bow Street take-private and the 2022 Signet acquisition (both status). No investor names are itemised for the series in the fetched filing, so no leads/participants are encoded.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1091171/000089161804000878/v97093a1sv1za.htm",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blue Vision Labs built a city-scale augmented reality cloud platform using computer vision to create precise 3D street-level maps and shared, persistent, multi-user AR experiences localised to within centimetres. The London startup was acquired by Lyft in October 2018 and its team became the London hub of Lyft's Level 5 self-driving division.",
@@ -129070,8 +130173,78 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Blue Vision Labs",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.gv.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "blue-vision-labs-seed-2016",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2018/10/30/lyft-gains-blue-vision-in-acquisition-deal/",
+          "note": "Evidence note: Global Corporate Venturing (30 Oct 2018, fetched): 'Accel, Horizons and SV had previously supplied $2.5m in seed funding in 2016.' JUDGEMENT CALLS: (1) amount is $2.5M as that trade source states it; a PitchBook database row showing $2.58M is database-only and EXCLUDED; (2) no exact date in 2016 is attested, so announced is omitted; (3) the three suppliers are encoded as participants, no lead is named.",
+          "participants": [
+            "Accel",
+            "Horizons Ventures",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "blue-vision-labs-series-a-2018",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 14500000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2018/10/30/lyft-gains-blue-vision-in-acquisition-deal/",
+          "note": "Evidence note: Global Corporate Venturing (30 Oct 2018, fetched): 'Blue Vision emerged from stealth in March this year with $14.5m from a series A round led by GV... The series A round included venture capital firms Accel, Horizons Ventures and SV Angel as well as several unnamed backers.' SiliconANGLE (23 Oct 2018, fetched) corroborates that Blue Vision 'exited stealth mode a mere five months ago with $14.5 million in funding'. JUDGEMENT CALL: no exact March 2018 announcement day is attested in a fetched source, so announced is omitted.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Accel",
+            "Horizons Ventures",
+            "SV Angel"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016 (Crunchbase News, fetched: 'Blue Vision Labs was founded in 2016'; Global Corporate Venturing's 'Founded in 2011' line is not adopted - it conflicts with the 2016 seed and stealth history in the same article and with Crunchbase News)",
+          "source": "https://news.crunchbase.com/venture/lyft-acquires-blue-vision-labs-to-elevate-its-moves-in-self-driving/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (London-based startup, per SiliconANGLE and Crunchbase News, both fetched)",
+          "source": "https://news.crunchbase.com/venture/lyft-acquires-blue-vision-labs-to-elevate-its-moves-in-self-driving/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "City-scale augmented-reality platform - technology combining highly precise 3D street-level mapping captured through smartphones with interactive augmented-reality maps that enable multiple users to track each other in real time (Global Corporate Venturing, fetched; SiliconANGLE, fetched, describes the same camera-footage mapping engine)",
+          "source": "https://globalventuring.com/blog/2018/10/30/lyft-gains-blue-vision-in-acquisition-deal/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Lyft in October 2018 (announced 23 Oct 2018) for a reported c.$72 million plus up to $30 million on milestones, per TechCrunch reporting carried by SiliconANGLE and Global Corporate Venturing; Blue Vision became the UK hub of Lyft's Level 5 self-driving division. Acquisition is status, not a round.",
+          "source": "https://globalventuring.com/blog/2018/10/30/lyft-gains-blue-vision-in-acquisition-deal/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $2.5M Seed in 2016 (Accel, Horizons Ventures, SV Angel) and $14.5M Series A in March 2018 led by GV with Accel, Horizons Ventures and SV Angel - $17M in total, a cumulative figure matching the $17M total reported at the Lyft acquisition, not a separate round. EXCLUDED: PitchBook database rows ($2.58M seed, $17.1M total, a Jun 2018 accelerator deal) - database-only. The reported $72M Lyft acquisition price is not a round. Founders and legal name were not attested in a fetched non-database source in this pass and are omitted.",
+          "source": "https://globalventuring.com/blog/2018/10/30/lyft-gains-blue-vision-in-acquisition-deal/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Boston-based maritime autonomy and shipbuilding company designing and building large, fully autonomous uncrewed ships for the U.S. Navy and commercial maritime customers. Its first platform is the Liberty Class, a roughly 190-foot medium uncrewed surface vessel built for months-long open-ocean missions, integrating an in-house full-stack autonomy suite with a purpose-built hull rather than retrofitting a crewed ship.",
@@ -129126,9 +130299,95 @@
       "hq_city": "Boston",
       "hq_country": "United States",
       "name": "Blue Water Autonomy",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://blw.ai"
+      "website": "https://blw.ai",
+      "funding_rounds": [
+        {
+          "id": "blue-water-autonomy-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-04-11",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/04/11/blue-water-autonomy-comes-out-of-stealth-promising-autonomous-naval-ships/",
+          "note": "Evidence note: TechCrunch (11 Apr 2025, fetched): 'The Boston, Massachusetts-based company has raised a $14 million seed round from Eclipse, Riot, and Impatient Ventures.' The company's own release via Naval News (11 Apr 2025, fetched) confirms it 'announced $14M in seed funding from Eclipse, Riot, and Impatient Ventures' on emerging from stealth that day. No single lead is named, so all three are encoded as participants.",
+          "participants": [
+            "Eclipse",
+            "Riot",
+            "Impatient Ventures"
+          ]
+        },
+        {
+          "id": "blue-water-autonomy-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-08-26",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.vcaonline.com/news/2025082602/blue-water-autonomy-announces-50-million-series-a-led-by-gv-to-strengthen-u-s-maritime-power-with-autonomous-unmanned-ships/",
+          "note": "Evidence note: Company release reproduced by VC Access Online (Boston, 26 Aug 2025, fetched): Blue Water Autonomy 'announced today $50 million in Series A funding led by GV. All existing investors, Eclipse, Riot, and Impatient Ventures, participated. Today's announcement follows Blue Water's $14M seed round announced in April 2025, bringing the company's total funding raised to $64M.' The $64M is cumulative, not a round amount.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Eclipse",
+            "Riot",
+            "Impatient Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://www.vcaonline.com/news/2025082602/blue-water-autonomy-announces-50-million-series-a-led-by-gv-to-strengthen-u-s-maritime-power-with-autonomous-unmanned-ships/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rylan Hamilton (co-founder and CEO, named in the company's April 2025 release via Naval News and as CEO in its August 2025 Series A release; the fetched releases describe the founding team as leaders formerly of Amazon Robotics, iRobot and the U.S. Navy but do not name other individual co-founders, so none are added)",
+          "source": "https://www.navalnews.com/naval-news/2025/04/blue-water-autonomy-emerges-from-stealth-to-usher-in-new-era-of-autonomous-ships/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Boston, Massachusetts, United States (Boston-based, per TechCrunch and the company's releases, fetched; the company also opened a Washington D.C. office in 2025)",
+          "source": "https://techcrunch.com/2025/04/11/blue-water-autonomy-comes-out-of-stealth-promising-autonomous-naval-ships/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Autonomous uncrewed ships for the U.S. Navy - a full-stack autonomy suite and a long-range, full-sized autonomous ship design that fully integrates hardware, software and AI to operate on the open ocean for months at a time (company releases, fetched)",
+          "source": "https://www.vcaonline.com/news/2025082602/blue-water-autonomy-announces-50-million-series-a-led-by-gv-to-strengthen-u-s-maritime-power-with-autonomous-unmanned-ships/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blue Water Autonomy, Inc. (named in the company's April 2025 release via Naval News)",
+          "source": "https://www.navalnews.com/naval-news/2025/04/blue-water-autonomy-emerges-from-stealth-to-usher-in-new-era-of-autonomous-ships/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; emerged from stealth on 11 Apr 2025, quadrupled its team after the seed, completed on-water engineering tests and planned to build and deploy its first long-range full-sized autonomous ship in 2026 (company releases, fetched)",
+          "source": "https://www.vcaonline.com/news/2025082602/blue-water-autonomy-announces-50-million-series-a-led-by-gv-to-strengthen-u-s-maritime-power-with-autonomous-unmanned-ships/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $14M Seed announced 11 Apr 2025 (Eclipse, Riot, Impatient Ventures) and $50M Series A announced 26 Aug 2025 led by GV with Eclipse, Riot and Impatient Ventures - $64M total funding raised, a cumulative figure stated in the Series A release, not a round. EXCLUDED: PitchBook/Dealroom database rows restating the same two rounds and a Sep 2025 accelerator row - database-only, no additional round encoded.",
+          "source": "https://www.vcaonline.com/news/2025082602/blue-water-autonomy-announces-50-million-series-a-led-by-gv-to-strengthen-u-s-maritime-power-with-autonomous-unmanned-ships/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blueberry is building the autonomous 1:1 marketer for B2C brands: its AI agents research social followers and send personalised DMs with tailored offers, turning social engagement into attributed revenue, email/SMS list growth and first-party data. It is backed by Pear VC, Founders, Inc. and SignalFire, and is used by DTC brands and sports teams including the San Francisco 49ers.",
@@ -129163,9 +130422,46 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Blueberry (agentic marketer)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://pear.vc/companies/",
-      "website": "https://blueberrysocial.com"
+      "website": "https://blueberrysocial.com",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sean Rich and Nima Mozhgani (named as Blueberry's founders in a Pear VC partner's LinkedIn post fetched via search results, describing Blueberry as a PearX S25 company, and as portfolio founders in an UpScaleX LinkedIn post; Sean Rich is also named Co-founder & CEO in Convex's LinkedIn post on Blueberry)",
+          "source": "https://jobs.signalfire.com/companies/blueberry-2-1f765935-9f93-49d4-8045-c9f4e324a622/jobs/66350978-founding-engineer",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (SignalFire job board listing, fetched: 'Office in SF' and location San Francisco Bay Area)",
+          "source": "https://jobs.signalfire.com/companies/blueberry-2-1f765935-9f93-49d4-8045-c9f4e324a622/jobs/66350978-founding-engineer",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blueberry - the autonomous 1:1 marketer for B2C brands: AI agents that research social followers, engage them through personalised DMs and deliver the right offer to each customer, plus Social Broadcasts to Messenger (SignalFire job listing and Pear VC portfolio, fetched)",
+          "source": "https://jobs.signalfire.com/companies/blueberry-2-1f765935-9f93-49d4-8045-c9f4e324a622/jobs/66350978-founding-engineer",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; a PearX S25 company listed in Pear VC's portfolio as 'The 1:1 agentic marketer for B2C', live with 10+ brands including several 9-figure DTC companies and NBA teams within its first three months (Pear VC portfolio and SignalFire job listing, fetched)",
+          "source": "https://pear.vc/companies/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Facts-only in this pass: NO discrete round is encoded. The only fetched attestation of financing is backing, not a round: the SignalFire job listing (fetched) states 'We're backed by Pear VC (first checks into Doordash, Dropbox, and Gusto), Founders, Inc., and recently invited SignalFire to our investor group' - no amount, stage or date is stated for any Blueberry financing, and Pear VC's portfolio listing names no round. No company or investor release naming a Blueberry pre-seed/seed round, amount or date was found in fetched sources, so no round is inferred from the PearX programme or the investor names. Founded year and legal name were not attested in a fetched non-database source and are omitted.",
+          "source": "https://jobs.signalfire.com/companies/blueberry-2-1f765935-9f93-49d4-8045-c9f4e324a622/jobs/66350978-founding-engineer",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bluebirds was an AI-powered sales prospecting platform that helped go-to-market teams automate outbound using custom intent signals — notably tracking past customers who changed jobs — and delivered ready-to-prospect leads into the CRM. A Y Combinator W23 company backed by Lightspeed, it was acquired by Salesforce in 2025 and its technology integrated into Salesforce Agentforce.",
@@ -129203,8 +130499,67 @@
       ],
       "hq_country": "United States",
       "name": "Bluebirds",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lsvp.com/portfolio/"
+      "reviewed_at": "2026-12-31",
+      "source": "https://lsvp.com/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "bluebirds-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-10-18",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://nextunicorn.ventures/bluebirds-secures-5-million-in-funding-for-sales-ai-prioritizing-top-leads/",
+          "note": "Evidence note: NextUnicorn report of the company's announcement (fetched): Bluebirds 'announces securing $5 million in seed funding from Lightspeed Venture Partners', with participation from Y Combinator, 1984 Ventures, SOMA Capital and sales tech veterans Godard Abel and Dharmesh Shah. Sekin (fetched), citing VentureBeat's funding report and co-founder Kunal Punera's 18 Oct 2023 post, dates the announcement to 18 Oct 2023 and confirms Lightspeed led. JUDGEMENT CALLS: (1) announced date 2023-10-18 rests on Sekin's dated account and Punera's same-day LinkedIn post, the underlying VentureBeat article was not itself fetched in this pass (search rate limit); (2) Y Combinator's standard $500K W23 deal, attested only in database rows, is NOT encoded as a separate round.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Y Combinator",
+            "1984 Ventures",
+            "SOMA Capital",
+            "Godard Abel",
+            "Dharmesh Shah"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022 (NextUnicorn and Sekin, both fetched: 'Established in 2022' / 'Founded in 2022 by former LinkedIn leaders Rohan Punamia and Kunal Punera'; Y Combinator Winter 2023 batch)",
+          "source": "https://nextunicorn.ventures/bluebirds-secures-5-million-in-funding-for-sales-ai-prioritizing-top-leads/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rohan Punamia and Kunal Punera (former LinkedIn leaders; Punamia worked in Sales Operations and Product at LinkedIn, Punera was an AI Director at LinkedIn and Google and a founding AI engineer at RelateIQ - Y Combinator profile and NextUnicorn, fetched)",
+          "source": "https://www.ycombinator.com/companies/bluebirds",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bluebirds AI sales prospecting platform - automatically identifies past customers who have switched jobs ('champions'), matches sparse CRM contacts to public identities, detects job changes and delivers warm leads ranked by ideal-customer-profile score to the CRM (Y Combinator profile, fetched)",
+          "source": "https://www.ycombinator.com/companies/bluebirds",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Salesforce in 2025: Bluebirds' own website states it is now part of Salesforce and Y Combinator lists the company as acquired (Sekin, fetched, citing both first-party signals); PitchBook's database date of 13 Aug 2025 for the acquisition is noted but is database-only. Acquisition is status, not a round, and no acquisition price was attested in a fetched source.",
+          "source": "https://sekin.in/bluebirds-raised-5m-for-sales-ai-that-finds-warm-leads-then-joined-salesforce/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: a $5M Seed announced 18 Oct 2023, led by Lightspeed Venture Partners with Y Combinator, 1984 Ventures, SOMA Capital, Godard Abel and Dharmesh Shah. NOT encoded: the $500K Y Combinator accelerator deal shown only in PitchBook/database rows (database-only in this pass; total-raised figures of $5.5M in databases rest on adding it). No valuation was disclosed for the seed. Headquarters and legal name were not attested in a fetched non-database source (conflicting database locations) and are omitted.",
+          "source": "https://nextunicorn.ventures/bluebirds-secures-5-million-in-funding-for-sales-ai-prioritizing-top-leads/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bluebox Security was an enterprise mobile security startup whose cloud-based, data-centric platform secured corporate data and apps on iOS and Android devices, separating and protecting work data on employees' personal (BYOD) devices. Backed by Andreessen Horowitz and Tenaya Capital, it was acquired by Lookout in 2016, which bought its technology assets and took on its development and marketing staff.",
@@ -129244,8 +130599,84 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bluebox Security",
-      "reviewed_at": "2026-12-07",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-31",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "bluebox-security-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 9500000,
+          "currency": "USD",
+          "source": "https://www.securityweek.com/lookout-expands-mobile-security-capabilities-acquisition-bluebox-security/",
+          "note": "Evidence note: SecurityWeek (8 Apr 2016, fetched): Bluebox was 'Founded in 2012 by Adam Ely and Caleb Sima' and 'emerged from stealth mode in 2012 with $9.5 Million in Funding Led by Andreessen Horowitz'. SecurityWeek's Series B report (20 Jan 2014, fetched) and TechCrunch (20 Jan 2014, fetched) both describe this as a $9.5 million Series A round closed in 2012. JUDGEMENT CALLS: (1) the closing month is reported inconsistently - SecurityWeek's Series B report says June 2012, TechCrunch says July 2012 - and no exact announcement day is attested in a fetched source, so announced is omitted; (2) no participants beyond the Andreessen Horowitz lead are named for this round in a fetched source, so none are encoded.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "bluebox-security-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-01-20",
+          "amount": 18000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/01/20/enterprise-mobile-security-startup-bluebox-raises-18m-from-tenaya-a16z-and-others/",
+          "note": "Evidence note: TechCrunch (20 Jan 2014, fetched): 'Mobile enterprise security startup Bluebox has raised $18 million in Series B funding from Tenaya Capital, Andreessen Horowitz, Sun Microsystems Co-founder Andreas Bechtolsheim, and SV Angel. Brian Melton from Tenaya Capital will join the company's board of directors. This brings the company's total amount raised to $27.5 million.' SecurityWeek's same-day report (fetched) confirms the $18M Series B, names Tenaya Capital as the new investor alongside previous investors Andreessen Horowitz, Andreas Bechtolsheim and SV Angel. JUDGEMENT CALL: Tenaya Capital is encoded as lead on the basis of its new-investor/board-seat role as reported; the $27.5M total is cumulative ($9.5M + $18M), not a round amount.",
+          "lead_investors": [
+            "Tenaya Capital"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Andreas Bechtolsheim",
+            "SV Angel"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://www.darkreading.com/mobile-security/startup-bluebox-launches-rolls-out-new-approach-to-byod-security-problem",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Caleb Sima (co-founder and CEO) and Adam Ely (co-founder); Sima was previously CTO of HP's Application Security Center and an Entrepreneur in Residence at Andreessen Horowitz, Ely was previously CISO of Salesforce's Heroku unit (TechCrunch and SecurityWeek, fetched)",
+          "source": "https://techcrunch.com/2014/01/20/enterprise-mobile-security-startup-bluebox-raises-18m-from-tenaya-a16z-and-others/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (the company's Feb 2014 launch release, via Dark Reading, is datelined San Francisco and states 'The company is headquartered in San Francisco')",
+          "source": "https://www.darkreading.com/mobile-security/startup-bluebox-launches-rolls-out-new-approach-to-byod-security-problem",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bluebox mobile data security platform - a SaaS platform built on patented 'data-wrapping' technology giving enterprises visibility and protection of corporate data at rest or in transit across any mobile application on iOS or Android, including Instant App Protect for securing apps on demand (company launch release via Dark Reading, Feb 2014, fetched)",
+          "source": "https://www.darkreading.com/mobile-security/startup-bluebox-launches-rolls-out-new-approach-to-byod-security-problem",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired: on 8 Apr 2016 Lookout announced it had entered into an agreement to acquire the technology assets of Bluebox Security; terms were not disclosed, Bluebox technology components were added to Lookout's core security platform and Bluebox development and marketing personnel joined Lookout (Lookout's own release and SecurityWeek, fetched). The acquisition is a status event, not a funding round.",
+          "source": "https://lookout.com/news-release/lookout-welcomes-bluebox-security",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a $9.5M Series A closed in 2012 led by Andreessen Horowitz, and an $18M Series B announced 20 Jan 2014 with Tenaya Capital as new investor alongside Andreessen Horowitz, Andreas Bechtolsheim and SV Angel - $27.5M in total, a cumulative figure stated in the company's own Feb 2014 release, not a round. EXCLUDED: database round tables (PitchBook/CB Insights) are not used as round evidence; they are consistent with the two encoded rounds. Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://www.darkreading.com/mobile-security/startup-bluebox-launches-rolls-out-new-approach-to-byod-security-problem",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bluecore Energy is a maritime nuclear energy startup developing compact, water-cooled small modular reactors mounted on floating barges to deliver reliable, zero-emission power to ports, data centres and other critical infrastructure. Headquartered inside the Port of Long Beach, it emerged from stealth in 2026 and has raised about $60 million across pre-seed and seed rounds to build and test its first floating reactor system.",
@@ -129270,9 +130701,87 @@
       "hq_city": "Long Beach",
       "hq_country": "United States",
       "name": "Bluecore Energy",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.rackhouse.vc/portfolio",
-      "website": "https://www.bluecore.energy"
+      "website": "https://www.bluecore.energy",
+      "funding_rounds": [
+        {
+          "id": "bluecore-energy-pre-seed-2026",
+          "stage": "Pre-seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://dukeintmagazine.com/kofi-asante-the-black-man-building-nuclear-power-from-scratch/",
+          "note": "Evidence note: Duke International Magazine (17 Dec 2026, fetched): 'Bluecore emerged from stealth in July 2026 with $10 million in pre-seed funding.' The Waterways Journal's report of the company's 8 Sep 2026 release (fetched) likewise states the seed 'follows an initial $10 million pre-seed round after the company emerged from stealth in July'. JUDGEMENT CALLS: (1) no pre-seed investor, lead or exact date is named in any fetched source, so none is encoded and announced is omitted (July 2026 emergence only); (2) stage spelling 'Pre-seed' normalises to 'Pre-Seed' via the repo's normalise_stage() (verified in this pass)."
+        },
+        {
+          "id": "bluecore-energy-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-09-08",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.waterwaysjournal.net/2026/09/18/bluecore-energy-announces-50-million-funding-achievement/",
+          "note": "Evidence note: The Waterways Journal (18 Sep 2026, fetched), reporting the company's news release published 8 Sep 2026: 'Bluecore Energy, based in Long Beach, Calif., announced the closing of a $50 million seed financing round September 8. The achievement follows an initial $10 million pre-seed round after the company emerged from stealth in July. The funding round was led by Silverton Partners, with investors including Slauson & Company, Harlem Capital, Precursor Ventures, LMNT and other existing contributors. New investors included companies such as MaC Ventures, Collab Capital, Vanderbilt and Scribble.' Duke International Magazine (fetched) confirms the September 2026 oversubscribed $50M seed led by Silverton Partners and the $60M total. JUDGEMENT CALLS: (1) the announced date encoded is 8 Sep 2026, the company release date stated in the fetched report (some secondary coverage dates the closing announcement to 8-9 Sep); (2) the $60M figure is cumulative ($10M pre-seed + $50M seed), not a round amount.",
+          "lead_investors": [
+            "Silverton Partners"
+          ],
+          "participants": [
+            "Slauson & Co.",
+            "Harlem Capital",
+            "Precursor Ventures",
+            "LMNT",
+            "MaC Ventures",
+            "Collab Capital",
+            "Vanderbilt",
+            "Scribble"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2026 (JUDGEMENT CALL: no fetched source prints an explicit incorporation year; the company emerged from stealth in July 2026 with pre-seed funding, and founder Kofi Asante said in Sep 2026 'Six months ago, we were building the foundation' - the corpus year 2026 is adopted on that basis and flagged here)",
+          "source": "https://www.waterwaysjournal.net/2026/09/18/bluecore-energy-announces-50-million-funding-achievement/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Kofi Asante (founder and CEO; previously on Uber Freight's launch team, with earlier roles at drone company Elroy Air and electric boat company Arc - Duke International Magazine, fetched)",
+          "source": "https://dukeintmagazine.com/kofi-asante-the-black-man-building-nuclear-power-from-scratch/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Port of Long Beach, Long Beach, California, United States (the company established its headquarters at the Port of Long Beach in July 2026, described as the first small modular reactor company to base itself inside a major US port - Duke International Magazine and The Waterways Journal, fetched)",
+          "source": "https://dukeintmagazine.com/kofi-asante-the-black-man-building-nuclear-power-from-scratch/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Nautilus Floating Nuclear Power Plant - a compact c.10 MWe water-cooled (pressurised-water) reactor system built on a floating barge (the first system is on a 185-foot tank barge provided by Pacific Maritime Group), designed to deliver zero-emission power to ports, coastal infrastructure and AI data centres, refuelling only every few years (The Waterways Journal and Motorship, fetched)",
+          "source": "https://www.motorship.com/news/nuclear/bluecore-raises-60m-for-floating-nuclear-power-development/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; the floating plant design received Approval in Principle from the American Bureau of Shipping in June 2026, the company is in pre-application engagement with the US Nuclear Regulatory Commission, is working with Idaho National Laboratory on its testing programme, and has acquired low-enriched uranium through WMC (Motorship, 3 Dec 2026, fetched)",
+          "source": "https://www.motorship.com/news/nuclear/bluecore-raises-60m-for-floating-nuclear-power-development/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a $10M pre-seed (emerged from stealth July 2026; no investors named in fetched sources) and a $50M Seed closed/announced 8 Sep 2026 led by Silverton Partners - $60M in total, a cumulative figure, not a round. No later round is attested in a fetched source as of 31 Dec 2026. Legal name was not attested in a fetched non-database source and is omitted. NOTE: this is the Long Beach maritime nuclear company at bluecore.energy; similarly named energy companies were not used as sources.",
+          "source": "https://www.waterwaysjournal.net/2026/09/18/bluecore-energy-announces-50-million-funding-achievement/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bluecrew is a technology staffing platform exclusively for flexible W-2 work: it matches job seekers with hourly jobs across warehousing, logistics, hospitality, events, delivery and manufacturing, employing the workers itself as W-2 employees with benefits and protections rather than as gig contractors. A Y Combinator S15 company, it was acquired by IAC in 2018 and then by EmployBridge in November 2022, and continues to operate from Chicago.",
@@ -129306,9 +130815,67 @@
       "hq_city": "Chicago",
       "hq_country": "United States",
       "name": "Bluecrew",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://startx.com/companies",
-      "website": "https://www.bluecrewjobs.com"
+      "website": "https://www.bluecrewjobs.com",
+      "funding_rounds": [
+        {
+          "id": "bluecrew-strategic-investment-2018",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "amount": 14000000,
+          "currency": "USD",
+          "source": "https://www.staffingindustry.com/Editorial/Industrial-Staffing-Report/June-20-2019/BlueCrew-expands-on-demand-nature-of-the-gig-economy",
+          "note": "Evidence note: Staffing Industry Analysts (20 Jun 2019, fetched): BlueCrew 'received a $14 million investment from IAC, which now owns and operates the company.' IAC's own 2018 10-K (SEC filing, fetched via search record) states that in 2018 IAC 'acquired a controlling interest in Bluecrew, a technology driven staffing platform exclusively for flexible W-2 work', and Forbes reported the $14M IAC investment in March 2018. JUDGEMENT CALLS FLAGGED: (1) this transaction combined a $14M investment with IAC acquiring a CONTROLLING interest, so it is encoded once as a stage-less 'Strategic investment' (an approved STAGE_LESS_SPELLINGS spelling; normalise_stage() maps it to Unknown, verified in this pass) rather than as a named venture stage, and the control-acquisition character is recorded here and in the status/funding-note facts; (2) no exact announcement date is attested in a fetched source (Forbes coverage March 2018; some database-derived summaries say February 2018), so announced is omitted; (3) earlier capital (the c.$17.3M cumulative total reported by Built In Chicago) is attested only in cumulative form - the Y Combinator Summer 2015 cheque and any seed are NOT encoded as rounds.",
+          "lead_investors": [
+            "IAC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014 (founded by two Stanford graduate students in 2014 and admitted to Y Combinator's Summer 2015 cohort - Built In Chicago, fetched. JUDGEMENT CALL: some sources give 2015, the YC batch year - Staffing Industry Analysts says 'founded in 2015 by Gino Rooney'; 2014 is adopted from the more detailed Built In account and the conflict is flagged)",
+          "source": "https://www.builtinchicago.org/articles/bluecrew-chicago-headquarters-growth",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Gino Rooney (co-founder and CTO) and Cooper Newby - the two Stanford graduate student founders named in fetched sources (Built In Chicago; Staffing Industry Analysts names Rooney). JUDGEMENT CALL: the corpus also lists Michele Casertano as a founder, but no fetched source attests him as a founder (he is attested in other coverage as a later CEO), so he is not encoded as a founder here.",
+          "source": "https://www.builtinchicago.org/articles/bluecrew-chicago-headquarters-growth",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Chicago, Illinois, United States (BlueCrew moved its headquarters from San Francisco to the Merchandise Mart, Chicago, opening the new HQ in March 2019 - Built In Chicago, fetched)",
+          "source": "https://www.builtinchicago.org/articles/bluecrew-chicago-headquarters-growth",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bluecrew on-demand staffing platform - a mobile app and technology platform connecting employers with flexible hourly workers for warehousing, logistics, delivery, hospitality and events work, differentiated by engaging all workers as W-2 employees of Bluecrew rather than independent contractors, with benefits including overtime, sick pay and workers' compensation (Staffing Industry Analysts, fetched)",
+          "source": "https://www.staffingindustry.com/Editorial/Industrial-Staffing-Report/June-20-2019/BlueCrew-expands-on-demand-nature-of-the-gig-economy",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired: IAC acquired a controlling interest in 2018 and owned and operated Bluecrew, then completed the sale of Bluecrew to EmployBridge on 9 Nov 2022 for cash and stock, with IAC becoming a minority shareholder in the combined company (IAC SEC filing Note 16, fetched); Bluecrew continues as an Employbridge brand, and per Employbridge's own site a Bluecrew worker is now an Employbridge employee. The 2022 sale is a status event, not a funding round.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1800227/000180022722000038/R24.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified discrete investment: IAC's $14M investment in 2018, which came with IAC acquiring a controlling interest (encoded as a stage-less Strategic investment - see the round's evidence note). Built In Chicago reported BlueCrew had raised $17.3M in total by the end of 2018 - a cumulative figure, not a round; the balance (c.$3.3M, including Y Combinator Summer 2015 participation) is attested only in cumulative/database form and no seed round is encoded. EXCLUDED: database totals and round tables (CB Insights' contradictory $120K figure, Acutel's $17.2M total and '$14M February 2018' dating) are not used as round evidence. Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://www.builtinchicago.org/articles/bluecrew-chicago-headquarters-growth",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bluefin Labs was a social TV analytics company, spun out of research at the MIT Media Lab, that semantically matched publicly available social media commentary to the television shows and commercials viewers were watching, giving brands, agencies and networks large-scale measurement of viewer engagement. It was acquired by Twitter in February 2013 and ceased to exist as a standalone company.",
@@ -129330,16 +130897,154 @@
       "hq_city": "Cambridge",
       "hq_country": "United States",
       "name": "Bluefin Labs",
-      "reviewed_at": "2026-12-07",
-      "source": "https://lererhippeau.com/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://lererhippeau.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "bluefin-labs-seed-2009",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 1200000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2013/02/07/bluefin-tweets-about-its-sale/",
+          "note": "Evidence note: Global Venturing (7 Feb 2013, fetched): 'Acadia Woods also participated in the 2009 seed round which saw Lerer enter as an investor along with VC firm Kepha Partners as Bluefin raised $1.2m.' JUDGEMENT CALLS: (1) no lead is named in the fetched source, so none is encoded; (2) no exact date is attested, so announced is omitted; (3) the National Science Foundation SBIR support that helped trigger Bluefin's creation (reported in other coverage) is a grant, not a round, and is excluded.",
+          "participants": [
+            "Lerer Ventures",
+            "Kepha Partners",
+            "Acadia Woods Partners"
+          ]
+        },
+        {
+          "id": "bluefin-labs-series-a-2010",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2013/02/07/bluefin-tweets-about-its-sale/",
+          "note": "Evidence note: Global Venturing (7 Feb 2013, fetched): 'Redpoint previously led in Bluefin's $6m series A round in 2010, which also saw participation from investment fund Acadia Woods Partners.' JUDGEMENT CALLS: (1) some database tables date a Series A to February 2011 - database-only dating, excluded; the fetched trade source's 2010 dating is adopted and no exact date is attested, so announced is omitted; (2) cumulative totals in other coverage ($20.5M per MIT Technology Review) do not reconcile exactly with the three encoded rounds ($19.2M) and are treated as notes only, never as rounds.",
+          "lead_investors": [
+            "Redpoint Ventures"
+          ],
+          "participants": [
+            "Acadia Woods Partners"
+          ]
+        },
+        {
+          "id": "bluefin-labs-series-b-2012",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://clickz.com/twitter-secures-its-largest-deal-with-acquisition-of-bluefin-labs/",
+          "note": "Evidence note: ClickZ (5 Feb 2013, fetched): 'In January 2012, Bluefin raised a $12 million Series B funding round led by Time Warner Investments, along with SoftBank Capital and repeat investors Redpoint Ventures and Lerer Ventures.' Global Venturing (7 Feb 2013, fetched) confirms the same $12M Series B led by Time Warner Investments, with SoftBank Capital as a new investor and Redpoint Ventures and Lerer Ventures returning. JUDGEMENT CALL: no exact January 2012 announcement day is attested in a fetched source, so announced is omitted.",
+          "lead_investors": [
+            "Time Warner Investments"
+          ],
+          "participants": [
+            "SoftBank Capital",
+            "Redpoint Ventures",
+            "Lerer Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2008",
+          "source": "https://clickz.com/twitter-secures-its-largest-deal-with-acquisition-of-bluefin-labs/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Deb Roy (professor at the MIT Media Lab) and Michael Fleischman (his former doctoral student) - MIT Technology Review, fetched",
+          "source": "https://www.technologyreview.com/2013/02/05/84266/buying-bluefin-will-give-twitter-a-piece-of-tvs-72-billion-ad-market/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Cambridge, Massachusetts, United States (Bluefin was located in Kendall Square, Cambridge, with additional offices in New York City - ClickZ states the company 'has offices in both Cambridge and New York City'; the Cambridge base is attested in the acquisition coverage, fetched)",
+          "source": "https://clickz.com/twitter-secures-its-largest-deal-with-acquisition-of-bluefin-labs/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bluefin social TV analytics platform - technology spun out of the MIT Media Lab that measures how audiences respond on social media to specific airings of TV shows and advertisements, mapping sentiment, demographics and affinity relationships for TV networks, advertisers and agencies (MIT Technology Review, fetched)",
+          "source": "https://www.technologyreview.com/2013/02/05/84266/buying-bluefin-will-give-twitter-a-piece-of-tvs-72-billion-ad-market/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bluefin Labs, Inc.",
+          "source": "https://en.wikipedia.org/wiki/Bluefin_Labs",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Twitter: Twitter and Bluefin confirmed the acquisition on 5 Feb 2013 (announced 6 Feb 2013 in some coverage); the sale price was not disclosed by the parties (press estimates ranged c.$70-100M and are not encoded), Bluefin had raised $20.5M before the sale, and the founders said Bluefin would work with Nielsen, TV networks, advertisers and agencies as part of Twitter (MIT Technology Review, fetched). The acquisition is a status event, not a funding round.",
+          "source": "https://www.technologyreview.com/2013/02/05/84266/buying-bluefin-will-give-twitter-a-piece-of-tvs-72-billion-ad-market/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a $1.2M Seed in 2009 (Lerer Ventures, Kepha Partners, Acadia Woods Partners), a $6M Series A in 2010 led by Redpoint Ventures, and a $12M Series B in January 2012 led by Time Warner Investments - $19.2M in encoded rounds, against a $20.5M cumulative figure reported by MIT Technology Review at the acquisition (cumulative, not a round; the c.$1.3M gap is unattributed in fetched sources). EXCLUDED: the NSF SBIR grant support is a grant, not a round; PitchBook/Dealroom round tables and totals ($19.5M) are database-only and excluded as round evidence.",
+          "source": "https://globalventuring.com/blog/2013/02/07/bluefin-tweets-about-its-sale/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BlueKnight is an AI-powered platform that describes itself as the world's first digital investment banker. It embeds directly into M&A workflows to help advisors and investment banks originate deals, research buyers, and produce client-ready outputs in days rather than weeks, with specialist AI agents built for UK and Ireland mid-market dealmakers.",
       "founded_year": 2024,
       "name": "BlueKnight",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://haatch.com/portfolio",
-      "website": "https://blueknight.io"
+      "website": "https://blueknight.io",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025 (the company's own LinkedIn company profile, fetched, states Founded 2025. JUDGEMENT CALL / CONFLICT FLAGGED: the corpus lists 2024, but no fetched source attests 2024; the company's own profile year 2025 is encoded and the discrepancy is flagged here and in the research notes)",
+          "source": "https://uk.linkedin.com/company/blueknight-ai-mergersandacquisitions-deal-intelligence",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (the company's LinkedIn company profile, fetched, lists Headquarters London and primary location London, GB)",
+          "source": "https://uk.linkedin.com/company/blueknight-ai-mergersandacquisitions-deal-intelligence",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BlueKnight platform - specialist AI agents for M&A and private equity dealmakers in one intelligence stack: it maps private markets (UK and Irish private companies), surfaces ownership/governance deal signals, ranks targets and buyers against an investment thesis, and produces evidence-backed deliverables including buyer lists, target research, market maps, valuations and precedent-transaction analysis, structured as 60 analyst agents, 12 director agents and a senior M&A professional layer (company product page, fetched)",
+          "source": "https://blueknight.io/product",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, privately held, 2-10 employees (company LinkedIn profile, fetched); created by M&A professionals from Barclays, EY and Deloitte and used by dealmakers including Alvarez & Marsal, FRP and Initium (company homepage, fetched); in late 2026 it connected directly to Claude and ChatGPT (company LinkedIn updates, fetched)",
+          "source": "https://blueknight.io/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Facts-only in this pass: NO discrete round is encoded. No company release, investor release, regulatory filing or reputable trade-press report naming a BlueKnight pre-seed, seed or other round (amount, stage, date or investors) was found in fetched sources as of 31 Dec 2026. The only backing claim found is an aggregator listing (VIX, fetched via search record) describing BlueKnight as 'Backed by Haatch (its own listing); not a funding round' with 'No funding round on file' - an investor-portfolio/database listing, EXCLUDED as round evidence under this pass's standard. JUDGEMENT CALLS: (1) no founder names are attested in any fetched source (the company's site says only that it was 'created by M&A professionals from Barclays, EY and Deloitte'), so no founders fact is encoded; (2) legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://blueknight.io/",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "London",
+      "hq_country": "United Kingdom"
     },
     {
       "description": "BlueLabs is an early-stage company backed by Forerunner Ventures that makes emotional intelligence a first-class system primitive for digital products. It aims to let digital experiences scale trust, nuance, and long-term retention rather than being optimised only for clicks and tickets.",
