@@ -20691,7 +20691,103 @@
         }
       ],
       "founded_year": 2023,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-31",
+      "funding_rounds": [
+        {
+          "id": "board-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-10-29",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://investny.org/news/feed/mirror-founder-raises-15m-for-500-ai-powered-gaming-table-targeting-screen-weary-families",
+          "note": "Evidence note: TechCrunch reported at Board's public unveiling at Disrupt (October 2025) that it had raised $15 million led by Lerer Hippeau, with First Round Capital and BoxGroup among investors; TBPN's digest dates the seed disclosure 29 October 2025. Series A coverage also names Adjacent and SV Angel as existing backers.",
+          "lead_investors": [
+            "Lerer Hippeau"
+          ],
+          "participants": [
+            "First Round Capital",
+            "BoxGroup",
+            "SV Angel"
+          ]
+        },
+        {
+          "id": "board-series-a-2026",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2026-06-02",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://investny.org/news/note/board-raises-20m-series-a-led-by-union-square-ventures",
+          "note": "Evidence note: TechCrunch (2 June 2026, fetched via republication): a $20 million Series A led by Union Square Ventures; USV general partner Michael Mignano led the investment for USV and joined the board (one secondary digest garbles his name; TechCrunch-derived reports agree on Mignano).",
+          "lead_investors": [
+            "Union Square Ventures"
+          ],
+          "participants": [
+            "Adjacent",
+            "BoxGroup",
+            "First Round Capital",
+            "Lerer Hippeau",
+            "SV Angel",
+            "Biz Stone",
+            "Evan Sharp",
+            "Kayvon Beykpour",
+            "Scott Belsky",
+            "Tim Ferriss"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://investny.org/news/note/board-raises-20m-series-a-led-by-union-square-ventures",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Brynn Putnam (founder and chief executive; she previously founded Mirror, acquired by Lululemon)",
+          "source": "https://investny.org/news/note/board-raises-20m-series-a-led-by-union-square-ventures",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States",
+          "source": "https://investny.org/news/note/board-raises-20m-series-a-led-by-union-square-ventures",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Harris Hill Products Inc. (per the akta.pro company profile, a secondary aggregator; flagged in the research file)",
+          "source": "https://akta.pro/company-profiles/003vs51/board",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Board, a 24-inch face-to-face tabletop game console whose PieceSense technology recognises physical game pieces on its touchscreen; Board Studio, an AI game-creation platform, was announced for launch later in 2026",
+          "source": "https://investny.org/news/note/board-raises-20m-series-a-led-by-union-square-ventures",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; launched in October 2025 and reached tens of thousands of homes, schools, hospitals and restaurants across all 50 US states (company figures reported by TechCrunch). Launch pricing was $499, with $399-$699 pricing reported later.",
+          "source": "https://investny.org/news/note/board-raises-20m-series-a-led-by-union-square-ventures",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Two rounds totalling $35 million are encoded, matching the totals in TechCrunch-derived coverage.",
+          "source": "https://investny.org/news/note/board-raises-20m-series-a-led-by-union-square-ventures",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "name": "Boosters",
@@ -131049,8 +131145,31 @@
     {
       "description": "BlueLabs is an early-stage company backed by Forerunner Ventures that makes emotional intelligence a first-class system primitive for digital products. It aims to let digital experiences scale trust, nuance, and long-term retention rather than being optimised only for clicks and tickets.",
       "name": "BlueLabs",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.forerunnerventures.com/explore"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.forerunnerventures.com/explore",
+      "profile_facts": [
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blue-JST, a dual-reward-mechanism model intended to give AI systems emotional intelligence, balancing relationships and utility in reward modelling and reinforcement learning.",
+          "source": "https://providers.apievangelist.com/providers/bluelabs/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating in stealth and hiring; its public site is a single minimal page describing Blue-JST and open roles.",
+          "source": "https://withbluelabs.ai",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Backed by Forerunner Ventures (API Evangelist provider profile). PitchBook lists GS Futures, Transpose Platform Management and Hustle Fund as investors and two early-stage deals, but those are database records and no round is encoded.",
+          "source": "https://providers.apievangelist.com/providers/bluelabs/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bluepha is a synthetic biology company that researches, develops, and produces polyhydroxyalkanoate (PHA), a fully biodegradable and biocompatible bio-based material made by microbial fermentation. Its materials are positioned as eco-friendly alternatives to conventional plastics for uses including consumer goods, healthcare, agriculture, and packaging.",
@@ -131067,9 +131186,200 @@
       ],
       "hq_country": "China",
       "name": "Bluepha",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://bluepha.com"
+      "website": "https://bluepha.com",
+      "funding_rounds": [
+        {
+          "id": "bluepha-angel-undated",
+          "stage": "Angel",
+          "stage_normalised": "Angel",
+          "amount": 5400000,
+          "currency": "CNY",
+          "source": "https://www.edgepedia.org/bluepha",
+          "note": "Evidence note: Angel round in early 2017 led by FreeS Fund. The CNY 5.4 million amount rests on Edgepedia's profile of co-founder Li Teng (a secondary wiki) and is the weakest attestation in this slice; the round's existence and FreeS Fund's lead are corroborated by Shenghui SynBio's founder interview. Flagged in the research file.",
+          "lead_investors": [
+            "FreeS Fund"
+          ]
+        },
+        {
+          "id": "bluepha-pre-a-undated",
+          "stage": "Pre-A",
+          "stage_normalised": "Unknown",
+          "amount": 10000000,
+          "currency": "CNY",
+          "source": "https://www.edgepedia.org/bluepha",
+          "note": "Evidence note: Pre-A round in 2018 of CNY 10 million led by Lihe Ventures with FreeS Fund following on; attested only in secondary profiles (Edgepedia and elsewhere.news), flagged in the research file. STAGE FLAG: 'Pre-A' normalises to Unknown and is not yet in STAGE_LESS_SPELLINGS - it must be added before landing.",
+          "lead_investors": [
+            "Lihe Ventures"
+          ],
+          "participants": [
+            "FreeS Fund"
+          ]
+        },
+        {
+          "id": "bluepha-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-11-15",
+          "amount": 40000000,
+          "currency": "CNY",
+          "source": "https://www.edgepedia.org/bluepha",
+          "note": "Evidence note: Series A of CNY 40 million reported by VCBeat (article 46287, November 2019); no single lead was named. Date is the VCBeat article date.",
+          "participants": [
+            "Zhongguancun Development Qihang Fund",
+            "Zhongguancun Development Frontier Fund",
+            "Shenzhen Qianhai Fund of Funds",
+            "FreeS Fund"
+          ]
+        },
+        {
+          "id": "bluepha-series-a-2020",
+          "stage": "Series A+",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-05-27",
+          "amount_text": "Tens of millions of CNY",
+          "source": "https://www.vcbeathealth.com/article/44865",
+          "note": "Evidence note: VCBeat (27 May 2020, fetched): Bluepha completed a Series A+ round of tens of millions of yuan, exclusively led by Sinopharm Capital (Songhe Capital); it was the company's fourth round since late 2016. Probe Capital was exclusive financial advisor, not an investor.",
+          "lead_investors": [
+            "Sinopharm Capital"
+          ]
+        },
+        {
+          "id": "bluepha-series-b-b1-undated",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 200000000,
+          "currency": "CNY",
+          "source": "https://globalventuring.com/corporate/bluepha-blows-in-series-b2-funding",
+          "note": "Evidence note: Series B1 tranche, February 2021: CNY 200 million co-led by GL Ventures and Lightspeed China Partners (GlobalVenturing's B2 report recaps the B1 syndicate). No exact announcement day is attested in fetched sources.",
+          "lead_investors": [
+            "GL Ventures",
+            "Lightspeed China Partners"
+          ],
+          "participants": [
+            "Septwolves Venture Capital",
+            "Frees Fund",
+            "Qianhai Fund of Funds",
+            "Trinity Innovation Fund",
+            "Zhongguancun Development Frontier Fund",
+            "Zhongguancun Development Qihang Fund"
+          ]
+        },
+        {
+          "id": "bluepha-series-b-b2-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-08-09",
+          "amount": 430000000,
+          "currency": "CNY",
+          "source": "https://globalventuring.com/corporate/bluepha-blows-in-series-b2-funding",
+          "note": "Evidence note: Series B2 tranche, announced 9 August 2021: CNY 430 million led by Country Garden Ventures (cn-healthcare weekly announcement, corroborated by GlobalVenturing). Taihe Capital was the exclusive financial advisor and is not listed as a participant, although one weekly listing names it both ways.",
+          "lead_investors": [
+            "Country Garden Ventures"
+          ],
+          "participants": [
+            "Huaxing Medical Industry Fund",
+            "Fangyuan Capital",
+            "Hongxi Investment",
+            "GL Ventures",
+            "Lightspeed China Partners",
+            "FreeS Fund",
+            "Zhongguancun Development Qihang Fund",
+            "Qianhai Fund of Funds",
+            "Sany Innovation Investment",
+            "Septwolves Venture Capital"
+          ]
+        },
+        {
+          "id": "bluepha-series-b-b3-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-01-10",
+          "amount_text": "Undisclosed",
+          "source": "https://pandaily.com/bluepha-secures-round-b-financing-of-1-5-billion-yuan",
+          "note": "Evidence note: Series B3 tranche, announced 10 January 2022 (Pandaily and VCBeat, fetched). The company did not disclose the B3 amount: AVCJ reported CNY 800 million and GlobalVenturing RMB 870 million for the tranche, figures that do not reconcile, so no amount is encoded. The RMB 1.5 billion in coverage is the cumulative Series B total, not this tranche.",
+          "lead_investors": [
+            "Genesis Capital",
+            "China SOE Mixed-Ownership Reform Fund"
+          ],
+          "participants": [
+            "Zhongping Capital",
+            "Jiangsu Huanghai Financial Holding Group",
+            "Central China Blue Ocean Investment Management",
+            "FreesFund",
+            "Country Garden Ventures",
+            "GL Ventures",
+            "Trinity Innovation Fund",
+            "Sany Innovation Investment"
+          ]
+        },
+        {
+          "id": "bluepha-series-b-b4-undated",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount_text": "Over CNY 400 million",
+          "source": "https://f4.fund/startups/bluepha-7kj5",
+          "note": "Evidence note: Series B4 tranche, reported February 2023: over RMB 400 million led by Zhongping Capital with Jiangsu Huanghai Financial Holding participating (F4 fund profile and Whiteford biobase). Some sources label the tranche B+ rather than B4. RMB 500 million in bank credit lines (SPD Silicon Valley Bank, China Merchants Bank, ICBC) announced at the same time is debt and is excluded.",
+          "lead_investors": [
+            "Zhongping Capital"
+          ],
+          "participants": [
+            "Jiangsu Huanghai Financial Holding Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016 (founded in Beijing in October 2016; registered 28/29 October 2016 per a Shenzhen Stock Exchange filing)",
+          "source": "https://f4.fund/startups/bluepha-7kj5",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Zhang Haoqian (co-founder; Peking University doctorate) and Li Teng (co-founder and president; Tsinghua University doctorate)",
+          "source": "https://f4.fund/startups/bluepha-7kj5",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Hongkou District, Shanghai, China (headquarters relocated from Beijing; the company confirmed the Shanghai headquarters in its own December 2026 release)",
+          "source": "https://www.edgepedia.org/bluepha",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bluepha PHA, a fully biodegradable bioplastic produced by precision fermentation, and SynBio OS, its synthetic-biology development platform",
+          "source": "https://f4.fund/startups/bluepha-7kj5",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Shanghai Bluepha Microbiology Technology Co., Ltd. (operating entity; the founding entity was Beijing Bluepha Microbiology Technology Co., Ltd.)",
+          "source": "https://f4.fund/startups/bluepha-7kj5",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating. Its Yancheng plant (25,000 t/yr planned capacity; 5,000 t/yr first phase) entered commercial production in January 2023, and in June 2025 it agreed an exclusive three-year PHA barrier-coatings collaboration with Kemira.",
+          "source": "https://f4.fund/startups/bluepha-7kj5",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Eight rounds totalling nearly RMB 2 billion are reported by 2026 (F4, citing a 2026 review of Chinese synthetic-biology financing); the Series B tranches B1 to B3 alone totalled RMB 1.5 billion (Pandaily, January 2022). Amounts are encoded in CNY; no USD conversion is encoded.",
+          "source": "https://pandaily.com/bluepha-secures-round-b-financing-of-1-5-billion-yuan",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blueprint Finance builds protocols and infrastructure to advance on-chain finance, and is the core developer of the Concrete Protocol, a full-stack vault and on-chain credit platform with risk and liquidation protection for institutions, protocols, and asset managers. It also develops Glow Finance on Solana, built on the Jet Protocol it acquired.",
@@ -131108,9 +131418,117 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Blueprint Finance",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.hashed.com/portfolio",
-      "website": "https://blueprintfinance.com"
+      "website": "https://blueprintfinance.com",
+      "funding_rounds": [
+        {
+          "id": "blueprint-finance-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-02-15",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://learndeutschnow.de/raising-7-5-million-blueprint-finance-launches-concrete-protocol-an-on-chain-credit-market/",
+          "note": "Evidence note: Seed round co-led by Hashed and Tribe Capital, reported by Fortune (15 February 2024; fetched via republication); Architect Partners' weekly financing snapshot independently labels it a Seed round. A secondary institutional review (kkdemian) additionally names Avalanche Foundation among the participants; it is not in the Fortune-derived list and is not encoded.",
+          "lead_investors": [
+            "Hashed",
+            "Tribe Capital"
+          ],
+          "participants": [
+            "SALT",
+            "Hypersphere",
+            "Lightshift",
+            "Portal Ventures",
+            "Awesome People Ventures"
+          ]
+        },
+        {
+          "id": "blueprint-finance-funding-round-2025",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-06-23",
+          "amount": 9500000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250623710454/en/",
+          "note": "Evidence note: Business Wire release (23 June 2025): a fresh $9.5 million led by Polychain Capital; the release names no stage. The company's own Paragraph post lists further participants (Decima, Presto Labs, Baboon VC, Pivot Global, Nonce Classic, Founderheads, Curved Ventures, CryptoDiscover, Adaptive Frontier, Renzo). The 'over $17 million raised to date' in the release is cumulative.",
+          "lead_investors": [
+            "Polychain Capital"
+          ],
+          "participants": [
+            "YZi Labs",
+            "VanEck",
+            "Selini Capital",
+            "Portal Ventures",
+            "Auros",
+            "Halo Capital",
+            "Leadblock Bitpanda Ventures",
+            "BitGo",
+            "Gate Ventures"
+          ]
+        },
+        {
+          "id": "blueprint-finance-strategic-round-2026",
+          "stage": "Strategic round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-08-20",
+          "amount_text": "Undisclosed",
+          "source": "https://aapnews.aap.com.au/aapreleases/cision20260819AE30257",
+          "note": "Evidence note: Strategic funding round led by Polychain Capital, announced by PR Newswire release (20 August 2026, fetched via AAP); the amount was not disclosed. Token analysis: Concrete's CT token, launched 30 September 2026, was issued by a BVI company and Cayman foundation (Coindaro) and is a separate issuance, not this round; this round predates it and is framed as company financing.",
+          "lead_investors": [
+            "Polychain Capital"
+          ],
+          "participants": [
+            "Bullish",
+            "Keyrock",
+            "BitGo",
+            "FalconX",
+            "G-20",
+            "Flowdesk",
+            "JPEG Trading",
+            "Sentient Capital",
+            "Andes",
+            "2Square"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nic Roberts-Huntley (co-founder and chief executive) and Dillon Liang (co-founder and chief strategy officer)",
+          "source": "https://www.descubre.vc/en/blueprint-finance",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States",
+          "source": "https://www.businesswire.com/news/home/20250623710454/en/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Concrete, an on-chain vault and asset-management infrastructure platform (including concUSD and AssetCX), and Glow Finance on Solana, built from the Jet Protocol acquisition",
+          "source": "https://s24.q4cdn.com/538403808/files/doc_news/Blueprint-Finance-Raises-Additional-9-5-Million-to-Build-the-Next-Generation-of-DeFi-Infrastructure-Solutions-2025.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; Concrete reported over $650 million in deposits by June 2025 and over $1 billion in vault assets by December 2026 (company-reported figures).",
+          "source": "https://www.descubre.vc/en/blueprint-finance",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "More than $17 million raised by June 2025 (company release; cumulative). Concrete's CT token, launched 30 September 2026, was issued by a BVI company and Cayman foundation (Coindaro) and is not a company funding round; no token sale is encoded for this company.",
+          "source": "https://paragraph.com/@concretexyz/building-the-future-of-institutional-defi-blueprint-finance-raises-9-5m",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blueprint.io is an AI-powered hardware design tool that turns a plain-language idea into a buildable hardware project, generating wiring diagrams, a full parts list with sourcing and purchase information, and step-by-step assembly guides. The founding team pivoted to the platform after originally building autonomous indoor delivery robots.",
@@ -131161,9 +131579,65 @@
         }
       ],
       "name": "Blueprint.io",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://f.inc/portfolio",
-      "website": "https://blueprint.io"
+      "website": "https://blueprint.io",
+      "funding_rounds": [
+        {
+          "id": "blueprint-io-pre-seed-undated",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Over $1 million",
+          "source": "https://f4.fund/startups/blueprint-9kuf",
+          "note": "Evidence note: Pre-seed raised in SAFEs, announced August 2026 (Preqin and DMtheFounder). F4 reports tranches of $225,000 (November 2025) and $820,000 (May 2026); two secondary reports give $250,000 and $850,000 for the same tranches, so only the reported total of over US$1 million (C$1.4 million) is encoded. The founder's announcement post names a16z speedrun as lead; Preqin describes the round as co-led by Andreessen Horowitz and Founders, Inc.",
+          "lead_investors": [
+            "a16z speedrun"
+          ],
+          "participants": [
+            "Founders, Inc.",
+            "Fareed Mosavat",
+            "Troy Kirwin",
+            "Andrew Chen"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "David Feldt (chief executive), Sajeel Purewal (chief operating officer) and Pranav Seelam (chief technology officer)",
+          "source": "https://f4.fund/startups/blueprint-9kuf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Toronto, Ontario, Canada (the founders were temporarily in San Francisco for the a16z speedrun programme)",
+          "source": "https://f4.fund/startups/blueprint-9kuf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blueprint, a language-to-hardware platform that turns a plain-language description into a full project plan: wiring, bill of materials, mechanical design and assembly instructions",
+          "source": "https://dmthefounder.com/companies/blueprint",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; pivoted from autonomous indoor delivery robots to the language-to-hardware product in 2026, and reported more than 175,000 users in its first three months.",
+          "source": "https://f4.fund/startups/blueprint-9kuf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The pre-seed was raised entirely in SAFEs (simple agreements for future equity) across two tranches; sourcing for this very young company is secondary (F4, ProMeridian, BizStack and the founders' own LinkedIn announcement), flagged in the research file. The corpus founding year (2026) conflicts with F4/Preqin (2025); no founded-year fact is encoded.",
+          "source": "https://f4.fund/startups/blueprint-9kuf",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BlueStacks develops an Android emulator and cloud gaming platform that lets users play Android mobile games and run Android apps on PC and Mac, including its App Player and BlueStacks Air products. It is operated by now.gg, Inc. and remains live and actively releasing new versions.",
@@ -131188,9 +131662,119 @@
       "hq_city": "Campbell",
       "hq_country": "United States",
       "name": "BlueStacks",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.bluestacks.com"
+      "website": "https://www.bluestacks.com",
+      "funding_rounds": [
+        {
+          "id": "bluestacks-series-a-undated",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 7600000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/12/06/android-apps-on-your-pc-bluestacks-app-player-blows-past-half-a-million-downloads/",
+          "note": "Evidence note: Series A of $7.6 million in May 2011, attested by the company's Business Wire release at its 25 May 2011 launch (fetched via AndroidCentral) and corroborated by TechCrunch; no lead investor was named. The exact announcement day is not attested in fetched sources.",
+          "participants": [
+            "Ignition Ventures",
+            "Radar Partners",
+            "Helion Ventures",
+            "Redpoint Ventures",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "id": "bluestacks-series-b-2011",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2011-10-20",
+          "amount": 6400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/10/20/bluestacks-raises-6-4-million-to-give-you-one-click-access-to-android-apps-on-windows-devices/",
+          "note": "Evidence note: TechCrunch (20 October 2011, fetched): a $6.4 million Series B led by AMD and Citrix Systems, with existing investors participating.",
+          "lead_investors": [
+            "AMD",
+            "Citrix Systems"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Ignition Ventures",
+            "Radar Partners",
+            "Redpoint Ventures"
+          ]
+        },
+        {
+          "id": "bluestacks-funding-round-2014",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2014-07-23",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/07/23/samsung-backs-gamepop-as-bluestacks-adds-13m-in-new-funding/",
+          "note": "Evidence note: TechCrunch and PocketGamer (23 July 2014, fetched) report a $13 million round led by Samsung Ventures with no series label, so the stage-less spelling is used. Presidio Ventures announced its own GamePop-related investment on 1 August 2014 with Samsung participating (PRWeb); the amount was undisclosed and it is not encoded as a separate round.",
+          "lead_investors": [
+            "Samsung Ventures"
+          ],
+          "participants": [
+            "Qualcomm",
+            "Intel",
+            "Andreessen Horowitz",
+            "Redpoint Ventures",
+            "Ignition Partners",
+            "AMD"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2009 (founded 25 April 2009)",
+          "source": "https://en.wikipedia.org/wiki/BlueStacks",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Rosen Sharma, Jay Vaishnav and Suman Saraf",
+          "source": "https://en.wikipedia.org/wiki/BlueStacks",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Campbell, California, United States",
+          "source": "https://en.wikipedia.org/wiki/BlueStacks",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BlueStacks App Player, which runs Android apps and games on PC and Mac, with BlueStacks X (cloud), BlueStacks Air (for Apple silicon) and the BlueStacks 16 desktop release",
+          "source": "https://en.wikipedia.org/wiki/BlueStacks",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "now.gg, Inc. (formerly Bluestack Systems, Inc.)",
+          "source": "https://en.wikipedia.org/wiki/BlueStacks",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating under now.gg, Inc.; the App Player passed one billion downloads by February 2021 (Wikipedia), and BlueStacks 16 launched in October 2026.",
+          "source": "https://en.wikipedia.org/wiki/BlueStacks",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The three encoded rounds total $27 million; reported totals vary between $24 million and $27 million. Qualcomm invested an undisclosed sum in April 2012 and Intel Capital about $1 million in May 2013 (neither encoded), and a claimed November 2019 Intel round of $22 million appears only in a secondary blog summary and is not encoded.",
+          "source": "https://techcrunch.com/2012/04/10/qualcomm-invests-in-bluestacks/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bluevine is a financial technology company providing digital banking and lending services for small and medium-sized businesses in the United States, including business checking, lines of credit, term loans, invoice factoring, and payments tools. Valley National Bancorp announced in September 2026 that it would acquire Bluevine, with the deal expected to close in early 2027; the company continues to operate under its own brand and site.",
@@ -131230,9 +131814,144 @@
       "hq_city": "Jersey City",
       "hq_country": "United States",
       "name": "Bluevine",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://bluevine.com"
+      "website": "https://bluevine.com",
+      "funding_rounds": [
+        {
+          "id": "bluevine-series-c-2016",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2016-01-20",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.bluevine.com/newsroom/bluevine-grows-12x-in-2015-raises-40-million",
+          "note": "Evidence note: Company release (20 January 2016, fetched): $40 million Series C led by Menlo Ventures. A new Silicon Valley Bank debt facility announced alongside the round is debt and is excluded.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "Rakuten FinTech Fund",
+            "Lightspeed Venture Partners",
+            "83North",
+            "Correlation Ventures"
+          ]
+        },
+        {
+          "id": "bluevine-series-d-2016",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2016-12-14",
+          "amount": 49000000,
+          "currency": "USD",
+          "source": "https://www.bluevine.com/newsroom/fintech-startup-bluevine-raises-49-million-series-d",
+          "note": "Evidence note: Company release via PR Newswire (14 December 2016, fetched): $49 million Series D 'led by existing investors' collectively; no single lead was named, so all six named investors are encoded as participants.",
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Menlo Ventures",
+            "83North",
+            "Citi Ventures",
+            "Rakuten FinTech Fund",
+            "Silicon Valley Bank"
+          ]
+        },
+        {
+          "id": "bluevine-series-e-2018",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2018-06-05",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://www.bluevine.com/newsroom/bluevine-raises-60-million-in-series-e-funding-led-by-menlo-ventures-2",
+          "note": "Evidence note: Company release (5 June 2018, fetched): $60 million Series E led by Menlo Ventures with new investor SVB Capital; the release says all major existing investors also participated without naming them.",
+          "lead_investors": [
+            "Menlo Ventures"
+          ],
+          "participants": [
+            "SVB Capital"
+          ]
+        },
+        {
+          "id": "bluevine-series-e-extension-undated",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://news.crunchbase.com/startups/bluevine-banks-102-5m-in-series-f/",
+          "note": "Evidence note: Crunchbase News (19 November 2019, fetched) records that Bluevine last raised before the Series F in July 2018, bringing in $12 million for its Series E. Caplight names M12 and Nationwide as that round's investors, but that is database-only detail and is not encoded in the investor fields."
+        },
+        {
+          "id": "bluevine-series-f-2019",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2019-11-19",
+          "amount": 102500000,
+          "currency": "USD",
+          "source": "https://www.bluevine.com/newsroom/bluevine-raises-102m-series-f",
+          "note": "Evidence note: Company release (19 November 2019, fetched): $102.5 million Series F led by ION Crossover Partners, corroborated by TechCrunch and FT Partners.",
+          "lead_investors": [
+            "ION Crossover Partners"
+          ],
+          "participants": [
+            "Lightspeed Venture Partners",
+            "Menlo Ventures",
+            "83North",
+            "SVB Capital",
+            "Nationwide",
+            "Citi Ventures",
+            "M12",
+            "MUFG Innovation Partners",
+            "O.G. Tech",
+            "Vintage Investment Partners",
+            "ION Group",
+            "Maor Investments"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013",
+          "source": "https://techcrunch.com/2019/11/19/bluevine-raises-102-5m-more-for-banking-services-that-target-small-businesses/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Eyal Lifshitz (co-founder and chief executive); co-founder Nir Klar is named in the corpus record",
+          "source": "https://techcrunch.com/2019/11/19/bluevine-raises-102-5m-more-for-banking-services-that-target-small-businesses/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Redwood City, California, United States",
+          "source": "https://www.bluevine.com/newsroom/bluevine-raises-102m-series-f",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bluevine Business Banking: a business checking account integrated with Line of Credit, Term Loan and Invoice Factoring working-capital products for small businesses",
+          "source": "https://www.bluevine.com/newsroom/bluevine-raises-102m-series-f",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating. Valley National Bancorp signed a definitive agreement in September 2026 to acquire Bluevine for approximately $340 million (FT Partners transaction profile); the company continues to operate under its own brand.",
+          "source": "https://ftpartners.com/eecwih1bhiad/5rAMeisoYTzlJqaF7G4OZH/997aabb6f82a8c2d3f591528d5a4b4a4/FT_Partners_Profile_-_Bluevine.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Cumulative equity totals conflict across reports: TechCrunch put total equity at $240-250 million at the Series F, while Finovate put equity at $173 million after the June 2018 Series E. Debt facilities, including a $200 million Credit Suisse revolving facility (May 2018) and a $75 million Atalaya facility (September 2020), are excluded from the rounds.",
+          "source": "https://techcrunch.com/2019/11/19/bluevine-raises-102-5m-more-for-banking-services-that-target-small-businesses/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BlueVoyant is a cybersecurity company providing an end-to-end internal and external cyber defense platform, combining managed detection and response, third-party/supply-chain cyber risk management, digital risk protection and professional services. Founded by former Fortune 500 and government cyber officials, it serves companies and government entities worldwide from its New York City headquarters.",
@@ -131272,9 +131991,118 @@
       "hq_city": "New York City",
       "hq_country": "United States",
       "name": "BlueVoyant",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.8vc.com/companies",
-      "website": "https://www.bluevoyant.com"
+      "website": "https://www.bluevoyant.com",
+      "funding_rounds": [
+        {
+          "id": "bluevoyant-series-b-undated",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 82500000,
+          "currency": "USD",
+          "source": "https://www.crn.com/news/security/bluevoyant-raises-68-million-to-boost-security-services-tools",
+          "note": "Evidence note: Series B of $82.5 million in June 2019, backed by Fiserv (CRN, July 2020, and GlobalVenturing, both fetched); no lead investor is named in fetched sources and no exact announcement day is attested.",
+          "participants": [
+            "Fiserv"
+          ]
+        },
+        {
+          "id": "bluevoyant-series-c-2020",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2020-07-16",
+          "amount": 68000000,
+          "currency": "USD",
+          "source": "https://www.bluevoyant.com/press-releases/bluevoyant-fin-press-release-july-2020",
+          "note": "Evidence note: Company release (16 July 2020, fetched): a $68 million third round of funding led by Temasek, encoded as Series C per AlleyWatch and Fintech Global; Wilson Sonsini's release for Temasek mislabels the same round as a Series B. Other participants were described only as new and existing investors.",
+          "lead_investors": [
+            "Temasek"
+          ]
+        },
+        {
+          "id": "bluevoyant-series-d-2022",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2022-02-23",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://libertycapitallp.com/wp-content/uploads/2022/03/BlueVoyant_Press_Release.pdf",
+          "note": "Evidence note: Liberty Strategic Capital release (23 February 2022, fetched): a $250 million Series D, of which Liberty invested $125 million; corroborated by TechCrunch and Reuters. Two secondary profiles report $260 million; the release figure is encoded.",
+          "lead_investors": [
+            "Liberty Strategic Capital"
+          ],
+          "participants": [
+            "ISTARI",
+            "Eden Global Partners",
+            "8VC"
+          ]
+        },
+        {
+          "id": "bluevoyant-series-e-2023",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2023-11-29",
+          "amount_text": "Undisclosed",
+          "source": "https://www.pritzkerorg.com/news/bluevoyant-acquires-conquest-cyber-to-meet-market-need-for-comprehensive-managed-detection-and-response-and-cyber-risk-posture-solutions",
+          "note": "Evidence note: Company release via PR Newswire (29 November 2023, fetched): more than $140 million in Series E funding led by existing investors Liberty Strategic Capital and ISTARI, raised alongside the acquisition of Conquest Cyber. Eden Global Capital Partners served as strategic advisor, not as an investor.",
+          "lead_investors": [
+            "Liberty Strategic Capital",
+            "ISTARI"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (launched in July 2017)",
+          "source": "https://vcnewsdaily.com/bluevoyant/venture-capital-funding/rqjgcwcjvl",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "James (Jim) Rosenthal (co-founder and chief executive) and Thomas (Tom) Glocer (co-founder)",
+          "source": "https://www.crn.com/news/security/bluevoyant-raises-68-million-to-boost-security-services-tools",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States",
+          "source": "https://www.bluevoyant.com/press-releases/bluevoyant-fin-press-release-july-2020",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "An end-to-end cyber defence platform spanning managed detection and response, third-party cyber risk management, digital risk protection and professional services",
+          "source": "https://www.bluevoyant.com/press-releases/bluevoyant-fin-press-release-july-2020",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BlueVoyant, LLC",
+          "source": "https://libertycapitallp.com/wp-content/uploads/2022/03/BlueVoyant_Press_Release.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; it acquired Conquest Cyber in November 2023 alongside the Series E raise.",
+          "source": "https://www.pritzkerorg.com/news/bluevoyant-acquires-conquest-cyber-to-meet-market-need-for-comprehensive-managed-detection-and-response-and-cyber-risk-posture-solutions",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Company-reported cumulative totals: $275 million by July 2020 (company release) and nearly $646 million by November 2023 (SC Media). The Series D was reported at a valuation of over $1 billion (Reuters and TechCrunch); a valuation is not a round size. The company's 2017 initial funding is not encoded: no fetched primary or trade source names its terms.",
+          "source": "https://techcrunch.com/2022/02/23/bluevoyant-nabs-250m-to-help-enterprises-nab-malicious-hackers-and-stop-security-breaches/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blume is a local-first desktop tool that tracks the work of AI coding agents (such as Claude Code, Codex and Cursor) end to end, packaging each delivery with its brief, tasks, agent runs, code revisions, tests and screenshots so a human can review the evidence and approve what ships. It began in 2025 as a landing-page builder with automatic content updates — the 'living websites' product Icebreaker lists — before pivoting to the coding-agent delivery/review product it sells today.",
@@ -131311,9 +132139,59 @@
         }
       ],
       "name": "Blume",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://blume.page"
+      "website": "https://blume.page",
+      "funding_rounds": [
+        {
+          "id": "blume-pre-seed-undated",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.icebreaker.vc/portfolio",
+          "note": "Evidence note: Icebreaker.vc's own portfolio page (fetched) lists Blume as a pre-seed company in Norway; fsome's tracker of Icebreaker's rounds dates the pre-seed to 1 March 2026. The amount is undisclosed and no exact announcement date is attested in a primary source.",
+          "participants": [
+            "Icebreaker.vc"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Peder Aaby and Olav Ljosland",
+          "source": "https://nstartup.me/startups/11b8933c-b8aa-4eac-ad51-4c24e76e76fd",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Norway (per Icebreaker.vc's portfolio listing; no city is attested in fetched sources)",
+          "source": "https://www.icebreaker.vc/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Blume Deliveries, a local-first desktop app that tracks the work of AI coding agents (Claude Code, Codex, Cursor) end to end - brief, tasks, agent runs, code revisions, tests and screenshots - so a human can review the evidence and approve what ships",
+          "source": "https://blume.page",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, with version 2.0.39 shipping in December 2026; it pivoted from a 2025 'living websites' landing-page builder to the coding-agent delivery and review product.",
+          "source": "https://blume.page",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Icebreaker.vc is the only investor attested in fetched sources. The corpus record gives no founding year and secondary profiles conflict (2025 versus 2026), so no founded-year fact is encoded.",
+          "source": "https://www.icebreaker.vc/portfolio",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Blunetic is an AI Growth Platform for UK small businesses, giving each business its own AI team working around the clock as receptionist, customer support, lead follow-up, marketing and business analyst. The Chesterfield-based company is already live with paying clients across the UK.",
@@ -131336,9 +132214,75 @@
       "hq_city": "Chesterfield",
       "hq_country": "United Kingdom",
       "name": "Blunetic",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://haatch.com/portfolio",
-      "website": "https://www.blunetic.co.uk"
+      "website": "https://www.blunetic.co.uk",
+      "funding_rounds": [
+        {
+          "id": "blunetic-pre-seed-2026",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2026-12-03",
+          "amount": 585000,
+          "currency": "GBP",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "note": "Evidence note: Company release (3 December 2026, fetched): a £585,000 pre-seed round from Haatch, corroborated by Business Matters. Encoded in GBP following the corpus convention for non-USD rounds (amount_usd left empty, figure carried in amount_text).",
+          "lead_investors": [
+            "Haatch"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Sahaya Christen C (founder and chief executive; coverage gives his full name as Sahaya Christen Christlo)",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Chesterfield, Derbyshire, United Kingdom",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Blunetic Ltd (registered in England and Wales)",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The AI Growth Platform: a managed team of AI agents acting as receptionist, customer support, lead follow-up, marketing and business analyst for UK small businesses, set up and run by Blunetic's own team",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; already live with paying clients across the UK (company release, December 2026).",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The £585,000 pre-seed from Haatch (December 2026) is the company's first disclosed round.",
+          "source": "https://www.blunetic.co.uk/news/blunetic-raises-585k-from-haatch",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BMSer Technology (Hangzhou Xieneng Technology Co., Ltd.) is a leading third-party provider of new-energy battery management system (BMS) products and application solutions, built on its own chip and active-balancing technology. Its BMS products serve energy storage, power, electric vehicle and communication base-station backup-power applications, and it reports the top global shipment share among third-party energy-storage BMS suppliers.",
@@ -131346,16 +132290,90 @@
       "hq_city": "Hangzhou",
       "hq_country": "China",
       "name": "BMSer Technology",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://en.bmser.com"
+      "website": "https://en.bmser.com",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012 (established 23 May 2012)",
+          "source": "https://autodata.gasgoo.com/en/suppliers/1905230414151290881",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Zhou Xunwei (founder and chief executive; also the company's legal representative)",
+          "source": "https://equityzen.com/company/bmsertechnoogy/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Hangzhou, Zhejiang, China",
+          "source": "https://en.bmser.com/about",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Hangzhou Xieneng Technology Co., Ltd.",
+          "source": "https://en.bmser.com/about",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Third-party battery management systems (BMU, BAU and BCU units) built on its own active-balancing chips and algorithms, serving energy storage, power, electric vehicle and communication base-station backup applications",
+          "source": "https://en.bmser.com/about",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; listed on China's National Equities Exchange and Quotations (NEEQ, code 836506) and ranked the top third-party energy-storage BMS supplier by shipments (GGII data, via the company's site).",
+          "source": "https://equityzen.com/company/bmsertechnoogy/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "No round is encoded: Dealroom lists a February 2024 Series C with Xiaomi, CITIC Securities, Geely Holding and Lenovo Capital participating, and the company's own history page records a strategic investment by State Power Investment Group and an initial investment by Matrix Partners, but no primary or trade source naming round terms was fetched, and database-only claims are excluded.",
+          "source": "https://dealroom.co/companies/hangzhou-xieneng-technology/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Boardwalk is a permissionless, community-centered fee-protection protocol for launching, discovering and participating in transparent token economies across chains including Ethereum, Base and Arbitrum. Issuers launch a token through a transparent auction with rules set up front; on graduation the raise seeds permanently locked liquidity, fee routing is written into the token itself, and BWLK stakers vote each epoch to direct designated protocol fees.",
       "name": "Boardwalk",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.useboardwalk.com"
+      "website": "https://www.useboardwalk.com",
+      "profile_facts": [
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Boardwalk, a permissionless token-launch protocol: issuers launch tokens through transparent auctions (Express, 24-hour, or Standard, 2-day) with fee percentages written into the token and graduation seeding permanently locked liquidity; the BWLK token is burned to launch an economy and staked to direct protocol fees",
+          "source": "https://www.useboardwalk.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Winding down: the team announced the end of active development in December 2026. Hosted interfaces closed on 7 December 2026, the BMX-to-BWLK migration runs until 20 January 2027, and the deployed contracts remain onchain.",
+          "source": "https://xitter.gq/useboardwalk",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "No venture round was found in fetched sources. BWLK is the protocol's own token and third-party tokens launch through Boardwalk's auctions; neither is fundraising by Boardwalk itself, and no token sale by the company is encoded.",
+          "source": "https://www.useboardwalk.com/docs/launching",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BOB ('Build on Bitcoin') is a hybrid Bitcoin Layer-2 network / Bitcoin DeFi gateway that combines Bitcoin security with Ethereum (EVM) programmability. Its Gateway product is an intents-based, non-custodial swaps engine that lets users and apps trade native BTC into stablecoins, Bitcoin wrappers and other assets across multiple chains in a single transaction.",
@@ -131393,9 +132411,125 @@
         }
       ],
       "name": "BOB (Build on Bitcoin)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://www.gobob.xyz"
+      "website": "https://www.gobob.xyz",
+      "funding_rounds": [
+        {
+          "id": "bob-build-on-bitcoin-angel-round",
+          "stage": "Angel",
+          "stage_normalised": "Angel",
+          "amount": 1600000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2025-08-07-bob-raises-9-5-million-usd-strategic-funding-round-bitcoin-defi-365928",
+          "note": "Evidence note: The Block (7 August 2025, fetched) records an earlier $1.6 million angel investor round; Odaily's summary of the company announcement names Anchorage chief executive Nathan McCauley among its participants. The round's date is not disclosed in fetched sources, so no announcement date or year-based ID is used."
+        },
+        {
+          "id": "bob-build-on-bitcoin-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-03-27",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2024/03/27/hybrid-layer-2-bob-raises-10m-to-support-evm-compatible-bitcoin-layer-2",
+          "note": "Evidence note: Seed round announced 27 March 2024 (company release, London; CoinDesk, fetched). Coinbase Ventures' participation is attested by Unchained's mainnet coverage rather than the release's own list; angel investors Dan Held and Domo also participated.",
+          "lead_investors": [
+            "Castle Island Ventures"
+          ],
+          "participants": [
+            "Mechanism Ventures",
+            "Bankless Ventures",
+            "CMS Ventures",
+            "UTXO Management",
+            "Asymmetric",
+            "Antalpha",
+            "Web3.com Ventures",
+            "BTC Frontier Fund",
+            "Zeeprime",
+            "Coinbase Ventures"
+          ]
+        },
+        {
+          "id": "bob-build-on-bitcoin-strategic-round-2025",
+          "stage": "Strategic round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-08-07",
+          "amount": 9500000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2025-08-07-bob-raises-9-5-million-usd-strategic-funding-round-bitcoin-defi-365928",
+          "note": "Evidence note: Strategic round announced 7 August 2025 (The Block and CoinDesk, fetched), described as the latest of a series of strategic closings since December 2024; no lead investor was named. New strategic investors Anchorage, Amber Group and Sats Ventures joined; the rest are multi-round investors per the company's statement.",
+          "participants": [
+            "Castle Island Ventures",
+            "Ledger Cathay Fund",
+            "RockawayX",
+            "Asymmetric",
+            "IOSG Ventures",
+            "UTXO Management",
+            "Daedalus",
+            "CMS",
+            "Bankless Ventures",
+            "Hypersphere",
+            "Alliance",
+            "Sigil/Zeeprime",
+            "Anchorage",
+            "Amber Group",
+            "Sats Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.coindaro.com/projects/bob-crypto-chain-halt-gateway/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Alexei Zamyatin and Dominik Harz",
+          "source": "https://www.coindesk.com/business/2024/03/27/hybrid-layer-2-bob-raises-10m-to-support-evm-compatible-bitcoin-layer-2",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (the seed release was datelined London)",
+          "source": "https://www.uktechnews.info/2024/03/27/distributed-crafts-t-a-bob-build-on-bitcoin-secures-7-9-million-seed-investment-led-by-castle-island-ventures/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Distributed Crafts (trading as BOB, Build on Bitcoin)",
+          "source": "https://www.uktechnews.info/2024/03/27/distributed-crafts-t-a-bob-build-on-bitcoin-secures-7-9-million-seed-investment-led-by-castle-island-ventures/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BOB Gateway, an intents-based, non-custodial swaps engine for native BTC across chains, and the BOB hybrid Layer-2 chain combining Bitcoin security with EVM programmability",
+          "source": "https://www.coindesk.com/business/2024/03/27/hybrid-layer-2-bob-raises-10m-to-support-evm-compatible-bitcoin-layer-2",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, but winding down its chain: on 17 December 2026 the team announced the BOB token and DAO will migrate to Ethereum, that focus shifts to BOB Gateway, and that the BOB chain will halt on 20 March 2027.",
+          "source": "https://www.coindaro.com/bob-chain-halt-march-2027-tbtc/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total funding of $21 million (CoinDesk) or $21.1 million (The Block) across the seed, the earlier angel round and the strategic rounds since December 2024; the figures reconcile to the three encoded rounds. The BOB token is the network's own token, and no fetched source frames any encoded round as a token sale.",
+          "source": "https://www.theblock.co/news/deals/2025-08-07-bob-raises-9-5-million-usd-strategic-funding-round-bitcoin-defi-365928",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "London",
+      "hq_country": "United Kingdom"
     },
     {
       "description": "Bobsled is a cross-cloud data sharing / data product platform that lets data providers, SaaS companies and other data producers build, distribute and govern data products natively into the platforms where their customers work (Snowflake, Databricks, BigQuery, AWS, Azure and others). It provides a single control plane for sharing, entitlements and delivery without building custom pipelines per customer.",
@@ -131446,9 +132580,85 @@
       "hq_city": "Los Angeles",
       "hq_country": "United States",
       "name": "Bobsled",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://www.bobsled.co"
+      "website": "https://www.bobsled.co",
+      "funding_rounds": [
+        {
+          "id": "bobsled-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-04-25",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.bobsled.com/resources/bobsled-raises-24-million-to-make-cross-cloud-data-sharing-a-reality",
+          "note": "Evidence note: Company release (25 April 2023, fetched): a $7 million seed round led by .406 Ventures, disclosed for the first time alongside the Series A; .406 Ventures' own investment note dates its seed lead to February 2022.",
+          "lead_investors": [
+            ".406 Ventures"
+          ]
+        },
+        {
+          "id": "bobsled-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-04-25",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2023/04/25/bobsled-raises-17m-series-a-to-make-cross-cloud-data-sharing-easier/",
+          "note": "Evidence note: TechCrunch (25 April 2023, fetched): a $17 million Series A co-led by Greycroft and Madrona Venture Group, with .406 Ventures participating (Madrona's investment note). Form D aggregations also name K5 Global and Aviso Ventures as co-investors; that detail is not encoded.",
+          "lead_investors": [
+            "Greycroft",
+            "Madrona"
+          ],
+          "participants": [
+            ".406 Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.bobsled.com/resources/bobsled-raises-24-million-to-make-cross-cloud-data-sharing-a-reality",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jake Graham, Andy Jefferson and Josh Neckes",
+          "source": "https://www.bobsled.com/resources/introducing-bobsled-the-first-data-sharing-platform",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Angeles, California, United States (per investor and Form D aggregations; flagged as secondary in the research file)",
+          "source": "https://fundraisingfox.com/investors/madrona-venture-group/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "A cross-cloud data sharing platform that lets data providers, SaaS companies and data producers build, distribute and govern data products natively into the platforms where their customers work (Snowflake, Databricks, BigQuery, AWS, Azure); it is now also positioned for data products serving AI agents",
+          "source": "https://www.bobsled.com/resources/bobsled-raises-24-million-to-make-cross-cloud-data-sharing-a-reality",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; no funding round has been disclosed since the April 2023 announcement.",
+          "source": "https://www.bobsled.com/resources/bobsled-raises-24-million-to-make-cross-cloud-data-sharing-a-reality",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "$24 million raised across the seed and Series A rounds (company release). TechCrunch reported an $87 million valuation at the Series A; a valuation is not a round size and appears only in this note.",
+          "source": "https://techcrunch.com/2023/04/25/bobsled-raises-17m-series-a-to-make-cross-cloud-data-sharing-easier/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bobyard builds AI takeoff and estimating software for construction trade contractors, starting with commercial landscaping. Its computer-vision models read construction drawings and plan sets to count materials and produce quantities, costs and bids in minutes instead of the weeks manual estimating can take. The company raised a $35M Series A led by 8VC in December 2025, with Pear VC among the participants.",
@@ -131471,9 +132681,76 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bobyard",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://pear.vc/companies/",
-      "website": "https://www.bobyard.com"
+      "website": "https://www.bobyard.com",
+      "funding_rounds": [
+        {
+          "id": "bobyard-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-12-10",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.01net.it/wp-json/wp/v2/posts/9017846375",
+          "note": "Evidence note: Business Wire release (10 December 2025, fetched via republication): a $35 million Series A led by 8VC with Pear VC, Primary Venture Partners, Tishman Speyer, RXR, Caffeinated Capital and Merrick Ventures participating.",
+          "lead_investors": [
+            "8VC"
+          ],
+          "participants": [
+            "Pear VC",
+            "Primary Venture Partners",
+            "Tishman Speyer",
+            "RXR",
+            "Caffeinated Capital",
+            "Merrick Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.01net.it/wp-json/wp/v2/posts/9017846375",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Michael Ding (founder and chief executive)",
+          "source": "https://www.01net.it/wp-json/wp/v2/posts/9017846375",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (per the company's Series A release; one database lists Menlo Park)",
+          "source": "https://www.01net.it/wp-json/wp/v2/posts/9017846375",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "AI takeoff and estimating software for construction trade contractors: computer-vision models read drawings and plan sets to count materials and produce quantities, costs and bids, starting with commercial landscaping and expanding into further trades",
+          "source": "https://www.01net.it/wp-json/wp/v2/posts/9017846375",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; Bobyard 2.0 launched in April 2026 and its site lists six trades (landscaping, electrical, plumbing, mechanical, interior finishes and paving).",
+          "source": "https://www.descubre.vc/en/bobyard",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Databases report about $38.6 million raised in total, including an earlier seed led by Primary Venture Partners (Descubre); only the $35 million Series A is encoded, because no primary or trade source for the seed's terms was fetched.",
+          "source": "https://www.descubre.vc/en/bobyard",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bocada makes vendor-neutral backup reporting and monitoring software for enterprise data protection. Its Bocada Enterprise and Bocada Cloud products automate backup operations oversight, compliance auditing and recoverability reporting across dozens of backup applications from a single pane of glass. Madrona lists it as an exit, acquired by a private strategic purchaser in 2016, but the company continues to operate and sell its products under its own name.",
@@ -131489,9 +132766,53 @@
       ],
       "hq_country": "United States",
       "name": "Bocada",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.madrona.com/portfolio",
-      "website": "https://www.bocada.com"
+      "website": "https://www.bocada.com",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2001 (Madrona's initial investment year; one aggregator notes a 1999/2001 ambiguity)",
+          "source": "https://www.madrona.com/companies/?status=exit&cat=data-infrastructure&stage=",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Kirkland, Washington, United States",
+          "source": "https://www.edn.com/bocada-updates-prism-platform-sets-the-bar-for-intuitive-in-depth-data-protection-reporting-and-analysis/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bocada Inc. (per the company's own releases; a later aggregator gives Bocada LLC)",
+          "source": "https://www.edn.com/bocada-updates-prism-platform-sets-the-bar-for-intuitive-in-depth-data-protection-reporting-and-analysis/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bocada Enterprise and Bocada Cloud: vendor-neutral backup reporting and monitoring software that automates backup operations oversight, compliance auditing and recoverability reporting across dozens of backup applications from a single pane of glass",
+          "source": "https://www.madrona.com/companies/?status=exit&cat=data-infrastructure&stage=",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by an unnamed private strategic purchaser in 2016 (Madrona exit listing), but continues to operate and sell its products under its own name; it acquired the JobR remediation product from Biomni in October 2024 (aggregator report).",
+          "source": "https://www.madrona.com/companies/?status=exit&cat=data-infrastructure&stage=",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Databases report $13.5 million across two early rounds (a $4 million round in February 2001 and a $9.5 million Series C in January 2005, with Madrona and Second Avenue Partners among the investors); no primary or trade source naming a round was fetched, so no round is encoded. The corpus-listed founders were not corroborated by a fetched source and no founders fact is encoded.",
+          "source": "https://www.thecompanycheck.com/company/b/bocada/ni28q2j2ol060dhrp",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bodygram develops AI body-measurement technology that produces accurate body measurements, body composition and posture data from smartphone scans and photos. The technology is used in apparel and uniform sizing, retail, health, fitness and insurance applications. It spun out of the custom-shirt business Original Stitch / Original Inc.",
@@ -131514,9 +132835,60 @@
         }
       ],
       "name": "Bodygram",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://startx.com/companies",
-      "website": "https://www.bodygram.com"
+      "website": "https://www.bodygram.com",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://pitchbook.com/profiles/company/327128-41",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jin Koh (founder; founder and chairman)",
+          "source": "https://techcrunch.com/2018/07/02/original-stitchs-new-bodygram-will-measure-your-body/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Tokyo, Japan (per Crunchbase and ZoomInfo profiles; flagged as database-sourced in the research file)",
+          "source": "https://www.crunchbase.com/organization/bodygram",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bodygram Inc.",
+          "source": "https://www.crunchbase.com/organization/bodygram",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "An AI body-measurement platform that produces body measurements, body composition and posture data from two smartphone photos, sold to apparel, uniform, retail, health, fitness and insurance customers via APIs and no-code tools",
+          "source": "https://dealroom.co/companies/bodygram/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; spun out of Original Stitch (Original, Inc.), the custom-shirt business in which the measurement technology began.",
+          "source": "https://venturebeat.com/technology/original-stitch-launches-its-ai-shirt-fitting-tool-out-of-beta",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Databases report about $17 million raised, including a JAFCO-led round dated June 2020 (Dealroom) and two early-stage deals (PitchBook); no primary or trade source naming a Bodygram round was fetched, so no round is encoded. The $5 million seed reported by VentureBeat in 2017 was raised by Original Stitch, the parent company, not by Bodygram.",
+          "source": "https://dealroom.co/companies/bodygram/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BoilingData built a serverless analytics platform that runs high-performance SQL queries directly over cold data stored in Amazon S3, using distributed DuckDB on AWS Lambda instead of managed warehouse clusters. It targeted user-facing and embedded analytics for SaaS products. Icebreaker lists the company as inactive, although its website remains live and now points visitors toward a successor focus, Boilstream / Data Taps.",
@@ -131538,9 +132910,53 @@
       "hq_city": "Helsinki",
       "hq_country": "Finland",
       "name": "BoilingData",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://www.boilingdata.com"
+      "website": "https://www.boilingdata.com",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022 (per the PitchBook profile; database-sourced)",
+          "source": "https://pitchbook.com/profiles/company/525621-07",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dan Forsberg (per the corpus record; the founder is not named on the company's site as fetched - flagged in the research file)",
+          "source": "https://www.boilingdata.com",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Helsinki, Finland (per PitchBook and Crunchbase profiles)",
+          "source": "https://pitchbook.com/profiles/company/525621-07",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "A serverless analytics platform that runs high-performance SQL queries directly over cold data in Amazon S3 using distributed DuckDB on AWS Lambda, with Data Taps for streaming ingestion",
+          "source": "https://www.boilingdata.com",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Icebreaker.vc lists the company as inactive (per the corpus record); its website remains live and directs visitors to a successor focus, Boilstream, alongside the Data Taps product.",
+          "source": "https://www.boilingdata.com",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Icebreaker.vc is the sole investor in database records: PitchBook lists an early-stage deal completed in July 2023 and a further deal marked cancelled in November 2024, amounts undisclosed. No primary or trade source naming a round was fetched, so no round is encoded - unlike Blume in this slice, whose pre-seed is attested on the investor's own current portfolio page.",
+          "source": "https://pitchbook.com/profiles/company/525621-07",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Boku operates a global network for localised payment methods, letting large digital merchants accept direct carrier billing, mobile wallets and account-to-account payments through a single integration. Its network covers hundreds of local payment methods across more than 90 countries for merchants including major streaming, app-store and platform brands. Boku listed on the London Stock Exchange's AIM market in 2017.",
@@ -131590,9 +133006,127 @@
         }
       ],
       "name": "Boku",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.boku.com"
+      "website": "https://www.boku.com",
+      "funding_rounds": [
+        {
+          "id": "boku-funding-round-undated",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/03/15/mobile-payments-boku-35m-nea-telefonic/",
+          "note": "Evidence note: Launch round of $13 million in June 2009: TechCrunch's 2012 funding history records the $13 million June 2009 raise, and Outlook Business names Benchmark Capital, Index Ventures and Khosla Ventures as the investors who came on board with the first round. No stage label appears in fetched sources, so the stage-less spelling is used.",
+          "participants": [
+            "Benchmark Capital",
+            "Index Ventures",
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "boku-series-c-2010",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2010-01-19",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2010/01/19/mobile-payments-boku-funding/",
+          "note": "Evidence note: TechCrunch (19 January 2010, fetched): $25 million in Series C funding led by DAG Ventures with Benchmark Capital, Index Ventures and Khosla Ventures participating, taking total funding to $38 million.",
+          "lead_investors": [
+            "DAG Ventures"
+          ],
+          "participants": [
+            "Benchmark Capital",
+            "Index Ventures",
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "boku-funding-round-2012",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2012-03-15",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/03/15/mobile-payments-boku-35m-nea-telefonic/",
+          "note": "Evidence note: TechCrunch (15 March 2012, fetched): $35 million in total, comprising $30 million from VCs and angels led by new investor NEA and $5 million from strategic investor Telefónica. Wikipedia labels this a further Series C investment; TechCrunch names no stage, so the stage-less spelling is used and the conflict is flagged in the research file.",
+          "lead_investors": [
+            "NEA"
+          ],
+          "participants": [
+            "Telefónica",
+            "Andreessen Horowitz",
+            "DAG Ventures",
+            "Index Ventures",
+            "Khosla Ventures"
+          ]
+        },
+        {
+          "id": "boku-funding-round-2016",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2016-09-05",
+          "amount": 13750000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2016/09/05/boku-carries-through-13-8m-in-new-funding/",
+          "note": "Evidence note: GlobalVenturing (5 September 2016, fetched) reports $13.8 million with Khosla Ventures, Benchmark Capital, NEA, Index Ventures and DAG Ventures participating; Wikipedia reports $13.75 million led by a consortium of UK investors with GMO Payment Gateway. Encoded at $13.75 million with GMO Payment Gateway added to the participants; the date is the coverage date and the amount conflict is flagged in the research file.",
+          "participants": [
+            "Khosla Ventures",
+            "Benchmark Capital",
+            "NEA",
+            "Index Ventures",
+            "DAG Ventures",
+            "GMO Payment Gateway"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Mark Britto, Ron Hirson and Erich Ringewald (Hirson is named co-founder and president in TechCrunch's coverage)",
+          "source": "https://en.wikipedia.org/wiki/Boku,_Inc.",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (per Wikipedia; the company was founded in the United States)",
+          "source": "https://en.wikipedia.org/wiki/Boku,_Inc.",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Boku, Inc.",
+          "source": "https://en.wikipedia.org/wiki/Boku,_Inc.",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Boku Network: a single integration through which large digital merchants accept direct carrier billing, mobile wallets and account-to-account payments, covering hundreds of local payment methods across more than 90 countries",
+          "source": "https://en.wikipedia.org/wiki/Boku,_Inc.",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Publicly listed on the London Stock Exchange's AIM market since November 2017 and operating; the listing is a listing event, not a funding round, and its proceeds are not encoded.",
+          "source": "https://en.wikipedia.org/wiki/Boku,_Inc.",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Wikipedia reports more than $91 million in venture capital funding in total; the four encoded rounds total $86.75 million and reported totals vary by source. No founding-year fact is encoded: sources conflict between 2008 and March 2009.",
+          "source": "https://en.wikipedia.org/wiki/Boku,_Inc.",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "London",
+      "hq_country": "United Kingdom"
     },
     {
       "description": "Bold (legal name Age Bold, Inc.) is a digital healthy-aging platform for older adults, offering personalised, science-backed at-home exercise programmes aimed at improving balance and strength and preventing falls. It is sold mainly through Medicare Advantage plans and health systems and is offered at no cost to members of participating plans. It raised a $7M seed led by Andreessen Horowitz in 2021 and a $17M Series A in 2023.",
@@ -131629,9 +133163,100 @@
       ],
       "hq_country": "United States",
       "name": "Bold (healthy aging)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://agebold.com"
+      "website": "https://agebold.com",
+      "funding_rounds": [
+        {
+          "id": "bold-healthy-aging-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-02-04",
+          "amount": 7000000,
+          "currency": "USD",
+          "source": "https://www.agebold.com/press/bold-announces-7-million-in-seed-funding",
+          "note": "Evidence note: Company announcement (4 February 2021, fetched): $7 million in seed funding led by Andreessen Horowitz, with existing investor Khosla Ventures and new investors Primetime Partners and GingerBread Capital. Khosla's 'existing investor' status implies earlier undisclosed capital, which likely explains the gap between the itemised rounds and the $27 million total claimed in 2023.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Khosla Ventures",
+            "Primetime Partners",
+            "GingerBread Capital"
+          ]
+        },
+        {
+          "id": "bold-healthy-aging-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-09-12",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/bold-announces-17-million-series-a-to-further-accelerate-growth-with-medicare-plans-and-providers-and-support-the-healthy-aging-goals-of-older-adults-everywhere-301924948.html",
+          "note": "Evidence note: Company release via PR Newswire (12 September 2023, fetched): $17 million Series A led by Rethink Impact, bringing the stated total raised to $27 million (a cumulative figure; see the funding-note fact).",
+          "lead_investors": [
+            "Rethink Impact"
+          ],
+          "participants": [
+            "Samsung Next",
+            "Andreessen Horowitz Bio + Health",
+            "Khosla Ventures",
+            "GingerBread Capital",
+            "Primetime Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019 (one aggregator profile says 2020)",
+          "source": "https://www.agebold.com/press/bold-announces-7-million-in-seed-funding",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Amanda Rees (co-founder and chief executive) and Hari Arul (co-founder)",
+          "source": "https://www.agebold.com/press/bold-announces-7-million-in-seed-funding",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Los Angeles, California, United States (per Series A coverage in Finsmes and HIT Consultant; one aggregator says Beverly Hills)",
+          "source": "https://www.prnewswire.com/news-releases/bold-announces-17-million-series-a-to-further-accelerate-growth-with-medicare-plans-and-providers-and-support-the-healthy-aging-goals-of-older-adults-everywhere-301924948.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Age Bold, Inc.",
+          "source": "https://www.agebold.com/press/bold-announces-7-million-in-seed-funding",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bold, a digital healthy-aging platform offering personalised, science-backed at-home exercise programmes to Medicare and Medicare Advantage members, aimed at improving balance and strength and preventing falls",
+          "source": "https://www.prnewswire.com/news-releases/bold-announces-17-million-series-a-to-further-accelerate-growth-with-medicare-plans-and-providers-and-support-the-healthy-aging-goals-of-older-adults-everywhere-301924948.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; sold mainly through Medicare Advantage plans and health systems and participating in the CMS ACCESS programme (company and coverage reports, 2026).",
+          "source": "https://biobase.whitefordresearch.com/companies/age-bold",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The Series A release states $27 million raised in total; the two encoded rounds itemise $24 million. Dealroom lists a further $3 million early-stage deal in September 2022, which is database-only and is not encoded.",
+          "source": "https://www.prnewswire.com/news-releases/bold-announces-17-million-series-a-to-further-accelerate-growth-with-medicare-plans-and-providers-and-support-the-healthy-aging-goals-of-older-adults-everywhere-301924948.html",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bolna is a voice-AI orchestration platform that lets enterprises build, deploy and monitor multilingual AI voice agents for high-volume phone calls across sales, support, collections and recruitment. It routes each call to the most suitable model for the language and call type, with a focus on Indian languages, accents and noisy phone lines. It raised a $6.3M seed round led by General Catalyst in January 2026, after joining Y Combinator's Fall 2025 batch.",
