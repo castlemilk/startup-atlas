@@ -1,0 +1,41 @@
+name: tmp-eo-generate
+"on":
+  push:
+    branches:
+      - data/c10-slice-eo
+    paths:
+      - .github/workflows/tmp-eo-generate.yml
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: data/c10-slice-eo
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: python3 scripts/entity_resolution.py
+      - run: npm run data:generate
+      - name: Print generated sizes and hashes
+        run: |
+          wc -c data/graph.json backend/internal/graph/snapshot.json
+          sha256sum data/graph.json backend/internal/graph/snapshot.json
+          wc -c data/identity.json data/startup-research.json
+          sha256sum data/identity.json data/startup-research.json
+      - name: Commit graph files only
+        run: |
+          git checkout -- data/identity.json data/crawl-source-state.json || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/graph.json backend/internal/graph/snapshot.json
+          if git diff --cached --quiet; then
+            echo "No graph changes"
+          else
+            git commit -m "chore: regenerate graph files for slice EO (temporary)"
+            git push origin HEAD:data/c10-slice-eo
+          fi
