@@ -19889,7 +19889,110 @@
         }
       ],
       "founded_year": 2014,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-30",
+      "funding_rounds": [
+        {
+          "id": "bitrise-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-07-31",
+          "amount": 3200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/07/31/bitrise-raises-3-2m-a-led-by-openocean-to-attack-the-complexity-of-building-apps/",
+          "note": "Evidence note: TechCrunch (31 Jul 2017): Bitrise 'has now raised a Series A funding round worth $3.2 million. The funding round was led by OpenOcean, with participation from Y Combinator, Fiedler Capital and other angel investors.' NOTE: the amounts hypothesised for this slice (Series A $20M, Series B $27M) are WRONG - the fetched sources consistently give $3.2M Series A (2017) and $20M Series B (2019).",
+          "lead_investors": [
+            "OpenOcean"
+          ],
+          "participants": [
+            "Y Combinator",
+            "Fiedler Capital"
+          ]
+        },
+        {
+          "id": "bitrise-series-b-2019",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2019-06-19",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://partechpartners.com/news/bitrise-raises-20m-series-b-transform-way-you-build-and-operate-mobile-apps",
+          "note": "Evidence note: Partech (lead investor) release: 'Bitrise ... today announced a $20 million series B investment. The round was led by Partech joined by new investor Zobito and participation from existing investors OpenOcean, Y Combinator, and Fiedler Capital.' VentureBeat's report of the same announcement (fetched) dates it June 2019 and confirms the $20M Partech-led round and the earlier $3.2M Series A in July 2017. The Partech release states Bitrise had 'raised a combined $23.5M to date' - which matches $3.2M + $20M plus a small earlier seed; VentureBeat's line that the round brought the total 'to over $40 million' is inconsistent with the lead investor's own release and is NOT used. Date 2019-06-19 is the announcement date reported for this release.",
+          "lead_investors": [
+            "Partech"
+          ],
+          "participants": [
+            "Zobito",
+            "OpenOcean",
+            "Y Combinator",
+            "Fiedler Capital"
+          ]
+        },
+        {
+          "id": "bitrise-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-11-18",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://partechpartners.com/news/bitrise-raises-60m-series-c-to-build-mobile-devops-foundation-for-companies-inevitable-mobile-future",
+          "note": "Evidence note: Company Series C release as published by Partech (San Francisco, November 18, 2021): Bitrise 'today announced the close of its $60M Series C funding round. The round was led by ... Insight Partners, and was joined by existing investors including Partech, Open Ocean, Zobito, Fiedler Capital, Y Combinator and H14.' TechCrunch (23 Nov 2021, fetched) confirms the $60M Insight-led Series C and the $3.2M Series A / $20M Series B history. The release's 'total funding to nearly $100M' is cumulative and is not a round amount (the three encoded rounds sum to $83.2M; the gap is unexplained in the fetched sources and no extra round is invented). A $67.5M Series C figure attributed to the company's about page in secondary summaries was not fetched from a primary source and is NOT used.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "Partech",
+            "Open Ocean",
+            "Zobito",
+            "Fiedler Capital",
+            "Y Combinator",
+            "H14"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014 (co-founded in October 2014)",
+          "source": "https://techcrunch.com/2021/11/23/bitrise-mobile-requirements/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Barnabas Birmacher, Daniel Balla and Viktor Benei",
+          "source": "https://techcrunch.com/2021/11/23/bitrise-mobile-requirements/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Budapest, Hungary (headquartered in Budapest, with offices in London, San Francisco, Boston and Tokyo per the 2021 Series C release; remote-first)",
+          "source": "https://partechpartners.com/news/bitrise-raises-60m-series-c-to-build-mobile-devops-foundation-for-companies-inevitable-mobile-future",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bitrise Mobile DevOps platform - mobile continuous integration and delivery (CI/CD) automation for building, testing and releasing iOS and Android apps",
+          "source": "https://partechpartners.com/news/bitrise-raises-20m-series-b-transform-way-you-build-and-operate-mobile-apps",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; remote-first (TechCrunch, Nov 2021); no later priced round was attested in a fetched source",
+          "source": "https://techcrunch.com/2021/11/23/bitrise-mobile-requirements/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $3.2M Series A (Jul 2017, OpenOcean-led), $20M Series B (Jun 2019, Partech-led) and $60M Series C (Nov 2021, Insight Partners-led) - $83.2M encoded. The slice brief's hypothesised $20M Series A / $27M Series B are contradicted by every fetched source and are rejected. Excluded/not rounds: Y Combinator seed/accelerator cheques and a small pre-Series A seed implied by Partech's '$23.5M to date' line after the Series B (no fetched primary source names an amount or stage for a discrete seed round); cumulative totals ('over $40M' in VentureBeat's Series B report - inconsistent with Partech's own $23.5M - and 'nearly $100M' in the Series C release) are notes, not rounds. Legal name was not attested in a fetched non-database source and is omitted.",
+          "source": "https://partechpartners.com/news/bitrise-raises-60m-series-c-to-build-mobile-devops-foundation-for-companies-inevitable-mobile-future",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Black.ai",
@@ -19923,7 +20026,76 @@
       ],
       "hq_country": "Australia",
       "founded_year": 2016,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-30",
+      "funding_rounds": [
+        {
+          "id": "black-ai-seed-plus-2022",
+          "stage": "Seed+ (seed extension)",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-06-28",
+          "amount": 5400000,
+          "currency": "AUD",
+          "source": "https://www.marketinginasia.com/computer-vision-software-startup-blackai-closes-54m-seed-round/",
+          "note": "Evidence note: Marketing in Asia report of the company announcement, published 2022-06-28: computer vision startup Black.ai raised $5.4 million in a Seed+ round led by Jelix Ventures, with support from Right Click Capital and several angel investors; the six-year-old business had then raised $8.55 million in total. Judgement calls: (1) the source states '$5.4 million' with no currency code - the amount is recorded in AUD as an Australian company raising from Australian investors in Australian-origin coverage, flagged here for verification; (2) no Series A is attested in any fetched reputable source - the company's earlier capital (the $8.55M cumulative total less this round) is recorded in the funding-note only, because no fetched reputable source attests a discrete earlier round with amount and stage.",
+          "lead_investors": [
+            "Jelix Ventures"
+          ],
+          "participants": [
+            "Right Click Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://www.marketinginasia.com/computer-vision-software-startup-blackai-closes-54m-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Keaton Okkonen (CEO), Sebastien Collier (CTO), Phoebe Collier (operations lead) and Karthik Rajgopal (director of research)",
+          "source": "https://www.marketinginasia.com/computer-vision-software-startup-blackai-closes-54m-seed-round/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Victoria, Australia",
+          "source": "https://www.blackbird.vc/portfolio/black-ai",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Black.ai autonomous retail platform - computer-vision software that turns existing in-store cameras into AI agents, stitching customer journeys across cameras for conversion, layout, promotion and loss-prevention intelligence, privacy-first with faces blurred by default",
+          "source": "https://black.ai/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Black Innovation 2 Pty Ltd (ACN 617 152 851)",
+          "source": "https://black.ai/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; operating - Australian-based company selling its autonomous retail platform to retailers in Australia, the United States and Central America; Blackbird Ventures invested in 2017 and lists it as an early-stage portfolio company",
+          "source": "https://www.blackbird.vc/portfolio/black-ai",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Had raised $8.55 million in total by June 2022 (company announcement as reported), including the $5.4M Seed+ round recorded here. Earlier capital is not recorded as discrete rounds: no fetched primary or reputable source attests an earlier round's amount and stage (Blackbird's portfolio page confirms a 2017 investment but gives no amount). Database-only round tables (PitchBook/Caplight entries, including a reported October 2018 seed and an October 2025 seed) are EXCLUDED.",
+          "source": "https://www.marketinginasia.com/computer-vision-software-startup-blackai-closes-54m-seed-round/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Blackbird Labs",
@@ -121337,9 +121509,134 @@
       "hq_city": "Beijing",
       "hq_country": "China",
       "name": "Bitmain",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.bitmain.com"
+      "website": "https://www.bitmain.com",
+      "funding_rounds": [
+        {
+          "id": "bitmain-series-a-2017",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2017-08-08",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://news.btcme.com/2018/09/27/bitcoin-mining-giant-bitmain-just-officially-filed-ipo/?amp=1",
+          "note": "Evidence note: CoinDesk reporting (fetched via BTCMe mirror) on Bitmain's HKEX IPO prospectus says a $50 million Series A closed on August 8, 2017, with SCC Venture contributing $18.75 million (largest contributor, treated as lead - judgement call), Richway Investment $12.5M, Sinovation $12.5M, Blue Lighthouse $4.25M, IDG China $1.2M and Beijing Integrated Circuit $0.80M, per the prospectus cap table. Some press dated the round September 2017 (announcement month); the prospectus close date is used.",
+          "lead_investors": [
+            "SCC Venture"
+          ],
+          "participants": [
+            "Richway Investment",
+            "Sinovation Ventures",
+            "Blue Lighthouse",
+            "IDG Capital",
+            "Beijing Integrated Circuit"
+          ]
+        },
+        {
+          "id": "bitmain-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-06-19",
+          "amount": 292700000,
+          "currency": "USD",
+          "source": "https://news.btcme.com/2018/09/27/bitcoin-mining-giant-bitmain-just-officially-filed-ipo/?amp=1",
+          "note": "Evidence note: Same CoinDesk prospectus reporting: the Series B closed $292.7 million on June 19, 2018; SCC Venture led, pitching in over $128.95 million, joined by SC GGFIII, China Taijia, Blue Lighthouse, Coatue, EDBI, Rising Delight Enterprises, FreeS Bit SPV Fund, Richway Investment, Han Guang Capital and FBH Partners. This supersedes pre-prospectus press estimates of a $300-400M Sequoia-led round, and pitch-deck claims of DST Global/GIC backing, which CoinDesk later showed were false (DST and GIC denied investing) - those names are NOT listed.",
+          "lead_investors": [
+            "SCC Venture"
+          ],
+          "participants": [
+            "SC GGFIII",
+            "China Taijia",
+            "Blue Lighthouse",
+            "Coatue",
+            "EDBI",
+            "Rising Delight Enterprises",
+            "FreeS Bit SPV Fund",
+            "Richway Investment",
+            "Han Guang Capital",
+            "FBH Partners"
+          ]
+        },
+        {
+          "id": "bitmain-series-b-plus-2018",
+          "stage": "Series B+",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-08-07",
+          "amount": 442000000,
+          "currency": "USD",
+          "source": "https://www.caixinglobal.com/2018-09-27/top-crypto-mining-equipment-maker-gears-up-for-ipo-101330653.html",
+          "note": "Evidence note: Caixin Global (27 Sep 2018), reporting the draft HKEX prospectus, says Bitmain completed its third round of private fundraising in August, raking in $442 million from multiple investors who bought a combined 3.07% of the company, including Temasek; BitMEX Research's prospectus table (fetched, farside.co.uk) gives the same share-issuance series: $50.0M Aug 2017, $292.7M Jun 2018, $442.0M Aug 2018, total $784.7M. CoinDesk's prospectus reporting names Crimson Partners as the largest contributor ($149.09M, treated as lead) with Casmain, CICFH Entertainment Opportunity, Lioness Capital, Bluebell Global Holdings, Gortane Avatar Investments, Palace Investments, Jumbo Sheen Amber LP, Temasek's Pavilion Capital, Xin BM Investment, Newegg Technology and Shanghai Investment Corporation. DISCREPANCY FLAGGED: CoinDesk's article text gives this round as $422.05M, but that figure is inconsistent with its own participant list and with the Caixin/BitMEX prospectus totals ($442M / $784.7M cumulative, and 3.07% at a $14.4B valuation), so $442M is encoded. Stage text is 'Series B+' (AVCJ, describing the prospectus, uses Series B-plus); normalised to Series B following the EJ Series A extension precedent - if normalise_stage() has a B+ value, this is the row affected. The round was a pre-IPO private round, NOT the IPO itself; the Hong Kong listing application filed 26 Sep 2018 lapsed in March 2019 and is not a round.",
+          "lead_investors": [
+            "Crimson Partners"
+          ],
+          "participants": [
+            "Temasek",
+            "Casmain",
+            "CICFH Entertainment Opportunity",
+            "Lioness Capital",
+            "Bluebell Global Holdings",
+            "Gortane Avatar Investments",
+            "Palace Investments",
+            "Jumbo Sheen Amber LP",
+            "Pavilion Capital",
+            "Xin BM Investment",
+            "Newegg Technology",
+            "Shanghai Investment Corporation"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013",
+          "source": "https://www.coindesk.com/learn/bitmain",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Micree Zhan (Ketuan Zhan) and Jihan Wu",
+          "source": "https://www.caixinglobal.com/2018-09-27/top-crypto-mining-equipment-maker-gears-up-for-ipo-101330653.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Beijing, China",
+          "source": "https://www.coindesk.com/learn/bitmain",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Antminer ASIC cryptocurrency mining hardware (Antminer devices accounted for 94% of revenue in H1 2018 per the IPO prospectus reporting)",
+          "source": "https://techcrunch.com/2018/09/26/bitmain-hong-kong-ipo/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bitmain Technologies Ltd.",
+          "source": "https://www.caixinglobal.com/2018-09-27/top-crypto-mining-equipment-maker-gears-up-for-ipo-101330653.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private, operating; its Hong Kong IPO application, filed 26 Sep 2018, lapsed in March 2019 and no listing followed",
+          "source": "https://www.coindesk.com/markets/2019/03/26/crypto-mining-giant-bitmains-ipo-application-has-officially-expired",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds (all from the 2018 HKEX IPO prospectus as reported by CoinDesk, Caixin and BitMEX Research): $50M Series A (closed Aug 2017, SCC Venture largest contributor), $292.7M Series B (closed 19 Jun 2018, SCC Venture-led) and $442M Series B+ (closed 7 Aug 2018, Crimson Partners largest contributor) - $784.7M in total per the prospectus share-issuance table. Excluded/not rounds: the Hong Kong IPO itself (application lapsed Mar 2019, never priced); pre-prospectus press estimates of a $300-400M Series B; pitch-deck claims of DST Global, GIC, SoftBank and Tencent backing, which those firms denied (CoinDesk investigation, Oct 2018); a reported $1B pre-IPO round and a reported 2021 $600M founder buyout/secondary, neither attested in a fetched primary or reputable source naming it as a company round.",
+          "source": "https://farside.co.uk/unboxing-bitmains-ipo/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitnomial is a U.S. crypto derivatives group that operates a CFTC-regulated exchange, clearinghouse and futures commission merchant, offering leveraged spot, perpetual futures, futures, options and prediction markets with digital asset margin and settlement. It was acquired by Payward, the parent company of Kraken, in 2026 and continues to operate within the Payward group.",
@@ -121368,9 +121665,91 @@
       "hq_city": "Chicago",
       "hq_country": "United States",
       "name": "Bitnomial",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://bitnomial.com"
+      "website": "https://bitnomial.com",
+      "funding_rounds": [
+        {
+          "id": "bitnomial-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-10-06",
+          "amount": 11644051,
+          "currency": "USD",
+          "source": "https://www.nasdaq.com/articles/us-regulated-bitcoin-derivatives-market-bitnomial-raises-$11.6m-in-electric-capital-led",
+          "note": "Evidence note: CoinDesk article syndicated on Nasdaq (published 6 Oct 2020) reports Bitnomial raised $11.6 million in a Series B led by Electric Capital, with additional participation from Jump Capital; the CFTC-regulated market disclosed its equity sale in an Oct. 5 filing with the SEC, and investors joined for a total raise of $11,644,051 (the exact SEC-filed figure is encoded).",
+          "lead_investors": [
+            "Electric Capital"
+          ],
+          "participants": [
+            "Jump Capital"
+          ]
+        },
+        {
+          "id": "bitnomial-funding-round-2024",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-10-15",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://bitnomial.com/news/2024-10-15/perpetual-futures-announcement/",
+          "note": "Evidence note: Company release (Chicago, October 15, 2024): 'The launch of Botanical follows Bitnomial's successful $25 million funding round, led by Ripple ... with participation from new and existing investors.' The release names NO stage, so the round is encoded unlabelled and normalised to Unknown - judgement call. Ripple CEO Brad Garlinghouse joined the board. A $27.8M figure for a July 2024 sale appears only in database/secondary-market profiles summarising an SEC Form D and conflicts with the company's own $25M announcement, so it is NOT used.",
+          "lead_investors": [
+            "Ripple"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://Bitnomial.com/about",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Luke Hoersten (founder and CEO)",
+          "source": "https://Bitnomial.com/about",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Chicago, Illinois, United States",
+          "source": "https://bitnomial.com/news/2024-10-15/perpetual-futures-announcement/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bitnomial Exchange - a CFTC-regulated digital asset derivatives exchange, clearinghouse and brokerage (DCM, DCO and FCM licences); Botanical perpetual futures platform announced in 2024",
+          "source": "https://bitnomial.com/news/2024-10-15/perpetual-futures-announcement/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bitnomial, Inc. (operating subsidiaries are LLCs: Bitnomial Exchange, LLC, Bitnomial Clearinghouse, LLC and Bitnomial Clearing, LLC)",
+          "source": "https://bitnomial.com/news/2024-10-15/perpetual-futures-announcement/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Payward (parent of Kraken); acquisition announced 17 Apr 2026 and completed in May 2026, with Bitnomial continuing to operate within the Payward group - an acquisition, not a funding round",
+          "source": "https://bitnomial.com/news/2026-05-01/payward-completes-acquisition-bitnomial",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $11.6M Series B (Oct 2020, Electric Capital-led, per SEC filing reported by CoinDesk) and $25M funding round (Oct 2024, Ripple-led, company release, no stage named). NOT encoded as a round: the $7.5M of backing reported in April 2020 (Decrypt: 'backed by $7.5 million in funding' from Jump Capital, Coinbase Ventures, DV Chain, RRE Ventures, Digital Currency Group, ValueStream Ventures and Indicator Fund; Crowdfund Insider calls it an equity raise finalised in December, via an SEC filing) - The Block reported in Aug 2020 that Bitnomial had raised about $7M across TWO rounds since 2014 and that Coinbase Ventures backed its Series A, so the $7.5M reads as cumulative early backing, not one attested Series A; database tables splitting it into a Dec 2018 $7.5M Series A (and a 2016 seed/debt) are database-only and EXCLUDED. The May 2026 Payward acquisition (announced at up to $550M cash and stock) is an exit, not a round.",
+          "source": "https://decrypt.co/26169/bitnomial-gets-nod-from-cftc-to-launch-bitcoin-derivatives-exchange",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BitPay is a cryptocurrency payment service provider that provides crypto payment processing services for merchants and businesses, along with a cryptocurrency wallet for consumers. It was founded to provide mobile checkout services to companies that wanted to accept bitcoin.",
@@ -121401,9 +121780,137 @@
       "hq_city": "Atlanta",
       "hq_country": "United States",
       "name": "BitPay",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://bitpay.com"
+      "website": "https://bitpay.com",
+      "funding_rounds": [
+        {
+          "id": "bitpay-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 510000,
+          "currency": "USD",
+          "source": "https://www.bitpay.com/blog/bitpay-to-expand-bitcoin-processing-space-with-510000-funding-round",
+          "note": "Evidence note: Company blog post: 'BitPay, Inc. ... has taken their first outside investment by closing a seed round totaling $510,000. Investors include Shakil Khan, Barry Silbert, Jimmy Furland, Roger Ver, and other angel investors.' No lead is named (Khan is listed first but not called lead), so no lead is encoded. The post is undated in the fetched text; CoinDesk's May 2013 report quotes Gallippi that BitPay 'raised seed funding in January and February', so the round is dated to early 2013 only in this note and announced is omitted.",
+          "participants": [
+            "Shakil Khan",
+            "Barry Silbert",
+            "Jimmy Furland",
+            "Roger Ver"
+          ]
+        },
+        {
+          "id": "bitpay-seed-2013-2m",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-05-16",
+          "amount": 2000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/markets/2013/05/16/peter-thiel-founders-fund-lead-2-million-funding-round-in-bitpay",
+          "note": "Evidence note: CoinDesk (16 May 2013): 'Peter Thiel's Founders Fund is leading a group of investors into funding the merchant services firm BitPay' in a $2 million round; joining Founders Fund was Heisenberg Capital, and all existing seed shareholders used their pro rata rights. The article does not itself label the round 'seed'; the seed label rests on the round's position (pre-Series A, following the $510K seed) and on later company/press summaries of BitPay's seed rounds - judgement call flagged.",
+          "lead_investors": [
+            "Founders Fund"
+          ],
+          "participants": [
+            "Heisenberg Capital"
+          ]
+        },
+        {
+          "id": "bitpay-series-a-2014",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2014-05-08",
+          "amount": 30000000,
+          "currency": "USD",
+          "source": "https://bitcoinmagazine.com/business/bitpay-raises-record-30m-series-led-index-ventures-1399945420",
+          "note": "Evidence note: BitPay's own press release as published by Bitcoin Magazine (Atlanta, GA - 8 May 2014): 'BitPay ... today announces a Series A funding round of $30M, led by Index Ventures, with participation from Horizons Ventures, Founders Fund, Felicis Ventures, RRE Ventures, TTV Capital, Sir Richard Branson, and AME Cloud Ventures.' The release's $32.7M total accumulated investment is cumulative and is not encoded as a round amount.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Horizons Ventures",
+            "Founders Fund",
+            "Felicis Ventures",
+            "RRE Ventures",
+            "TTV Capital",
+            "Richard Branson",
+            "AME Cloud Ventures"
+          ]
+        },
+        {
+          "id": "bitpay-series-b-2018",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2018-04-03",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.nasdaq.com/articles/bitpay-raises-$40m-in-series-b-funding-to-expand-into-emerging-asian-markets-2018-04-03",
+          "note": "Evidence note: Bitcoin Magazine report syndicated on Nasdaq (3 Apr 2018): BitPay 'just closed its $40 million extended Series B funding round'; 'Aquiline Capital Partners initially led the Series B round but extended it due to increased investor demand' - 'We were only planning to raise a $30 million round, but due to high demand, we extended the round to $40 million in January.' So the December 2017 $30M Series B announcement and the April 2018 $40M close are ONE round, encoded once at $40M - database tables listing both are double-counting. Participants per the report and BitPay's 2021 Business Wire release: Menlo Ventures, Capital Nine, G Squared, Nimble Ventures, Delta-v Capital, Christopher Klauss Family Office and Alvin Liu. The 'over $70 million' total raised in the report is cumulative and is not a round amount.",
+          "lead_investors": [
+            "Aquiline Capital Partners"
+          ],
+          "participants": [
+            "Menlo Ventures",
+            "Capital Nine",
+            "G Squared",
+            "Nimble Ventures",
+            "Delta-v Capital",
+            "Christopher Klauss Family Office",
+            "Alvin Liu"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011 (company releases say founded in June 2011; CoinDesk reported it was started in May 2011 - month discrepancy flagged, year agreed)",
+          "source": "https://www.businesswire.com/news/home/20210604005137/en/BitPay-Commemorates-10-Years-as-Leading-Blockchain-Payment-Processor",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tony Gallippi and Stephen Pair",
+          "source": "https://www.businesswire.com/news/home/20210604005137/en/BitPay-Commemorates-10-Years-as-Leading-Blockchain-Payment-Processor",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Atlanta, Georgia, United States (headquarters moved to Atlanta in 2013, per the company's seed-round post)",
+          "source": "https://www.bitpay.com/blog/bitpay-to-expand-bitcoin-processing-space-with-510000-funding-round",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BitPay blockchain payment processing platform (Bitcoin Payment Gateway API and merchant payment processing; later also the BitPay Wallet and BitPay Card)",
+          "source": "https://www.bitpay.com/blog/bitpay-to-expand-bitcoin-processing-space-with-510000-funding-round",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BitPay, Inc.",
+          "source": "https://www.bitpay.com/blog/bitpay-to-expand-bitcoin-processing-space-with-510000-funding-round",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; co-founder Stephen Pair is CEO (company Business Wire release, June 2021, marking the company's 10th year)",
+          "source": "https://www.businesswire.com/news/home/20210604005137/en/BitPay-Commemorates-10-Years-as-Leading-Blockchain-Payment-Processor",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $510K Seed (early 2013, angels incl. Shakil Khan, Barry Silbert, Jimmy Furland, Roger Ver), $2M Seed (May 2013, Founders Fund-led), $30M Series A (May 2014, Index Ventures-led) and $40M Series B (closed Apr 2018, Aquiline Capital Partners-led) - over $70M cumulative per the company. Excluded/not rounds: the Dec 2017 $30M Series B first announcement (same round as the $40M extended close, not a separate round); a c.$700K March 2013 seed tranche and other extra tranches seen only in database tables (PitchBook/Crunchbase-style), with no fetched primary or trade-press source; cumulative totals ($32.7M in 2014, over $70M in 2018/2021) are notes, not rounds.",
+          "source": "https://www.nasdaq.com/articles/bitpay-raises-$40m-in-series-b-funding-to-expand-into-emerging-asian-markets-2018-04-03",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitrig is an AI app-building tool that lets users build and ship fully native iOS apps in Swift and SwiftUI by chatting with AI, with no setup or coding required. It was built by former members of Apple's SwiftUI team and participated in Y Combinator's Summer 2025 batch.",
@@ -121446,9 +121953,60 @@
       ],
       "hq_country": "United States",
       "name": "Bitrig",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://designerfund.com/companies",
-      "website": "https://www.bitrig.app"
+      "website": "https://www.bitrig.app",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025 (judgement call: Y Combinator Summer 2025 batch company; its terms of service are dated 27 June 2025 - no explicit founding/incorporation date was attested in a fetched primary source)",
+          "source": "https://www.workatastartup.com/companies/bitrig",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Kyle Macomber, Jacob Xiao and Tim Donnelly",
+          "source": "https://www.workatastartup.com/companies/bitrig",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (Y Combinator Work at a Startup listing location)",
+          "source": "https://www.workatastartup.com/companies/bitrig",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bitrig - an AI app that builds, tests and deploys native Swift/SwiftUI iPhone apps from chat, on the phone itself ('like Lovable for iPhone apps'; built on a custom Swift interpreter, no Xcode required)",
+          "source": "https://www.ycombinator.com/companies/bitrig",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bitrig, Inc.",
+          "source": "https://bitrig.com/terms",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; Y Combinator Summer 2025 company, product available on the App Store (YC company page, fetched)",
+          "source": "https://www.ycombinator.com/companies/bitrig",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no discrete funding round was attested in any fetched primary or reputable trade-press source, so no round is encoded. Database-only claims of a $500K seed/pre-seed round in 2025 (PitchBook/Crunchbase-style profiles, repeated by aggregators) are EXCLUDED under the primary-source standard, and no Y Combinator investment announcement for Bitrig was found or fetched - following the EJ precedent, a YC batch listing alone does not encode an accelerator round. A fourth co-founder, Matt Ricketson, named on the company's later about page in secondary summaries, is not listed as a founder on the fetched YC pages (which name Kyle, Jacob and Tim) and is not included - flagged.",
+          "source": "https://www.ycombinator.com/companies/bitrig",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "bitsCrunch is an AI-enabled blockchain analytics company that provides on-chain data APIs and NFT data forensics, including wash-trading and fraud detection, for developers, marketplaces and digital-asset platforms. It operates a decentralized data network covering multiple blockchains.",
@@ -121470,9 +122028,130 @@
         }
       ],
       "name": "bitsCrunch",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://bitscrunch.com"
+      "website": "https://bitscrunch.com",
+      "funding_rounds": [
+        {
+          "id": "bitscrunch-seed-2021",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2021-09-06",
+          "amount": 750000,
+          "currency": "USD",
+          "source": "https://inc42.com/buzz/nft-focused-blockchain-analytics-startup-bitscrunch-raises-funds-from-genblock-capital/",
+          "note": "Evidence note: Inc42, 6 Sep 2021 (fetched): bitsCrunch raised a seed round of $750K from Covalent, Double Peak, GenBlock Capital, Ledger Prime, MEXC Global and Synaps; no lead designated, so all are participants. Entrepreneur India (fetched) reports the same $750,000 seed and investors.",
+          "participants": [
+            "Covalent",
+            "Double Peak",
+            "GenBlock Capital",
+            "Ledger Prime",
+            "MEXC Global",
+            "Synaps"
+          ]
+        },
+        {
+          "id": "bitscrunch-private-token-2022",
+          "stage": "Private token round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2022-02-24",
+          "amount": 3600000,
+          "currency": "USD",
+          "source": "https://cointelegraph.com/news/bitscrunch-raises-3-6m-in-funding-for-nft-analytics-tools",
+          "note": "Evidence note: Cointelegraph, 25 Feb 2022 (fetched), quoting bitsCrunch's own 24 Feb 2022 announcement: 'We have completed an oversubscribed private token round of $3.6M USD, led by @animocabrands & with participation from @coinbase @cryptocom @polygonstudios & a few others.' TOKEN TEST (explicit): this is NOT a foundation token sale - the source frames bitsCrunch itself as the seller/announcer of its own BCUT private token round, so the round is INCLUDED and flagged as a token round; stage normalised Unknown. The fuller participant list (Borderless Capital, Bison Funds, Mapleblock, Morningstar Ventures, Shima Capital, GravityX, Tykhe Block Ventures, Spark Digital Capital) is from bitsCrunch's own retrospective release on Chainwire, 21 Dec 2023 (fetched).",
+          "lead_investors": [
+            "Animoca Brands"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Crypto.com Capital",
+            "Polygon Studios",
+            "Borderless Capital",
+            "Bison Funds",
+            "Mapleblock",
+            "Morningstar Ventures",
+            "Shima Capital",
+            "GravityX",
+            "Tykhe Block Ventures",
+            "Spark Digital Capital"
+          ]
+        },
+        {
+          "id": "bitscrunch-community-sale-2023",
+          "stage": "Community token sale (CoinList)",
+          "stage_normalised": "Token sale",
+          "announced_on": "2023-12-14",
+          "amount": 3850000,
+          "currency": "USD",
+          "source": "https://chainwire.org/2023/12/21/bitscrunch-bcut-community-sale-sells-out-in-record-24-minutes-raising-3-85m/",
+          "note": "Evidence note: bitsCrunch press release via Chainwire, Munich, 21 Dec 2023 (fetched): the community sale of BCUT, the native utility and governance token for the bitsCrunch network, on CoinList on 14 Dec 2023 raised $3.85 million and added more than 3,300 unique token holders; 7% of the 70,000,000 BCUT supply was made available at $0.055 per token. CoinList's own blog (fetched) confirms over $3.8M in BCUT tokens purchased and a 24-minute sell-out. TOKEN TEST (explicit): included because bitsCrunch itself is the seller of its own token in its own announced sale - it is not a foundation selling another project's tokens; flagged as a public token sale, not venture equity, and stage normalised Unknown."
+        },
+        {
+          "id": "bitscrunch-strategic-2024",
+          "stage": "Strategic round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-01-23",
+          "amount": 2400000,
+          "currency": "USD",
+          "source": "https://www.wamda.com/en/2024/01/uae-cypher-capital-leads-2-4-million-investment-bitscrunch",
+          "note": "Evidence note: Wamda, 23 Jan 2024 (fetched), reporting Cypher Capital's press release: Cypher Capital co-led a $2.4 million strategic investment round in bitsCrunch. JUDGEMENT CALL on leads: bitsCrunch's own releases (Chainwire, 21 Dec 2023 and 5 Mar 2024, both fetched) say the same $2.4M strategic round 'was led by Hashkey Capital, with participation from Chainlink, Gate Labs, Cypher Capital, CoinSwitch Ventures' - the two accounts are reconciled as a co-lead by Cypher Capital and HashKey Capital, with the Chainwire-named firms as participants; Inc42's database table labelling this round 'Series A' is database-only and is not used for the stage.",
+          "lead_investors": [
+            "Cypher Capital",
+            "HashKey Capital"
+          ],
+          "participants": [
+            "Chainlink",
+            "Gate Labs",
+            "CoinSwitch Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2020",
+          "source": "https://inc42.com/buzz/nft-focused-blockchain-analytics-startup-bitscrunch-raises-funds-from-genblock-capital/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Vijay Pravin Maharajan and Saravanan Jaichandaran",
+          "source": "https://inc42.com/buzz/nft-focused-blockchain-analytics-startup-bitscrunch-raises-funds-from-genblock-capital/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Munich, Germany",
+          "source": "https://chainwire.org/2023/12/21/bitscrunch-bcut-community-sale-sells-out-in-record-24-minutes-raising-3-85m/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "bitsCrunch Network - a decentralised, AI-enhanced data network delivering analytics and forensic data for NFTs, wallets and other digital assets on public blockchains, accessible through APIs",
+          "source": "https://blog.coinlist.co/bitscrunch-community-sale-sold-out-in-record-time/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active; BCUT token listed and a Delegation Incentive Program launched in March 2024 following the network mainnet and token launch, per the company's own release",
+          "source": "https://chainwire.org/2024/03/05/following-successful-bcut-token-listing-bitscrunch-launches-delegation-incentive-program/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested rounds total USD 10.6 million (USD 750K seed 2021, USD 3.6M private token round 2022, USD 3.85M CoinList community token sale 2023, USD 2.4M strategic round 2024) - the same USD 10.6M total Inc42 reports across 4 rounds. Two of the four rounds are token sales by bitsCrunch itself (see token-test notes on those rounds). The company's March 2024 release claims 'more than 12M USD' raised from VCs and the community sale, which does not reconcile with the itemised rounds and is not used. Founded-year conflict: Inc42 (2021, contemporaneous) says founded in 2020 by Maharajan and Jaichandaran; Wamda (2024) says founded in 2021 and adds Gopi Kannappan as a third founder - the contemporaneous account is used. Headquarters is Munich per the company's own Munich-dateline releases; Inc42/Entrepreneur also describe a Chennai, India base. Legal name is not attested in any fetched primary source (databases conflict between a German GmbH and an Indian private limited entity) and is omitted.",
+          "source": "https://chainwire.org/2024/03/05/following-successful-bcut-token-listing-bitscrunch-launches-delegation-incentive-program/",
+          "reviewed_at": "2026-12-30"
+        }
+      ],
+      "hq_city": "Munich",
+      "hq_country": "Germany"
     },
     {
       "description": "Bitski was an embedded wallet and NFT wallet platform that let applications offer crypto wallets through simple sign-in, and also offered branded NFT storefronts. Wallet provider Phantom acquired Bitski in May 2024 and planned to phase out its existing products.",
@@ -121495,9 +122174,110 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bitski",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://bitski.com"
+      "website": "https://bitski.com",
+      "funding_rounds": [
+        {
+          "id": "bitski-pre-seed-2018",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2018-11-27",
+          "amount": 1500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/11/27/bitski/",
+          "note": "Evidence note: TechCrunch, 27 Nov 2018 (fetched): 'The scrappy Bitski team raised $1.5 million in pre-seed capital from Steve Jang's Kindred Ventures, Signia, Founders Fund, Village Global and Social Capital.' No lead designated. CoinDesk (fetched) confirms a late-2018 pre-seed round within the $3.54 million total disclosed at the seed round.",
+          "participants": [
+            "Kindred Ventures",
+            "Signia",
+            "Founders Fund",
+            "Village Global",
+            "Social Capital"
+          ]
+        },
+        {
+          "id": "bitski-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-11-13",
+          "amount": 1810000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/markets/2019/11/13/winklevoss-capital-coinbase-back-18-million-round-for-bitski-crypto-wallet",
+          "note": "Evidence note: CoinDesk, 13 Nov 2019 (fetched): Bitski announced a seed round from Galaxy Digital, Winklevoss Capital and Coinbase Ventures; CEO Donnie Dinch put the fresh capital at $1.81 million and total fundraise at $3.54 million including the late-2018 pre-seed. TechCrunch's 13 Nov 2019 update to its 2018 article (fetched) names Galaxy Digital, Winklevoss Capital, SV Angel and Kindred Ventures and rounds the round to $1.8 million; Robert Leshner's Robot Ventures participation is from CoinDesk. No lead designated.",
+          "participants": [
+            "Galaxy Digital",
+            "Winklevoss Capital",
+            "Coinbase Ventures",
+            "SV Angel",
+            "Kindred Ventures",
+            "Robot Ventures"
+          ]
+        },
+        {
+          "id": "bitski-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-06",
+          "amount": 19000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/05/06/bitski-raises-19-million-from-a16z-to-become-the-shopify-for-nfts/",
+          "note": "Evidence note: TechCrunch, 6 May 2021 (fetched): Bitski raised $19 million in a Series A led by Andreessen Horowitz, joined by Kindred Ventures, Galaxy Digital and creators including Jay Z, MrBeast and 3LAU; with the Series A closed Bitski had raised some $23.4 million to date. JUDGEMENT CALL: Serena Williams is NOT listed - CoinDesk's Series A report (fetched via search; correction dated 7 May 2021) records that she was removed at Bitski's request because her investment documents had not been finalised.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Kindred Ventures",
+            "Galaxy Digital",
+            "Jay-Z (Shawn Carter)",
+            "MrBeast",
+            "3LAU"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://alleywatch.com/2021/05/the-weekly-notable-startup-funding-report-5-10-21/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Donnie Dinch, Julian Tescher and Steve Jang",
+          "source": "https://alleywatch.com/2021/05/the-weekly-notable-startup-funding-report-5-10-21/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.coindesk.com/markets/2019/11/13/winklevoss-capital-coinbase-back-18-million-round-for-bitski-crypto-wallet",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Single sign-on cryptocurrency wallet platform and SDK for developers, later extended to custom NFT storefronts for brands and creators and to embedded wallets",
+          "source": "https://techcrunch.com/2018/11/27/bitski/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Phantom in May 2024 for an undisclosed sum (status event, not a round); the Bitski team, including its co-founders, joined Phantom to bring embedded wallets to Solana and Bitski's existing products were to be sunset in the following months",
+          "source": "https://www.theblock.co/news/deals/2024-05-21-solana-wallet-phantom-bitski-295620",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Itemised attested rounds total USD 22.31 million (USD 1.5M pre-seed 2018, USD 1.81M seed 2019, USD 19M Series A 2021). Company-reported cumulative totals are higher and do not itemise the difference: $3.54 million at the seed (CoinDesk) and some $23.4 million at the Series A (TechCrunch), implying roughly USD 1.1 million of additional angel/celebrity participation not broken out by round; The Block's dashboard figure of at least $25.5 million at the Phantom acquisition is database-derived and is excluded. Founded-year conflict: AlleyWatch gives 2016 (used here); The Block's acquisition report says 'Founded in 2018', which matches Bitski's 2018 emergence from stealth rather than its formation. Legal name is not attested in any fetched primary source and is omitted.",
+          "source": "https://techcrunch.com/2021/05/06/bitski-raises-19-million-from-a16z-to-become-the-shopify-for-nfts/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitso is a Latin American cryptocurrency exchange and crypto-powered financial services platform, launched as Mexico's first crypto exchange, that lets consumers and businesses buy, sell and transfer digital assets. It operates across Mexico and other Latin American markets.",
@@ -121548,9 +122328,140 @@
       "hq_city": "Mexico City",
       "hq_country": "Mexico",
       "name": "Bitso",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://bitso.com"
+      "website": "https://bitso.com",
+      "funding_rounds": [
+        {
+          "id": "bitso-series-a-2016",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2016-09-28",
+          "amount": 2500000,
+          "currency": "USD",
+          "source": "https://siliconangle.com/2016/09/29/mexican-bitcoin-exchange-bitso-has-raised-2-5m-in-round-led-by-monex-group/",
+          "note": "Evidence note: SiliconANGLE, 29 Sep 2016 (fetched): 'Bitso SAPI de CV (Bitso) has raised $2.5 million Series A in a round led by Monex Group that included Variv Capital, Xochi Ventures, Digital Currency Group, FundersClub, Bitcoin Capital and Blockchain Tech Limited'; CoinDesk's contemporaneous report is dated 28 Sep 2016, which is used as the announced date. JUDGEMENT CALLS: CoinTelegraph (fetched via search) called this tranche 'Series A1 financing' and GlobalVenturing later called the 2016 round a seed round - the contemporaneous Series A label is kept, and the stage mess is flagged in the funding note. SiliconANGLE also notes an earlier seed round whose amount was undisclosed; that seed is not recorded as a round.",
+          "lead_investors": [
+            "Monex Group"
+          ],
+          "participants": [
+            "Variv Capital",
+            "Xochi Ventures",
+            "Digital Currency Group",
+            "FundersClub",
+            "Bitcoin Capital",
+            "Blockchain Tech Limited"
+          ]
+        },
+        {
+          "id": "bitso-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-10-16",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2020/12/09/coinbase-backed-bitso-raises-62m-to-expand-crypto-footprint-in-brazil",
+          "note": "Evidence note: CoinDesk, 9 Dec 2020 (fetched): 'Bitso raised a (previously undisclosed) $15 million Series A round in October 2019, Vogel said' - CEO Daniel Vogel is the source for both the amount and the Series A label, which were only revealed at the Series B. The round itself was announced in October 2019 as a Ripple-led round of undisclosed size: FXStreet, 16 Oct 2019 (fetched), reports Ripple led the investment with Coinbase and Jump Capital participating, per Ripple's own blog announcement, which is the basis for the lead/participants and the announced date. JUDGEMENT CALL: the October 2019 Ripple-led round and Vogel's $15M Series A are treated as one and the same round - no fetched source attests two separate October 2019 rounds.",
+          "lead_investors": [
+            "Ripple"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Jump Capital"
+          ]
+        },
+        {
+          "id": "bitso-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-12-09",
+          "amount": 62000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20201209005664/en/Bitso-Leads-Latin-America-into-the-Future-of-Currencies-with-a-$62-million-Investment-from-Kaszek-Ventures-and-QED-Investors",
+          "note": "Evidence note: Bitso press release via Business Wire, Mexico City, 9 Dec 2020 (fetched): Bitso 'closed a $62 million Series B round led by distinguished investment firms Kaszek Ventures and QED Investors', with existing shareholders Coinbase Ventures and Pantera Capital also joining. NOTE on the brief's trap: the Series B was December 2020, not 2019.",
+          "lead_investors": [
+            "Kaszek Ventures",
+            "QED Investors"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Pantera Capital"
+          ]
+        },
+        {
+          "id": "bitso-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-05-05",
+          "amount": 250000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2021/05/05/latam-crypto-exchange-bisto-raises-250m-from-tiger-coatue-at-a-2-2b-valuation/",
+          "note": "Evidence note: TechCrunch, 5 May 2021 (fetched): Bitso raised $250 million in a Series C co-led by Tiger Global and Coatue, with Paradigm, BOND, Valor Capital Group and existing backers QED, Pantera Capital and Kaszek participating. JUDGEMENT CALLS: the $2.2 billion figure in the same article is the company's VALUATION, not the round size, and is not recorded as an amount; a Gibraltar government release put the raise at $255 million, which conflicts with the company announcement and all reputable trade press at $250 million and is not used.",
+          "lead_investors": [
+            "Tiger Global",
+            "Coatue"
+          ],
+          "participants": [
+            "Paradigm",
+            "BOND",
+            "Valor Capital Group",
+            "QED Investors",
+            "Pantera Capital",
+            "Kaszek Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://www.businesswire.com/news/home/20201209005664/en/Bitso-Leads-Latin-America-into-the-Future-of-Currencies-with-a-$62-million-Investment-from-Kaszek-Ventures-and-QED-Investors",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ben Peters, Daniel Vogel and Pablo Gonzalez",
+          "source": "https://techcrunch.com/2020/12/09/with-investors-expecting-a-latin-american-cryptocurrency-boom-mexicos-bitso-raises-62-million/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BITSO S.A.P.I. DE C.V.",
+          "source": "https://decisions.opic-cipo.gc.ca/tmob-comc/decisions/en/521222/1/document.do",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Mexico City, Mexico",
+          "source": "https://www.coindesk.com/business/2020/12/09/coinbase-backed-bitso-raises-62m-to-expand-crypto-footprint-in-brazil",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bitso App for buying, selling, sending and receiving crypto, and Bitso Alpha, a professional-grade crypto trading platform",
+          "source": "https://www.businesswire.com/news/home/20201209005664/en/Bitso-Leads-Latin-America-into-the-Future-of-Currencies-with-a-$62-million-Investment-from-Kaszek-Ventures-and-QED-Investors",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active and private; Latin America's largest cryptocurrency platform at its May 2021 Series C, with no later priced round attested in a fetched primary or reputable source",
+          "source": "https://techcrunch.com/2021/05/05/latam-crypto-exchange-bisto-raises-250m-from-tiger-coatue-at-a-2-2b-valuation/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested rounds total USD 329.5 million (USD 2.5M Series A 2016, USD 15M Series A 2019, USD 62M Series B Dec 2020, USD 250M Series C 2021). The $2.2 billion Series C figure is a valuation, never an amount. Vogel's 'approximately $81 million since inception' at the Series B (Crunchbase News, fetched via search) exceeds the itemised $79.5M to that date by roughly the amount of the earlier undisclosed seed round noted by SiliconANGLE, which is not recorded as a round for lack of a disclosed amount in a reputable source. Stage labels in early Bitso coverage are inconsistent (2016 round called Series A, Series A1 and seed in different fetched reports; the 2019 round also called Series A) and are recorded as the contemporaneous/CEO-attested labels. Database totals (USD 314M-332M) conflict and are excluded.",
+          "source": "https://www.coindesk.com/business/2020/12/09/coinbase-backed-bitso-raises-62m-to-expand-crypto-footprint-in-brazil",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitte, formerly Mintbase, is an AI agent platform for blockchain that lets users and developers build and embed cross-chain agents which construct and execute transactions from natural language. It provides agent tooling and an analytics suite across multiple chains.",
@@ -121578,9 +122489,102 @@
       "hq_city": "Lisbon",
       "hq_country": "Portugal",
       "name": "Bitte",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.coinbase.com/ventures/portfolio",
-      "website": "https://bitte.ai"
+      "website": "https://bitte.ai",
+      "funding_rounds": [
+        {
+          "id": "bitte-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-11-18",
+          "amount": 1000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2020/11/18/mintbase-raises-1m-seed-round-to-bring-nfts-to-near-protocol",
+          "note": "Evidence note: CoinDesk, 18 Nov 2020 (fetched): Lisbon-based Mintbase (now Bitte) 'has closed a $1 million seed funding round', led by Chinese venture capital firm Sino Global with participation from D1 Ventures, Block Oracle Capital, Arweave and angel investors. NOTE on the brief's trap: the seed was $1 million, not $2.5 million; no $2.5M Mintbase/Bitte round is attested in any fetched source. CoinDesk also noted CEO Nate Geier hinted 'a governance token may be in the works' - no Mintbase token sale is attested anywhere fetched (see funding note).",
+          "lead_investors": [
+            "Sino Global Capital"
+          ],
+          "participants": [
+            "D1 Ventures",
+            "Block Oracle Capital",
+            "Arweave"
+          ]
+        },
+        {
+          "id": "bitte-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-04-19",
+          "amount": 7500000,
+          "currency": "USD",
+          "source": "https://www.lowenstein.com/news-insights/firm-news/lowenstein-represents-woodstock-fund-in-series-a-investment-in-nft-creation-platform-mintbase",
+          "note": "Evidence note: Lowenstein Sandler firm announcement, 19 Apr 2022 (fetched): the law firm represented Woodstock Fund in its investment in Mintbase Inc.; 'The $7.5 million Series A funding round was also backed by Coinbase Ventures, Libertus Capital, Sino Global Capital, Animoca Brands, Fundamental Labs, Figment, TRGC, and others.' Woodstock Fund as lead is from the company's announcement as reported by NFTgators, 19 Apr 2022 (fetched): 'Mintbase has raised $7.5 million of venture capital in its Series A funding round led by Woodstock Fund.' TOKEN/GRANT TEST (explicit): the same announcements cover up to $5M from the non-profit NEAR Foundation for Mintbase's PASS-THROUGH grants program for third-party teams building on Mintbase infrastructure - that is a grant pool for other teams, not funding raised by Mintbase itself, and it is EXCLUDED from rounds (some coverage misleadingly headlines a combined $12.5M).",
+          "lead_investors": [
+            "Woodstock Fund"
+          ],
+          "participants": [
+            "Coinbase Ventures",
+            "Libertus Capital",
+            "Sino Global Capital",
+            "Animoca Brands",
+            "Fundamental Labs",
+            "Figment",
+            "TRGC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://nordic9.com/news/mintbase-raised-75-million-in-series-a-funding-round-backed-by-coinbase-ventures-libertus-capital-sino-global-capital-animoca-brands/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nate Geier and Carolin Wend",
+          "source": "https://nordic9.com/news/mintbase-raised-75-million-in-series-a-funding-round-backed-by-coinbase-ventures-libertus-capital-sino-global-capital-animoca-brands/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Mintbase Inc.",
+          "source": "https://www.lowenstein.com/news-insights/firm-news/lowenstein-represents-woodstock-fund-in-series-a-investment-in-nft-creation-platform-mintbase",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Lisbon, Portugal",
+          "source": "https://www.coindesk.com/business/2020/11/18/mintbase-raises-1m-seed-round-to-bring-nfts-to-near-protocol",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bitte.ai AI agent platform enabling users to deploy trading strategies through natural language; the business began as the Mintbase NFT creation platform and store infrastructure on NEAR",
+          "source": "https://www.globenewswire.com/news-release/2026/02/04/3232395/0/en/Amadeus-Acquires-Bitte-to-Power-Private-Deterministic-and-Self-Improving-Trading-Agents.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Amadeus Protocol on 4 February 2026 for $1.7 million paid in $AMA tokens (status event, not a round); all Bitte assets, IP and technology platforms were integrated into Amadeus. The company had rebranded from Mintbase to Bitte Protocol / Bitte.ai in 2024",
+          "source": "https://www.globenewswire.com/news-release/2026/02/04/3232395/0/en/Amadeus-Acquires-Bitte-to-Power-Private-Deterministic-and-Self-Improving-Trading-Agents.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Attested equity rounds total USD 8.5 million (USD 1M seed 2020, USD 7.5M Series A 2022). TOKEN TEST (explicit): no token sale by Mintbase/Bitte itself is attested in any fetched source - the 2020 CoinDesk report only noted a governance token 'may be in the works'. The NEAR Foundation's up to $5M is a pass-through grants program for third-party teams, not company funding, and is excluded; database totals of $13.5M blend that $5M in and are excluded. The February 2026 Amadeus acquisition price was paid in the ACQUIRER's $AMA token - it is acquisition consideration (status only), not a Bitte token sale or funding round. Founded-year conflict: Nordic9 and CoinDesk support 2019 (platform launched on Ethereum in 2019); the 2026 Amadeus release says the team has operated 'since 2018' and NFTgators says Mintbase was initially deployed on Ethereum in 2018 - 2019 is used, with the conflict flagged.",
+          "source": "https://www.lowenstein.com/news-insights/firm-news/lowenstein-represents-woodstock-fund-in-series-a-investment-in-nft-creation-platform-mintbase",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitterroot Bio is a biotechnology company pioneering cardio-immunology, developing immunotherapies that harness immune modulation to treat cardiovascular disease. Its lead programme, BRB-002, targets the CD47/SIRPa pathway underlying atherosclerosis.",
@@ -121612,9 +122616,81 @@
       "hq_city": "Palo Alto",
       "hq_country": "United States",
       "name": "Bitterroot Bio",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.brbio.com"
+      "website": "https://www.brbio.com",
+      "funding_rounds": [
+        {
+          "id": "bitterroot-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-06-07",
+          "amount": 145000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2023/06/07/2683677/0/en/Bitterroot-Bio-Launches-Out-of-Stealth-with-145-Million-Series-A-Financing-to-Develop-Transformative-Medicines-in-Cardio-immunology.html",
+          "note": "Evidence note: Bitterroot Bio press release via GlobeNewswire, Palo Alto, 7 June 2023 (fetched): the company 'announced today a $145 million Series A financing round co-led by ARCH Venture Partners and Deerfield Management with participation from GV, Koch Disruptive Technologies, Alexandria Venture Investments, and others', emerging from stealth. NOTE on the brief's traps: the $145M Series A figure and 2023 date are confirmed, but the lead is ARCH/Deerfield, NOT Foresite Capital - Foresite appears nowhere in the fetched syndicate; and no Frazier Healthcare spinout is attested - the release says the company was co-founded by Dr Irv Weissman and Dr Nick Leeper at Stanford University (see founders fact). A database-only $580M valuation figure (Dealroom) is a valuation, not an amount, and is excluded.",
+          "lead_investors": [
+            "ARCH Venture Partners",
+            "Deerfield Management"
+          ],
+          "participants": [
+            "GV",
+            "Koch Disruptive Technologies",
+            "Alexandria Venture Investments"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.globenewswire.com/news-release/2023/06/07/2683677/0/en/Bitterroot-Bio-Launches-Out-of-Stealth-with-145-Million-Series-A-Financing-to-Develop-Transformative-Medicines-in-Cardio-immunology.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Nick Leeper, Irv Weissman, Lou Lange and John C. Martin",
+          "source": "https://www.globenewswire.com/news-release/2023/06/07/2683677/0/en/Bitterroot-Bio-Launches-Out-of-Stealth-with-145-Million-Series-A-Financing-to-Develop-Transformative-Medicines-in-Cardio-immunology.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bitterroot Bio, Inc.",
+          "source": "https://www.biospace.com/press-releases/bitterroot-bio-reports-data-on-safety-and-target-engagement-from-phase-1-first-in-human-study-of-brb-002-in-healthy-volunteers",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Palo Alto, California, United States",
+          "source": "https://www.globenewswire.com/news-release/2023/06/07/2683677/0/en/Bitterroot-Bio-Launches-Out-of-Stealth-with-145-Million-Series-A-Financing-to-Develop-Transformative-Medicines-in-Cardio-immunology.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BRB-002, a first-in-class immunomodulating protein therapy targeting the CD47/SIRPa pathway for atherosclerotic cardiovascular disease",
+          "source": "https://www.biospace.com/press-releases/bitterroot-bio-reports-data-on-safety-and-target-engagement-from-phase-1-first-in-human-study-of-brb-002-in-healthy-volunteers",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active but set back: BRB-002 completed Phase 1 (positive safety/target-engagement results reported January 2025) and dosed its first Phase 2a MATADOR patient in June 2025, but the Phase 2 study (BRB-002-201) was stopped early on the sponsor's strategic decision following a Safety Review Committee recommendation, with the planned Part B expansion never implemented (ANZCTR registry, updated 11 Nov 2026)",
+          "source": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=388742",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only one round is attested in a fetched primary source: the USD 145 million Series A of June 2023, co-led by ARCH Venture Partners and Deerfield Management. No seed, Series B or other financing is attested. Founding trap checked: no fetched source supports a Frazier Healthcare spinout or a Foresite Capital lead - the company release frames Bitterroot as co-founded at Stanford University by Weissman and Leeper (with Lou Lange and the late John C. Martin also named as founders), building on the founders' earlier CD47 company Forty Seven. Headquarters uses the Palo Alto dateline/address in company releases and the trial registry (Suite 220, 3160 Porter Drive, Palo Alto); the company also lists a Needham, Massachusetts presence in its 2025 releases.",
+          "source": "https://www.globenewswire.com/news-release/2023/06/07/2683677/0/en/Bitterroot-Bio-Launches-Out-of-Stealth-with-145-Million-Series-A-Financing-to-Develop-Transformative-Medicines-in-Cardio-immunology.html",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bitwise Asset Management is a crypto-focused asset manager headquartered in San Francisco that offers professionally managed crypto investment products, including index funds, ETFs, separately managed accounts, private funds and staking, to financial advisors, institutions and individual investors. It launched its first crypto index fund in 2017.",
@@ -121654,9 +122730,142 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bitwise Asset Management",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://bitwiseinvestments.com"
+      "website": "https://bitwiseinvestments.com",
+      "funding_rounds": [
+        {
+          "id": "bitwise-asset-management-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-12-12",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/cryptocurrency-index-fund-manager-bitwise-raises-4m-in-seed-round-300570416.html",
+          "note": "Evidence note: Company release via PR Newswire dated 2017-12-12: conclusion of a $4M seed round with backing from Khosla Ventures (via Keith Rabois), General Catalyst (via Hemant Taneja), Blockchain Capital, David Sacks, Naval Ravikant, Suna Said, Adam Ludwin, Adam Nash, Elad Gil, Avichal Garg and others. No lead investor is named in the release, so none is listed; all named backers are recorded as participants. This is corporate equity for Bitwise itself, NOT assets of its index fund - the same release launches the Bitwise HOLD 10 Private Index Fund, whose client assets are not company funding.",
+          "participants": [
+            "Khosla Ventures",
+            "General Catalyst",
+            "Blockchain Capital",
+            "David Sacks",
+            "Naval Ravikant",
+            "Suna Said",
+            "Adam Ludwin",
+            "Adam Nash",
+            "Elad Gil",
+            "Avichal Garg"
+          ]
+        },
+        {
+          "id": "bitwise-asset-management-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 10500000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/corporate/daily-deal-round-up-june-16-2021/",
+          "note": "Evidence note: Global Venturing (reputable trade press, published 2021-06-16) states Bitwise 'had secured $10.5m in a Highlight Capital-led series A round in May 2019, following $4m in seed funds ... in 2017'. Judgement calls: (1) no exact announcement day is attested in a fetched source, so announced is omitted and the May 2019 round month is recorded here; (2) a company presentation seen in search snippets describing a '$14 million Series A August 2019' was not fetched and conflicts with this source, so it is not used - flagged in the notes.",
+          "lead_investors": [
+            "Highlight Capital"
+          ]
+        },
+        {
+          "id": "bitwise-asset-management-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-06-15",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.coindesk.com/business/2021/06/15/hedge-fund-giants-druckenmiller-loeb-back-70m-funding-for-crypto-asset-manager-bitwise/amp/",
+          "note": "Evidence note: CoinDesk, published 2021-06-15: Bitwise raised $70 million in a Series B led by Elad Gil and Electric Capital, with participation including Third Point LLC, Stanley Druckenmiller, Henry Kravis, David McCormick and Nadeem Meghji; Global Venturing's fetched report adds Coinbase Ventures, Willoughby Capital, Moore Strategic Ventures, Vetamer Capital, Highland Capital Partners, Khosla Ventures, Blockchain Capital and Castle Island Ventures. Judgement call: this 2021 round is a Series B, NOT a Series D - the task brief's tentative '2021 $70M Series D' label is not supported by any fetched source. The $500M figure in coverage is the round's valuation, not the round size, and the $1.2B figure is client assets under management, not funding.",
+          "lead_investors": [
+            "Elad Gil",
+            "Electric Capital"
+          ],
+          "participants": [
+            "Third Point",
+            "Coinbase Ventures",
+            "Willoughby Capital",
+            "Moore Strategic Ventures",
+            "Vetamer Capital",
+            "Highland Capital Partners",
+            "Khosla Ventures",
+            "Blockchain Capital",
+            "Castle Island Ventures",
+            "Stanley Druckenmiller",
+            "Henry Kravis",
+            "David McCormick",
+            "Daniel Sundheim"
+          ]
+        },
+        {
+          "id": "bitwise-asset-management-equity-raise-2025",
+          "stage": "Equity raise (stage not named in source)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-02-25",
+          "amount": 70000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20250225437115/en/Bitwise-Announces-New-%2470M-Backing-From-Financial-Institutions-and-Technology-Investors",
+          "note": "Evidence note: Company release via Business Wire dated 2025-02-25: completion of a $70 million equity raise led by Electric Capital, with participation from MassMutual, Highland Capital, MIT Investment Management Company, Haun Ventures, ParaFi Capital, Khosla Ventures, General Catalyst, Blockchain Coinvestors and Nikesh Arora. Judgement calls: (1) the release names no series/stage, so stage and normalised stage are recorded as unnamed/Unknown - database labels for this round (e.g. 'Series C') are EXCLUDED as database-only; (2) this is a second, distinct $70M corporate equity raise, separate from the 2021 Series B; (3) the release's 'over $12 billion in client assets' is client capital managed by Bitwise, NOT company funding, and is excluded from rounds.",
+          "lead_investors": [
+            "Electric Capital"
+          ],
+          "participants": [
+            "MassMutual",
+            "Highland Capital",
+            "MIT Investment Management Company",
+            "Haun Ventures",
+            "ParaFi Capital",
+            "Khosla Ventures",
+            "General Catalyst",
+            "Blockchain Coinvestors",
+            "Nikesh Arora"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://www.nasdaq.com/articles/bitwise-brings-bitcoin-ethos-wall-street",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Hunter Horsley and Hong Kim",
+          "source": "https://www.nasdaq.com/articles/bitwise-brings-bitcoin-ethos-wall-street",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.prnewswire.com/news-releases/cryptocurrency-index-fund-manager-bitwise-raises-4m-in-seed-round-300570416.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Crypto asset management products for advisors and institutions, beginning with the Bitwise HOLD 10 Private Index Fund (the first cryptocurrency index fund, launched 2017) and now spanning index funds, bitcoin and ether ETPs/ETFs, alpha and onchain solutions",
+          "source": "https://www.businesswire.com/news/home/20250225437115/en/Bitwise-Announces-New-%2470M-Backing-From-Financial-Institutions-and-Technology-Investors",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; operating - crypto-specialist asset manager with offices in San Francisco, New York and London and over $12 billion in client assets at February 2025",
+          "source": "https://www.businesswire.com/news/home/20250225437115/en/Bitwise-Announces-New-%2470M-Backing-From-Financial-Institutions-and-Technology-Investors",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Corporate equity rounds attested in fetched primary/reputable sources total $154.5 million: $4M seed (2017), $10.5M Series A (May 2019), $70M Series B (2021) and a $70M stage-unnamed equity raise (2025). Bitwise's client assets / AUM (e.g. over $12 billion at February 2025, and the assets of its ETFs and index funds) are client capital managed by the firm, NOT funding raised by the company, and are excluded from rounds.",
+          "source": "https://www.businesswire.com/news/home/20250225437115/en/Bitwise-Announces-New-%2470M-Backing-From-Financial-Institutions-and-Technology-Investors",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BitYota was a data warehouse-as-a-service company that provided a cloud data warehouse platform for fast, low-latency SQL analytics on structured, semi-structured and unstructured data, including native JSON data from web and mobile applications. LifeLock acquired certain assets of BitYota in August 2015.",
@@ -121694,8 +122903,88 @@
       ],
       "hq_country": "United States",
       "name": "BitYota",
-      "reviewed_at": "2026-12-07",
-      "source": "https://a16z.com/investment-list/"
+      "reviewed_at": "2026-12-30",
+      "source": "https://a16z.com/investment-list/",
+      "funding_rounds": [
+        {
+          "id": "bityota-series-seed",
+          "stage": "Series Seed",
+          "stage_normalised": "Seed",
+          "amount": 2074997,
+          "currency": "USD",
+          "source": "https://www.sec.gov/Archives/edgar/data/1383871/000162828015008450/exhibit992bityota2015inter.htm",
+          "note": "Evidence note: BitYota, Inc.'s own financial statements filed with the SEC (LifeLock Form 8-K/A Exhibit 99.2) record Series Seed convertible preferred stock of $2,074,997 (2,881,940 shares at a $0.72 original issuance price). Judgement calls: (1) the balance-sheet carrying amount (shares x original issuance price) is used as the round amount; (2) no announcement date for the seed is attested in a fetched source, so announced is omitted; (3) The Register (fetched) describes Jerry Yang and other angels as angel investors whose money combined with the Series A to $12M, but does not allocate angels to the seed series specifically, so no participants are listed for this round."
+        },
+        {
+          "id": "bityota-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2012-11-28",
+          "amount": 9999993,
+          "currency": "USD",
+          "source": "https://www.theregister.com/off-prem/2012/11/28/bityota-uncloaks-fires-off-saas-torpedoes-at-data-warehouse-stalwarts/327212",
+          "note": "Evidence note: The Register, published 2012-11-28 (BitYota's uncloaking): Globespan Capital, The Social+Capital Partnership, Dawn Capital, Andreessen Horowitz, Crosslink Capital and Morado Ventures 'have all kicked in dough in a Series A round of funding', and 'the angel and Series A funding added up to $12m'. Amount: BitYota's SEC-filed financial statements record Series A preferred stock of $9,999,993 (5,729,998 shares at $1.7452), i.e. ~$10M, which with the $2,074,997 Series Seed reconciles to The Register's $12M combined total. No lead investor is named in the fetched sources, so none is listed.",
+          "participants": [
+            "Globespan Capital Partners",
+            "Social Capital",
+            "Dawn Capital",
+            "Andreessen Horowitz",
+            "Crosslink Capital",
+            "Morado Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011",
+          "source": "https://www.sec.gov/Archives/edgar/data/1383871/000162828015008450/exhibit992bityota2015inter.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dev Patel, Soren Riise, Harmeek Bedi and Poulomi Damany",
+          "source": "https://www.theregister.com/off-prem/2012/11/28/bityota-uncloaks-fires-off-saas-torpedoes-at-data-warehouse-stalwarts/327212",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Mountain View, California, United States",
+          "source": "https://www.sec.gov/Archives/edgar/data/1383871/000162828015008450/exhibit992bityota2015inter.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BitYota Data Warehouse Service (DWS) - a massively parallel processing (MPP) data warehouse as a service built for the public cloud, offering fast SQL analytics on semi-structured/JSON data",
+          "source": "https://www.edn.com/bityota-delivers-performance-cloud-based-data-analytics-for-json-data-from-mongodb/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BitYota, Inc. (Delaware corporation, incorporated August 2011)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1383871/000162828015008450/exhibit992bityota2015inter.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Defunct as an independent company: on 21 August 2015 LifeLock acquired certain assets of BitYota, Inc. for a total purchase price of $12.8 million in cash (SEC-filed pro forma). It was NOT acquired by Talend - no fetched source supports a Talend acquisition; the acquirer was LifeLock.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1383871/000162828015008450/exhibit993unauditedproform.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Preferred equity attested in BitYota's SEC-filed financial statements totals $12,074,990 (Series Seed $2,074,997 + Series A $9,999,993), matching The Register's November 2012 report that its angel and Series A funding added up to $12M. Excluded: a Silicon Valley Bank loan facility of up to $3M (debt, per the same financial statements) is not a round, and the 2015 LifeLock asset acquisition is an exit, not a round.",
+          "source": "https://www.sec.gov/Archives/edgar/data/1383871/000162828015008450/exhibit992bityota2015inter.htm",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Bizible was a B2B marketing attribution and marketing performance management company whose revenue attribution and planning products enabled companies to measure marketing on the basis of revenue. Marketo acquired Bizible in 2018, and the product was later rebranded as Adobe Marketo Measure.",
@@ -121730,8 +123019,112 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Bizible",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.madrona.com/portfolio"
+      "reviewed_at": "2026-12-30",
+      "source": "https://www.madrona.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "bizible-series-a-2012",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 1700000,
+          "currency": "USD",
+          "source": "https://www.mrweb.com/drno/printable/pn16457.htm",
+          "note": "Evidence note: MRWeb (Daily Research News, November 2012): 'Bizible, Inc. has raised $1.7m in a Series A round of financing led by Madrona Venture Group', with MHS Capital and a number of angel investors also contributing; Madrona MD Len Jordan joined the board. Judgement call: the fetched MRWeb page carries no visible publication date, so announced is omitted; the round is dated to November 2012 by the article's issue context and is recorded in the evidence note only.",
+          "lead_investors": [
+            "Madrona Venture Group"
+          ],
+          "participants": [
+            "MHS Capital"
+          ]
+        },
+        {
+          "id": "bizible-series-b-2014",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2014-08-26",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2014/08/26/bizible-raises-8m-to-connect-marketing-tools-with-sales-data/",
+          "note": "Evidence note: TechCrunch, published 2014-08-26: Bizible raised $8 million in Series B funding led by Scale Venture Partners (Stacey Bishop joining the board), with Tim Kopp and previous backers Madrona Venture Partners, MHS Capital, Investment Group of Santa Barbara, Rudy Gadre and Rob Glaser also investing; the article states Bizible had then raised more than $10 million in total. Judgement call: a 2017 GeekWire article describes this $8M round as raised in 2013; TechCrunch's contemporaneous 2014-08-26 report is followed for the date.",
+          "lead_investors": [
+            "Scale Venture Partners"
+          ],
+          "participants": [
+            "Tim Kopp",
+            "Madrona Venture Group",
+            "MHS Capital",
+            "Investment Group of Santa Barbara",
+            "Rudy Gadre",
+            "Rob Glaser"
+          ]
+        },
+        {
+          "id": "bizible-funding-round-2017",
+          "stage": "Funding round (stage not named in source)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2017-08-09",
+          "amount": 8100000,
+          "currency": "USD",
+          "source": "https://www.geekwire.com/2017/bizible-raises-8-1m-fuel-growth-platform-analyzes-investment-marketing-spend/",
+          "note": "Evidence note: GeekWire, published 2017-08-09: Bizible announced an $8.1 million round from Scale Venture Partners, Madrona Venture Group and Square 1 Bank, all previous investors, taking total funding to date to $18.6 million. Judgement calls: (1) GeekWire names no stage and no lead for this round, so stage/normalised stage are Unknown and no lead is listed; database labels for this round are EXCLUDED; (2) Square 1 Bank is a bank and GeekWire's later acquisition coverage describes Bizible's ~$19M as 'equity and debt financing', so part of this round may be debt - the source calls it a round and it is recorded as announced, with the caveat noted here.",
+          "participants": [
+            "Scale Venture Partners",
+            "Madrona Venture Group",
+            "Square 1 Bank"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011",
+          "source": "https://www.prnewswire.com/news-releases/marketo-acquires-bizible-to-create-industrys-leading-analytics-and-engagement-platform-300639192.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aaron Bird, Andy Turman and Peter Thompson",
+          "source": "https://www.prnewswire.com/news-releases/marketo-acquires-bizible-to-create-industrys-leading-analytics-and-engagement-platform-300639192.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Seattle, Washington, United States",
+          "source": "https://www.prnewswire.com/news-releases/marketo-acquires-bizible-to-create-industrys-leading-analytics-and-engagement-platform-300639192.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "B2B marketing performance management software - revenue attribution and planning products linking marketing investment to revenue (now Adobe Marketo Measure)",
+          "source": "https://www.prnewswire.com/news-releases/marketo-acquires-bizible-to-create-industrys-leading-analytics-and-engagement-platform-300639192.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bizible, Inc.",
+          "source": "https://www.mrweb.com/drno/printable/pn16457.htm",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Marketo on 30 April 2018, in the largest acquisition in Marketo's history, for undisclosed financial terms (the acquisition is a status event, not a funding round); Marketo was itself acquired by Adobe later in 2018 and Bizible was rebranded Adobe Marketo Measure in March 2022. No fetched source supports a $115M acquisition price - the Marketo release states the financial terms would not be released.",
+          "source": "https://www.prnewswire.com/news-releases/marketo-acquires-bizible-to-create-industrys-leading-analytics-and-engagement-platform-300639192.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Total funding reached $18.6 million by August 2017 (GeekWire), across the $1.7M Series A (2012), $8M Series B (2014) and $8.1M stage-unnamed round (2017) recorded here plus earlier seed/Techstars money not attested per-round in a fetched reputable source; GeekWire's April 2018 acquisition coverage describes about $19 million raised in equity and debt financing in total.",
+          "source": "https://www.geekwire.com/2017/bizible-raises-8-1m-fuel-growth-platform-analyzes-investment-marketing-spend/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BlaBlaCar is a French long-distance carpooling platform and community-based travel network that connects drivers with empty seats to passengers travelling the same way so they can share the journey and its costs. It has since expanded beyond carpooling to bus and train travel.",
@@ -122008,9 +123401,79 @@
       ],
       "hq_country": "United Kingdom",
       "name": "Black Bull Biochar",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
-      "website": "https://www.blackbullbiochar.com/"
+      "website": "https://www.blackbullbiochar.com/",
+      "funding_rounds": [
+        {
+          "id": "black-bull-biochar-late-seed-2025",
+          "stage": "Seed (late seed)",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-12-18",
+          "amount": 2000000,
+          "currency": "GBP",
+          "source": "https://climateglobalnews.com/black-bull-biochar-raises-4m/",
+          "note": "Evidence note: Climate Global News, published 2025-12-18, reporting the company announcement (also carried by Farming.co.uk): Black Bull Biochar secured GBP 4 million in late seed funding, co-led by TSP Ventures and the Greater Manchester Combined Authority (GMCA) Investment Fund, with participation from Old College Capital - comprising GBP 2 million in equity alongside GBP 2 million in debt financing from Innovate UK's Future Economy Facility. Judgement call: the round amount is recorded as the GBP 2 million equity component only; the GBP 2 million Innovate UK debt facility is debt, not equity, and is excluded from the amount (it is described in the funding-note). The GBP 4M headline is the combined package, not the equity round size.",
+          "lead_investors": [
+            "TSP Ventures",
+            "Greater Manchester Combined Authority Investment Fund"
+          ],
+          "participants": [
+            "Old College Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://sustainablebusinessmagazine.net/decarbonisation/black-bull-biochar-develops-30000-litre-heat-store/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Alex Clarke and Hamish Creber",
+          "source": "https://www.farming.co.uk/news/bbb-raises-4m-to-transform-agriculture-and-decarbonise-industrial-sites-across-the-uk-and-europe",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Manchester, United Kingdom (relocated from London under the 2025 late seed raise; registered office moved to 18 Lower Byrom Street, Manchester on 6 March 2026 per Companies House)",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/13772184/filing-history",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "High-quality biochar produced by pyrolysis of sustainably sourced biomass, generating renewable heat for industrial sites while creating a stable carbon-rich material applied to farm soils for soil health and long-term carbon storage",
+          "source": "https://climateglobalnews.com/black-bull-biochar-raises-4m/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BLACK BULL BIOCHAR LTD (UK company number 13772184)",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/13772184/filing-history",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; operating - scaling biochar production across North West England, relocating its headquarters from London to Manchester and expanding into northern Europe with a subsidiary and Nordic headquarters in Denmark",
+          "source": "https://climateglobalnews.com/black-bull-biochar-raises-4m/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The December 2025 late seed package totalled GBP 4 million: GBP 2 million in equity (the round recorded here) plus GBP 2 million in debt financing from Innovate UK's Future Economy Facility (debt, not a round). The company previously received GBP 3.2 million from the UK Government's Net Zero Innovation Portfolio after success in the Direct Air Capture and Greenhouse Gas Removal competition - a government grant, EXCLUDED from rounds. No earlier equity pre-seed round is attested in a fetched primary or reputable source.",
+          "source": "https://www.farming.co.uk/news/bbb-raises-4m-to-transform-agriculture-and-decarbonise-industrial-sites-across-the-uk-and-europe",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Black Duck Software is an application security company providing software composition analysis and application security testing to identify open-source components and detect security vulnerabilities and licence compliance risks. Synopsys acquired it in 2017, and in 2024 the former Synopsys Software Integrity Group was sold and re-established as the independent Black Duck Software.",
@@ -122026,9 +123489,191 @@
       "hq_city": "Burlington",
       "hq_country": "United States",
       "name": "Black Duck Software",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.blackduck.com/"
+      "website": "https://www.blackduck.com/",
+      "funding_rounds": [
+        {
+          "id": "black-duck-software-series-a-2004",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2004-07-26",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.flagshippioneering.com/news/press-release/black-duck-software-secures-5-million-series-financing",
+          "note": "Evidence note: Flagship Pioneering reprint of the company release (Waltham, Mass., 26 Jul 2004, fetched) — Black Duck Software 'announced the closing of a $5 million round of Series A funding co-led by Flagship Ventures and General Catalyst Partners'; the release names founder, chairman and CEO Douglas A. Levin and states 'Founded in 2002, Waltham, Massachusetts-based Black Duck'. No other participants are named, so none are encoded.",
+          "lead_investors": [
+            "Flagship Ventures",
+            "General Catalyst Partners"
+          ]
+        },
+        {
+          "id": "black-duck-software-series-b-2005",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2005-06-06",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.flagshippioneering.com/news/press-release/black-duck-software-secures-12m-series-b-financing-led-fidelity-ventures",
+          "note": "Evidence note: Flagship Pioneering reprint of the company release (Waltham, Mass., 6 Jun 2005, fetched) — 'Black Duck Software, Inc. ... today announced it has secured $12 million in Series B funding led by Fidelity Ventures. Intel Capital and SAP Ventures ... also participated in the round, together with existing investors: Flagship Ventures, General Catalyst Partners, and Red Hat.' The release also confirms the Series A preceded it, 'bringing the total capital raised to $17 million' (a cumulative figure, note only).",
+          "lead_investors": [
+            "Fidelity Ventures"
+          ],
+          "participants": [
+            "Intel Capital",
+            "SAP Ventures",
+            "Flagship Ventures",
+            "General Catalyst Partners",
+            "Red Hat"
+          ]
+        },
+        {
+          "id": "black-duck-software-series-c-2007",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2007-02-14",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://venturebeat.com/business/black-duck-raises-12-million-for-open-source-ip-protection",
+          "note": "Evidence note: VentureBeat (fetched) — Black Duck 'has raised $12 million more in a third round funding. The round was led by Focus Ventures ... Previous investors participated in the round, including Fidelity Ventures, Flagship Ventures, General Catalyst Partners, Intel Capital and SAP Ventures' and cumulative funding reached $29M (note only). The Series C label and February 2007 timing follow Global Venturing's fetched acquisition retrospective: 'Focus Ventures led the company's $12m series C round in 2007, which included Intel Capital, Fidelity Ventures, Flagship, General Catalyst and SAP Ventures'. JUDGEMENT CALL: the fetched VentureBeat page carries no visible date line; the encoded date is the mid-February 2007 date given in secondary records of the round (14 vs 15 Feb differ) and is approximate.",
+          "lead_investors": [
+            "Focus Ventures"
+          ],
+          "participants": [
+            "Fidelity Ventures",
+            "Flagship Ventures",
+            "General Catalyst Partners",
+            "Intel Capital",
+            "SAP Ventures"
+          ]
+        },
+        {
+          "id": "black-duck-software-series-d-2009",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2009-02-09",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2009/02/09/black-duck-software-gets-95-million-to-help-you-ship-better-software-more-quickly/",
+          "note": "Evidence note: TechCrunch (9 Feb 2009, fetched) — 'The company received $4.5 million of venture debt financing from Gold Hill Capital in addition to $5 million in equity investment from its current investors General Catalyst Partners, Fidelity Ventures, Flagship Ventures, Focus Ventures, Intel Capital, SAP Ventures and Red Hat. This is their fourth round of funding; the company has now raised a total of $38.5 million in financing.' JUDGEMENT CALLS: (1) only the $5M EQUITY is encoded — TechCrunch's $9.5M headline includes $4.5M of venture DEBT from Gold Hill Capital, which is excluded and Gold Hill is not encoded as a participant; (2) the Series D label follows TechCrunch's 'fourth round' sequencing (A 2004, B 2005, C 2007); (3) the $38.5M cumulative figure is note only; (4) no lead is attested, so none is encoded.",
+          "participants": [
+            "General Catalyst Partners",
+            "Fidelity Ventures",
+            "Flagship Ventures",
+            "Focus Ventures",
+            "Intel Capital",
+            "SAP Ventures",
+            "Red Hat"
+          ]
+        },
+        {
+          "id": "black-duck-software-series-e-2011",
+          "stage": "Series E",
+          "stage_normalised": "Series E",
+          "announced_on": "2011-10-13",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/black-duck-software-secures-12-million-in-new-funding-round-led-by-split-rock-partners-131778818.html",
+          "note": "Evidence note: Company release via PR Newswire (Waltham, Mass., 13 Oct 2011, fetched) — Black Duck 'announced it has closed a $12M round of financing led by new investor Split Rock Partners, with participation from its existing investors as well', and names its current investors as General Catalyst Partners, Volition Capital (formerly Fidelity Ventures), Flagship Ventures, Focus Ventures, Intel Capital, SAP Ventures and Red Hat. The Series E label follows Global Venturing's fetched 2017 acquisition retrospective ('Black Duck raised $12m in a 2011 series E round led by Split Rock Partners'). CONFLICT FLAGGED: Global Venturing's 2014 article mislabels this round 'series D' — not followed, as it breaks the A-F sequence (2009 was the fourth round and 2014 is attested as Series F).",
+          "lead_investors": [
+            "Split Rock Partners"
+          ],
+          "participants": [
+            "General Catalyst Partners",
+            "Volition Capital",
+            "Flagship Ventures",
+            "Focus Ventures",
+            "Intel Capital",
+            "SAP Ventures",
+            "Red Hat"
+          ]
+        },
+        {
+          "id": "black-duck-software-series-f-2014",
+          "stage": "Series F",
+          "stage_normalised": "Series F",
+          "announced_on": "2014-09-03",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.manufacturing.net/industry40/news/13095249/black-duck-raises-20m-to-advance-leadership-in-open-source-software-logistics",
+          "note": "Evidence note: Company release via Manufacturing.net / Business Wire (3 Sep 2014, fetched) — Black Duck Software 'announced that it has closed a $20 million investment round led by General Catalyst Venture Partners with all existing investors also participating in the round'. The Series F label and named participants follow Global Venturing's report of the same round (fetched): 'Black Duck Software has raised $20m in series F funding ... Venture capital firm General Catalyst Partners led the round, with participation from software company Red Hat and venture capital firms Flagship Ventures, Split Rock Partners and Volition Capital', with Intel Capital and SAP Ventures also featuring in the round.",
+          "lead_investors": [
+            "General Catalyst Partners"
+          ],
+          "participants": [
+            "Red Hat",
+            "Flagship Ventures",
+            "Split Rock Partners",
+            "Volition Capital",
+            "Intel Capital",
+            "SAP Ventures"
+          ]
+        },
+        {
+          "id": "black-duck-software-funding-round-2015",
+          "stage": "Funding round (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2015-05-21",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://sdtimes.com/black-duck-software-raises-5-million/",
+          "note": "Evidence note: SD Times report of the company's announcement (fetched; SD Times' post listing dates it 21 May 2015) — Black Duck 'secured $5 million in additional funding from strategic investor the Venture Capital Unit of Siemens' and 'closed an additional $5 million equity infusion with the Venture Capital Unit of Siemens' to support its new Black Duck Hub product. Global Venturing's fetched acquisition retrospective corroborates: 'a $5m investment by ... Siemens in mid-2015 that was made through its Siemens Venture Capital unit'. JUDGEMENT CALLS: (1) no fetched primary or reputable source gives a stage label — database 'Series G' labels are NOT followed, so the round is encoded stage-undisclosed; (2) Siemens was the sole investor named; it is encoded as a participant, not a lead; (3) database attributions to 'next47' are anachronistic — Siemens only created next47 in 2016.",
+          "participants": [
+            "Venture Capital Unit of Siemens"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2002",
+          "source": "https://www.flagshippioneering.com/news/press-release/black-duck-software-secures-5-million-series-financing",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Douglas A. Levin (Doug Levin) — founder, chairman and first CEO; he conceptualised Black Duck on 27 December 2002 and led it for its first eight years",
+          "source": "https://www.generalcatalyst.com/stories/doug-levin-looks-back",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Burlington, Massachusetts, United States (as at the November 2017 Synopsys acquisition; founded and first headquartered in Waltham, Massachusetts; no fetched primary source attests a later headquarters)",
+          "source": "https://www.prnewswire.com/news-releases/synopsys-to-enhance-software-integrity-platform-with-acquisition-of-black-duck-software-300548812.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Black Duck SCA (Software Composition Analysis) — automates identifying and inventorying open source code, detecting known security vulnerabilities and licence compliance issues; the 2024 standalone company's brand and portfolio are built around it, alongside the Polaris platform and Coverity",
+          "source": "https://www.businesswire.com/news/home/20241001535294/en/Clearlake-and-Francisco-Partners-Complete-Acquisition-of-Black-Duck-Software-Formerly-Known-as-Synopsys-Software-Integrity-Group",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Black Duck Software, Inc.",
+          "source": "https://www.businesswire.com/news/home/20241001535294/en/Clearlake-and-Francisco-Partners-Complete-Acquisition-of-Black-Duck-Software-Formerly-Known-as-Synopsys-Software-Integrity-Group",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired, then re-established as a standalone company — Synopsys acquired Black Duck in December 2017 for approximately $565 million ($548 million net of cash acquired; an acquisition, not a funding round); on 1 October 2024 Clearlake Capital and Francisco Partners completed their acquisition (valued at up to $2.1 billion) of the Synopsys Software Integrity Group, establishing it as the newly independent Black Duck Software, Inc. under CEO Jason Schmitt",
+          "source": "https://www.businesswire.com/news/home/20241001535294/en/Clearlake-and-Francisco-Partners-Complete-Acquisition-of-Black-Duck-Software-Formerly-Known-as-Synopsys-Software-Integrity-Group",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified equity rounds total $71M: $5M Series A (2004), $12M Series B (2005), $12M Series C (2007), $5M Series D equity (2009 — the $4.5M Gold Hill Capital venture debt announced alongside it is excluded), $12M Series E (2011), $20M Series F (2014) and a $5M stage-undisclosed equity infusion from Siemens Venture Capital (2015). The $71M total matches Global Venturing's fetched acquisition retrospective. Press cumulative figures ($17M in 2005, $29M in 2007, $38.5M in 2009) are notes only. The $565M Synopsys acquisition price (2017) and the up-to-$2.1B Clearlake/Francisco Partners transaction (2024) are acquisitions, not rounds.",
+          "source": "https://globalventuring.com/blog/2017/11/03/synopsys-reveals-565m-black-duck-acquisition/",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Black Forest Labs is a German AI research company that develops the FLUX family of text-to-image and image generation/editing models, offered via API and open-weight releases. It was founded by researchers who previously helped create Latent Diffusion and Stable Diffusion at Stability AI.",
@@ -122054,9 +123699,126 @@
       "hq_city": "Freiburg im Breisgau",
       "hq_country": "Germany",
       "name": "Black Forest Labs",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://bfl.ai/"
+      "website": "https://bfl.ai/",
+      "funding_rounds": [
+        {
+          "id": "black-forest-labs-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-08-01",
+          "amount": 31000000,
+          "currency": "USD",
+          "source": "https://bfl.ai/blog/24-08-01-bfl",
+          "note": "Evidence note: Company launch announcement (bfl.ai, 1 Aug 2024, fetched) — 'We are excited to announce the successful closing of our Series Seed funding round of $31 million. This round was led by our main investor, Andreessen Horowitz, including notable participation from angel investors Brendan Iribe, Michael Ovitz, Garry Tan, Timo Aila, and Vladlen Koltun ... We have received follow-up investments from General Catalyst and MätchVC.' JUDGEMENT CALL: General Catalyst and MätchVC are described as follow-up investments rather than round participants; they are encoded as participants with that flag. The round is labelled 'Series Seed' by the company and encoded as Seed.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "Brendan Iribe",
+            "Michael Ovitz",
+            "Garry Tan",
+            "Timo Aila",
+            "Vladlen Koltun",
+            "General Catalyst",
+            "MätchVC"
+          ]
+        },
+        {
+          "id": "black-forest-labs-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-12-01",
+          "amount_text": "Undisclosed",
+          "source": "https://www.globenewswire.com/news-release/2025/12/01/3196629/0/en/Black-Forest-Labs-Announces-Series-B-Investment-to-Accelerate-Frontier-Visual-Intelligence.html",
+          "note": "Evidence note: Company release via GlobeNewswire (Freiburg, Germany, 1 Dec 2025, fetched) — the $300M Series B 'follows a previously unannounced Series A led by Andreessen Horowitz, with participation from BroadLight Capital, Creandum, Earlybird VC, General Catalyst, Northzone, and Nvidia, bringing total funds raised to over $450M USD'. JUDGEMENT CALLS: (1) the Series A amount is UNDISCLOSED and is NOT inferred from the cumulative total (over $450M minus $31M seed and $300M Series B would imply over $119M, but that arithmetic is not an attested round size), so amount=None; (2) the round's own date is undisclosed — the encoded announced date is its first public disclosure, 1 Dec 2025.",
+          "lead_investors": [
+            "Andreessen Horowitz"
+          ],
+          "participants": [
+            "BroadLight Capital",
+            "Creandum",
+            "Earlybird VC",
+            "General Catalyst",
+            "Northzone",
+            "Nvidia"
+          ]
+        },
+        {
+          "id": "black-forest-labs-series-b-2025",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2025-12-01",
+          "amount": 300000000,
+          "currency": "USD",
+          "source": "https://bfl.ai/blog/our-300m-series-b",
+          "note": "Evidence note: Company announcement (bfl.ai, 1 Dec 2025, fetched) — 'we're excited to announce our Series B of $300M at a $3.25B post-money valuation ... welcoming Salesforce Ventures and Anjney Midha (AMP), as co-leads, alongside Temasek, Bain Capital Ventures, Air Street Capital, Visionaries Club, Canva and Figma Ventures', with existing partners a16z, NVIDIA, Northzone, Creandum, Earlybird VC, BroadLight Capital and General Catalyst also deepening their work with the company. JUDGEMENT CALL: the $3.25B figure is the post-money VALUATION and is never encoded as an amount; the round amount is $300M. The GlobeNewswire version of the release (fetched) confirms the same $300M / $3.25B split and the AMP and Salesforce Ventures co-leads.",
+          "lead_investors": [
+            "AMP",
+            "Salesforce Ventures"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Nvidia",
+            "Northzone",
+            "Creandum",
+            "Earlybird VC",
+            "BroadLight Capital",
+            "General Catalyst",
+            "Temasek",
+            "Bain Capital Ventures",
+            "Air Street Capital",
+            "Visionaries Club",
+            "Canva",
+            "Figma Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://www.globenewswire.com/news-release/2025/12/01/3196629/0/en/Black-Forest-Labs-Announces-Series-B-Investment-to-Accelerate-Frontier-Visual-Intelligence.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Robin Rombach (CEO), Patrick Esser and Andreas Blattmann — the original co-creators of the Stable Diffusion series of models, whose latent diffusion work formed its foundation",
+          "source": "https://a16z.com/announcement/investing-in-black-forest-labs/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Freiburg, Germany and San Francisco, California, United States (the company's own Series B post: 'From our HQs in Freiburg and San Francisco')",
+          "source": "https://bfl.ai/blog/our-300m-series-b",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "FLUX — family of frontier text-to-image and visual-intelligence models, launched as the FLUX.1 suite (FLUX.1 [pro] via API, FLUX.1 [dev] open-weight for non-commercial use, FLUX.1 [schnell] under Apache 2.0) on 1 August 2024, and advanced since to FLUX.2",
+          "source": "https://bfl.ai/blog/24-08-01-bfl",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private, independent visual-intelligence lab; its FLUX models are used by partners including Adobe, Canva, Meta and Microsoft, and it raised its $300M Series B in December 2025",
+          "source": "https://bfl.ai/blog/our-300m-series-b",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a $31M Series Seed announced 1 Aug 2024 (Andreessen Horowitz-led), a previously unannounced Series A of undisclosed size and date (Andreessen Horowitz-led, first disclosed 1 Dec 2025) and a $300M Series B announced 1 Dec 2025 (co-led by AMP and Salesforce Ventures) at a $3.25B post-money valuation — the valuation is not a round amount. The company's stated cumulative total of over $450M raised is a funding-note figure only and is not split or inferred into the Series A. Legal name is OMITTED: no fetched primary source attests a legal entity name. Database round tables and press valuation speculation for the Series A were not relied on.",
+          "source": "https://www.globenewswire.com/news-release/2025/12/01/3196629/0/en/Black-Forest-Labs-Announces-Series-B-Investment-to-Accelerate-Frontier-Visual-Intelligence.html",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Black Goblin is an Edinburgh-based sound service and audio technology company. Its AI-powered tool Thol automates audio spotting for film and TV post-production, analysing footage to identify and mark sound events so sound designers can focus on creative work.",
@@ -122076,9 +123838,60 @@
       "hq_city": "Edinburgh",
       "hq_country": "United Kingdom",
       "name": "Black Goblin",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://edinburgh-innovations.ed.ac.uk/venture-investment/university-portfolio",
-      "website": "https://blackgoblinaudio.co.uk/"
+      "website": "https://blackgoblinaudio.co.uk/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/SC599987",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ana Betancourt (Ana Yazmin Betancourt Esparza) — co-founder and CEO, an award-winning sound designer; Gabrielle Fiorella Haley was also a founding person with significant control and director from incorporation on 14 June 2018 until she ceased as a PSC on 27 March 2024 (Companies House records)",
+          "source": "https://www.eit.europa.eu/news-events/success-stories/black-goblin-and-future-ai-assisted-sound-design",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Edinburgh, Scotland, United Kingdom (registered office: Suite 2, Ground Floor, Orchard Brae House, 30 Queensferry Road, Edinburgh EH4 2HS)",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/SC599987/persons-with-significant-control",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Thol — AI-powered audio-spotting tool for film and TV post-production: it analyses audiovisual content, identifies potential sound events and scene context, and generates spotting cues so sound professionals spend less time on manual spotting; made public as a beta in early 2026 and demonstrated at IBC 2026",
+          "source": "https://www.eit.europa.eu/news-events/success-stories/black-goblin-and-future-ai-assisted-sound-design",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BLACK GOBLIN AUDIO LTD (UK company number SC599987, private limited company, incorporated 14 June 2018)",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/SC599987",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private Edinburgh audio-technology company (Companies House status Active); founded in 2018 as a boutique sound design studio and pivoted in 2024 to become a dedicated audio technology partner; a team of five, with Thol in public beta in 2026",
+          "source": "https://www.martech360.com/news/stack-platforms/black-goblin-to-debut-thol-ai-assisted-audio-spotting-tool-and-new-pro-tools-workflow-with-posta-vermaas-at-ibc2026",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no discrete corporate equity raise is attested in any fetched primary or reputable source, so no rounds are recorded. EXCLUDED as grants/programme support, not rounds: a £10,000 Young EDGE / Creative EDGE competition award (Scottish Enterprise, fetched) and support from EIT Culture & Creativity and Innovate UK named in the company's own boilerplate. EXCLUDED as database-only: PitchBook's deal table (including 'Later Stage VC' and grant rows) and Crunchbase's 'Pre-Seed' row naming Baltic Ventures and SoundInvest — none rests on a fetched primary source.",
+          "source": "https://www.scottish-enterprise-mediacentre.com/news/high-growth-businesses-awarded-record-gbp-1-5-million-at-scottish-edge-finals",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Black Ore Technologies is an AI platform for financial services whose flagship product, Tax Autopilot, automates the preparation and review of individual (Form 1040) tax returns for CPAs and accounting firms. It emerged from stealth in November 2023 with $60 million in financing led by a16z and Oak HC/FT, with General Catalyst among the participating investors.",
@@ -122098,9 +123911,91 @@
       "hq_city": "Austin",
       "hq_country": "United States",
       "name": "Black Ore Technologies",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://blackore.ai/"
+      "website": "https://blackore.ai/",
+      "funding_rounds": [
+        {
+          "id": "black-ore-technologies-seed-series-a-2023",
+          "stage": "Seed and Series A (combined)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2023-11-07",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://rss.globenewswire.com/news-release/2023/11/07/2775387/0/en/Black-Ore-Emerges-from-Stealth-with-60-Million-in-Funding-to-Bring-AI-to-Financial-Services.html",
+          "note": "Evidence note: Company release via GlobeNewswire (Austin, Texas, 7 Nov 2023, fetched) — Black Ore 'launched today and announced $60 million in financing led by a16z and Oak HC/FT ... In addition to Oak HC/FT and a16z, the investment included participation from other leading institutions including General Catalyst, Founders Fund, Khosla Ventures, Trust Ventures, LionBird, SciFiVC, and SV Angel', plus named angels Vikram Pandit, Tom Glocer, Max Levchin, Jason Gardner, Mark Britto and Gokul Rajaram. JUDGEMENT CALLS: (1) the release itself uses no stage label — Bloomberg's report of the same announcement (fetched via Owler) characterises the round as 'a combined seed and Series A', so it is encoded ONCE as a combined Seed/Series A round, normalised to Series A as the terminal stage, and never split into two rounds; (2) the company declined to share its valuation (Bloomberg), so no valuation is encoded and database valuation figures are excluded; (3) this is a November 2023 round — no 2025 or later round is attested in any fetched source.",
+          "lead_investors": [
+            "Andreessen Horowitz",
+            "Oak HC/FT"
+          ],
+          "participants": [
+            "General Catalyst",
+            "Founders Fund",
+            "Khosla Ventures",
+            "Trust Ventures",
+            "LionBird",
+            "SciFiVC",
+            "SV Angel",
+            "Vikram Pandit",
+            "Tom Glocer",
+            "Max Levchin",
+            "Jason Gardner",
+            "Mark Britto",
+            "Gokul Rajaram"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022",
+          "source": "https://rss.globenewswire.com/news-release/2023/11/07/2775387/0/en/Black-Ore-Emerges-from-Stealth-with-60-Million-in-Funding-to-Bring-AI-to-Financial-Services.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Eyal Shinar (co-founder and CEO; previously founded Fundbox) and Pavel Kapovski (co-founder and CTO; previously led R&D at CME Group)",
+          "source": "https://rss.globenewswire.com/news-release/2023/11/07/2775387/0/en/Black-Ore-Emerges-from-Stealth-with-60-Million-in-Funding-to-Bring-AI-to-Financial-Services.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Austin, Texas, United States",
+          "source": "https://rss.globenewswire.com/news-release/2023/11/07/2775387/0/en/Black-Ore-Emerges-from-Stealth-with-60-Million-in-Funding-to-Bring-AI-to-Financial-Services.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Tax Autopilot — AI-powered solution that automates federal and state tax compliance for individual tax forms (1040) for CPAs and accounting firms, transforming uploaded documents and data into a prepared return and supporting workpapers; launched in limited availability in November 2023 with general availability targeted for early 2024",
+          "source": "https://rss.globenewswire.com/news-release/2023/11/07/2775387/0/en/Black-Ore-Emerges-from-Stealth-with-60-Million-in-Funding-to-Bring-AI-to-Financial-Services.html",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Black Ore Technologies Inc. (per Bloomberg's report of the November 2023 launch; the company's own release styles the company 'Black Ore Technologies')",
+          "source": "https://www.owler.com/reports/black-ore/black-ore--andreessen-horowitz-co-leads--60-millio/1699702201548",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active — private AI platform company for financial services; emerged from stealth at its November 2023 launch and continues to market Tax Autopilot on its own site, with no later funding round, acquisition or shutdown attested in a fetched source",
+          "source": "https://blackore.ai/post/black-ore-emerges-from-stealth-with-60-million-funding",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified funding is a single round: $60M in combined seed and Series A financing announced 7 Nov 2023, led by Andreessen Horowitz and Oak HC/FT with General Catalyst, Founders Fund, Khosla Ventures, Trust Ventures, LionBird, SciFiVC, SV Angel and named angels. No valuation was disclosed. No 2025 Series A (or any later round) is attested in any fetched primary or reputable source — database profiles that re-date or re-label this 2023 financing were not relied on.",
+          "source": "https://rss.globenewswire.com/news-release/2023/11/07/2775387/0/en/Black-Ore-Emerges-from-Stealth-with-60-Million-in-Funding-to-Bring-AI-to-Financial-Services.html",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "Blackford Analysis provides an enterprise AI platform for medical imaging that helps hospitals, radiology groups and imaging centres deploy, manage and monitor a curated portfolio of regulatory-cleared AI applications within existing imaging workflows. The company was acquired by Bayer in 2023 and continued operating with its own platform and partner portfolio.",
@@ -122236,9 +124131,60 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Black SMS",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-30",
       "source": "https://startx.com/companies",
-      "website": "https://blacksms.info/"
+      "website": "https://blacksms.info/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016 (as a company, at Stanford University; the Black SMS app itself was first released on 11 January 2012 as a student side project)",
+          "source": "https://www.crunchbase.com/organization/black-sms",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Tyler Weitzman — founder; a Stanford student who had built some 30 apps since middle school and who in 2016 dropped out of Stanford to go all in on BlackSMS (StrictlyVC's Pear Demo Day report). Cliff Weitzman appears only as the app's 2012 press contact and his role is not asserted",
+          "source": "https://strictlyvc.com/2016/09/04/strictlyvc-september-1-2016/",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (per the company's Crunchbase profile — company-supplied profile text hosted on a database, flagged as such; the same profile describes a team of engineers in the San Francisco Bay Area)",
+          "source": "https://www.crunchbase.com/organization/black-sms",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Black SMS - Protected Texts — iPhone app that encrypts iMessages so they appear as black chat bubbles and can only be read with the password in the app, using AES / military-grade 256-bit encryption, with self-destructing messages and Touch ID / fingerprint or passcode protection; first released 11 January 2012, later listed at version 5.1.6 with over 100,000 downloads",
+          "source": "https://spark.mwm.ai/apps/black-sms-protected-texts/448049263",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Black SMS Inc. (per the company's Crunchbase profile — company-supplied profile text hosted on a database, flagged as such; the app's current App Store publisher is listed as Hadar Weitzman Group Inc.)",
+          "source": "https://www.crunchbase.com/organization/black-sms",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Unclear / apparently dormant — the app remains listed on the App Store (Black SMS - Protected Texts, v5.1.6, publisher Hadar Weitzman Group Inc.) but no fetched primary source attests current company operations, and database profiles conflict (Crunchbase lists the company as Active; PitchBook lists it as Out of Business as of January 2022, a database-only claim not relied on)",
+          "source": "https://spark.mwm.ai/apps/black-sms-protected-texts/448049263",
+          "reviewed_at": "2026-12-30"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no discrete equity round is attested in any fetched primary or reputable source, so no rounds are recorded. The company's own profile text says only that it 'has raised an undisclosed amount of money' after being accelerated by Stanford-StartX, Stanford Cardinal Ventures and Pear Launchpad. EXCLUDED as database-only: Crunchbase's two obfuscated Seed rows (amounts hidden) and LinkedIn's 'Seed Round · 2019-09-23 · USD 2,475,833' summary — neither rests on a fetched primary source. Accelerator participation is not encoded as a round.",
+          "source": "https://www.crunchbase.com/organization/black-sms",
+          "reviewed_at": "2026-12-30"
+        }
+      ]
     },
     {
       "description": "BlackThorn Therapeutics was a clinical-stage neurobehavioral health company developing targeted therapeutics for neuropsychiatric and other brain disorders, using a computational psychiatry platform and Scripps-derived drug candidates including the kappa opioid receptor antagonist later known as navacaprant. It was acquired by Neumora Therapeutics in 2020 and later dissolved as a subsidiary.",
