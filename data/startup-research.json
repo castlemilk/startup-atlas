@@ -140504,17 +140504,121 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "Bridgetown Research",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://bridgetownresearch.com/"
+      "website": "https://bridgetownresearch.com/",
+      "funding_rounds": [
+        {
+          "id": "bridgetown-research-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-02-26",
+          "amount": 19000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/02/26/bridgetown-research-raises-19m-to-speed-up-due-diligence-with-ai/",
+          "note": "TechCrunch, 26 Feb 2025 (fetched): Bridgetown Research 'recently raised $19 million in a Series A round co-led by Accel and Lightspeed'; the company's own announcement of the same date (Business Wire release republished by VC Access Online, fetched in search) says '$19 million in Series A funding led by Lightspeed and Accel, with participation from a leading research university'. JUDGEMENT CALLS: (1) both firms are encoded as leads (TechCrunch says co-led; the release says led by both). (2) The participating research university is unnamed in every fetched source, so it is not encoded as a participant. (3) GeekWire (fetched) adds that 'Sequoia Capital is also a backer' without tying Sequoia to this round, so Sequoia is NOT encoded as a participant of the Series A; it is recorded in the funding-note only.",
+          "lead_investors": [
+            "Accel",
+            "Lightspeed"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.geekwire.com/2025/bridgetown-a-seattle-startup-that-uses-ai-agents-to-automate-research-tasks-raises-19m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Harsh Sahai (co-founder; CEO) — former McKinsey consultant and Amazon research scientist / machine-learning lead",
+          "source": "https://techcrunch.com/2025/02/26/bridgetown-research-raises-19m-to-speed-up-due-diligence-with-ai/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Seattle, Washington",
+          "source": "https://www.geekwire.com/2025/bridgetown-a-seattle-startup-that-uses-ai-agents-to-automate-research-tasks-raises-19m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bridgetown Research AI agents for decision / due-diligence research — voice agents that recruit and interview industry experts, analysis agents that cluster and interpret the data with LLMs, and presentation agents that render auditable analyses (an initial due-diligence analysis in about 24 hours)",
+          "source": "https://techcrunch.com/2025/02/26/bridgetown-research-raises-19m-to-speed-up-due-diligence-with-ai/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; AI decision-science startup serving private equity / venture capital funds, consulting firms and corporates (a dozen US customers and two UK customers at the Feb 2025 raise)",
+          "source": "https://techcrunch.com/2025/02/26/bridgetown-research-raises-19m-to-speed-up-due-diligence-with-ai/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified round is the $19M Series A announced 26 Feb 2025, led by Lightspeed and Accel with participation from an unnamed leading research university (company release via VC Access Online, fetched in search; TechCrunch and GeekWire, fetched). GeekWire also reports Sequoia Capital is a backer, but no fetched source ties Sequoia to a specific round, amount or date, so no earlier round is encoded. JUDGEMENT CALL: TechCrunch says the company was co-founded in December 2023; the founded-year fact uses 2023 (GeekWire). No fetched source attests a distinct legal name, so no legal-name fact is encoded. Database profiles (Dealroom) were not used as round sources.",
+          "source": "https://www.geekwire.com/2025/bridgetown-a-seattle-startup-that-uses-ai-agents-to-automate-research-tasks-raises-19m/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BrieflyAI is an AI meeting assistant that transcribes meetings without a bot joining the call and generates summaries, action items, insights and follow-up emails, with sharing to email, Slack and CRM systems. Its own site describes automatic language detection and translation of meeting notes into more than 40 languages.",
       "hq_country": "United States",
       "name": "BrieflyAI",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.brieflyai.com/"
+      "website": "https://www.brieflyai.com/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022",
+          "source": "https://www.highperformr.ai/people/sunamy",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Amy Sun (founder and CEO, from December 2022) and Bryan Oki (co-founder)",
+          "source": "https://officehours.com/amy-sun",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Larkspur, California",
+          "source": "https://chromewebstore.google.com/detail/briefly-ai-meeting-summar/bjmgcelbpkgmofiogkmleblcmecflldk",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Briefly — AI meeting assistant (brieflyai.com) delivered as a Chrome extension and web dashboard: transcribes meetings (initially Google Meet, without a bot joining), and generates summaries, insights, action items and follow-up emails, with real-time translation and CRM updates",
+          "source": "https://findings24.com/tools/brieflyai",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; small team (1-10 employees per its LinkedIn profile, fetched in search) selling freemium plans — free Basic, Pro and Team at US$15/month (Team per user) and a quote-based Enterprise tier",
+          "source": "https://www.neura.market/ai-tools-directory/workflow-productivity/brieflyai",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no fetched non-database source attests any funding round for BrieflyAI. Exploding Topics' AI-startups list (fetched in search) describes Briefly AI as 'Bootstrapped'; a founder profile (Highperformr, fetched in search) lists total funding as unknown while naming Sequoia Capital as a lead investor — Amy Sun is a former Sequoia partner (Office Hours, fetched) and no fetched source attests an actual Sequoia investment in Briefly, so that claim is NOT encoded as backing. JUDGEMENT CALLS: (1) HQ Larkspur, California rests on the Chrome Web Store developer listing for the Briefly extension (developer Bryan Oki, Larkspur, CA; fetched in search — the store page returned only a shell on full fetch), consistent with Exploding Topics; a conflicting Austin, Texas profile is not used. (2) A designer portfolio (fetched in search) says the team had 3 co-founders; only Amy Sun and Bryan Oki are named in fetched sources, so only they are encoded.",
+          "source": "https://explodingtopics.com/blog/ai-startups",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bright Moments is a DAO-governed NFT art gallery that began as a Venice Beach storefront in summer 2021 and staged in-person generative and AI art minting events in cities worldwide, with its CryptoCitizens NFTs representing membership in the DAO. Its own site frames the project as running from 2021 to 2024, ending with a finale in Venice, Italy.",
@@ -140538,9 +140642,53 @@
       ],
       "hq_country": "United States",
       "name": "Bright Moments DAO",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.usv.com/companies/",
-      "website": "https://brightmoments.io/"
+      "website": "https://brightmoments.io/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.christies.com/lot/lot-6492331",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Seth Goldstein (founder; co-founded with Louie Ryan per the Le Random generative-art timeline)",
+          "source": "https://timeline.lerandom.art/m/bright-moments-opens-in-venice-beach",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Venice Beach, California (Venice, Los Angeles) — the DAO's genesis gallery location",
+          "source": "https://www.usv.com/writing/bright-moments-dao",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "CryptoCitizens — a 10,000-piece generative pixel-portrait NFT collection designed by artist Qian Qian and powered by Art Blocks, minted in person in batches of 1,000 across ten cities (CryptoVenetians, CryptoNewYorkers, CryptoGalacticans, CryptoBerliners, CryptoLondoners, CryptoMexas, CryptoTokyoites, CryptoPatagonians, CryptoParisians, CryptoVenezians); holding a CryptoCitizen represents ownership / membership in the Bright Moments DAO",
+          "source": "https://www.brightmoments.io/about",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "DAO-governed NFT art gallery / IRL minting organisation; opened its Venice Beach gallery in May 2021 and completed its three-year, ten-city tour at the 2024 Venice Biennale (2021-2024), producing 10,000 CryptoCitizens and nearly 20,000 on-chain works",
+          "source": "https://www.artblocks.io/partners/bright-moments",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY — no round is encoded. TOKEN-SALE CALL: EXCLUDED. Union Square Ventures' own post (25 Aug 2021, fetched) states USV 'sent 500 ETH to the Bright Moments DAO and we got back one million Bright Moments DAO (BRT) tokens', a transaction the DAO voted to approve. The counterparty framed by the fetched source is the DAO itself and the asset its governance token — a DAO-treasury token transaction under the task's exclusion rule (Botto / BitClout pattern), not a sale framed as the company itself selling, so it is recorded here as attested backing only (about $1.6M at the time per Decential, fetched in search). Also excluded: (1) the database-style akta.pro claim (fetched in search) of a '$1.6M seed round in August 2021' — no fetched primary or trade-press source attests it and its amount/date appear to conflate the USV transaction; (2) CryptoCitizens mint proceeds — NFT minting revenue in ETH, not a funding round.",
+          "source": "https://www.usv.com/writing/bright-moments-dao",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brighter was a Santa Monica internet and healthcare company that connected dentists, patients and dental insurers, licensing a consumer-driven dental benefits platform with provider directories, patient reviews and online appointment scheduling to major dental insurers. It was acquired by Cigna in December 2017.",
@@ -140571,8 +140719,136 @@
       "hq_city": "Santa Monica",
       "hq_country": "United States",
       "name": "Brighter",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.generalcatalyst.com/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.generalcatalyst.com/portfolio",
+      "funding_rounds": [
+        {
+          "id": "brighter-seed-2010",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/brightercom-receives-8-million-in-series-b-funding-led-by-benchmark-capital-127821818.html",
+          "note": "PR Newswire company release, 16 Aug 2011 (fetched): the Series B 'comes after a seed funding in January 2010 and Series A funding of $5M in December 2010, both led by Mayfield Fund'. JUDGEMENT CALLS: (1) the seed amount is not stated in any fetched source, so amount is omitted. (2) No January 2010 announcement date is attested, so announced is omitted; the round id's 2010 year rests on the release's 'January 2010' dating.",
+          "lead_investors": [
+            "Mayfield Fund"
+          ]
+        },
+        {
+          "id": "brighter-series-a-2010",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2010-12-21",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://www.mayfield.com/navin-chaddha-on-the-journey-with-brighter/",
+          "note": "Mayfield partner retrospective, 14 Dec 2017 (fetched): 'We led the $5 million Series A on December 21, 2010' — Mayfield's Navin Chaddha on the firm's investment in Jake Winebaum's Brighter. Corroborated by the company's Aug 2011 PR Newswire release (fetched), which dates the $5M Series A to December 2010 and says it was led by Mayfield Fund. JUDGEMENT CALL: announced is the exact 21 Dec 2010 date given by the lead investor's own account; the company release attests only the month.",
+          "lead_investors": [
+            "Mayfield Fund"
+          ]
+        },
+        {
+          "id": "brighter-series-b-2011",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2011-08-16",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/brightercom-receives-8-million-in-series-b-funding-led-by-benchmark-capital-127821818.html",
+          "note": "PR Newswire company release, Santa Monica, 16 Aug 2011 (fetched): Brighter.com 'has secured $8 million in a series B funding led by Benchmark Capital. Series A investor Mayfield Fund also participated in the round.'",
+          "lead_investors": [
+            "Benchmark Capital"
+          ],
+          "participants": [
+            "Mayfield Fund"
+          ]
+        },
+        {
+          "id": "brighter-series-c-2013",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/brighter/venture-capital-funding/yhxgjjghnc",
+          "note": "Company announcement republished by VC News Daily (fetched): Brighter 'closed $15 million in Series C funding... The Series C financing was led by Tenaya Capital and included existing investors Mayfield Fund and Benchmark. With this financing, Brighter has raised a total of $28 million.' JUDGEMENT CALL: the republished release carries no date in the fetched text, so announced is omitted; the 2013 year in the round id follows the cumulative arithmetic in the fetched record ($5M Series A + $8M Series B + $15M Series C = the stated $28M total) and database listings dating the round to Oct 2013, which are NOT used as the round source.",
+          "lead_investors": [
+            "Tenaya Capital"
+          ],
+          "participants": [
+            "Mayfield Fund",
+            "Benchmark"
+          ]
+        },
+        {
+          "id": "brighter-series-d-2016",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "announced_on": "2016-04-20",
+          "amount": 21000000,
+          "currency": "USD",
+          "source": "https://medcitynews.com/2016/04/brighter-and-dental-benefits/?rf=1",
+          "note": "MedCity News, 20 Apr 2016 (fetched): Brighter 'has closed a $21 million Series D round led by General Catalyst Partners... In addition to General Catalyst, new investor DAG Ventures also participated in the round alongside existing investors, Mayfield Fund, Benchmark and Tenaya Capital', per a company statement.",
+          "lead_investors": [
+            "General Catalyst Partners"
+          ],
+          "participants": [
+            "DAG Ventures",
+            "Mayfield Fund",
+            "Benchmark",
+            "Tenaya Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2010",
+          "source": "https://en.wikipedia.org/wiki/Brighter",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jake Winebaum (founder and CEO) and Jason Szczuka (co-founder)",
+          "source": "https://pharmaphorum.com/news/cigna-buy-digital-health-services-firm-brighter",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Santa Monica, California",
+          "source": "https://en.wikipedia.org/wiki/Brighter",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Brighter Inc.",
+          "source": "https://hitconsultant.net/2017/12/15/brighters-digital-health-plan-platform/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brighter dental-benefits / digital health plan platform — a consumer-driven dental benefits experience licensed to insurance carriers, connecting dentists, patients and dental insurers with online/mobile provider directories, patient reviews and Brighter Schedule online appointment scheduling",
+          "source": "https://en.wikipedia.org/wiki/Brighter",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Cigna in December 2017 (announced 14 Dec 2017; financial terms undisclosed) and folded into Cigna as its digital health engine; Winebaum joined Cigna as Chief Digital Officer. The company was founded as Medical and Dental Commerce Corporation and later renamed Brighter — that earlier name is carried here in the status text only, per the no-former-name-fact rule",
+          "source": "https://www.mayfield.com/navin-chaddha-on-the-journey-with-brighter/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: seed (Jan 2010, led by Mayfield Fund, amount undisclosed in fetched sources), $5M Series A led by Mayfield Fund (21 Dec 2010), $8M Series B led by Benchmark Capital (16 Aug 2011), $15M Series C led by Tenaya Capital (2013; cumulative $28M per the company announcement) and $21M Series D led by General Catalyst Partners (20 Apr 2016) — $49M of priced rounds, matching Wikipedia's 'about $49 million' (fetched). CONFLICT FLAGGED: Mayfield's retrospective (fetched) says Brighter 'successfully raised $54 million in capital' — the $5M difference against the $49M sum of fetched priced rounds is unattributed in any fetched source (it may include the undisclosed seed) and is not encoded. The Dec 2017 Cigna acquisition is a status fact, not a round. Database round tables (Dealroom/PitchBook/Preqin) were used only as cross-checks, never as round sources.",
+          "source": "https://en.wikipedia.org/wiki/Brighter",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brightfield is an extended-workforce analytics company whose Talent Data Exchange (TDX) platform benchmarks contingent workforce and statement-of-work costs, automates rate cards and provides market intelligence for large enterprises. Sapphire Ventures describes it as a leading augmented analytics company powering the economics of digital transformation.",
@@ -140597,9 +140873,80 @@
       "hq_city": "Washington",
       "hq_country": "United States",
       "name": "Brightfield",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://sapphireventures.com/companies",
-      "website": "https://www.brightfield.com/"
+      "website": "https://www.brightfield.com/",
+      "funding_rounds": [
+        {
+          "id": "brightfield-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-10-01",
+          "amount": 53000000,
+          "currency": "USD",
+          "source": "https://vcnewsdaily.com/brightfield/venture-capital-funding/zpvtbmdrbn",
+          "note": "Company announcement republished by VC News Daily (fetched): 'Brightfield, the company powering the world's largest workforce-data network, announced today that it raised $53 million in Series A funding. The round was led by Sapphire Ventures with participation from MissionOG, CapitalOne Growth Ventures and Telescope Partners'; its platform is the Talent Data Exchange (TDX), launched in 2015. Corroborated by Pulse2, 3 Oct 2019 (fetched). JUDGEMENT CALLS: (1) LEAD CONFLICT — Global Venturing, 3 Oct 2019 (fetched), describes the same round as 'led by venture capital firm MissionOG and included VC firm Sapphire Ventures'; the company's own announcement (Sapphire as lead) governs, and MissionOG is encoded as a participant. (2) announced is 1 Oct 2019, the Tuesday of Global Venturing's 3 Oct 2019 report that Brightfield 'raised $53m on Tuesday' (1 Oct 2019 was a Tuesday; verified by calendar). (3) The release spells the corporate investor 'CapitalOne Growth Ventures'; it is encoded in that form.",
+          "lead_investors": [
+            "Sapphire Ventures"
+          ],
+          "participants": [
+            "MissionOG",
+            "CapitalOne Growth Ventures",
+            "Telescope Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2006",
+          "source": "https://www.cbinsights.com/company/brightfield-strategies",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jason Ezratty (co-founder; founder and chairman at the 2019 Series A, now CEO and founder) and Christopher Minnick (co-founder)",
+          "source": "https://www.preqin.com/data/profile/asset/brightfield-strategies/193139",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Washington, DC",
+          "source": "https://www.cbinsights.com/company/brightfield-strategies",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Brightfield, LLC",
+          "source": "https://www.preqin.com/data/profile/asset/brightfield-strategies/193139",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Talent Data Exchange (TDX) — market-intelligence / augmented-analytics platform for the extended workforce: transaction-level benchmarks on rates, markups and supplier performance across contingent and statement-of-work engagements, trained on over $350B in labour spend from over 300 organisations across 100 countries (at the 2019 raise)",
+          "source": "https://vcnewsdaily.com/brightfield/venture-capital-funding/zpvtbmdrbn",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; extended-workforce analytics company operating the TDX platform (its own about page, fetched, presents Jason Ezratty as CEO and Founder and TDX as its live product). It began as a workforce consulting firm under the name Brightfield Strategies — that earlier name is carried here in the status text only, per the no-former-name-fact rule. CAUTION: a June 2026 Voltus acquisition announcement concerns a different company, Brightfield AI (an energy-storage startup), not Brightfield TDX, and is not applied here",
+          "source": "https://www.brightfield.com/about",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified round is the $53M Series A announced in Oct 2019, led by Sapphire Ventures per the company's announcement (see round note for the MissionOG lead conflict in Global Venturing's coverage). EXCLUDED / flagged: (1) a $4M financing closed in March 2017 from backers including private investor Gary Nelson, reported by Global Venturing (fetched) only as 'according to a regulatory filing', with no stage or instrument characterised — not encoded; (2) a separate filing reported by Global Venturing indicating a connected holding entity, Brightfield Holdings, raised $7.5M in April 2019 — a holding-entity filing that may overlap the Series A, not encoded (encoding it would risk double-counting). Database totals conflict (Tracxn $64.5M over 4 rounds; CB Insights $130.28M over 4 rounds; both fetched in search) and are not used as round sources.",
+          "source": "https://globalventuring.com/blog/2019/10/03/brightfield-53m-series-a",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BrightGo provides software for janitorial and commercial cleaning companies (building service contractors), with tools for time and attendance, scheduling, inspections, job costing, operations, accounting and payroll. It aims to replace outdated, manual processes with a modern, mobile, real-time platform.",
@@ -140630,9 +140977,69 @@
       "hq_city": "San Bruno",
       "hq_country": "United States",
       "name": "BrightGo",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://brightgo.com"
+      "website": "https://brightgo.com",
+      "funding_rounds": [
+        {
+          "id": "brightgo-seed-2023",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2023-11-13",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2023/11/13/2779030/0/en/BrightGo-Raises-3M-to-Digitally-Transform-America-s-Fifth-Largest-Job-Sector-Janitorial.html",
+          "note": "Evidence note: BrightGo's own GlobeNewswire release, San Francisco, 13 Nov 2023 (fetched): 'BrightGo, the modern janitorial software company, announced today it closed a $3M seed round co-led by Costanoa Ventures and Index Ventures.' Index Ventures' own announcement (fetched) corroborates the $3 million seed funding. No other round is attested by any fetched non-database source.",
+          "lead_investors": [
+            "Costanoa Ventures",
+            "Index Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.globenewswire.com/news-release/2023/11/13/2779030/0/en/BrightGo-Raises-3M-to-Digitally-Transform-America-s-Fifth-Largest-Job-Sector-Janitorial.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Gerald Fong (co-founder and CEO; previously Meta (Instagram) and Dropbox) and Saagar Deshpande (co-founder and CTO; previously Asana and EDO)",
+          "source": "https://www.globenewswire.com/news-release/2023/11/13/2779030/0/en/BrightGo-Raises-3M-to-Digitally-Transform-America-s-Fifth-Largest-Job-Sector-Janitorial.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Bruno, California, United States (per the company's LinkedIn company page, fetched in search; the seed release itself is datelined San Francisco)",
+          "source": "https://www.linkedin.com/company/brightgo",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BrightGo — an all-in-one janitorial management platform for building service contractors: a centralised dashboard for scheduling, attendance tracking for payroll, inspection systems and an in-app employee communication portal, with a smartphone app for cleaners to clock in and out and confirm schedules",
+          "source": "https://www.globenewswire.com/news-release/2023/11/13/2779030/0/en/BrightGo-Raises-3M-to-Digitally-Transform-America-s-Fifth-Largest-Job-Sector-Janitorial.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active: at its Nov 2023 seed announcement BrightGo already had customers across the US and Canada providing janitorial services for national supermarket chains, retail stores and malls, and its current company page reports 300B square feet of cleaning managed annually",
+          "source": "https://www.brightgo.com/company",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "One verified round: the $3M seed (Nov 2023) co-led by Costanoa Ventures and Index Ventures, encoded above. The company's own site states it has 'raised capital from Index Ventures and Costanoa' with no further round described. Database profiles (Crunchbase/CB Insights round tables) agree on the single $3M seed but are database-only and were NOT used as evidence. Legal name omitted: no fetched filing or primary source attests one (the GlobeNewswire logo credit 'BrightGo Inc.' alone was not treated as a legal-name attestation).",
+          "source": "https://www.brightgo.com/?utm_source=mapofhrtech&utm_medium=directory",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BrightHire is an interview intelligence / hiring intelligence platform that records, transcribes and analyses job interviews and other hiring conversations, helping recruiting teams run structured, faster and more evidence-based hiring. Zoom announced its acquisition of BrightHire in November 2025 (closed December 2025), and BrightHire continues as a standalone brand within Zoom.",
@@ -140672,9 +141079,121 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "BrightHire",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.groundup.vc/portfolio",
-      "website": "https://brighthire.com"
+      "website": "https://brighthire.com",
+      "funding_rounds": [
+        {
+          "id": "brighthire-seed-2020",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2020-09-15",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://brighthire.com/blog/brighthire-raises-3-million-to-build-the-future-of-hiring",
+          "note": "Evidence note: BrightHire's own launch post, 15 Sep 2020 (fetched): 'we raised $3M led by Flybridge Capital' on exiting stealth. The 'seed round' label and the participant list come from CEO Ben Sesser's AlleyWatch interview (fetched in search): 'We raised a $3M seed round led by Flybridge Capital along with participation from Ground Up Ventures, RTP Ventures, J Ventures, and Haystack, Silas Capital, Rabil Ventures, and a number of angels.' JUDGEMENT CALL: the company's own post does not itself use the word 'seed'; the stage is taken from the CEO's contemporaneous interview description of the same round.",
+          "lead_investors": [
+            "Flybridge Capital"
+          ],
+          "participants": [
+            "Ground Up Ventures",
+            "RTP Ventures",
+            "J Ventures",
+            "Haystack",
+            "Silas Capital",
+            "Rabil Ventures"
+          ]
+        },
+        {
+          "id": "brighthire-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-26",
+          "amount": 12500000,
+          "currency": "USD",
+          "source": "https://brighthire.com/blog/brighthire-series-a",
+          "note": "Evidence note: BrightHire's own announcement, 26 May 2021 (fetched): 'a $12.5 million Series A. This round was led by Index Ventures with participation from Next Play Ventures (led by LinkedIn Chairman and former CEO Jeff Weiner), and alongside existing investors including Flybridge Capital and Ground Up Ventures', plus named individual investors Laszlo Bock, Rosanna Durruthy, Nick Mehta, Gokul Rajaram, Erica Aliota, Dan Yates, Zane Lackey and Tom Monahan (individuals not encoded as participants).",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Next Play Ventures",
+            "Flybridge Capital",
+            "Ground Up Ventures"
+          ]
+        },
+        {
+          "id": "brighthire-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-10-07",
+          "amount": 20500000,
+          "currency": "USD",
+          "source": "https://brighthire.com/blog/brighthire-series-b",
+          "note": "Evidence note: BrightHire's own announcement, 7 Oct 2021 (fetched): 'we're excited to announce a $20.5 million Series B... This round was led by 01 Advisors with participation from Index Ventures and Zoom Apps Fund.' The company's BusinessWire release of the same date (fetched in search) adds that the round was 'also supported by Ground Up Ventures, Haystack, and J Ventures', who are included as participants.",
+          "lead_investors": [
+            "01 Advisors"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Zoom Apps Fund",
+            "Ground Up Ventures",
+            "Haystack",
+            "J Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://www.zoom.com/en/blog/zoom-acquires-brighthire/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Benjamin (Ben) Sesser (co-founder and CEO) and Theodore (Teddy) Chestnut (co-founder)",
+          "source": "https://www.zoom.com/en/blog/zoom-acquires-brighthire/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York, United States (the company's Series B BusinessWire release is datelined New York, fetched in search; Zoom coverage likewise describes BrightHire as New York-based)",
+          "source": "https://www.businesswire.com/news/home/20211007005654/en/BrightHire-Secures-20.5M-Series-B-to-Transform-the-Interview-Process/?feedref=JjAwJuNHiystnCoBq_hl-cRtOEqF76MyXjb93yrS0dJCxWVDok2hdbmvdqfQi79eD8DYIYv4TIC1g1u0AKcacnnViVjtb72bOP4-4nHK5ic8oZupFfcf70VhsGNTOi9I",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BrightHire, Inc. (per Zoom's SEC filing on the acquisition, fetched in search: 'we acquired 100% of the issued and outstanding share capital of BrightHire, Inc.')",
+          "source": "https://www.sec.gov/Archives/edgar/data/1585521/000158552126000030/R14.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BrightHire — an AI-powered interview intelligence platform that helps teams plan, conduct and analyse interviews: structured hiring plans and interview guides, AI screening interviews, recording and transcription, automated interview notes and summaries, feedback workflows and coaching insights, with applicant-tracking-system integrations",
+          "source": "https://www.zoom.com/en/blog/zoom-acquires-brighthire/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Zoom: announced 13 Nov 2025 and closed in December 2025 (Zoom's own announcement, fetched), with CEO Ben Sesser and the BrightHire team joining Zoom and BrightHire continuing as a standalone brand within Zoom. Zoom's SEC filing (fetched in search) records the acquisition of 100% of BrightHire, Inc. on 1 Dec 2025 for all-cash purchase consideration of $98.0 million — an acquisition price, recorded here as a status fact, never a round.",
+          "source": "https://www.zoom.com/en/blog/zoom-acquires-brighthire/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Three verified rounds totalling $36M: $3M seed (Sep 2020, Flybridge-led), $12.5M Series A (May 2021, Index Ventures-led) and $20.5M Series B (Oct 2021, 01 Advisors-led) — the encoded amounts sum exactly to the $36M total the company itself cited ('We have raised $36 million in funding', founder interview, fetched in search). PitchBook's additional Dec 2020 'Series A' / Jul 2019 seed-date lines are database-only and are EXCLUDED; no fetched primary or trade source attests a fourth round. The $98M Zoom acquisition consideration (Dec 2025) is a status fact, not a round.",
+          "source": "https://brighthire.com/blog/brighthire-series-b",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BrightInsight provides a regulated, cloud-based digital health platform for biopharma and medtech companies, used to build and manage patient companion apps, digital patient support programmes and Software as a Medical Device (SaMD) solutions. The company originated inside Flex and was spun out as an independent company.",
@@ -140713,9 +141232,128 @@
       "hq_city": "San Jose",
       "hq_country": "United States",
       "name": "BrightInsight",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.generalcatalyst.com/portfolio",
-      "website": "https://brightinsight.com"
+      "website": "https://brightinsight.com",
+      "funding_rounds": [
+        {
+          "id": "brightinsight-series-a-2019",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2019-09-05",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/brightinsight-raises-25-million-to-enhance-its-regulated-digital-health-platform-and-accelerate-global-commercialization-300912084.html",
+          "note": "Evidence note: BrightInsight's own PRNewswire release, San Jose, 5 Sep 2019 (fetched): 'BrightInsight, Inc. announced today a Series A funding round of $25 million co-led by New Leaf Venture Partners and Eclipse Ventures.' MedCity News (11 Sep 2019, fetched in search) adds that this was the first significant outside investment for the company, which had been created by Flex and spun out in August 2019 as an independent company, Flex remaining a significant owner.",
+          "lead_investors": [
+            "New Leaf Venture Partners",
+            "Eclipse Ventures"
+          ]
+        },
+        {
+          "id": "brightinsight-series-b-2020",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2020-06-23",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://www.insightpartners.com/ideas/brightinsight-raises-40m-in-series-b-funding-to-cement-its-position-as-the-leading-global-regulated-digital-health-platform-for-biopharma-and-medtech/",
+          "note": "Evidence note: BrightInsight's GlobeNewswire release of 23 Jun 2020, republished by Insight Partners (fetched): 'BrightInsight, Inc., provider of the leading global regulated digital health platform for biopharma and medtech, today announced a Series B funding round of $40M led by global venture capital and private equity firm, Insight Partners, with participation from Series A investors, New Leaf Venture Partners and Eclipse Ventures.' The release also notes Flex remains an investor in the company.",
+          "lead_investors": [
+            "Insight Partners"
+          ],
+          "participants": [
+            "New Leaf Venture Partners",
+            "Eclipse Ventures"
+          ]
+        },
+        {
+          "id": "brightinsight-series-c-2021",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2021-03-30",
+          "amount": 101000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2021/03/30/2201588/0/en/BrightInsight-Announces-101M-in-Series-C-Funding-led-by-General-Catalyst.html",
+          "note": "Evidence note: BrightInsight's own GlobeNewswire release, San Jose, 30 Mar 2021 (fetched): 'today announced a Series C financing of $101M led by world-renowned venture capital firm General Catalyst... The Series C included strong participation from existing investors including Insight Partners, New Leaf Venture Partners, and Eclipse Ventures, bringing the total raised to $166M' — the $166M is a cumulative figure, recorded in the funding note only.",
+          "lead_investors": [
+            "General Catalyst"
+          ],
+          "participants": [
+            "Insight Partners",
+            "New Leaf Venture Partners",
+            "Eclipse Ventures"
+          ]
+        },
+        {
+          "id": "brightinsight-strategic-investment-2026",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-01-20",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://brightinsight.com/press/brightinsight-strategic-investment",
+          "note": "Evidence note: BrightInsight's own GlobeNewswire release, San Jose, 20 Jan 2026 (fetched via the company's press page): 'today announced a new investment round of $13 million from existing and new investors including Eclipse, General Catalyst, Insight Partners, Mayo Clinic, and New Leaf Venture Partners', to accelerate its AI-enabled medication persistence and adherence solutions. JUDGEMENT CALLS: (1) the company frames the round as a strategic investment (the release is headlined a 'Multi-Million Dollar Strategic Investment') and states no stage, so the stage-less spelling 'Strategic investment' is used — it normalises to Unknown and is already in STAGE_LESS_SPELLINGS; (2) no lead investor is named by the company, so no lead is encoded (a secondary blog's claim that Eclipse led is not adopted). 'Eclipse' in the release is encoded as Eclipse Ventures, the company's long-standing investor of that name.",
+          "participants": [
+            "Eclipse Ventures",
+            "General Catalyst",
+            "Insight Partners",
+            "Mayo Clinic",
+            "New Leaf Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (co-founded in 2017 and originated inside Flex; the BrightInsight Platform launched in 2018 and the company spun out of Flex as an independent company in Aug 2019 — some company releases loosely say 'Founded in 2018', the launch year, which is flagged in the notes)",
+          "source": "https://medcitynews.com/2020/06/brightinsight-raises-40m-to-help-biopharma-companies-create-digital-health-tools/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Kal Patel, MD (CEO and co-founder), with Ferry Tamtoro (CTO) and Ben Lee (VP Engineering & Data Science) named as co-founders alongside him",
+          "source": "https://medcitynews.com/2021/03/general-catalyst-leads-101m-investment-in-startup-helping-pharma-build-digital-health-tools/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Jose, California, United States",
+          "source": "https://www.globenewswire.com/news-release/2021/03/30/2201588/0/en/BrightInsight-Announces-101M-in-Series-C-Funding-led-by-General-Catalyst.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BrightInsight, Inc.",
+          "source": "https://www.prnewswire.com/news-releases/brightinsight-raises-25-million-to-enhance-its-regulated-digital-health-platform-and-accelerate-global-commercialization-300912084.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BrightInsight Platform — a regulated, medical-grade digital health / IoT platform, built under an ISO 13485:2016 Quality Management System, that biopharma and medtech companies use to build and run regulated digital health products (apps, algorithms, connected devices, combination products and Software as a Medical Device), ingesting and analysing data from CE-marked and FDA-regulated devices",
+          "source": "https://www.globenewswire.com/news-release/2021/03/30/2201588/0/en/BrightInsight-Announces-101M-in-Series-C-Funding-led-by-General-Catalyst.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active and independent: in Jan 2026 BrightInsight announced new investment to scale AI-enabled medication persistence and adherence solutions, including scaling the Patient App from its collaboration with Sanofi and Regeneron across diseases and therapies globally",
+          "source": "https://brightinsight.com/press/brightinsight-strategic-investment",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Four verified rounds: $25M Series A (Sep 2019), $40M Series B (Jun 2020), $101M Series C (Mar 2021) and a $13M strategic investment round (Jan 2026, stage undisclosed). The Series C release put total raised at $166M, which reconciles exactly with the first three encoded rounds (25 + 40 + 101); with the Jan 2026 round the encoded total is $179M. Cumulative totals are funding-note facts only. No fetched non-database source attests any other discrete round.",
+          "source": "https://www.globenewswire.com/news-release/2021/03/30/2201588/0/en/BrightInsight-Announces-101M-in-Series-C-Funding-led-by-General-Catalyst.html",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brightline is a behavioral health provider built specifically for children, teenagers and their families, delivering therapy, psychiatry, psychological testing and coaching virtually and, more recently, in person. It was founded as Emilio Health and renamed Brightline in 2019.",
@@ -140752,9 +141390,149 @@
       ],
       "hq_country": "United States",
       "name": "Brightline (pediatric behavioral health)",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://www.brightline.com"
+      "website": "https://www.brightline.com",
+      "funding_rounds": [
+        {
+          "id": "brightline-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-12-19",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://pulse2.com/emilio-raises-5-million/",
+          "note": "Evidence note: Pulse2, 19 Dec 2019 (fetched), reporting the company's announcement under its original name: 'Emilio Health — the first technology-enabled behavioral health home for children and their families — announced it has raised $5 million in a seed round of funding from Oak HC/FT', with Oak HC/FT co-founder Annie Lamont joining the board. The company was renamed Brightline in 2019 (see funding note); the round is encoded under Brightline as the same company. Fenwick's deal note (fetched in search) corroborates: 'Fenwick & West represented Emilio Health... in its $5 million seed funding round from Oak HC/FT.'",
+          "lead_investors": [
+            "Oak HC/FT"
+          ]
+        },
+        {
+          "id": "brightline-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-08-19",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://www.oakhcft.com/news/brightline-raises-20-million-to-bring-behavioral-health-care-to-kids-and-families-across-california-and-beyond",
+          "note": "Evidence note: Brightline's announcement republished by investor Oak HC/FT, 19 Aug 2020 (fetched): 'the company also announced it's raised a $20 million Series A funding round led by Threshold Ventures and previous investor Oak HC/FT. Leading healthcare organizations Blue Shield of California, Blue Cross Blue Shield of Massachusetts, and Boston Children's Hospital joined the round, as well as Semper Virens VC, Rock Health, and City Light Capital.' The 19 Aug 2020 date is per Rock Health's and Behavioral Health Business's same-day coverage (fetched in search); the round brought total raised to $25M (cumulative, funding-note only).",
+          "lead_investors": [
+            "Threshold Ventures",
+            "Oak HC/FT"
+          ],
+          "participants": [
+            "Blue Shield of California",
+            "Blue Cross Blue Shield of Massachusetts",
+            "Boston Children's Hospital",
+            "SemperVirens VC",
+            "Rock Health",
+            "City Light Capital"
+          ]
+        },
+        {
+          "id": "brightline-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-06-16",
+          "amount": 72000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/brightline-announces-national-expansion-of-industry-leading-pediatric-behavioral-health-offering-and-72m-series-b-funding-led-by-gv-301313856.html",
+          "note": "Evidence note: Brightline's own PRNewswire release, Palo Alto, 16 Jun 2021 (fetched): 'GV (formerly Google Ventures) leads Brightline's preemptive $72M Series B round, with participation from new investors Optum Ventures, 7wireVentures, and Gaingels... Returning investors in the round include Oak HC/FT, Threshold Ventures, Blue Shield of California, Blue Cross Blue Shield of Massachusetts, SemperVirens VC, and City Light Capital. The round includes $7M of venture debt from Silicon Valley Bank.' JUDGEMENT CALL: the full $72M is encoded as the round amount as the company reports it, with the $7M Silicon Valley Bank venture-debt component flagged here and in the funding note rather than split out, since the company presents $72M as the Series B round size. Debra Lee also contributed as an individual investor (not encoded).",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Optum Ventures",
+            "7wireVentures",
+            "Gaingels",
+            "Oak HC/FT",
+            "Threshold Ventures",
+            "Blue Shield of California",
+            "Blue Cross Blue Shield of Massachusetts",
+            "SemperVirens VC",
+            "City Light Capital"
+          ]
+        },
+        {
+          "id": "brightline-series-c-2022",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-03-29",
+          "amount": 105000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/brightline-fuels-national-expansion-of-virtual-equitable-and-affordable-family-behavioral-health-care-with-a-105m-series-c-raise-led-by-kkr-301513153.html",
+          "note": "Evidence note: Brightline's own PRNewswire release, 29 Mar 2022 (fetched): 'today announced it has secured a $105M Series C funding, bringing the company's total funding to over $200M. Global investment firm KKR led the round, and existing investors GV (formerly Google Ventures), Optum Ventures, Oak HC/FT, Threshold, 7wireVentures, Children's Medical Center Corporation (parent corporation of Boston Children's Hospital), and Blue Cross Blue Shield of Massachusetts also participated.' KKR invested through its Health Care Strategic Growth Fund II. The $705M valuation reported by Bloomberg alongside this round is a valuation, not a round amount, and is not encoded.",
+          "lead_investors": [
+            "KKR"
+          ],
+          "participants": [
+            "GV",
+            "Optum Ventures",
+            "Oak HC/FT",
+            "Threshold Ventures",
+            "7wireVentures",
+            "Children's Medical Center Corporation",
+            "Blue Cross Blue Shield of Massachusetts"
+          ]
+        },
+        {
+          "id": "brightline-series-c-extension-2022",
+          "stage": "Series C extension",
+          "stage_normalised": "Series C",
+          "announced_on": "2022-07-12",
+          "amount": 10000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/brightline-closes-10-million-extended-series-c-financing-from-northwell-health-as-demand-for-family-behavioral-health-care-soars-301584441.html",
+          "note": "Evidence note: Brightline's own PRNewswire release, 12 Jul 2022 (fetched): 'today announced a $10M investment by Northwell Health, New York's largest healthcare provider, bringing its total Series C funding to $115M. This strategic investment and partnership...' The company calls it an 'Extended Series C Financing', so the stage is encoded as 'Series C extension', which normalises to 'Series C'. Northwell Health is the sole investor named, encoded as lead.",
+          "lead_investors": [
+            "Northwell Health"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019",
+          "source": "https://www.prnewswire.com/news-releases/brightline-announces-national-expansion-of-industry-leading-pediatric-behavioral-health-offering-and-72m-series-b-funding-led-by-gv-301313856.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Naomi Allen (co-founder and CEO) and Giovanni Colella, MD (co-founder)",
+          "source": "https://www.prnewswire.com/news-releases/brightline-announces-national-expansion-of-industry-leading-pediatric-behavioral-health-offering-and-72m-series-b-funding-led-by-gv-301313856.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Palo Alto, California, United States",
+          "source": "https://www.prnewswire.com/news-releases/brightline-closes-10-million-extended-series-c-financing-from-northwell-health-as-demand-for-family-behavioral-health-care-soars-301584441.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brightline — a virtual pediatric behavioral health platform for children, teens and their families: Brightline Connect (digital platform with personalised content and coach chat), Brightline Coaching (skill-building coaching programs) and Brightline Care (clinical services including behavior therapy, medication support and speech therapy), delivered by multidisciplinary care teams",
+          "source": "https://www.prnewswire.com/news-releases/brightline-announces-national-expansion-of-industry-leading-pediatric-behavioral-health-offering-and-72m-series-b-funding-led-by-gv-301313856.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active: founded in 2019 as Emilio Health and renamed Brightline in 2019 (the Emilio origin is recorded here and in the funding note only, per instructions — no former-name fact is encoded); by Mar 2022 its Connect platform, coaching programs and clinical services were available in all 50 states, serving 50 employers and over 24 million health plan lives",
+          "source": "https://www.prnewswire.com/news-releases/brightline-fuels-national-expansion-of-virtual-equitable-and-affordable-family-behavioral-health-care-with-a-105m-series-c-raise-led-by-kkr-301513153.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Five verified rounds totalling $212M: $5M seed (Dec 2019, Oak HC/FT — raised under the company's original name, Emilio Health; the company was renamed Brightline in 2019), $20M Series A (Aug 2020), $72M Series B (Jun 2021, GV-led, including $7M of venture debt from Silicon Valley Bank inside the $72M round figure), $105M Series C (Mar 2022, KKR-led) and a $10M Series C extension (Jul 2022, Northwell Health, bringing total Series C to $115M). Company-stated cumulative totals reconcile: nearly $100M after the Series B, over $200M after the Series C, and $212M in total. The $705M valuation reported with the Series C is a valuation, never a round size.",
+          "source": "https://www.prnewswire.com/news-releases/brightline-closes-10-million-extended-series-c-financing-from-northwell-health-as-demand-for-family-behavioral-health-care-soars-301584441.html",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brightside Health is a telemental health company delivering online psychiatry, therapy and a suicide-prevention / Crisis Care programme for people with depression, anxiety and other mood disorders. Care is delivered remotely by licensed providers, supported by its data-driven precision-prescribing technology.",
@@ -140809,9 +141587,118 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Brightside Health",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://www.brightside.com"
+      "website": "https://www.brightside.com",
+      "funding_rounds": [
+        {
+          "id": "brightside-health-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-05-27",
+          "amount": 24000000,
+          "currency": "USD",
+          "source": "https://www.brightside.com/articles/exciting-news-from-brightside-announcing-our-series-a-funding-and-new-advisors/",
+          "note": "Evidence note: Brightside's own announcement by founder/CEO Brad Kittredge, 27 May 2021 (fetched): 'today, we're announcing that we've raised $24 million in Series A financing, led by ACME Ventures with participation from Triventures and existing investors'. JUDGEMENT CALL / CONFLICT FLAGGED: the company's own About-page timeline (fetched) says 'FEB 2021 — Completed our Series A funding round of $17M'; the $24M figure from the company's contemporaneous Series A announcement is encoded, corroborated by Behavioral Health Business and MobiHealthNews (both fetched in search), and the $17M timeline entry appears to reflect an earlier first close (the round's SEC Form D, via an aggregator, showed a $17.2M offering with first sale in Feb 2021 — noted here only, not used as evidence).",
+          "lead_investors": [
+            "ACME Ventures"
+          ],
+          "participants": [
+            "Triventures"
+          ]
+        },
+        {
+          "id": "brightside-health-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2022-03-28",
+          "amount": 50000000,
+          "currency": "USD",
+          "source": "https://www.brightside.com/press-releases/brightside-health-raises-50-million-in-series-b-funding-to-accelerate-delivery-of-life-changing-mental-health-care-for-all/",
+          "note": "Evidence note: Brightside Health's own BusinessWire release, San Francisco, datelined 28 Mar 2022 and published 29 Mar 2022 (fetched): 'announced today that it raised $50 million in Series B funding... This round, led by ACME Capital and Mousse Partners, with participation from existing investors Bullpen Capital, Triventures, and Trousdale Ventures, brings Brightside Health's total funding to date to $75 million' — the $75M is cumulative, funding-note only. JUDGEMENT CALL on date: the company's About timeline (fetched) says the Series B was 'completed' in Nov 2021, which matches the round's Form D first-sale date (Nov 2021, via aggregator, fetched in search); the 28 Mar 2022 public announcement date is encoded as the announced date.",
+          "lead_investors": [
+            "ACME Capital",
+            "Mousse Partners"
+          ],
+          "participants": [
+            "Bullpen Capital",
+            "Triventures",
+            "Trousdale Ventures"
+          ]
+        },
+        {
+          "id": "brightside-health-series-c-2024",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2024-03-26",
+          "amount": 33000000,
+          "currency": "USD",
+          "source": "https://www.brightside.com/press-releases/brightside-health-raises-strategic-series-c-welcomes-trip-hofer-to-board-of-directors/",
+          "note": "Evidence note: Brightside Health's own release, San Francisco, 26 Mar 2024 (fetched): 'today announced a strategic Series C raise led by S32... The impressive activity and results attracted lead investor S32, along with Kennedy Lewis, Time BioVentures, and Anne Wojcicki (Redwood Pacific). Existing investors ACME, Mousse Partners, and Triventures also contributed to the raise of $33M'. The company calls the round a 'strategic Series C'; the stage is encoded as 'Series C', the stage the source states, with 'strategic' treated as a descriptor. The release's 'over $100M in total funding' is cumulative, funding-note only. Anne Wojcicki participated via Redwood Pacific, encoded as the participant.",
+          "lead_investors": [
+            "S32"
+          ],
+          "participants": [
+            "Kennedy Lewis",
+            "Time BioVentures",
+            "Redwood Pacific",
+            "ACME Capital",
+            "Mousse Partners",
+            "Triventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017 (founded in November 2017, when its first member accessed Personalized Psychiatry)",
+          "source": "https://www.brightside.com/about/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Brad Kittredge (co-founder and CEO), Mimi Winsberg, MD (co-founder and Chief Medical Officer) and Jeremy Barth (founder) — all three listed as founders on the company's executive team page",
+          "source": "https://www.brightside.com/about/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States",
+          "source": "https://www.brightside.com/press-releases/brightside-health-raises-strategic-series-c-welcomes-trip-hofer-to-board-of-directors/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Brightside Health, Inc. (per company-profile records, fetched in search — no fetched filing was retrieved, so this rests on profile attestation only)",
+          "source": "https://akta.pro/company-profiles/00005gq/brightside-health",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brightside Health telemental health platform — precision psychiatry (Personalized Psychiatry), clinically proven therapy built on the Unified Protocol, and Crisis Care / Suicide Prevention Program for people with elevated suicide risk, serving people with mild to severe depression, anxiety and other mood disorders",
+          "source": "https://www.brightside.com/press-releases/brightside-health-raises-strategic-series-c-welcomes-trip-hofer-to-board-of-directors/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Active: services available to commercially insured and cash-pay patients in all 50 states, plus Medicaid and Medicare beneficiaries in select states, with over $100M in total funding announced at its Mar 2024 Series C",
+          "source": "https://www.brightside.com/press-releases/brightside-health-raises-strategic-series-c-welcomes-trip-hofer-to-board-of-directors/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Three verified rounds totalling $107M: $24M Series A (announced May 2021, ACME Ventures-led), $50M Series B (announced Mar 2022, co-led by ACME Capital and Mousse Partners; company timeline says completed Nov 2021) and $33M Series C (Mar 2024, S32-led). Company-stated cumulative totals: $75M after the Series B (which implies ~$25M raised before it, broadly the Series A plus earlier seed capital) and over $100M after the Series C, consistent with the encoded $107M. CONFLICT: the company's About timeline states the Series A as $17M (Feb 2021) — see the Series A round note; the contemporaneous $24M announcement figure is encoded. Earlier seed-era amounts ($2.4M in 2018, $5M in 2020) appear only in database/aggregator round tables and SEC-filing aggregations with no fetched primary or trade source naming them as rounds, so they are NOT encoded as rounds and are recorded here only. Database-only later entries (a Jul 2025 'Series C-1' of ~$10.5M in PitchBook/SetterVC) are likewise EXCLUDED.",
+          "source": "https://www.brightside.com/press-releases/brightside-health-raises-50-million-in-series-b-funding-to-accelerate-delivery-of-life-changing-mental-health-care-for-all/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brigit is a subscription-based financial-health app for everyday Americans, offering instant cash advances with no credit check, credit-building tools, budgeting and bill insights, and identity-theft protection, using cash-flow technology to help members avoid overdraft fees. Upbound Group completed its acquisition of Brigit in January 2025, and Brigit continues to operate under its own brand as a business segment of Upbound, led by its co-founders.",
@@ -140851,9 +141738,90 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Brigit",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.lsvp.com/companies/brigit.md",
-      "website": "https://www.hellobrigit.com"
+      "website": "https://www.hellobrigit.com",
+      "funding_rounds": [
+        {
+          "id": "brigit-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-01-15",
+          "amount": 35000000,
+          "currency": "USD",
+          "source": "https://www.hellobrigit.com/learn/brigit-helps-members-save-over-250-million-and-raises-35-million-series-a",
+          "note": "Evidence note: Company blog post, 15 Jan 2021 (fetched): Brigit announced a $35 million Series A round led by Lightspeed Venture Partners, with participation from DCM (named as the company's lead seed investor), Nyca, Canaan, DN Capital, CRV, Core Innovation Capital, Shasta, Hummingbird, Abstract, Brooklyn Bridge Ventures, Secocha, Ashton Kutcher's Sound Ventures, and Flourish Ventures. JUDGEMENT CALL: the company's own press kit (fetched) dates this Series A to 2020, while the announcement post is dated 15 Jan 2021; the announced date encoded follows the announcement post.",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "DCM",
+            "Nyca",
+            "Canaan",
+            "DN Capital",
+            "CRV",
+            "Core Innovation Capital",
+            "Shasta",
+            "Hummingbird",
+            "Abstract",
+            "Brooklyn Bridge Ventures",
+            "Secocha",
+            "Sound Ventures",
+            "Flourish Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017; the founding year rests on secondary company profiles (fetched in search), while the company's own press kit dates the app's public launch to January 2019.",
+          "source": "https://akta.pro/company-profiles/00033ta/brigit",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Zuben Mathews (CEO) and Hamel Kothari (CTO), co-founders, per the company's own press kit and its January 2021 Series A announcement.",
+          "source": "https://www.hellobrigit.com/learn/brigit-helps-members-save-over-250-million-and-raises-35-million-series-a",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, per the company's own press kit (fetched).",
+          "source": "https://medium.com/brigit-app/brigit-press-kit-1931f69355e6",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bridge It, Inc.; the FTC's November 2023 press release (fetched in search) names the defendant as 'Brigit, also known as Bridge It, Inc.'",
+          "source": "https://www.ftc.gov/news-events/news/press-releases/2023/11/ftc-action-leads-18-million-refunds-brigit-consumers-harmed-deceptive-promises-about-cash-advances",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "The Brigit app, a subscription financial-health app offering instant cash advances of up to $250, Credit Builder, personalised budgeting tools, overdraft prediction and protection, credit monitoring and identity theft protection of up to $1M, per the company's press kit (fetched).",
+          "source": "https://medium.com/brigit-app/brigit-press-kit-1931f69355e6",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired: Upbound Group announced a definitive agreement on 12 Dec 2024 to acquire Brigit for total consideration of up to $460 million and announced completion of the acquisition on 31 Jan 2025; Brigit continues as a business segment of Upbound, still led by co-founders Zuben Mathews and Hamel Kothari, per Upbound's releases (fetched in search). The acquisition is a status event, not a funding round.",
+          "source": "https://www.stockwatch.com/News/Item/U-b20250130244661-U!UPBD-20250131/U/UPBD",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only the $35 million Series A is encoded as a round. The company's own press kit (fetched) states cumulative figures of $38 million in total equity (including the Series A) and $75 million in total debt raised from impact investment firm Community Investment Management; both are cumulative totals, so they are recorded here as notes, never rounds, and the April 2021 date aggregator profiles attach to the CIM debt is not attested by any fetched primary source. DCM is named as lead seed investor in the Series A announcement, but no fetched source attests a seed round's amount or date, so no seed round is encoded. Database totals (e.g. $110M+ raised, TheCompanyCheck's $36.68M over 4 rounds) are excluded.",
+          "source": "https://medium.com/brigit-app/brigit-press-kit-1931f69355e6",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BrikMate is an AI platform for commercial real estate back-office operations that reads and verifies lease documents to automate lease abstraction and administration, billing, compliance tracking, accounting and portfolio reporting for property owners and managers.",
@@ -140876,9 +141844,67 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "BrikMate",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://btv.vc/partnerships",
-      "website": "https://brikmate.com"
+      "website": "https://brikmate.com",
+      "funding_rounds": [
+        {
+          "id": "brikmate-strategic-investment-2026",
+          "stage": "Strategic investment",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-02-24",
+          "amount_text": "Undisclosed",
+          "source": "https://www.einpresswire.com/article_print/894763264/thirty-capital-ventures-deepens-commitment-to-the-future-of-ai-with-strategic-investments-in-bluemetrics-and-brikmate",
+          "note": "Evidence note: Thirty Capital Ventures release via EIN Presswire, 24 Feb 2026 (fetched): the firm 'today announced strategic investments in BlueMetrics and BrikMate'; no amount, stage or other investor is disclosed for BrikMate. JUDGEMENT CALLS: the stage spelling 'Strategic investment' is the release's own framing, is a member of the approved STAGE_LESS_SPELLINGS set and normalise_stage() maps it to Unknown (verified programmatically). The only amount in the release, R$2.7 million, was invested in BlueMetrics, NOT BrikMate, and is deliberately not attached to this round.",
+          "participants": [
+            "Thirty Capital Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023, per the company's own LinkedIn company profile (fetched in search); database profiles agree but are not relied on.",
+          "source": "https://www.linkedin.com/company/brikmate",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Josef Pipoly, co-founder and CEO, per the company's May 2025 PRWeb release (fetched); no fetched source names another co-founder, and none is encoded.",
+          "source": "https://www.prweb.com/releases/disrupting-real-estate-josef-pipoly-targets-the-industrys-most-expensive-weakness-302463285.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, per Thirty Capital Ventures' February 2026 investment release (fetched).",
+          "source": "https://www.einpresswire.com/article_print/894763264/thirty-capital-ventures-deepens-commitment-to-the-future-of-ai-with-strategic-investments-in-bluemetrics-and-brikmate",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BrikMate, an AI platform for commercial real estate that reads and verifies every document in a customer's lease files and builds one verified data foundation powering lease abstraction and administration, critical-date tracking, accounting (invoices, rent rolls, ASC 842 / GASB 87 schedules) and portfolio reporting, per the company's site (fetched).",
+          "source": "https://brikmate.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; the company's site (fetched) reports 10,000+ leases run on BrikMate and names Ohio State, Colliers and CASTO as customers with quantified admin-hour savings, and in February 2026 Thirty Capital Ventures announced a strategic investment in the company.",
+          "source": "https://brikmate.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The only backing attested by a fetched non-database source is Thirty Capital Ventures' February 2026 strategic investment, whose amount was not disclosed, encoded as the single round above. Database-only round claims — PitchBook's May 2024 seed round and April 2024 accelerator entry, an aggregator's $1.1M June 2024 pre-seed line naming Karman Ventures, and conflicting database totals of $500K and $800K (one aggregator's table is mislabelled with a namesake, 'Broke Mate') — are all excluded. No legal-name fact is encoded: no fetched non-database source attests one.",
+          "source": "https://www.einpresswire.com/article_print/894763264/thirty-capital-ventures-deepens-commitment-to-the-future-of-ai-with-strategic-investments-in-bluemetrics-and-brikmate",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brilliant Planet (formerly Susewi Ltd, originally Feed Algae Ltd) developed a nature-based carbon-removal system that grows microalgae in open-air ponds on coastal desert land using seawater and sunlight, then dries and buries the biomass to permanently sequester carbon. The company entered administration in November 2024 and has shut down.",
@@ -140907,8 +141933,82 @@
       "hq_city": "London",
       "hq_country": "United Kingdom",
       "name": "Brilliant Planet",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.usv.com/companies"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.usv.com/companies",
+      "funding_rounds": [
+        {
+          "id": "brilliant-planet-series-a-2022",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2022-04-06",
+          "amount": 12000000,
+          "currency": "USD",
+          "source": "https://www.prnewswire.com/news-releases/brilliant-planet-limited-announces-the-closing-of-its-12-million-series-a-funding-co-led-by-union-square-ventures-and-toyota-ventures-301518899.html",
+          "note": "Evidence note: Company release via PR Newswire, 6 Apr 2022 (fetched): Brilliant Planet Limited announced the closing of its oversubscribed $12 million Series A funding co-led by Union Square Ventures and Toyota Ventures, with additional and follow-on investors Future Positive Capital, AiiM Partners, S2G Ventures, Hatch and Pegasus Tech Ventures; proceeds were to prepare construction of a 30-hectare commercial demonstration facility after four years of trials at its 3-hectare Morocco research facility.",
+          "lead_investors": [
+            "Union Square Ventures",
+            "Toyota Ventures"
+          ],
+          "participants": [
+            "Future Positive Capital",
+            "AiiM Partners",
+            "S2G Ventures",
+            "Hatch",
+            "Pegasus Tech Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2013; Companies House records Brilliant Planet Limited as incorporated on 16 April 2013 (fetched), and CEO Adam Taylor told CTVC that his co-founder Raffael Jovine founded the company in 2013 (fetched in search).",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/08491368",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Raffael Jovine, founder and chief scientist, and Adam Taylor, chief executive officer; Taylor describes Jovine as his co-founder in CTVC's April 2022 interview (fetched in search), and the company's Series A release styles Jovine 'Chief Scientist and Co-Founder'.",
+          "source": "https://www.ctvc.co/brilliant-planet-is-blooming-algae/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom; the company's April 2022 Series A release is datelined London and describes its fundamental R&D programme as based in London (fetched). Its registered office later moved to Harpenden and, on entering administration, to the administrators' London address, per Companies House filings (fetched in search).",
+          "source": "https://www.prnewswire.com/news-releases/brilliant-planet-limited-announces-the-closing-of-its-12-million-series-a-funding-co-led-by-union-square-ventures-and-toyota-ventures-301518899.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Brilliant Planet Limited, the UK-registered company (company number 08491368) named in the company's own Series A release and in Companies House records (both fetched).",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/08491368",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brilliant Planet's algae-based carbon removal system: vast quantities of microalgae grown in open-air, pond-based systems on coastal desert land using seawater and sunlight, then harvested, dried and buried to sequester carbon permanently and quantifiably at gigaton scale, per the company's Series A release (fetched).",
+          "source": "https://www.prnewswire.com/news-releases/brilliant-planet-limited-announces-the-closing-of-its-12-million-series-a-funding-co-led-by-union-square-ventures-and-toyota-ventures-301518899.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "In administration: Companies House records Brilliant Planet Limited as 'In Administration' with administration started 14 November 2024 and joint practitioners David Kemp and Richard Hunt (of SFP Restructuring, per trade coverage fetched in search); a November 2026 filing extended the administration period. Earlier names are recorded here only, per instructions: the company was incorporated as Feed Algae Limited (2013-2019), traded as Susewi Limited (2019-2022) and was renamed Brilliant Planet Limited in March 2022, per Companies House (fetched).",
+          "source": "https://find-and-update.company-information.service.gov.uk/company/08491368/insolvency",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "The only encoded round is the $12 million Series A of April 2022. The Series A release also notes earlier UKRI grant funding through the Transforming Food Production programme; grant support is not an equity round and is recorded here only. Database-derived totals (Crunchbase-derived profiles give about $26.7M-$27M total raised, and Dealroom's table adds a January 2020 $4.8M 'financing') are database-only and excluded; no fetched non-database source attests any other round.",
+          "source": "https://www.prnewswire.com/news-releases/brilliant-planet-limited-announces-the-closing-of-its-12-million-series-a-funding-co-led-by-union-square-ventures-and-toyota-ventures-301518899.html",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BRINC is a US manufacturer of purpose-built drones and supporting software for public safety and emergency response, including the Lemur 2 indoor tactical drone, the Responder and Guardian 911-response drones and the LiveOps operations platform, used by police, fire and other first-responder agencies. It was founded by Blake Resnick after the 2017 Las Vegas mass shooting, working with the Las Vegas SWAT team on its first drone design.",
@@ -140932,9 +142032,134 @@
       "hq_city": "Seattle",
       "hq_country": "United States",
       "name": "BRINC",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.indexventures.com/companies/",
-      "website": "https://brincdrones.com"
+      "website": "https://brincdrones.com",
+      "funding_rounds": [
+        {
+          "id": "brinc-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2250000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211012005194/en/BRINC-Raises-25-Million-Series-A-Funding-Led-by-Index-Ventures-With-Participation-From-Sam-Altman-Tusk-Venture-Partners-Jeff-Weiner%E2%80%99s-Next-Play-Ventures-Dylan-Field-Elad-Gil-Patrick-Spence-Alex-Wang",
+          "note": "Evidence note: Company release via Business Wire, 12 Oct 2021 (fetched): 'BRINC previously raised a seed round of $2.25M led by Sam Altman, CEO of OpenAI.' No seed date is attested by any fetched non-database source, so no announced date is encoded; database tables that split this backing into a dated October 2020 tranche are excluded.",
+          "lead_investors": [
+            "Sam Altman"
+          ]
+        },
+        {
+          "id": "brinc-series-a-2021",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2021-10-12",
+          "amount": 25000000,
+          "currency": "USD",
+          "source": "https://www.businesswire.com/news/home/20211012005194/en/BRINC-Raises-25-Million-Series-A-Funding-Led-by-Index-Ventures-With-Participation-From-Sam-Altman-Tusk-Venture-Partners-Jeff-Weiner%E2%80%99s-Next-Play-Ventures-Dylan-Field-Elad-Gil-Patrick-Spence-Alex-Wang",
+          "note": "Evidence note: Company release via Business Wire, 12 Oct 2021 (fetched): BRINC raised $25 million in Series A funding led by Index Ventures with participation from Sam Altman, Tusk Venture Partners, Jeff Weiner's Next Play Ventures, Dylan Field, Elad Gil, Patrick Spence, Alex Wang, and former Acting Secretary of Defense Patrick Shanahan; the company had begun selling its first system, the LEMUR, earlier in 2021.",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Sam Altman",
+            "Tusk Venture Partners",
+            "Next Play Ventures",
+            "Dylan Field",
+            "Elad Gil",
+            "Patrick Spence",
+            "Alex Wang",
+            "Patrick Shanahan"
+          ]
+        },
+        {
+          "id": "brinc-series-b-2022",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 55000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/04/08/a-25-year-old-police-drone-founder-just-raised-75m-led-by-index/",
+          "note": "Evidence note: TechCrunch, 8 Apr 2025 (fetched), describes the April 2025 raise as 'an up-round compared to its most recent round, a $55 million Series B in 2022'. JUDGEMENT CALLS: no fetched non-database source attests the Series B's exact announcement date or its lead investor — database tables conflict (naming Index Ventures or Alameda Research as lead) — so neither a date nor a lead is encoded."
+        },
+        {
+          "id": "brinc-funding-round-2025",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-04-08",
+          "amount": 75000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/04/08/a-25-year-old-police-drone-founder-just-raised-75m-led-by-index/",
+          "note": "Evidence note: TechCrunch, 8 Apr 2025 (fetched): BRINC 'has raised $75 million in new funding led by Index Ventures', bringing total funding to $157.2 million (cumulative, recorded in the funding note), alongside a strategic alliance with Motorola Solutions, which also invested; the company's own release of the same day (fetched in search) additionally names Mike Volpi and Dylan Field as backers. JUDGEMENT CALL: neither TechCrunch nor the company's release names a stage for this round, and database tables conflict (Series B-1 vs Series C), so the stage-less spelling 'Funding round' is used; it is a member of STAGE_LESS_SPELLINGS and normalise_stage() maps it to Unknown (verified programmatically).",
+          "lead_investors": [
+            "Index Ventures"
+          ],
+          "participants": [
+            "Motorola Solutions",
+            "Mike Volpi",
+            "Dylan Field"
+          ]
+        },
+        {
+          "id": "brinc-funding-round-2026",
+          "stage": "Funding round",
+          "stage_normalised": "Unknown",
+          "announced_on": "2026-07-14",
+          "amount": 125000000,
+          "currency": "USD",
+          "source": "https://brincdrones.com/brinc-raises-125m-to-put-a-911-response-drone-on-every-police-and-fire-station-roof/",
+          "note": "Evidence note: Company announcement, 14 Jul 2026 (fetched): BRINC 'announced a $125 million financing round led by Motorola Solutions, with participation from Index Ventures and Dylan Field, Figma's CEO and founder', bringing total capital raised to well over a quarter billion dollars (cumulative, recorded in the funding note). JUDGEMENT CALL: the announcement text names no stage; the post's hero-image filename ('Inside_Series D') hints at Series D but is not a textual attestation, and the prior round's stage is itself unattested, so the stage-less spelling 'Funding round' -> Unknown is used, as for the 2025 round.",
+          "lead_investors": [
+            "Motorola Solutions"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Dylan Field"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2017, per TechCrunch (fetched), which also notes Sam Altman was a seed-stage investor; the company's 2021 Series A release says Resnick conceived the company after the October 2017 Las Vegas mass shooting and began selling the LEMUR in early 2021. JUDGEMENT CALL: some secondary profiles give 2019; TechCrunch's 2017 is followed and the conflict is flagged here.",
+          "source": "https://techcrunch.com/2025/04/08/a-25-year-old-police-drone-founder-just-raised-75m-led-by-index/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Blake Resnick, founder and CEO, per the company's Business Wire Series A release (fetched).",
+          "source": "https://www.businesswire.com/news/home/20211012005194/en/BRINC-Raises-25-Million-Series-A-Funding-Led-by-Index-Ventures-With-Participation-From-Sam-Altman-Tusk-Venture-Partners-Jeff-Weiner%E2%80%99s-Next-Play-Ventures-Dylan-Field-Elad-Gil-Patrick-Spence-Alex-Wang",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Seattle, Washington; TechCrunch (fetched) describes BRINC as a Seattle-based startup, and the company's April 2025 release is datelined Seattle. The company was headquartered in Las Vegas, Nevada at its October 2021 Series A, per that release (fetched).",
+          "source": "https://techcrunch.com/2025/04/08/a-25-year-old-police-drone-founder-just-raised-75m-led-by-index/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BRINC's public-safety drone fleet: Lemur 2, its indoor tactical drone; Responder, its 911 response drone; and Guardian, the 911 response drone built to replace helicopters, per the company's July 2026 announcement (fetched).",
+          "source": "https://brincdrones.com/brinc-raises-125m-to-put-a-911-response-drone-on-every-police-and-fire-station-roof/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; per the company's July 2026 announcement (fetched), over 900 public safety agencies and over 20% of US SWAT teams use BRINC products, the company more than tripled revenue in 2025, and it is moving into a manufacturing facility three times the size of its current factory.",
+          "source": "https://brincdrones.com/brinc-raises-125m-to-put-a-911-response-drone-on-every-police-and-fire-station-roof/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Cumulative totals stated by fetched sources — $157.2 million total after the April 2025 round (TechCrunch) and 'well over a quarter billion dollars' after July 2026 (the company) — are recorded here as notes, not rounds; the five encoded rounds sum to $282.25 million, consistent with the 2026 statement. Database stage labels for the 2025 round (Series B-1 in one secondary-market table, Series C in another) conflict and are excluded, as are database valuations. No legal-name fact is encoded: the only legal-name claim found ('BRINC Drones Inc.') rests on a marketing agency's case study (fetched in search) and is not attested by a primary or reputable source.",
+          "source": "https://techcrunch.com/2025/04/08/a-25-year-old-police-drone-founder-just-raised-75m-led-by-index/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brio builds conversational AI training for salespeople, using lifelike AI training scenarios and practice repetitions to help sellers pitch more confidently and professionally and improve conversion, aimed at enterprise sales and training teams. The founding team operates remote-first from across Germany, and the company continued after one co-founder left following a strategic disagreement.",
@@ -140948,8 +142173,45 @@
       ],
       "hq_country": "Germany",
       "name": "Brio (AI sales training)",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.ewor.com/year/2024"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.ewor.com/year/2024",
+      "profile_facts": [
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Allegro Sprute, co-founder and CEO, per his EWOR Fellow profile (fetched); EWOR's startup page (fetched) says both founders are EWOR Fellows, and EWOR's podcast page (fetched in search) records an original three-founder team including a co-founder named Tim who later left in a co-founder breakup. No fetched source names the second current founder, and no surname for Tim is attested, so neither is encoded.",
+          "source": "https://www.ewor.com/fellows/allegro-sprute",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Germany; the company markets itself as 'Made in Germany' on its own site (fetched) and is a Germany-based, remote-first team — founder Allegro Sprute built the company while living in Berlin, per EWOR (fetched). No single headquarters city is published on the company's own site; a DACH provider directory listing of Aachen is directory-only and is not relied on.",
+          "source": "https://coachbrio.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brio, an AI sales coach platform combining realistic AI roleplays and drills that sound like a customer's real buyers, scalable personalised 1:1 coaching for every rep, training-ROI analytics and 360-degree skill assessments, deployable in 25+ languages, per the company's site (fetched). EWOR describes it as 'the first Agent for Sales Development'.",
+          "source": "https://coachbrio.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating; the company launched under the name Cuinti and renamed itself Brio (the rename is recorded in the company's own LinkedIn launch post, fetched in search, and in EWOR's profile: 'founding Brio (previously Cuinti)'). EWOR (fetched) reports that within a few months of founding, Audi had closed as the first paying customer, followed by Allianz, and that in its first year every enterprise customer renewed and expanded.",
+          "source": "https://www.ewor.com/fellows/allegro-sprute",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "No funding round is attested by any fetched source, so Brio is facts-only: EWOR's startup page (fetched) says only that 'the team is backed by world-class angels and operators' and that both founders are EWOR Fellows. EWOR's generic fellowship offer of up to EUR 500k in funding, described on EWOR's own job pages (fetched in search), is not evidence that Brio itself raised that amount and is not encoded. No founded-year fact is encoded: the only year found (2023) rests on the company's LinkedIn profile alone (fetched in search) and could not be corroborated by any other fetched source; no legal name is attested either.",
+          "source": "https://www.ewor.com/startups/brio",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brit + Co is a San Francisco-based digital media and lifestyle company for women, publishing creative, DIY, style, food and wellness content and offering online creative classes. It was restructured in 2019 after laying off most of its staff, and continues to operate its website and classes.",
@@ -140978,9 +142240,137 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Brit + Co",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.lererhippeau.com/portfolio",
-      "website": "https://www.brit.co"
+      "website": "https://www.brit.co",
+      "funding_rounds": [
+        {
+          "id": "brit-co-seed-2012",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2012-04-30",
+          "amount": 1250000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/04/30/brit-morin-engages-1-25m-from-marissa-mayer-founders-fund-and-more-to-launch-her-first-app-weduary/",
+          "note": "Evidence note: TechCrunch (30 Apr 2012, fetched): Brit Morin 'is today announcing a $1.25 million seed round for her technology and content company Brit', with investors Index Ventures, Marissa Mayer, Aileen Lee, Tina Sharkey, Seth Goldstein, Kevin Colleran, Annabel Teal, General Catalyst Partners, Founders Fund Angel and DMGT. No lead investor is attested, so none is encoded.",
+          "participants": [
+            "Index Ventures",
+            "Marissa Mayer",
+            "Aileen Lee",
+            "Tina Sharkey",
+            "Seth Goldstein",
+            "Kevin Colleran",
+            "Annabel Teal",
+            "General Catalyst Partners",
+            "Founders Fund Angel",
+            "DMGT"
+          ]
+        },
+        {
+          "id": "brit-co-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-06-26",
+          "amount": 6300000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/06/25/brit-and-co-morin-6-5m-series-a-funding-oak-investment-partners/",
+          "note": "Evidence note: TechCrunch (published 26 Jun 2013, fetched): Brit + Co. closed 'a $6.3 million round of funding led by Oak Investment Partners'; 'The new round, which serves as Brit + Co.'s Series A (the company closed on a $1.25 million seed last year), also included the participation of Index Ventures, Lerer Ventures, Aileen Lee's Cowboy Ventures, Yahoo CEO Marissa Mayer, entrepreneur Karl Jacob, and longtime Facebooker Katie Zacarian.' JUDGEMENT CALL: the announced date encoded is TechCrunch's own publication date of 26 Jun 2013 in the fetched page's Additional Details.",
+          "lead_investors": [
+            "Oak Investment Partners"
+          ],
+          "participants": [
+            "Index Ventures",
+            "Lerer Ventures",
+            "Cowboy Ventures",
+            "Marissa Mayer",
+            "Karl Jacob",
+            "Katie Zacarian"
+          ]
+        },
+        {
+          "id": "brit-co-series-b-2015",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2015-06-09",
+          "amount": 20000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/06/09/britco-confirms-20m-raise-led-by-intel-acquires-how-to-app-snapguide/",
+          "note": "Evidence note: TechCrunch (9 Jun 2015, fetched): Brit + Co 'has confirmed that it's raised $20 million in funding' and 'The Series B funding will be used in part to invest in developing the revenue-generating parts of the business'; 'The round was led by Intel Capital, with participation also from UK media group DMGT, Liberty Media, Oak Capital and angels including Jim Fielding.' JUDGEMENT CALLS: (1) the $23 million in the May 2015 SEC Form D is NOT the round size - TechCrunch states the extra $3 million on the Form D 'was a bridge loan from last autumn', so the $20M equity figure is encoded and the bridge loan is excluded; (2) 'Oak Capital' is encoded exactly as TechCrunch prints it in this article (the firm's Series A vehicle is named Oak Investment Partners in the 2013 coverage); (3) the same article attests the $27.5M cumulative total for Brit Media after this round (funding-note only).",
+          "lead_investors": [
+            "Intel Capital"
+          ],
+          "participants": [
+            "DMGT",
+            "Liberty Media",
+            "Oak Capital",
+            "Jim Fielding"
+          ]
+        },
+        {
+          "id": "brit-co-series-c-2017",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2017-05-18",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2017/05/18/brit-co-raises-15-million-to-grow-its-media-and-merchandise-business/",
+          "note": "Evidence note: TechCrunch (18 May 2017, fetched): 'Brit + Co, the media startup founded by Brit Morin, is announcing an additional $15 million in funding led by Verizon Ventures'. JUDGEMENT CALLS: (1) TechCrunch does not itself use the Series C label; the label is attested by the company's own release, 'Brit + Co Raises $15 Million In Series C Funding' (PR Newswire release republished by VC News Daily, fetched), so the stage is encoded as Series C; (2) the company release lists DMGT, Intel Capital, Lerer Hippeau Ventures, Oak Investment Partners, Marissa Mayer and Gary Vaynerchuk as existing investors in its cumulative $45M total, not as participants in this round, so no participants are encoded.",
+          "lead_investors": [
+            "Verizon Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011 (founded in late 2011 by Brit Morin, per TechCrunch's Jun 2013 Series A coverage and the company profile, fetched)",
+          "source": "https://techcrunch.com/2013/06/25/brit-and-co-morin-6-5m-series-a-funding-oak-investment-partners/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Brit Morin (founder and CEO; a former Google and Apple employee who left Google in 2011 to start the company) (TechCrunch coverage, fetched)",
+          "source": "https://techcrunch.com/2017/05/18/brit-co-raises-15-million-to-grow-its-media-and-merchandise-business/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California, United States (described as San Francisco-based in TechCrunch's May 2017 coverage, fetched; the company release adds an office in New York)",
+          "source": "https://techcrunch.com/2017/05/18/brit-co-raises-15-million-to-grow-its-media-and-merchandise-business/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Brit Media (the main company behind Brit + Co, per TechCrunch's Jun 2015 Series B coverage, fetched: 'This latest round brings the total funding raised by Brit Media (as the main company is called) to $27.5 million')",
+          "source": "https://techcrunch.com/2015/06/09/britco-confirms-20m-raise-led-by-intel-acquires-how-to-app-snapguide/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brit + Co digital media and lifestyle platform for women - inspirational content, online classes and products across DIY/maker, fashion, beauty, parenting, home, food and news categories, plus branded merchandise (e.g. its Target partnership) and experiential events (company release via VC News Daily and TechCrunch, fetched)",
+          "source": "https://vcnewsdaily.com/brit-%2B-co/venture-capital-funding/ktvwyrwjhd",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private; in April 2019 the company laid off most of its staff as part of a reorganization after exhausting the capital it had raised and was restructured, then continued as a smaller publisher - it was profitable in the last quarter of 2019 with a drastically smaller team (company history, fetched; Digiday, fetched in search)",
+          "source": "https://en.wikipedia.org/wiki/Brit_%2B_Co",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $1.25M Seed (Apr 2012), $6.3M Series A (Jun 2013, Oak Investment Partners), $20M Series B (Jun 2015, Intel Capital) and $15M Series C (May 2017, Verizon Ventures) - $42.55M in total across the encoded rounds, consistent with the company's own $45M cumulative total stated in its May 2017 release (a cumulative figure, recorded here only, which appears to include the $3M autumn-2014 bridge loan). EXCLUDED: the $3M bridge loan inside the May 2015 $23M Form D filing is debt, not a round; database-only later rounds (e.g. PitchBook/Tracxn/CB Insights entries dated Dec 2017) have no fetched primary or trade corroboration and are not encoded.",
+          "source": "https://vcnewsdaily.com/brit-%2B-co/venture-capital-funding/ktvwyrwjhd",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brite Payments is a Stockholm-based licensed payment institution that uses open banking to provide instant account-to-account payments and payouts for merchants across European markets, built around its proprietary Brite Instant Payments Network.",
@@ -141005,9 +142395,72 @@
       "hq_city": "Stockholm",
       "hq_country": "Sweden",
       "name": "Brite Payments",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://britepayments.com"
+      "website": "https://britepayments.com",
+      "funding_rounds": [
+        {
+          "id": "brite-payments-series-a-2023",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2023-10-04",
+          "amount": 60000000,
+          "currency": "USD",
+          "source": "https://britepayments.com/resources/news/brite-raises-60-million/",
+          "note": "Evidence note: Brite Payments company release (Stockholm, 4 Oct 2023, fetched): 'Brite Payments, a leader in instant bank payments, today announced a $60 million funding round led by specialist B2B software investor Dawn Capital and joined by Headline and existing investor Incore.' JUDGEMENT CALL: the company release does not itself use the Series A label; TechCrunch (4 Oct 2023, fetched) frames the same raise explicitly - Brite 'today announced a Series A fund-raise of $60 million led by specialist B2B software investor Dawn Capital' - so the stage is encoded as Series A on that basis. The participant is encoded as 'Incore Invest', the name used in the release's own sub-headline.",
+          "lead_investors": [
+            "Dawn Capital"
+          ],
+          "participants": [
+            "Headline",
+            "Incore Invest"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019 (stated in Brite's own Oct 2023 release, fetched: 'The Stockholm-based company was founded by experienced payments exec Lena Hackelöer in 2019')",
+          "source": "https://britepayments.com/resources/news/brite-raises-60-million/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Lena Hackelöer (founder and CEO; a former Klarna executive who spent more than seven years at Klarna Bank and was previously CEO of Qliro Financial Services) (company release, fetched; TechCrunch, fetched)",
+          "source": "https://britepayments.com/resources/news/brite-raises-60-million/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Stockholm, Sweden (dateline and About text of Brite's own release, fetched: 'Brite Payments is a second-generation fintech based in Stockholm')",
+          "source": "https://britepayments.com/resources/news/brite-raises-60-million/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brite Instant Payments Network (Brite IPN) - a proprietary network for instant open-banking account-to-account (A2A) payments and payouts, plugged into merchant checkouts with 24/7 instant processing, connected to more than 3,800 banks and available in 25 European markets at the Oct 2023 announcement (company release, fetched)",
+          "source": "https://britepayments.com/resources/news/brite-raises-60-million/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; Brite more than doubled transaction volume and revenue in 2022 and reached profitability that year, and is described by the company as one of Sweden's fastest-growing fintechs (company release, fetched)",
+          "source": "https://britepayments.com/resources/news/brite-raises-60-million/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified round: a single $60M Series A announced 4 Oct 2023, led by Dawn Capital with Headline and existing investor Incore Invest (see round note for the Series A label basis). Attested backing, not a round: before the Series A, Brite 'had raised seed cash from a smaller non-institutional investor Agof Investments' (TechCrunch, fetched) - no amount or date is attested in any fetched source, so no seed round is encoded. No other financing is attested in a fetched non-database source. Legal name omitted: not attested in any fetched non-database source.",
+          "source": "https://techcrunch.com/2023/10/04/open-banking-led-to-a-fintech-boom-as-brite-raises-60m-account-to-account-payments-grows/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BRKZ is a Riyadh-based B2B construction-technology company operating a managed marketplace for building materials, connecting contractors and factories with suppliers and offering competitive quotes, delivery and embedded financing.",
@@ -141032,9 +142485,131 @@
       "hq_city": "Riyadh",
       "hq_country": "Saudi Arabia",
       "name": "BRKZ",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://btv.vc/partnerships",
-      "website": "https://brkz.co"
+      "website": "https://brkz.co",
+      "funding_rounds": [
+        {
+          "id": "brkz-seed",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 5550000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/03/05/brkz-emerges-from-stealth-with-8m/",
+          "note": "Evidence note: TechCrunch (6 Mar 2024, fetched): the $8M Series A 'follows a $5.55 million seed round led by Better Tomorrow Ventures, with participation from Class 5 Global, Knollwood Investment Advisory, Plus VC and a number of Saudi angel investors'. JUDGEMENT CALL: no announcement date for the seed round is attested in a fetched source, so announced is omitted.",
+          "lead_investors": [
+            "Better Tomorrow Ventures"
+          ],
+          "participants": [
+            "Class 5 Global",
+            "Knollwood Investment Advisory",
+            "Plus VC"
+          ]
+        },
+        {
+          "id": "brkz-series-a1-2024",
+          "stage": "Series A1",
+          "stage_normalised": "Series A",
+          "announced_on": "2024-03-06",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2024/03/05/brkz-emerges-from-stealth-with-8m/",
+          "note": "Evidence note: TechCrunch (6 Mar 2024, fetched): 'Today BRKZ is emerging from stealth, backed by an $8 million Series A round co-led by Beco Capital and 9900 Capital. Aramco's Wa'ed Ventures, Knollwood Investment Advisory, RZM Investment and MISY Ventures also participated in the round.' JUDGEMENT CALLS: (1) stage recorded verbatim as 'Series A1', the tranche label attested by Wamda's Feb 2025 release (fetched: 'the initial $8M Series A1 round'); normalise_stage() maps it to 'Series A' (verified in this pass); (2) Wamda dates the Series A1 round itself to December 2023 - the announced date encoded is the 6 Mar 2024 public emergence-from-stealth announcement.",
+          "lead_investors": [
+            "Beco Capital",
+            "9900 Capital"
+          ],
+          "participants": [
+            "Wa'ed Ventures",
+            "Knollwood Investment Advisory",
+            "RZM Investment",
+            "MISY Ventures"
+          ]
+        },
+        {
+          "id": "brkz-series-a2-2025",
+          "stage": "Series A2",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-02-10",
+          "amount": 8000000,
+          "currency": "USD",
+          "source": "https://www.wamda.com/2025/02/brkz-closes-17-million-series-a-bolster-presence-saudi-arabia",
+          "note": "Evidence note: BRKZ press release via Wamda (Feb 2025, fetched): 'The funding includes an $8M Series A2 round closed in January 2025, complemented by $1M in venture debt from Capifly, following the initial $8M Series A1 round'; TechCrunch (10 Feb 2025, fetched) reports the same raise as '$9 million ($8 million in equity and $1 million in debt), bringing its total Series A funding to $17 million', with existing investors Wa'ed, BECO Capital, Better Tomorrow Ventures, Class 5 Global, Fluent Ventures, Knollwood Investment Advisory, MISY Ventures, RZM Investment and 9900 Capital re-participating. JUDGEMENT CALLS: (1) stage recorded verbatim as 'Series A2'; normalise_stage() maps it to 'Series A' (verified in this pass); (2) only the $8M equity is encoded - the $1M Capifly venture debt is excluded as debt; (3) no lead investor is attested for this tranche, so the re-participating investors are encoded as participants.",
+          "participants": [
+            "Wa'ed Ventures",
+            "BECO Capital",
+            "Better Tomorrow Ventures",
+            "Class 5 Global",
+            "Fluent Ventures",
+            "Knollwood Investment Advisory",
+            "MISY Ventures",
+            "RZM Investment",
+            "9900 Capital"
+          ]
+        },
+        {
+          "id": "brkz-series-b-2026",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2026-09-14",
+          "amount": 13000000,
+          "currency": "USD",
+          "source": "https://businesspartnermagazine.com/brkz-secures-31m-ai-building-materials-procurement-saudi-arabia-gcc/",
+          "note": "Evidence note: BRKZ company release (Riyadh, 14 Sep 2026, fetched via Business Partner Magazine republication): BRKZ 'has secured $31 million in new capital'; 'The funding includes $13 million in Series B equity, co-led by Wa'ed Ventures, a venture capital arm of Aramco, and 500 Global, with participation from BECO Capital and ANB Capital. Alongside the equity round, existing financing partner Stride Ventures has committed $18 million in growth debt under BRKZ's previously announced $30 million venture debt facility.' JUDGEMENT CALLS: (1) only the $13M Series B equity is encoded - the $31M headline is a combined equity-plus-debt package, not a round size, and the $18M Stride commitment is debt; (2) the release states BRKZ 'remains open to additional strategic investors joining the Series B', so this is the announced first close as reported; (3) BECO Capital's own write-up of the same release (fetched) corroborates the $31M package, the Wa'ed/500 Global co-lead and the $18M Stride debt.",
+          "lead_investors": [
+            "Wa'ed Ventures",
+            "500 Global"
+          ],
+          "participants": [
+            "BECO Capital",
+            "ANB Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2022 (Ibrahim Manna told TechCrunch in Mar 2024 he launched BRKZ in 2022, fetched; the company's Sep 2026 release also states 'Founded in 2022'. JUDGEMENT CALL: Wamda's Feb 2025 release and TechCrunch's Feb 2025 article state 2023 - the 2022 date attested by the founder's own Mar 2024 account and the company's latest release is encoded, and the conflict is recorded here)",
+          "source": "https://techcrunch.com/2024/03/05/brkz-emerges-from-stealth-with-8m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ibrahim Manna (founder and CEO; a three-time logistics founder and former Careem executive, previously managing director of global markets at Careem) (TechCrunch, fetched; company release, fetched)",
+          "source": "https://techcrunch.com/2024/03/05/brkz-emerges-from-stealth-with-8m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Riyadh, Saudi Arabia (described as a Riyadh-based / Riyadh-headquartered startup in TechCrunch coverage and the company's Sep 2026 release, fetched)",
+          "source": "https://businesspartnermagazine.com/brkz-secures-31m-ai-building-materials-procurement-saudi-arabia-gcc/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BRKZ tech-enabled managed marketplace for construction-materials procurement - contractors and factories request quotations (RFQs via app or WhatsApp), get transparent competitive quotes, and access tailored financing including buy-now-pay-later, with an AI pricing and fulfilment engine added by 2026 (TechCrunch, fetched; company release, fetched)",
+          "source": "https://techcrunch.com/2025/02/09/saudis-brkz-closes-17m-series-a-for-its-construction-tech-platform/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; by Sep 2026 BRKZ served more than 1,500 contracting companies and 150 factories through c.2,100 suppliers, had processed more than $1.37 billion in RFQs, and was selected for the Saudi Unicorns Program in 2025 (company release, fetched)",
+          "source": "https://businesspartnermagazine.com/brkz-secures-31m-ai-building-materials-procurement-saudi-arabia-gcc/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $5.55M Seed (led by Better Tomorrow Ventures, date unattested), $8M Series A1 (announced 6 Mar 2024), $8M Series A2 equity (closed Jan 2025, announced Feb 2025) and $13M Series B equity (14 Sep 2026) - $34.55M of encoded equity. Cumulative figures are not rounds: $13.55M total after the Series A1, $22.5M after the Series A2 and 'more than $70 million in total capital since inception across equity and debt' in Sep 2026 (company release, fetched). EXCLUDED as debt: the $1M Capifly venture debt (2025), the up-to-$30M Stride Ventures venture debt facility (Oct 2025) and the $18M Stride growth-debt commitment inside the Sep 2026 $31M package. EXCLUDED as unattested amount: the strategic investment from SIC (Saudi Industrial Development Fund's investment arm) earlier in 2026, named in the Sep 2026 release with no amount - recorded here only. Legal name omitted: not attested in any fetched non-database source.",
+          "source": "https://businesspartnermagazine.com/brkz-secures-31m-ai-building-materials-procurement-saudi-arabia-gcc/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brocade Communications Systems was a San Jose-based networking technology company known for its Fibre Channel storage-area-networking products. Broadcom completed its acquisition of Brocade in November 2017, retained the Fibre Channel SAN business and divested the IP networking assets; Brocade now operates as a subsidiary of Broadcom.",
@@ -141071,8 +142646,83 @@
       "hq_city": "San Jose",
       "hq_country": "United States",
       "name": "Brocade Communications Systems",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.lsvp.com/companies/brocade.md"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.lsvp.com/companies/brocade.md",
+      "funding_rounds": [
+        {
+          "id": "brocade-venture-financing-1997",
+          "stage": "Venture financing",
+          "stage_normalised": "Unknown",
+          "announced_on": "1997-12-01",
+          "amount_text": "More than $21 million",
+          "source": "https://www.hpcwire.com/1997/12/05/financial-update-tecmar-anncs-quarterly-results-brocade-completes-financing-adic-earnings-rise/",
+          "note": "Evidence note: HPCwire (5 Dec 1997, fetched, reporting Newsbytes / the company's Business Wire release BW0172 of 1 Dec 1997): Brocade 'has completed its \"last round of venture capital funding,\" raising more than $21 million in preparation for rapid growth in the coming year'; 'Funding was completed through lead investor Weiss, Peck & Greer Venture Partners, with additional funding from Norwest Venture Capital and Imperial Bank, as well as several of Brocade's current investors which include: Bay Partners, Crosspoint Venture Partners, JAFCO America Ventures Inc., Mohr Davidow Ventures, LSI Logic, and Andreas Bechtolsheim.' JUDGEMENT CALLS: (1) the source names no priced equity stage, so the stage is recorded verbatim as 'Venture financing', which normalise_stage() maps to 'Unknown' (verified in this pass) and which is already in STAGE_LESS_SPELLINGS - no new spelling is introduced; (2) the source states only 'more than $21 million', so the amount is recorded as amount_text, not a precise amount; (3) the announced date encoded is 1 Dec 1997, the date of the underlying Business Wire release (the Norwest release of the same date, fetched in search, confirms the same total of more than $21 million raised together with Weiss, Peck & Greer).",
+          "lead_investors": [
+            "Weiss, Peck & Greer Venture Partners"
+          ],
+          "participants": [
+            "Norwest Venture Capital",
+            "Imperial Bank",
+            "Bay Partners",
+            "Crosspoint Venture Partners",
+            "JAFCO America Ventures Inc.",
+            "Mohr Davidow Ventures",
+            "LSI Logic",
+            "Andreas Bechtolsheim"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "1995 (founded in August 1995 in San Jose; incorporated in Delaware on 14 May 1998) (company history, fetched)",
+          "source": "https://en.wikipedia.org/wiki/Brocade_Communications_Systems",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Seth Neiman (venture capitalist and former Sun Microsystems executive, the company's first CEO), Kumar Malavalli (co-author of the Fibre Channel specification, CTO) and Paul R. Bonderson (former Intel and Sun executive) (company history, fetched)",
+          "source": "https://en.wikipedia.org/wiki/Brocade_Communications_Systems",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Jose, California, United States (stated in the company history, fetched, and the dateline of its Dec 1997 financing release)",
+          "source": "https://en.wikipedia.org/wiki/Brocade_Communications_Systems",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Brocade Communications Systems, Inc. (stated in the company history and its SEC filings, fetched)",
+          "source": "https://en.wikipedia.org/wiki/Brocade_Communications_Systems",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "SilkWorm Fibre Channel switches - the first cascadable gigabit-speed Fibre Channel switch, released in early 1997 and the basis of Brocade's storage area network (SAN) fabric business, later spanning Fibre Channel directors, SAN extension and management software (company history and Dec 1997 release, fetched)",
+          "source": "https://en.wikipedia.org/wiki/Brocade_Communications_Systems",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired: Broadcom Limited completed its acquisition of Brocade on 17 Nov 2017 (announced 2 Nov 2016 at about $5.5 billion - an acquisition price, never a round); Brocade ceased trading on Nasdaq and operates as an indirect subsidiary of Broadcom, led as a business unit by Jack Rondoni (Broadcom release via SEC 8-K exhibit, fetched in search; company history, fetched). Brocade had listed on Nasdaq (ticker BRCD) in its 25 May 1999 IPO - a listing event, not a round.",
+          "source": "https://en.wikipedia.org/wiki/Brocade_Communications_Systems",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified pre-IPO round: a single venture financing completed 1 Dec 1997 raising more than $21M, described by the company as its last round of venture capital funding, led by Weiss, Peck & Greer Venture Partners (see round note). EXCLUDED as database-only: PitchBook's pre-IPO round table (Series B Jun 1996 $3.27M, Series C Dec 1996 $10M, Series D Dec 1997) is a database claim with no fetched primary or trade corroboration for the individual Series B/C amounts or labels, so those rounds are not encoded; a secondary profile's claim of $1.4M of founding seed from Seth Neiman (fetched in search) is likewise not encoded. EXCLUDED as listing/post-IPO events: the 25 May 1999 IPO (3,250,000 shares at $19.00, per the SEC prospectus, fetched in search) is a listing event, never a round, and all post-IPO financings are excluded per slice instructions. The c.$5.5B Broadcom acquisition price is a status fact, never a round.",
+          "source": "https://www.hpcwire.com/1997/12/05/financial-update-tecmar-anncs-quarterly-results-brocade-completes-financing-adic-earnings-rise/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brodie Rec League (Brodie) is a Toronto-based adult recreational basketball league that gives everyday athletes a professional-style experience, with filmed games, custom uniforms, tracked statistics and a companion app across cities in Canada and the United States.",
@@ -141097,9 +142747,69 @@
       "hq_city": "Toronto",
       "hq_country": "Canada",
       "name": "Brodie Rec League",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.lererhippeau.com/portfolio",
-      "website": "https://brodierec.com"
+      "website": "https://brodierec.com",
+      "funding_rounds": [
+        {
+          "id": "brodie-rec-league-seed-2026",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2026-09-29",
+          "amount": 3600000,
+          "currency": "USD",
+          "source": "https://insider.fitt.co/press-release/lerer-hippeau-and-golden-ventures-invest-3-6-million-in-brodie-rec-league-the-professional-basketball-experience-for-everyday-athletes-to-fuel-u-s-expansion/",
+          "note": "Evidence note: Brodie Rec League press release (published 29 Sep 2026, fetched via Fitt Insider): 'Brodie Rec League (\"Brodie\"), the largest recreational basketball league in North America with more than 100,000 athletes and fans, announced today a $3.6 million seed round led by New York-based Lerer Hippeau and Toronto-based Golden Ventures to accelerate the company's expansion across the United States.' JUDGEMENT CALLS: (1) the release states the amount as '$3.6 million' without naming a currency in its body; the USD denomination is attested by Forbes' headline 'BRODIE Raises US$3.6 Million' (linked from Brodie's own newsroom, fetched in search) and contemporaneous coverage describing a '$3.6 million USD seed round, about $5 million CAD' (fetched in search), so currency is encoded as USD and the c.$5M CAD figure in Canadian coverage is the same round, not a second round; (2) the announced date encoded is the release's 29 Sep 2026 publication date.",
+          "lead_investors": [
+            "Lerer Hippeau",
+            "Golden Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2019 (stated in the company's Sep 2026 seed release, fetched: 'In 2019, he founded Brodie as a side project while working at a bank')",
+          "source": "https://insider.fitt.co/press-release/lerer-hippeau-and-golden-ventures-invest-3-6-million-in-brodie-rec-league-the-professional-basketball-experience-for-everyday-athletes-to-fuel-u-s-expansion/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Connor Renton (founder and CEO; founded Brodie in 2019 as a side project while working at a bank) (company release, fetched)",
+          "source": "https://insider.fitt.co/press-release/lerer-hippeau-and-golden-ventures-invest-3-6-million-in-brodie-rec-league-the-professional-basketball-experience-for-everyday-athletes-to-fuel-u-s-expansion/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Toronto, Ontario, Canada (Golden Ventures' partner in the company release, fetched: 'Brodie is building from Toronto, with real ambition beyond it'; described as Toronto-based in contemporaneous coverage, fetched in search)",
+          "source": "https://insider.fitt.co/press-release/lerer-hippeau-and-golden-ventures-invest-3-6-million-in-brodie-rec-league-the-professional-basketball-experience-for-everyday-athletes-to-fuel-u-s-expansion/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brodie Rec League - professionally run adult recreational basketball leagues (12-week seasons across six skill divisions with custom uniforms, Media Day, filmed games, highlights, All-Star Games and championships) plus the Brodie App with AI-powered performance tracking, career statistics, badges, leaderboards and a social feed, and an in-house content operation (company release, fetched)",
+          "source": "https://insider.fitt.co/press-release/lerer-hippeau-and-golden-ventures-invest-3-6-million-in-brodie-rec-league-the-professional-basketball-experience-for-everyday-athletes-to-fuel-u-s-expansion/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating, private and venture-backed; North America's largest recreational basketball league with more than 100,000 athletes and fans across 35 locations in 20 cities in Canada and the United States and more than 600 games a week, expanding into Seattle, Atlanta, Long Island and New Jersey and targeting the top 50 US markets by the end of 2027 (company release, fetched)",
+          "source": "https://insider.fitt.co/press-release/lerer-hippeau-and-golden-ventures-invest-3-6-million-in-brodie-rec-league-the-professional-basketball-experience-for-everyday-athletes-to-fuel-u-s-expansion/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified round: a single $3.6M USD Seed announced 29 Sep 2026, led by Lerer Hippeau and Golden Ventures - described in the release and investor quotes as the company's first institutional round after being bootstrapped since 2019 (see round note for the USD/CAD currency call). EXCLUDED: the additional $1.5M reported in Canadian coverage as secured following a Fall 2026 Dragons' Den appearance at a $30M valuation (CBC via Bay Street Wire, fetched in search) is a television investment deal whose closing is not attested by any fetched primary or trade source as a completed financing round, and the $30M figure is a valuation, not a round size - neither is encoded. Legal name omitted: 'Brodie Sports Group' appears only in secondary profiles (fetched in search), not in a fetched primary source.",
+          "source": "https://insider.fitt.co/press-release/lerer-hippeau-and-golden-ventures-invest-3-6-million-in-brodie-rec-league-the-professional-basketball-experience-for-everyday-athletes-to-fuel-u-s-expansion/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bromium was a virtualization-based endpoint security company whose micro-virtualization technology isolated untrusted tasks and malware in hardware-isolated micro-VMs. HP Inc. acquired Bromium in September 2019 and rebranded its technology as HP Sure Click, now part of HP Wolf Security.",
