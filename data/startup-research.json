@@ -21374,7 +21374,84 @@
         }
       ],
       "founded_year": 2014,
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-31",
+      "funding_rounds": [
+        {
+          "id": "brosa-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "amount": 2000000,
+          "currency": "AUD",
+          "source": "https://dynamicbusiness.com/topics/start-up-entrepreneur/brosa-raises-5m-to-disrupt-furniture-industry.html",
+          "note": "Dynamic Business (fetched): 'Since its $2 million Series A funding round in 2015, order volume from Brosa's customers has increased ten-fold'; Internet Retailing (fetched) specifies the round was raised 'from venture capital firm Air Tree Ventures, in July 2015'. JUDGEMENT CALLS: (1) the amount is encoded in AUD — both fetched reports are Australian trade press reporting an Australian raise, and the companion Series B is expressly AUD in Bailador's ASX release; no fetched source states the Series A currency explicitly. (2) announced is omitted: only the month (July 2015) is attested by a fetched non-database source; the 21 Jul 2015 date in database listings (PitchBook, fetched in search) is not used. (3) AirTree Ventures is encoded as lead on the strength of Anthill's report (fetched in search) of 'a $2 million capital raise led by AirTree Ventures' and Internet Retailing naming AirTree as the sole investor.",
+          "lead_investors": [
+            "AirTree Ventures"
+          ]
+        },
+        {
+          "id": "brosa-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-10-24",
+          "amount": 5000000,
+          "currency": "AUD",
+          "source": "https://bailador.com.au/news/bailador-leads-new-investment-in-brosa",
+          "note": "Bailador Technology Investments announcement, 24 Oct 2017 (fetched; also filed as an ASX release): 'Bailador led the AUD$5.0 million investment round, which was also supported by existing Brosa investor and prominent Australian VC firm, AirTree Ventures', with Bailador itself investing AUD$3.0 million. Dynamic Business (fetched) names the round a Series B and adds BMY Group as a new investor alongside Bailador and AirTree. JUDGEMENT CALL: the 'Series B' stage label comes from Dynamic Business and SmartCompany coverage (fetched / fetched in search); Bailador's own release calls it only an 'investment round', so the label rests on the trade press.",
+          "lead_investors": [
+            "Bailador Technology Investments"
+          ],
+          "participants": [
+            "AirTree Ventures",
+            "BMY Group"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://bailador.com.au/news/bailador-leads-new-investment-in-brosa",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Ivan Lim (co-founder and CEO), David Wei (co-founder) and Richard Li (co-founder)",
+          "source": "https://dynamicbusiness.com/topics/start-up-entrepreneur/brosa-raises-5m-to-disrupt-furniture-industry.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Melbourne, Victoria, Australia (head office in Collingwood, Melbourne)",
+          "source": "https://internetretailing.com.au/online-furniture-retailer-brosa/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brosa — a vertically integrated online furniture brand and retailer (brosa.com.au) selling design-led furniture direct from makers to Australian customers, with proprietary e-commerce technology, in-house product design and later physical 'Brosa Studios' showrooms; it also ran the Greywing mattress brand",
+          "source": "https://bailador.com.au/news/bailador-leads-new-investment-in-brosa",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Entered voluntary administration on 14 December 2022; Kogan.com acquired the Brosa goodwill, intellectual property and stock (but not its leases or other liabilities) out of administration for $1.5 million on 21 December 2022 and relaunched Brosa.com.au under Kogan ownership",
+          "source": "https://www.channelnews.com.au/kogan-gets-into-the-furniture-business-as-ce-profits-disapear/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: AUD $2M Series A from AirTree Ventures (Jul 2015) and AUD $5.0M Series B led by Bailador Technology Investments with AirTree Ventures and BMY Group (24 Oct 2017) — AUD $7M in total. JUDGEMENT CALLS: (1) database totals conflict (CB Insights $5.37M over 3 rounds; PitchBook $8.8M; both fetched in search) and are not used; no fetched non-database source attests a third round. (2) The Dec 2022 Kogan.com purchase of the business out of administration is an asset acquisition recorded in the status fact, not a funding round. (3) Brosa earlier went through the AngelCube accelerator (Collective Hub, fetched in search); no fetched source attests any investment amount or terms, so no accelerator round is encoded.",
+          "source": "https://www.channelnews.com.au/kogan-gets-into-the-furniture-business-as-ce-profits-disapear/",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "Victoria",
+      "hq_country": "Australia"
     },
     {
       "name": "Bugster",
@@ -21392,7 +21469,78 @@
           "source": "https://galileo.ventures/post/announcing-our-investment-in-bugster"
         }
       ],
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-31",
+      "funding_rounds": [
+        {
+          "id": "bugster-pre-seed-2025",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 250000,
+          "currency": "AUD",
+          "source": "https://galileo.ventures/post/announcing-our-investment-in-bugster",
+          "note": "Galileo Ventures investment announcement, Jun 2025 (fetched): 'We are excited to announce our $250,000 pre-seed investment in Bugster, who are building AI Powered End-to-End Testing & QA Automation for Enterprise.' JUDGEMENT CALLS: (1) CURRENCY — the post states no currency; Galileo is a Sydney-based fund whose own founders page (fetched in search) states pre-seed cheques of A$200-500k, so the amount is encoded in AUD and flagged here. (2) No exact June 2025 announcement date is attested in the fetched post, so announced is omitted. (3) Galileo is encoded as lead as the announcing sole named investor.",
+          "lead_investors": [
+            "Galileo Ventures"
+          ]
+        },
+        {
+          "id": "bugster-investment-2025",
+          "stage": "Investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2025-09-15",
+          "amount": 300000,
+          "currency": "USD",
+          "source": "https://www.contxto.com/en/news/bugster-receives-capital-injection-to-scale-up-its-ai-software-testing-system/",
+          "note": "Contxto, 15 Sep 2025 (fetched): 'The 500 Global fund announced a US$300,000 investment in Bugster, a startup that uses artificial intelligence to automate and optimize quality control testing in software development', quoting 500 Global managing partner Santiago Zavala. JUDGEMENT CALLS: (1) Contxto names no stage for this investment, so the existing stage-less spelling 'Investment (stage undisclosed)' is used; it normalises to Unknown and is already in STAGE_LESS_SPELLINGS. (2) announced is Contxto's 15 Sep 2025 publication date. (3) This is treated as a round separate from Galileo's Jun 2025 pre-seed cheque: different investor, amount and date in fetched sources.",
+          "lead_investors": [
+            "500 Global"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://www.linkedin.com/company/bugsterdev",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Facundo Lopez Scala (co-founder and CEO; led QA at streaming platforms and fintech companies) and Ignacio Solorzano (co-founder and CTO; AI engineer) — longtime friends from Córdoba, Argentina",
+          "source": "https://galileo.ventures/post/announcing-our-investment-in-bugster",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Córdoba, Argentina (founders' base; with operations in the United States and a presence in Mexico, Colombia and Australia per Contxto)",
+          "source": "https://www.contxto.com/en/news/bugster-receives-capital-injection-to-scale-up-its-ai-software-testing-system/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bugster — AI-powered automated end-to-end testing and QA automation: an autonomous agent that probes applications in real time, generates and executes end-to-end tests from real user interactions, adapts when the UI changes and prioritises risks, detecting failures within minutes",
+          "source": "https://www.contxto.com/en/news/bugster-receives-capital-injection-to-scale-up-its-ai-software-testing-system/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Winding down: in a LinkedIn post dated 22 May 2026 (fetched in search) the company announced 'Bugster is winding down', saying the product got real users but not at the scale or speed needed, and that it would return what was left of the capital to its backers (500 Global, Startmate, Galileo Ventures and angels)",
+          "source": "https://www.linkedin.com/company/bugsterdev",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: Galileo Ventures' $250,000 pre-seed investment announced Jun 2025 (currency encoded as AUD — see round note) and 500 Global's US$300,000 investment announced Sep 2025 (stage undisclosed in the fetched source). JUDGEMENT CALLS: (1) Startmate is named as a backer in Bugster's own winding-down post (fetched in search), but no fetched source attests a Startmate round's amount, date or stage, so no Startmate round is encoded. (2) An Aussie Angels profile (fetched in search) lists a '$224.6K / Pre-Seed / Dec 16, 2024' Bugster entry — a syndicate-platform listing, not a primary or trade-press source, so it is not encoded as a round. (3) founded-year 2024 rests on Bugster's LinkedIn company profile (fetched in search). No fetched source attests a distinct legal name, so no legal-name fact is encoded.",
+          "source": "https://galileo.ventures/post/announcing-our-investment-in-bugster",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "name": "Build Club",
@@ -21416,7 +21564,72 @@
           ]
         }
       ],
-      "reviewed_at": "2026-12-01"
+      "reviewed_at": "2026-12-31",
+      "funding_rounds": [
+        {
+          "id": "build-club-pre-seed-2024",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "announced_on": "2024-10-14",
+          "amount": 1750000,
+          "currency": "AUD",
+          "source": "https://theaiinsider.tech/2024/10/14/build-club-announces-1-75m-in-oversubscribed-pre-seed-funding-led-by-airtree-blackbird/",
+          "note": "The AI Insider, 14 Oct 2024 (fetched): 'Build Club, an AI e-learning platform aimed at democratizing AI education through real-world projects, has secured $1.75 million in an oversubscribed pre-seed funding round. The round was led by Airtree and Blackbird, with additional participation from Archangel Ventures, Co Ventures, and Treble VC.' Corroborated by the Sydney Morning Herald, 11 Oct 2024 (fetched in search), which reports the same $1.75M round led by Airtree and Blackbird and names additional angel investors. JUDGEMENT CALLS: (1) CURRENCY — the company is Sydney-based and the Australian press reports the raise in Australian dollars (SMH rounds it to $1.8 million); the amount is encoded as AUD 1,750,000. US aggregators that restate it as US$1.8M are not followed. (2) announced is 14 Oct 2024, The AI Insider's publication date; the SMH reported the raise on 11 Oct 2024.",
+          "lead_investors": [
+            "Airtree",
+            "Blackbird"
+          ],
+          "participants": [
+            "Archangel Ventures",
+            "Co Ventures",
+            "Treble VC"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://www.blackbird.vc/portfolio/build-club",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Annie Liao (founder and CEO) — former Westpac data scientist, BCG consultant, Aura Ventures investment associate and chief of staff at a fast-growing Series A startup; Build Club began as her weekend project among friends",
+          "source": "https://www.blackbird.vc/portfolio/build-club",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Sydney, New South Wales, Australia (with a San Francisco base established off the Oct 2024 raise)",
+          "source": "https://article-scraper-next.vercel.app/articles/724",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Build Club AI e-learning platform and community — project-based AI courses and certifications for individual builders (Build Club Campus) and an enterprise AI adoption / upskilling platform (Solaris), built around real-world projects submitted by businesses through its bounty system",
+          "source": "https://theaiinsider.tech/2024/10/14/build-club-announces-1-75m-in-oversubscribed-pre-seed-funding-led-by-airtree-blackbird/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; AI education community and e-learning company — APAC's largest AI community with over 4,500 members at the Oct 2024 raise (over 5,000 AI developers per the SMH), partnered with NVIDIA, Cohere, Leonardo.AI and Groq",
+          "source": "https://theaiinsider.tech/2024/10/14/build-club-announces-1-75m-in-oversubscribed-pre-seed-funding-led-by-airtree-blackbird/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified round is the $1.75M (AUD) oversubscribed pre-seed announced Oct 2024, led by Airtree and Blackbird with participation from Archangel Ventures, Co Ventures and Treble VC, plus angel investors named by the SMH (fetched in search) including Sam Zheng, Julia Wells, Max Marchione and the Startmate Small Bets Fund — the angels are recorded here only, as the fetched round report (The AI Insider) does not name them. JUDGEMENT CALLS: (1) Blackbird's portfolio page (fetched in search) labels Build Club's current stage 'Seed' — an investor portfolio label, not a round announcement, so no seed round is encoded. (2) A PitchBook listing (fetched in search) of a Jul 2024 'Seed Round' at $1.21M is a database-only claim and is NOT used as a round source. (3) No fetched primary source attests a legal name, so no legal-name fact is encoded (a database profile's 'Build Club PTY LTD' is not relied on).",
+          "source": "https://www.blackbird.vc/portfolio/build-club",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "name": "Byron",
@@ -142846,8 +143059,125 @@
       "hq_city": "Cupertino",
       "hq_country": "United States",
       "name": "Bromium",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.lsvp.com/companies/bromium.md"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.lsvp.com/companies/bromium.md",
+      "funding_rounds": [
+        {
+          "id": "bromium-series-a-2011",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2011-06-22",
+          "amount": 9200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2011/06/22/virtualization-and-cloud-security-startup-bromium-raises-9-2m-from-andreessen-horowitz-and-others/",
+          "note": "TechCrunch, 22 Jun 2011 (fetched): Bromium 'has closed a $9.2 million series A round of funding from Andreessen Horowitz, Ignition Partners and Lightspeed Venture Partners' as it emerged from stealth. JUDGEMENT CALLS: (1) no fetched source names a lead investor for this round, so all three firms are encoded as participants and leads are omitted. (2) The company's own release (republished by VC News Daily, fetched in search) spells the second firm 'Ignition Ventures'; the TechCrunch form 'Ignition Partners' is encoded.",
+          "participants": [
+            "Andreessen Horowitz",
+            "Ignition Partners",
+            "Lightspeed Venture Partners"
+          ]
+        },
+        {
+          "id": "bromium-series-b-2012",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2012-06-20",
+          "amount": 26500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2012/06/20/bromium-series-b-micro-virtualization/",
+          "note": "TechCrunch, 20 Jun 2012 (fetched): 'the Series B was led by Highland Capital Partners, with participation from new investor Intel Capital and existing investors Andreessen and Ignition. Bromium has now raised about $37 million in funding.' JUDGEMENT CALL: TechCrunch shortens two participant names in the fetched text ('Andreessen', 'Ignition'); they are encoded in the full forms attested by the Series A coverage, Andreessen Horowitz and Ignition Partners. Lightspeed Venture Partners, a Series A investor, is not named for this round in any fetched source and is not encoded.",
+          "lead_investors": [
+            "Highland Capital Partners"
+          ],
+          "participants": [
+            "Intel Capital",
+            "Andreessen Horowitz",
+            "Ignition Partners"
+          ]
+        },
+        {
+          "id": "bromium-series-c-2013",
+          "stage": "Series C",
+          "stage_normalised": "Series C",
+          "announced_on": "2013-10-23",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/10/23/bromium-raises-40m-for-security-technology-that-traps-malware-and-limits-attacks/",
+          "note": "TechCrunch, 23 Oct 2013 (fetched): 'The oversubscribed Series C funding round was led by new investor Meritech Capital Partners, with participation from existing investors Andreessen Horowitz, Ignition Partners, Highland Capital Partners, and Intel Capital. The company has now raised $75.7 million since founded in 2010.' Corroborated by the company press release of the same date republished by Dark Reading (fetched in search).",
+          "lead_investors": [
+            "Meritech Capital Partners"
+          ],
+          "participants": [
+            "Andreessen Horowitz",
+            "Ignition Partners",
+            "Highland Capital Partners",
+            "Intel Capital"
+          ]
+        },
+        {
+          "id": "bromium-series-d-2016",
+          "stage": "Series D",
+          "stage_normalised": "Series D",
+          "amount": 40000000,
+          "currency": "USD",
+          "source": "https://globalventuring.com/blog/2016/03/29/bromium-secures-40m-in-series-d-round/",
+          "note": "Global Venturing, 29 Mar 2016 (fetched): Bromium 'has secured $40m in series D funding from undisclosed existing investors and growth equity fund Silver Lake Waterman', taking overall funding to $115m. JUDGEMENT CALLS: (1) the Series D stage label comes from Global Venturing's trade-press report; the company's own announcement (republished by VC News Daily, fetched) describes the same $40M only as 'an additional investment of $40 million... led by existing investors and also included Silver Lake Waterman' and names no stage and no lead, so leads are omitted and Silver Lake Waterman is encoded as a participant. (2) announced is omitted: the republished company release carries no date in the fetched text; the March 2016 dating rests on FinSMEs' 25 Mar 2016 report of the release (fetched in search) and Global Venturing's 29 Mar 2016 report.",
+          "participants": [
+            "Silver Lake Waterman"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2010",
+          "source": "https://en.wikipedia.org/wiki/Bromium",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Gaurav Banga (co-founder; president and CEO), Simon Crosby (co-founder; CTO, formerly Citrix data centre and cloud CTO) and Ian Pratt (co-founder; formerly of Citrix / XenSource)",
+          "source": "https://techcrunch.com/2011/06/22/virtualization-and-cloud-security-startup-bromium-raises-9-2m-from-andreessen-horowitz-and-others/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Cupertino, California",
+          "source": "https://en.wikipedia.org/wiki/Bromium",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bromium, Inc.",
+          "source": "https://en.wikipedia.org/wiki/Bromium",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bromium micro-virtualization endpoint security — the Bromium Microvisor hypervisor (built on the open-source Xen hypervisor) isolates each untrusted task (web link, email attachment, download) in a hardware-isolated micro-VM that is destroyed when the task ends; first shipped as vSentry 1.0 in September 2012 and later sold as Bromium Advanced Endpoint Security",
+          "source": "https://en.wikipedia.org/wiki/Bromium",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by HP Inc. in September 2019 for an undisclosed sum; HP rebranded the technology as HP Sure Click, now part of HP Wolf Security. HP had partnered with Bromium from February 2017, shipping its micro-virtualization on HP laptops",
+          "source": "https://en.wikipedia.org/wiki/Bromium",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $9.2M Series A (22 Jun 2011), $26.5M Series B led by Highland Capital Partners (20 Jun 2012), $40M Series C led by Meritech Capital Partners (23 Oct 2013) and $40M Series D including Silver Lake Waterman (Mar 2016) — $115.7M of priced rounds; the company's 2016 announcement states total investment of $115M and Global Venturing likewise reports $115M raised. JUDGEMENT CALLS: (1) founded-year uses 2010 (Wikipedia, fetched; TechCrunch's Series C report says 'since founded in 2010') over the 'Founded in 2011' boilerplate in the company's 2016 release and Global Venturing's report. (2) Database totals (Tracxn $116M over 4 rounds; CB Insights $115.7M) were used only as cross-checks, never as round sources. The Sep 2019 HP acquisition is a status fact, not a round.",
+          "source": "https://globalventuring.com/blog/2016/03/29/bromium-secures-40m-in-series-d-round/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brown Girl Magazine is a multimedia media, community and experiences company serving the South Asian diaspora, publishing storytelling and cultural content and running events, a podcast, an apparel line and the BG Clubhouse community space in New York City. It was selected for a16z's Talent x Opportunity (TxO) University accelerator programme in 2022.",
@@ -142887,9 +143217,67 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Brown Girl Magazine",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://a16z.com/investment-list/",
-      "website": "https://browngirlmagazine.com"
+      "website": "https://browngirlmagazine.com",
+      "funding_rounds": [
+        {
+          "id": "brown-girl-magazine-txo-accelerator-2022",
+          "stage": "Accelerator",
+          "stage_normalised": "Accelerator",
+          "amount": 175000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/11/03/a16z-pauses-its-famed-txo-fund-for-underserved-founders-lays-off-staff/",
+          "note": "TechCrunch, 3 Nov 2025 (fetched): a16z's Talent x Opportunity (TxO) 'provided founders with access to tech networks, a 16-week-long training program, and a $175,000 investment through a donor-advised fund managed by the nonprofit Tides Foundation. The program went on to support more than 60 companies (like the media brand Brown Girl Magazine...)'. BGM's selection for the January-June 2022 session of TxO University is attested by Midlands TV's report of the company's announcement (fetched). JUDGEMENT CALLS: (1) the $175,000 amount is TxO's standard per-company investment as reported by TechCrunch, not a BGM-specific figure in any fetched source. (2) The investment is structured as a donor-advised-fund disbursement (donors are treated as charitable donors, not LPs, per TechCrunch), not conventional equity; it is encoded as an Accelerator round because the fetched sources frame TxO as an accelerator programme investing in the company itself. (3) announced is omitted: no fetched source dates BGM's selection announcement; the round id's 2022 year rests on the January-June 2022 TxO University session attested by Midlands TV. (4) The lead is encoded as the TxO programme rather than Andreessen Horowitz as a conventional fund, reflecting the donor-advised structure.",
+          "lead_investors": [
+            "Andreessen Horowitz (a16z) Talent x Opportunity (TxO)"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2008",
+          "source": "https://browngirlmagazine.com/wp-content/uploads/2016/09/BGMStaffHandbookJuly2016.doc-1.pdf",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Aditi Mehta (founder — founded Brown Girl Magazine in Texas in 2008) and Trisha Sakhuja-Walia (CEO and co-founder; joined the team in 2011 and went full-time in 2018)",
+          "source": "https://browngirlmagazine.com/about-us/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, New York (founded in Texas in 2008; headquarters later established in New York City, home of its BG Clubhouse community space)",
+          "source": "https://nooklyn.com/stories/badass-women-trisha-sakhujawalia-ny-native-and-ceo-of-brown-girl-magazine",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BrownGirlMagazine.com — a multimedia platform for the South Asian diaspora: online storytelling and cultural publishing by a team of 200+ freelance contributors, The Chaat Room podcast, the Ladki Power apparel line, the 'untold: defining moments of the uprooted' print anthology, live events including the Slashie Summit, and the BG Clubhouse community space in New York City",
+          "source": "https://browngirlmagazine.com/about-us/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private, independent media, community and experiences company; selected for a16z's Talent x Opportunity (TxO) University accelerator session of January-June 2022. a16z paused the TxO fund and programme in October 2025 (TechCrunch, fetched)",
+          "source": "https://techcrunch.com/2025/11/03/a16z-pauses-its-famed-txo-fund-for-underserved-founders-lays-off-staff/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified funding is the TxO accelerator investment encoded above (see round note for the donor-advised-fund structure and the programme-standard $175,000 amount). No fetched source attests any conventional venture round for Brown Girl Magazine. JUDGEMENT CALLS: (1) no legal-name fact is encoded because fetched sources conflict — the company's own July 2016 staff handbook (fetched in search) styles it 'Brown Girl Magazine, LLC', while its current About page (fetched) styles it 'Brown Girl Magazine, Inc.'. (2) The Midlands TV report (fetched) says BGM was celebrating 'its four year anniversary as a company' in early 2022, implying a ~2018 incorporation as a company; the founded-year fact uses 2008, the founding of the publication attested by the company's own handbook and keynote text, and the later company anniversary is carried here only.",
+          "source": "https://midlands-tv.co.uk/brown-girl-magazine-ceo-trisha-sakhuja-walia-selected-to-join-andreessen-horowitz-talent-opportunity-university-accelerator-program/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Browser Use builds open-source software and a hosted cloud platform that let AI agents operate real web browsers — opening pages, clicking, typing and filling in forms — by converting website interfaces into structured text that LLMs can process. It began at ETH Zurich and went through Y Combinator's Winter 2025 batch.",
@@ -142929,18 +143317,137 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Browser Use",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://svangel.com/portfolio",
-      "website": "https://browser-use.com"
+      "website": "https://browser-use.com",
+      "funding_rounds": [
+        {
+          "id": "browser-use-seed-2025",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2025-03-23",
+          "amount": 17000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2025/03/23/browser-use-the-tool-making-it-easier-for-ai-agents-to-navigate-websites-raises-17m/",
+          "note": "TechCrunch, 23 Mar 2025 (fetched): Browser Use 'has raised a sizable $17 million seed funding round led by Felicis' Astasia Myers with participation from Paul Graham, A Capital, and Nexus Venture Partners'; the company was part of Y Combinator's Winter 2025 batch. SiliconANGLE, 23 Mar 2025 (fetched), corroborates the $17M close and adds Y Combinator, Liquid2, SV Angel and Pioneer Fund as participants. JUDGEMENT CALLS: (1) the lead is encoded as Felicis Ventures (the firm); TechCrunch names its partner Astasia Myers as the individual lead. (2) announced is the 23 Mar 2025 TechCrunch report date; SiliconANGLE says the round closed the preceding Saturday (22 Mar 2025). (3) 'Nexus Ventures' in SiliconANGLE is encoded as Nexus Venture Partners, the form TechCrunch uses.",
+          "lead_investors": [
+            "Felicis Ventures"
+          ],
+          "participants": [
+            "A Capital",
+            "Nexus Venture Partners",
+            "Y Combinator",
+            "Liquid2",
+            "SV Angel",
+            "Pioneer Fund",
+            "Paul Graham"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2024",
+          "source": "https://techcrunch.com/2025/03/23/browser-use-the-tool-making-it-easier-for-ai-agents-to-navigate-websites-raises-17m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Magnus Müller (co-founder) and Gregor Žunič (co-founder) — met as data-science master's students at ETH Zurich and founded Browser Use through ETH Zurich's Student Project House",
+          "source": "https://techcrunch.com/2025/03/23/browser-use-the-tool-making-it-easier-for-ai-agents-to-navigate-websites-raises-17m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California",
+          "source": "https://startuply.vc/startup/browser-use-71j3p3",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Browser Use — an open-source library (MIT-licensed, 50,000+ GitHub stars within three months of launch) plus the hosted Browser Use Cloud platform, which convert website buttons and elements into a structured, text-like format so LLM-powered AI agents can understand pages and act on them (clicking, typing, form-filling, data extraction) deterministically rather than from screenshots",
+          "source": "https://techcrunch.com/2025/03/23/browser-use-the-tool-making-it-easier-for-ai-agents-to-navigate-websites-raises-17m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; Y Combinator Winter 2025 batch company. Its open-source tool was notably used by Butterfly Effect in its viral Manus AI agent, which drove a surge of awareness in March 2025; more than 20 companies in the YC Winter 2025 batch used Browser Use in their own products",
+          "source": "https://techcrunch.com/2025/03/23/browser-use-the-tool-making-it-easier-for-ai-agents-to-navigate-websites-raises-17m/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified round is the $17M seed announced 23 Mar 2025, led by Felicis Ventures (see round note). JUDGEMENT CALLS: (1) database listings (Crustdata, fetched in search; PitchBook via secondary summaries) show a further $500K Y Combinator pre-seed, taking the total to ~$17.5M — that is the standard YC deal as recorded in database round tables, is not attested by any fetched primary or trade-press source, and is NOT encoded. (2) No legal-name fact is encoded: 'Browser Use Inc.' appears only in database / aggregator profiles (akta.pro, AI Wiki; fetched in search), not in any fetched primary source.",
+          "source": "https://siliconangle.com/2025/03/23/browser-use-raises-17m-help-steer-ai-agents-internet/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bruukki is a Finnish EdTech company whose AI tool helps teachers create, collaborate on and share differentiated learning materials, keeping pedagogical decisions with the teacher. It is in pilot use at Finnish universities including the University of Turku and LUT University.",
       "founded_year": 2026,
       "hq_country": "Finland",
       "name": "Bruukki",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.icebreaker.vc/portfolio",
-      "website": "https://bruukki.com"
+      "website": "https://bruukki.com",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2026",
+          "source": "https://www.bruukki.com/fi/en/blog/bruukki-among-top-15-at-latitude59-pitch-competition",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jaakko Rannila (co-founder; CPO) and Eero Manninen (co-founder; CTO); the founding team also includes Kalle Manninen (Lead Developer) and Otto Laurila (Finance and Growth). The team has over 50 years of combined education experience and previously built digital services for education used by over 300,000 students and teachers in Finland",
+          "source": "https://www.bruukki.com/en/about",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Kuopio, Finland",
+          "source": "https://www.linkedin.com/company/bruukki",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bruukki Oy",
+          "source": "https://www.bruukki.com/en/privacy",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bruukki Create — an AI tool that helps teachers create, collaborate on and share differentiated learning materials: a teacher describes the material needed and the AI drafts vocabulary lists, exercises and structure at easy, standard and challenging levels for the teacher to review, edit and approve, with exports to PDF / Word and integrations with Moodle, Google Classroom and Teams; pedagogical decisions stay with the teacher",
+          "source": "https://nstartup.me/startups/fa3dd6f6-36c3-4e97-b286-46ceb7bda685",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; incorporated in February 2026 and in pilot use at Finnish institutions including the University of Turku and LUT University, with first users also in the United States; selected as a top-15 finalist in the Latitude59 2026 Pitch Competition (from 465 applicants). Operates under ISO 27001 and GDPR, with teacher and learner data kept in the EU",
+          "source": "https://www.bruukki.com/fi/en/blog/bruukki-among-top-15-at-latitude59-pitch-competition",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no round is encoded. Aggregator and database profiles (nstartup, fetched; PitchBook and FSOME, fetched in search) report idea-stage Pre-Seed backing from Finnish pre-seed fund Icebreaker.vc in 2026, with no amount or exact date attested; no fetched primary source or trade-press report attests the investment, so under the database-only exclusion it is recorded here as reported backing only. JUDGEMENT CALLS: (1) headquarters uses Kuopio, per the company's own LinkedIn profile (fetched in search); the company's privacy policy (fetched in search) gives a registered address in Ivalo, Finland for Bruukki Oy, carried here as the registered-office address. (2) Co-founder labels for Rannila and Manninen rest on the company blog byline and LinkedIn titles (fetched in search); the About page (fetched) presents all four team members as founders collectively.",
+          "source": "https://nstartup.me/startups/fa3dd6f6-36c3-4e97-b286-46ceb7bda685",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brydge is a Web3 startup that enables decentralised applications to deploy on one chain and accept payments from the rest; Coinbase Ventures describes it as a 'Rosetta for smart contracts'. It first launched as a service aggregating users' Ethereum-to-Polygon transfers to reduce bridge gas fees.",
@@ -142951,15 +143458,105 @@
         }
       ],
       "name": "Brydge (Web3)",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.coinbase.com/en-in/ventures/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.coinbase.com/en-in/ventures/portfolio",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://news.ycombinator.com/item?id=28695954",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Zach Rosen (co-founder; Berkeley alum, ex software engineering and investment banking — Blockworks, fetched; Web3 Ventures release, fetched in search) and a co-builder named only as Alex in the 2021 launch post (surname not attested in any fetched source, so not expanded)",
+          "source": "https://blockworks.com/news/latest-in-crypto-hiring-former-facebook-bnp-paribas-pros-join-space",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Not attested in fetched sources — no headquarters is stated in the fetched Blockworks, Coinbase Ventures, Fiat Ventures or launch sources, so none is encoded beyond this note",
+          "source": "https://www.coinbase.com/ventures/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brydge (brydge.network) — cross-chain payments / interoperability for dApps: a dApp deploys on one chain and accepts payments / tokens from the rest ('Rosetta for smart contracts' per Coinbase Ventures, fetched; 'Stripe for the Web3 economy' per Fiat Ventures, fetched in search). It first launched as a service aggregating users' Ethereum-to-Polygon transfers into batched bridge transactions to cut Polygon PoS bridge gas fees by up to 99% (launch post, fetched)",
+          "source": "https://www.coinbase.com/ventures/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private Web3 startup; listed in Coinbase Ventures' portfolio (fetched) and described as a Fiat Ventures portfolio company (fetched in search). No fetched source attests an acquisition, shutdown or token launch",
+          "source": "https://www.coinbase.com/ventures/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no fetched non-database source attests any funding round, amount or date for Brydge (Web3). Coinbase Ventures' own portfolio page (fetched) lists 'Brydge — Rosetta for smart contracts' and Fiat Ventures (fetched in search) calls Brydge a portfolio company — portfolio listings are attested backing only, with no round stage, amount or date, so no round is encoded. TOKEN-SALE CALL: no token sale by Brydge is attested in any fetched source, so the token-sale rule does not arise; nothing is encoded on that basis either. JUDGEMENT CALLS: (1) this record is researched entirely separately from Brydge AI (the UK Haatch-backed wholesale-order company) — the two share only a name. (2) Founded-year 2021 rests on the public launch post on Hacker News (fetched) in which the builders introduce BRYDGE at brydge.network; no incorporation date is attested in fetched sources.",
+          "source": "https://fgv.vc/news/web-3-is-coming-these-companies-are-leading-the-way",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Brydge AI is an AI-powered platform that automates and streamlines business workflows, particularly around data integration and process automation, helping organisations connect disparate systems and use AI to reduce manual work.",
       "founded_year": 2025,
       "name": "Brydge AI",
-      "reviewed_at": "2026-12-07",
-      "source": "https://haatch.com/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://haatch.com/portfolio",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025",
+          "source": "https://haatch.com/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Paul Cashman (founder, named in Haatch's portfolio listing as reported by Fundraising Fox, fetched in search) and Carl Mustad (co-founder, per the company's LinkedIn profile, fetched in search)",
+          "source": "https://www.linkedin.com/company/aibrydge",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "London, United Kingdom (company LinkedIn profile, fetched in search)",
+          "source": "https://www.linkedin.com/company/aibrydge",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Brydge AI wholesale order processing — upload any wholesale order file and Brydge reads, structures and validates it (claiming 80% less admin), preparing validated data for import into the customer's OMS/ERP and eliminating manual data entry and reformatting (company LinkedIn profile, fetched in search; Haatch portfolio, fetched)",
+          "source": "https://haatch.com/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; small team (1-10 employees, 3 on LinkedIn per its LinkedIn profile, fetched in search); a Haatch portfolio company (Haatch lists Brydge AI as founded 2025, invested 2026)",
+          "source": "https://haatch.com/portfolio",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no fetched non-database source attests any funding round for Brydge AI. Haatch's portfolio page (fetched) lists Brydge AI with 'Founded 2025 / Invested 2026' and fund tags, but gives no round amount, date, stage or announcement, and SEIS/EIS are UK fund vehicles, not company round stages — a portfolio listing is attested backing only, not a round (the BrieflyAI / Sequoia pattern in slice ES). JUDGEMENT CALLS: (1) this record is the UK AI wholesale-order company at brydgeai.com backed by Haatch; it is NOT Brydge (Web3) (brydge.network) and no evidence from that company is applied here. (2) The corpus description's broader 'data integration and process automation' wording matches Haatch's own description of Brydge AI verbatim, confirming the identity. No fetched source attests a distinct legal name, so no legal-name fact is encoded.",
+          "source": "https://haatch.com/portfolio",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "London",
+      "hq_country": "United Kingdom"
     },
     {
       "description": "BRYTER is a no-code automation platform that lets legal, compliance, tax and finance professionals turn expert knowledge into digital applications and automated workflows without programming; it has since added AI products under the BEAMON AI name.",
@@ -142996,16 +143593,198 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "BRYTER",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.dawncapital.com/companies",
-      "website": "https://www.bryter.com"
+      "website": "https://www.bryter.com",
+      "funding_rounds": [
+        {
+          "id": "bryter-seed-2019",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2019-11-12",
+          "amount": 6000000,
+          "currency": "USD",
+          "source": "https://bryter.com/press-releases/announcing-a-6m-investment-from-accel-and-notion-to-power-no-code-automation/",
+          "note": "Company release, London/Berlin, 12 Nov 2019 (fetched): BRYTER announced 'a $6 million funding round from leading venture capital firms Accel and Notion Capital, as well as several angels, including Mike Chalfen, Charles Songhurst and Mirko Novakovic'. Tech.eu, 12 Nov 2019 (fetched in search), calls it a '$6 million late-seed funding round led by Accel, with participation from Notion Capital and existing investors such as Cavalry Ventures'. JUDGEMENT CALLS: (1) stage is encoded as Seed on Tech.eu's explicit 'late-seed' label; the company's own release names no stage. (2) Accel is encoded as sole lead on Tech.eu's wording; Notion Capital and the three named angels are participants. Cavalry Ventures' participation rests on Tech.eu only and is recorded here, not encoded. (3) The same release says a previous round had raised '$1+ million' from Cavalry Ventures and private investors and, with an IBB Berlin public grant, brought total funding to $9M — that earlier round's amount is stated only as '$1+ million' (not an exact figure) and no stage is named, so it is NOT encoded as a round; see the funding-note.",
+          "lead_investors": [
+            "Accel"
+          ],
+          "participants": [
+            "Notion Capital",
+            "Mike Chalfen",
+            "Charles Songhurst",
+            "Mirko Novakovic"
+          ]
+        },
+        {
+          "id": "bryter-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-06-04",
+          "amount": 16000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2020/06/04/bryter-raises-16m-for-a-no-code-platform-for-non-technical-people-to-build-enterprise-automation-apps/",
+          "note": "TechCrunch, 4 Jun 2020 (fetched): Bryter 'has raised $16 million. This is a Series A round being co-led by Accel and Dawn Capital, with Notion Capital and Chalfen Ventures also participating'; with this funding the company 'has now raised around $25 million' and the round follows the $6M seed of November 2019. JUDGEMENT CALL: both Accel and Dawn Capital are encoded as leads (TechCrunch says co-led).",
+          "lead_investors": [
+            "Accel",
+            "Dawn Capital"
+          ],
+          "participants": [
+            "Notion Capital",
+            "Chalfen Ventures"
+          ]
+        },
+        {
+          "id": "bryter-series-b-2021",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2021-04-07",
+          "amount": 66000000,
+          "currency": "USD",
+          "source": "https://www.scitecheurope.com/article/538184484-enterprise-no-code-platform-bryter-raises-66-million-series-b-to-accelerate-us-expansion-led-by-tiger-global",
+          "note": "Company announcement via GlobeNewswire, 7 Apr 2021 (fetched): BRYTER 'announces a $66 million Series B funding round... led by New York based investment firm Tiger Global, with participation from existing investors Accel, Dawn Capital, Notion Capital and Cavalry Ventures', bringing total capital raised to date to over $90 million. JUDGEMENT CALL: the individual executive angels named in the release (Amit Agharwal, Lars Björk, Ulf Zetterberg, James Fitzgerald) joined as consultants/advisers per the release and are not encoded as participants.",
+          "lead_investors": [
+            "Tiger Global"
+          ],
+          "participants": [
+            "Accel",
+            "Dawn Capital",
+            "Notion Capital",
+            "Cavalry Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2018",
+          "source": "https://www.scitecheurope.com/article/538184484-enterprise-no-code-platform-bryter-raises-66-million-series-b-to-accelerate-us-expansion-led-by-tiger-global",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Michael Grupp (co-founder and CEO), Micha-Manuel Bues (co-founder) and Michael Hübl (co-founder) — TechCrunch (fetched): Grupp 'co-founded the company with Micha-Manuel Bues and Michael Hübl'",
+          "source": "https://techcrunch.com/2020/06/04/bryter-raises-16m-for-a-no-code-platform-for-non-technical-people-to-build-enterprise-automation-apps/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Berlin, Germany (TechCrunch, fetched: 'a no-code platform based in Berlin'; the company is remote-first with offices in New York, London, Frankfurt and Berlin per its Series B release, fetched)",
+          "source": "https://techcrunch.com/2020/06/04/bryter-raises-16m-for-a-no-code-platform-for-non-technical-people-to-build-enterprise-automation-apps/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BRYTER no-code service automation platform — business experts in legal, compliance, tax and finance build digital self-service applications (chatbots, document automation, risk assessors, database actions) with no programming; the company has since added AI products under the BEAMON AI name (corpus description)",
+          "source": "https://www.scitecheurope.com/article/538184484-enterprise-no-code-platform-bryter-raises-66-million-series-b-to-accelerate-us-expansion-led-by-tiger-global",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; remote-first enterprise software company founded in 2018, with over 100 enterprise customers in Europe and the US at the Apr 2021 Series B (including McDonald's, ING, Telefónica, PwC, KPMG and Deloitte)",
+          "source": "https://www.scitecheurope.com/article/538184484-enterprise-no-code-platform-bryter-raises-66-million-series-b-to-accelerate-us-expansion-led-by-tiger-global",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $6M seed announced 12 Nov 2019 (led by Accel), $16M Series A announced 4 Jun 2020 (co-led by Accel and Dawn Capital; cumulative ~$25M per TechCrunch) and $66M Series B announced 7 Apr 2021 (led by Tiger Global; cumulative over $90M per the company release). NOT ENCODED: the pre-seed-era round the company's Nov 2019 release describes only as '$1+ million' from Cavalry Ventures and private investors (plus an IBB Berlin public grant; the three together with the seed brought the stated total to $9M) — no exact amount or stage is attested, and database tables (PitchBook, fetched in search) dating a $1M seed to 2018 are not used as round sources. No fetched source attests a distinct legal name, so no legal-name fact is encoded.",
+          "source": "https://bryter.com/press-releases/announcing-a-6m-investment-from-accel-and-notion-to-power-no-code-automation/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BSX, built by BSX Labs, was a decentralized perpetuals and spot exchange on Coinbase's Base network, combining an off-chain central limit order book with on-chain settlement. RISE acquired BSX Labs in November 2025 and the BSX exchange was shut down as part of the integration.",
       "founded_year": 2023,
       "name": "BSX",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.coinbase.com/ventures/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.coinbase.com/ventures/portfolio",
+      "funding_rounds": [
+        {
+          "id": "bsx-pre-seed-2023",
+          "stage": "Pre-Seed",
+          "stage_normalised": "Pre-Seed",
+          "amount": 2200000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2024-08-21-base-defi-protocol-bsx-funding-token-launch-312432",
+          "note": "The Block, 21 Aug 2024 (fetched): BSX Exchange 'has raised $6.2 million in pre-seed and seed funding rounds. The latest seed round, worth $4 million, was led by Blockchain Capital... The pre-seed round, which raised $2.2 million a year ago, is being announced together with the seed round'; both rounds 'were structured as a simple agreement for future equity (SAFE) offering, giving investors token warrants', per core contributor Henry N. JUDGEMENT CALLS: (1) announced is omitted for the pre-seed — The Block attests only that it closed 'a year ago' (i.e. 2023, the year in the round id). (2) The investor list The Block gives is pooled across BOTH rounds (Bankless Ventures, No Limit Holdings, Cadenza Ventures, Breed VC, Maelstrom, and angels Zach Segal, Tommy Shaughnessy and Isaiah Washington), so no participant is attributed to the pre-seed specifically; the pooled list is carried in the seed round's note and the funding-note. (3) Stage is encoded as Pre-Seed (the source's own label) with the SAFE structure recorded here, rather than relabelling the round SAFE. TOKEN-SALE CALL: the token warrants attached to the SAFEs are part of the company's own equity rounds, not a token sale, and the later BSX token generation event is not encoded as a round (see funding-note)."
+        },
+        {
+          "id": "bsx-seed-2024",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2024-08-21",
+          "amount": 4000000,
+          "currency": "USD",
+          "source": "https://www.theblock.co/news/deals/2024-08-21-base-defi-protocol-bsx-funding-token-launch-312432",
+          "note": "The Block, 21 Aug 2024 (fetched): 'The latest seed round, worth $4 million, was led by Blockchain Capital'; as part of the deal Arthur Hayes joined as an advisor and Blockchain Capital received a board representative/observer seat. The round was structured as a SAFE with token warrants (see pre-seed note). JUDGEMENT CALL: the other investors The Block names (Bankless Ventures, No Limit Holdings, Cadenza Ventures, Breed VC, Maelstrom; angels Zach Segal, Tommy Shaughnessy, Isaiah Washington) are stated to be investors 'across the two rounds' without per-round attribution, so they are recorded here and in the funding-note rather than encoded as seed participants. Coinbase Ventures / Base Ecosystem Fund backing is attested by later company and acquirer releases (fetched) but is not tied by The Block to either round, so it is likewise not encoded as a participant.",
+          "lead_investors": [
+            "Blockchain Capital"
+          ]
+        },
+        {
+          "id": "bsx-strategic-2024",
+          "stage": "Strategic investment (stage undisclosed)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2024-09-11",
+          "amount_text": "Undisclosed",
+          "source": "https://www.prnewswire.com/news-releases/htx-ventures-invest-in-bsx-building-defi-infrastructure-on-base-302244691.html",
+          "note": "PR Newswire release, 11 Sep 2024 (fetched in search): HTX Ventures 'has announced a strategic investment in BSX Exchange', with no amount disclosed; the release describes BSX as backed by Blockchain Capital and the Base Ecosystem Fund and advised by Arthur Hayes, and notes BSX had facilitated over $4.5 billion in trading volume since its April launch. JUDGEMENT CALLS: (1) stage spelling is the stage-less 'Strategic investment (stage undisclosed)' (already in STAGE_LESS_SPELLINGS): the source names no stage and no amount, so amount and amount_text are omitted/Undisclosed. (2) HTX Ventures, the sole investor named, is encoded as a participant rather than a lead, as the release does not use lead language.",
+          "participants": [
+            "HTX Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2023",
+          "source": "https://blog.risechain.com/page/2/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "No founder is named with a full name in any fetched primary or trade-press source: BSX was presented publicly by core contributor Henry N. (The Block, fetched); the founding team is described only by prior employers (Coinbase, Kraken, FalconX, Floating Point Group). First-name-only officer attributions in secondary coverage (a CEO 'Avi', CTO 'Khoa', COO 'Henry', fetched in search) are not encoded as founder names",
+          "source": "https://www.theblock.co/news/deals/2024-08-21-base-defi-protocol-bsx-funding-token-launch-312432",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Grand Cayman, Cayman Islands (dateline of BSX's 1 Apr 2024 mainnet-launch release, fetched in search); the core team was based in Vietnam, with some members in the US relocating to Singapore or Vietnam (The Block, fetched)",
+          "source": "https://cryptoslate.com/press-releases/bsx-the-first-clob-perp-exchange-to-launch-on-base-layer-2-blockchain/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BSX — decentralised perpetuals and spot exchange on Coinbase's Base network combining an off-chain central limit order book (CLOB) with on-chain settlement and self-custody; launched on Base mainnet 1 Apr 2024 after private (Nov 2023) and public (Jan 2024) testnets, and had facilitated over $4B in trading volume by Aug 2024",
+          "source": "https://www.theblock.co/news/deals/2024-08-21-base-defi-protocol-bsx-funding-token-launch-312432",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by RISE (RISE Labs) — announced 11 Nov 2025; the BSX exchange was shut down (sunset over one week from 11 Nov 2025) as the BSX Labs team integrated into RISE to build integrated orderbook primitives, and BSX token holders were made eligible for a RISE token airdrop (1.5% of RISE total supply allocated to circulating BSX tokens). BSX had supported over $15B in cumulative orderbook trading volume",
+          "source": "https://blog.risechain.com/page/2/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified funding: $2.2M pre-seed (closed ~2023) and $4M seed led by Blockchain Capital, both announced 21 Aug 2024 — $6.2M total, both SAFEs with token warrants (The Block, fetched) — plus an undisclosed HTX Ventures strategic investment (11 Sep 2024, fetched in search). Pooled investors across the SAFE rounds per The Block: Bankless Ventures, No Limit Holdings, Cadenza Ventures, Breed VC, Maelstrom; angels Zach Segal, Tommy Shaughnessy, Isaiah Washington. Coinbase Ventures / Base Ecosystem Fund backing is attested in company/acquirer releases without round attribution. TOKEN-SALE CALL: the BSX token generation event (Jan 2025, secondary coverage) and the RISE airdrop allocation are token distributions, not rounds, and are NOT encoded. JUDGEMENT CALL: founded-year 2023 follows RISE's release ('BSX launched in 2023'); a database profile giving 2024 (CB Insights) is not used. The Nov 2025 RISE acquisition is a status fact, not a round.",
+          "source": "https://www.theblock.co/news/deals/2024-08-21-base-defi-protocol-bsx-funding-token-launch-312432",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BTCC is a cryptocurrency exchange founded in Shanghai in 2011 as BTC China, which became the world's largest bitcoin exchange by volume in November 2013. It stopped trading in China in 2017, was acquired by a Hong Kong investment firm in 2018, and continues to operate internationally as a derivatives-focused exchange.",
@@ -143036,9 +143815,78 @@
         }
       ],
       "name": "BTCC",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://lsvp.com/portfolio/",
-      "website": "https://www.btcc.com"
+      "website": "https://www.btcc.com",
+      "funding_rounds": [
+        {
+          "id": "btcc-series-a-2013",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2013-11-18",
+          "amount": 5000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/11/18/btc-china-series-a/",
+          "note": "TechCrunch, 18 Nov 2013 (fetched): BTC China 'has closed a $5 million Series A from institutional investors Lightspeed China Partners and Lightspeed Venture Partners. BTC China was bootstrapped prior to this round, with money put in by its three co-founders, Bobby Lee, Linke Yang, and Xiaoyu Huang'; the exchange, China's oldest, was founded in June 2011 and was then the world's largest bitcoin exchange by trading volume. Corroborated by CoinDesk, 18 Nov 2013 (fetched in search). JUDGEMENT CALLS: (1) neither fetched source designates a lead investor, so both Lightspeed firms are encoded as participants, not leads. (2) TOKEN-SALE CALL: not applicable — this is a conventional equity Series A; BTCC conducted no attested token sale. The Jan 2018 sale of the company to a Hong Kong investment fund is an acquisition, not a round (see funding-note).",
+          "participants": [
+            "Lightspeed China Partners",
+            "Lightspeed Venture Partners"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011",
+          "source": "https://en.wikipedia.org/wiki/BTCC_(company)",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Bobby C. Lee (co-founder and CEO), Yang Linke and Huang Xiaoyu — founded June 2011 and bootstrapped by the three co-founders before the Series A (TechCrunch, fetched; Wikipedia, fetched)",
+          "source": "https://techcrunch.com/2013/11/18/btc-china-series-a/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Shanghai, China — founded there in June 2011, incorporated in Shanghai in 2013 with its headquarters and 20 employees there (Wikipedia, fetched); after the Jan 2018 acquisition by a Hong Kong investment firm the group operates internationally, with portions of its services registered in the United Kingdom (Wikipedia, fetched)",
+          "source": "https://en.wikipedia.org/wiki/BTCC_(company)",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BTC & Crypto (BTCC) — the name given in Wikipedia's lead for the company (fetched); its current user agreement names BTCC Limited (Hong Kong) as a contracting entity (fetched in search)",
+          "source": "https://en.wikipedia.org/wiki/BTCC_(company)",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BTCC cryptocurrency exchange — spot trading and a derivatives-focused offering (perpetual futures, copy trading); in its BTC China era it was the world's largest bitcoin exchange by volume (Nov 2013), and its 2018-era product set comprised the BTCC mining pool, the Mobi wallet and the BTCC USD exchange (Bitcoin Magazine, fetched in search)",
+          "source": "https://bitcoinmagazine.com/business/hong-kongbased-investment-firm-acquires-pioneering-bitcoin-exchange-btcc",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Operating internationally as a derivatives-focused exchange. Founded in Shanghai in 2011 as BTC China and renamed BTCC in 2015 — the former name is carried in this text only, per the no-former-name-fact rule. It stopped all trading in China in September 2017 after the People's Bank of China's ICO ban, and was acquired in January 2018 by an unnamed Hong Kong-based blockchain investment fund (advisor Calvin Cheng named in coverage); Dan Liu became CEO in May 2025 (Wikipedia, fetched)",
+          "source": "https://en.wikipedia.org/wiki/BTCC_(company)",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified round is the $5M Series A closed 18 Nov 2013 from Lightspeed China Partners and Lightspeed Venture Partners (TechCrunch / CoinDesk, fetched); before it the company was bootstrapped by its three co-founders. NOT ENCODED: (1) the January 2018 acquisition by an unnamed Hong Kong investment fund — an acquisition / change of ownership, not a funding round, recorded in the status fact; (2) a second 'Series A' dated Feb 2016 that appears only in a database profile (PitchBook, fetched in search) — no fetched primary or trade-press source attests it, and database round tables are excluded as round sources. No token sale by BTCC is attested in fetched sources.",
+          "source": "https://techcrunch.com/2013/11/18/btc-china-series-a/",
+          "reviewed_at": "2026-12-31"
+        }
+      ],
+      "hq_city": "Shanghai",
+      "hq_country": "China"
     },
     {
       "description": "Bucket was a San Francisco travel-planning service that turned unstructured text — articles, emails and friends' recommendations — into visual, personalised trip guides. It ceased operations in March 2016, when Las Vegas travel company Galavantier acquired its technology.",
@@ -143065,8 +143913,67 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bucket",
-      "reviewed_at": "2026-12-07",
-      "source": "https://slow.co/portfolio/"
+      "reviewed_at": "2026-12-31",
+      "source": "https://slow.co/portfolio/",
+      "funding_rounds": [
+        {
+          "id": "bucket-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount_text": "Undisclosed",
+          "source": "https://techcrunch.com/2015/08/05/bucket-transforms-text-from-the-web-into-a-visual-travel-planner/",
+          "note": "TechCrunch, 5 Aug 2015 (fetched): 'The company quietly raised nearly $1 million in a seed round in March. Its investors included 500 Startups and also other Facebookers, like Andrew Bosworth.' The acquirer's release (PRWeb, 23 Mar 2016, fetched) adds Slow Ventures to the same nearly-$1M backing: 'Bucket raised nearly $1 MM in funding from 500 Startups, Slow Ventures, as well as a number of other angels', and TechCrunch, 16 Dec 2015 (fetched), describes 'a long list of early Facebook leaders like Dave Morin's Slow Ventures' behind its $1 million in backing. JUDGEMENT CALLS: (1) NAMESAKE — this is the San Francisco travel-planning Bucket of the corpus entry (founders Julia Lam and John Sichi), NOT the Copenhagen feature-flagging company bucket.co; see the notes file's headline call. (2) The amount is attested only as 'nearly $1 million', so amount is omitted rather than rounded to $1M. (3) No exact March 2015 announcement date is attested, so announced is omitted. (4) No lead investor is named in any fetched source, so leads are omitted; Slow Ventures is encoded as a participant on the PRWeb / Dec 2015 TechCrunch framing of the same backing.",
+          "participants": [
+            "500 Startups",
+            "Slow Ventures",
+            "Andrew Bosworth"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2014",
+          "source": "https://maphappy.org/review-bucket-is-actually-one-essential-trip-planning-tool-youll-need-in-the-arsenal/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Julia Lam (co-founder and CEO) and John Sichi (co-founder) — both former Facebook employees",
+          "source": "https://techcrunch.com/2015/12/16/like-bucket-a-travel-planner-that-automatically-creates-recommendation-lists-expands-nationwide/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California",
+          "source": "https://www.prweb.com/releases/galavantier_acquires_bucket_enhancing_its_travel_experience_technology/prweb13287454.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bucket (likebucket.com) — travel planner that parses unstructured text (articles, emails, friends' recommendations via a Chrome extension or manual import) and turns it into visual, personalised trip guides / boards of places and experiences, enriched with data from sources such as Yelp and Frommer's",
+          "source": "https://techcrunch.com/2015/08/05/bucket-transforms-text-from-the-web-into-a-visual-travel-planner/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Ceased operations on 23 March 2016; Las Vegas travel company Galavantier acquired Bucket's technology the same day (terms undisclosed) and integrated it into its own experience-booking platform — Lam and two engineers assisted the transition but did not join Galavantier",
+          "source": "https://www.prweb.com/releases/galavantier_acquires_bucket_enhancing_its_travel_experience_technology/prweb13287454.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified round is the seed closed in March 2015 (TechCrunch, fetched): nearly $1M from 500 Startups, Slow Ventures, Andrew Bosworth and other angels; TechCrunch (Dec 2015, fetched) rounds the total backing to $1 million. JUDGEMENT CALLS: (1) the seed amount is encoded nowhere as a figure because every fetched source says only 'nearly $1 million'. (2) Database profiles (PitchBook, fetched in search) list $1M raised and the 23 Mar 2016 Galavantier acquisition; the acquisition is a status fact, not a round, and database tables were not used as round sources. (3) NAMESAKE EXCLUSION: the Copenhagen feature-flagging company Bucket (bucket.co, founded 2022 by Rasmus Makwarth and Ron Cohen, $5.7M total seed funding from Creandum and Project A per its own June 2023 launch post, fetched) is a different company and none of its data is applied here — see notes file.",
+          "source": "https://techcrunch.com/2015/12/16/like-bucket-a-travel-planner-that-automatically-creates-recommendation-lists-expands-nationwide/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Budbreak Innovations builds autonomous vineyard and specialty-crop monitoring robots (its Emma platform) that use computer vision to detect disease and pests, map plant health and forecast yields at per-plant level. It is a Cornell-origin agtech startup in closed beta for its 2026 product cycle.",
@@ -143085,9 +143992,60 @@
       ],
       "hq_country": "United States",
       "name": "Budbreak Innovations",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://f.inc/portfolio",
-      "website": "https://www.budbreakinnovations.com/"
+      "website": "https://www.budbreakinnovations.com/",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2025",
+          "source": "https://pitchbook.com/profiles/company/960714-55",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Jonathan Moon (co-founder and CEO; Cornell '21, MS '24) and Ertai Liu (co-founder and CTO; Cornell PhD '24) — both alumni of assistant professor Yu Jiang's lab at Cornell AgriTech",
+          "source": "https://www.budbreakinnovations.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Ithaca, New York",
+          "source": "https://startuply.vc/startup/budbreak-innovations-xxqmp8",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Budbreak Innovations Inc.",
+          "source": "https://www.morningagclips.com/2026-finalists-selected-for-3-million-grow-ny-business-competition/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Emma — autonomous or ATV-mounted crop-scouting robot and AI platform that scans every plant in vineyard and specialty-crop rows, building a per-plant digital record used for disease and pest detection (e.g. red blotch, leafroll, powdery mildew), growth-stage and vigour mapping, nutrient-deficiency detection and yield estimation (bud / cluster / berry counts); deployed across wine grapes, blueberries, lettuce, apples, pears and walnuts",
+          "source": "https://www.budbreakinnovations.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; Cornell-origin agtech startup in closed beta for its 2026 product cycle, with Emma in use on more than two dozen commercial farms in Northern California and deployments across Napa, Sonoma, Lodi and the Finger Lakes; a Cornell Tech Runway Startup Postdoc venture (Ertai Liu, Sept 2025 cohort) and a 2026 Grow-NY finalist",
+          "source": "https://www.budbreakinnovations.com/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no fetched non-database source attests a priced round, amount or stage, so no round is encoded. Attested support is program / grant based: (1) Cornell Tech's Runway Startup Postdoc Program (fetched) — a package valued at up to $325,000 over two years (salary, research budget, workspace, IP), i.e. founder support, not a company financing round; (2) an F3 Innovate grant, company amount undisclosed (part of a ~$200,000 pool for five ag-robotics startups; fetched in search). JUDGEMENT CALLS: (1) Investors named only in database profiles (PitchBook, F6S-derived: Earthling VC, Long Journey Ventures, Founders, Inc., Mana Ventures, Rev: Ithaca Startup Works, Humanmade) are NOT encoded — no fetched primary or trade-press source ties them to a round. (2) HQ CONFLICT: profiles give Ithaca, NY (F6S-derived), Troy, NY (PitchBook) and San Francisco, CA (ESD's 2026 Grow-NY list); Ithaca is encoded on the Cornell origin. (3) Grow-NY finalist status is a competition selection, not funding.",
+          "source": "https://tech.cornell.edu/news/cornell-tech-runway-spinouts/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Budgie Health is a healthcare benefits decision-support platform that uses employee health claims data to help employees choose the most cost-effective health plan at open enrollment and save on care year-round. It sells to employers and brokers and launched in 2021.",
@@ -143112,9 +144070,77 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Budgie Health",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://pear.vc/companies/",
-      "website": "https://budgie-health.com"
+      "website": "https://budgie-health.com",
+      "funding_rounds": [
+        {
+          "id": "budgie-health-seed-2022",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2022-02-28",
+          "amount": 3200000,
+          "currency": "USD",
+          "source": "https://www.linkedin.com/posts/george-spurling-b974aa6_budgie-health-job-board-activity-6904100409255018496-5Gk8",
+          "note": "Co-founder and CEO George Spurling's own announcement, 28 Feb 2022 (fetched in search): 'I am excited to announce ~$3.2M in seed funding for Budgie Health... Greycroft, Pear VC, and Correlation Ventures, as well as some highly-regarded angels'. Corroborated by Correlation Ventures' Wesley Barrow (1 Mar 2022, fetched in search): 'Correlation Ventures' investment into Budgie Health alongside Greycroft and Pear VC', and by Axios Pro Rata, 1 Mar 2022, as cited in secondary profiles (fetched in search). JUDGEMENT CALLS: (1) announced is 28 Feb 2022, the date of the founder's own announcement post; Axios reported the round on 1 Mar 2022. (2) No fetched source names a lead investor, so leads are omitted and the three firms are encoded as participants. (3) The unnamed angels are not encoded.",
+          "participants": [
+            "Greycroft",
+            "Pear VC",
+            "Correlation Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2021",
+          "source": "https://www.linkedin.com/company/budgie-health",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "George Spurling (co-founder and CEO) and Bastien Berthon (co-founder)",
+          "source": "https://www.linkedin.com/posts/george-spurling-b974aa6_budgie-health-job-board-activity-6904100409255018496-5Gk8",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York, New York (New York City; one database profile specifies Brooklyn)",
+          "source": "https://www.prnewswire.com/news-releases/pgparchon-and-budgie-health-partner-to-give-employees-never-before-seen-real-time-access-to-claims-data-302138256.html?tc=eml_cleartime",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Budgie Health Inc.",
+          "source": "https://www.prnewswire.com/news-releases/pgparchon-and-budgie-health-partner-to-give-employees-never-before-seen-real-time-access-to-claims-data-302138256.html?tc=eml_cleartime",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Budgie Health benefits decision engine — decision-support platform that uses real-time access to employees' actual health claims data to give personalised, data-driven health-plan recommendations at open enrollment and year-round spending / utilisation guidance, sold to employers and brokers; employees save $1,200 annually on average per the company's partnership release",
+          "source": "https://www.prnewswire.com/news-releases/pgparchon-and-budgie-health-partner-to-give-employees-never-before-seen-real-time-access-to-claims-data-302138256.html?tc=eml_cleartime",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; early-stage benefits-analytics startup whose May 2024 partnership with Professional Group Plans (PGP) and Archon made the tool potentially available to more than 60,000 employer groups, with AI-driven features (LLMs, scenario modelling, real-time decision support) in pilot",
+          "source": "https://www.prnewswire.com/news-releases/pgparchon-and-budgie-health-partner-to-give-employees-never-before-seen-real-time-access-to-claims-data-302138256.html?tc=eml_cleartime",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Only verified round is the ~$3.2M seed announced 28 Feb 2022 with Greycroft, Pear VC and Correlation Ventures (founder announcement and investor post, fetched in search; Axios Pro Rata 1 Mar 2022 as cited in secondary profiles). FLAGGED, NOT ENCODED: database profiles report a further seed round in early 2025 — PitchBook lists $6.3M dated 3 Jan 2025 and $9.6M total raised, the company's LinkedIn funding block lists a $3M seed dated 10 Feb 2025, and CB Insights gives $5.2M total; the figures conflict and no fetched primary or trade-press source attests the 2025 round, its amount or its investors, so it is excluded under the database-only rule. Flare Capital Partners' own portfolio page (fetched in search) lists Budgie Health as a Seed-stage portfolio company backed since 2024, and Counterpart Ventures profiles likewise name Budgie as a portfolio company — attested backing, but no round, amount or date in any fetched non-database source, so neither firm is encoded as a participant.",
+          "source": "https://www.flarecapital.com/companies/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Buena is a Berlin-based AI-powered property management platform and service for real estate owners in Germany, combining software-based accounting and administration with hands-on management of rental units and homeowner associations. Since 2023 it has also grown by acquiring small local property management firms and migrating them onto its platform.",
@@ -143142,9 +144168,118 @@
       "hq_city": "Berlin",
       "hq_country": "Germany",
       "name": "Buena",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://buena.com"
+      "website": "https://buena.com",
+      "funding_rounds": [
+        {
+          "id": "buena-seed-2017",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2017-08-22",
+          "amount": 3000000,
+          "currency": "EUR",
+          "source": "https://techcrunch.com/2017/08/22/berlin-based-home/",
+          "note": "TechCrunch, 22 Aug 2017 (fetched): the company, then named Home, 'has raised €3 million in seed funding. EQT Ventures led the round, along with the company's existing investor, Redalpine.' JUDGEMENT CALLS: (1) The round was raised under the company's original name, Home — the former name is carried in this note and the status / funding-note text only, per the no-former-name-fact rule. (2) TechCrunch calls Redalpine an 'existing investor', so an earlier Redalpine investment predates this seed; it is unattested in amount and date in fetched sources and is NOT encoded as a separate round (see funding-note).",
+          "lead_investors": [
+            "EQT Ventures"
+          ],
+          "participants": [
+            "Redalpine"
+          ]
+        },
+        {
+          "id": "buena-series-a-2020",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2020-01-21",
+          "amount": 11000000,
+          "currency": "EUR",
+          "source": "https://techcrunch.com/2020/01/21/berlins-home-pulls-in-e11m-series-a-for-its-landlord-and-tenant-solution/",
+          "note": "TechCrunch, 21 Jan 2020 (fetched): Home 'has raised €11 million in Series A funding. Backing the round is Capnamic, EQT Ventures, FJ Labs and Redalpine'. Corroborated by Tech.eu and EU-Startups of the same date (fetched in search). JUDGEMENT CALLS: (1) No fetched source names a lead investor for this round, so leads are omitted and all four firms are encoded as participants. (2) Raised under the name Home (see seed note).",
+          "participants": [
+            "Capnamic",
+            "EQT Ventures",
+            "FJ Labs",
+            "Redalpine"
+          ]
+        },
+        {
+          "id": "buena-funding-2024",
+          "stage": "Funding round (stage not stated)",
+          "stage_normalised": "Unknown",
+          "amount": 5000000,
+          "currency": "EUR",
+          "source": "https://www.linkedin.com/posts/bisevac_we-burned-14m-were-weeks-away-from-bankruptcy-ugcPost-7353711097201233920-SV_w",
+          "note": "CEO Din Bisevac's own account of the raise, 23 Jul 2025 (fetched in search): after a Dec 2023 introduction, 'Fabian introduced me to Harry Stebbings and Fred Destin who believed in our strategy and quickly decided to invest €5M into Buena' — the capital that funded the first property-manager acquisitions ahead of the GV-led Series A. JUDGEMENT CALLS: (1) The source names the individuals, not their firms; Stebbings (20VC) and Destin (Stride.VC) are encoded via their firms, consistent with Tech.eu's naming of 20VC and Stride as Buena investors. (2) No stage is stated in any fetched source, so the stage-less spelling 'Funding round (stage not stated)' is used (normalises to Unknown; already in STAGE_LESS_SPELLINGS). (3) No announcement date is attested — the introduction was in Dec 2023 and the investment preceded the Jul 2025 Series A — so announced is omitted and the round id's 2024 year is an inference from that sequence, flagged here. (4) The same post says existing investors Jörg Binnenbrücker and Frederik von Bossel 'gave us money to keep the lights on' in the restructuring period; that bridge is unattested in amount and date and is NOT encoded.",
+          "participants": [
+            "20VC",
+            "Stride.VC"
+          ]
+        },
+        {
+          "id": "buena-series-a-2025",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2025-07-23",
+          "amount": 26500000,
+          "currency": "USD",
+          "source": "https://sifted.eu/articles/buena-series-a",
+          "note": "Sifted, 23 Jul 2025 (headline and lede fetched; article body was paywall-scrambled on fetch): 'GV and Harry Stebbings back German proptech Buena in $26.5m Series A' — 'Berlin-based proptech startup Buena today has raised a $26.5m Series A round led by GV, the venture arm of Alphabet.' Tech.eu, 23 Jul 2025 (fetched), corroborates the round, the GV lead and the participants: 'a Series A funding round led by GV, with participation from 20VC, Stride, and Capnamic'. JUDGEMENT CALLS: (1) AMOUNT CONFLICT — Tech.eu and Silicon Canals frame $58M as Buena's TOTAL funding including this Series A, while CEO Din Bisevac's own announcement headline (LinkedIn, fetched in search) calls it 'a $58M Series A'; Sifted's $26.5M is the only fetched figure framed as the size of this round itself, so $26.5M is encoded and the $58M figure is carried as a cumulative total in the funding-note only, per the cumulative-totals rule. (2) Harry Stebbings is named in Sifted's headline as a backer personally; he is not separately encoded because his firm 20VC is already a participant. (3) A second stage named 'Series A' is correct, not a duplicate: the Jan 2020 €11M round was raised by the predecessor business (as Home) before the 2022-23 restructuring and rebrand, and the company itself labels the 2025 GV round its Series A.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "20VC",
+            "Stride",
+            "Capnamic"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2016",
+          "source": "https://tech.eu/2020/01/21/home-series-a/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Thilo Konzok and Moritz von Hase founded the company in Berlin in 2016 (as Home); Din Bisevac joined as a product designer, became CEO after the 2022-23 restructuring and is styled co-founder and CEO in current company materials",
+          "source": "https://techcrunch.com/2017/08/22/berlin-based-home/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Berlin, Germany",
+          "source": "https://tech.eu/2025/07/23/gv-and-20vc-back-buenas-vision-to-reinvent-property-management-through-ai-powered-rollups-with-58m-investment/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Buena AI-powered property management platform and managed service for German real-estate owners — proprietary software automating accounting, rent processing, financial reporting and tenant interactions, combined with hands-on management of rental units and homeowner associations, scaled by acquiring small local property-management firms and migrating them onto the platform",
+          "source": "https://tech.eu/2025/07/23/gv-and-20vc-back-buenas-vision-to-reinvent-property-management-through-ai-powered-rollups-with-58m-investment/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; Berlin proptech managing 60,000+ apartments with a waiting list of 5,000+ landlords at the Jul 2025 raise, having acquired 20+ property-management firms since 2023, with revenue growth of over 300% in 2023 and over 500% in 2024 (Tech.eu) and $25M ARR claimed by the CEO. The company was founded in 2016 as Home (home.ht), a landlord / tenant app and managed rental marketplace, and was restructured and rebranded as Buena in 2022-23 under CEO Din Bisevac — that earlier name is carried here in the status text only, per the no-former-name-fact rule",
+          "source": "https://tech.eu/2025/07/23/gv-and-20vc-back-buenas-vision-to-reinvent-property-management-through-ai-powered-rollups-with-58m-investment/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: €3M seed led by EQT Ventures (22 Aug 2017, as Home), €11M Series A from Capnamic, EQT Ventures, FJ Labs and Redalpine (21 Jan 2020, as Home), a €5M stage-unstated investment by 20VC / Stride.VC principals Stebbings and Destin (2024, per the CEO) and the $26.5M Series A led by GV (23 Jul 2025, Sifted). Cumulative framing: Tech.eu (fetched) reports $58M TOTAL raised including the 2025 Series A; EU-Startups (fetched in search) put the post-2020 total at 'more than €14M', consistent with the €3M seed plus €11M Series A. NOT ENCODED: (1) Redalpine's pre-seed stake as an 'existing investor' by Aug 2017 — amount / date unattested; (2) the restructuring bridge from Binnenbrücker and von Bossel described by the CEO — amount / date unattested; (3) a later Left Lane Capital stake (~8%) reported only in a LinkedIn roundup post, no primary or trade-press source. Database totals conflict ($73-80M) and were not used.",
+          "source": "https://tech.eu/2025/07/23/gv-and-20vc-back-buenas-vision-to-reinvent-property-management-through-ai-powered-rollups-with-58m-investment/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BufferBox was a Canadian startup that operated a network of self-service parcel pickup kiosks letting online shoppers collect deliveries 24/7. Google acquired it on 30 November 2012 and shut the service down in 2014.",
@@ -143190,8 +144325,52 @@
       "hq_city": "Waterloo",
       "hq_country": "Canada",
       "name": "BufferBox",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.gv.com/portfolio"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.gv.com/portfolio",
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2011",
+          "source": "https://www.velocityincubator.com/news/breaking-news-google-acquires-bufferbox",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Mike McCauley, Aditya Bali and Jay Shah — University of Waterloo mechatronics engineering graduates who built BufferBox as their fourth-year design project",
+          "source": "https://techcrunch.com/2012/11/30/google-acquires-waterloo-based-e-commerce-startup-amazon-locker-competitor-and-yc-graduate-bufferbox/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "Waterloo, Ontario, Canada (based in the Communitech VeloCity Garage in Kitchener-Waterloo)",
+          "source": "https://techcrunch.com/2012/11/30/google-acquires-waterloo-based-e-commerce-startup-amazon-locker-competitor-and-yc-graduate-bufferbox/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BufferBox self-service parcel pickup kiosks — a network of temporary lockers (first at the University of Waterloo, then at GO Transit stations across the Greater Toronto and Hamilton Area) where online shoppers could have deliveries sent and collect them 24/7 with a one-time code, avoiding missed deliveries",
+          "source": "https://techcrunch.com/2012/11/30/google-acquires-waterloo-based-e-commerce-startup-amazon-locker-competitor-and-yc-graduate-bufferbox/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Google on 30 November 2012 (stock/cash deal; terms not disclosed — TechCrunch reported the price as above $17M, later updated to $25M, neither figure confirmed by Google). Google wound down the standalone BufferBox service in early 2014 (announced 21 Feb 2014; warehouses stopped accepting packages on 31 Mar 2014 and the last pickups were 21 Apr 2014), rolling the team and technology into Google Shopping products",
+          "source": "https://techcrunch.com/2014/02/21/bufferbox-ending-standalone-service-closing-down-pick-up-locations-and-rolling-into-google/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "FACTS-ONLY: no fetched non-database source attests a priced equity round for BufferBox, so no round is encoded. Attested support: a $25,000 VeloCity Venture Fund grant won in January 2012 (University of Waterloo's VeloCity incubator, fetched in search) and participation in Y Combinator's Summer 2012 batch (TechCrunch, fetched) — a grant and an accelerator place, neither encoded as a round. EXCLUDED: database profiles (Startup Intros / PitchBook-derived, fetched in search) list a $1M seed round dated July 2012 with investors including Kapor Capital and True Ventures — database-only under the standards, not encoded; a retrospective profile (fetched in search) says the founders had raised 'roughly $3 million from angel investors' by the acquisition, with no round, date or stage attested in a fetched primary or trade-press source. The Nov 2012 Google acquisition is a status fact, not a round, and its reported $17-25M price was never confirmed.",
+          "source": "https://www.velocityincubator.com/news/breaking-news-google-acquires-bufferbox",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bug Labs is a New York technology company that began as an open-source modular hardware maker (the BUG platform of snap-together device modules) and later pivoted to enterprise IoT and software, including the dweet messaging service and Freeboard dashboards. It was backed by Union Square Ventures and Spark Capital.",
@@ -143216,8 +144395,85 @@
       "hq_city": "New York",
       "hq_country": "United States",
       "name": "Bug Labs",
-      "reviewed_at": "2026-12-07",
-      "source": "https://www.usv.com/companies"
+      "reviewed_at": "2026-12-31",
+      "source": "https://www.usv.com/companies",
+      "funding_rounds": [
+        {
+          "id": "bug-labs-third-round-2008",
+          "stage": "Third round",
+          "stage_normalised": "Unknown",
+          "amount_text": "Undisclosed",
+          "source": "https://linuxdevices.org/lego-like-linux-modules-to-ship-in-october/",
+          "note": "LinuxDevices, 9 Sep 2008 (fetched): 'In August, the company received a third round of funding led by Court Square Ventures, as well from prior investors including Union Square Ventures and Spark Capital.' Corroborated by VentureBeat's 14 Aug 2008 report (fetched in search via parsers.me listing): 'Open-Source Gadget Maker Bug Labs Closes Third Funding Round... Leading the round: Court Square Ventures. Existing investors Union Square Ventures and Spark Capital also participated. No financial terms disclosed.' JUDGEMENT CALLS: (1) no fetched source names a priced stage for this round, so the source's own 'third round' label is used verbatim; it is an existing STAGE_LESS_SPELLINGS entry and normalises to Unknown. (2) Amount was not disclosed in any fetched source, so amount is omitted. (3) No exact August 2008 announcement date is attested, so announced is omitted.",
+          "lead_investors": [
+            "Court Square Ventures"
+          ],
+          "participants": [
+            "Union Square Ventures",
+            "Spark Capital"
+          ]
+        },
+        {
+          "id": "bug-labs-funding-round-2010",
+          "stage": "Funding round (stage not named in source)",
+          "stage_normalised": "Unknown",
+          "amount": 3000000,
+          "currency": "USD",
+          "source": "https://parsers.me/pars/startup/buglabs.net/",
+          "note": "Business Insider headline, 21 Jun 2010 (fetched in search, via the parsers.me Bug Labs news listing): 'Open source hardware company Bug Labs quietly raised another $3 million.' JUDGEMENT CALLS: (1) this round rests on the fetched-in-search headline only; no fetched full-text source names its stage, investors or exact date, so stage uses the existing stage-less spelling 'Funding round (stage not named in source)', investors are omitted and announced is omitted (the round id's 2010 year rests on the headline's 21 Jun 2010 date). (2) Database listings (PitchBook, fetched in search) date a $3M-class round to May 2010 and a later Verizon Ventures round to Jan 2011, but database tables are NOT used as round sources, so those labels/dates are not adopted."
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2006",
+          "source": "https://en.wikipedia.org/wiki/Bug_Labs",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Peter Semmelhack (founder, president and CEO)",
+          "source": "https://www.prnewswire.com/news-releases/bug-labs-to-provide-new-wireless-product-innovation-platform-for-connected-devices-103552694.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "New York City, New York (Manhattan, Upper West Side)",
+          "source": "https://en.wikipedia.org/wiki/Bug_Labs",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "Bug Labs, Inc.",
+          "source": "https://aws.amazon.com/marketplace/seller-profile?id=8afc118d-08e4-4f3d-9248-145ff2d816c9",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Originally the BUG open-source modular hardware platform (a Linux BUGbase plus snap-together BUGmodules such as BugView, BugLocate, BugMotion and Bugcam); after the 2010 pivot to software, its IoT platforms Swarm (2010), dweet.io device messaging and Freeboard real-time dashboards (both 2014)",
+          "source": "https://aws.amazon.com/marketplace/seller-profile?id=8afc118d-08e4-4f3d-9248-145ff2d816c9",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Private; founded in April 2006 as an open-source modular hardware maker, it transitioned to a software platform company in 2010 (Swarm, the first REST-based M2M messaging platform) and launched dweet and Freeboard in 2014, building platforms for Fortune 100 companies (its own AWS Marketplace seller profile, fetched in search)",
+          "source": "https://aws.amazon.com/marketplace/seller-profile?id=8afc118d-08e4-4f3d-9248-145ff2d816c9",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: a third round in Aug 2008 led by Court Square Ventures with Union Square Ventures and Spark Capital participating (amount undisclosed; LinuxDevices, fetched; VentureBeat, fetched in search) and a further $3M raised by Jun 2010 (Business Insider headline, fetched in search). TheStreet (fetched in search) reports Semmelhack 'raised $10 million' from first-tier investors including Union Square Ventures starting in 2006 — a cumulative figure recorded here only, never as a round, and it implies first and second rounds for which no fetched non-database source attests amount, date or stage, so none is encoded. Database totals conflict (PitchBook $20M; akta.pro ~$7.5M including a $4M Verizon Ventures round dated 2011; both fetched in search) and are NOT used as round sources. JUDGEMENT CALL: the 2011 Verizon Ventures investment attested only in database profiles is excluded.",
+          "source": "https://www.thestreet.com/personal-finance/the-digital-skeptic-it-turns-out-hardware-as-a-business-is-hard-11995288",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Bugsnag is an application stability and error-monitoring platform that gives software teams automated crash detection, diagnostics and prioritisation across web and mobile applications. SmartBear acquired Bugsnag in April 2021, and the product continues under its own brand within SmartBear.",
@@ -143244,9 +144500,104 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "Bugsnag",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.gv.com/portfolio",
-      "website": "https://bugsnag.com"
+      "website": "https://bugsnag.com",
+      "funding_rounds": [
+        {
+          "id": "bugsnag-seed-2013",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "announced_on": "2013-09-20",
+          "amount": 1400000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2013/09/20/bugsnag-the-error-reporting-platform-used-by-linkedin-and-others-raises-1-2m-seed-round/",
+          "note": "TechCrunch, 20 Sep 2013 (fetched): 'the company is announcing $1.4 million in seed funding in a round led by Matrix Partners. Others participating in the round include angels... Slicehost founder and TechStars Cloud director Jason Seats, and Huddle founder Andy McLoughlin.' Headline says $1.4M while the URL slug says $1.2M; the article body figure ($1.4M) governs. JUDGEMENT CALL: announced is the TechCrunch publication date, 20 Sep 2013.",
+          "lead_investors": [
+            "Matrix Partners"
+          ],
+          "participants": [
+            "Jason Seats",
+            "Andy McLoughlin"
+          ]
+        },
+        {
+          "id": "bugsnag-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-07-07",
+          "amount": 7200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/07/07/bugsnag-nabs-7-2-million-in-series-a-funding-from-benchmark/",
+          "note": "TechCrunch, 7 Jul 2015 (fetched): 'Benchmark, which just led a $7.2 million Series A round of funding in San Francisco-based startup... (Earlier investor Matrix Partners also participated in the round.)' and 'Bugsnag had previously raised $1.4 million in seed funding, led by Matrix Partners.'",
+          "lead_investors": [
+            "Benchmark"
+          ],
+          "participants": [
+            "Matrix Partners"
+          ]
+        },
+        {
+          "id": "bugsnag-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "amount": 9000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/01/10/bugsnag-snares-9-million-series-b-now-gives-you-a-software-stability-score/",
+          "note": "TechCrunch, 10 Jan 2018 (fetched): 'Bugsnag... announced a $9 million Series B today... Investors included first-timer GV (formerly Google Ventures) joining existing investors Matrix Partners and Benchmark Capital.' Post-publication note in the same article: 'the funding announcement described in the article actually closed in February, 2017.' Global Venturing, 15 Jan 2018 (fetched in search), adds that GV led the round. JUDGEMENT CALLS: (1) announced is the Feb 2017 close, not the Jan 2018 announcement, following TechCrunch's own correction note; only the month is attested, so announced is omitted and the round id carries 2017. (2) GV is encoded as lead on Global Venturing's reporting; TechCrunch itself names no lead.",
+          "lead_investors": [
+            "GV"
+          ],
+          "participants": [
+            "Matrix Partners",
+            "Benchmark Capital"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://techcrunch.com/2013/09/20/bugsnag-the-error-reporting-platform-used-by-linkedin-and-others-raises-1-2m-seed-round/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "James Smith (co-founder and CEO) and Simon Maynard (co-founder) — both formerly of mobile gaming startup Heyzap, where Smith was CTO",
+          "source": "https://techcrunch.com/2013/09/20/bugsnag-the-error-reporting-platform-used-by-linkedin-and-others-raises-1-2m-seed-round/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California",
+          "source": "https://techcrunch.com/2015/07/07/bugsnag-nabs-7-2-million-in-series-a-funding-from-benchmark/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "Bugsnag application stability / error-monitoring platform — full-stack automated crash detection and diagnostics across web, mobile, desktop and backend, with error grouping, affected-user counts and (from Jan 2018) a software stability score",
+          "source": "https://techcrunch.com/2018/01/10/bugsnag-snares-9-million-series-b-now-gives-you-a-software-stability-score/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by SmartBear: SmartBear announced on 28 Apr 2021 that it had entered into a definitive agreement to acquire Bugsnag (financial terms undisclosed), and the product continues under its own brand within SmartBear's portfolio of quality tools. The acquisition is a status fact, not a round",
+          "source": "https://smartbear.com/news/news-releases/smartbear-adds-enterprise-grade-stability/?lang=de-de",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $1.4M seed led by Matrix Partners (Sep 2013), $7.2M Series A led by Benchmark (Jul 2015) and $9M Series B led by GV with Matrix Partners and Benchmark Capital (closed Feb 2017, announced Jan 2018) — $17.6M in priced rounds, matching TechCrunch's 'total raised to over $17 million' at the Series B. JUDGEMENT CALLS: (1) founded-year uses 2012 (TechCrunch's Sep 2013 seed report: founded 'last summer'; FinSMEs, fetched in search: 'Founded in September 2012'); TechCrunch's Jan 2018 Series B article says 'Founded in 2013' — that is the public launch year and is not used. (2) No fetched source attests a distinct legal name beyond Bugsnag itself, so no legal-name fact is encoded. Database totals (CB Insights $17.6M, fetched in search) corroborate but were not used as round sources.",
+          "source": "https://techcrunch.com/2018/01/10/bugsnag-snares-9-million-series-b-now-gives-you-a-software-stability-score/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "BuildingConnected is a preconstruction platform whose bid-management software and Builders Network connect real estate owners and general contractors with qualified subcontractors, with subcontractor risk analysis via TradeTapp. Autodesk acquired it in January 2019, and it now operates within Autodesk's construction portfolio (Autodesk Forma).",
@@ -143277,9 +144628,127 @@
       "hq_city": "San Francisco",
       "hq_country": "United States",
       "name": "BuildingConnected",
-      "reviewed_at": "2026-12-07",
+      "reviewed_at": "2026-12-31",
       "source": "https://www.lsvp.com/companies/buildingconnected.md",
-      "website": "https://buildingconnected.com"
+      "website": "https://buildingconnected.com",
+      "funding_rounds": [
+        {
+          "id": "buildingconnected-seed-2015",
+          "stage": "Seed",
+          "stage_normalised": "Seed",
+          "amount": 2200000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/11/05/bid-management-platform-for-building-contractors-buildingconnected-raises-8-5-million-in-series-a/",
+          "note": "TechCrunch, 5 Nov 2015 (fetched): 'BuildingConnected pulled in a seed round of $2.2 earlier this year, bringing the total funding to build out the platform up to $10.7 million to date' — i.e. a $2.2M seed earlier in 2015. Homebrew's own account (fetched in search) says it co-led the seed round with Freestyle. JUDGEMENT CALLS: (1) YEAR CONFLICT — Homebrew dates its co-led seed investment to 'early 2014' while TechCrunch dates the $2.2M seed to earlier in 2015; the round id and dating follow TechCrunch (the source for the amount), and the conflict is flagged here and in the notes. (2) Leads are Homebrew and Freestyle on Homebrew's own account; TechCrunch does not name the seed investors. (3) No exact announcement date is attested, so announced is omitted.",
+          "lead_investors": [
+            "Homebrew",
+            "Freestyle"
+          ]
+        },
+        {
+          "id": "buildingconnected-series-a-2015",
+          "stage": "Series A",
+          "stage_normalised": "Series A",
+          "announced_on": "2015-11-05",
+          "amount": 8500000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2015/11/05/bid-management-platform-for-building-contractors-buildingconnected-raises-8-5-million-in-series-a/",
+          "note": "TechCrunch, 5 Nov 2015 (fetched): 'the startup announced it had raised $8.5 million in Series A financing from Crosslink Capital, Homebrew, Freestyle, Bee Partners and Brick and Mortar' and, quoting Crosslink's David Silvermann as 'the lead investor in BuildingConnected's Series A'. The company's own release (Construction Business Owner, fetched in search) is dated 4 Nov 2015. JUDGEMENT CALL: announced is 5 Nov 2015, the TechCrunch report date; the release itself is dated 4 Nov 2015.",
+          "lead_investors": [
+            "Crosslink Capital"
+          ],
+          "participants": [
+            "Homebrew",
+            "Freestyle",
+            "Bee Partners",
+            "Brick & Mortar"
+          ]
+        },
+        {
+          "id": "buildingconnected-series-b-2017",
+          "stage": "Series B",
+          "stage_normalised": "Series B",
+          "announced_on": "2017-09-28",
+          "amount": 22000000,
+          "currency": "USD",
+          "source": "https://www.globenewswire.com/news-release/2017/09/28/1248857/0/en/buildingconnected-raises-22-million-in-series-b-funding-led-by-lightspeed-venture-partners.html",
+          "note": "Company release via GlobeNewswire (Marketwired), 28 Sep 2017 (fetched): BuildingConnected 'has raised $22 Million in Series B funding led by Lightspeed Venture Partners with participation from existing investors including Crosslink Capital, Homebrew, Freestyle, Bee Partners and Brick & Mortar. This brings BuildingConnected's total funding to over $37 million.'",
+          "lead_investors": [
+            "Lightspeed Venture Partners"
+          ],
+          "participants": [
+            "Crosslink Capital",
+            "Homebrew",
+            "Freestyle",
+            "Bee Partners",
+            "Brick & Mortar"
+          ]
+        },
+        {
+          "id": "buildingconnected-brookfield-2018",
+          "stage": "New funding (no series label announced)",
+          "stage_normalised": "Unknown",
+          "announced_on": "2018-04-24",
+          "amount": 15000000,
+          "currency": "USD",
+          "source": "https://techcrunch.com/2018/04/24/buildingconnected-lands-15-million-for-its-service-linking-contractors-and-developers/",
+          "note": "TechCrunch, 24 Apr 2018 (fetched): 'BuildingConnected, which provides software linking contractors and developers, has raised $15 million from a strategic investor — Brookfield Ventures, the new venture arm from real estate developer Brookfield Asset Management. The new investment bumps the total raised by BuildingConnect to $53 million.' The company's own announcement (VC News Daily republication, fetched in search) likewise calls it '$15 million in new funding from Brookfield Ventures' with no stage named. JUDGEMENT CALLS: (1) no fetched source names a stage or series for this round, so the existing stage-less spelling 'New funding (no series label announced)' is used; it normalises to Unknown and is already in STAGE_LESS_SPELLINGS. Database labels for this round (Dealroom 'Early VC'; PitchBook 'Later Stage VC') are NOT adopted. (2) Brookfield Ventures is encoded as lead as the sole investor named in the fetched sources.",
+          "lead_investors": [
+            "Brookfield Ventures"
+          ]
+        }
+      ],
+      "profile_facts": [
+        {
+          "key": "founded-year",
+          "label": "Founded year",
+          "value": "2012",
+          "source": "https://www.globenewswire.com/news-release/2017/09/28/1248857/0/en/buildingconnected-raises-22-million-in-series-b-funding-led-by-lightspeed-venture-partners.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "founders",
+          "label": "Founders",
+          "value": "Dustin DeVan (founder and CEO; former Bechtel construction engineer) and Jesse Pederson (co-founder; Jesse Pedersen in some sources)",
+          "source": "https://techcrunch.com/2018/04/24/buildingconnected-lands-15-million-for-its-service-linking-contractors-and-developers/",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "headquarters",
+          "label": "Headquarters",
+          "value": "San Francisco, California",
+          "source": "https://www.globenewswire.com/news-release/2017/09/28/1248857/0/en/buildingconnected-raises-22-million-in-series-b-funding-led-by-lightspeed-venture-partners.html",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "legal-name",
+          "label": "Legal name",
+          "value": "BuildingConnected, Inc.",
+          "source": "https://www.sec.gov/Archives/edgar/data/769397/000076939719000016/R14.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "flagship-product",
+          "label": "Flagship product",
+          "value": "BuildingConnected preconstruction platform — bid management for owners, general contractors and subcontractors over its Builders Network, plus TradeTapp subcontractor risk analysis and Bid Board Pro for subcontractors",
+          "source": "https://www.sec.gov/Archives/edgar/data/769397/000076939718000055/ex992buildingconnectedpres.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "status",
+          "label": "Status",
+          "value": "Acquired by Autodesk: Autodesk signed a definitive agreement on 20 Dec 2018 to acquire BuildingConnected for $275 million net of cash acquired (SEC-filed press release), and the acquisition closed on 23 Jan 2019 (Autodesk Form 10-K, fetched in search); it now operates within Autodesk's construction portfolio (Autodesk Forma). The acquisition is a status fact, not a round",
+          "source": "https://www.sec.gov/Archives/edgar/data/769397/000076939718000055/ex992buildingconnectedpres.htm",
+          "reviewed_at": "2026-12-31"
+        },
+        {
+          "key": "funding-note",
+          "label": "Funding note",
+          "value": "Verified rounds: $2.2M seed (2015 per TechCrunch; Homebrew dates its co-led seed to early 2014 — see round note), $8.5M Series A led by Crosslink Capital (Nov 2015), $22M Series B led by Lightspeed Venture Partners (28 Sep 2017) and $15M from Brookfield Ventures (24 Apr 2018, no stage named) — $47.7M of encoded rounds. CONFLICT FLAGGED: fetched sources report higher cumulative totals — 'over $37 million' after the Series B (company release) and $53M after the Brookfield round (TechCrunch), i.e. roughly $5M more than the encoded rounds sum to; no fetched non-database source attributes that difference to a specific round, so it is recorded here only and no further round is encoded. BuildingConnected also acquired TradeTapp in Aug 2018 (Construction Dive, fetched in search) — an acquisition by the company, not a round. Database totals ($45.8M Tracxn / $48M PitchBook, fetched in search) conflict with the press totals and were not used as round sources.",
+          "source": "https://techcrunch.com/2018/04/24/buildingconnected-lands-15-million-for-its-service-linking-contractors-and-developers/",
+          "reviewed_at": "2026-12-31"
+        }
+      ]
     },
     {
       "description": "Buildkite is a continuous integration and continuous delivery (CI/CD) platform for software teams, built on a hybrid model in which Buildkite runs the cloud control plane while build agents run on the customer's own infrastructure or on Buildkite-hosted compute. Its platform also includes test analytics and package registries, and it is used by large engineering organisations to orchestrate building and testing every code change.",
